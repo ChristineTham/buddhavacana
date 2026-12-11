@@ -4,8 +4,9 @@ minimumReleaseAgeExclude:
   - '@astrojs/markdown-satteri@0.4.6'
   - '@astrojs/prism@4.1.2'
   - '@astrojs/telemetry@3.4.2'
-  - astro@7.4.4
-  - '@astrojs/starlight@0.42.9'
+  - astro@7.4.4 || 7.5.1
+  - '@astrojs/starlight@0.42.9 || 0.43.3'
+  - '@astrojs/vite-plugin-astro@0.1.6'
 permissions:
   pixi.js:
     skills: true
