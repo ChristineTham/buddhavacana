@@ -1,5 +1,5 @@
 ---
-title: The Case for Early Written Buddhist Scripture: Archaeology, Paleography, and Pre-Aśokan Literacy
+title: The Case for Early Written Buddhist Scripture
 sidebar:
   label: Writing
 ---
