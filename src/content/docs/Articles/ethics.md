@@ -48,4 +48,6 @@ Strictly speaking, `brahmacariya` is a Vedic reference to leading a virtuous lif
 >
 > It is possible that *brahma-vihāra* was in origin a brahmanical term. It would literally mean "dwelling in brahman or with Brahmā", although it is not attested in that usage in Sanskrit. It perhaps shows a trace of its original meaning in a sutta in which the Buddha speaks to young brahmans who were disputing the correct way to obtain *brahma-sahavyatā*. In the context this would seem to mean "union with brahman", but the Buddha, perhaps jokingly, interprets it as meaning a state of union with the god Brahmā. He explains that someone who practises the four types of concentration called *brahma-vihāra* is reborn as a Brahmā in the Brahma-world. It is to be noted that this means only being born in the same heaven as Mahā Brahmā, not union with the Upaniṣadic brahman.
 
+Nāgārjuna makes a closely related critique in his [*Mūlamadhyamakakārikā*](/buddhavacana/sanskrit-texts/mulamadhyamakakarika) ([§8](/buddhavacana/sanskrit-texts/mulamadhyamakakarika#8-karmakārakaparīkṣā-examination-of-action-and-agent) and [§17](/buddhavacana/sanskrit-texts/mulamadhyamakakarika#17-karmaphalaparīkṣā-examination-of-action-and-fruit)), showing that reward-driven abstention, precepts, and karmic merit accumulation remain rooted in desire and attachment rather than liberation.
+
 ## References
