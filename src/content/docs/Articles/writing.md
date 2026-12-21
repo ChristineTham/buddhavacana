@@ -4,7 +4,7 @@ sidebar:
   label: Writing
 ---
 
-The conventional view holds that the Buddha lived before the invention of writing in Ancient India and that his teachings were preserved purely orally over generations [@RhysDavids1903, pp. 107–120; @Cousins2013]. Rather than emerging neutrally from the ancient Indian record, however, this Pāli-centric consensus was heavily shaped by colonial Orientalism [@Said1978; @Almond1988] and what Richard Gombrich and Gananath Obeyesekere term **"Protestant Buddhism"** — a modern Sri Lankan reinvention of Buddhism calibrated to colonial and Protestant sensibilities that cast the Pāli canon as "pure" original Buddhism while dismissing other Buddhist traditions as later corruptions [@GombrichObeyesekere1988; @Schopen1997, pp. 1–22; @McGovern2019]. Once that cultural conditioning is set aside, a compelling body of archaeological, palaeographic, epigraphic, and pan-Buddhist manuscript evidence — spanning Gāndhārī, Sanskrit, Prakrit, and Pāli traditions — points to written records beginning earlier than traditionally assumed and operating alongside oral transmission [@Salomon1999; @Cousins2013].
+The conventional view holds that the Buddha lived before the invention of writing in Ancient India and that his teachings were preserved purely orally over generations [@RhysDavids1903, pp. 107–120; @Cousins2013]. However, a compelling body of archaeological, palaeographic, epigraphic, and pan-Buddhist manuscript evidence — spanning Gāndhārī, Sanskrit, Prakrit, and Pāli traditions — challenges this assumption, pointing to written records beginning earlier than traditionally assumed and operating alongside oral transmission [@Salomon1999; @Cousins2013].
 
 ## 0. The Traditional View — an Oral Tradition
 
