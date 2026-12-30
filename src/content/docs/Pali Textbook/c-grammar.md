@@ -22,136 +22,143 @@ and the technical terms used in Kaccāyana. It is structured using EBNF notation
 
 Pāḷi is an oral language consisting of sounds, but can be transcribed in written form using a combination of phonemes. Overall, there are 41 phonemes, which are grouped as consonants and vowels. These phonemes can be rendered in various scripts, or using Roman letters.
 
-```plantuml
-@startebnf
+```mermaid
+railroad
 title Phonemes (akkharā)
-phoneme = 33 * consonant (* byañjanā *) | 8 * vowel (* sarā *);
-@endebnf
+phoneme = choice(nonterminal("33 × consonant (byañjanā)"), nonterminal("8 × vowel (sarā)"));
 ```
 
 ### Vowels {3}-{5}
 
 The vowels can be short (1 mora in length) or long (2 morae). Some vowels can be short or long depending on circumstances.
 
-```plantuml
-@startebnf
+```mermaid
+railroad
 title Vowels (sarā)
-vowel =
-  short (* rassaṁ, light (lahu), one mora (mattā) in length *) |
-  long (* dīghaṁ, heavy (garu), two mattā in length *) |
-  variable (* can be long or short *);
-short = "a" | "i" | "u";
-long = "ā" | "ī" | "ū";
-variable = "e" | "o";
-@endebnf
+vowel = choice(
+  sequence(nonterminal("short"), special("rassaṁ, light (lahu), one mora (mattā) in length")),
+  sequence(nonterminal("long"), special("dīghaṁ, heavy (garu), two mattā in length")),
+  sequence(nonterminal("variable"), special("can be long or short"))
+);
+short = choice(terminal("a"), terminal("i"), terminal("u"));
+long = choice(terminal("ā"), terminal("ī"), terminal("ū"));
+variable = choice(terminal("e"), terminal("o"));
 ```
 
 ### Consonants {6}-{9}
 
 Consonants can be grouped.
 
-```plantuml
-@startebnf
-Title Consonants (byañjanā)
-consonant =
-  25 * grouped (* vagga *) |
-  7 * ungrouped (* avaggā *) |
-  1 * niggahita (* niggahita *) ;
-grouped =
-  5 * ka_group (* kavagga, velar (guttural) *) |
-  5 * ca_group (* cavagga, palatal *) |
-  5 * dot_ta_group (* ṭavagga, retroflex *) |
-  5 * ta_group (* tavagga, dental *) |
-  5 * pa_group (* pavagga, labial *) ;
-ka_group = "ka" | "kha" | "ga" | "gha" | "ṅa" ;
-ca_group = "ca" | "cha" | "ja" | "jha" | "ña" ;
-dot_ta_group = "ṭa" | "ṭha" | "ḍa" | "ḍha" | "ṇa" ;
-ta_group = "ta" | "tha" | "da" | "dha" | "na" ;
-pa_group = "pa" | "pha" | "ba" | "bha" | "ma" ;
-ungrouped = "ya" | "ra" | "la" | "va" | "sa" | "ha" | "ḷa" ;
-niggahita = "aṁ" ;
-@endebnf
+```mermaid
+railroad
+title Consonants (byañjanā)
+consonant = choice(
+  nonterminal("25 × grouped (vagga)"),
+  nonterminal("7 × ungrouped (avaggā)"),
+  nonterminal("1 × niggahita")
+);
+grouped = choice(
+  sequence(nonterminal("5 × ka_group"), special("kavagga, velar (guttural)")),
+  sequence(nonterminal("5 × ca_group"), special("cavagga, palatal")),
+  sequence(nonterminal("5 × dot_ta_group"), special("ṭavagga, retroflex")),
+  sequence(nonterminal("5 × ta_group"), special("tavagga, dental")),
+  sequence(nonterminal("5 × pa_group"), special("pavagga, labial"))
+);
+ka_group = choice(terminal("ka"), terminal("kha"), terminal("ga"), terminal("gha"), terminal("ṅa"));
+ca_group = choice(terminal("ca"), terminal("cha"), terminal("ja"), terminal("jha"), terminal("ña"));
+dot_ta_group = choice(terminal("ṭa"), terminal("ṭha"), terminal("ḍa"), terminal("ḍha"), terminal("ṇa"));
+ta_group = choice(terminal("ta"), terminal("tha"), terminal("da"), terminal("dha"), terminal("na"));
+pa_group = choice(terminal("pa"), terminal("pha"), terminal("ba"), terminal("bha"), terminal("ma"));
+ungrouped = choice(terminal("ya"), terminal("ra"), terminal("la"), terminal("va"), terminal("sa"), terminal("ha"), terminal("ḷa"));
+niggahita = terminal("aṁ");
 ```
 
 ### Voicing
 
 The grouped consonants can be either voiced or unvoiced.
 
-```plantuml
-@startebnf
-Title Voicing
-grouped =
-  10 * voiceless (* aghosā *) |
-  15 * voiced (* ghosā *) ;
-voiceless = "ka" | "kha" | "ca" | "cha" | "ṭa" | "ṭha" | "ta" | "tha" | "pa" | "pha" ;
-voiced = "ga" | "gha" | "ṅa" | "ja" | "jha" | "ña" | "ḍa" | "ḍha" | "ṇa" | "da" | "dha" | "na" | "ba" | "bha" | "ma" ;
-@endebnf
+```mermaid
+railroad
+title Voicing
+grouped = choice(
+  nonterminal("10 × voiceless (aghosā)"),
+  nonterminal("15 × voiced (ghosā)")
+);
+voiceless = choice(terminal("ka"), terminal("kha"), terminal("ca"), terminal("cha"), terminal("ṭa"), terminal("ṭha"), terminal("ta"), terminal("tha"), terminal("pa"), terminal("pha"));
+voiced = choice(terminal("ga"), terminal("gha"), terminal("ṅa"), terminal("ja"), terminal("jha"), terminal("ña"), terminal("ḍa"), terminal("ḍha"), terminal("ṇa"), terminal("da"), terminal("dha"), terminal("na"), terminal("ba"), terminal("bha"), terminal("ma"));
 ```
 
 ## Sentence structure
 
 Pāḷi text consists of sentences which contain one or more words. Words can be nouns, verbs, prefixes and particles. There is no strictly defined word order in sentences, but it is proto-typically subject-object-verb.
 
-```plantuml
-@startebnf
+```mermaid
+railroad
 title Sentence Structure
-text = {sentence (* vakyā *)};
-sentence = {word (* padajāti *)}- ;
-sentence = ?subject?, ?object?, ?verb? ;
-word =
-  noun (* nāma *) |
-  verb (* ākhyāta *) |
-  prefix (* upasagga *) |
-  particle (* nipāta *) ;
-@endebnf
+text = zeroOrMore(nonterminal("sentence (vakyā)"));
+sentence = oneOrMore(nonterminal("word (padajāti)"));
+word_order = sequence(special("subject"), special("object"), special("verb"));
+word = choice(
+  nonterminal("noun (nāma)"),
+  nonterminal("verb (ākhyāta)"),
+  nonterminal("prefix (upasagga)"),
+  nonterminal("particle (nipāta)")
+);
 ```
 
 ## Nouns
 
-```plantuml
-@startebnf
+```mermaid
+railroad
 title Noun types
-noun =
-  substantive (* nāmanāma *) |
-  adjective (* guṇanāma, visesana *) |
-  pronoun (* sabbanāma *) |
-  numeral (* saṅkhyā *) |
-  complex_noun (* vutti *) ;
-substantive =
-  common (* sādhārananāma *) |
-  proper (* asādhārananāma *) ;
-@endebnf
+noun = choice(
+  nonterminal("substantive (nāmanāma)"),
+  nonterminal("adjective (guṇanāma, visesana)"),
+  nonterminal("pronoun (sabbanāma)"),
+  nonterminal("numeral (saṅkhyā)"),
+  nonterminal("complex_noun (vutti)")
+);
+substantive = choice(
+  nonterminal("common (sādhārananāma)"),
+  nonterminal("proper (asādhārananāma)")
+);
 ```
 
 Nouns are constructed from a base, the lemma. Kaccāyana refers to the nominal base as the `liṅga`, but this word is also used to refer to the grammatical gender of nouns. `liṅga` technically means defining "characteristic" or "attribute" and hence the term is appropriate for both, as the defining characteristic of a noun is the base together with the gender. Other words that can be used to represent the base are `pāṭipadika` or `sadda`.
 
 A fully formed noun-word is constructed by combining the base with optional prefixes, infixes, affixes and suffixes. The word-ending, the final suffix, expresses the inflection form (the relationship of the noun to other parts of a sentence), multiplicity (singular or plural) and gender (masculine, feminine, or neuter).
 
-```plantuml
-@startebnf
+```mermaid
+railroad
 title Noun formation
-noun =
-  {prefix (* upasagga *)},
-  {root (* dhātu *)}-,
-  [infix (* āgama *)],
-  {affixes}- (* paccaya *) ;
-affixes =
-  (primary_affix (* kitapaccaya *) |
-  secondary_affix (* taddhitapaccaya *)),
-  noun_form (* vibhatti *) ;
-noun_form =
-  gender (* liṅga*),
-  multiplicity (* vacana *),
-  inflection_form (* vibhatti *) ;
-gender =
-  ?🚹 masculine (pulliṅga)? |
-  ?🚺 feminine (itthiliṅga)? |
-  ?🚻 neuter (napuṁsakaliṅga)? ;
-multiplicity =
-  ?⨀ singular (ekavacana)? |
-  ?⨂ plural (bahuvacana)? ;
-inflection_form = form0 | form1 | form2 | form3 | form4 | form5 | form6 | form7 ;
-@endebnf
+noun = sequence(
+  zeroOrMore(nonterminal("prefix (upasagga)")),
+  oneOrMore(nonterminal("root (dhātu)")),
+  optional(nonterminal("infix (āgama)")),
+  oneOrMore(nonterminal("affixes (paccaya)"))
+);
+affixes = sequence(
+  choice(
+    nonterminal("primary_affix (kitapaccaya)"),
+    nonterminal("secondary_affix (taddhitapaccaya)")
+  ),
+  nonterminal("noun_form (vibhatti)")
+);
+noun_form = sequence(
+  nonterminal("gender (liṅga)"),
+  nonterminal("multiplicity (vacana)"),
+  nonterminal("inflection_form (vibhatti)")
+);
+gender = choice(
+  special("🚹 masculine (pulliṅga)"),
+  special("🚺 feminine (itthiliṅga)"),
+  special("🚻 neuter (napuṁsakaliṅga)")
+);
+multiplicity = choice(
+  special("⨀ singular (ekavacana)"),
+  special("⨂ plural (bahuvacana)")
+);
+inflection_form = choice(nonterminal("form0"), nonterminal("form1"), nonterminal("form2"), nonterminal("form3"), nonterminal("form4"), nonterminal("form5"), nonterminal("form6"), nonterminal("form7"));
 ```
 
 ### `kāraka` (the roles)
@@ -160,18 +167,18 @@ The `kāraka` (roles) represent the relationship between words in a sentence (re
 
 There is a strong association between the roles and the inflection forms, but the association is not an equivalence, as a role can be represented by more than one inflection form, and an inflection form can represent more than one role.
 
-```plantuml
-@startebnf
-role =
-  ālapana (* the calling form, the one spoken to *) |
-  kattā (* the agent or "doer" of the action *) |
-  kamma (* the object or "deed" of the action *) |
-  karaṇa (* the means or implement *) |
-  sampadāna (* the recipient *) |
-  apādāna (* the source or point of departure *) |
-  sāmī (* the owner *) |
-  okāsa (* the place or time of the action *) ;
-@endebnf
+```mermaid
+railroad
+role = choice(
+  sequence(nonterminal("ālapana"), special("the calling form, the one spoken to")),
+  sequence(nonterminal("kattā"), special("the agent or 'doer' of the action")),
+  sequence(nonterminal("kamma"), special("the object or 'deed' of the action")),
+  sequence(nonterminal("karaṇa"), special("the means or implement")),
+  sequence(nonterminal("sampadāna"), special("the recipient")),
+  sequence(nonterminal("apādāna"), special("the source or point of departure")),
+  sequence(nonterminal("sāmī"), special("the owner")),
+  sequence(nonterminal("okāsa"), special("the place or time of the action"))
+);
 ```
 
 ## Verbs
@@ -180,56 +187,59 @@ Technically, verbs in Pāḷi are finite verbs, inflected by applying verb endin
 
 Infinitives, participles (past, present, future), absolutives and other forms of words considered as verbs in other languages are technically nouns in Pāḷi - they are created by combining a root with an affix (`kita` or `kicca`) and then inflected by adding a noun ending.
 
-```plantuml
-@startebnf
+```mermaid
+railroad
 title Verb types
-verb = Bhuvadi | Rudhadi | Divadi | Svadi | Kiyadi | Gahadi | Tanadi | Curadi;
-voice_affixes = Kattupaccaya | Kammapaccaya | Bhavapaccaya | Hetukattupaccaya | Hetukammapaccaya;
-@endebnf
+verb = choice(nonterminal("Bhuvadi"), nonterminal("Rudhadi"), nonterminal("Divadi"), nonterminal("Svadi"), nonterminal("Kiyadi"), nonterminal("Gahadi"), nonterminal("Tanadi"), nonterminal("Curadi"));
+voice_affixes = choice(nonterminal("Kattupaccaya"), nonterminal("Kammapaccaya"), nonterminal("Bhavapaccaya"), nonterminal("Hetukattupaccaya"), nonterminal("Hetukammapaccaya"));
 ```
 
-```plantuml
-@startebnf
+```mermaid
+railroad
 title Verb formation
-verb =
-  {prefix (* upasaggo *)},
-  {root (* dhātu *)}-,
-  [infix (* āgamo *)],
-  voice_affixes (* paccaya *),
-  verb_form (* vibhatti *) ;
-verb_form =
-  kāraka_relation (* kāraka *),
-  person (* purisa *),
-  multiplicity (* vacana *),
-  (tense (* kāla *) | mood);
-time =
-  past |
-  present |
-  future ;
-kāraka_relation =
-  ?Kattukaraka : Active voice? |
-  ?Kammakaraka : passive? ;
-person =
-  third_person (* paṭhamapurisa *) |
-  second_person (* majjhimapurisa*) |
-  first_person (* uttamapurisa *) ;
-multiplicity =
-  ?⨀ singular (ekavacanaṁ)? |
-  ?⨂ plural (bahuvacanaṁ)? ;
-voice =
-  ?parassapada : active, action favours non-agent? |
-  ?attanopada : reflective, action favours self/object?;
-mood =
-  ?pañcamī : a command or a wish? |
-  ?sattamī : permission or supposition? |
-  ?kālātipatti : Conditional, should have happened except for ...? ;
-tense =
-  ?vattamānā : Present tense (paccupannakāla)? |
-  ?parokkhā : the unwitnessed past? |
-  ?hiyyattanī : the past before today? |
-  ?ajjatanī : the near past, from today back? |
-  ?bhavissantī : Future tense? ;
-@endebnf
+verb = sequence(
+  zeroOrMore(nonterminal("prefix (upasaggo)")),
+  oneOrMore(nonterminal("root (dhātu)")),
+  optional(nonterminal("infix (āgamo)")),
+  nonterminal("voice_affixes (paccaya)"),
+  nonterminal("verb_form (vibhatti)")
+);
+verb_form = sequence(
+  nonterminal("kāraka_relation (kāraka)"),
+  nonterminal("person (purisa)"),
+  nonterminal("multiplicity (vacana)"),
+  choice(nonterminal("tense (kāla)"), nonterminal("mood"))
+);
+time = choice(nonterminal("past"), nonterminal("present"), nonterminal("future"));
+karaka_relation = choice(
+  special("Kattukaraka : Active voice"),
+  special("Kammakaraka : passive")
+);
+person = choice(
+  nonterminal("third_person (paṭhamapurisa)"),
+  nonterminal("second_person (majjhimapurisa)"),
+  nonterminal("first_person (uttamapurisa)")
+);
+multiplicity = choice(
+  special("⨀ singular (ekavacanaṁ)"),
+  special("⨂ plural (bahuvacanaṁ)")
+);
+voice = choice(
+  special("parassapada : active, action favours non-agent"),
+  special("attanopada : reflective, action favours self/object")
+);
+mood = choice(
+  special("pañcamī : a command or a wish"),
+  special("sattamī : permission or supposition"),
+  special("kālātipatti : Conditional, should have happened except for ...")
+);
+tense = choice(
+  special("vattamānā : Present tense (paccupannakāla)"),
+  special("parokkhā : the unwitnessed past"),
+  special("hiyyattanī : the past before today"),
+  special("ajjatanī : the near past, from today back"),
+  special("bhavissantī : Future tense")
+);
 ```
 
 ### Complex nouns
@@ -238,23 +248,24 @@ Complex nouns include compounds, verbal derivatives (primary) and nominal deriva
 
 Derivatives are nouns formed by combining either a root or a lemma with an affix, and then inflected by applying noun endings.
 
-```plantuml
-@startebnf
-complex_noun =
-  compound (* samāsanāma *) |
-  noun_derivative (* taddhitanāma *) |
-  verb_derivative (* kitanāma *) ;
-compound =
-  ?avyayībhāva : Adverbial? |
-  ?kammadhāraya : Appositional? |
-  ?digu : Numerical? |
-  ?tappurisa : Determinative? |
-  ?bahubbīhi : Relative? |
-  ?dvandva : Copulative? ;
-verb_derivative = root (* dhātu *), primary_affix, noun_form ;
-noun_derivative = lemma (* liṅga *), secondary_affix (* taddhita *), noun_form ;
-primary_affix = kita | kicca | unadi;
-@endebnf
+```mermaid
+railroad
+complex_noun = choice(
+  nonterminal("compound (samāsanāma)"),
+  nonterminal("noun_derivative (taddhitanāma)"),
+  nonterminal("verb_derivative (kitanāma)")
+);
+compound = choice(
+  special("avyayībhāva : Adverbial"),
+  special("kammadhāraya : Appositional"),
+  special("digu : Numerical"),
+  special("tappurisa : Determinative"),
+  special("bahubbīhi : Relative"),
+  special("dvandva : Copulative")
+);
+verb_derivative = sequence(nonterminal("root (dhātu)"), nonterminal("primary_affix"), nonterminal("noun_form"));
+noun_derivative = sequence(nonterminal("lemma (liṅga)"), nonterminal("secondary_affix (taddhita)"), nonterminal("noun_form"));
+primary_affix = choice(nonterminal("kita"), nonterminal("kicca"), nonterminal("unadi"));
 ```
 
 ## Prefixes
@@ -263,13 +274,11 @@ Prefixes can be used as words in a sentence (in which case they are uninflected)
 
 ## Particles
 
-```plantuml
-@startebnf
-
-(* avyaya *)
-uninflected = particle (* nipāta *) | prefix (* upasagga *);
-particle = conjunction | preposition | adverb | uninflected ;
-@endebnf
+```mermaid
+railroad
+title Uninflected (avyaya)
+uninflected = choice(nonterminal("particle (nipāta)"), nonterminal("prefix (upasagga)"));
+particle = choice(nonterminal("conjunction"), nonterminal("preposition"), nonterminal("adverb"), nonterminal("uninflected"));
 ```
 
 ## References

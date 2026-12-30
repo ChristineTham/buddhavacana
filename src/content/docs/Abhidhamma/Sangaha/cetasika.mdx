@@ -16,101 +16,76 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 Ekuppāda-nirodhā ca ekālambana-vatthukā
 Cetoyuttā dvipaññāsa dhammā cetasikā matā.
 
-```plantuml
-@startmindmap
-*:==aññasamānacetasika
-----
-Ethically Variable Factors;
-**:===sabbacittasādhāraṇa
-----
-Universals;
-***_ 1. Contact (phassa)
-***_ 2. Feeling (vedanā)
-***_ 3. Perception (saññā)
-***_ 4. Volition (cetanā)
-***_ 5. One-pointedness (ekaggatā)
-***_ 6. Mental life faculty (jīvitindriya)
-***_ 7. Attention (manasikāra)
-**:===pakiṇṇaka
-----
-Occasionals;
-***_ 8. Initial application (vitakka)
-***_ 9. Sustained application (vicāra)
-***_ 10. Decision (adhimokkha)
-***_ 11. Energy (viriya)
-***_ 12. Zest (pīti)
-***_ 13. Desire (chanda)
-*:==akusalacetasika
-----
-Unwholesome Factors;
-**:===sabbacittasādhāraṇa
-----
-Universals;
-***_ 14. Delusion (moha)
-***_ 15. Shamelessness (ahirika)
-***_ 16. fearlessness of wrongdoing (anottappa)
-***_ 17. Restlessness (uddhacca)
-**:===pakiṇṇaka
-----
-Occasionals;
-***_ 18. Greed (lobha)
-***_ 19. Wrong view (diṭṭhi)
-***_ 20. Conceit (māna)
-***_ 21. Hatred (dosa)
-***_ 22. Envy (issā)
-***_ 23. Avarice (macchariya)
-***_ 24. Worry (kukkucca)
-***_ 25. Sloth (thīna)
-***_ 26. Torpor (middha)
-***_ 27. Doubt (vicikicchā)
-*:==sobhanacetasika
-----
-Beautiful Factors;
-**:===sobhanasādhāraṇa
-----
-Universals;
-***_ 28. Confidence (saddhā)
-***_ 29. Mindfulness (sati)
-***_ 30. Shame (hiri)
-***_ 31. fear of wrongdoing (ottappa)
-***_ 32. Non-greed (alobha)
-***_ 33. Non-hatred (adosa)
-***_ 34. Neutrality of mind (tatramajjhattatā)
-***_ 35. Tranquillity of the (mental) body (kāyapassaddhi)
-***_ 36. Tranquillity of consciousness (cittapassaddhi)
-***_ 37. Lightness of the (mental) body (kāyalahutā)
-***_ 38. Lightness of consciousness (cittalahutā)
-***_ 39. Malleability of the (mental) body (kāyamudutā)
-***_ 40. Malleability of consciousness (cittamudutā)
-***_ 41. Wieldiness of the (mental) body (kāyakammaññatā)
-***_ 42. Wieldiness of consciousness (cittakammaññatā)
-***_ 43. Proficiency of the (mental) body (kāyapāguññatā)
-***_ 44. Proficiency of consciousness (cittapāguññatā)
-***_ 45. Rectitude of the (mental) body (kāyujjukatā)
-***_ 46. Rectitude of consciousness (cittujjukatā)
-**:===virati
-----
-Abstinences;
-***_ 47. Right speech (sammāvācā)
-***_ 48. Right action (sammākammanta)
-***_ 49. Right livelihood (sammā-ājīva)
-**:===appamaññā
-----
-Illimitables;
-***_ 50. Compassion (karuṇā)
-***_ 51. Appreciative joy (muditā)
-**:===amoha
-----
-Non-Delusion;
-***_ 52. wisdom faculty (paññā)
-@endmindmap
+```mermaid
+treeView
+"cetasika — 52 Mental Factors"
+  "aññasamānacetasika — Ethically Variable Factors (13)"
+    "sabbacittasādhāraṇa — Universals (7)"
+      "1. Contact (phassa)"
+      "2. Feeling (vedanā)"
+      "3. Perception (saññā)"
+      "4. Volition (cetanā)"
+      "5. One-pointedness (ekaggatā)"
+      "6. Mental life faculty (jīvitindriya)"
+      "7. Attention (manasikāra)"
+    "pakiṇṇaka — Occasionals (6)"
+      "8. Initial application (vitakka)"
+      "9. Sustained application (vicāra)"
+      "10. Decision (adhimokkha)"
+      "11. Energy (viriya)"
+      "12. Zest (pīti)"
+      "13. Desire (chanda)"
+  "akusalacetasika — Unwholesome Factors (14)"
+    "sabbacittasādhāraṇa — Universals (4)"
+      "14. Delusion (moha)"
+      "15. Shamelessness (ahirika)"
+      "16. Fearlessness of wrongdoing (anottappa)"
+      "17. Restlessness (uddhacca)"
+    "pakiṇṇaka — Occasionals (10)"
+      "18. Greed (lobha)"
+      "19. Wrong view (diṭṭhi)"
+      "20. Conceit (māna)"
+      "21. Hatred (dosa)"
+      "22. Envy (issā)"
+      "23. Avarice (macchariya)"
+      "24. Worry (kukkucca)"
+      "25. Sloth (thīna)"
+      "26. Torpor (middha)"
+      "27. Doubt (vicikicchā)"
+  "sobhanacetasika — Beautiful Factors (25)"
+    "sobhanasādhāraṇa — Universals (19)"
+      "28. Confidence (saddhā)"
+      "29. Mindfulness (sati)"
+      "30. Shame (hiri)"
+      "31. Fear of wrongdoing (ottappa)"
+      "32. Non-greed (alobha)"
+      "33. Non-hatred (adosa)"
+      "34. Neutrality of mind (tatramajjhattatā)"
+      "35. Tranquillity of the (mental) body (kāyapassaddhi)"
+      "36. Tranquillity of consciousness (cittapassaddhi)"
+      "37. Lightness of the (mental) body (kāyalahutā)"
+      "38. Lightness of consciousness (cittalahutā)"
+      "39. Malleability of the (mental) body (kāyamudutā)"
+      "40. Malleability of consciousness (cittamudutā)"
+      "41. Wieldiness of the (mental) body (kāyakammaññatā)"
+      "42. Wieldiness of consciousness (cittakammaññatā)"
+      "43. Proficiency of the (mental) body (kāyapāguññatā)"
+      "44. Proficiency of consciousness (cittapāguññatā)"
+      "45. Rectitude of the (mental) body (kāyujjukatā)"
+      "46. Rectitude of consciousness (cittujjukatā)"
+    "virati — Abstinences (3)"
+      "47. Right speech (sammāvācā)"
+      "48. Right action (sammākammanta)"
+      "49. Right livelihood (sammā-ājīva)"
+    "appamaññā — Illimitables (2)"
+      "50. Compassion (karuṇā)"
+      "51. Appreciative joy (muditā)"
+    "amoha — Non-Delusion (1)"
+      "52. Wisdom faculty (paññā)"
 ```
 
-```plantuml
-@startuml
-hide circle
-hide empty members
-
+```mermaid
+classDiagram
 class appamaññā {
   Illimitables
 }
@@ -124,14 +99,6 @@ class tatramajjhattatā {
 class upekkhā {
   equanimity
 }
-adosa <|-- mettā
-tatramajjhattatā <|-- upekkhā
-appamaññā <|-- upekkhā
-appamaññā <|-- mettā
-appamaññā <|-- karuṇā
-appamaññā <|-- muditā
-brahmavihāra <--> appamaññā
-
 class mettā {
   loving-kindness
 }
@@ -141,21 +108,24 @@ class karuṇā {
 class muditā {
   appreciative joy
 }
-
 class dosa {
   hatred
 }
 class adosa {
   non-hatred
 }
-dosa <-> adosa
-@endmindmap
+adosa <|-- mettā
+tatramajjhattatā <|-- upekkhā
+appamaññā <|-- upekkhā
+appamaññā <|-- mettā
+appamaññā <|-- karuṇā
+appamaññā <|-- muditā
+brahmavihāra <--> appamaññā
+dosa <--> adosa
 ```
 
-```plantuml
-@startuml
-hide circle
-hide empty members
+```mermaid
+classDiagram
 class moha {
   delusion
 }
@@ -168,24 +138,20 @@ class ñāna {
 class paññā {
   wisdom
 }
-moha <-> amoha
+moha <--> amoha
 amoha <|-- ñāna
 amoha <|-- paññā
-@endmindmap
 ```
 
-```plantuml
-@startuml
-hide circle
-hide empty members
-
+```mermaid
+classDiagram
 class ahiri {
   shamelessness
 }
 class hiri {
   shame
 }
-ahiri <-> hiri
+ahiri <--> hiri
 
 class anottappa {
   fearlessness of wrongdoing
@@ -193,21 +159,18 @@ class anottappa {
 class ottappa {
   fear of wrongdoing
 }
-anottappa <-> ottappa
-@endmindmap
+anottappa <--> ottappa
 ```
 
-```plantuml
-@startuml
-hide circle
-hide empty members
+```mermaid
+classDiagram
 class lobha {
   greed
 }
 class alobha {
   non-greed
 }
-alobha <-> lobha
+alobha <--> lobha
 
 class vicikicchā {
   doubt
@@ -215,14 +178,11 @@ class vicikicchā {
 class saddhā {
   confidence
 }
-vicikicchā <-> saddhā
-@endmindmap
+vicikicchā <--> saddhā
 ```
 
-```plantuml
-@startuml
-hide circle
-hide empty members
+```mermaid
+classDiagram
 class viriya {
   energy
 }
@@ -235,16 +195,13 @@ class thīna {
 class middha {
   torpor
 }
-viriya <-> thīna
-thīna <-> lahutā
-lahutā <-> middha
-@endmindmap
+viriya <--> thīna
+thīna <--> lahutā
+lahutā <--> middha
 ```
 
-```plantuml
-@startuml
-hide circle
-hide empty members
+```mermaid
+classDiagram
 class uddhacca {
   restlessness
 }
@@ -254,15 +211,12 @@ class kukkucca {
 class passaddhi {
   tranquility
 }
-uddhacca <-> passaddhi
-passaddhi <-> kukkucca
-@endmindmap
+uddhacca <--> passaddhi
+passaddhi <--> kukkucca
 ```
 
-```plantuml
-@startuml
-hide circle
-hide empty members
+```mermaid
+classDiagram
 class diṭṭhi {
   wrong view
 }
@@ -272,15 +226,12 @@ class māna {
 class mudutā {
   malleability
 }
-diṭṭhi <-> mudutā
-mudutā <-> māna
-@endmindmap
+diṭṭhi <--> mudutā
+mudutā <--> māna
 ```
 
-```plantuml
-@startuml
-hide circle
-hide empty members
+```mermaid
+classDiagram
 class virati {
   abstinences
 }
@@ -296,7 +247,6 @@ class sammucchedavirati {
 virati *-- sampattavirati
 virati *-- samādānavirati
 virati *-- sammucchedavirati
-@enduml
 ```
 
 <div id="observablehq-sunburst-eb65fb96"></div>

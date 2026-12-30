@@ -34,19 +34,17 @@ paccupaṭṭhāna (manifestation)
 padaṭṭhāna (proximate cause)
 : nāmarūpa (mind and matter)
 
-```plantuml
-@startuml
-hide circle
-hide empty members
-package "jāti (nature)" as jati {
+```mermaid
+classDiagram
+namespace jati["jāti (nature)"] {
   class kusala {
     Karmically wholesome
   }
   class akusala {
     Karmically unwholesome
   }
-  package avyākata {
-    class vipāka {
+  namespace avyakata["avyākata"] {
+    class vipaka["vipāka"] {
       Karmic resultant
     }
     class kiriya {
@@ -54,77 +52,73 @@ package "jāti (nature)" as jati {
     }
   }
 }
-package "kāmāvacara (Sense Sphere)" as kamavacara {
+namespace kamavacara["kāmāvacara (Sense Sphere)"] {
   class sobhana {
     Beautiful
-    ..
-    #kusala/vipāka/kiriya
-    #somanassa/upekkhā
+    #kusala / vipāka / kiriya
+    #somanassa / upekkhā
     #+/- ñāṇa
-    #asaṁkhārika/sasaṁkhārika
+    #asaṁkhārika / sasaṁkhārika
   }
-  class kusalavipāka <<enum>> {
+  class kusalavipaka["kusalavipāka"] {
+    <<enum>>
     Wholesome-Resultant
-    ..
-    cakkhuviññāṇa + upekkhā (eye)
-    sotaviññāṇa + upekkhā (ear)
-    ghānaviññāṇa + upekkhā (nose)
-    jivhāviññāṇa + upekkhā (tongue)
-    kāyaviññāṇa + sukkha (body)
-    sampaṭicchanacitta + upekkhā (receiving)
-    santīraṇacitta + somanassa (investigating)
-    santīraṇacitta + upekkhā (investigating)
+    cakkhuviññāṇa + upekkhā - eye
+    sotaviññāṇa + upekkhā - ear
+    ghānaviññāṇa + upekkhā - nose
+    jivhāviññāṇa + upekkhā - tongue
+    kāyaviññāṇa + sukkha - body
+    sampaṭicchanacitta + upekkhā - receiving
+    santīraṇacitta + somanassa - investigating
+    santīraṇacitta + upekkhā - investigating
   }
   class dosa {
     Hatred
-    ..
     +domanassa
     +paṭigha
-    #asaṁkhārika/sasaṁkhārika
+    #asaṁkhārika / sasaṁkhārika
   }
   class lobha {
     Greed
-    ..
-    #somanassa/upekkhā
+    #somanassa / upekkhā
     #+/- diṭṭhigata
-    #asaṁkhārika/sasaṁkhārika
+    #asaṁkhārika / sasaṁkhārika
   }
   class moha {
     Delusion
-    ..
     #upekkhā
-    +vicikicchā/uddhacca
+    +vicikicchā / uddhacca
   }
-  class akusalavipāka <<enum>> {
+  class akusalavipaka["akusalavipāka"] {
+    <<enum>>
     Unwholesome-Resultant
-    ..
-    cakkhuviññāṇa + upekkhā (eye)
-    sotaviññāṇa + upekkhā (ear)
-    ghānaviññāṇa + upekkhā (nose)
-    jivhāviññāṇa + upekkhā (tongue)
-    kāyaviññāṇa + dukkha (body)
-    sampaṭicchanacitta + upekkhā (receiving)
-    santīraṇacitta + upekkhā (investigating)
+    cakkhuviññāṇa + upekkhā - eye
+    sotaviññāṇa + upekkhā - ear
+    ghānaviññāṇa + upekkhā - nose
+    jivhāviññāṇa + upekkhā - tongue
+    kāyaviññāṇa + dukkha - body
+    sampaṭicchanacitta + upekkhā - receiving
+    santīraṇacitta + upekkhā - investigating
   }
-  class ahetukakiriya <<enum>> {
+  class ahetukakiriya {
+    <<enum>>
     Functional
-    ..
-    pañcadvārāvajjanacitta + upekkhā (sense door)
-    manodvārāvajjanacitta + upekkhā (mind door)
-    hasituppādacitta + somanassa (smile producing)
+    pañcadvārāvajjanacitta + upekkhā - sense door
+    manodvārāvajjanacitta + upekkhā - mind door
+    hasituppādacitta + somanassa - smile producing
   }
 }
 
 class domanassa {
   displeasure
 }
-class paṭigha {
+class patigha["paṭigha"] {
   aversion
 }
 class somanassa {
   joy
 }
-class upekkhā {
+class upekkha["upekkhā"] {
   equanimity
 }
 class sukkha {
@@ -133,13 +127,13 @@ class sukkha {
 class dukkha {
   pain
 }
-class ñāṇa {
+class nana["ñāṇa"] {
   knowledge
 }
-class diṭṭhigata {
+class ditthigata["diṭṭhigata"] {
   wrong view
 }
-class vicikicchā {
+class vicikiccha["vicikicchā"] {
   doubt
 }
 class uddhacca {
@@ -148,48 +142,44 @@ class uddhacca {
 
 kiriya *-- "3" ahetukakiriya
 kiriya *-- "8" sobhana
-vipāka *-- "7" akusalavipāka
-vipāka *-- "8" kusalavipāka
-vipāka *-- "8" sobhana
+vipaka *-- "7" akusalavipaka
+vipaka *-- "8" kusalavipaka
+vipaka *-- "8" sobhana
 kusala *-- "8" sobhana : mūla
-kusala *-- "8" kusalavipāka : ahetuka
-akusala *-- "7" akusalavipāka : ahetuka
-akusalavipāka --> upekkhā : sahagata
-akusalavipāka --> dukkha : sahagata
-kusalavipāka --> upekkhā : sahagata
-kusalavipāka --> sukkha : sahagata
-kusalavipāka --> somanassa : sahagata
+kusala *-- "8" kusalavipaka : ahetuka
+akusala *-- "7" akusalavipaka : ahetuka
+akusalavipaka --> upekkha : sahagata
+akusalavipaka --> dukkha : sahagata
+kusalavipaka --> upekkha : sahagata
+kusalavipaka --> sukkha : sahagata
+kusalavipaka --> somanassa : sahagata
 sobhana --> somanassa : sahagata
-sobhana --> upekkhā : sahagata
-sobhana --+ ñāṇa : sampayutta
+sobhana --> upekkha : sahagata
+sobhana --o nana : sampayutta
 akusala *-- "8" lobha : mūla
 akusala *-- "2" dosa : mūla
 akusala *-- "2" moha : mūla
 dosa --> domanassa : sahagata
-dosa --+ paṭigha : sampayutta
-lobha --+ diṭṭhigata : sampayutta
+dosa --o patigha : sampayutta
+lobha --o ditthigata : sampayutta
 lobha --> somanassa : sahagata
-lobha --> upekkhā : sahagata
-moha --+ vicikicchā : sampayutta
-moha --+ uddhacca : sampayutta
-moha --> upekkhā : sahagata
-
-@enduml
+lobha --> upekkha : sahagata
+moha --o vicikiccha : sampayutta
+moha --o uddhacca : sampayutta
+moha --> upekkha : sahagata
 ```
 
-```plantuml
-@startuml
-hide circle
-hide empty members
-package "jāti (nature)" as jati {
+```mermaid
+classDiagram
+namespace jati["jāti (nature)"] {
   class kusala {
     Karmically wholesome
   }
   class akusala {
     Karmically unwholesome
   }
-  package avyākata {
-    class vipāka {
+  namespace avyakata["avyākata"] {
+    class vipaka["vipāka"] {
       Karmic resultant
     }
     class kiriya {
@@ -197,108 +187,104 @@ package "jāti (nature)" as jati {
     }
   }
 }
-package "rūpāvacara (Fine Material Sphere)" as rupavacara {
-  class rūpāvacaracitta {
+namespace rupavacara["rūpāvacara (Fine Material Sphere)"] {
+  class rupavacaracitta["rūpāvacaracitta"] {
     Fine Material
-    ..
-    #kusala/vipāka/kiriya
-    1. Vitakka-vicāra-pīti-sukh’-ekaggatā-sahitaṁ paṭhamajjhāna
-    2. Vicāra-pīti-sukh’-ekaggatā-sahitaṁ dutiyajjhāna
-    3. Pīti-sukh’-ekaggatā-sahitaṁ tatiyajjhāna
-    4. Sukh’-ekaggatā-sahitaṁ catutthajjhāna
-    5. Upekkh’-ekaggatā-sahitaṁ pañcamajjhāna
+    #kusala / vipāka / kiriya
+    1. Vitakka-vicāra-pīti-sukh'-ekaggatā-sahitaṁ paṭhamajjhāna
+    2. Vicāra-pīti-sukh'-ekaggatā-sahitaṁ dutiyajjhāna
+    3. Pīti-sukh'-ekaggatā-sahitaṁ tatiyajjhāna
+    4. Sukh'-ekaggatā-sahitaṁ catutthajjhāna
+    5. Upekkh'-ekaggatā-sahitaṁ pañcamajjhāna
   }
 }
 class vitakka {
   Initial application
 }
-class vicāra {
+class vicara["vicāra"] {
   Sustained application
 }
-class pīti {
+class piti["pīti"] {
   zest
 }
 class sukkha {
   happiness
 }
-class upekkhā {
+class upekkha["upekkhā"] {
   equanimity
 }
-class ekaggatā {
+class ekaggata["ekaggatā"] {
   one-pointedness
 }
-kusala *-- "5" rūpāvacaracitta
-vipāka *-- "5" rūpāvacaracitta
-kiriya *-- "5" rūpāvacaracitta
-rūpāvacaracitta --> vitakka
-rūpāvacaracitta --> vicāra
-rūpāvacaracitta --> pīti
-rūpāvacaracitta --> sukkha
-rūpāvacaracitta --> upekkhā
-rūpāvacaracitta --> ekaggatā
+kusala *-- "5" rupavacaracitta
+vipaka *-- "5" rupavacaracitta
+kiriya *-- "5" rupavacaracitta
+rupavacaracitta --> vitakka
+rupavacaracitta --> vicara
+rupavacaracitta --> piti
+rupavacaracitta --> sukkha
+rupavacaracitta --> upekkha
+rupavacaracitta --> ekaggata
 
-package "arūpāvacara (Immaterial Sphere)" as arupavacara {
-  class arūpāvacaracitta {
+namespace arupavacara["arūpāvacara (Immaterial Sphere)"] {
+  class arupavacaracitta["arūpāvacaracitta"] {
     Immaterial
-    ..
-    #kusala/vipāka/kiriya
+    #kusala / vipāka / kiriya
     1. Ākāsānañcāyatana
     2. Viññāṇañcāyatana
     3. Ākiñcaññāyatana
-    4. N’evasaññān’āsaññāyatana
+    4. N'evasaññān'āsaññāyatana
   }
 }
-class Ākāsānañcāyatana {
+class akasanancayatana["Ākāsānañcāyatana"] {
   Infinity of Space
 }
-class Viññāṇañcāyatana {
+class vinnanancayatana["Viññāṇañcāyatana"] {
   Infinity of Consciousness
 }
-class Ākiñcaññāyatana {
+class akincannayatana["Ākiñcaññāyatana"] {
   Nothingness
 }
-class "N’evasaññān’āsaññāyatana" {
+class nevasannanasannayatana["N’evasaññān’āsaññāyatana"] {
   Neither perception nor non perception
 }
-kusala *-- "4" arūpāvacaracitta
-vipāka *-- "4" arūpāvacaracitta
-kiriya *-- "4" arūpāvacaracitta
-arūpāvacaracitta --> Ākāsānañcāyatana
-arūpāvacaracitta --> Viññāṇañcāyatana
-arūpāvacaracitta --> Ākiñcaññāyatana
-arūpāvacaracitta --> "N’evasaññān’āsaññāyatana"
+kusala *-- "4" arupavacaracitta
+vipaka *-- "4" arupavacaracitta
+kiriya *-- "4" arupavacaracitta
+arupavacaracitta --> akasanancayatana
+arupavacaracitta --> vinnanancayatana
+arupavacaracitta --> akincannayatana
+arupavacaracitta --> nevasannanasannayatana
 
-package "lokuttarañ (Supramundane)" as lokuttaran {
+namespace lokuttaran["lokuttarañ (Supramundane)"] {
   class lokuttaracitta {
     Supra Mundane
-    ..
-    #magga/phala
-    #jhána (5)
+    #magga / phala
+    #jhāna - 5
     1. Sotāpatti
     2. Sakadāgāmī
     3. Anāgāmī
     4. Arahatta
   }
 }
-class sotāpatti {
+class sotapatti["sotāpatti"] {
   stream entry
 }
-class sakadāgāmī {
+class sakadagami["sakadāgāmī"] {
   once returning
 }
-class anāgāmī {
+class anagami["anāgāmī"] {
   non-returning
 }
 class arahatta {
   arahantship
 }
 kusala *-- "4 (x5)" lokuttaracitta
-vipāka *-- "4 (x5)" lokuttaracitta
-lokuttaracitta --> sotāpatti
-lokuttaracitta --> sakadāgāmī
-lokuttaracitta --> anāgāmī
+vipaka *-- "4 (x5)" lokuttaracitta
+lokuttaracitta --> sotapatti
+lokuttaracitta --> sakadagami
+lokuttaracitta --> anagami
 lokuttaracitta --> arahatta
-@enduml
 ```
 
 ## cittasangahavibhāga 89

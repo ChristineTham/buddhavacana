@@ -79,36 +79,41 @@ Several saññā “technical terms”, within an adhikāra “governing rule”
 paribhāsā “metarules”, will be subject to vidhi “operations” in order to
 derive words or sentences.
 
-```plantuml
-@startebnf
-grammar (* Kaccāyana *) = 673 * rule (* sutta *);
-rule =
-  technical_term (* saññā *) |
-  governing_rule (* adhikāra *) |
-  metarule (* paribhāsā *) |
-  operation (* vidhi *) ;
-technical_term =
-  meaningful (* anvattha *) |
-  artificial (* rūḷhī *) ;
-governing_rule =
-  comprehensive (* sīhagatika *) |
-  selective (* maṇḍūkagatika *) |
-  progressive (* yathānupubbika *) ;
-metarule =
-  meta_definition (* saññaṅga *) |
-  meta_operation (* vidhyaṅga *) |
-  meta_other (* aññaṅga *) ;
-operation =
-  replacement (* ādesa *) |
-  insertion (* āgama *) |
-  modification (* vikāra *) |
-  elision (* lopa *) |
-  metathesis (* viparīta *) ;
-@endebnf
+```mermaid
+railroad
+title Grammar (Kaccāyana)
+grammar = nonterminal("673 × rule (sutta)");
+rule = choice(
+  nonterminal("technical_term (saññā)"),
+  nonterminal("governing_rule (adhikāra)"),
+  nonterminal("metarule (paribhāsā)"),
+  nonterminal("operation (vidhi)")
+);
+technical_term = choice(
+  nonterminal("meaningful (anvattha)"),
+  nonterminal("artificial (rūḷhī)")
+);
+governing_rule = choice(
+  nonterminal("comprehensive (sīhagatika)"),
+  nonterminal("selective (maṇḍūkagatika)"),
+  nonterminal("progressive (yathānupubbika)")
+);
+metarule = choice(
+  nonterminal("meta_definition (saññaṅga)"),
+  nonterminal("meta_operation (vidhyaṅga)"),
+  nonterminal("meta_other (aññaṅga)")
+);
+operation = choice(
+  nonterminal("replacement (ādesa)"),
+  nonterminal("insertion (āgama)"),
+  nonterminal("modification (vikāra)"),
+  nonterminal("elision (lopa)"),
+  nonterminal("metathesis (viparīta)")
+);
 ```
 
-```plantuml
-@startyaml
+```mermaid
+yaml
 saññā:
   - anvattha
   - rūḷhī
@@ -126,7 +131,6 @@ vidhi:
   - vikāra
   - lopa
   - viparīta
-@endyaml
 ```
 
 ### How does a `vidhi` (operation) work
@@ -152,13 +156,16 @@ timeline
     : Affix A is inserted
 ```
 
-```plantuml
-@startebnf
-affixation = fifth (* ⑤, after X *), first (* ①, A is inserted *);
-fifth =
-  (lemma (* liṅga *) |
-  root (* dhātu *)), "smā" ;
-@endebnf
+```mermaid
+railroad
+affixation = sequence(
+  nonterminal("fifth (⑤, after X)"),
+  nonterminal("first (①, A is inserted)")
+);
+fifth = sequence(
+  choice(nonterminal("lemma (liṅga)"), nonterminal("root (dhātu)")),
+  terminal("smā")
+);
 ```
 
 #### Replacement (`ādesa`)
@@ -191,32 +198,27 @@ timeline
     : "in the sense of ..."
 ```
 
-```plantuml
-@startebnf
-replacement = [fifth (* ⑤, after X *)],
-  (
-    (
-      sixth (* ⑥, instead of A *),
-      first (* ①, replace with B *)
-    ) |
-    (
-      first (* ①, replace A *),
-      first (* ①, with B *)
-    ) |
-    (
-      first (* ①, A *),
-      second (* ②, becomes B *)
-    )
+```mermaid
+railroad
+replacement = sequence(
+  optional(nonterminal("fifth (⑤, after X)")),
+  choice(
+    sequence(nonterminal("sixth (⑥, instead of A)"), nonterminal("first (①, replace with B)")),
+    sequence(nonterminal("first (①, replace A)"), nonterminal("first (①, with B)")),
+    sequence(nonterminal("first (①, A)"), nonterminal("second (②, becomes B)"))
   ),
-  [seventh (* ⑦, before Y *)], [marker], [semantic (* "in the sense of" *)];
-marker =
-  "ca" (* and *) |
-  "api" (* also *) |
-  "vā" (* or *) |
-  "kvaci" (* sometimes *) |
-  "na" (* not *) |
-  "niccam" (* required *) ;
-@endebnf
+  optional(nonterminal("seventh (⑦, before Y)")),
+  optional(nonterminal("marker")),
+  optional(nonterminal("semantic ('in the sense of')"))
+);
+marker = choice(
+  sequence(terminal("ca"), special("and")),
+  sequence(terminal("api"), special("also")),
+  sequence(terminal("vā"), special("or")),
+  sequence(terminal("kvaci"), special("sometimes")),
+  sequence(terminal("na"), special("not")),
+  sequence(terminal("niccam"), special("required"))
+);
 ```
 
 #### Elision (`lopaṁ`)
@@ -233,28 +235,28 @@ timeline
     : Before Y
 ```
 
-```plantuml
-@startebnf
-elision =
-  [fifth (* ⑤, after X *)],
-  sixth (* ⑥, instead of A *),
-  "lopaṁ" (* elision *),
-  [seventh (* ⑦, before Y *)];
-@endebnf
+```mermaid
+railroad
+elision = sequence(
+  optional(nonterminal("fifth (⑤, after X)")),
+  nonterminal("sixth (⑥, instead of A)"),
+  sequence(terminal("lopaṁ"), special("elision")),
+  optional(nonterminal("seventh (⑦, before Y)"))
+);
 ```
 
 ### Structure of a rule (`sutta`)
 
-```plantuml
-@startebnf
-rule =
-  aphorism (* sutta *),
-  gloss (* vutti *),
-  {example} (* udāharaṇa *),
-  {counter_example} (* kimudāharaṇa *),
-  [application] (* payojana *),
-  [result] (* gahaṇaphala *);
-@endebnf
+```mermaid
+railroad
+rule = sequence(
+  nonterminal("aphorism (sutta)"),
+  nonterminal("gloss (vutti)"),
+  zeroOrMore(nonterminal("example (udāharaṇa)")),
+  zeroOrMore(nonterminal("counter_example (kimudāharaṇa)")),
+  optional(nonterminal("application (payojana)")),
+  optional(nonterminal("result (gahaṇaphala)"))
+);
 ```
 
 ```mermaid
