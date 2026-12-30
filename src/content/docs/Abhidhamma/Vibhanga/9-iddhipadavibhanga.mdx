@@ -12,7 +12,7 @@ Source text: [30Vbh/9 Iddhipādavibhaṅga](https://tipitaka2500.github.io/tipit
 
 ## Overview of the *Iddhipādavibhaṅga*
 
-The *Iddhipādavibhaṅga* analyses the four `iddhipāda`s (bases of accomplishment): focus paired with constructions of striving based on `chanda` (zeal), `viriya` (energy), `citta` (mind), and `vīmaṁsā` (investigation). Its *Abhidhammabhājanīya* connects the four bases directly to the four predominances (`adhipati`) in world-transcending consciousness, followed by *Pañhāpucchaka* classification.
+The *Iddhipādavibhaṅga* analyses the four `iddhipāda`s (bases of accomplishment): focus paired with constructions of striving based on `chanda` (zeal), `viriya` (energy), `citta` (mind), and `vīmaṁsā` (investigation). Its *Abhidhammabhājanīya* connects the four bases directly to the four predominances (`adhipati`) in beyond the world consciousness, followed by *Pañhāpucchaka* classification.
 
 ```mermaid
 flowchart LR
@@ -34,7 +34,7 @@ config:
     width: 900
     height: 240
 ---
-sankey-beta
+sankey
 
 9 Iddhipadavibhanga (243 units),9.1 Suttantabhajaniya (Discourse Analysis),83
 9 Iddhipadavibhanga (243 units),9.2 Abhidhammabhajaniya (Abhidhamma Analysis),83
@@ -49,6 +49,42 @@ sankey-beta
 | 9.2 Abhidhammabhājanīya (Abhidhamma Analysis) | *9.2 Abhidhammabhājanīya* | 83 |
 | 9.3 Pañhāpucchaka (Questioning) | *9.3 Pañhāpucchaka* | 77 |
 | **Total** | | **243** |
+
+### Structure of the Four Bases of Accomplishment (`Cattāro Iddhipādā`)
+
+```mermaid
+classDiagram
+class Iddhipada["Iddhipāda (Base of Accomplishment)"] {
+  Combines: Predominant Factor + Samādhi (Focus) + Padhānasaṅkhāra (Striving)
+}
+class Chanda["1. Chanda-iddhipāda"] {
+  Zeal / wholesome desire as predominant
+  Chandasamādhi + striving constructions
+}
+class Viriya["2. Viriya-iddhipāda"] {
+  Energy / effort as predominant
+  Viriyasamādhi + striving constructions
+}
+class Citta["3. Citta-iddhipāda"] {
+  Mind / resolve as predominant
+  Cittasamādhi + striving constructions
+}
+class Vimamsa["4. Vīmaṁsā-iddhipāda"] {
+  Investigation / understanding as predominant
+  Vīmaṁsāsamādhi + striving constructions
+}
+Iddhipada <|-- Chanda
+Iddhipada <|-- Viriya
+Iddhipada <|-- Citta
+Iddhipada <|-- Vimamsa
+```
+
+| Base (`Iddhipāda`) | Predominant Factor (`Adhipati`) | Focus Mode | Role in `9.2 Abhidhammabhājanīya` |
+| :--- | :--- | :--- | :--- |
+| 1. `Chandiddhipāda` | `Chanda` (Zeal / desire to act) | `Chandasamādhi` | `Lokuttara` path consciousness with `chanda` as predominance |
+| 2. `Viriyiddhipāda` | `Viriya` (Energy) | `Viriyasamādhi` | `Lokuttara` path consciousness with `viriya` as predominance |
+| 3. `Cittiddhipāda` | `Citta` (Mind) | `Cittasamādhi` | `Lokuttara` path consciousness with `citta` as predominance |
+| 4. `Vīmaṁsiddhipāda` | `Vīmaṁsā` (`Paññā` / inquiry) | `Vīmaṁsāsamādhi` | `Lokuttara` path consciousness with `paññā` as predominance |
 
 ### Key Pāḷi–English Technical Terms
 
@@ -142,7 +178,7 @@ And how does a bhikkhu cultivate the basis of success endowed with `samādhi` th
 
 (442.)
 
-Of these, what is inquiry? Whatever `paññā` (wisdom), `paññā` … non-delusion, investigation of phenomena, `sammādiṭṭhi` (right view)—this is called “inquiry”.
+Of these, what is inquiry? Whatever `paññā` (understanding), `paññā` … non-delusion, investigation of phenomena, `sammādiṭṭhi` (right view)—this is called “inquiry”.
 
 Of these, what is `samādhi`? Whatever `samādhi`, steadiness … `sammāsamādhi`—this is called “`samādhi`”.
 
@@ -724,7 +760,7 @@ Of these, what is inquiry?
 24.2 Yā paññā pajānanā…pe… amoho dhammavicayo sammādiṭṭhi— ayaṁ vuccati “vīmaṁsā”.  
 *️⃣🤟🚺⨀①(ya) 🚺⨀①(paññā) 🚺⨀①(pajānanā) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(na+moha) 🚹⨀①🆎(dhamma+vicaya) 🚹⨀①🆎(sammā+diṭṭhi) *️⃣🤟🚹⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(vīmaṁsā)  
 whatever | wisdom | understanding | watches | wisdom | investigation of reality | having right view | this | is said to be | inquiry  
-Whatever `paññā` (wisdom), `paññā` … non-delusion, investigation of phenomena, `sammādiṭṭhi` (right view)—this is called “inquiry”.
+Whatever `paññā` (understanding), `paññā` … non-delusion, investigation of phenomena, `sammādiṭṭhi` (right view)—this is called “inquiry”.
 
 25.1 Tattha katamo samādhi?  
 ⏏️(tattha) ?(katamo) 🚹⨀①(samādhi)  
@@ -806,13 +842,13 @@ That concludes the analysis according to the discourses.
 <TabItem label="My Translation">
 (444.)
 
-There are four bases of success: here a bhikkhu cultivates the basis of success endowed with `samādhi` through zeal and `saṅkhāra`s of endeavour, cultivates the basis of success endowed with `samādhi` through `viriya` and `saṅkhāra`s of endeavour, cultivates the basis of success endowed with `samādhi` through mind and `saṅkhāra`s of endeavour, and cultivates the basis of success endowed with `samādhi` through inquiry and `saṅkhāra`s of endeavour.
+There are four bases of success: here a bhikkhu cultivates the basis of success endowed with `samādhi` through zeal and `saṅkhāra`s (mental construction) of endeavour, cultivates the basis of success endowed with `samādhi` through `viriya` and `saṅkhāra`s of endeavour, cultivates the basis of success endowed with `samādhi` through mind and `saṅkhāra`s of endeavour, and cultivates the basis of success endowed with `samādhi` through inquiry and `saṅkhāra`s of endeavour.
 
 #### Basis of Success through Zeal
 
 (445.)
 
-And how does a bhikkhu cultivate the basis of success endowed with `samādhi` through zeal and `saṅkhāra`s of endeavour? Here, at a time when a bhikkhu cultivates a supramundane `jhāna` (mental disposition)—leading out, tending to dispersal, for the abandoning of speculative `diṭṭhi`s (views), for the attainment of the first stage—quite secluded from sensual pleasures … he enters and dwells in the first `jhāna`, of painful practice and slow direct knowledge; at that time he cultivates the basis of success endowed with `samādhi` through zeal and `saṅkhāra`s of endeavour.
+And how does a bhikkhu cultivate the basis of success endowed with `samādhi` through zeal and `saṅkhāra`s of endeavour? Here, at a time when a bhikkhu cultivates a `lokuttara` (beyond the world) `jhāna` (mental disposition)—leading out, tending to dispersal, for the abandoning of speculative `diṭṭhi`s (views), for the attainment of the first stage—quite secluded from sensual pleasures … he enters and dwells in the first `jhāna`, of painful practice and slow direct knowledge; at that time he cultivates the basis of success endowed with `samādhi` through zeal and `saṅkhāra`s of endeavour.
 
 (446.)
 
@@ -834,7 +870,7 @@ Of these, what is a `saṅkhāra` of endeavour? That mental arousing of `viriya`
 
 (448.)
 
-And how does a bhikkhu develop the basis of success endowed with `samādhi` due to `viriya` and with the `saṅkhāra` of endeavour? Here, at the time when a bhikkhu develops the world-transcending `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—at that time he develops the basis of success endowed with `samādhi` due to `viriya` and with the `saṅkhāra` of endeavour.
+And how does a bhikkhu develop the basis of success endowed with `samādhi` due to `viriya` and with the `saṅkhāra` of endeavour? Here, at the time when a bhikkhu develops the `lokuttara` `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—at that time he develops the basis of success endowed with `samādhi` due to `viriya` and with the `saṅkhāra` of endeavour.
 
 (449.)
 
@@ -856,7 +892,7 @@ Among these, what is the `saṅkhāra` of endeavour? That mental arousing of `vi
 
 (451.)
 
-And how does a bhikkhu develop the basis of success endowed with `samādhi` due to mind and with the `saṅkhāra` of endeavour? Here, at the time when a bhikkhu develops the world-transcending `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—at that time he develops the basis of success endowed with `samādhi` due to mind and with the `saṅkhāra` of endeavour.
+And how does a bhikkhu develop the basis of success endowed with `samādhi` due to mind and with the `saṅkhāra` of endeavour? Here, at the time when a bhikkhu develops the `lokuttara` `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—at that time he develops the basis of success endowed with `samādhi` due to mind and with the `saṅkhāra` of endeavour.
 
 (452.)
 
@@ -878,7 +914,7 @@ Among these, what is the `saṅkhāra` of endeavour? That mental arousing of `vi
 
 (454.)
 
-And how does a bhikkhu develop the basis of success endowed with `samādhi` due to investigation and with the `saṅkhāra` of endeavour? Here, at the time when a bhikkhu develops the world-transcending `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—at that time he develops the basis of success endowed with `samādhi` due to investigation and with the `saṅkhāra` of endeavour.
+And how does a bhikkhu develop the basis of success endowed with `samādhi` due to investigation and with the `saṅkhāra` of endeavour? Here, at the time when a bhikkhu develops the `lokuttara` `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—at that time he develops the basis of success endowed with `samādhi` due to investigation and with the `saṅkhāra` of endeavour.
 
 (455.)
 
@@ -902,19 +938,19 @@ There are four bases of success: the basis of success of desire, the basis of su
 
 (458.)
 
-Among these, what is the basis of success of desire? Here, at the time when a bhikkhu develops the world-transcending `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—that desire, eagerness, wish to do, wholesome desire for phenomena at that time—this is called the “basis of success of desire”. The remaining phenomena are associated with the basis of success of desire.
+Among these, what is the basis of success of desire? Here, at the time when a bhikkhu develops the `lokuttara` `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—that desire, eagerness, wish to do, wholesome desire for phenomena at that time—this is called the “basis of success of desire”. The remaining phenomena are associated with the basis of success of desire.
 
 (459.)
 
-Among these, what is the basis of success of `viriya`? Here, at the time when a bhikkhu develops the world-transcending `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—that mental arousing of `viriya` … `sammāvāyāma`, the `bojjhaṅga` of `viriya`, a `maggaṅga`, included in the path at that time—this is called the “basis of success of `viriya`”. The remaining phenomena are associated with the basis of success of `viriya`.
+Among these, what is the basis of success of `viriya`? Here, at the time when a bhikkhu develops the `lokuttara` `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—that mental arousing of `viriya` … `sammāvāyāma`, the `bojjhaṅga` of `viriya`, a `maggaṅga`, included in the path at that time—this is called the “basis of success of `viriya`”. The remaining phenomena are associated with the basis of success of `viriya`.
 
 (460.)
 
-Among these, what is the basis of success of mind? Here, at the time when a bhikkhu develops the world-transcending `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—that mind, mentation, heart … the corresponding mind-consciousness `dhātu` at that time—this is called the “basis of success of mind”. The remaining phenomena are associated with the basis of success of mind.
+Among these, what is the basis of success of mind? Here, at the time when a bhikkhu develops the `lokuttara` `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—that mind, mentation, heart … the corresponding mind-consciousness `dhātu` at that time—this is called the “basis of success of mind”. The remaining phenomena are associated with the basis of success of mind.
 
 (461.)
 
-Among these, what is the basis of success of investigation? Here, at the time when a bhikkhu develops the world-transcending `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct `paññā`—that `paññā`, `paññā` … non-delusion, investigation of phenomena, `sammādiṭṭhi`, the `bojjhaṅga` of investigation of phenomena, a `maggaṅga`, included in the path at that time—this is called the “basis of success of investigation”. The remaining phenomena are associated with the basis of success of investigation.
+Among these, what is the basis of success of investigation? Here, at the time when a bhikkhu develops the `lokuttara` `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct `paññā`—that `paññā`, `paññā` … non-delusion, investigation of phenomena, `sammādiṭṭhi`, the `bojjhaṅga` of investigation of phenomena, a `maggaṅga`, included in the path at that time—this is called the “basis of success of investigation”. The remaining phenomena are associated with the basis of success of investigation.
 
 The Abhidhamma division.
 </TabItem>
@@ -1168,7 +1204,7 @@ And how does a bhikkhu cultivate the basis of success endowed with `samādhi` th
 32.2 Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye chandasamādhipadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(loka+uttara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①🔽(ika)(niyyānika) 🚹⨀②🆎(apacaya+gāmī) 🚻⨂④🆎(diṭṭhi+gata) 🚻⨀④(pahāna) 🚻⨀④(paṭhama) 🚺⨀④(bhūmi) 🚺⨀④(patti) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚺⨀②🆎(dukkha+paṭipadā) 🚺⨀②🆎(dandha+ābhiñña) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚻⨀①🆎(chanda+samādhi+padhāna+saṅkhāra+samannāgata) 🚻⨀①🆎(iddhi+pāda) 🟠⨀🤟▶️(bhavati)  
 here | bhikkhu | in whoever | time | supra-mundane | mental disposition | cultivates | emancipating | making for the undoing of rebirth | belief | giving up | first | earth | reaching | is separate | only | desires | watches | first | mental disposition | becomes fully ordained | lives | difficult way | with slow understanding | in that | time | comprised of contemplative composure based on | basis for success | cultivates  
-Here, at a time when a bhikkhu cultivates a supramundane `jhāna` (mental disposition)—leading out, tending to dispersal, for the abandoning of speculative `diṭṭhi`s (views), for the attainment of the first stage—quite secluded from sensual pleasures … he enters and dwells in the first `jhāna`, of painful practice and slow direct knowledge; at that time he cultivates the basis of success endowed with `samādhi` through zeal and `saṅkhāra`s of endeavour.
+Here, at a time when a bhikkhu cultivates a `lokuttara` (beyond the world) `jhāna` (mental disposition)—leading out, tending to dispersal, for the abandoning of speculative `diṭṭhi`s (views), for the attainment of the first stage—quite secluded from sensual pleasures … he enters and dwells in the first `jhāna`, of painful practice and slow direct knowledge; at that time he cultivates the basis of success endowed with `samādhi` through zeal and `saṅkhāra`s of endeavour.
 
 (446.)
 
@@ -1261,7 +1297,7 @@ And how does a bhikkhu develop the basis of success endowed with `samādhi` due 
 39.2 Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye vīriyasamādhipadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(loka+uttara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①🔽(ika)(niyyānika) 🚹⨀②🆎(apacaya+gāmī) 🚻⨂④🆎(diṭṭhi+gata) 🚻⨀④(pahāna) 🚻⨀④(paṭhama) 🚺⨀④(bhūmi) 🚺⨀④(patti) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚺⨀②🆎(dukkha+paṭipadā) 🚺⨀②🆎(dandha+ābhiñña) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚻⨀①🆎(vīriya+samādhi+padhāna+saṅkhāra+samannāgata) 🚻⨀①🆎(iddhi+pāda) 🟠⨀🤟▶️(bhavati)  
 here | bhikkhu | in whoever | time | supra-mundane | mental disposition | cultivates | emancipating | making for the undoing of rebirth | belief | giving up | first | earth | reaching | is separate | only | desires | watches | first | mental disposition | becomes fully ordained | lives | difficult way | with slow understanding | in that | time | comprised of contemplative composure based on | basis for success | cultivates  
-Here, at the time when a bhikkhu develops the world-transcending `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—at that time he develops the basis of success endowed with `samādhi` due to `viriya` and with the `saṅkhāra` of endeavour.
+Here, at the time when a bhikkhu develops the `lokuttara` `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—at that time he develops the basis of success endowed with `samādhi` due to `viriya` and with the `saṅkhāra` of endeavour.
 
 (449.)
 
@@ -1354,7 +1390,7 @@ And how does a bhikkhu develop the basis of success endowed with `samādhi` due 
 46.2 Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye cittasamādhipadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(loka+uttara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①🔽(ika)(niyyānika) 🚹⨀②🆎(apacaya+gāmī) 🚻⨂④🆎(diṭṭhi+gata) 🚻⨀④(pahāna) 🚻⨀④(paṭhama) 🚺⨀④(bhūmi) 🚺⨀④(patti) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚺⨀②🆎(dukkha+paṭipadā) 🚺⨀②🆎(dandha+ābhiñña) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚻⨀①🆎(citta+samādhi+padhāna+saṅkhāra+samannāgata) 🚻⨀①🆎(iddhi+pāda) 🟠⨀🤟▶️(bhavati)  
 here | bhikkhu | in whoever | time | supra-mundane | mental disposition | cultivates | emancipating | making for the undoing of rebirth | belief | giving up | first | earth | reaching | is separate | only | desires | watches | first | mental disposition | becomes fully ordained | lives | difficult way | with slow understanding | in that | time | comprised of contemplative composure based on | basis for success | cultivates  
-Here, at the time when a bhikkhu develops the world-transcending `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—at that time he develops the basis of success endowed with `samādhi` due to mind and with the `saṅkhāra` of endeavour.
+Here, at the time when a bhikkhu develops the `lokuttara` `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—at that time he develops the basis of success endowed with `samādhi` due to mind and with the `saṅkhāra` of endeavour.
 
 (452.)
 
@@ -1447,7 +1483,7 @@ And how does a bhikkhu develop the basis of success endowed with `samādhi` due 
 53.2 Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye vīmaṁsāsamādhipadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(loka+uttara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①🔽(ika)(niyyānika) 🚹⨀②🆎(apacaya+gāmī) 🚻⨂④🆎(diṭṭhi+gata) 🚻⨀④(pahāna) 🚻⨀④(paṭhama) 🚺⨀④(bhūmi) 🚺⨀④(patti) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚺⨀②🆎(dukkha+paṭipadā) 🚺⨀②🆎(dandha+ābhiñña) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚻⨀①🆎(vīmaṁsā+samādhi+padhāna+saṅkhāra+samannāgata) 🚻⨀①🆎(iddhi+pāda) 🟠⨀🤟▶️(bhavati)  
 here | bhikkhu | in whoever | time | supra-mundane | mental disposition | cultivates | emancipating | making for the undoing of rebirth | belief | giving up | first | earth | reaching | is separate | only | desires | watches | first | mental disposition | becomes fully ordained | lives | difficult way | with slow understanding | in that | time | comprised of contemplative composure based on | basis for success | cultivates  
-Here, at the time when a bhikkhu develops the world-transcending `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—at that time he develops the basis of success endowed with `samādhi` due to investigation and with the `saṅkhāra` of endeavour.
+Here, at the time when a bhikkhu develops the `lokuttara` `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—at that time he develops the basis of success endowed with `samādhi` due to investigation and with the `saṅkhāra` of endeavour.
 
 (455.)
 
@@ -1545,7 +1581,7 @@ Among these, what is the basis of success of desire?
 61.2 Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, yo tasmiṁ samaye chando chandikatā kattukamyatā kusalo dhammacchando— ayaṁ vuccati “chandiddhipādo”.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(loka+uttara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①🔽(ika)(niyyānika) 🚹⨀②🆎(apacaya+gāmī) 🚻⨂④🆎(diṭṭhi+gata) 🚻⨀④(pahāna) 🚻⨀④(paṭhama) 🚺⨀④(bhūmi) 🚺⨀④(patti) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚺⨀②🆎(dukkha+paṭipadā) 🚺⨀②🆎(dandha+ābhiñña) *️⃣🤟🚹⨀①(ya) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①(chanda) 🚹⨂①(chandikata) 🚺⨂①🆎(kattuṁ+kamyatā) 🚹⨀①(kusala) 🚹⨀①🆎(dhamma+chanda) *️⃣🤟🚹⨀①(ima) 🔴⨀🤟▶️(vacati) 🚹⨀⓪(chanda) 🚹⨀①🆎(iddhi+pāda)  
 here | bhikkhu | in whoever | time | supra-mundane | mental disposition | cultivates | emancipating | making for the undoing of rebirth | belief | giving up | first | earth | reaching | is separate | only | desires | watches | first | mental disposition | becomes fully ordained | lives | difficult way | with slow understanding | whoever | in that | time | interest | having appetite or will | desire to do | wholesome | interest in mental phenomena | this | is said to be | interest | basis for success  
-Here, at the time when a bhikkhu develops the world-transcending `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—that desire, eagerness, wish to do, wholesome desire for phenomena at that time—this is called the “basis of success of desire”.
+Here, at the time when a bhikkhu develops the `lokuttara` `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—that desire, eagerness, wish to do, wholesome desire for phenomena at that time—this is called the “basis of success of desire”.
 
 61.3 Avasesā dhammā chandiddhipādasampayuttā.  
 🚹⨂①(avasesa) 🚹⨂①(dhamma) 🚹⨀⓪(chanda) 🚹⨀⓪🆎(iddhi+pāda) 🚹⨂①🔽(ta)(sampayutta)  
@@ -1562,7 +1598,7 @@ Among these, what is the basis of success of `viriya`?
 62.2 Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, yo tasmiṁ samaye cetasiko vīriyārambho…pe… sammāvāyāmo vīriyasambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— ayaṁ vuccati “vīriyiddhipādo”.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(loka+uttara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①🔽(ika)(niyyānika) 🚹⨀②🆎(apacaya+gāmī) 🚻⨂④🆎(diṭṭhi+gata) 🚻⨀④(pahāna) 🚻⨀④(paṭhama) 🚺⨀④(bhūmi) 🚺⨀④(patti) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚺⨀②🆎(dukkha+paṭipadā) 🚺⨀②🆎(dandha+ābhiñña) *️⃣🤟🚹⨀①(ya) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①🔽(ika)(cetasika) 🚹⨀①🆎(vīriya+ārambha) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(sammā+vāyāma) 🚹⨀①🆎(vīriya+sambojjhaṅga) 🚻⨀①🆎(magga+aṅga) 🚻⨀⓪(magga) 🚻⨀①🔽(na)(pariyāpanna) 🚻⨀①(aya) 🔴⨀🤟▶️(vacati) 🚻⨀⓪(vīriya) 🚹⨀①🆎(iddhi+pāda)  
 here | bhikkhu | in whoever | time | supra-mundane | mental disposition | cultivates | emancipating | making for the undoing of rebirth | belief | giving up | first | earth | reaching | is separate | only | desires | watches | first | mental disposition | becomes fully ordained | lives | difficult way | with slow understanding | whoever | in that | time | mental factor | arousing energy | watches | right effort | effort as an component of awakening | path factor | road | comprehensive | good luck | is said to be | effort | basis for success  
-Here, at the time when a bhikkhu develops the world-transcending `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—that mental arousing of `viriya` … `sammāvāyāma`, the `bojjhaṅga` of `viriya`, a `maggaṅga`, included in the path at that time—this is called the “basis of success of `viriya`”.
+Here, at the time when a bhikkhu develops the `lokuttara` `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—that mental arousing of `viriya` … `sammāvāyāma`, the `bojjhaṅga` of `viriya`, a `maggaṅga`, included in the path at that time—this is called the “basis of success of `viriya`”.
 
 62.3 Avasesā dhammā vīriyiddhipādasampayuttā.  
 🚹⨂①(avasesa) 🚹⨂①(dhamma) 🚹⨀⓪(vīriya) 🚹⨀⓪🆎(iddhi+pāda) 🚹⨂①🔽(ta)(sampayutta)  
@@ -1579,7 +1615,7 @@ Among these, what is the basis of success of mind?
 63.2 Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, yaṁ tasmiṁ samaye cittaṁ mano mānasaṁ…pe… tajjāmanoviññāṇadhātu— ayaṁ vuccati “cittiddhipādo”.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(loka+uttara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①🔽(ika)(niyyānika) 🚹⨀②🆎(apacaya+gāmī) 🚻⨂④🆎(diṭṭhi+gata) 🚻⨀④(pahāna) 🚻⨀④(paṭhama) 🚺⨀④(bhūmi) 🚺⨀④(patti) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚺⨀②🆎(dukkha+paṭipadā) 🚺⨀②🆎(dandha+ābhiñña) *️⃣🤟🚺⨀②(ya) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚻⨀①(citta) 🚹⨀①(manas) 🚻⨀①(mānasa) 🔵⨀👆▶️(pāti) 🚺⨀①🔽(ya)(tajja) 🚺⨀①🆎(manoviññāṇa+dhātu) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚹⨀⓪(citta) 🚹⨀①🆎(iddhi+pāda)  
 here | bhikkhu | in whoever | time | supra-mundane | mental disposition | cultivates | emancipating | making for the undoing of rebirth | belief | giving up | first | earth | reaching | is separate | only | desires | watches | first | mental disposition | becomes fully ordained | lives | difficult way | with slow understanding | whoever | in that | time | mind | mind | mind | watches | related to that | knowing | this | is said to be | mind | basis for success  
-Here, at the time when a bhikkhu develops the world-transcending `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—that mind, mentation, heart … the corresponding mind-consciousness `dhātu` at that time—this is called the “basis of success of mind”.
+Here, at the time when a bhikkhu develops the `lokuttara` `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge—that mind, mentation, heart … the corresponding mind-consciousness `dhātu` at that time—this is called the “basis of success of mind”.
 
 63.3 Avasesā dhammā cittiddhipādasampayuttā.  
 🚹⨂①(avasesa) 🚹⨂①(dhamma) 🚹⨀⓪(citta) 🚹⨀⓪🆎(iddhi+pāda) 🚹⨂①🔽(ta)(sampayutta)  
@@ -1596,7 +1632,7 @@ Among these, what is the basis of success of investigation?
 64.2 Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, yā tasmiṁ samaye paññā pajānanā…pe… amoho dhammavicayo sammādiṭṭhi dhammavicayasambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— ayaṁ vuccati “vīmaṁsiddhipādo”.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(loka+uttara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①🔽(ika)(niyyānika) 🚹⨀②🆎(apacaya+gāmī) 🚻⨂④🆎(diṭṭhi+gata) 🚻⨀④(pahāna) 🚻⨀④(paṭhama) 🚺⨀④(bhūmi) 🚺⨀④(patti) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚺⨀②🆎(dukkha+paṭipadā) 🚺⨀②🆎(dandha+ābhiñña) *️⃣🤟🚺⨀①(ya) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚺⨀①(paññā) 🚺⨀①(pajānanā) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(na+moha) 🚹⨀①🆎(dhamma+vicaya) 🚹⨀①🆎(sammā+diṭṭhi) 🚹⨀①🆎(dhammavicaya+sambojjhaṅga) 🚻⨀①🆎(magga+aṅga) 🚻⨀⓪(magga) 🚻⨀①🔽(na)(pariyāpanna) 🚻⨀①(aya) 🔴⨀🤟▶️(vacati) 🟢⨀🤘⏹(maññati) 🚹⨀①🆎(iddhi+pāda)  
 here | bhikkhu | in whoever | time | supra-mundane | mental disposition | cultivates | emancipating | making for the undoing of rebirth | belief | giving up | first | earth | reaching | is separate | only | desires | watches | first | mental disposition | becomes fully ordained | lives | difficult way | with slow understanding | whatever | in that | time | wisdom | understanding | watches | wisdom | investigation of reality | having right view | investigation of reality as an component | path factor | road | comprehensive | good luck | is said to be | investigates | basis for success  
-Here, at the time when a bhikkhu develops the world-transcending `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct `paññā`—that `paññā`, `paññā` … non-delusion, investigation of phenomena, `sammādiṭṭhi`, the `bojjhaṅga` of investigation of phenomena, a `maggaṅga`, included in the path at that time—this is called the “basis of success of investigation”.
+Here, at the time when a bhikkhu develops the `lokuttara` `jhāna`, leading out, leading to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … enters and dwells in the first `jhāna`, with difficult progress and sluggish direct `paññā`—that `paññā`, `paññā` … non-delusion, investigation of phenomena, `sammādiṭṭhi`, the `bojjhaṅga` of investigation of phenomena, a `maggaṅga`, included in the path at that time—this is called the “basis of success of investigation”.
 
 64.3 Avasesā dhammā vīmaṁsiddhipādasampayuttā.  
 🚹⨂①(avasesa) 🚹⨂①(dhamma) 🟢⨀🤘⏹(maññati) 🚹⨀⓪🆎(iddhi+pāda) 🚹⨂①🔽(ta)(sampayutta)  
@@ -1616,7 +1652,7 @@ The Abhidhamma division.
 <TabItem label="My Translation">
 (462.)
 
-There are four bases of success: here a bhikkhu develops the basis of success endowed with `samādhi` due to desire and with the `saṅkhāra` of endeavour; due to `viriya` … due to mind … he develops the basis of success endowed with `samādhi` due to investigation and with the `saṅkhāra` of endeavour.
+There are four bases of success: here a bhikkhu develops the basis of success endowed with `samādhi` due to desire and with the `saṅkhāra` (mental construction) of endeavour; due to `viriya` … due to mind … he develops the basis of success endowed with `samādhi` due to investigation and with the `saṅkhāra` of endeavour.
 
 (463.)
 
@@ -1648,9 +1684,9 @@ They lead to dispersal.
 
 They belong to one in training.
 
-They are `appamaññā` (immeasurable).
+They are `appamāṇa` (measureless).
 
-They have an `appamaññā` object.
+They have an `appamāṇa` object.
 
 They are superior.
 
@@ -1668,7 +1704,7 @@ They may be internal, may be external, or may be both `atta` (self) and external
 
 They have an external object.
 
-They are invisible and non-impinging.
+They are invisible and non-resistant.
 
 #### Dyads
 
@@ -1680,13 +1716,13 @@ The basis of success of investigation is a root; the other three bases of succes
 
 ##### Short intermediate dyads and so forth
 
-They are with a cause. They are constructed. They are invisible. They are non-impinging. They are formless. They are world-transcending. They are cognisable by some, and not cognisable by others. They are not mental `āsava`s (defilements). Without mental defilements. Dissociated from mental defilements. They are not to be called “both mental defilements and with mental defilements” or “both with mental defilements and not mental defilements”. They are not to be called “both mental defilements and associated with mental defilements” or “both associated with mental defilements and not mental defilements”. Dissociated from mental defilements and without mental defilements.
+They are with a cause. They are `saṅkhata` (mental construction). They are invisible. They are non-resistant. They are formless. They are `lokuttara` (beyond the world). They are cognisable by some, and not cognisable by others. They are not mental `āsava`s (defilements). Without mental defilements. Dissociated from mental defilements. They are not to be called “both mental defilements and with mental defilements” or “both with mental defilements and not mental defilements”. They are not to be called “both mental defilements and associated with mental defilements” or “both associated with mental defilements and not mental defilements”. Dissociated from mental defilements and without mental defilements.
 
 Not `saññojana`s (bonds)… not ties… not `ogha`s (floods)… not `yoga`s… not `nīvaraṇa`s (hindrances)… not `parāmāsa`s (misapprehensions)… having an object. Three bases of success are not mind; the mind basis of success is mind. Three bases of success are `cetasika`s; the mind basis of success is not a `cetasika`. Three bases of success are associated with mind; the mind basis of success is not to be called “associated with mind” or “dissociated from mind”. Three bases of success are conjoined with mind; the mind basis of success is not to be called “conjoined with mind” or “unjoined with mind”. Three bases of success are originated by mind; the mind basis of success is not originated by mind. Three bases of success arise together with mind; the mind basis of success does not arise together with mind. Three bases of success follow mind; the mind basis of success does not follow mind. Three bases of success are conjoined with and originated by mind; the mind basis of success is not conjoined with and originated by mind. Three bases of success arise together with, conjoined with, and originated by mind; the mind basis of success does not arise together with, conjoined with, and originated by mind. Three bases of success follow, conjoined with, and originated by mind; the mind basis of success does not follow, conjoined with, and originated by mind. Three bases of success are external; the mind basis of success is internal.
 
 ##### Fuel cluster and others
 
-Not derived. Not fuelled. Not `upādāna`… not mental corruptions… not to be abandoned by seeing. Not to be abandoned by `bhāvanā`. Not having roots to be abandoned by seeing. Not having roots to be abandoned by `bhāvanā`. May be with initial thought, or may be without initial thought. May be with sustained thought, or may be without sustained thought. May be with rapture, or may be without rapture. May be accompanied by rapture, or may not be accompanied by rapture. May be accompanied by pleasure, or may not be accompanied by pleasure. May be accompanied by `upekkhā`, or may not be accompanied by `upekkhā`. Not of the sense-sphere. Not of the form-sphere. Not of the formless-sphere. Unincluded. Leading out. Fixed. Unsurpassable. Without conflict.
+Not derived. Not fuelled. Not `upādāna`… not mental corruptions… not to be abandoned by seeing. Not to be abandoned by `bhāvanā`. Not having roots to be abandoned by seeing. Not having roots to be abandoned by `bhāvanā`. May be with initial thought, or may be without initial thought. May be with sustained thought, or may be without sustained thought. May be with `pīti` (joy), or may be without `pīti`. May be accompanied by `pīti`, or may not be accompanied by `pīti`. May be accompanied by pleasure, or may not be accompanied by pleasure. May be accompanied by `upekkhā`, or may not be accompanied by `upekkhā`. Not of the sense-sphere. Not of the form-sphere. Not of the formless-sphere. Unincluded. Leading out. Fixed. Unsurpassable. Without conflict.
 
 End of the interrogation.
 
@@ -1977,7 +2013,7 @@ They have an external object.
 89.1 Anidassanaappaṭighā.  
 🚹⨂①🆎(anidassana+appaṭigha)  
 invisible and intangible  
-They are invisible and non-impinging.
+They are invisible and non-resistant.
 
 #### Dyads
 
@@ -2024,8 +2060,8 @@ They are with a cause.
 
 91.2 Saṅkhatā.  
 🚹⨂①🔽(ta)(saṅkhata)  
-constructed  
-They are constructed.
+mental construction
+They are `saṅkhata` (mental construction).
 
 91.3 Anidassanā.  
 🚹⨂①🆎(na+nidassana)  
@@ -2035,7 +2071,7 @@ They are invisible.
 91.4 Appaṭighā.  
 🚹⨂①🆎(na+paṭigha)  
 unobstructed  
-They are non-impinging.
+They are non-resistant.
 
 91.5 Arūpā.  
 🚹⨂①🆎(na+rūpa)  
@@ -2045,7 +2081,7 @@ They are formless.
 91.6 Lokuttarā.  
 🚹⨂①🆎(loka+uttara)  
 supra-mundane  
-They are world-transcending.
+They are `lokuttara` (beyond the world).
 
 91.7 Kenaci viññeyyā, kenaci na viññeyyā.  
 *️⃣🤟🚹⨀③(kaci) 🚹⨂①🔽(tabba)(viññeyya) *️⃣🤟🚹⨀③(kaci) 🚹⨀⓪(na) 🚹⨂①🔽(tabba)(viññeyya)  
@@ -2187,12 +2223,12 @@ May be with sustained thought, or may be without sustained thought.
 93.9 Siyā sappītikā, siyā appītikā.  
 🟢⨀🤟⏯(atthi) 🚹⨂①🔽(ka)(sappītika) 🟢⨀🤟⏯(atthi) 🚺⨀①(appīti) *️⃣🤟🚺⨀①(ka)  
 could be | with delight | could be | dislike | what?  
-May be with rapture, or may be without rapture.
+May be with `pīti`, or may be without `pīti`.
 
 93.10 Siyā pītisahagatā, siyā na pītisahagatā.  
 🟢⨀🤟⏯(atthi) 🚹⨂①🆎(pīti+sahagata) 🟢⨀🤟⏯(atthi) ⏏️(na) 🚹⨂①🆎(pīti+sahagata)  
 could be | filled with delight | could be | no | filled with delight  
-May be accompanied by rapture, or may not be accompanied by rapture.
+May be accompanied by `pīti`, or may not be accompanied by `pīti`.
 
 93.11 Siyā sukhasahagatā, siyā na sukhasahagatā.  
 🟢⨀🤟⏯(atthi) 🚹⨂①🆎(sukha+sahagata) 🟢⨀🤟⏯(atthi) ⏏️(na) 🚹⨂①🆎(sukha+sahagata)  

@@ -34,7 +34,7 @@ config:
     width: 900
     height: 240
 ---
-sankey-beta
+sankey
 
 1 Khandhavibhanga (1398 units),1.1 Suttantabhajaniya (Discourse Analysis),190
 1 Khandhavibhanga (1398 units),1.2 Abhidhammabhajaniya (Abhidhamma Analysis),969
@@ -49,6 +49,45 @@ sankey-beta
 | 1.2 Abhidhammabhājanīya (Abhidhamma Analysis) | *1.2 Abhidhammabhājanīya* | 969 |
 | 1.3 Pañhāpucchaka (Questioning) | *1.3 Pañhāpucchaka* | 239 |
 | **Total** | | **1,398** |
+
+### Doctrinal Architecture: Five Collections (`Pañcakkhandha`) × Eleven Axes (`Ekādasākāra`)
+
+| Collection (`Khandha`) | Core Constituents | 11 Sutta Analytical Axes (`Suttantabhājanīya`) | Abhidhamma Matrix Scope |
+| :--- | :--- | :--- | :--- |
+| 1. `Rūpa` (Form) | 4 `mahābhūta` + 23 derived forms | Past · Future · Present; Internal · External; Gross · Subtle; Inferior · Superior; Far · Near | 1- to 11-fold physical matrices |
+| 2. `Vedanā` (Feeling) | 3 / 5 feelings (`sukha`, `dukkha`, `somanassa`, `domanassa`, `upekkhā`) | Same 11 axes | 1- to 10-fold affective matrices |
+| 3. `Saññā` (Apperception) | 6 sense-door apperceptions | Same 11 axes | 1- to 10-fold cognitive matrices |
+| 4. `Saṅkhāra` (Constructions) | 50 associated mental factors (`cetasika`s excl. `vedanā`, `saññā`) | Same 11 axes | 1- to 10-fold intentional (`cetanā`) matrices |
+| 5. `Viññāṇa` (Consciousness) | 6 sense-door consciousnesses / 89 `citta`s | Same 11 axes | 1- to 10-fold consciousness matrices |
+
+```mermaid
+classDiagram
+class FiveKhandhas["Pañcakkhandha (5 Collections)"] {
+  1. Rūpakkhandha (Form)
+  2. Vedanākkhandha (Feeling)
+  3. Saññākkhandha (Apperception)
+  4. Saṅkhārakkhandha (Mental Constructions)
+  5. Viññāṇakkhandha (Consciousness)
+}
+class Sutta11["1.1 Suttantabhājanīya (11 Axes)"] {
+  Time: Past · Future · Present (3)
+  Location: Internal · External (2)
+  Density: Gross · Subtle (2)
+  Value: Inferior · Superior (2)
+  Proximity: Far · Near (2)
+}
+class AbhiMatrix["1.2 Abhidhammabhājanīya"] {
+  1-fold through 10-fold classifications
+  Rootless/rooted, lokiya/lokuttara
+}
+class Panha["1.3 Pañhāpucchaka"] {
+  Tested against all 22 Triads
+  & 100 Abhidhamma Dyads
+}
+FiveKhandhas --> Sutta11
+FiveKhandhas --> AbhiMatrix
+FiveKhandhas --> Panha
+```
 
 ### Key Pāḷi–English Technical Terms
 
@@ -163,7 +202,7 @@ Of these, what is external `saññā`? Whatever `saññā`, for those various ot
 
 (17.)
 
-Among these, what is coarse and subtle `saññā`? `saññā` born of impingement-contact is coarse; `saññā` born of designation-contact is subtle. Unwholesome `saññā` is coarse; wholesome and indeterminate `saññā`s are subtle. Wholesome and unwholesome `saññā`s are coarse; indeterminate `saññā` is subtle. `saññā` associated with `dukkha` (suffering) `vedanā` is coarse; `saññā` associated with pleasant and neither-suffering-nor-pleasant `vedanā`s is subtle. `saññā` associated with pleasant and `dukkha` `vedanā`s is coarse; `saññā` associated with neither-suffering-nor-pleasant `vedanā` is subtle. The `saññā` of one not in attainment is coarse; the `saññā` of one in attainment is subtle. `saññā` subject to corrupting influences is coarse; `saññā` free from corrupting influences is subtle. Or else, relative to this or that `saññā`, `saññā` should be seen as coarse or subtle.
+Among these, what is coarse and subtle `saññā`? `saññā` born of sensory-impact contact is coarse; `saññā` born of designation-contact is subtle. Unwholesome `saññā` is coarse; wholesome and indeterminate `saññā`s are subtle. Wholesome and unwholesome `saññā`s are coarse; indeterminate `saññā` is subtle. `saññā` associated with `dukkha` (suffering) `vedanā` is coarse; `saññā` associated with pleasant and neither-suffering-nor-pleasant `vedanā`s is subtle. `saññā` associated with pleasant and `dukkha` `vedanā`s is coarse; `saññā` associated with neither-suffering-nor-pleasant `vedanā` is subtle. The `saññā` of one not in attainment is coarse; the `saññā` of one in attainment is subtle. `saññā` subject to corrupting influences is coarse; `saññā` free from corrupting influences is subtle. Or else, relative to this or that `saññā`, `saññā` should be seen as coarse or subtle.
 
 (18.)
 
@@ -217,31 +256,31 @@ Among these, what is the `viññāṇa` `khandha`? Whatever `viññāṇa` there
 
 (27.)
 
-Therein, what `viññāṇa` is past? Whatever `viññāṇa` is past, ceased, gone away, changed, set, completely set, gone away after arising, past, included in the past category — eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, consciousness-consciousness — this is called past `viññāṇa`.
+Of these, what `viññāṇa` is past? Whatever `viññāṇa` is past, ceased, gone away, changed, set, completely set, gone away after arising, past, included in the past category — eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, consciousness-consciousness — this is called past `viññāṇa`.
 
-Therein, what `viññāṇa` is future? Whatever `viññāṇa` is unborn, unbecome, unproduced, unarisen into existence, not fully arisen into existence, not manifested, unarisen, not fully arisen, unemerged, not fully emerged, future, included in the future category — eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, consciousness-consciousness — this is called future `viññāṇa`.
+Of these, what `viññāṇa` is future? Whatever `viññāṇa` is unborn, unbecome, unproduced, unarisen into existence, not fully arisen into existence, not manifested, unarisen, not fully arisen, unemerged, not fully emerged, future, included in the future category — eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, consciousness-consciousness — this is called future `viññāṇa`.
 
-Therein, what `viññāṇa` is present? Whatever `viññāṇa` is born, become, produced, arisen into existence, fully arisen into existence, manifested, arisen, fully arisen, emerged, fully emerged, present, included in the present category — eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, consciousness-consciousness — this is called present `viññāṇa`.
+Of these, what `viññāṇa` is present? Whatever `viññāṇa` is born, become, produced, arisen into existence, fully arisen into existence, manifested, arisen, fully arisen, emerged, fully emerged, present, included in the present category — eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, consciousness-consciousness — this is called present `viññāṇa`.
 
 (28.)
 
-Therein, what `viññāṇa` is self? Whatever `viññāṇa` belongs to these or those beings internally, individually, personally, uniquely, and is fuel-derived — eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, consciousness-consciousness — this is called internal `viññāṇa`.
+Of these, what `viññāṇa` is self? Whatever `viññāṇa` belongs to these or those beings internally, individually, personally, uniquely, and is fuel-derived — eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, consciousness-consciousness — this is called internal `viññāṇa`.
 
-Therein, what `viññāṇa` is external? Whatever `viññāṇa` belongs to these or those other beings or other persons internally, individually, personally, uniquely, and is fuel-derived — eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, consciousness-consciousness — this is called external `viññāṇa`.
+Of these, what `viññāṇa` is external? Whatever `viññāṇa` belongs to these or those other beings or other persons internally, individually, personally, uniquely, and is fuel-derived — eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, consciousness-consciousness — this is called external `viññāṇa`.
 
 (29.)
 
-Therein, what `viññāṇa` is gross or subtle? Unwholesome `viññāṇa` is gross; wholesome and indeterminate `viññāṇa` are subtle. Wholesome and unwholesome `viññāṇa` are gross; indeterminate `viññāṇa` is subtle. `viññāṇa` associated with painful `vedanā` is gross; `viññāṇa` associated with pleasant `vedanā` and neither-painful-nor-pleasant `vedanā` are subtle. `viññāṇa` associated with pleasant and painful `vedanā`s are gross; `viññāṇa` associated with neither-painful-nor-pleasant `vedanā` is subtle. The `viññāṇa` of one not in attainment is gross; the `viññāṇa` of one in attainment is subtle. `viññāṇa` with corrupting influences is gross; `viññāṇa` without corrupting influences is subtle. Or else `viññāṇa` is to be seen as gross or subtle in relation to this or that `viññāṇa`.
+Of these, what `viññāṇa` is gross or subtle? Unwholesome `viññāṇa` is gross; wholesome and indeterminate `viññāṇa` are subtle. Wholesome and unwholesome `viññāṇa` are gross; indeterminate `viññāṇa` is subtle. `viññāṇa` associated with painful `vedanā` is gross; `viññāṇa` associated with pleasant `vedanā` and neither-painful-nor-pleasant `vedanā` are subtle. `viññāṇa` associated with pleasant and painful `vedanā`s are gross; `viññāṇa` associated with neither-painful-nor-pleasant `vedanā` is subtle. The `viññāṇa` of one not in attainment is gross; the `viññāṇa` of one in attainment is subtle. `viññāṇa` with corrupting influences is gross; `viññāṇa` without corrupting influences is subtle. Or else `viññāṇa` is to be seen as gross or subtle in relation to this or that `viññāṇa`.
 
 (30.)
 
-Therein, what `viññāṇa` is inferior or refined? Unwholesome `viññāṇa` is inferior; wholesome and indeterminate `viññāṇa` are refined. Wholesome and unwholesome `viññāṇa` are inferior; indeterminate `viññāṇa` is refined. `viññāṇa` associated with painful `vedanā` is inferior; `viññāṇa` associated with pleasant `vedanā` and neither-painful-nor-pleasant `vedanā` are refined. `viññāṇa` associated with pleasant and painful `vedanā`s are inferior; `viññāṇa` associated with neither-painful-nor-pleasant `vedanā` are refined. The `viññāṇa` of one not in attainment is inferior; the `viññāṇa` of one in attainment is refined. `viññāṇa` with corrupting influences is inferior; `viññāṇa` without corrupting influences is refined. Or else `viññāṇa` is to be seen as inferior or refined in relation to this or that `viññāṇa`.
+Of these, what `viññāṇa` is inferior or refined? Unwholesome `viññāṇa` is inferior; wholesome and indeterminate `viññāṇa` are refined. Wholesome and unwholesome `viññāṇa` are inferior; indeterminate `viññāṇa` is refined. `viññāṇa` associated with painful `vedanā` is inferior; `viññāṇa` associated with pleasant `vedanā` and neither-painful-nor-pleasant `vedanā` are refined. `viññāṇa` associated with pleasant and painful `vedanā`s are inferior; `viññāṇa` associated with neither-painful-nor-pleasant `vedanā` are refined. The `viññāṇa` of one not in attainment is inferior; the `viññāṇa` of one in attainment is refined. `viññāṇa` with corrupting influences is inferior; `viññāṇa` without corrupting influences is refined. Or else `viññāṇa` is to be seen as inferior or refined in relation to this or that `viññāṇa`.
 
 (31.)
 
-Therein, what `viññāṇa` is far? Unwholesome `viññāṇa` is far from wholesome and indeterminate `viññāṇa`; wholesome and indeterminate `viññāṇa` are far from unwholesome `viññāṇa`; wholesome `viññāṇa` is far from unwholesome and indeterminate `viññāṇa`; unwholesome and indeterminate `viññāṇa` are far from wholesome `viññāṇa`; indeterminate `viññāṇa` is far from wholesome and unwholesome `viññāṇa`; wholesome and unwholesome `viññāṇa` are far from indeterminate `viññāṇa`. `viññāṇa` associated with painful `vedanā` is far from `viññāṇa` associated with pleasant and neither-painful-nor-pleasant `vedanā`s; `viññāṇa` associated with pleasant and neither-painful-nor-pleasant `vedanā`s are far from `viññāṇa` associated with painful `vedanā`; `viññāṇa` associated with pleasant `vedanā` is far from `viññāṇa` associated with painful and neither-painful-nor-pleasant `vedanā`s; `viññāṇa` associated with painful and neither-painful-nor-pleasant `vedanā`s are far from `viññāṇa` associated with pleasant `vedanā`; `viññāṇa` associated with neither-painful-nor-pleasant `vedanā` is far from `viññāṇa` associated with pleasant and painful `vedanā`s; `viññāṇa` associated with pleasant and painful `vedanā`s are far from `viññāṇa` associated with neither-painful-nor-pleasant `vedanā`. The `viññāṇa` of one not in attainment is far from the `viññāṇa` of one in attainment; the `viññāṇa` of one in attainment is far from the `viññāṇa` of one not in attainment. `viññāṇa` with corrupting influences is far from `viññāṇa` without corrupting influences; `viññāṇa` without corrupting influences is far from `viññāṇa` with corrupting influences — this is called `viññāṇa` that is far.
+Of these, what `viññāṇa` is far? Unwholesome `viññāṇa` is far from wholesome and indeterminate `viññāṇa`; wholesome and indeterminate `viññāṇa` are far from unwholesome `viññāṇa`; wholesome `viññāṇa` is far from unwholesome and indeterminate `viññāṇa`; unwholesome and indeterminate `viññāṇa` are far from wholesome `viññāṇa`; indeterminate `viññāṇa` is far from wholesome and unwholesome `viññāṇa`; wholesome and unwholesome `viññāṇa` are far from indeterminate `viññāṇa`. `viññāṇa` associated with painful `vedanā` is far from `viññāṇa` associated with pleasant and neither-painful-nor-pleasant `vedanā`s; `viññāṇa` associated with pleasant and neither-painful-nor-pleasant `vedanā`s are far from `viññāṇa` associated with painful `vedanā`; `viññāṇa` associated with pleasant `vedanā` is far from `viññāṇa` associated with painful and neither-painful-nor-pleasant `vedanā`s; `viññāṇa` associated with painful and neither-painful-nor-pleasant `vedanā`s are far from `viññāṇa` associated with pleasant `vedanā`; `viññāṇa` associated with neither-painful-nor-pleasant `vedanā` is far from `viññāṇa` associated with pleasant and painful `vedanā`s; `viññāṇa` associated with pleasant and painful `vedanā`s are far from `viññāṇa` associated with neither-painful-nor-pleasant `vedanā`. The `viññāṇa` of one not in attainment is far from the `viññāṇa` of one in attainment; the `viññāṇa` of one in attainment is far from the `viññāṇa` of one not in attainment. `viññāṇa` with corrupting influences is far from `viññāṇa` without corrupting influences; `viññāṇa` without corrupting influences is far from `viññāṇa` with corrupting influences — this is called `viññāṇa` that is far.
 
-Therein, what `viññāṇa` is near? Unwholesome `viññāṇa` is near to unwholesome `viññāṇa`; wholesome `viññāṇa` is near to wholesome `viññāṇa`; indeterminate `viññāṇa` is near to indeterminate `viññāṇa`. `viññāṇa` associated with painful `vedanā` is near to `viññāṇa` associated with painful `vedanā`; `viññāṇa` associated with pleasant `vedanā` is near to `viññāṇa` associated with pleasant `vedanā`; `viññāṇa` associated with neither-painful-nor-pleasant `vedanā` is near to `viññāṇa` associated with neither-painful-nor-pleasant `vedanā`. The `viññāṇa` of one not in attainment is near to the `viññāṇa` of one not in attainment; the `viññāṇa` of one in attainment is near to the `viññāṇa` of one in attainment. `viññāṇa` with corrupting influences is near to `viññāṇa` with corrupting influences; `viññāṇa` without corrupting influences is near to `viññāṇa` without corrupting influences — this is called `viññāṇa` that is near. Or else `viññāṇa` is to be seen as far or near in relation to this or that `viññāṇa`.
+Of these, what `viññāṇa` is near? Unwholesome `viññāṇa` is near to unwholesome `viññāṇa`; wholesome `viññāṇa` is near to wholesome `viññāṇa`; indeterminate `viññāṇa` is near to indeterminate `viññāṇa`. `viññāṇa` associated with painful `vedanā` is near to `viññāṇa` associated with painful `vedanā`; `viññāṇa` associated with pleasant `vedanā` is near to `viññāṇa` associated with pleasant `vedanā`; `viññāṇa` associated with neither-painful-nor-pleasant `vedanā` is near to `viññāṇa` associated with neither-painful-nor-pleasant `vedanā`. The `viññāṇa` of one not in attainment is near to the `viññāṇa` of one not in attainment; the `viññāṇa` of one in attainment is near to the `viññāṇa` of one in attainment. `viññāṇa` with corrupting influences is near to `viññāṇa` with corrupting influences; `viññāṇa` without corrupting influences is near to `viññāṇa` without corrupting influences — this is called `viññāṇa` that is near. Or else `viññāṇa` is to be seen as far or near in relation to this or that `viññāṇa`.
 
 End of the discourse analysis.
 </TabItem>
@@ -1051,7 +1090,7 @@ Among these, what is coarse and subtle `saññā`?
 30.2 Paṭighasamphassajā saññā oḷārikā, adhivacanasamphassajā saññā sukhumā.  
 🚹⨀⓪(paṭigha) 🚹⨂①🆎(samphassa+ja) 🚹⨂①🆎(saññā+a) 🚹⨂①(oḷārika) 🚻⨀⓪(adhivacana) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(saññā) 🚺⨀①(sukhuma)  
 aversion | produced by contact | apperception | coarse | term | produced by contact | apperception | fine  
-`saññā` born of impingement-contact is coarse; `saññā` born of designation-contact is subtle.
+`saññā` born of sensory-impact contact is coarse; `saññā` born of designation-contact is subtle.
 
 30.3 Akusalā saññā oḷārikā, kusalābyākatā saññā sukhumā.  
 🚹⨂①🆎(na+kusala) 🚹⨂①🆎(saññā+a) 🚹⨂①(oḷārika) 🚹⨂①(kusalā) 🚹⨂①🔽(ta)(byākata) 🚹⨂①🆎(saññā+a) 🚹⨂①(sukhuma)  
@@ -1435,7 +1474,7 @@ Whatever `viññāṇa` there is — past, future, or present; internal or exter
 45.1 Tattha katamaṁ viññāṇaṁ atītaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(viññāṇa) 🚻⨀①🔽(ta)(atīta)  
 there | katamaṁ | consciousness | past  
-Therein, what `viññāṇa` is past?
+Of these, what `viññāṇa` is past?
 
 45.2 Yaṁ viññāṇaṁ atītaṁ niruddhaṁ vigataṁ vipariṇataṁ atthaṅgataṁ abbhatthaṅgataṁ uppajjitvā vigataṁ atītaṁ atītaṁsena saṅgahitaṁ, cakkhuviññāṇaṁ sotaviññāṇaṁ ghānaviññāṇaṁ jivhāviññāṇaṁ kāyaviññāṇaṁ manoviññāṇaṁ— idaṁ vuccati viññāṇaṁ atītaṁ.  
 *️⃣🤟🚻⨀①(ya) 🚻⨀①(viññāṇa) 🚻⨀①🔽(ta)(atīta) 🚻⨀①🔽(ta)(niruddha) 🚻⨀①🔽(ta)(vigata) 🚻⨀①🔽(ta)(vipariṇata) 🚻⨀①🔽(ta)🆎(atthaṁ+gata) 🚻⨀①(abbhattha) 🚻⨀①🔽(ta)(gata) 🔽(tvā)(uppajjati) 🚻⨀①🔽(ta)(vigata) 🚻⨀①🔽(ta)(atīta) 🚹⨀③🆎(atīta+aṁsa) 🚻⨀①🔽(ita)(saṅgahita) 🚻⨀①🆎(cakkhu+viññāṇa) 🚻⨀①🆎(sota+viññāṇa) 🚻⨀①🆎(ghāna+viññāṇa) 🚻⨀①🆎(jivhā+viññāṇa) 🚻⨀①🆎(kāya+viññāṇa) 🚻⨀①🆎(mano+viññāṇa) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(viññāṇa) 🚻⨀①🔽(ta)(atīta)  
@@ -1445,7 +1484,7 @@ Whatever `viññāṇa` is past, ceased, gone away, changed, set, completely set
 46.1 Tattha katamaṁ viññāṇaṁ anāgataṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(viññāṇa) 🚻⨀①🔽(ta)🆎(na+āgata)  
 there | katamaṁ | consciousness | not come  
-Therein, what `viññāṇa` is future?
+Of these, what `viññāṇa` is future?
 
 46.2 Yaṁ viññāṇaṁ ajātaṁ abhūtaṁ asañjātaṁ anibbattaṁ anabhinibbattaṁ apātubhūtaṁ anuppannaṁ asamuppannaṁ anuṭṭhitaṁ asamuṭṭhitaṁ anāgataṁ anāgataṁsena saṅgahitaṁ, cakkhuviññāṇaṁ sotaviññāṇaṁ ghānaviññāṇaṁ jivhāviññāṇaṁ kāyaviññāṇaṁ manoviññāṇaṁ— idaṁ vuccati viññāṇaṁ anāgataṁ.  
 *️⃣🤟🚻⨀①(ya) 🚻⨀①(viññāṇa) 🚻⨀①🔽(ta)🆎(na+jāta) 🚻⨀①🔽(ta)🆎(na+bhūta) 🚻⨀①🔽(ta)🆎(na+sañjāta) 🚻⨀①🔽(ta)🆎(na+nibbatta) ⏏️(na) 🚻⨀①🔽(ta)(abhinibbatta) 🚻⨀①🔽(ta)🆎(na+pātubhūta) 🚻⨀①🔽(na)🆎(na+uppanna) 🚻⨀①🔽(na)🆎(na+samuppanna) 🚻⨀①🔽(ita)(anuṭṭhita) ⏏️(na) 🚻⨀①🔽(ita)(samuṭṭhita) 🚻⨀①🔽(ta)🆎(na+āgata) 🚹⨀③🆎(anāgata+aṁsa) 🚻⨀①🔽(ita)(saṅgahita) 🚻⨀①🆎(cakkhu+viññāṇa) 🚻⨀①🆎(sota+viññāṇa) 🚻⨀①🆎(ghāna+viññāṇa) 🚻⨀①🆎(jivhā+viññāṇa) 🚻⨀①🆎(kāya+viññāṇa) 🚻⨀①🆎(mano+viññāṇa) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(viññāṇa) 🚻⨀①🔽(ta)🆎(na+āgata)  
@@ -1455,7 +1494,7 @@ Whatever `viññāṇa` is unborn, unbecome, unproduced, unarisen into existence
 47.1 Tattha katamaṁ viññāṇaṁ paccuppannaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(viññāṇa) 🚻⨀①🔽(na)(paccuppanna)  
 there | katamaṁ | consciousness | present  
-Therein, what `viññāṇa` is present?
+Of these, what `viññāṇa` is present?
 
 47.2 Yaṁ viññāṇaṁ jātaṁ bhūtaṁ sañjātaṁ nibbattaṁ abhinibbattaṁ pātubhūtaṁ uppannaṁ samuppannaṁ uṭṭhitaṁ samuṭṭhitaṁ paccuppannaṁ paccuppannaṁsena saṅgahitaṁ, cakkhuviññāṇaṁ sotaviññāṇaṁ ghānaviññāṇaṁ jivhāviññāṇaṁ kāyaviññāṇaṁ manoviññāṇaṁ— idaṁ vuccati viññāṇaṁ paccuppannaṁ.  
 *️⃣🤟🚻⨀①(ya) 🚻⨀①(viññāṇa) 🚻⨀①🔽(ta)(jāta) 🚻⨀①🔽(ta)(bhūta) 🚻⨀①🔽(ta)(sañjāta) 🚻⨀①🔽(anta)(nibbattanta) 🚻⨀①🔽(ta)(abhinibbatta) 🚻⨀①🔽(ta)🆎(pātu+bhūta) 🚻⨀①🔽(na)(uppanna) 🚻⨀①🔽(na)(samuppanna) 🚻⨀①🔽(ita)(uṭṭhita) 🚻⨀①🔽(ita)(samuṭṭhita) 🚻⨀①🔽(na)(paccuppanna) 🚹⨀③🆎(paccuppanna+aṁsa) 🚻⨀①🔽(ita)(saṅgahita) 🚻⨀①🆎(cakkhu+viññāṇa) 🚻⨀①🆎(sota+viññāṇa) 🚻⨀①🆎(ghāna+viññāṇa) 🚻⨀①🆎(jivhā+viññāṇa) 🚻⨀①🆎(kāya+viññāṇa) 🚻⨀①🆎(mano+viññāṇa) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(viññāṇa) 🚻⨀①🔽(na)(paccuppanna)  
@@ -1467,7 +1506,7 @@ Whatever `viññāṇa` is born, become, produced, arisen into existence, fully 
 48.1 Tattha katamaṁ viññāṇaṁ ajjhattaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(viññāṇa) 🚻⨀①(ajjhatta)  
 there | katamaṁ | consciousness | self  
-Therein, what `viññāṇa` is self?
+Of these, what `viññāṇa` is self?
 
 48.2 Yaṁ viññāṇaṁ tesaṁ tesaṁ sattānaṁ ajjhattaṁ paccattaṁ niyakaṁ pāṭipuggalikaṁ upādinnaṁ, cakkhuviññāṇaṁ sotaviññāṇaṁ ghānaviññāṇaṁ jivhāviññāṇaṁ kāyaviññāṇaṁ manoviññāṇaṁ— idaṁ vuccati viññāṇaṁ ajjhattaṁ.  
 *️⃣🤟🚻⨀①(ya) 🚻⨀①(viññāṇa) *️⃣🤟🚻⨂④(ta) *️⃣🤟🚻⨂④(ta) 🚻⨂④🔽(ta)(satta) 🚻⨀①(ajjhatta) 🚻⨀①(paccatta) 🚻⨀①(niyaka) 🚻⨀①(pāṭipuggalika) 🚻⨀①🔽(na)(upādinna) 🚻⨀①🆎(cakkhu+viññāṇa) 🚻⨀①🆎(sota+viññāṇa) 🚻⨀①🆎(ghāna+viññāṇa) 🚻⨀①🆎(jivhā+viññāṇa) 🚻⨀①🆎(kāya+viññāṇa) 🚻⨀①🆎(mano+viññāṇa) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(viññāṇa) 🚻⨀①(ajjhatta)  
@@ -1477,7 +1516,7 @@ Whatever `viññāṇa` belongs to these or those beings internally, individuall
 49.1 Tattha katamaṁ viññāṇaṁ bahiddhā?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(viññāṇa) 🚺⨀①(bahiddha)  
 there | katamaṁ | consciousness | external  
-Therein, what `viññāṇa` is external?
+Of these, what `viññāṇa` is external?
 
 49.2 Yaṁ viññāṇaṁ tesaṁ tesaṁ parasattānaṁ parapuggalānaṁ ajjhattaṁ paccattaṁ niyakaṁ pāṭipuggalikaṁ upādinnaṁ, cakkhuviññāṇaṁ sotaviññāṇaṁ ghānaviññāṇaṁ jivhāviññāṇaṁ kāyaviññāṇaṁ manoviññāṇaṁ— idaṁ vuccati viññāṇaṁ bahiddhā.  
 *️⃣🤟🚻⨀①(ya) 🚻⨀①(viññāṇa) *️⃣🤟🚻⨂④(ta) *️⃣🤟🚻⨂④(ta) 🚹⨂④🆎(para+satta) 🚹⨂④🆎(para+puggala) 🚻⨀①(ajjhatta) 🚻⨀①(paccatta) 🚻⨀①(niyaka) 🚻⨀①(pāṭipuggalika) 🚻⨀①🔽(na)(upādinna) 🚻⨀①🆎(cakkhu+viññāṇa) 🚻⨀①🆎(sota+viññāṇa) 🚻⨀①🆎(ghāna+viññāṇa) 🚻⨀①🆎(jivhā+viññāṇa) 🚻⨀①🆎(kāya+viññāṇa) 🚻⨀①🆎(mano+viññāṇa) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(viññāṇa) 🚺⨀①(bahiddha)  
@@ -1489,7 +1528,7 @@ Whatever `viññāṇa` belongs to these or those other beings or other persons 
 50.1 Tattha katamaṁ viññāṇaṁ oḷārikaṁ sukhumaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(viññāṇa) 🚻⨀①(oḷārika) 🚻⨀①(sukhuma)  
 there | katamaṁ | consciousness | coarse | fine  
-Therein, what `viññāṇa` is gross or subtle?
+Of these, what `viññāṇa` is gross or subtle?
 
 50.2 Akusalaṁ viññāṇaṁ oḷārikaṁ, kusalābyākatā viññāṇā sukhumā.  
 🚻⨀①🆎(na+kusala) 🚻⨀①(viññāṇa) 🚻⨀①(oḷārika) 🚺⨀①(kusala) 🚺⨀①🔽(ta)(byākata) 🚺⨀①(viññāṇa) 🚺⨀①(sukhuma)  
@@ -1531,7 +1570,7 @@ Or else `viññāṇa` is to be seen as gross or subtle in relation to this or t
 51.1 Tattha katamaṁ viññāṇaṁ hīnaṁ paṇītaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(viññāṇa) 🚻⨀①🔽(na)(hīna) 🚻⨀①🔽(ta)(paṇīta)  
 there | katamaṁ | consciousness | low | fine  
-Therein, what `viññāṇa` is inferior or refined?
+Of these, what `viññāṇa` is inferior or refined?
 
 51.2 Akusalaṁ viññāṇaṁ hīnaṁ, kusalābyākatā viññāṇā paṇītā.  
 🚻⨀①🆎(na+kusala) 🚻⨀①(viññāṇa) 🚻⨀①🔽(na)(hīna) 🚺⨀①(kusala) 🚺⨀①🔽(ta)(byākata) 🚺⨀①(viññāṇa) 🚺⨀①🔽(ta)(paṇīta)  
@@ -1573,7 +1612,7 @@ Or else `viññāṇa` is to be seen as inferior or refined in relation to this 
 52.1 Tattha katamaṁ viññāṇaṁ dūre?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(viññāṇa) 🚻⨀⑦(dūra)  
 there | katamaṁ | consciousness | far away  
-Therein, what `viññāṇa` is far?
+Of these, what `viññāṇa` is far?
 
 52.2 Akusalaṁ viññāṇaṁ kusalābyākatehi viññāṇehi dūre; kusalābyākatā viññāṇā akusalā viññāṇā dūre; kusalaṁ viññāṇaṁ akusalābyākatehi viññāṇehi dūre; akusalābyākatā viññāṇā kusalā viññāṇā dūre; abyākataṁ viññāṇaṁ kusalākusalehi viññāṇehi dūre; kusalākusalā viññāṇā abyākatā viññāṇā dūre.  
 🚻⨀①🆎(na+kusala) 🚻⨀①(viññāṇa) 🚺⨀①(kusala) 🚹⨂③🔽(ta)(byākata) 🚹⨂③(viññāṇa) 🚻⨂②(dūra) 🚻⨂①(kusala) 🚻⨂①🔽(ta)(byākata) 🚻⨂①(viññāṇa) 🚻⨂①🆎(na+kusala) 🚻⨂①(viññāṇa) 🚻⨂②(dūra) 🚻⨀①(kusala) 🚻⨀①(viññāṇa) 🚺⨀①🆎(na+kusala) 🚹⨂③🔽(ta)(byākata) 🚹⨂③(viññāṇa) 🚻⨂②(dūra) 🚻⨂①🆎(na+kusala) 🚻⨂①🔽(ta)(byākata) 🚻⨂①(viññāṇa) 🚻⨂①(kusala) 🚻⨂①(viññāṇa) 🚻⨂②(dūra) 🚻⨀①🔽(ta)🆎(na+byākata) 🚻⨀①(viññāṇa) 🚻⨂③🆎(kusala+akusala) 🚻⨂③(viññāṇa) 🚻⨂②(dūra) 🚻⨂①🆎(kusala+akusala) 🚻⨂①(viññāṇa) 🚻⨂①🔽(ta)🆎(na+byākata) 🚻⨂①(viññāṇa) 🚻⨂②(dūra)  
@@ -1598,7 +1637,7 @@ with defilement | consciousness | without defilement | consciousness | far away 
 53.1 Tattha katamaṁ viññāṇaṁ santike?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(viññāṇa) 🚻⨀⑦🔽(ika)(santika)  
 there | katamaṁ | consciousness | near  
-Therein, what `viññāṇa` is near?
+Of these, what `viññāṇa` is near?
 
 53.2 Akusalaṁ viññāṇaṁ akusalassa viññāṇassa santike; kusalaṁ viññāṇaṁ kusalassa viññāṇassa santike; abyākataṁ viññāṇaṁ abyākatassa viññāṇassa santike.  
 🚻⨀①🆎(na+kusala) 🚻⨀①(viññāṇa) 🚻⨀④🆎(na+kusala) 🚻⨀④(viññāṇa) 🚻⨀⑦🔽(ika)(santika) 🚻⨀①(kusala) 🚻⨀①(viññāṇa) 🚻⨀④(kusala) 🚻⨀④(viññāṇa) 🚻⨀⑦🔽(ika)(santika) 🚻⨀①🔽(ta)🆎(na+byākata) 🚻⨀①(viññāṇa) 🚻⨀④🔽(ta)🆎(na+byākata) 🚻⨀④(viññāṇa) 🚻⨀⑦🔽(ika)(santika)  
@@ -1638,21 +1677,21 @@ End of the discourse analysis.
 <TabItem label="My Translation">
 (32.)
 
-The five `khandha`s: the `khandha` of `rūpa`, the `khandha` of `vedanā`, the `khandha` of `saññā`, the `khandha` of `saṅkhāra`s, and the `khandha` of `viññāṇa`.
+The five `khandha`s: the `khandha` of `rūpa`, the `khandha` of `vedanā`, the `khandha` of `saññā` (apperception), the `khandha` of `saṅkhāra`s (mental construction), and the `khandha` of `viññāṇa`.
 
 #### The collection of form
 
 (33.)
 
-Therein, what is the `khandha` of `rūpa`? In one way, the `khandha` of `rūpa`: all `rūpa` is not a root, without a root, dissociated from roots, having a cause, constructed, `rūpa`, mundane, with corrupting influences, liable to `saṁyojaniyaṁ`s (bonds), liable to knots, liable to `ogha`s (floods), liable to `yoga`s (yokes), liable to `nīvaraṇa`s (hindrances), liable to `parāmāsa` (misapprehension), liable to `upādāna` (fuel), liable to `sāsava` (defilement), indeterminate, without an object, not a `cetasika` (mental factor), dissociated from `citta` (mind), neither resultant nor having resultant nature, undefiled and liable to `āsava` (defilement), not with initial and sustained thought, not without initial thought and with sustained thought only, without initial thought and without sustained thought, not accompanied by rapture, not accompanied by pleasure, not accompanied by `upekkhā` (equanimity), to be abandoned neither by seeing nor by `bhāvanā` (mental cultivation), having roots to be abandoned neither by seeing nor by `bhāvanā`, leading neither to accumulation nor to dispersal, pertaining neither to learners nor to non-learners, limited, sense-sphere, not form-sphere, not formless-sphere, included, not unincluded, unfixed, not leading out, arisen, cognisable by the six consciousnesses, `anicca` (impermanent), and overcome by ageing. Thus in one way is the `khandha` of `rūpa`.
+Of these, what is the `khandha` of `rūpa`? In one way, the `khandha` of `rūpa`: all `rūpa` is not a root, without a root, dissociated from roots, having a cause, `saṅkhata` (mental construction), `rūpa`, `lokiya` (of the world), with corrupting influences, liable to `saṁyojaniyaṁ`s (bonds), liable to knots, liable to `ogha`s (floods), liable to `yoga`s (yokes), liable to `nīvaraṇa`s (hindrances), liable to `parāmāsa` (misapprehension), liable to `upādāna` (fuel), liable to `āsava`s (defilements), indeterminate, without an object, not a `cetasika` (mental factor), dissociated from `citta` (mind), neither resultant nor having resultant nature, undefiled and liable to `āsava` (defilement), not with initial and sustained thought, not without initial thought and with sustained thought only, without initial thought and without sustained thought, not accompanied by `pīti` (joy), not accompanied by pleasure, not accompanied by `upekkhā` (equanimity), to be abandoned neither by seeing nor by `bhāvanā` (mental cultivation), having roots to be abandoned neither by seeing nor by `bhāvanā`, leading neither to accumulation nor to dispersal, pertaining neither to learners nor to non-learners, limited, sense-sphere, not form-sphere, not formless-sphere, included, not unincluded, unfixed, not leading out, arisen, cognisable by the six consciousnesses, `anicca` (impermanent), and overcome by ageing. Thus in one way is the `khandha` of `rūpa`.
 
-In two ways, the `khandha` of `rūpa`: some `rūpa` is derived, some `rūpa` is not derived. Some `rūpa` is fuel-derived, some `rūpa` is not fuel-derived. Some `rūpa` is fuel-derived and liable to `upādāna`, some `rūpa` is not fuel-derived and liable to `upādāna`. Some `rūpa` is visible, some `rūpa` is invisible. Some `rūpa` is impinging, some `rūpa` is non-impinging. Some `rūpa` is an `indriya`, some `rūpa` is not a `indriya`. Some `rūpa` is a `mahābhūta`, some `rūpa` is not a `mahābhūta`. Some `rūpa` is intimation, some `rūpa` is not intimation. Some `rūpa` is originated by mind, some `rūpa` is not originated by mind. Some `rūpa` arises together with mind, some `rūpa` does not arise together with mind. Some `rūpa` follows mind, some `rūpa` does not follow mind. Some `rūpa` is internal, some `rūpa` is external. Some `rūpa` is gross, some `rūpa` is subtle. Some `rūpa` is far, some `rūpa` is near… some `rūpa` is edible food, some `rūpa` is not edible food. Thus in two ways is the `khandha` of `rūpa`.
+In two ways, the `khandha` of `rūpa`: some `rūpa` is derived, some `rūpa` is not derived. Some `rūpa` is fuel-derived, some `rūpa` is not fuel-derived. Some `rūpa` is fuel-derived and liable to `upādāna`, some `rūpa` is not fuel-derived and liable to `upādāna`. Some `rūpa` is visible, some `rūpa` is invisible. Some `rūpa` is resistant, some `rūpa` is non-resistant. Some `rūpa` is an `indriya` (faculty), some `rūpa` is not a `indriya`. Some `rūpa` is a `mahābhūta`, some `rūpa` is not a `mahābhūta`. Some `rūpa` is intimation, some `rūpa` is not intimation. Some `rūpa` is originated by mind, some `rūpa` is not originated by mind. Some `rūpa` arises together with mind, some `rūpa` does not arise together with mind. Some `rūpa` follows mind, some `rūpa` does not follow mind. Some `rūpa` is internal, some `rūpa` is external. Some `rūpa` is gross, some `rūpa` is subtle. Some `rūpa` is far, some `rūpa` is near… some `rūpa` is edible food, some `rūpa` is not edible food. Thus in two ways is the `khandha` of `rūpa`.
 
 (As analysed in the chapter on `rūpa`, so it is to be analysed here.)
 
 In three ways, the `khandha` of `rūpa`: whatever `rūpa` is internal is derived; whatever `rūpa` is external, some is derived and some is not derived. Whatever `rūpa` is internal is fuel-derived; whatever `rūpa` is external, some is fuel-derived and some is not fuel-derived. Whatever `rūpa` is internal is fuel-derived and liable to `upādāna`; whatever `rūpa` is external, some is fuel-derived and liable to `upādāna` and some is not fuel-derived and liable to `upādāna`… whatever `rūpa` is internal is not edible food; whatever `rūpa` is external, some is edible food and some is not edible food. Thus in three ways is the `khandha` of `rūpa`.
 
-In four ways, the `khandha` of `rūpa`: whatever `rūpa` is derived, some is fuel-derived and some is not fuel-derived; whatever `rūpa` is not derived, some is fuel-derived and some is not fuel-derived. Whatever `rūpa` is derived, some is fuel-derived and liable to `upādāna` and some is not fuel-derived and liable to `upādāna`; whatever `rūpa` is not derived, some is fuel-derived and liable to `upādāna` and some is not fuel-derived and liable to `upādāna`. Whatever `rūpa` is derived, some is impinging and some is non-impinging; whatever `rūpa` is not derived, some is impinging and some is non-impinging. Whatever `rūpa` is derived, some is gross and some is subtle; whatever `rūpa` is not derived, some is gross and some is subtle. Whatever `rūpa` is derived, some is far and some is near; whatever `rūpa` is not derived, some is far and some is near… seen, heard, sensed, and cognised `rūpa`. Thus in four ways is the `khandha` of `rūpa`.
+In four ways, the `khandha` of `rūpa`: whatever `rūpa` is derived, some is fuel-derived and some is not fuel-derived; whatever `rūpa` is not derived, some is fuel-derived and some is not fuel-derived. Whatever `rūpa` is derived, some is fuel-derived and liable to `upādāna` and some is not fuel-derived and liable to `upādāna`; whatever `rūpa` is not derived, some is fuel-derived and liable to `upādāna` and some is not fuel-derived and liable to `upādāna`. Whatever `rūpa` is derived, some is resistant and some is non-resistant; whatever `rūpa` is not derived, some is resistant and some is non-resistant. Whatever `rūpa` is derived, some is gross and some is subtle; whatever `rūpa` is not derived, some is gross and some is subtle. Whatever `rūpa` is derived, some is far and some is near; whatever `rūpa` is not derived, some is far and some is near… seen, heard, sensed, and cognised `rūpa`. Thus in four ways is the `khandha` of `rūpa`.
 
 In five ways, the `khandha` of `rūpa`: the earth `dhātu` (component), the water `dhātu`, the heat `dhātu`, the wind `dhātu`, and whatever `rūpa` is derived. Thus in five ways is the `khandha` of `rūpa`.
 
@@ -1674,7 +1713,7 @@ This is called the `rūpa` `khandha`.
 
 (34.)
 
-Therein, what is the `vedanā` `khandha`? In one way, the `vedanā` `khandha` is associated with `phassa`.
+Of these, what is the `vedanā` `khandha`? In one way, the `vedanā` `khandha` is associated with `phassa`.
 
 In two ways, the `vedanā` `khandha` is with roots or without roots.
 
@@ -1706,7 +1745,7 @@ In three ways, the `vedanā` `khandha` is result, subject to yielding results, o
 
 In one way, the `vedanā` `khandha` is associated with `phassa`.
 
-In two ways, the `vedanā` `khandha` is associated with roots or dissociated from roots … not a root and with roots, or not a root and without roots. It is mundane or supramundane. It is to be cognised by some or not to be cognised by some. It is subject to corrupting influences or not subject to corrupting influences. It is associated with corrupting influences or dissociated from corrupting influences. It is dissociated from corrupting influences and subject to corrupting influences, or dissociated from corrupting influences and not subject to corrupting influences. It is liable to `saññojana`s (bonds) or not liable to `saññojana`s. It is associated with `saññojana`s or dissociated from `saññojana`s. It is dissociated from `saññojana`s and liable to `saññojana`s, or dissociated from `saññojana`s and not liable to `saññojana`s. It is liable to knots or not liable to knots. It is associated with knots or dissociated from knots. It is dissociated from knots and liable to knots, or dissociated from knots and not liable to knots. It is liable to `ogha`s or not liable to `ogha`s. It is associated with `ogha`s or dissociated from `ogha`s. It is dissociated from `ogha`s and liable to `ogha`s, or dissociated from `ogha`s and not liable to `ogha`s. It is liable to `yoga`s or not liable to `yoga`s. It is associated with `yoga`s or dissociated from `yoga`s. It is dissociated from `yoga`s and liable to `yoga`s, or dissociated from `yoga`s and not liable to `yoga`s. It is liable to `nīvaraṇa`s or not liable to `nīvaraṇa`s. It is associated with `nīvaraṇa`s or dissociated from `nīvaraṇa`s. It is dissociated from `nīvaraṇa`s and liable to `nīvaraṇa`s, or dissociated from `nīvaraṇa`s and not liable to `nīvaraṇa`s. It is liable to `parāmāsa` or not liable to `parāmāsa`. It is associated with `parāmāsa` or dissociated from `parāmāsa`. It is dissociated from `parāmāsa` and liable to `parāmāsa`, or dissociated from `parāmāsa` and not liable to `parāmāsa`. It is grasped at or not grasped at. It is liable to `upādāna` or not liable to `upādāna`. It is associated `upādāna` or dissociated from `upādāna`. It is dissociated from `upādāna` and liable to `upādāna`, or dissociated from `upādāna` and not liable to `upādāna`. It is liable to defilement or not liable to defilement. It is defiled or undefiled. It is associated with `kilesa`s (defilements) or dissociated from defilements. It is dissociated from defilements and liable to defilement, or dissociated from defilements and not liable to defilement. It is to be abandoned by seeing or not to be abandoned by seeing. It is to be abandoned by `bhāvanā` or not to be abandoned by `bhāvanā`. It has roots to be abandoned by seeing or does not have roots to be abandoned by seeing. It has roots to be abandoned by `bhāvanā` or does not have roots to be abandoned by `bhāvanā`. It is with applied thought or without applied thought. It is with sustained thought or without sustained thought. It is with joy or without joy. It is accompanied by joy or not accompanied by joy. It is sensual-sphere or not sensual-sphere. It is form-sphere or not form-sphere. It is formless-sphere or not formless-sphere. It is included or unincluded. It is leading out or not leading out. It is fixed or unfixed. It is surpassable or unsurpassable. It is with conflict or without conflict.
+In two ways, the `vedanā` `khandha` is associated with roots or dissociated from roots … not a root and with roots, or not a root and without roots. It is `lokiya` or `lokuttara` (beyond the world). It is to be cognised by some or not to be cognised by some. It is subject to corrupting influences or not subject to corrupting influences. It is associated with corrupting influences or dissociated from corrupting influences. It is dissociated from corrupting influences and subject to corrupting influences, or dissociated from corrupting influences and not subject to corrupting influences. It is liable to `saññojana`s (bonds) or not liable to `saññojana`s. It is associated with `saññojana`s or dissociated from `saññojana`s. It is dissociated from `saññojana`s and liable to `saññojana`s, or dissociated from `saññojana`s and not liable to `saññojana`s. It is liable to knots or not liable to knots. It is associated with knots or dissociated from knots. It is dissociated from knots and liable to knots, or dissociated from knots and not liable to knots. It is liable to `ogha`s or not liable to `ogha`s. It is associated with `ogha`s or dissociated from `ogha`s. It is dissociated from `ogha`s and liable to `ogha`s, or dissociated from `ogha`s and not liable to `ogha`s. It is liable to `yoga`s or not liable to `yoga`s. It is associated with `yoga`s or dissociated from `yoga`s. It is dissociated from `yoga`s and liable to `yoga`s, or dissociated from `yoga`s and not liable to `yoga`s. It is liable to `nīvaraṇa`s or not liable to `nīvaraṇa`s. It is associated with `nīvaraṇa`s or dissociated from `nīvaraṇa`s. It is dissociated from `nīvaraṇa`s and liable to `nīvaraṇa`s, or dissociated from `nīvaraṇa`s and not liable to `nīvaraṇa`s. It is liable to `parāmāsa` or not liable to `parāmāsa`. It is associated with `parāmāsa` or dissociated from `parāmāsa`. It is dissociated from `parāmāsa` and liable to `parāmāsa`, or dissociated from `parāmāsa` and not liable to `parāmāsa`. It is grasped at or not grasped at. It is liable to `upādāna` or not liable to `upādāna`. It is associated `upādāna` or dissociated from `upādāna`. It is dissociated from `upādāna` and liable to `upādāna`, or dissociated from `upādāna` and not liable to `upādāna`. It is liable to defilement or not liable to defilement. It is defiled or undefiled. It is associated with `kilesa`s (defilements) or dissociated from defilements. It is dissociated from defilements and liable to defilement, or dissociated from defilements and not liable to defilement. It is to be abandoned by seeing or not to be abandoned by seeing. It is to be abandoned by `bhāvanā` or not to be abandoned by `bhāvanā`. It has roots to be abandoned by seeing or does not have roots to be abandoned by seeing. It has roots to be abandoned by `bhāvanā` or does not have roots to be abandoned by `bhāvanā`. It is with applied thought or without applied thought. It is with sustained thought or without sustained thought. It is with joy or without joy. It is accompanied by joy or not accompanied by joy. It is sensual-sphere or not sensual-sphere. It is form-sphere or not form-sphere. It is formless-sphere or not formless-sphere. It is included or unincluded. It is leading out or not leading out. It is fixed or unfixed. It is surpassable or unsurpassable. It is with conflict or without conflict.
 
 In three ways, the `vedanā` `khandha` is wholesome, unwholesome, or indeterminate …. Thus in ten ways is the `vedanā` `khandha`.
 
@@ -1740,7 +1779,7 @@ In three ways, the `vedanā` `khandha` is wholesome, unwholesome, or indetermina
 
 In one way, the `vedanā` `khandha` is associated with `phassa`.
 
-In two ways, the `vedanā` `khandha` is not a root and with roots, or not a root and without roots. There is the mundane, there is the supramundane. There is that cognisable by something, there is that not cognisable by something. There is that with corrupting influences, there is that without corrupting influences. There is that associated with corrupting influences, there is that dissociated from corrupting influences. There is that dissociated from corrupting influences and with corrupting influences, there is that dissociated from corrupting influences and without corrupting influences … there is that with conflict, there is that without conflict.
+In two ways, the `vedanā` `khandha` is not a root and with roots, or not a root and without roots. There is the `lokiya`, there is the `lokuttara`. There is that cognisable by something, there is that not cognisable by something. There is that with corrupting influences, there is that without corrupting influences. There is that associated with corrupting influences, there is that dissociated from corrupting influences. There is that dissociated from corrupting influences and with corrupting influences, there is that dissociated from corrupting influences and without corrupting influences … there is that with conflict, there is that without conflict.
 
 In three ways, the `vedanā` `khandha`: there is the wholesome, there is the unwholesome, there is the indeterminate …. Thus, in ten ways, the `vedanā` `khandha`.
 
@@ -1750,13 +1789,13 @@ In one way, the `vedanā` `khandha`: associated with `phassa`.
 
 In two ways, the `vedanā` `khandha`: there is that with roots, there is that without roots.
 
-In three ways, the `vedanā` `khandha`: there is the resultant, there is the phenomenon liable to give results, there is the phenomenon neither resultant nor liable to give results. There is the fuel-derived and conducive to `upādāna`, there is the not fuel-derived and conducive to `upādāna`, there is the not fuel-derived and not conducive to `upādāna`. There is the defiled and conducive to defilement, there is the undefiled and conducive to defilement, there is the undefiled and not conducive to defilement. There is that with applied thought and sustained thought, there is that without applied thought and with sustained thought only, there is that without applied thought and without sustained thought. There is that to be abandoned by seeing, there is that to be abandoned by `bhāvanā`, there is that to be abandoned neither by seeing nor by `bhāvanā`. There is that having a root to be abandoned by seeing, there is that having a root to be abandoned by `bhāvanā`, there is that having a root to be abandoned neither by seeing nor by `bhāvanā`. There is that leading to accumulation, there is that leading to dispersal, there is that leading neither to accumulation nor to dispersal. There is that of a learner, there is that of an adept, there is that neither of a learner nor of an adept. There is the limited, there is the lofty, there is the `appamaññā` (immeasurable). There is that having a limited object, there is that having a lofty object, there is that having an `appamaññā` object. There is the inferior, there is the middling, there is the superior. There is that fixed in wrongness, there is that fixed in rightness, there is the unfixed. There is that having the `magga` as object, there is that having the `magga` as root, there is that having the `magga` as dominant factor. There is the arisen, there is the unarisen, there is that bound to arise. There is the past, there is the future, there is the present. There is that having a past object, there is that having a future object, there is that having a present object. There is the self, there is the external, there is the both self and external. There is that having a self object, there is that having an external object, there is that having both self and external objects …. Thus, in ten ways, the `vedanā` `khandha`.
+In three ways, the `vedanā` `khandha`: there is the resultant, there is the phenomenon liable to give results, there is the phenomenon neither resultant nor liable to give results. There is the fuel-derived and conducive to `upādāna`, there is the not fuel-derived and conducive to `upādāna`, there is the not fuel-derived and not conducive to `upādāna`. There is the defiled and conducive to defilement, there is the undefiled and conducive to defilement, there is the undefiled and not conducive to defilement. There is that with applied thought and sustained thought, there is that without applied thought and with sustained thought only, there is that without applied thought and without sustained thought. There is that to be abandoned by seeing, there is that to be abandoned by `bhāvanā`, there is that to be abandoned neither by seeing nor by `bhāvanā`. There is that having a root to be abandoned by seeing, there is that having a root to be abandoned by `bhāvanā`, there is that having a root to be abandoned neither by seeing nor by `bhāvanā`. There is that leading to accumulation, there is that leading to dispersal, there is that leading neither to accumulation nor to dispersal. There is that of a learner, there is that of an adept, there is that neither of a learner nor of an adept. There is the limited, there is the lofty, there is the `appamāṇa` (measureless). There is that having a limited object, there is that having a lofty object, there is that having an `appamāṇa` object. There is the inferior, there is the middling, there is the superior. There is that fixed in wrongness, there is that fixed in rightness, there is the unfixed. There is that having the `magga` as object, there is that having the `magga` as root, there is that having the `magga` as dominant factor. There is the arisen, there is the unarisen, there is that bound to arise. There is the past, there is the future, there is the present. There is that having a past object, there is that having a future object, there is that having a present object. There is the self, there is the external, there is the both self and external. There is that having a self object, there is that having an external object, there is that having both self and external objects …. Thus, in ten ways, the `vedanā` `khandha`.
 
 (42.)
 
 In one way, the `vedanā` `khandha`: associated with `phassa`.
 
-In two ways, the `vedanā` `khandha`: there is that associated with roots, there is that dissociated from roots. There is that not a root yet with roots, there is that not a root and without roots. There is the mundane, there is the supramundane. There is that cognisable by something, there is that not cognisable by something. There is that with corrupting influences, there is that without corrupting influences. There is that associated with corrupting influences, there is that dissociated from corrupting influences. There is that dissociated from corrupting influences and with corrupting influences, there is that dissociated from corrupting influences and without corrupting influences. There is that conducive to `saññojana`s, there is that not conducive to `saññojana`s … there is that with conflict, there is that without conflict.
+In two ways, the `vedanā` `khandha`: there is that associated with roots, there is that dissociated from roots. There is that not a root yet with roots, there is that not a root and without roots. There is the `lokiya`, there is the `lokuttara`. There is that cognisable by something, there is that not cognisable by something. There is that with corrupting influences, there is that without corrupting influences. There is that associated with corrupting influences, there is that dissociated from corrupting influences. There is that dissociated from corrupting influences and with corrupting influences, there is that dissociated from corrupting influences and without corrupting influences. There is that conducive to `saññojana`s, there is that not conducive to `saññojana`s … there is that with conflict, there is that without conflict.
 
 In three ways, the `vedanā` `khandha`: there is that having a self object, there is that having an external object, there is that having both self and external objects …. Thus, in ten ways, the `vedanā` `khandha`.
 
@@ -1790,7 +1829,7 @@ In three ways, the `vedanā` `khandha`: there is the fuel-derived and conducive 
 
 In one way, the `vedanā` `khandha`: associated with `phassa`.
 
-In two ways, the `vedanā` `khandha`: there is the mundane, there is the supramundane.
+In two ways, the `vedanā` `khandha`: there is the `lokiya`, there is the `lokuttara`.
 
 In three ways, the `vedanā` `khandha`: there is the defiled and conducive to defilement, there is the undefiled and conducive to defilement, there is the undefiled and not conducive to defilement …. Thus, in ten ways, the `vedanā` `khandha`.
 
@@ -1840,7 +1879,7 @@ In one way, the `vedanā` `khandha`: associated with `phassa`.
 
 In two ways, the `vedanā` `khandha`: there is that associated with `saññojana`s, there is that dissociated from `saññojana`s.
 
-In three ways, the `vedanā` `khandha`: there is the limited, there is the lofty, there is the `appamaññā` …. Thus, in ten ways, the `vedanā` `khandha`.
+In three ways, the `vedanā` `khandha`: there is the limited, there is the lofty, there is the `appamāṇa` …. Thus, in ten ways, the `vedanā` `khandha`.
 
 (53.)
 
@@ -1848,7 +1887,7 @@ In one way, the `vedanā` `khandha`: associated with `phassa`.
 
 In two ways, the `vedanā` `khandha`: there is that dissociated from `saññojana`s and conducive to `saññojana`s, there is that dissociated from `saññojana`s and not conducive to `saññojana`s.
 
-In three ways, the `vedanā` `khandha`: there is that having a limited object, there is that having a lofty object, there is that having an `appamaññā` object …. Thus, in ten ways, the `vedanā` `khandha`.
+In three ways, the `vedanā` `khandha`: there is that having a limited object, there is that having a lofty object, there is that having an `appamāṇa` object …. Thus, in ten ways, the `vedanā` `khandha`.
 
 (54.)
 
@@ -1970,13 +2009,13 @@ In one way the `saññā` `khandha` is associated with `phassa`.
 
 In two ways the `saññā` `khandha` is: some has roots, some is without roots.
 
-In three ways the `saññā` `khandha` is: some is resultant, some has the nature of producing results, some is neither resultant nor has the nature of producing results. Some is fuel-derived and liable to `upādāna`, some is not fuel-derived and liable to `upādāna`, some is neither fuel-derived nor liable to `upādāna`. Some is defiled and subject to defilement, some is undefiled and subject to defilement, some is undefiled and not subject to defilement. Some is with applied thought and sustained thought, some is without applied thought and with only sustained thought, some is without applied thought and without sustained thought. Some is accompanied by joy, some is accompanied by pleasure, some is accompanied by `upekkhā`. Some is to be abandoned by seeing, some is to be abandoned by `bhāvanā`, some is to be abandoned neither by seeing nor by `bhāvanā`. Some has roots to be abandoned by seeing, some has roots to be abandoned by `bhāvanā`, some has roots to be abandoned neither by seeing nor by `bhāvanā`. Some leads to accumulation, some leads to dispersal, some leads neither to accumulation nor to dispersal. Some belongs to a trainee, some belongs to one beyond training, some belongs to neither a trainee nor one beyond training. Some is limited, some is lofty, some is `appamaññā`. Some has a limited object, some has a lofty object, some has an `appamaññā` object. Some is inferior, some is middling, some is superior. Some is fixed with wrongness, some is fixed with rightness, some is not fixed. Some has the `magga` as its object, some has the `magga` as its root, some has the `magga` as its predominant influence. Some is arisen, some is unarisen, some is bound to arise. Some is past, some is future, some is present. Some has a past object, some has a future object, some has a present object. Some is self, some is external, some is both self and external. Some has a self object, some has an external object, some has both a self and external object…. Thus the `saññā` `khandha` is tenfold.
+In three ways the `saññā` `khandha` is: some is resultant, some has the nature of producing results, some is neither resultant nor has the nature of producing results. Some is fuel-derived and liable to `upādāna`, some is not fuel-derived and liable to `upādāna`, some is neither fuel-derived nor liable to `upādāna`. Some is defiled and subject to defilement, some is undefiled and subject to defilement, some is undefiled and not subject to defilement. Some is with applied thought and sustained thought, some is without applied thought and with only sustained thought, some is without applied thought and without sustained thought. Some is accompanied by joy, some is accompanied by pleasure, some is accompanied by `upekkhā`. Some is to be abandoned by seeing, some is to be abandoned by `bhāvanā`, some is to be abandoned neither by seeing nor by `bhāvanā`. Some has roots to be abandoned by seeing, some has roots to be abandoned by `bhāvanā`, some has roots to be abandoned neither by seeing nor by `bhāvanā`. Some leads to accumulation, some leads to dispersal, some leads neither to accumulation nor to dispersal. Some belongs to a trainee, some belongs to one beyond training, some belongs to neither a trainee nor one beyond training. Some is limited, some is lofty, some is `appamāṇa`. Some has a limited object, some has a lofty object, some has an `appamāṇa` object. Some is inferior, some is middling, some is superior. Some is fixed with wrongness, some is fixed with rightness, some is not fixed. Some has the `magga` as its object, some has the `magga` as its root, some has the `magga` as its predominant influence. Some is arisen, some is unarisen, some is bound to arise. Some is past, some is future, some is present. Some has a past object, some has a future object, some has a present object. Some is self, some is external, some is both self and external. Some has a self object, some has an external object, some has both a self and external object…. Thus the `saññā` `khandha` is tenfold.
 
 (65.)
 
 In one way the `saññā` `khandha` is associated with `phassa`.
 
-In two ways the `saññā` `khandha` is: some is associated with roots, some is dissociated from roots. Some is not a root yet has roots, some is not a root and is without roots. Some is mundane, some is supramundane. Some is cognisable by something, some is not cognisable by something. Some is subject to corrupting influences, some is free from corrupting influences. Some is associated with corrupting influences, some is dissociated from corrupting influences. Some is dissociated from corrupting influences yet subject to corrupting influences, some is dissociated from corrupting influences and free from corrupting influences. Some is liable to `saññojana`s, some is not liable to `saññojana`s. Some is associated with `saññojana`s, some is dissociated from `saññojana`s. Some is dissociated from `saññojana`s yet liable to `saññojana`s, some is dissociated from `saññojana`s and not liable to `saññojana`s. Some is liable to knots, some is not liable to knots. Some is associated with knots, some is dissociated from knots. Some is dissociated from knots yet liable to knots, some is dissociated from knots and not liable to knots. Some is liable to `ogha`s, some is not liable to `ogha`s. Some is associated with `ogha`s, some is dissociated from `ogha`s. Some is dissociated from `ogha`s yet liable to `ogha`s, some is dissociated from `ogha`s and not liable to `ogha`s. Some is liable to `yoga`s, some is not liable to `yoga`s. Some is associated with `yoga`s, some is dissociated from `yoga`s. Some is dissociated from `yoga`s yet liable to `yoga`s, some is dissociated from `yoga`s and not liable to `yoga`s. Some is liable to `nīvaraṇa`s, some is not liable to `nīvaraṇa`s. Some is associated with `nīvaraṇa`s, some is dissociated from `nīvaraṇa`s. Some is dissociated from `nīvaraṇa`s yet liable to `nīvaraṇa`s, some is dissociated from `nīvaraṇa`s and not liable to `nīvaraṇa`s. Some is misapprehended, some is not misapprehended. Some is associated with `parāmāsa`, some is dissociated from `parāmāsa`. Some is dissociated from `parāmāsa` yet misapprehended, some is dissociated from `parāmāsa` and not misapprehended. Some is fuel-derived, some is not fuel-derived. Some is liable to `upādāna`, some is not liable to `upādāna`. There is that associated `upādāna`, and there is that dissociated from `upādāna`. There is that dissociated from `upādāna` and liable to `upādāna`, and there is that dissociated from `upādāna` and not liable to `upādāna`. There is that subject to defilement, and there is that not subject to defilement. There is that defiled, and there is that not defiled. There is that associated with defilement, and there is that dissociated from defilement. There is that dissociated from defilement and subject to defilement, and there is that dissociated from defilement and not subject to defilement. There is that to be abandoned by seeing, and there is that not to be abandoned by seeing. There is that to be abandoned by `bhāvanā`, and there is that not to be abandoned by `bhāvanā`. There is that having roots to be abandoned by seeing, and there is that not having roots to be abandoned by seeing. There is that having roots to be abandoned by `bhāvanā`, and there is that not having roots to be abandoned by `bhāvanā`. There is that with applied thought, and there is that without applied thought. There is that with sustained thought, and there is that without sustained thought. There is that with joy, and there is that without joy. There is that accompanied by joy, and there is that not accompanied by joy. There is that accompanied by pleasantness, and there is that not accompanied by pleasantness. There is that accompanied by `upekkhā`, and there is that not accompanied by `upekkhā`. There is that belonging to the sensual realm, and there is that not belonging to the sensual realm. There is that belonging to the `rūpa` realm, and there is that not belonging to the `rūpa` realm. There is that belonging to the formless realm, and there is that not belonging to the formless realm. There is that included, and there is that not included. There is that leading out, and there is that not leading out. There is that fixed, and there is that unfixed. There is that with something higher, and there is that with nothing higher. There is that accompanied by conflict, and there is that free from conflict.
+In two ways the `saññā` `khandha` is: some is associated with roots, some is dissociated from roots. Some is not a root yet has roots, some is not a root and is without roots. Some is `lokiya`, some is `lokuttara`. Some is cognisable by something, some is not cognisable by something. Some is subject to corrupting influences, some is free from corrupting influences. Some is associated with corrupting influences, some is dissociated from corrupting influences. Some is dissociated from corrupting influences yet subject to corrupting influences, some is dissociated from corrupting influences and free from corrupting influences. Some is liable to `saññojana`s, some is not liable to `saññojana`s. Some is associated with `saññojana`s, some is dissociated from `saññojana`s. Some is dissociated from `saññojana`s yet liable to `saññojana`s, some is dissociated from `saññojana`s and not liable to `saññojana`s. Some is liable to knots, some is not liable to knots. Some is associated with knots, some is dissociated from knots. Some is dissociated from knots yet liable to knots, some is dissociated from knots and not liable to knots. Some is liable to `ogha`s, some is not liable to `ogha`s. Some is associated with `ogha`s, some is dissociated from `ogha`s. Some is dissociated from `ogha`s yet liable to `ogha`s, some is dissociated from `ogha`s and not liable to `ogha`s. Some is liable to `yoga`s, some is not liable to `yoga`s. Some is associated with `yoga`s, some is dissociated from `yoga`s. Some is dissociated from `yoga`s yet liable to `yoga`s, some is dissociated from `yoga`s and not liable to `yoga`s. Some is liable to `nīvaraṇa`s, some is not liable to `nīvaraṇa`s. Some is associated with `nīvaraṇa`s, some is dissociated from `nīvaraṇa`s. Some is dissociated from `nīvaraṇa`s yet liable to `nīvaraṇa`s, some is dissociated from `nīvaraṇa`s and not liable to `nīvaraṇa`s. Some is misapprehended, some is not misapprehended. Some is associated with `parāmāsa`, some is dissociated from `parāmāsa`. Some is dissociated from `parāmāsa` yet misapprehended, some is dissociated from `parāmāsa` and not misapprehended. Some is fuel-derived, some is not fuel-derived. Some is liable to `upādāna`, some is not liable to `upādāna`. There is that associated `upādāna`, and there is that dissociated from `upādāna`. There is that dissociated from `upādāna` and liable to `upādāna`, and there is that dissociated from `upādāna` and not liable to `upādāna`. There is that subject to defilement, and there is that not subject to defilement. There is that defiled, and there is that not defiled. There is that associated with defilement, and there is that dissociated from defilement. There is that dissociated from defilement and subject to defilement, and there is that dissociated from defilement and not subject to defilement. There is that to be abandoned by seeing, and there is that not to be abandoned by seeing. There is that to be abandoned by `bhāvanā`, and there is that not to be abandoned by `bhāvanā`. There is that having roots to be abandoned by seeing, and there is that not having roots to be abandoned by seeing. There is that having roots to be abandoned by `bhāvanā`, and there is that not having roots to be abandoned by `bhāvanā`. There is that with applied thought, and there is that without applied thought. There is that with sustained thought, and there is that without sustained thought. There is that with joy, and there is that without joy. There is that accompanied by joy, and there is that not accompanied by joy. There is that accompanied by pleasantness, and there is that not accompanied by pleasantness. There is that accompanied by `upekkhā`, and there is that not accompanied by `upekkhā`. There is that belonging to the sensual realm, and there is that not belonging to the sensual realm. There is that belonging to the `rūpa` realm, and there is that not belonging to the `rūpa` realm. There is that belonging to the formless realm, and there is that not belonging to the formless realm. There is that included, and there is that not included. There is that leading out, and there is that not leading out. There is that fixed, and there is that unfixed. There is that with something higher, and there is that with nothing higher. There is that accompanied by conflict, and there is that free from conflict.
 
 In three ways is the `saññā` `khandha` classified—there is the wholesome, there is the unwholesome, and there is the indeterminate…. Thus in ten ways is the `saññā` `khandha` classified.
 
@@ -2054,7 +2093,7 @@ In three ways is the `saññā` `khandha` classified—there is the resultant, t
 
 In one way is the `saññā` `khandha` classified—associated with `phassa`.
 
-In two ways is the `saññā` `khandha` classified—there is the mundane, and there is the supramundane.
+In two ways is the `saññā` `khandha` classified—there is the `lokiya`, and there is the `lokuttara`.
 
 In three ways is the `saññā` `khandha` classified—there is that which is fuel-derived and liable to `upādāna`, there is that which is not fuel-derived and liable to `upādāna`, and there is that which is neither fuel-derived nor liable to `upādāna`…. Thus in ten ways is the `saññā` `khandha` classified.
 
@@ -2120,7 +2159,7 @@ In one way is the `saññā` `khandha` classified—associated with `phassa`.
 
 In two ways is the `saññā` `khandha` classified—there is that liable to knots, and there is that not liable to knots.
 
-In three ways is the `saññā` `khandha` classified—there is the limited, there is the exalted, and there is the `appamaññā`…. Thus in ten ways is the `saññā` `khandha` classified.
+In three ways is the `saññā` `khandha` classified—there is the limited, there is the exalted, and there is the `appamāṇa`…. Thus in ten ways is the `saññā` `khandha` classified.
 
 (83.)
 
@@ -2128,7 +2167,7 @@ In one way is the `saññā` `khandha` classified—associated with `phassa`.
 
 In two ways is the `saññā` `khandha` classified—there is that associated with knots, and there is that dissociated from knots.
 
-In three ways is the `saññā` `khandha` classified—there is that with a limited object, there is that with an exalted object, and there is that with an `appamaññā` object…. Thus in ten ways is the `saññā` `khandha` classified.
+In three ways is the `saññā` `khandha` classified—there is that with a limited object, there is that with an exalted object, and there is that with an `appamāṇa` object…. Thus in ten ways is the `saññā` `khandha` classified.
 
 (84.)
 
@@ -2216,7 +2255,7 @@ This is called the `khandha` of `saññā`.
 
 (92.)
 
-Therein, what is the `khandha` of `saṅkhāra`s? In one way, the `khandha` of `saṅkhāra`s: associated with mind.
+Of these, what is the `khandha` of `saṅkhāra`s? In one way, the `khandha` of `saṅkhāra`s: associated with mind.
 
 In two ways, the `khandha` of `saṅkhāra`s: some is a root, some is not a root.
 
@@ -2226,15 +2265,15 @@ In four ways, the `khandha` of `saṅkhāra`s: some pertains to the sense-sphere
 
 In five ways, the `khandha` of `saṅkhāra`s: some is associated with the pleasure `indriya`, some is associated with the `dukkha` `indriya`, some is associated with the gladness `indriya`, some is associated with the `domanassa` `indriya`, some is associated with the `upekkhā` `indriya`. Thus in five ways is the `khandha` of `saṅkhāra`s.
 
-In six ways, the `khandha` of `saṅkhāra`s: volition born of eye-contact, volition born of ear-contact, volition born of nose-contact, volition born of tongue-contact, volition born of body-contact, and volition born of mind-contact. Thus in six ways is the `khandha` of `saṅkhāra`s.
+In six ways, the `khandha` of `saṅkhāra`s: `cetanā` (intention) born of eye-contact, `cetanā` (intention) born of ear-contact, `cetanā` (intention) born of nose-contact, `cetanā` (intention) born of tongue-contact, `cetanā` (intention) born of body-contact, and `cetanā` (intention) born of mind-contact. Thus in six ways is the `khandha` of `saṅkhāra`s.
 
-In seven ways, the `khandha` of `saṅkhāra`s: volition born of eye-contact, volition born of ear-contact, volition born of nose-contact, volition born of tongue-contact, volition born of body-contact, volition born of mind-component `phassa`, and volition born of mind-consciousness-component `phassa`. Thus in seven ways is the `khandha` of `saṅkhāra`s.
+In seven ways, the `khandha` of `saṅkhāra`s: `cetanā` (intention) born of eye-contact, `cetanā` (intention) born of ear-contact, `cetanā` (intention) born of nose-contact, `cetanā` (intention) born of tongue-contact, `cetanā` (intention) born of body-contact, `cetanā` (intention) born of mind-component `phassa`, and `cetanā` (intention) born of mind-consciousness-component `phassa`. Thus in seven ways is the `khandha` of `saṅkhāra`s.
 
-In eight ways, the `khandha` of `saṅkhāra`s: volition born of eye-contact… volition born of body-contact, some accompanied by pleasure, some accompanied by `dukkha`; volition born of mind-component `phassa`, and volition born of mind-consciousness-component `phassa`. Thus in eight ways is the `khandha` of `saṅkhāra`s.
+In eight ways, the `khandha` of `saṅkhāra`s: `cetanā` (intention) born of eye-contact… `cetanā` (intention) born of body-contact, some accompanied by pleasure, some accompanied by `dukkha`; `cetanā` (intention) born of mind-component `phassa`, and `cetanā` (intention) born of mind-consciousness-component `phassa`. Thus in eight ways is the `khandha` of `saṅkhāra`s.
 
-In nine ways, the `khandha` of `saṅkhāra`s: volition born of eye-contact… volition born of mind-component `phassa`, and volition born of mind-consciousness-component `phassa`, some wholesome, some unwholesome, some indeterminate. Thus in nine ways is the `khandha` of `saṅkhāra`s.
+In nine ways, the `khandha` of `saṅkhāra`s: `cetanā` (intention) born of eye-contact… `cetanā` (intention) born of mind-component `phassa`, and `cetanā` (intention) born of mind-consciousness-component `phassa`, some wholesome, some unwholesome, some indeterminate. Thus in nine ways is the `khandha` of `saṅkhāra`s.
 
-In ten ways, the `khandha` of `saṅkhāra`s: volition born of eye-contact… volition born of body-contact, some accompanied by pleasure, some accompanied by `dukkha`; volition born of mind-component `phassa`, and volition born of mind-consciousness-component `phassa`, some wholesome, some unwholesome, some indeterminate. Thus in ten ways is the `khandha` of `saṅkhāra`s.
+In ten ways, the `khandha` of `saṅkhāra`s: `cetanā` (intention) born of eye-contact… `cetanā` (intention) born of body-contact, some accompanied by pleasure, some accompanied by `dukkha`; `cetanā` (intention) born of mind-component `phassa`, and `cetanā` (intention) born of mind-consciousness-component `phassa`, some wholesome, some unwholesome, some indeterminate. Thus in ten ways is the `khandha` of `saṅkhāra`s.
 
 (93.)
 
@@ -2242,13 +2281,13 @@ In one way, the `khandha` of `saṅkhāra`s: associated with mind.
 
 In two ways, the `khandha` of `saṅkhāra`s: some is a root, some is not a root.
 
-In three ways, the `khandha` of `saṅkhāra`s: some is associated with pleasant `vedanā`, some is associated with painful `vedanā`, some is associated with neither-painful-nor-pleasant `vedanā`. Some is resultant, some has resultant nature, some is neither resultant nor having resultant nature. Some is fuel-derived and liable to `upādāna`, some is not fuel-derived and liable to `upādāna`, some is neither fuel-derived nor liable to `upādāna`. Some is defiled and liable to defilement, some is undefiled and liable to defilement, some is undefiled and not liable to defilement. Some is with initial and sustained thought, some is without initial thought and with sustained thought only, some is without initial thought and without sustained thought. Some is accompanied by rapture, some is accompanied by pleasure, some is accompanied by `upekkhā`. Some is to be abandoned by seeing, some is to be abandoned by `bhāvanā`, some is to be abandoned neither by seeing nor by `bhāvanā`. Some has roots to be abandoned by seeing, some has roots to be abandoned by `bhāvanā`, some has roots to be abandoned neither by seeing nor by `bhāvanā`. Some leads to accumulation, some leads to dispersal, some leads neither to accumulation nor to dispersal. Some pertains to learners, some pertains to non-learners, some pertains neither to learners nor to non-learners. Some is limited, some is exalted, some is `appamaññā`. Some has a limited object, some has an exalted object, some has an `appamaññā` object. Some is inferior, some is middling, some is refined. Some is fixed with respect to wrongness, some is fixed with respect to rightness, some is unfixed. Some has the `magga` as object, some has the `magga` as root, some has the `magga` as predominant factor. Some is arisen, some is unarisen, some is due to arise. Some is past, some is future, some is present. Some has a past object, some has a future object, some has a present object. Some is self, some is external, some is self and external. Some has a self object, some has an external object, some has a self and external object… Thus in ten ways is the `khandha` of `saṅkhāra`s.
+In three ways, the `khandha` of `saṅkhāra`s: some is associated with pleasant `vedanā`, some is associated with painful `vedanā`, some is associated with neither-painful-nor-pleasant `vedanā`. Some is resultant, some has resultant nature, some is neither resultant nor having resultant nature. Some is fuel-derived and liable to `upādāna`, some is not fuel-derived and liable to `upādāna`, some is neither fuel-derived nor liable to `upādāna`. Some is defiled and liable to defilement, some is undefiled and liable to defilement, some is undefiled and not liable to defilement. Some is with initial and sustained thought, some is without initial thought and with sustained thought only, some is without initial thought and without sustained thought. Some is accompanied by `pīti`, some is accompanied by pleasure, some is accompanied by `upekkhā`. Some is to be abandoned by seeing, some is to be abandoned by `bhāvanā`, some is to be abandoned neither by seeing nor by `bhāvanā`. Some has roots to be abandoned by seeing, some has roots to be abandoned by `bhāvanā`, some has roots to be abandoned neither by seeing nor by `bhāvanā`. Some leads to accumulation, some leads to dispersal, some leads neither to accumulation nor to dispersal. Some pertains to learners, some pertains to non-learners, some pertains neither to learners nor to non-learners. Some is limited, some is exalted, some is `appamāṇa`. Some has a limited object, some has an exalted object, some has an `appamāṇa` object. Some is inferior, some is middling, some is refined. Some is fixed with respect to wrongness, some is fixed with respect to rightness, some is unfixed. Some has the `magga` as object, some has the `magga` as root, some has the `magga` as predominant factor. Some is arisen, some is unarisen, some is due to arise. Some is past, some is future, some is present. Some has a past object, some has a future object, some has a present object. Some is self, some is external, some is self and external. Some has a self object, some has an external object, some has a self and external object… Thus in ten ways is the `khandha` of `saṅkhāra`s.
 
 (94.)
 
 In one way, the `khandha` of `saṅkhāra`s: associated with mind.
 
-In two ways, the `khandha` of `saṅkhāra`s: some is with a root, some is without a root. Some is associated with roots, some is dissociated from roots. Some is both a root and with a root, some is both with a root and not a root. Some is both a root and associated with roots, some is both associated with roots and not a root. Some is not a root and with a root, some is not a root and without a root. Some is mundane, some is supramundane. It is to be cognised by some or not to be cognised by some. It is a corrupting influence or not a corrupting influence. It is subject to corrupting influences or not subject to corrupting influences. It is associated with corrupting influences or dissociated from corrupting influences. It is both a corrupting influence and subject to corrupting influences, or subject to corrupting influences and not a corrupting influence. It is both a corrupting influence and associated with corrupting influences, or associated with corrupting influences and not a corrupting influence. It is dissociated from corrupting influences and subject to corrupting influences, or dissociated from corrupting influences and not subject to corrupting influences. It is a `saññojana` or not a `saññojana`. It is liable to `saññojana`s or not liable to `saññojana`s. It is associated with `saññojana`s or dissociated from `saññojana`s. It is both a `saññojana` and liable to `saññojana`s, or liable to `saññojana`s and not a `saññojana`. It is both a `saññojana` and associated with `saññojana`s, or associated with `saññojana`s and not a `saññojana`. It is dissociated from `saññojana`s and liable to `saññojana`s, or dissociated from `saññojana`s and not liable to `saññojana`s.
+In two ways, the `khandha` of `saṅkhāra`s: some is with a root, some is without a root. Some is associated with roots, some is dissociated from roots. Some is both a root and with a root, some is both with a root and not a root. Some is both a root and associated with roots, some is both associated with roots and not a root. Some is not a root and with a root, some is not a root and without a root. Some is `lokiya`, some is `lokuttara`. It is to be cognised by some or not to be cognised by some. It is a corrupting influence or not a corrupting influence. It is subject to corrupting influences or not subject to corrupting influences. It is associated with corrupting influences or dissociated from corrupting influences. It is both a corrupting influence and subject to corrupting influences, or subject to corrupting influences and not a corrupting influence. It is both a corrupting influence and associated with corrupting influences, or associated with corrupting influences and not a corrupting influence. It is dissociated from corrupting influences and subject to corrupting influences, or dissociated from corrupting influences and not subject to corrupting influences. It is a `saññojana` or not a `saññojana`. It is liable to `saññojana`s or not liable to `saññojana`s. It is associated with `saññojana`s or dissociated from `saññojana`s. It is both a `saññojana` and liable to `saññojana`s, or liable to `saññojana`s and not a `saññojana`. It is both a `saññojana` and associated with `saññojana`s, or associated with `saññojana`s and not a `saññojana`. It is dissociated from `saññojana`s and liable to `saññojana`s, or dissociated from `saññojana`s and not liable to `saññojana`s.
 
 It is a knot or not a knot. It is liable to knots or not liable to knots. It is associated with knots or dissociated from knots. It is both a knot and liable to knots, or liable to knots and not a knot. It is both a knot and associated with knots, or associated with knots and not a knot. It is dissociated from knots and liable to knots, or dissociated from knots and not liable to knots. It is a `ogha` or not a `ogha`. It is liable to `ogha`s or not liable to `ogha`s. It is associated with `ogha`s or dissociated from `ogha`s. It is both a `ogha` and liable to `ogha`s, or liable to `ogha`s and not a `ogha`. It is both a `ogha` and associated with `ogha`s, or associated with `ogha`s and not a `ogha`. It is dissociated from `ogha`s and liable to `ogha`s, or dissociated from `ogha`s and not liable to `ogha`s. It is a `yoga` or not a `yoga`. It is liable to `yoga`s or not liable to `yoga`s. It is associated with `yoga`s or dissociated from `yoga`s. It is both a `yoga` and liable to `yoga`s, or liable to `yoga`s and not a `yoga`. It is both a `yoga` and associated with `yoga`s, or associated with `yoga`s and not a `yoga`. It is dissociated from `yoga`s and liable to `yoga`s, or dissociated from `yoga`s and not liable to `yoga`s. It is a `nīvaraṇa` or not a `nīvaraṇa`. It is liable to `nīvaraṇa`s or not liable to `nīvaraṇa`s. It is associated with `nīvaraṇa`s or dissociated from `nīvaraṇa`s. It is both a `nīvaraṇa` and liable to `nīvaraṇa`s, or liable to `nīvaraṇa`s and not a `nīvaraṇa`. It is both a `nīvaraṇa` and associated with `nīvaraṇa`s, or associated with `nīvaraṇa`s and not a `nīvaraṇa`. It is dissociated from `nīvaraṇa`s and liable to `nīvaraṇa`s, or dissociated from `nīvaraṇa`s and not liable to `nīvaraṇa`s.
 
@@ -2356,7 +2395,7 @@ In three ways, the mental-construction `khandha`: there is that with applied tho
 
 In one way, the mental-construction `khandha`: associated with mind.
 
-In two ways, the mental-construction `khandha`: there is the mundane, there is the supramundane.
+In two ways, the mental-construction `khandha`: there is the `lokiya`, there is the `lokuttara`.
 
 In three ways, the mental-construction `khandha`: there is that accompanied by joy, there is that accompanied by pleasure, there is that accompanied by `upekkhā` …. Thus, in ten ways, the mental-construction `khandha`.
 
@@ -2398,7 +2437,7 @@ In one way, the mental-construction `khandha`: associated with mind.
 
 In two ways, the mental-construction `khandha`: there is that which is both a corrupting influence and with corrupting influences, there is that which is with corrupting influences and not a corrupting influence.
 
-In three ways, the mental-construction `khandha`: there is the limited, there is the lofty, there is the `appamaññā` …. Thus, in ten ways, the mental-construction `khandha`.
+In three ways, the mental-construction `khandha`: there is the limited, there is the lofty, there is the `appamāṇa` …. Thus, in ten ways, the mental-construction `khandha`.
 
 (112.)
 
@@ -2406,7 +2445,7 @@ In one way, the mental-construction `khandha`: associated with mind.
 
 In two ways, the mental-construction `khandha`: there is that which is both a corrupting influence and associated with corrupting influences, there is that which is associated with corrupting influences and not a corrupting influence.
 
-In three ways, the mental-construction `khandha`: there is that having a limited object, there is that having a lofty object, there is that having an `appamaññā` object …. Thus, in ten ways, the mental-construction `khandha`.
+In three ways, the mental-construction `khandha`: there is that having a limited object, there is that having a lofty object, there is that having an `appamāṇa` object …. Thus, in ten ways, the mental-construction `khandha`.
 
 (113.)
 
@@ -2494,7 +2533,7 @@ This is called the mental-construction `khandha`.
 
 (121.)
 
-Therein, what is the `viññāṇa` `khandha`? In one way, the `viññāṇa` `khandha`: associated with `phassa`.
+Of these, what is the `viññāṇa` `khandha`? In one way, the `viññāṇa` `khandha`: associated with `phassa`.
 
 In two ways, the `viññāṇa` `khandha`: there is that with roots, there is that without roots.
 
@@ -2520,13 +2559,13 @@ In one way, the `viññāṇa` `khandha` is: associated with `phassa`.
 
 In two ways, the `viññāṇa` `khandha` is: some with roots, some without roots.
 
-In three ways, the `viññāṇa` `khandha` is: some associated with pleasant `vedanā`, some associated with painful `vedanā`, some associated with neither-painful-nor-pleasant `vedanā`. Some is resultant, some is productive of resultants, some is neither resultant nor productive of resultants. Some is fuel-derived and liable to `upādāna`, some is not fuel-derived yet liable to `upādāna`, some is neither fuel-derived nor liable to `upādāna`. Some is defiled and liable to defilement, some is undefiled yet liable to defilement, some is undefiled and not liable to defilement. Some is with applied thought and sustained thought, some is without applied thought and with sustained thought only, some is without applied thought and without sustained thought. Some is accompanied by joy, some is accompanied by pleasantness, some is accompanied by `upekkhā`. Some is to be abandoned by seeing, some is to be abandoned by `bhāvanā`, some is to be abandoned neither by seeing nor by `bhāvanā`. Some has roots to be abandoned by seeing, some has roots to be abandoned by `bhāvanā`, some has roots to be abandoned neither by seeing nor by `bhāvanā`. Some leads to accumulation, some leads to diminution, some leads neither to accumulation nor to diminution. Some belongs to a trainee, some belongs to a non-trainee, some belongs neither to a trainee nor to a non-trainee. Some is limited, some is lofty, some is `appamaññā`. Some takes a limited object, some takes a lofty object, some takes an `appamaññā` object. Some is inferior, some is middling, some is superior. Some is fixed in wrongness, some is fixed in rightness, some is unfixed. Some has the `magga` as object, some has the `magga` as root, some has the `magga` as dominant. Some has arisen, some has not arisen, some is bound to arise. Some is past, some is future, some is present. Some takes a past object, some takes a future object, some takes a present object. Some is self, some is external, some is both self and external. Some takes a self object, some takes an external object, some takes both a self and external object …. Thus in ten ways is the `viññāṇa` `khandha`.
+In three ways, the `viññāṇa` `khandha` is: some associated with pleasant `vedanā`, some associated with painful `vedanā`, some associated with neither-painful-nor-pleasant `vedanā`. Some is resultant, some is productive of resultants, some is neither resultant nor productive of resultants. Some is fuel-derived and liable to `upādāna`, some is not fuel-derived yet liable to `upādāna`, some is neither fuel-derived nor liable to `upādāna`. Some is defiled and liable to defilement, some is undefiled yet liable to defilement, some is undefiled and not liable to defilement. Some is with applied thought and sustained thought, some is without applied thought and with sustained thought only, some is without applied thought and without sustained thought. Some is accompanied by joy, some is accompanied by pleasantness, some is accompanied by `upekkhā`. Some is to be abandoned by seeing, some is to be abandoned by `bhāvanā`, some is to be abandoned neither by seeing nor by `bhāvanā`. Some has roots to be abandoned by seeing, some has roots to be abandoned by `bhāvanā`, some has roots to be abandoned neither by seeing nor by `bhāvanā`. Some leads to accumulation, some leads to diminution, some leads neither to accumulation nor to diminution. Some belongs to a trainee, some belongs to a non-trainee, some belongs neither to a trainee nor to a non-trainee. Some is limited, some is lofty, some is `appamāṇa`. Some takes a limited object, some takes a lofty object, some takes an `appamāṇa` object. Some is inferior, some is middling, some is superior. Some is fixed in wrongness, some is fixed in rightness, some is unfixed. Some has the `magga` as object, some has the `magga` as root, some has the `magga` as dominant. Some has arisen, some has not arisen, some is bound to arise. Some is past, some is future, some is present. Some takes a past object, some takes a future object, some takes a present object. Some is self, some is external, some is both self and external. Some takes a self object, some takes an external object, some takes both a self and external object …. Thus in ten ways is the `viññāṇa` `khandha`.
 
 (123.)
 
 In one way, the `viññāṇa` `khandha` is: associated with `phassa`.
 
-In two ways, the `viññāṇa` `khandha` is: some associated with roots, some dissociated from roots. Some is not a root and with roots, some is not a root and without roots. Some is worldly, some is supramundane. Some is cognisable by some, some is not cognisable by some. Some is subject to corrupting influences, some is free from corrupting influences. Some is associated with corrupting influences, some is dissociated from corrupting influences. Some is dissociated from corrupting influences yet subject to corrupting influences, some is dissociated from corrupting influences and free from corrupting influences. Some is subject to `saññojana`s, some is not subject to `saññojana`s. Some is associated with `saññojana`s, some is dissociated from `saññojana`s. Some is dissociated from `saññojana`s yet subject to `saññojana`s, some is dissociated from `saññojana`s and not subject to `saññojana`s.
+In two ways, the `viññāṇa` `khandha` is: some associated with roots, some dissociated from roots. Some is not a root and with roots, some is not a root and without roots. Some is worldly, some is `lokuttara`. Some is cognisable by some, some is not cognisable by some. Some is subject to corrupting influences, some is free from corrupting influences. Some is associated with corrupting influences, some is dissociated from corrupting influences. Some is dissociated from corrupting influences yet subject to corrupting influences, some is dissociated from corrupting influences and free from corrupting influences. Some is subject to `saññojana`s, some is not subject to `saññojana`s. Some is associated with `saññojana`s, some is dissociated from `saññojana`s. Some is dissociated from `saññojana`s yet subject to `saññojana`s, some is dissociated from `saññojana`s and not subject to `saññojana`s.
 
 Some is subject to knots, some is not subject to knots. Some is associated with knots, some is dissociated from knots. Some is dissociated from knots yet subject to knots, some is dissociated from knots and not subject to knots. Some is subject to `ogha`s, some is not subject to `ogha`s. Some is associated with `ogha`s, some is dissociated from `ogha`s. Some is dissociated from `ogha`s yet subject to `ogha`s, some is dissociated from `ogha`s and not subject to `ogha`s. Some is subject to `yoga`s, some is not subject to `yoga`s. Some is associated with `yoga`s, some is dissociated from `yoga`s. Some is dissociated from `yoga`s yet subject to `yoga`s, some is dissociated from `yoga`s and not subject to `yoga`s. Some is subject to `nīvaraṇa`s, some is not subject to `nīvaraṇa`s. Some is associated with `nīvaraṇa`s, some is dissociated from `nīvaraṇa`s. Some is dissociated from `nīvaraṇa`s yet subject to `nīvaraṇa`s, some is dissociated from `nīvaraṇa`s and not subject to `nīvaraṇa`s.
 
@@ -2608,7 +2647,7 @@ In three ways, the `viññāṇa` `khandha`—there is that which is resultant, 
 
 In one way, the `viññāṇa` `khandha`—associated with `phassa`.
 
-In two ways, the `viññāṇa` `khandha`—there is that which is worldly, there is that which is supramundane.
+In two ways, the `viññāṇa` `khandha`—there is that which is worldly, there is that which is `lokuttara`.
 
 In three ways, the `viññāṇa` `khandha`—there is that which is fuel-derived and liable to `upādāna`, there is that which is not fuel-derived and liable to `upādāna`, there is that which is neither fuel-derived nor liable to `upādāna`…. Thus, in ten ways, is the `viññāṇa` `khandha`.
 
@@ -2674,7 +2713,7 @@ In one way, the `viññāṇa` `khandha`—associated with `phassa`.
 
 In two ways, the `viññāṇa` `khandha`—there is that subject to knots, there is that not subject to knots.
 
-In three ways, the `viññāṇa` `khandha`—there is that which is limited, there is that which is expanded, there is that which is `appamaññā`…. Thus, in ten ways, is the `viññāṇa` `khandha`.
+In three ways, the `viññāṇa` `khandha`—there is that which is limited, there is that which is expanded, there is that which is `appamāṇa`…. Thus, in ten ways, is the `viññāṇa` `khandha`.
 
 (141.)
 
@@ -2682,7 +2721,7 @@ In one way, the `viññāṇa` `khandha`—associated with `phassa`.
 
 In two ways, the `viññāṇa` `khandha`—there is that associated with knots, there is that dissociated from knots.
 
-In three ways, the `viññāṇa` `khandha`—there is that with a limited object, there is that with an expanded object, there is that with an `appamaññā` object…. Thus, in ten ways, is the `viññāṇa` `khandha`.
+In three ways, the `viññāṇa` `khandha`—there is that with a limited object, there is that with an expanded object, there is that with an `appamāṇa` object…. Thus, in ten ways, is the `viññāṇa` `khandha`.
 
 (142.)
 
@@ -5043,12 +5082,12 @@ The five `khandha`s: the `khandha` of `rūpa`, the `khandha` of `vedanā`, the `
 56.1 Tattha katamo rūpakkhandho?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(rūpa+khandha)  
 there | katamo | material collection  
-Therein, what is the `khandha` of `rūpa`?
+Of these, what is the `khandha` of `rūpa`?
 
 56.2 Ekavidhena rūpakkhandho— sabbaṁ rūpaṁ na hetu, ahetukaṁ, hetuvippayuttaṁ, sappaccayaṁ, saṅkhataṁ, rūpaṁ, lokiyaṁ, sāsavaṁ, saṁyojaniyaṁ, ganthaniyaṁ, oghaniyaṁ, yoganiyaṁ, nīvaraṇiyaṁ, parāmaṭṭhaṁ, upādāniyaṁ, saṁkilesikaṁ, abyākataṁ, anārammaṇaṁ, acetasikaṁ, cittavippayuttaṁ, nevavipākanavipākadhammadhammaṁ, asaṁkiliṭṭhasaṁkilesikaṁ, na savitakkasavicāraṁ, na avitakkavicāramattaṁ, avitakkaavicāraṁ, na pītisahagataṁ, na sukhasahagataṁ, na upekkhāsahagataṁ, neva dassanena na bhāvanāya pahātabbaṁ, neva dassanena na bhāvanāya pahātabbahetukaṁ, nevācayagāmināpacayagāmī, nevasekkhanāsekkhaṁ, parittaṁ, kāmāvacaraṁ, na rūpāvacaraṁ, na arūpāvacaraṁ, pariyāpannaṁ, no apariyāpannaṁ, aniyataṁ, aniyyānikaṁ, uppannaṁ, chahi viññāṇehi viññeyyaṁ, aniccaṁ, jarābhibhūtaṁ.  
 🚹⨀③(ekavidha) 🚹⨀①🆎(rūpa+khandha) *️⃣🤟🚻⨀①(sabba) 🚻⨀①(rūpa) ⏏️(na) 🚻⨀①(hetu) 🚻⨀①🔽(ka)🆎(ahetu+ka) 🚻⨀①(hetu) 🚻⨀①🔽(ta)(vippayutta) 🚻⨀①(sappaccaya) 🚻⨀①🔽(ta)(saṅkhata) 🚻⨀①(rūpa) 🚻⨀①(lokiya) 🚻⨀①🆎(sa+āsava) 🚻⨀①(saṁyojaniya) 🚻⨀①🔽(tabba)(ganthaniya) 🚻⨀①(oghaniya) 🚻⨀⓪(yoga) 🚻⨀①🔽(ya)(niya) 🚻⨀①🔽(tabba)(nīvaraṇiya) 🚻⨀①🔽(ta)(parāmaṭṭha) 🚻⨀①🔽(tabba)(upādāniya) 🚻⨀①🔽(ika)(saṁkilesika) 🚻⨀①🔽(ta)🆎(na+byākata) 🚻⨀①🆎(na+ārammaṇa) 🚻⨀①(acetasika) 🚻⨀⓪(citta) 🚻⨀①🔽(ta)(vippayutta) 🚹⨀②🆎(na+eva+vipāka+na+vipākadhamma+dhamma) 🚹⨀⓪🔽(ta)🆎(na+saṁkiliṭṭha) 🚻⨀①🔽(ika)(saṁkilesika) ⏏️(na) 🚻⨀①🆎(savitakka+savicāra) ⏏️(na) 🚻⨀①🆎(avitakka+vicāramatta) 🚻⨀①🆎(avitakka+avicāra) ⏏️(na) 🚻⨀①🆎(pīti+sahagata) ⏏️(na) 🚻⨀①🆎(sukha+sahagata) ⏏️(na) 🚻⨀①🆎(upekkhā+sahagata) ⏏️(na) ⏏️(eva) 🚻⨀③(dassana) ⏏️(na) 🚺⨀③(bhāvanā) 🚻⨀①🔽(tabba)(pahātabba) ⏏️(na) ⏏️(eva) 🚻⨀③(dassana) ⏏️(na) 🚺⨀③(bhāvanā) 🚹⨀⓪🔽(tabba)(pahātabba) 🚻⨀①🔽(ka)(hetuka) ⏏️(na) ⏏️(eva) 🚹⨀①(ācayagāmī) 🚹⨀⓪(na) 🚹⨀①🆎(apacaya+gāmī) 🚻⨀①🆎(na+eva+sekkha+nāsekkha) 🚻⨀①🔽(ta)(paritta) 🚻⨀①🆎(kāma+avacara) ⏏️(na) 🚻⨀①🆎(rūpa+avacara) ⏏️(na) 🚻⨀①🆎(arūpa+avacara) 🚻⨀①🔽(na)(pariyāpanna) ⏏️(no) 🚻⨀①(apariyāpanna) 🚻⨀①🔽(ta)🆎(na+niyata) 🚻⨀①🔽(ika)🆎(aniyyāna+ika) 🚻⨀①🔽(na)(uppanna) ⚧⨂③(cha) 🚻⨂③(viññāṇa) 🚻⨀①🔽(tabba)(viññeyya) 🚻⨀①🆎(na+nicca) 🚺⨂③(jara) 🚻⨀①🔽(ta)(bhūta)  
-of one kind | material collection | all | form | no | root | without a root | root | separated | cause | constructed | form | worldly | with defilement | bond | able to be tied | able to be flooded | yoke | one's own | forming a hindrance | caressed | fuel-prone | defiling | indeterminate | baseless | unconscious | mind | separated | phenomena which is neither a consequence | undefiled | defiling | no | accompanied by thought and examination | no | without thought and with a measure | without thought and consideration | no | filled with delight | no | accompanied by comfort | no | accompanied by equanimity | no | only | sight | no | mental cultivation | should be given up | no | only | sight | no | mental cultivation | should be given up | having a cause | no | only | leading to accumulation | negative prefix na | making for the undoing of rebirth | neither in training nor beyond training | little | related to the realm of sense | no | related to the realm of form | no | related to the formless realm | comprehensive | no | unincluded | uncertain | not emancipating | arisen | six | consciousness | understandable | impermanent | old | existing  
-In one way, the `khandha` of `rūpa`: all `rūpa` is not a root, without a root, dissociated from roots, having a cause, constructed, `rūpa`, mundane, with corrupting influences, liable to `saṁyojaniyaṁ`s (bonds), liable to knots, liable to `ogha`s (floods), liable to `yoga`s (yokes), liable to `nīvaraṇa`s (hindrances), liable to `parāmāsa` (misapprehension), liable to `upādāna` (fuel), liable to `sāsava` (defilement), indeterminate, without an object, not a `cetasika` (mental factor), dissociated from `citta` (mind), neither resultant nor having resultant nature, undefiled and liable to `āsava` (defilement), not with initial and sustained thought, not without initial thought and with sustained thought only, without initial thought and without sustained thought, not accompanied by rapture, not accompanied by pleasure, not accompanied by `upekkhā` (equanimity), to be abandoned neither by seeing nor by `bhāvanā` (mental cultivation), having roots to be abandoned neither by seeing nor by `bhāvanā`, leading neither to accumulation nor to dispersal, pertaining neither to learners nor to non-learners, limited, sense-sphere, not form-sphere, not formless-sphere, included, not unincluded, unfixed, not leading out, arisen, cognisable by the six consciousnesses, `anicca` (impermanent), and overcome by ageing.
+of one kind | material collection | all | form | no | root | without a root | root | separated | cause | mental construction | form | worldly | with defilement | bond | able to be tied | able to be flooded | yoke | one's own | forming a hindrance | caressed | fuel-prone | defiling | indeterminate | baseless | unconscious | mind | separated | phenomena which is neither a consequence | undefiled | defiling | no | accompanied by thought and examination | no | without thought and with a measure | without thought and consideration | no | filled with delight | no | accompanied by comfort | no | accompanied by equanimity | no | only | sight | no | mental cultivation | should be given up | no | only | sight | no | mental cultivation | should be given up | having a cause | no | only | leading to accumulation | negative prefix na | making for the undoing of rebirth | neither in training nor beyond training | little | related to the realm of sense | no | related to the realm of form | no | related to the formless realm | comprehensive | no | unincluded | uncertain | not emancipating | arisen | six | consciousness | understandable | impermanent | old | existing  
+In one way, the `khandha` of `rūpa`: all `rūpa` is not a root, without a root, dissociated from roots, having a cause, `saṅkhata` (mental construction), `rūpa`, `lokiya`, with corrupting influences, liable to `saṁyojaniyaṁ`s (bonds), liable to knots, liable to `ogha`s (floods), liable to `yoga`s (yokes), liable to `nīvaraṇa`s (hindrances), liable to `parāmāsa` (misapprehension), liable to `upādāna` (fuel), liable to `āsava`s (defilements), indeterminate, without an object, not a `cetasika` (mental factor), dissociated from `citta` (mind), neither resultant nor having resultant nature, undefiled and liable to `āsava` (defilement), not with initial and sustained thought, not without initial thought and with sustained thought only, without initial thought and without sustained thought, not accompanied by `pīti`, not accompanied by pleasure, not accompanied by `upekkhā` (equanimity), to be abandoned neither by seeing nor by `bhāvanā` (mental cultivation), having roots to be abandoned neither by seeing nor by `bhāvanā`, leading neither to accumulation nor to dispersal, pertaining neither to learners nor to non-learners, limited, sense-sphere, not form-sphere, not formless-sphere, included, not unincluded, unfixed, not leading out, arisen, cognisable by the six consciousnesses, `anicca` (impermanent), and overcome by ageing.
 
 56.3 Evaṁ ekavidhena rūpakkhandho.  
 ⏏️(evaṁ) 🚹⨀③(ekavidha) 🚹⨀①🆎(rūpa+khandha)  
@@ -5078,7 +5117,7 @@ Some `rūpa` is visible, some `rūpa` is invisible.
 57.5 Atthi rūpaṁ sappaṭighaṁ, atthi rūpaṁ appaṭighaṁ.  
 🚹⨀①(atthi) 🚻⨀①(rūpa) 🚻⨀①(sappaṭigha) 🚻⨀①(atthī) 🚻⨀①(rūpa) 🚻⨀①🆎(na+paṭigha)  
 seeker | form | resisting | wanting | form | unobstructed  
-Some `rūpa` is impinging, some `rūpa` is non-impinging.
+Some `rūpa` is resistant, some `rūpa` is non-resistant.
 
 57.6 Atthi rūpaṁ indriyaṁ, atthi rūpaṁ na indriyaṁ.  
 🚹⨀①(atthi) 🚻⨀①(rūpa) 🚻⨀①(indriya) 🚻⨀①(atthī) 🚻⨀①(rūpa) ⏏️(na) 🚻⨀①(indriya)  
@@ -5168,7 +5207,7 @@ Whatever `rūpa` is derived, some is fuel-derived and liable to `upādāna` and 
 60.3 Yaṁ taṁ rūpaṁ upādā taṁ atthi sappaṭighaṁ, atthi appaṭighaṁ; yaṁ taṁ rūpaṁ no upādā taṁ atthi sappaṭighaṁ, atthi appaṭighaṁ.  
 *️⃣🤟🚻⨀①(ya) *️⃣🤟🚻⨀①(ta) 🚻⨀①(rūpa) ⏏️(upādāya) *️⃣🤟🚻⨀①(ta) 🚻⨀①(atthī) 🚻⨀①(sappaṭigha) 🚻⨀①(atthī) 🚻⨀①🆎(na+paṭigha) *️⃣🤟🚻⨀①(ya) *️⃣🤟🚻⨀①(ta) 🚻⨀①(rūpa) ⏏️(no) ⏏️(upādāya) *️⃣🤟🚻⨀①(ta) 🚻⨀①(atthī) 🚻⨀①(sappaṭigha) 🚻⨀①(atthī) 🚻⨀①🆎(na+paṭigha)  
 which | it | form | secondary | it | wanting | resisting | wanting | unobstructed | which | it | form | no | secondary | it | wanting | resisting | wanting | unobstructed  
-Whatever `rūpa` is derived, some is impinging and some is non-impinging; whatever `rūpa` is not derived, some is impinging and some is non-impinging.
+Whatever `rūpa` is derived, some is resistant and some is non-resistant; whatever `rūpa` is not derived, some is resistant and some is non-resistant.
 
 60.4 Yaṁ taṁ rūpaṁ upādā taṁ atthi oḷārikaṁ, atthi sukhumaṁ; yaṁ taṁ rūpaṁ no upādā taṁ atthi oḷārikaṁ, atthi sukhumaṁ.  
 *️⃣🤟🚻⨀①(ya) *️⃣🤟🚻⨀①(ta) 🚻⨀①(rūpa) ⏏️(upādāya) *️⃣🤟🚻⨀①(ta) 🚻⨀①(atthī) 🚻⨀①(oḷārika) 🚻⨀①(atthī) 🚻⨀①(sukhuma) *️⃣🤟🚻⨀①(ya) *️⃣🤟🚻⨀①(ta) 🚻⨀①(rūpa) ⏏️(no) ⏏️(upādāya) *️⃣🤟🚻⨀①(ta) 🚻⨀①(atthī) 🚻⨀①(oḷārika) 🚻⨀①(atthī) 🚻⨀①(sukhuma)  
@@ -5267,7 +5306,7 @@ This is called the `rūpa` `khandha`.
 69.1 Tattha katamo vedanākkhandho?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(vedanā+khandha)  
 there | katamo | collection of felt experience  
-Therein, what is the `vedanā` `khandha`?
+Of these, what is the `vedanā` `khandha`?
 
 69.2 Ekavidhena vedanākkhandho— phassasampayutto.  
 🚹⨀③(ekavidha) 🚹⨀①🆎(vedanā+khandha) 🚹⨀⓪(phassa) 🚹⨀①🔽(ta)(sampayutta)  
@@ -5471,7 +5510,7 @@ In two ways, the `vedanā` `khandha` is associated with roots or dissociated fro
 83.2 Atthi lokiyo, atthi lokuttaro.  
 🚹⨀①(atthi) 🚹⨀①(lokiya) 🚹⨀①(atthi) 🚹⨀①🆎(loka+uttara)  
 seeker | worldly | seeker | supra-mundane  
-It is mundane or supramundane.
+It is `lokiya` or `lokuttara` (beyond the world).
 
 83.3 Atthi kenaci viññeyyo, atthi kenaci na viññeyyo.  
 🚹⨀①(atthi) *️⃣🤟🚹⨀③(kaci) 🚹⨀①🔽(tabba)(viññeyya) 🚹⨀①(atthi) *️⃣🤟🚹⨀③(kaci) 🚹⨀⓪(na) 🚹⨀①🔽(tabba)(viññeyya)  
@@ -5804,7 +5843,7 @@ In two ways, the `vedanā` `khandha` is not a root and with roots, or not a root
 96.2 Atthi lokiyo, atthi lokuttaro.  
 🚹⨀①(atthi) 🚹⨀①(lokiya) 🚹⨀①(atthi) 🚹⨀①🆎(loka+uttara)  
 seeker | worldly | seeker | supra-mundane  
-There is the mundane, there is the supramundane.
+There is the `lokiya`, there is the `lokuttara`.
 
 96.3 Atthi kenaci viññeyyo, atthi kenaci na viññeyyo.  
 🚹⨀①(atthi) *️⃣🤟🚹⨀③(kaci) 🚹⨀①🔽(tabba)(viññeyya) 🚹⨀①(atthi) *️⃣🤟🚹⨀③(kaci) 🚹⨀⓪(na) 🚹⨀①🔽(tabba)(viññeyya)  
@@ -5891,12 +5930,12 @@ There is that of a learner, there is that of an adept, there is that neither of 
 100.9 Atthi paritto, atthi mahaggato, atthi appamāṇo.  
 🚹⨀①(atthi) 🚹⨀①🔽(ta)(paritta) 🚹⨀①(atthi) 🚹⨀①🆎(mahā+gata) 🚹⨀①(atthi) 🚹⨀①🆎(na+pamāṇa)  
 seeker | little | seeker | enlarged | seeker | immeasurable  
-There is the limited, there is the lofty, there is the `appamaññā` (immeasurable).
+There is the limited, there is the lofty, there is the `appamāṇa` (measureless).
 
 100.10 Atthi parittārammaṇo, atthi mahaggatārammaṇo, atthi appamāṇārammaṇo.  
 🚹⨀①(atthi) 🚹⨀⓪🔽(ta)(paritta) 🚹⨀①🆎(ā+ramma+aṇa) 🚹⨀①(atthi) 🚹⨀⓪🆎(mahā+gata) 🚹⨀①🆎(ā+ramma+aṇa) 🚹⨀①(atthi) 🚹⨀①(appamāṇārammaṇa)  
 seeker | little | based on | seeker | enlarged | based on | seeker | having an infinite basis  
-There is that having a limited object, there is that having a lofty object, there is that having an `appamaññā` object.
+There is that having a limited object, there is that having a lofty object, there is that having an `appamāṇa` object.
 
 100.11 Atthi hīno, atthi majjhimo, atthi paṇīto.  
 🚹⨀①(atthi) 🚹⨀①🔽(na)(hīna) 🚹⨀①(atthi) 🚹⨀①(majjhima) 🚹⨀①(atthi) 🚹⨀①🔽(ta)(paṇīta)  
@@ -5963,7 +6002,7 @@ There is that not a root yet with roots, there is that not a root and without ro
 102.3 Atthi lokiyo, atthi lokuttaro.  
 🚹⨀①(atthi) 🚹⨀①(lokiya) 🚹⨀①(atthi) 🚹⨀①🆎(loka+uttara)  
 seeker | worldly | seeker | supra-mundane  
-There is the mundane, there is the supramundane.
+There is the `lokiya`, there is the `lokuttara`.
 
 102.4 Atthi kenaci viññeyyo, atthi kenaci na viññeyyo.  
 🚹⨀①(atthi) *️⃣🤟🚹⨀③(kaci) 🚹⨀①🔽(tabba)(viññeyya) 🚹⨀①(atthi) *️⃣🤟🚹⨀③(kaci) 🚹⨀⓪(na) 🚹⨀①🔽(tabba)(viññeyya)  
@@ -6081,7 +6120,7 @@ In one way, the `vedanā` `khandha`: associated with `phassa`.
 115.1 Duvidhena vedanākkhandho— atthi lokiyo, atthi lokuttaro.  
 🚹⨀③🆎(dvi+vidha) 🚹⨀①🆎(vedanā+khandha) 🚹⨀①(atthi) 🚹⨀①(lokiya) 🚹⨀①(atthi) 🚹⨀①🆎(loka+uttara)  
 two-fold | collection of felt experience | seeker | worldly | seeker | supra-mundane  
-In two ways, the `vedanā` `khandha`: there is the mundane, there is the supramundane.
+In two ways, the `vedanā` `khandha`: there is the `lokiya`, there is the `lokuttara`.
 
 116.1 Tividhena vedanākkhandho— atthi saṁkiliṭṭhasaṁkilesiko, atthi asaṁkiliṭṭhasaṁkilesiko, atthi asaṁkiliṭṭhaasaṁkilesiko…pe… .  
 ⏏️(tividhena) 🚹⨀①🆎(vedanā+khandha) 🚹⨀①(atthi) 🚹⨀⓪🔽(ta)(saṁkiliṭṭha) 🚹⨀①🔽(ika)(saṁkilesika) 🚹⨀①(atthi) 🚹⨀⓪🔽(ta)🆎(na+saṁkiliṭṭha) 🚹⨀①🔽(ika)(saṁkilesika) 🚹⨀①(atthi) 🚹⨀⓪🔽(ta)🆎(na+saṁkiliṭṭha) 🚹⨀①🔽(ika)(asaṁkilesika) 🔵⨀👆▶️(pāti)  
@@ -6218,7 +6257,7 @@ In two ways, the `vedanā` `khandha`: there is that associated with `saññojana
 134.1 Tividhena vedanākkhandho— atthi paritto, atthi mahaggato, atthi appamāṇo…pe… .  
 ⏏️(tividhena) 🚹⨀①🆎(vedanā+khandha) 🚹⨀①(atthi) 🚹⨀①🔽(ta)(paritta) 🚹⨀①(atthi) 🚹⨀①🆎(mahā+gata) 🚹⨀①(atthi) 🚹⨀①🆎(na+pamāṇa) 🔵⨀👆▶️(pāti)  
 in three ways | collection of felt experience | seeker | little | seeker | enlarged | seeker | immeasurable | watches  
-In three ways, the `vedanā` `khandha`: there is the limited, there is the lofty, there is the `appamaññā` ….
+In three ways, the `vedanā` `khandha`: there is the limited, there is the lofty, there is the `appamāṇa` ….
 
 134.2 Evaṁ dasavidhena vedanākkhandho.  
 ⏏️(evaṁ) 🚹⨀③🆎(dasa+vidha) 🚹⨀①🆎(vedanā+khandha)  
@@ -6240,7 +6279,7 @@ In two ways, the `vedanā` `khandha`: there is that dissociated from `saññojan
 137.1 Tividhena vedanākkhandho— atthi parittārammaṇo, atthi mahaggatārammaṇo, atthi appamāṇārammaṇo…pe… .  
 ⏏️(tividhena) 🚹⨀①🆎(vedanā+khandha) 🚹⨀①(atthi) 🚹⨀⓪🔽(ta)(paritta) 🚹⨀①🆎(ā+ramma+aṇa) 🚹⨀①(atthi) 🚹⨀⓪🆎(mahā+gata) 🚹⨀①🆎(ā+ramma+aṇa) 🚹⨀①(atthi) 🚹⨀①(appamāṇārammaṇa) 🔵⨀👆▶️(pāti)  
 in three ways | collection of felt experience | seeker | little | based on | seeker | enlarged | based on | seeker | having an infinite basis | watches  
-In three ways, the `vedanā` `khandha`: there is that having a limited object, there is that having a lofty object, there is that having an `appamaññā` object ….
+In three ways, the `vedanā` `khandha`: there is that having a limited object, there is that having a lofty object, there is that having an `appamāṇa` object ….
 
 137.2 Evaṁ dasavidhena vedanākkhandho.  
 ⏏️(evaṁ) 🚹⨀③🆎(dasa+vidha) 🚹⨀①🆎(vedanā+khandha)  
@@ -6674,12 +6713,12 @@ Some belongs to a trainee, some belongs to one beyond training, some belongs to 
 186.10 Atthi paritto, atthi mahaggato, atthi appamāṇo.  
 🚹⨀①(atthi) 🚹⨀①🔽(ta)(paritta) 🚹⨀①(atthi) 🚹⨀①🆎(mahā+gata) 🚹⨀①(atthi) 🚹⨀①🆎(na+pamāṇa)  
 seeker | little | seeker | enlarged | seeker | immeasurable  
-Some is limited, some is lofty, some is `appamaññā`.
+Some is limited, some is lofty, some is `appamāṇa`.
 
 186.11 Atthi parittārammaṇo, atthi mahaggatārammaṇo, atthi appamāṇārammaṇo.  
 🚹⨀①(atthi) 🚹⨀⓪🔽(ta)(paritta) 🚹⨀①🆎(ā+ramma+aṇa) 🚹⨀①(atthi) 🚹⨀⓪🆎(mahā+gata) 🚹⨀①🆎(ā+ramma+aṇa) 🚹⨀①(atthi) 🚹⨀①(appamāṇārammaṇa)  
 seeker | little | based on | seeker | enlarged | based on | seeker | having an infinite basis  
-Some has a limited object, some has a lofty object, some has an `appamaññā` object.
+Some has a limited object, some has a lofty object, some has an `appamāṇa` object.
 
 186.12 Atthi hīno, atthi majjhimo, atthi paṇīto.  
 🚹⨀①(atthi) 🚹⨀①🔽(na)(hīna) 🚹⨀①(atthi) 🚹⨀①(majjhima) 🚹⨀①(atthi) 🚹⨀①🔽(ta)(paṇīta)  
@@ -6746,7 +6785,7 @@ Some is not a root yet has roots, some is not a root and is without roots.
 188.3 Atthi lokiyo, atthi lokuttaro.  
 🚹⨀①(atthi) 🚹⨀①(lokiya) 🚹⨀①(atthi) 🚹⨀①🆎(loka+uttara)  
 seeker | worldly | seeker | supra-mundane  
-Some is mundane, some is supramundane.
+Some is `lokiya`, some is `lokuttara`.
 
 188.4 Atthi kenaci viññeyyo, atthi kenaci na viññeyyo.  
 🚹⨀①(atthi) *️⃣🤟🚹⨀③(kaci) 🚹⨀①🔽(tabba)(viññeyya) 🚹⨀①(atthi) *️⃣🤟🚹⨀③(kaci) 🚹⨀⓪(na) 🚹⨀①🔽(tabba)(viññeyya)  
@@ -7209,7 +7248,7 @@ In one way is the `saññā` `khandha` classified—associated with `phassa`.
 218.1 Duvidhena saññākkhandho— atthi lokiyo, atthi lokuttaro.  
 🚹⨀③🆎(dvi+vidha) 🚹⨀①🆎(saññā+khandha) 🚹⨀①(atthi) 🚹⨀①(lokiya) 🚹⨀①(atthi) 🚹⨀①🆎(loka+uttara)  
 two-fold | collection of apperception | seeker | worldly | seeker | supra-mundane  
-In two ways is the `saññā` `khandha` classified—there is the mundane, and there is the supramundane.
+In two ways is the `saññā` `khandha` classified—there is the `lokiya`, and there is the `lokuttara`.
 
 219.1 Tividhena saññākkhandho— atthi upādinnupādāniyo, atthi anupādinnupādāniyo, atthi anupādinnaanupādāniyo…pe… .  
 ⏏️(tividhena) 🚹⨀①🆎(saññā+khandha) 🚹⨀①(atthi) 🚹⨀⓪🔽(na)(upādinna) 🚹⨀①🔽(tabba)(upādāniya) 🚹⨀①(atthi) 🚹⨀⓪🔽(na)🆎(na+upādinna) 🚹⨀①🔽(tabba)(upādāniya) 🚹⨀①(atthi) 🚹⨀⓪🔽(na)🆎(na+upādinna) 🚹⨀①🔽(tabba)🆎(na+upādāniya) 🔵⨀👆▶️(pāti)  
@@ -7390,7 +7429,7 @@ In two ways is the `saññā` `khandha` classified—there is that liable to kno
 243.1 Tividhena saññākkhandho— atthi paritto, atthi mahaggato, atthi appamāṇo…pe… .  
 ⏏️(tividhena) 🚹⨀①🆎(saññā+khandha) 🚹⨀①(atthi) 🚹⨀①🔽(ta)(paritta) 🚹⨀①(atthi) 🚹⨀①🆎(mahā+gata) 🚹⨀①(atthi) 🚹⨀①🆎(na+pamāṇa) 🔵⨀👆▶️(pāti)  
 in three ways | collection of apperception | seeker | little | seeker | enlarged | seeker | immeasurable | watches  
-In three ways is the `saññā` `khandha` classified—there is the limited, there is the exalted, and there is the `appamaññā`….
+In three ways is the `saññā` `khandha` classified—there is the limited, there is the exalted, and there is the `appamāṇa`….
 
 243.2 Evaṁ dasavidhena saññākkhandho.  
 ⏏️(evaṁ) 🚹⨀③🆎(dasa+vidha) 🚹⨀①🆎(saññā+khandha)  
@@ -7412,7 +7451,7 @@ In two ways is the `saññā` `khandha` classified—there is that associated wi
 246.1 Tividhena saññākkhandho— atthi parittārammaṇo, atthi mahaggatārammaṇo, atthi appamāṇārammaṇo…pe… .  
 ⏏️(tividhena) 🚹⨀①🆎(saññā+khandha) 🚹⨀①(atthi) 🚹⨀⓪🔽(ta)(paritta) 🚹⨀①🆎(ā+ramma+aṇa) 🚹⨀①(atthi) 🚹⨀⓪🆎(mahā+gata) 🚹⨀①🆎(ā+ramma+aṇa) 🚹⨀①(atthi) 🚹⨀①(appamāṇārammaṇa) 🔵⨀👆▶️(pāti)  
 in three ways | collection of apperception | seeker | little | based on | seeker | enlarged | based on | seeker | having an infinite basis | watches  
-In three ways is the `saññā` `khandha` classified—there is that with a limited object, there is that with an exalted object, and there is that with an `appamaññā` object….
+In three ways is the `saññā` `khandha` classified—there is that with a limited object, there is that with an exalted object, and there is that with an `appamāṇa` object….
 
 246.2 Evaṁ dasavidhena saññākkhandho.  
 ⏏️(evaṁ) 🚹⨀③🆎(dasa+vidha) 🚹⨀①🆎(saññā+khandha)  
@@ -7687,7 +7726,7 @@ This is called the `khandha` of `saññā`.
 280.1 Tattha katamo saṅkhārakkhandho?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(saṅkhāra+khandha)  
 there | katamo | collection of mental activity  
-Therein, what is the `khandha` of `saṅkhāra`s?
+Of these, what is the `khandha` of `saṅkhāra`s?
 
 280.2 Ekavidhena saṅkhārakkhandho— cittasampayutto.  
 🚹⨀③(ekavidha) 🚹⨀①🆎(saṅkhāra+khandha) 🚹⨀⓪(citta) 🚹⨀①🔽(ta)(sampayutta)  
@@ -7722,7 +7761,7 @@ Thus in five ways is the `khandha` of `saṅkhāra`s.
 285.1 Chabbidhena saṅkhārakkhandho— cakkhusamphassajā cetanā, sotasamphassajā cetanā, ghānasamphassajā cetanā, jivhāsamphassajā cetanā, kāyasamphassajā cetanā, manosamphassajā cetanā.  
 🚹⨀③🆎(chaḷ+vidha) 🚹⨀①🆎(saṅkhāra+khandha) 🚹⨂①🆎(cakkhu+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨂①🆎(sota+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨂①🆎(ghāna+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨂①🆎(jivhā+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨂①🆎(kāya+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨂①🆎(mano+samphassaja) 🚹⨂①🆎(cete+anā)  
 six-fold | collection of mental activity | caused by eye contact | having the intention | caused by contact with the ear | having the intention | caused by contact with the nose | having the intention | produced by contact with the tongue | having the intention | caused by physical contact | having the intention | caused by mental contact | having the intention  
-In six ways, the `khandha` of `saṅkhāra`s: volition born of eye-contact, volition born of ear-contact, volition born of nose-contact, volition born of tongue-contact, volition born of body-contact, and volition born of mind-contact.
+In six ways, the `khandha` of `saṅkhāra`s: `cetanā` (intention) born of eye-contact, `cetanā` (intention) born of ear-contact, `cetanā` (intention) born of nose-contact, `cetanā` (intention) born of tongue-contact, `cetanā` (intention) born of body-contact, and `cetanā` (intention) born of mind-contact.
 
 285.2 Evaṁ chabbidhena saṅkhārakkhandho.  
 ⏏️(evaṁ) 🚹⨀③🆎(chaḷ+vidha) 🚹⨀①🆎(saṅkhāra+khandha)  
@@ -7732,7 +7771,7 @@ Thus in six ways is the `khandha` of `saṅkhāra`s.
 286.1 Sattavidhena saṅkhārakkhandho— cakkhusamphassajā cetanā, sotasamphassajā cetanā, ghānasamphassajā cetanā, jivhāsamphassajā cetanā, kāyasamphassajā cetanā, manodhātusamphassajā cetanā, manoviññāṇadhātusamphassajā cetanā.  
 🚹⨀③🆎(satta+vidha) 🚹⨀①🆎(saṅkhāra+khandha) 🚹⨂①🆎(cakkhu+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨂①🆎(sota+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨂①🆎(ghāna+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨂①🆎(jivhā+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨂①🆎(kāya+samphassaja) 🚹⨂①🆎(cete+anā) 🚺⨀①🆎(mano+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(cetanā) 🚺⨀①🆎(manoviññāṇa+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(cetanā)  
 seven kinds | collection of mental activity | caused by eye contact | having the intention | caused by contact with the ear | having the intention | caused by contact with the nose | having the intention | produced by contact with the tongue | having the intention | caused by physical contact | having the intention | mind | produced by contact | intending | knowing | produced by contact | intending  
-In seven ways, the `khandha` of `saṅkhāra`s: volition born of eye-contact, volition born of ear-contact, volition born of nose-contact, volition born of tongue-contact, volition born of body-contact, volition born of mind-component `phassa`, and volition born of mind-consciousness-component `phassa`.
+In seven ways, the `khandha` of `saṅkhāra`s: `cetanā` (intention) born of eye-contact, `cetanā` (intention) born of ear-contact, `cetanā` (intention) born of nose-contact, `cetanā` (intention) born of tongue-contact, `cetanā` (intention) born of body-contact, `cetanā` (intention) born of mind-component `phassa`, and `cetanā` (intention) born of mind-consciousness-component `phassa`.
 
 286.2 Evaṁ sattavidhena saṅkhārakkhandho.  
 ⏏️(evaṁ) 🚹⨀③🆎(satta+vidha) 🚹⨀①🆎(saṅkhāra+khandha)  
@@ -7742,7 +7781,7 @@ Thus in seven ways is the `khandha` of `saṅkhāra`s.
 287.1 Aṭṭhavidhena saṅkhārakkhandho— cakkhusamphassajā cetanā…pe… kāyasamphassajā cetanā atthi sukhasahagatā, atthi dukkhasahagatā, manodhātusamphassajā cetanā, manoviññāṇadhātusamphassajā cetanā.  
 🚹⨀③🆎(aṭṭha+vidha) 🚹⨀①🆎(saṅkhāra+khandha) 🚹⨂①🆎(cakkhu+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨂②(pa) 🚹⨂①🆎(kāya+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨀①(atthi) 🚹⨂①🆎(sukha+sahagata) 🚹⨀①(atthi) 🚹⨀⓪(dukkha) 🚹⨂①🆎(saha+gata) 🚺⨀①🆎(mano+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(cetanā) 🚺⨀①🆎(manoviññāṇa+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(cetanā)  
 eightfold | collection of mental activity | caused by eye contact | having the intention | drinking | caused by physical contact | having the intention | seeker | accompanied by comfort | seeker | suffering | accompanied | mind | produced by contact | intending | knowing | produced by contact | intending  
-In eight ways, the `khandha` of `saṅkhāra`s: volition born of eye-contact… volition born of body-contact, some accompanied by pleasure, some accompanied by `dukkha`; volition born of mind-component `phassa`, and volition born of mind-consciousness-component `phassa`.
+In eight ways, the `khandha` of `saṅkhāra`s: `cetanā` (intention) born of eye-contact… `cetanā` (intention) born of body-contact, some accompanied by pleasure, some accompanied by `dukkha`; `cetanā` (intention) born of mind-component `phassa`, and `cetanā` (intention) born of mind-consciousness-component `phassa`.
 
 287.2 Evaṁ aṭṭhavidhena saṅkhārakkhandho.  
 ⏏️(evaṁ) 🚹⨀③🆎(aṭṭha+vidha) 🚹⨀①🆎(saṅkhāra+khandha)  
@@ -7752,7 +7791,7 @@ Thus in eight ways is the `khandha` of `saṅkhāra`s.
 288.1 Navavidhena saṅkhārakkhandho— cakkhusamphassajā cetanā…pe… manodhātusamphassajā cetanā, manoviññāṇadhātusamphassajā cetanā atthi kusalā, atthi akusalā, atthi abyākatā.  
 ⏏️(navavidhena) 🚹⨀①🆎(saṅkhāra+khandha) 🚹⨂①🆎(cakkhu+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨂②(pa) 🚺⨀①🆎(mano+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(cetanā) 🚺⨀①🆎(manoviññāṇa+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(cetanā) 🚹⨀①(atthi) 🚹⨂①(kusalā) 🚹⨀①(atthi) 🚹⨂①🆎(na+kusala) 🚹⨀①(atthi) 🚹⨂①🔽(ta)🆎(na+byākata)  
 in nine ways | collection of mental activity | caused by eye contact | having the intention | drinking | mind | produced by contact | intending | knowing | produced by contact | intending | seeker | masters | seeker | unwholesome | seeker | indeterminate  
-In nine ways, the `khandha` of `saṅkhāra`s: volition born of eye-contact… volition born of mind-component `phassa`, and volition born of mind-consciousness-component `phassa`, some wholesome, some unwholesome, some indeterminate.
+In nine ways, the `khandha` of `saṅkhāra`s: `cetanā` (intention) born of eye-contact… `cetanā` (intention) born of mind-component `phassa`, and `cetanā` (intention) born of mind-consciousness-component `phassa`, some wholesome, some unwholesome, some indeterminate.
 
 288.2 Evaṁ navavidhena saṅkhārakkhandho.  
 ⏏️(evaṁ) ⏏️(navavidhena) 🚹⨀①🆎(saṅkhāra+khandha)  
@@ -7762,7 +7801,7 @@ Thus in nine ways is the `khandha` of `saṅkhāra`s.
 289.1 Dasavidhena saṅkhārakkhandho— cakkhusamphassajā cetanā…pe… kāyasamphassajā cetanā atthi sukhasahagatā, atthi dukkhasahagatā, manodhātusamphassajā cetanā, manoviññāṇadhātusamphassajā cetanā atthi kusalā, atthi akusalā, atthi abyākatā.  
 🚹⨀③🆎(dasa+vidha) 🚹⨀①🆎(saṅkhāra+khandha) 🚹⨂①🆎(cakkhu+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨂②(pa) 🚹⨂①🆎(kāya+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨀①(atthi) 🚹⨂①🆎(sukha+sahagata) 🚹⨀①(atthi) 🚹⨀⓪(dukkha) 🚹⨂①🆎(saha+gata) 🚺⨀①🆎(mano+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(cetanā) 🚺⨀①🆎(manoviññāṇa+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(cetanā) 🚹⨀①(atthi) 🚹⨂①(kusalā) 🚹⨀①(atthi) 🚹⨂①🆎(na+kusala) 🚹⨀①(atthi) 🚹⨂①🔽(ta)🆎(na+byākata)  
 tenfold | collection of mental activity | caused by eye contact | having the intention | drinking | caused by physical contact | having the intention | seeker | accompanied by comfort | seeker | suffering | accompanied | mind | produced by contact | intending | knowing | produced by contact | intending | seeker | masters | seeker | unwholesome | seeker | indeterminate  
-In ten ways, the `khandha` of `saṅkhāra`s: volition born of eye-contact… volition born of body-contact, some accompanied by pleasure, some accompanied by `dukkha`; volition born of mind-component `phassa`, and volition born of mind-consciousness-component `phassa`, some wholesome, some unwholesome, some indeterminate.
+In ten ways, the `khandha` of `saṅkhāra`s: `cetanā` (intention) born of eye-contact… `cetanā` (intention) born of body-contact, some accompanied by pleasure, some accompanied by `dukkha`; `cetanā` (intention) born of mind-component `phassa`, and `cetanā` (intention) born of mind-consciousness-component `phassa`, some wholesome, some unwholesome, some indeterminate.
 
 289.2 Evaṁ dasavidhena saṅkhārakkhandho.  
 ⏏️(evaṁ) 🚹⨀③🆎(dasa+vidha) 🚹⨀①🆎(saṅkhāra+khandha)  
@@ -7809,7 +7848,7 @@ Some is with initial and sustained thought, some is without initial thought and 
 292.6 Atthi pītisahagato, atthi sukhasahagato, atthi upekkhāsahagato.  
 🚹⨀①(atthi) 🚹⨀①🆎(pīti+sahagata) 🚹⨀①(atthi) 🚹⨀①🆎(sukha+sahagata) 🚹⨀①(atthi) 🚹⨀①🆎(upekkhā+sahagata)  
 seeker | filled with delight | seeker | accompanied by comfort | seeker | accompanied by equanimity  
-Some is accompanied by rapture, some is accompanied by pleasure, some is accompanied by `upekkhā`.
+Some is accompanied by `pīti`, some is accompanied by pleasure, some is accompanied by `upekkhā`.
 
 292.7 Atthi dassanena pahātabbo, atthi bhāvanāya pahātabbo, atthi neva dassanena na bhāvanāya pahātabbo.  
 🚹⨀①(atthi) 🚹⨀③🆎(dassa+ana) 🚹⨀①🔽(tabba)(pahātabba) 🚹⨀①(atthi) 🚺⨀③(bhāvanā) 🚹⨀①🔽(tabba)(pahātabba) 🚹⨀①(atthi) 🚹⨀⓪(na) ⏏️(eva) 🚹⨀③🆎(dassa+ana) 🚹⨀⓪(na) 🚺⨀③(bhāvanā) 🚹⨀①🔽(tabba)(pahātabba)  
@@ -7834,12 +7873,12 @@ Some pertains to learners, some pertains to non-learners, some pertains neither 
 292.11 Atthi paritto, atthi mahaggato, atthi appamāṇo.  
 🚹⨀①(atthi) 🚹⨀①🔽(ta)(paritta) 🚹⨀①(atthi) 🚹⨀①🆎(mahā+gata) 🚹⨀①(atthi) 🚹⨀①🆎(na+pamāṇa)  
 seeker | little | seeker | enlarged | seeker | immeasurable  
-Some is limited, some is exalted, some is `appamaññā`.
+Some is limited, some is exalted, some is `appamāṇa`.
 
 292.12 Atthi parittārammaṇo, atthi mahaggatārammaṇo, atthi appamāṇārammaṇo.  
 🚹⨀①(atthi) 🚹⨀⓪🔽(ta)(paritta) 🚹⨀①🆎(ā+ramma+aṇa) 🚹⨀①(atthi) 🚹⨀⓪🆎(mahā+gata) 🚹⨀①🆎(ā+ramma+aṇa) 🚹⨀①(atthi) 🚹⨀①(appamāṇārammaṇa)  
 seeker | little | based on | seeker | enlarged | based on | seeker | having an infinite basis  
-Some has a limited object, some has an exalted object, some has an `appamaññā` object.
+Some has a limited object, some has an exalted object, some has an `appamāṇa` object.
 
 292.13 Atthi hīno, atthi majjhimo, atthi paṇīto.  
 🚹⨀①(atthi) 🚹⨀①🔽(na)(hīna) 🚹⨀①(atthi) 🚹⨀①(majjhima) 🚹⨀①(atthi) 🚹⨀①🔽(ta)(paṇīta)  
@@ -7921,7 +7960,7 @@ Some is not a root and with a root, some is not a root and without a root.
 294.6 Atthi lokiyo, atthi lokuttaro.  
 🚹⨀①(atthi) 🚹⨀①(lokiya) 🚹⨀①(atthi) 🚹⨀①🆎(loka+uttara)  
 seeker | worldly | seeker | supra-mundane  
-Some is mundane, some is supramundane.
+Some is `lokiya`, some is `lokuttara`.
 
 294.7 Atthi kenaci viññeyyo, atthi kenaci na viññeyyo.  
 🚹⨀①(atthi) *️⃣🤟🚹⨀③(kaci) 🚹⨀①🔽(tabba)(viññeyya) 🚹⨀①(atthi) *️⃣🤟🚹⨀③(kaci) 🚹⨀⓪(na) 🚹⨀①🔽(tabba)(viññeyya)  
@@ -8570,7 +8609,7 @@ In one way, the mental-construction `khandha`: associated with mind.
 336.1 Duvidhena saṅkhārakkhandho— atthi lokiyo, atthi lokuttaro.  
 🚹⨀③🆎(dvi+vidha) 🚹⨀①🆎(saṅkhāra+khandha) 🚹⨀①(atthi) 🚹⨀①(lokiya) 🚹⨀①(atthi) 🚹⨀①🆎(loka+uttara)  
 two-fold | collection of mental activity | seeker | worldly | seeker | supra-mundane  
-In two ways, the mental-construction `khandha`: there is the mundane, there is the supramundane.
+In two ways, the mental-construction `khandha`: there is the `lokiya`, there is the `lokuttara`.
 
 337.1 Tividhena saṅkhārakkhandho— atthi pītisahagato, atthi sukhasahagato, atthi upekkhāsahagato…pe… .  
 ⏏️(tividhena) 🚹⨀①🆎(saṅkhāra+khandha) 🚹⨀①(atthi) 🚹⨀①🆎(pīti+sahagata) 🚹⨀①(atthi) 🚹⨀①🆎(sukha+sahagata) 🚹⨀①(atthi) 🚹⨀①🆎(upekkhā+sahagata) 🔵⨀👆▶️(pāti)  
@@ -8685,7 +8724,7 @@ In two ways, the mental-construction `khandha`: there is that which is both a co
 352.1 Tividhena saṅkhārakkhandho— atthi paritto, atthi mahaggato, atthi appamāṇo…pe… .  
 ⏏️(tividhena) 🚹⨀①🆎(saṅkhāra+khandha) 🚹⨀①(atthi) 🚹⨀①🔽(ta)(paritta) 🚹⨀①(atthi) 🚹⨀①🆎(mahā+gata) 🚹⨀①(atthi) 🚹⨀①🆎(na+pamāṇa) 🔵⨀👆▶️(pāti)  
 in three ways | collection of mental activity | seeker | little | seeker | enlarged | seeker | immeasurable | watches  
-In three ways, the mental-construction `khandha`: there is the limited, there is the lofty, there is the `appamaññā` ….
+In three ways, the mental-construction `khandha`: there is the limited, there is the lofty, there is the `appamāṇa` ….
 
 352.2 Evaṁ dasavidhena saṅkhārakkhandho.  
 ⏏️(evaṁ) 🚹⨀③🆎(dasa+vidha) 🚹⨀①🆎(saṅkhāra+khandha)  
@@ -8707,7 +8746,7 @@ In two ways, the mental-construction `khandha`: there is that which is both a co
 355.1 Tividhena saṅkhārakkhandho— atthi parittārammaṇo, atthi mahaggatārammaṇo, atthi appamāṇārammaṇo…pe… .  
 ⏏️(tividhena) 🚹⨀①🆎(saṅkhāra+khandha) 🚹⨀①(atthi) 🚹⨀⓪🔽(ta)(paritta) 🚹⨀①🆎(ā+ramma+aṇa) 🚹⨀①(atthi) 🚹⨀⓪🆎(mahā+gata) 🚹⨀①🆎(ā+ramma+aṇa) 🚹⨀①(atthi) 🚹⨀①(appamāṇārammaṇa) 🔵⨀👆▶️(pāti)  
 in three ways | collection of mental activity | seeker | little | based on | seeker | enlarged | based on | seeker | having an infinite basis | watches  
-In three ways, the mental-construction `khandha`: there is that having a limited object, there is that having a lofty object, there is that having an `appamaññā` object ….
+In three ways, the mental-construction `khandha`: there is that having a limited object, there is that having a lofty object, there is that having an `appamāṇa` object ….
 
 355.2 Evaṁ dasavidhena saṅkhārakkhandho.  
 ⏏️(evaṁ) 🚹⨀③🆎(dasa+vidha) 🚹⨀①🆎(saṅkhāra+khandha)  
@@ -8977,7 +9016,7 @@ This is called the mental-construction `khandha`.
 389.1 Tattha katamo viññāṇakkhandho?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(viññāṇa+khandha)  
 there | katamo | collection of consciousness  
-Therein, what is the `viññāṇa` `khandha`?
+Of these, what is the `viññāṇa` `khandha`?
 
 389.2 Ekavidhena viññāṇakkhandho— phassasampayutto.  
 🚹⨀③(ekavidha) 🚹⨀①🆎(viññāṇa+khandha) 🚹⨀⓪(phassa) 🚹⨀①🔽(ta)(sampayutta)  
@@ -9124,12 +9163,12 @@ Some belongs to a trainee, some belongs to a non-trainee, some belongs neither t
 401.11 Atthi paritto, atthi mahaggato, atthi appamāṇo.  
 🚹⨀①(atthi) 🚹⨀①🔽(ta)(paritta) 🚹⨀①(atthi) 🚹⨀①🆎(mahā+gata) 🚹⨀①(atthi) 🚹⨀①🆎(na+pamāṇa)  
 seeker | little | seeker | enlarged | seeker | immeasurable  
-Some is limited, some is lofty, some is `appamaññā`.
+Some is limited, some is lofty, some is `appamāṇa`.
 
 401.12 Atthi parittārammaṇo, atthi mahaggatārammaṇo, atthi appamāṇārammaṇo.  
 🚹⨀①(atthi) 🚹⨀⓪🔽(ta)(paritta) 🚹⨀①🆎(ā+ramma+aṇa) 🚹⨀①(atthi) 🚹⨀⓪🆎(mahā+gata) 🚹⨀①🆎(ā+ramma+aṇa) 🚹⨀①(atthi) 🚹⨀①(appamāṇārammaṇa)  
 seeker | little | based on | seeker | enlarged | based on | seeker | having an infinite basis  
-Some takes a limited object, some takes a lofty object, some takes an `appamaññā` object.
+Some takes a limited object, some takes a lofty object, some takes an `appamāṇa` object.
 
 401.13 Atthi hīno, atthi majjhimo, atthi paṇīto.  
 🚹⨀①(atthi) 🚹⨀①🔽(na)(hīna) 🚹⨀①(atthi) 🚹⨀①(majjhima) 🚹⨀①(atthi) 🚹⨀①🔽(ta)(paṇīta)  
@@ -9196,7 +9235,7 @@ Some is not a root and with roots, some is not a root and without roots.
 403.3 Atthi lokiyo, atthi lokuttaro.  
 🚹⨀①(atthi) 🚹⨀①(lokiya) 🚹⨀①(atthi) 🚹⨀①🆎(loka+uttara)  
 seeker | worldly | seeker | supra-mundane  
-Some is worldly, some is supramundane.
+Some is worldly, some is `lokuttara`.
 
 403.4 Atthi kenaci viññeyyo, atthi kenaci na viññeyyo.  
 🚹⨀①(atthi) *️⃣🤟🚹⨀③(kaci) 🚹⨀①🔽(tabba)(viññeyya) 🚹⨀①(atthi) *️⃣🤟🚹⨀③(kaci) 🚹⨀⓪(na) 🚹⨀①🔽(tabba)(viññeyya)  
@@ -9649,7 +9688,7 @@ In one way, the `viññāṇa` `khandha`—associated with `phassa`.
 435.1 Duvidhena viññāṇakkhandho— atthi lokiyo, atthi lokuttaro.  
 🚹⨀③🆎(dvi+vidha) 🚹⨀①🆎(viññāṇa+khandha) 🚹⨀①(atthi) 🚹⨀①(lokiya) 🚹⨀①(atthi) 🚹⨀①🆎(loka+uttara)  
 two-fold | collection of consciousness | seeker | worldly | seeker | supra-mundane  
-In two ways, the `viññāṇa` `khandha`—there is that which is worldly, there is that which is supramundane.
+In two ways, the `viññāṇa` `khandha`—there is that which is worldly, there is that which is `lokuttara`.
 
 436.1 Tividhena viññāṇakkhandho— atthi upādinnupādāniyo, atthi anupādinnupādāniyo, atthi anupādinnaanupādāniyo…pe… .  
 ⏏️(tividhena) 🚹⨀①🆎(viññāṇa+khandha) 🚹⨀①(atthi) 🚹⨀⓪🔽(na)(upādinna) 🚹⨀①🔽(tabba)(upādāniya) 🚹⨀①(atthi) 🚹⨀⓪🔽(na)🆎(na+upādinna) 🚹⨀①🔽(tabba)(upādāniya) 🚹⨀①(atthi) 🚹⨀⓪🔽(na)🆎(na+upādinna) 🚹⨀①🔽(tabba)🆎(na+upādāniya) 🔵⨀👆▶️(pāti)  
@@ -9830,7 +9869,7 @@ In two ways, the `viññāṇa` `khandha`—there is that subject to knots, ther
 460.1 Tividhena viññāṇakkhandho— atthi paritto, atthi mahaggato, atthi appamāṇo…pe… .  
 ⏏️(tividhena) 🚹⨀①🆎(viññāṇa+khandha) 🚹⨀①(atthi) 🚹⨀①🔽(ta)(paritta) 🚹⨀①(atthi) 🚹⨀①🆎(mahā+gata) 🚹⨀①(atthi) 🚹⨀①🆎(na+pamāṇa) 🔵⨀👆▶️(pāti)  
 in three ways | collection of consciousness | seeker | little | seeker | enlarged | seeker | immeasurable | watches  
-In three ways, the `viññāṇa` `khandha`—there is that which is limited, there is that which is expanded, there is that which is `appamaññā`….
+In three ways, the `viññāṇa` `khandha`—there is that which is limited, there is that which is expanded, there is that which is `appamāṇa`….
 
 460.2 Evaṁ dasavidhena viññāṇakkhandho.  
 ⏏️(evaṁ) 🚹⨀③🆎(dasa+vidha) 🚹⨀①🆎(viññāṇa+khandha)  
@@ -9852,7 +9891,7 @@ In two ways, the `viññāṇa` `khandha`—there is that associated with knots,
 463.1 Tividhena viññāṇakkhandho— atthi parittārammaṇo, atthi mahaggatārammaṇo, atthi appamāṇārammaṇo…pe… .  
 ⏏️(tividhena) 🚹⨀①🆎(viññāṇa+khandha) 🚹⨀①(atthi) 🚹⨀⓪🔽(ta)(paritta) 🚹⨀①🆎(ā+ramma+aṇa) 🚹⨀①(atthi) 🚹⨀⓪🆎(mahā+gata) 🚹⨀①🆎(ā+ramma+aṇa) 🚹⨀①(atthi) 🚹⨀①(appamāṇārammaṇa) 🔵⨀👆▶️(pāti)  
 in three ways | collection of consciousness | seeker | little | based on | seeker | enlarged | based on | seeker | having an infinite basis | watches  
-In three ways, the `viññāṇa` `khandha`—there is that with a limited object, there is that with an expanded object, there is that with an `appamaññā` object….
+In three ways, the `viññāṇa` `khandha`—there is that with a limited object, there is that with an expanded object, there is that with an `appamāṇa` object….
 
 463.2 Evaṁ dasavidhena viññāṇakkhandho.  
 ⏏️(evaṁ) 🚹⨀③🆎(dasa+vidha) 🚹⨀①🆎(viññāṇa+khandha)  
@@ -10128,7 +10167,7 @@ The Abhidhamma analysis.
 <TabItem label="My Translation">
 (150.)
 
-The five `khandha`s are: the `rūpa` `khandha`, the `vedanā` `khandha`, the `saññā` `khandha`, the mental-construction `khandha`, and the `viññāṇa` `khandha`.
+The five `khandha`s are: the `rūpa` `khandha`, the `vedanā` `khandha`, the `saññā` (apperception) `khandha`, the mental-construction `khandha`, and the `viññāṇa` `khandha`.
 
 (151.)
 
@@ -10162,9 +10201,9 @@ The `rūpa` `khandha` is undefiled and subject to defilement. Four `khandha`s ma
 
 The `rūpa` `khandha` is without initial application and without sustained application. Three `khandha`s may be with initial application and with sustained application, may be without initial application and with sustained application only, or may be without initial application and without sustained application. The mental-construction `khandha` may be with initial application and with sustained application, may be without initial application and with sustained application only, may be without initial application and without sustained application, or should not be called “with initial application and with sustained application”, “without initial application and with sustained application only”, or “without initial application and without sustained application”.
 
-##### Rapture triad
+##### `Pīti` (joy) triad
 
-The `rūpa` `khandha` should not be called “accompanied by rapture”, “accompanied by pleasure”, or “accompanied by `upekkhā`”. The `vedanā` `khandha` may be accompanied by rapture, not accompanied by pleasure, not accompanied by `upekkhā`, or should not be called “accompanied by rapture”. Three `khandha`s may be accompanied by rapture, may be accompanied by pleasure, may be accompanied by `upekkhā`, or should not be called “accompanied by rapture”, “accompanied by pleasure”, or “accompanied by `upekkhā`”.
+The `rūpa` `khandha` should not be called “accompanied by `pīti`”, “accompanied by pleasure”, or “accompanied by `upekkhā`”. The `vedanā` `khandha` may be accompanied by `pīti`, not accompanied by pleasure, not accompanied by `upekkhā`, or should not be called “accompanied by `pīti`”. Three `khandha`s may be accompanied by `pīti`, may be accompanied by pleasure, may be accompanied by `upekkhā`, or should not be called “accompanied by `pīti`”, “accompanied by pleasure”, or “accompanied by `upekkhā`”.
 
 ##### Triad of what is to be abandoned by seeing
 
@@ -10224,7 +10263,7 @@ The `rūpa` `khandha` is without an object. Four `khandha`s may have a self obje
 
 ##### 1.3.1.22 Sanidassanattika
 
-Four `khandha`s are invisible and non-impinging. The `rūpa` `khandha` may be visible and impinging, may be invisible and impinging, or may be invisible and non-impinging.
+Four `khandha`s are invisible and non-resistant. The `rūpa` `khandha` may be visible and resistant, may be invisible and resistant, or may be invisible and non-resistant.
 
 #### Dyads
 
@@ -10236,9 +10275,9 @@ Four `khandha`s are not roots. The mental-construction `khandha` may be a root, 
 
 ##### Lesser intermediate dyads
 
-They are with cause and constructed.
+They are with cause and `saṅkhata` (mental construction).
 
-Four `khandha`s are invisible. The `rūpa` `khandha` may be visible, or may be invisible. Four `khandha`s are non-impinging. The `rūpa` `khandha` may be impinging, or may be non-impinging. The `rūpa` `khandha` is `rūpa`. Four `khandha`s are formless. The `rūpa` `khandha` is mundane. Four `khandha`s may be mundane, or may be supramundane; they are cognisable in one way, and not cognisable in another way.
+Four `khandha`s are invisible. The `rūpa` `khandha` may be visible, or may be invisible. Four `khandha`s are non-resistant. The `rūpa` `khandha` may be resistant, or may be non-resistant. The `rūpa` `khandha` is `rūpa`. Four `khandha`s are formless. The `rūpa` `khandha` is `lokiya` (of the world). Four `khandha`s may be `lokiya`, or may be `lokuttara` (beyond the world); they are cognisable in one way, and not cognisable in another way.
 
 ##### Corrupting influence cluster
 
@@ -10246,7 +10285,7 @@ Four `khandha`s are not corrupting influences. The mental-construction `khandha`
 
 ##### Bond cluster
 
-Four `khandha`s are not `saññojana`s. The mental-construction `khandha` may be a `saññojana`, or may not be a `saññojana`. The `rūpa` `khandha` is subject to `saññojana`s. Four `khandha`s may be subject to `saññojana`s, or may be not subject to `saññojana`s. The `rūpa` `khandha` is dissociated from `saññojana`s. Four `khandha`s may be associated with `saññojana`s, or may be dissociated from `saññojana`s. The `khandha` of `rūpa` should not be spoken of as “both a `saññojana` and liable to `saññojana`s”, but it is liable to `saññojana`s and not a `saññojana`. Three `khandha`s should not be spoken of as “both `saññojana`s and liable to `saññojana`s”; they may be liable to `saññojana`s and not `saññojana`s, or they should not be spoken of as “liable to `saññojana`s and not `saññojana`s”. The `khandha` of `saṅkhāra`s may be both a `saññojana` and liable to `saññojana`s, or liable to `saññojana`s and not a `saññojana`, or it should not be spoken of either as “both a `saññojana` and liable to `saññojana`s” or as “liable to `saññojana`s and not a `saññojana`”. The `khandha` of `rūpa` should not be spoken of either as “both a `saññojana` and associated with `saññojana`s” or as “associated with `saññojana`s and not a `saññojana`”. Three `khandha`s should not be spoken of as “both `saññojana`s and associated with `saññojana`s”; they may be associated with `saññojana`s and not `saññojana`s, or they should not be spoken of as “associated with `saññojana`s and not `saññojana`s”. The `khandha` of `saṅkhāra`s may be both a `saññojana` and associated with `saññojana`s, or associated with `saññojana`s and not a `saññojana`, or it should not be spoken of either as “both a `saññojana` and associated with `saññojana`s” or as “associated with `saññojana`s and not a `saññojana`”. The `khandha` of `rūpa` is dissociated from `saññojana`s and liable to `saññojana`s. Four `khandha`s may be dissociated from `saññojana`s and liable to `saññojana`s, or dissociated from `saññojana`s and not liable to `saññojana`s, or they should not be spoken of either as “dissociated from `saññojana`s and liable to `saññojana`s” or as “dissociated from `saññojana`s and not liable to `saññojana`s”.
+Four `khandha`s are not `saññojana`s. The mental-construction `khandha` may be a `saññojana`, or may not be a `saññojana`. The `rūpa` `khandha` is subject to `saññojana`s. Four `khandha`s may be subject to `saññojana`s, or may be not subject to `saññojana`s. The `rūpa` `khandha` is dissociated from `saññojana`s. Four `khandha`s may be associated with `saññojana`s, or may be dissociated from `saññojana`s. The `khandha` of `rūpa` should not be spoken of as “both a `saññojana` and liable to `saññojana`s”, but it is liable to `saññojana`s and not a `saññojana`. Three `khandha`s should not be spoken of as “both `saññojana`s and liable to `saññojana`s”; they may be liable to `saññojana`s and not `saññojana`s, or they should not be spoken of as “liable to `saññojana`s and not `saññojana`s”. The `khandha` of `saṅkhāra`s (mental construction) may be both a `saññojana` and liable to `saññojana`s, or liable to `saññojana`s and not a `saññojana`, or it should not be spoken of either as “both a `saññojana` and liable to `saññojana`s” or as “liable to `saññojana`s and not a `saññojana`”. The `khandha` of `rūpa` should not be spoken of either as “both a `saññojana` and associated with `saññojana`s” or as “associated with `saññojana`s and not a `saññojana`”. Three `khandha`s should not be spoken of as “both `saññojana`s and associated with `saññojana`s”; they may be associated with `saññojana`s and not `saññojana`s, or they should not be spoken of as “associated with `saññojana`s and not `saññojana`s”. The `khandha` of `saṅkhāra`s may be both a `saññojana` and associated with `saññojana`s, or associated with `saññojana`s and not a `saññojana`, or it should not be spoken of either as “both a `saññojana` and associated with `saññojana`s” or as “associated with `saññojana`s and not a `saññojana`”. The `khandha` of `rūpa` is dissociated from `saññojana`s and liable to `saññojana`s. Four `khandha`s may be dissociated from `saññojana`s and liable to `saññojana`s, or dissociated from `saññojana`s and not liable to `saññojana`s, or they should not be spoken of either as “dissociated from `saññojana`s and liable to `saññojana`s” or as “dissociated from `saññojana`s and not liable to `saññojana`s”.
 
 ##### 1.3.2.5 Ganthagocchaka
 
@@ -10709,17 +10748,17 @@ The mental-construction `khandha` may be with initial application and with susta
 505.1 Rūpakkhandho na vattabbo— “pītisahagato”tipi, “sukhasahagato”tipi, “upekkhāsahagato”tipi.  
 🚹⨀①🆎(rūpa+khandha) 🚹⨀⓪(na) 🚹⨀①🔽(tabba)(vattabba) 🚹⨀①🆎(pīti+sahagata) ⏏️(iti) 🚹⨀①🆎(sukha+sahagata) ⏏️(iti) 🚹⨀①🆎(upekkhā+sahagata) ⏏️(iti)  
 material collection | negative prefix na | should be said | filled with delight | thus | accompanied by comfort | thus | accompanied by equanimity | thus  
-The `rūpa` `khandha` should not be called “accompanied by rapture”, “accompanied by pleasure”, or “accompanied by `upekkhā`”.
+The `rūpa` `khandha` should not be called “accompanied by `pīti`”, “accompanied by pleasure”, or “accompanied by `upekkhā`”.
 
 505.2 Vedanākkhandho siyā pītisahagato na sukhasahagato na upekkhāsahagato, siyā na vattabbo— “pītisahagato”ti.  
 🚹⨀①🆎(vedanā+khandha) 🟢⨀🤟⏯(atthi) 🚹⨀①🆎(pīti+sahagata) 🚹⨀⓪(na) 🚹⨀①🆎(sukha+sahagata) 🚹⨀⓪(na) 🚹⨀①🆎(upekkhā+sahagata) 🟢⨀🤟⏯(atthi) 🚹⨀⓪(na) 🚹⨀①🔽(tabba)(vattabba) 🚹⨀①🆎(pīti+sahagata) ⏏️(iti)  
 collection of felt experience | could be | filled with delight | negative prefix na | accompanied by comfort | negative prefix na | accompanied by equanimity | could be | negative prefix na | should be said | filled with delight | ' '  
-The `vedanā` `khandha` may be accompanied by rapture, not accompanied by pleasure, not accompanied by `upekkhā`, or should not be called “accompanied by rapture”.
+The `vedanā` `khandha` may be accompanied by `pīti`, not accompanied by pleasure, not accompanied by `upekkhā`, or should not be called “accompanied by `pīti`”.
 
 505.3 Tayo khandhā siyā pītisahagatā, siyā sukhasahagatā, siyā upekkhāsahagatā, siyā na vattabbā— “pītisahagatā”tipi, “sukhasahagatā”tipi, “upekkhāsahagatā”tipi.  
 🚹⨂①(ti) 🚹⨂①(khandhā) 🟢⨀🤟⏯(atthi) 🚹⨂①🆎(pīti+sahagata) 🟢⨀🤟⏯(atthi) 🚹⨂①🆎(sukha+sahagata) 🟢⨀🤟⏯(atthi) 🚹⨂①🆎(upekkhā+sahagata) 🟢⨀🤟⏯(atthi) ⏏️(na) 🚹⨂①🔽(tabba)(vattabba) 🚹⨂①🆎(pīti+sahagata) ⏏️(iti) 🚹⨂①🆎(sukha+sahagata) ⏏️(iti) 🚹⨂①🆎(upekkhā+sahagata) ⏏️(iti)  
 three | collections | could be | filled with delight | could be | accompanied by comfort | could be | accompanied by equanimity | could be | no | should be said | filled with delight | thus | accompanied by comfort | thus | accompanied by equanimity | thus  
-Three `khandha`s may be accompanied by rapture, may be accompanied by pleasure, may be accompanied by `upekkhā`, or should not be called “accompanied by rapture”, “accompanied by pleasure”, or “accompanied by `upekkhā`”.
+Three `khandha`s may be accompanied by `pīti`, may be accompanied by pleasure, may be accompanied by `upekkhā`, or should not be called “accompanied by `pīti`”, “accompanied by pleasure”, or “accompanied by `upekkhā`”.
 
 ##### Triad of what is to be abandoned by seeing
 
@@ -10879,12 +10918,12 @@ Four `khandha`s may have a self object, may have an external object, may have a 
 520.1 Cattāro khandhā anidassanaappaṭighā.  
 🚹⨂①(catu) 🚹⨂①(khandhā) 🚹⨂①🆎(anidassana+appaṭigha)  
 four | collections | invisible and intangible  
-Four `khandha`s are invisible and non-impinging.
+Four `khandha`s are invisible and non-resistant.
 
 520.2 Rūpakkhandho siyā sanidassanasappaṭigho, siyā anidassanasappaṭigho, siyā anidassanaappaṭigho.  
 🚹⨀①🆎(rūpa+khandha) 🟢⨀🤟⏯(atthi) 🚹⨀①🆎(sanidassana+sappaṭigha) 🟢⨀🤟⏯(atthi) 🚹⨀①🆎(anidassana+sappaṭigha) 🟢⨀🤟⏯(atthi) 🚹⨀①🆎(anidassana+appaṭigha)  
 material collection | could be | visible and tangible | could be | invisible and tangible | could be | invisible and intangible  
-The `rūpa` `khandha` may be visible and impinging, may be invisible and impinging, or may be invisible and non-impinging.
+The `rūpa` `khandha` may be visible and resistant, may be invisible and resistant, or may be invisible and non-resistant.
 
 #### Dyads
 
@@ -10971,8 +11010,8 @@ The mental-construction `khandha` may be not a root and with roots, may be not a
 
 522.1 Sappaccayā, saṅkhatā.  
 🚹⨂①(sappaccaya) 🚹⨂①🔽(ta)(saṅkhata)  
-cause | constructed  
-They are with cause and constructed.
+cause | mental construction  
+They are with cause and `saṅkhata`.
 
 523.1 Cattāro khandhā anidassanā.  
 🚹⨂①(catu) 🚹⨂①(khandhā) 🚹⨂①🆎(na+nidassana)  
@@ -10987,12 +11026,12 @@ The `rūpa` `khandha` may be visible, or may be invisible.
 523.3 Cattāro khandhā appaṭighā.  
 🚹⨂①(catu) 🚹⨂①(khandhā) 🚹⨂①🆎(na+paṭigha)  
 four | collections | unobstructed  
-Four `khandha`s are non-impinging.
+Four `khandha`s are non-resistant.
 
 523.4 Rūpakkhandho siyā sappaṭigho, siyā appaṭigho.  
 🚹⨀①🆎(rūpa+khandha) 🟢⨀🤟⏯(atthi) 🚹⨀①(sappaṭigha) 🟢⨀🤟⏯(atthi) 🚹⨀①🆎(na+paṭigha)  
 material collection | could be | resisting | could be | unobstructed  
-The `rūpa` `khandha` may be impinging, or may be non-impinging.
+The `rūpa` `khandha` may be resistant, or may be non-resistant.
 
 523.5 Rūpakkhandho rūpaṁ.  
 🚹⨀①🆎(rūpa+khandha) 🚻⨀①(rūpa)  
@@ -11007,12 +11046,12 @@ Four `khandha`s are formless.
 523.7 Rūpakkhandho lokiyo.  
 🚹⨀①🆎(rūpa+khandha) 🚹⨀①(lokiya)  
 material collection | worldly  
-The `rūpa` `khandha` is mundane.
+The `rūpa` `khandha` is `lokiya`.
 
 523.8 Cattāro khandhā siyā lokiyā, siyā lokuttarā; kenaci viññeyyā, kenaci na viññeyyā.  
 🚹⨂①(catu) 🚹⨂①(khandhā) 🟢⨀🤟⏯(atthi) 🚹⨂①(lokiya) 🟢⨀🤟⏯(atthi) 🚹⨂①🆎(loka+uttara) *️⃣🤟🚹⨀③(kaci) 🚹⨂①🔽(tabba)(viññeyya) *️⃣🤟🚹⨀③(kaci) 🚹⨀⓪(na) 🚹⨂①🔽(tabba)(viññeyya)  
 four | collections | could be | worldly | could be | supra-mundane | by anyone | understandable | by anyone | negative prefix na | understandable  
-Four `khandha`s may be mundane, or may be supramundane; they are cognisable in one way, and not cognisable in another way.
+Four `khandha`s may be `lokiya`, or may be `lokuttara`; they are cognisable in one way, and not cognisable in another way.
 
 ##### Corrupting influence cluster
 

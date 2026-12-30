@@ -34,7 +34,7 @@ config:
     width: 900
     height: 240
 ---
-sankey-beta
+sankey
 
 2 Ayatanavibhanga (342 units),2.1 Suttantabhajaniya (Discourse Analysis),14
 2 Ayatanavibhanga (342 units),2.2 Abhidhammabhajaniya (Abhidhamma Analysis),76
@@ -49,6 +49,39 @@ sankey-beta
 | 2.2 Abhidhammabhājanīya (Abhidhamma Analysis) | *2.2 Abhidhammabhājanīya* | 76 |
 | 2.3 Pañhāpucchaka (Questioning) | *2.3 Pañhāpucchaka* | 252 |
 | **Total** | | **342** |
+
+### The Twelve Sense Bases (`Dvādasāyatana`) — Internal Doors × External Fields
+
+```mermaid
+classDiagram
+namespace internal["6 Ajjhattikāyatana (Internal Sense Doors)"] {
+  class i1["1. Cakkhu (Eye)"]
+  class i2["2. Sota (Ear)"]
+  class i3["3. Ghāna (Nose)"]
+  class i4["4. Jivhā (Tongue)"]
+  class i5["5. Kāya (Body)"]
+  class i6["6. Mana (Mind — 89 Cittas)"]
+}
+namespace external["6 Bāhirāyatana (External Object Fields)"] {
+  class e1["7. Rūpa (Visible Form)"]
+  class e2["8. Sadda (Sound)"]
+  class e3["9. Gandha (Odour)"]
+  class e4["10. Rasa (Flavour)"]
+  class e5["11. Phoṭṭhabba (Tangible — 3 Components)"]
+  class e6["12. Dhamma (52 Cetasikas + 16 Subtle Rūpas + Nibbāna)"]
+}
+i1 --> e1 : sees
+i2 --> e2 : hears
+i3 --> e3 : smells
+i4 --> e4 : tastes
+i5 --> e5 : touches
+i6 --> e6 : cognises all 6 fields
+```
+
+| Sense Door (Internal) | Paired Object (External) | Ultimate Category | Resistant (`Sappaṭigha`) |
+| :--- | :--- | :--- | :---: |
+| `Cakkhu`, `Sota`, `Ghāna`, `Jivhā`, `Kāya` (5) | `Rūpa`, `Sadda`, `Gandha`, `Rasa`, `Phoṭṭhabba` (5) | 12 gross physical `rūpa`s (5 `pasāda` + 4 fields + 3 primary components) | Yes (10 bases) |
+| `Manāyatana` (Mind base) | `Dhammāyatana` (Phenomena base) | 89 `citta`s ↔ 52 `cetasika`s + 16 subtle `rūpa`s + `nibbāna` | No (2 bases) |
 
 ### Key Pāḷi–English Technical Terms
 
@@ -175,23 +208,23 @@ There are twelve `āyatana`s: the eye base, the ear base, the nose base, the ton
 
 (156.)
 
-Of these, what is the eye base? The eye that is a sensitivity derived from the four `mahābhūta`s (great components), included in the person, invisible and impinging, by which eye—invisible and impinging—one has seen, sees, will see, or might see a visible `rūpa` that is visible and impinging: this is the eye, this is the eye base, this is the eye `dhātu` (component), this is the eye `indriya` (faculty), this is a world, this is a door, this is an ocean, this is the pale one, this is a field, this is a basis, this is a guide, this is a leader, this is the near shore, this is an empty village. This is called the “eye base”.
+Of these, what is the eye base? The eye that is a sensitivity derived from the four `mahābhūta`s (great components), included in the person, invisible and resistant, by which eye—invisible and resistant—one has seen, sees, will see, or might see a visible `rūpa` that is visible and resistant: this is the eye, this is the eye base, this is the eye `dhātu` (component), this is the eye `indriya` (faculty), this is a world, this is a door, this is an ocean, this is the pale one, this is a field, this is a basis, this is a guide, this is a leader, this is the near shore, this is an empty village. This is called the “eye base”.
 
 (157.)
 
-Of these, what is the ear base? The ear that is a sensitivity derived from the four `mahābhūta`s, included in the person, invisible and impinging, by which ear—invisible and impinging—one has heard, hears, will hear, or might hear a sound that is invisible and impinging: this is the ear, this is the ear base, this is the ear `dhātu`, this is the ear `indriya`, this is a world, this is a door, this is an ocean, this is the pale one, this is a field, this is a basis, this is the near shore, this is an empty village. This is called the “ear base”.
+Of these, what is the ear base? The ear that is a sensitivity derived from the four `mahābhūta`s, included in the person, invisible and resistant, by which ear—invisible and resistant—one has heard, hears, will hear, or might hear a sound that is invisible and resistant: this is the ear, this is the ear base, this is the ear `dhātu`, this is the ear `indriya`, this is a world, this is a door, this is an ocean, this is the pale one, this is a field, this is a basis, this is the near shore, this is an empty village. This is called the “ear base”.
 
 (158.)
 
-Of these, what is the nose base? The nose that is a sensitivity derived from the four `mahābhūta`s, included in the person, invisible and impinging, by which nose—invisible and impinging—one has smelt, smells, will smell, or might smell an odour that is invisible and impinging: this is the nose, this is the nose base, this is the nose `dhātu`, this is the nose `indriya`, this is a world, this is a door, this is an ocean, this is the pale one, this is a field, this is a basis, this is the near shore, this is an empty village. This is called the “nose base”.
+Of these, what is the nose base? The nose that is a sensitivity derived from the four `mahābhūta`s, included in the person, invisible and resistant, by which nose—invisible and resistant—one has smelt, smells, will smell, or might smell an odour that is invisible and resistant: this is the nose, this is the nose base, this is the nose `dhātu`, this is the nose `indriya`, this is a world, this is a door, this is an ocean, this is the pale one, this is a field, this is a basis, this is the near shore, this is an empty village. This is called the “nose base”.
 
 (159.)
 
-Of these, what is the tongue base? The tongue that is a sensitivity derived from the four `mahābhūta`s, included in the person, invisible and impinging, by which tongue—invisible and impinging—one has tasted, tastes, will taste, or might taste a flavour that is invisible and impinging: this is the tongue, this is the tongue base, this is the tongue `dhātu`, this is the tongue `indriya`, this is a world, this is a door, this is an ocean, this is the pale one, this is a field, this is a basis, this is the near shore, this is an empty village. This is called the “tongue base”.
+Of these, what is the tongue base? The tongue that is a sensitivity derived from the four `mahābhūta`s, included in the person, invisible and resistant, by which tongue—invisible and resistant—one has tasted, tastes, will taste, or might taste a flavour that is invisible and resistant: this is the tongue, this is the tongue base, this is the tongue `dhātu`, this is the tongue `indriya`, this is a world, this is a door, this is an ocean, this is the pale one, this is a field, this is a basis, this is the near shore, this is an empty village. This is called the “tongue base”.
 
 (160.)
 
-Of these, what is the body base? The body that is a sensitivity derived from the four `mahābhūta`s, included in the person, invisible and impinging, by which body—invisible and impinging—one has touched, touches, will touch, or might touch a tangible that is invisible and impinging: this is the body, this is the body base, this is the body `dhātu`, this is the body `indriya`, this is a world, this is a door, this is an ocean, this is the pale one, this is a field, this is a basis, this is the near shore, this is an empty village. This is called the “body base”.
+Of these, what is the body base? The body that is a sensitivity derived from the four `mahābhūta`s, included in the person, invisible and resistant, by which body—invisible and resistant—one has touched, touches, will touch, or might touch a tangible that is invisible and resistant: this is the body, this is the body base, this is the body `dhātu`, this is the body `indriya`, this is a world, this is a door, this is an ocean, this is the pale one, this is a field, this is a basis, this is the near shore, this is an empty village. This is called the “body base”.
 
 (161.)
 
@@ -223,27 +256,27 @@ In three ways the mind base is: some is associated with pleasant `vedanā` (feel
 
 (162.)
 
-Of these, what is the visible-form base? The `rūpa` that is derived from the four `mahābhūta`s, a coloured appearance, visible and impinging—blue, yellow, red, white, black, crimson, golden, the colour of a mango sprout, long, short, tiny, large, round, circular, four-sided, six-sided, eight-sided, sixteen-sided, low, high, shade, sunlight, light, darkness, clouds, mist, smoke, dust, the coloured appearance of the moon’s disc, the coloured appearance of the sun’s disc, the coloured appearance of the constellations, the coloured appearance of a mirror’s surface, the coloured appearance of gems, conchs, pearls, and beryl, the coloured appearance of gold and silver—or whatever other `rūpa` there is that is derived from the four `mahābhūta`s, a coloured appearance, visible and impinging; that `rūpa`—visible and impinging—which one has seen, sees, will see, or might see with the eye that is invisible and impinging: this is visible `rūpa`, this is the visible-form base, this is the visible-form `dhātu`. This is called the “visible-form base”.
+Of these, what is the visible-form base? The `rūpa` that is derived from the four `mahābhūta`s, a coloured appearance, visible and resistant—blue, yellow, red, white, black, crimson, golden, the colour of a mango sprout, long, short, tiny, large, round, circular, four-sided, six-sided, eight-sided, sixteen-sided, low, high, shade, sunlight, light, darkness, clouds, mist, smoke, dust, the coloured appearance of the moon’s disc, the coloured appearance of the sun’s disc, the coloured appearance of the constellations, the coloured appearance of a mirror’s surface, the coloured appearance of gems, conchs, pearls, and beryl, the coloured appearance of gold and silver—or whatever other `rūpa` there is that is derived from the four `mahābhūta`s, a coloured appearance, visible and resistant; that `rūpa`—visible and resistant—which one has seen, sees, will see, or might see with the eye that is invisible and resistant: this is visible `rūpa`, this is the visible-form base, this is the visible-form `dhātu`. This is called the “visible-form base”.
 
 (163.)
 
-Of these, what is the sound base? The sound that is derived from the four `mahābhūta`s, invisible and impinging—the sound of a kettle-drum, the sound of a hand-drum, the sound of a conch, the sound of a small drum, the sound of singing, the sound of instrumental music, the sound of cymbals, the sound of clapping hands, the resounding noise of beings, the sound of `dhātu`s clashing together, the sound of wind, the sound of water, the sound of humans, the sound of non-humans—or whatever other sound there is that is derived from the four `mahābhūta`s, invisible and impinging; that sound—invisible and impinging—which one has heard, hears, will hear, or might hear with the ear that is invisible and impinging: this is sound, this is the sound base, this is the sound `dhātu`. This is called the “sound base”.
+Of these, what is the sound base? The sound that is derived from the four `mahābhūta`s, invisible and resistant—the sound of a kettle-drum, the sound of a hand-drum, the sound of a conch, the sound of a small drum, the sound of singing, the sound of instrumental music, the sound of cymbals, the sound of clapping hands, the resounding noise of beings, the sound of `dhātu`s clashing together, the sound of wind, the sound of water, the sound of humans, the sound of non-humans—or whatever other sound there is that is derived from the four `mahābhūta`s, invisible and resistant; that sound—invisible and resistant—which one has heard, hears, will hear, or might hear with the ear that is invisible and resistant: this is sound, this is the sound base, this is the sound `dhātu`. This is called the “sound base”.
 
 (164.)
 
-Of these, what is the odour base? The odour that is derived from the four `mahābhūta`s, invisible and impinging—the odour of roots, the odour of heartwood, the odour of bark, the odour of leaves, the odour of flowers, the odour of fruits, raw odour, fishy odour, fragrant odour, foul odour—or whatever other odour there is that is derived from the four `mahābhūta`s, invisible and impinging; that odour—invisible and impinging—which one has smelt, smells, will smell, or might smell with the nose that is invisible and impinging: this is odour, this is the odour base, this is the odour `dhātu`. This is called the “odour base”.
+Of these, what is the odour base? The odour that is derived from the four `mahābhūta`s, invisible and resistant—the odour of roots, the odour of heartwood, the odour of bark, the odour of leaves, the odour of flowers, the odour of fruits, raw odour, fishy odour, fragrant odour, foul odour—or whatever other odour there is that is derived from the four `mahābhūta`s, invisible and resistant; that odour—invisible and resistant—which one has smelt, smells, will smell, or might smell with the nose that is invisible and resistant: this is odour, this is the odour base, this is the odour `dhātu`. This is called the “odour base”.
 
 (165.)
 
-Of these, what is the flavour base? The flavour that is derived from the four `mahābhūta`s, invisible and impinging—the flavour of roots, the flavour of trunks, the flavour of bark, the flavour of leaves, the flavour of flowers, the flavour of fruits, sour, sweet, bitter, pungent, salty, alkaline, acrid, astringent, palatable, unpalatable—or whatever other flavour there is that is derived from the four `mahābhūta`s, invisible and impinging; that flavour—invisible and impinging—which one has tasted, tastes, will taste, or might taste with the tongue that is invisible and impinging: this is flavour, this is the flavour base, this is the flavour `dhātu`. This is called the “flavour base”.
+Of these, what is the flavour base? The flavour that is derived from the four `mahābhūta`s, invisible and resistant—the flavour of roots, the flavour of trunks, the flavour of bark, the flavour of leaves, the flavour of flowers, the flavour of fruits, sour, sweet, bitter, pungent, salty, alkaline, acrid, astringent, palatable, unpalatable—or whatever other flavour there is that is derived from the four `mahābhūta`s, invisible and resistant; that flavour—invisible and resistant—which one has tasted, tastes, will taste, or might taste with the tongue that is invisible and resistant: this is flavour, this is the flavour base, this is the flavour `dhātu`. This is called the “flavour base”.
 
 (166.)
 
-Of these, what is the tangible base? The earth `dhātu`, the fire `dhātu`, the air `dhātu`—hard, soft, smooth, rough, pleasant to the touch, painful to the touch, heavy, light—that tangible, invisible and impinging, which one has touched, touches, will touch, or might touch with the body that is invisible and impinging: this is the tangible, this is the tangible base, this is the tangible `dhātu`. This is called the “tangible base”.
+Of these, what is the tangible base? The earth `dhātu`, the fire `dhātu`, the air `dhātu`—hard, soft, smooth, rough, pleasant to the touch, painful to the touch, heavy, light—that tangible, invisible and resistant, which one has touched, touches, will touch, or might touch with the body that is invisible and resistant: this is the tangible, this is the tangible base, this is the tangible `dhātu`. This is called the “tangible base”.
 
 (167.)
 
-Of these, what is the phenomena base? The `vedanā` `khandha` (collection), the `saññā` (apperception) `khandha`, the `saṅkhāra` (mental construction) `khandha`, whatever `rūpa` is invisible and non-impinging and included in the phenomena base, and the unconstructed `dhātu`.
+Of these, what is the phenomena base? The `vedanā` `khandha` (collection), the `saññā` (apperception) `khandha`, the `saṅkhāra` (mental construction) `khandha`, whatever `rūpa` is invisible and non-resistant and included in the phenomena base, and the `asaṅkhata` (unconstructed) `dhātu`.
 
 Of these, what is the `vedanā` `khandha`? In one way the `vedanā` `khandha` is associated with `phassa`. In two ways the `vedanā` `khandha` is: some has roots, some is without roots. In three ways the `vedanā` `khandha` is: some is wholesome, some is unwholesome, some is indeterminate… thus the `vedanā` `khandha` is tenfold… thus the `vedanā` `khandha` is manifold. This is called the “`vedanā` `khandha`”.
 
@@ -251,9 +284,9 @@ Of these, what is the `saññā` `khandha`? In one way the `saññā` `khandha` 
 
 Among these, what is the `saṅkhāra` `khandha`? In one way is the `saṅkhāra` `khandha` classified: associated with `citta` (mind). In two ways is the `saṅkhāra` `khandha` classified: there is that which is a root, and there is that which is not a root. In three ways is the `saṅkhāra` `khandha` classified: there is the wholesome, there is the unwholesome, and there is the indeterminate … thus in ten ways is the `saṅkhāra` `khandha` classified … thus in many ways is the `saṅkhāra` `khandha` classified. This is called “the `saṅkhāra` `khandha`”.
 
-Among these, what is `rūpa` that is invisible, non-impinging, and included in the phenomena base? The female `indriya`, the male `indriya` … solid food. This is called `rūpa` that is “invisible, non-impinging, and included in the phenomena base”.
+Among these, what is `rūpa` that is invisible, non-resistant, and included in the phenomena base? The female `indriya`, the male `indriya` … solid food. This is called `rūpa` that is “invisible, non-resistant, and included in the phenomena base”.
 
-Among these, what is the unconstructed `dhātu`? The destruction of lust, the destruction of hatred, and the destruction of `moha` (delusion)—this is called the “unconstructed `dhātu`”.
+Among these, what is the `asaṅkhata` `dhātu`? The destruction of passion, the destruction of hatred, and the destruction of `moha` (delusion)—this is called the “`asaṅkhata` `dhātu`”.
 
 This is called the phenomena base. The Abhidhamma division.
 </TabItem>
@@ -453,7 +486,7 @@ Of these, what is the eye base?
 5.2 Yaṁ cakkhu catunnaṁ mahābhūtānaṁ upādāya pasādo attabhāvapariyāpanno anidassano sappaṭigho, yena cakkhunā anidassanena sappaṭighena rūpaṁ sanidassanaṁ sappaṭighaṁ passi vā passati vā passissati vā passe vā, cakkhumpetaṁ cakkhāyatanampetaṁ cakkhudhātupesā cakkhundriyampetaṁ lokopeso dvārāpesā samuddopeso paṇḍarampetaṁ khettampetaṁ vatthumpetaṁ nettampetaṁ nayanampetaṁ orimaṁ tīrampetaṁ suñño gāmopeso.  
 *️⃣🤟🚻⨀①(ya) 🚻⨀①(cakkhu) 🚻⨂④(catu) 🚻⨂④🆎(mahā+bhūta) ⏏️(upādāya) 🚹⨀①(pasāda) 🚹⨀⓪🆎(atta+bhāva) 🚹⨀①🔽(na)(pariyāpanna) 🚹⨀①🆎(na+nidassana) 🚹⨀①(sappaṭigha) *️⃣🤟🚹⨀③(ya) 🚻⨀③(cakkhu) 🚻⨀③🆎(na+nidassana) 🚻⨀③(sappaṭigha) 🚻⨀①(rūpa) 🚻⨀①(sanidassana) 🚻⨀①(sappaṭigha) 🚹⨀①(passi) ⏏️(vā) 🟢⨀🤟▶️(passati) ⏏️(vā) 🟢⨀🤟⏭(passati) ⏏️(vā) 🚹⨀⑦(passa) ⏏️(vā) 🚻⨀①(cakkhu) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①🆎(cakkhu+āyatana) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚺⨀①🆎(cakkhu+dhātu) 🚹⨂①(pesa) 🚻⨀①🆎(cakkhu+indriya) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚹⨀①(loka) 🚹⨀①(pesa) 🚹⨂①(dvāra) 🚹⨂①(pesa) 🚹⨀①(samudda) 🚹⨀①(pesa) 🚻⨀①(paṇḍara) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(khetta) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(vatthu) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(netta) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(nayana) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(orima) 🚻⨀①(tīra) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚹⨀①(suñña) 🚹⨀①(gāma) 🚹⨀①(pesa)  
 which | eye | for four | great component | derived | inspiration | being | comprehensive | attribute-less | resisting | by which | eye | attribute-less | resisting | form | visible | resisting | Passi | or | sees | or | sees | or | seer | or | eye | just | this | field of the eye | just | this | vision | embroidery | sense of sight | just | this | world | embroidery | having sense-doors | embroidery | sea | embroidery | pale | just | this | field | just | this | land | just | this | guide | just | this | eye | just | this | nearest | shore | just | this | empty | village | embroidery  
-The eye that is a sensitivity derived from the four `mahābhūta`s (great components), included in the person, invisible and impinging, by which eye—invisible and impinging—one has seen, sees, will see, or might see a visible `rūpa` that is visible and impinging: this is the eye, this is the eye base, this is the eye `dhātu` (component), this is the eye `indriya` (faculty), this is a world, this is a door, this is an ocean, this is the pale one, this is a field, this is a basis, this is a guide, this is a leader, this is the near shore, this is an empty village.
+The eye that is a sensitivity derived from the four `mahābhūta`s (great components), included in the person, invisible and resistant, by which eye—invisible and resistant—one has seen, sees, will see, or might see a visible `rūpa` that is visible and resistant: this is the eye, this is the eye base, this is the eye `dhātu` (component), this is the eye `indriya` (faculty), this is a world, this is a door, this is an ocean, this is the pale one, this is a field, this is a basis, this is a guide, this is a leader, this is the near shore, this is an empty village.
 
 5.3 Idaṁ vuccati “cakkhāyatanaṁ”.  
 *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①🆎(cakkhu+āyatana)  
@@ -470,7 +503,7 @@ Of these, what is the ear base?
 6.2 Yaṁ sotaṁ catunnaṁ mahābhūtānaṁ upādāya pasādo attabhāvapariyāpanno anidassano sappaṭigho, yena sotena anidassanena sappaṭighena saddaṁ anidassanaṁ sappaṭighaṁ suṇi vā suṇāti vā suṇissati vā suṇe vā, sotampetaṁ sotāyatanampetaṁ sotadhātupesā sotindriyampetaṁ lokopeso dvārāpesā samuddopeso paṇḍarampetaṁ khettampetaṁ vatthumpetaṁ orimaṁ tīrampetaṁ suñño gāmopeso.  
 *️⃣🤟🚻⨀①(ya) 🚻⨀①(sota) 🚻⨂④(catu) 🚻⨂④🆎(mahā+bhūta) ⏏️(upādāya) 🚹⨀①(pasāda) 🚹⨀⓪🆎(atta+bhāva) 🚹⨀①🔽(na)(pariyāpanna) 🚹⨀①🆎(na+nidassana) 🚹⨀①(sappaṭigha) *️⃣🤟🚹⨀③(ya) 🚹⨀③(sota) 🚹⨀③🆎(na+nidassana) 🚹⨀③(sappaṭigha) 🚻⨀①(sadda) 🚻⨀①🆎(na+nidassana) 🚻⨀①(sappaṭigha) 🟢⨀🤟⏮(suṇāti) ⏏️(vā) 🟢⨀🤟▶️(suṇāti) ⏏️(vā) 🟢⨀🤟⏭(suṇāti) ⏏️(vā) 🔵⨀👆▶️(suṇāti) ⏏️(vā) 🚻⨀①(sota) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①🆎(sota+āyatana) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚺⨀①🆎(sota+dhātu) 🚹⨂①(pesa) 🚻⨀①🆎(sota+indriya) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚹⨀①(loka) 🚹⨀①(pesa) 🚹⨂①(dvāra) 🚹⨂①(pesa) 🚹⨀①(samudda) 🚹⨀①(pesa) 🚻⨀①(paṇḍara) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(khetta) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(vatthu) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(orima) 🚻⨀①(tīra) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚹⨀①(suñña) 🚹⨀①(gāma) 🚹⨀①(pesa)  
 which | stream | for four | great component | derived | inspiration | being | comprehensive | attribute-less | resisting | by which | stream | attribute-less | resisting | sound | attribute-less | resisting | heard | or | hears | or | hears | or | hears | or | stream | just | this | field of the ear | just | this | clairaudience | embroidery | sense of hearing | just | this | world | embroidery | having sense-doors | embroidery | sea | embroidery | pale | just | this | field | just | this | land | just | this | nearest | shore | just | this | empty | village | embroidery  
-The ear that is a sensitivity derived from the four `mahābhūta`s, included in the person, invisible and impinging, by which ear—invisible and impinging—one has heard, hears, will hear, or might hear a sound that is invisible and impinging: this is the ear, this is the ear base, this is the ear `dhātu`, this is the ear `indriya`, this is a world, this is a door, this is an ocean, this is the pale one, this is a field, this is a basis, this is the near shore, this is an empty village.
+The ear that is a sensitivity derived from the four `mahābhūta`s, included in the person, invisible and resistant, by which ear—invisible and resistant—one has heard, hears, will hear, or might hear a sound that is invisible and resistant: this is the ear, this is the ear base, this is the ear `dhātu`, this is the ear `indriya`, this is a world, this is a door, this is an ocean, this is the pale one, this is a field, this is a basis, this is the near shore, this is an empty village.
 
 6.3 Idaṁ vuccati “sotāyatanaṁ”.  
 *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①🆎(sota+āyatana)  
@@ -487,7 +520,7 @@ Of these, what is the nose base?
 7.2 Yaṁ ghānaṁ catunnaṁ mahābhūtānaṁ upādāya pasādo attabhāvapariyāpanno anidassano sappaṭigho, yena ghānena anidassanena sappaṭighena gandhaṁ anidassanaṁ sappaṭighaṁ ghāyi vā ghāyati vā ghāyissati vā ghāye vā, ghānampetaṁ ghānāyatanampetaṁ ghānadhātupesā ghānindriyampetaṁ lokopeso dvārāpesā samuddopeso paṇḍarampetaṁ khettampetaṁ vatthumpetaṁ orimaṁ tīrampetaṁ suñño gāmopeso.  
 *️⃣🤟🚻⨀①(ya) 🚻⨀①(ghāna) 🚻⨂④(catu) 🚻⨂④🆎(mahā+bhūta) ⏏️(upādāya) 🚹⨀①(pasāda) 🚹⨀⓪🆎(atta+bhāva) 🚹⨀①🔽(na)(pariyāpanna) 🚹⨀①🆎(na+nidassana) 🚹⨀①(sappaṭigha) *️⃣🤟🚹⨀③(ya) 🚻⨀③(ghāna) 🚻⨀③🆎(na+nidassana) 🚻⨀③(sappaṭigha) 🚻⨀①(gandha) 🚻⨀①🆎(na+nidassana) 🚻⨀①(sappaṭigha) 🟢⨀🤟⏮(ghāyati) ⏏️(vā) 🟢⨀🤟▶️(ghāyati) ⏏️(vā) 🟢⨀🤟⏭(ghāyati) ⏏️(vā) 🔵⨀👆▶️(ghāyati) ⏏️(vā) 🚻⨀①(ghāna) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①🆎(ghāna+āyatana) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚺⨀①🆎(ghāna+dhātu) 🚹⨂①(pesa) 🚻⨀①🆎(ghāna+indriya) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚹⨀①(loka) 🚹⨀①(pesa) 🚹⨂①(dvāra) 🚹⨂①(pesa) 🚹⨀①(samudda) 🚹⨀①(pesa) 🚻⨀①(paṇḍara) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(khetta) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(vatthu) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(orima) 🚻⨀①(tīra) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚹⨀①(suñña) 🚹⨀①(gāma) 🚹⨀①(pesa)  
 which | nose | for four | great component | derived | inspiration | being | comprehensive | attribute-less | resisting | by which | nose | attribute-less | resisting | smell | attribute-less | resisting | smelled | or | smells | or | smells | or | smells | or | nose | just | this | field of the nose | just | this | nose | embroidery | sense of smell | just | this | world | embroidery | having sense-doors | embroidery | sea | embroidery | pale | just | this | field | just | this | land | just | this | nearest | shore | just | this | empty | village | embroidery  
-The nose that is a sensitivity derived from the four `mahābhūta`s, included in the person, invisible and impinging, by which nose—invisible and impinging—one has smelt, smells, will smell, or might smell an odour that is invisible and impinging: this is the nose, this is the nose base, this is the nose `dhātu`, this is the nose `indriya`, this is a world, this is a door, this is an ocean, this is the pale one, this is a field, this is a basis, this is the near shore, this is an empty village.
+The nose that is a sensitivity derived from the four `mahābhūta`s, included in the person, invisible and resistant, by which nose—invisible and resistant—one has smelt, smells, will smell, or might smell an odour that is invisible and resistant: this is the nose, this is the nose base, this is the nose `dhātu`, this is the nose `indriya`, this is a world, this is a door, this is an ocean, this is the pale one, this is a field, this is a basis, this is the near shore, this is an empty village.
 
 7.3 Idaṁ vuccati “ghānāyatanaṁ”.  
 *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①🆎(ghāna+āyatana)  
@@ -504,7 +537,7 @@ Of these, what is the tongue base?
 8.2 Yā jivhā catunnaṁ mahābhūtānaṁ upādāya pasādo attabhāvapariyāpanno anidassano sappaṭigho, yāya jivhāya anidassanāya sappaṭighāya rasaṁ anidassanaṁ sappaṭighaṁ sāyi vā sāyati vā sāyissati vā sāye vā, jivhāpesā jivhāyatanampetaṁ jivhādhātupesā jivhindriyampetaṁ lokopeso dvārāpesā samuddopeso paṇḍarampetaṁ khettampetaṁ vatthumpetaṁ orimaṁ tīrampetaṁ suñño gāmopeso.  
 *️⃣🤟🚺⨀①(ya) 🚺⨀①(jivhā) 🚺⨂④(catu) 🚻⨂④🆎(mahā+bhūta) ⏏️(upādāya) 🚹⨀①(pasāda) 🚹⨀⓪🆎(atta+bhāva) 🚹⨀①🔽(na)(pariyāpanna) 🚹⨀①🆎(na+nidassana) 🚹⨀①(sappaṭigha) *️⃣🤟🚺⨀③(ya) 🚺⨀③(jivhā) 🚺⨀③🆎(na+nidassana) 🚺⨀③(sappaṭigha) 🚻⨀①(rasa) 🚻⨀①🆎(na+nidassana) 🚻⨀①(sappaṭigha) 🚻⨀①(sāyī) ⏏️(vā) 🟢⨀🤟▶️(sāyati) ⏏️(vā) 🟢⨀🤟⏭(sāyati) ⏏️(vā) 🚻⨀⑦🔽(ya)(sāya) ⏏️(vā) 🚺⨀①(jivhā) 🚹⨂①(pesa) 🚻⨀①🆎(jivhā+āyatana) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚺⨀①🆎(jivhā+dhātu) 🚹⨂①(pesa) 🚻⨀①🆎(jivhā+indriya) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚹⨀①(loka) 🚹⨀①(pesa) 🚹⨂①(dvāra) 🚹⨂①(pesa) 🚹⨀①(samudda) 🚹⨀①(pesa) 🚻⨀①(paṇḍara) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(khetta) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(vatthu) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(orima) 🚻⨀①(tīra) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚹⨀①(suñña) 🚹⨀①(gāma) 🚹⨀①(pesa)  
 whatever | tongue | four | great component | derived | inspiration | being | comprehensive | attribute-less | resisting | by whichever | tongue | attribute-less | resisting | taste | attribute-less | resisting | lying | or | tastes | or | tastes | or | evening | or | tongue | embroidery | field of the tongue | just | this | tongue | embroidery | sense of taste | just | this | world | embroidery | having sense-doors | embroidery | sea | embroidery | pale | just | this | field | just | this | land | just | this | nearest | shore | just | this | empty | village | embroidery  
-The tongue that is a sensitivity derived from the four `mahābhūta`s, included in the person, invisible and impinging, by which tongue—invisible and impinging—one has tasted, tastes, will taste, or might taste a flavour that is invisible and impinging: this is the tongue, this is the tongue base, this is the tongue `dhātu`, this is the tongue `indriya`, this is a world, this is a door, this is an ocean, this is the pale one, this is a field, this is a basis, this is the near shore, this is an empty village.
+The tongue that is a sensitivity derived from the four `mahābhūta`s, included in the person, invisible and resistant, by which tongue—invisible and resistant—one has tasted, tastes, will taste, or might taste a flavour that is invisible and resistant: this is the tongue, this is the tongue base, this is the tongue `dhātu`, this is the tongue `indriya`, this is a world, this is a door, this is an ocean, this is the pale one, this is a field, this is a basis, this is the near shore, this is an empty village.
 
 8.3 Idaṁ vuccati “jivhāyatanaṁ”.  
 *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①🆎(jivhā+āyatana)  
@@ -521,7 +554,7 @@ Of these, what is the body base?
 9.2 Yo kāyo catunnaṁ mahābhūtānaṁ upādāya pasādo attabhāvapariyāpanno anidassano sappaṭigho, yena kāyena anidassanena sappaṭighena phoṭṭhabbaṁ anidassanaṁ sappaṭighaṁ phusi vā phusati vā phusissati vā phuse vā, kāyopeso kāyāyatanampetaṁ kāyadhātupesā kāyindriyampetaṁ lokopeso dvārāpesā samuddopeso paṇḍarampetaṁ khettampetaṁ vatthumpetaṁ orimaṁ tīrampetaṁ suñño gāmopeso.  
 *️⃣🤟🚹⨀①(ya) 🚹⨀①(kāya) 🚹⨂④(catu) 🚹⨂④🆎(mahā+bhūta) ⏏️(upādāya) 🚹⨀①(pasāda) 🚹⨀⓪🆎(atta+bhāva) 🚹⨀①🔽(na)(pariyāpanna) 🚹⨀①🆎(na+nidassana) 🚹⨀①(sappaṭigha) *️⃣🤟🚹⨀③(ya) 🚹⨀③(kāya) 🚹⨀③🆎(na+nidassana) 🚹⨀③(sappaṭigha) 🚻⨀①🔽(tabba)(phoṭṭhabba) 🚻⨀①🆎(na+nidassana) 🚻⨀①(sappaṭigha) 🚻⨀①(phusī) ⏏️(vā) 🟢⨀🤟▶️(phusati) ⏏️(vā) 🟢⨀🤟⏭(phusati) ⏏️(vā) 🔵⨀👆▶️(phusati) ⏏️(vā) 🚹⨀①(kāya) 🚹⨀①(pesa) 🚻⨀①🆎(kāya+āyatana) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚺⨀①🆎(kāya+dhātu) 🚹⨂①(pesa) 🚻⨀①🆎(kāya+indriya) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚹⨀①(loka) 🚹⨀①(pesa) 🚹⨂①(dvāra) 🚹⨂①(pesa) 🚹⨀①(samudda) 🚹⨀①(pesa) 🚻⨀①(paṇḍara) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(khetta) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(vatthu) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(orima) 🚻⨀①(tīra) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚹⨀①(suñña) 🚹⨀①(gāma) 🚹⨀①(pesa)  
 whoever | body | for four | great component | derived | inspiration | being | comprehensive | attribute-less | resisting | by which | body | attribute-less | resisting | tangible | attribute-less | resisting | experiencing | or | touches | or | touches | or | touches | or | body | embroidery | field of the body organ | just | this | body | embroidery | sense of touch | just | this | world | embroidery | having sense-doors | embroidery | sea | embroidery | pale | just | this | field | just | this | land | just | this | nearest | shore | just | this | empty | village | embroidery  
-The body that is a sensitivity derived from the four `mahābhūta`s, included in the person, invisible and impinging, by which body—invisible and impinging—one has touched, touches, will touch, or might touch a tangible that is invisible and impinging: this is the body, this is the body base, this is the body `dhātu`, this is the body `indriya`, this is a world, this is a door, this is an ocean, this is the pale one, this is a field, this is a basis, this is the near shore, this is an empty village.
+The body that is a sensitivity derived from the four `mahābhūta`s, included in the person, invisible and resistant, by which body—invisible and resistant—one has touched, touches, will touch, or might touch a tangible that is invisible and resistant: this is the body, this is the body base, this is the body `dhātu`, this is the body `indriya`, this is a world, this is a door, this is an ocean, this is the pale one, this is a field, this is a basis, this is the near shore, this is an empty village.
 
 9.3 Idaṁ vuccati “kāyāyatanaṁ”.  
 *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①🆎(kāya+āyatana)  
@@ -645,7 +678,7 @@ Of these, what is the visible-form base?
 23.2 Yaṁ rūpaṁ catunnaṁ mahābhūtānaṁ upādāya vaṇṇanibhā sanidassanaṁ sappaṭighaṁ nīlaṁ pītakaṁ lohitakaṁ odātaṁ kāḷakaṁ mañjiṭṭhakaṁ hari harivaṇṇaṁ ambaṅkuravaṇṇaṁ dīghaṁ rassaṁ aṇuṁ thūlaṁ vaṭṭaṁ parimaṇḍalaṁ caturassaṁ chaḷaṁsaṁ aṭṭhaṁsaṁ soḷasaṁsaṁ ninnaṁ thalaṁ chāyā ātapo āloko andhakāro abbhā mahikā dhūmo rajo candamaṇḍalassa vaṇṇanibhā sūriyamaṇḍalassa vaṇṇanibhā tārakarūpānaṁ vaṇṇanibhā ādāsamaṇḍalassa vaṇṇanibhā maṇisaṅkhamuttaveḷuriyassa vaṇṇanibhā jātarūparajatassa vaṇṇanibhā, yaṁ vā panaññampi atthi rūpaṁ catunnaṁ mahābhūtānaṁ upādāya vaṇṇanibhā sanidassanaṁ sappaṭighaṁ, yaṁ rūpaṁ sanidassanaṁ sappaṭighaṁ cakkhunā anidassanena sappaṭighena passi vā passati vā passissati vā passe vā, rūpampetaṁ rūpāyatanampetaṁ rūpadhātupesā.  
 *️⃣🤟🚻⨀①(ya) 🚻⨀①(rūpa) 🚻⨂④(catu) 🚻⨂④🆎(mahā+bhūta) ⏏️(upādāya) 🚺⨂①🆎(vaṇṇa+nibhā) 🚻⨀①(sanidassana) 🚻⨀①(sappaṭigha) 🚻⨀①(nīla) 🚻⨀①🔽(ka)(pītaka) 🚻⨀①🔽(ka)(lohitaka) 🚻⨀①🔽(ta)(odāta) 🚻⨀①🔽(ka)(kāḷaka) 🚻⨀①🔽(ka)(mañjiṭṭhaka) 🚻⨀①(hari) 🚻⨀①(hari) 🚻⨀①(vaṇṇa) 🚹⨀⓪(ambaṅkura) 🚻⨀①(vaṇṇa) 🚻⨀①(dīgha) 🚻⨀①(rassa) 🚻⨀②(aṇu) 🚻⨀①(thūla) 🚻⨀①(vaṭṭa) 🚻⨀①(parimaṇḍala) 🚻⨀①🆎(catu+assa) 🚻⨀①(chaḷaṁsa) 🚻⨀①🆎(aṭṭha+aṁsa) 🚻⨀①🆎(cha+dasama) 🟢⨀👆⏯(assa) 🚻⨀①(ninna) 🚻⨀①(thala) 🚺⨀①(chāyā) 🚹⨀①(ātapa) 🚹⨀①(āloka) 🚹⨀①🆎(andha+kāra) 🚻⨂①(abbha) 🚺⨂①(mahikā) 🚹⨀①(dhūma) 🚹⨀①(raja) 🚻⨀④🆎(canda+maṇḍala) 🚺⨀①🆎(vaṇṇa+nibhā) 🚻⨀④🆎(sūriya+maṇḍala) 🚺⨀①🆎(vaṇṇa+nibhā) 🚻⨂④🆎(tārakā+rūpa) 🚺⨂①🆎(vaṇṇa+nibhā) 🚹⨀⓪(ādāsa) 🚻⨀④(maṇḍala) 🚺⨀①🆎(vaṇṇa+nibhā) 🚹⨀①(maṇi) 🚺⨀⓪🆎(saṅkha+muttā) 🚹⨀④(veḷuriya) 🚺⨀①🆎(vaṇṇa+nibhā) 🚻⨀④🆎(jātarūpa+rajata) 🚺⨀①🆎(vaṇṇa+nibhā) *️⃣🤟🚻⨀①(ya) ⏏️(vā) ⏏️(pana) *️⃣🤟🚻⨀①(añña) ⏏️(api) 🚻⨀①(atthī) 🚻⨀①(rūpa) 🚻⨂④(catu) 🚻⨂④🆎(mahā+bhūta) ⏏️(upādāya) 🚺⨂①🆎(vaṇṇa+nibhā) 🚻⨀①(sanidassana) 🚻⨀①(sappaṭigha) *️⃣🤟🚻⨀①(ya) 🚻⨀①(rūpa) 🚻⨀①(sanidassana) 🚻⨀①(sappaṭigha) 🚻⨀③(cakkhu) 🚻⨀③🆎(na+nidassana) 🚻⨀③(sappaṭigha) 🚹⨀①(passi) ⏏️(vā) 🟢⨀🤟▶️(passati) ⏏️(vā) 🟢⨀🤟⏭(passati) ⏏️(vā) 🚹⨀⑦(passa) ⏏️(vā) 🚻⨀①(rūpa) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①🆎(rūpa+āyatana) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚺⨀①🆎(rūpa+dhātu) 🚹⨂①(pesa)  
 which | form | for four | great component | derived | radiant colour | visible | resisting | dark blue | yellow | red | white | black | crimson red | yellow | yellow | having a certain colour | sprout of a mango | having a certain colour | long | short | small | massive | round | circular | four-sided | having six sides or corners | eight-sided | sixteenth | I could be | sloping | dry land | shade | heat | light | darkness | cloud | fog | smoke | dusty | disk of the full moon | radiant colour | disk of the sun | radiant colour | starlight | radiant colour | mirror | circle | radiant colour | jewel | conch or pearl | cat's eye | radiant colour | gold and money | radiant colour | which | or | moreover | another | just | wanting | form | for four | great component | derived | radiant colour | visible | resisting | which | form | visible | resisting | eye | attribute-less | resisting | Passi | or | sees | or | sees | or | seer | or | form | just | this | field of forms | just | this | realm of form | embroidery  
-The `rūpa` that is derived from the four `mahābhūta`s, a coloured appearance, visible and impinging—blue, yellow, red, white, black, crimson, golden, the colour of a mango sprout, long, short, tiny, large, round, circular, four-sided, six-sided, eight-sided, sixteen-sided, low, high, shade, sunlight, light, darkness, clouds, mist, smoke, dust, the coloured appearance of the moon’s disc, the coloured appearance of the sun’s disc, the coloured appearance of the constellations, the coloured appearance of a mirror’s surface, the coloured appearance of gems, conchs, pearls, and beryl, the coloured appearance of gold and silver—or whatever other `rūpa` there is that is derived from the four `mahābhūta`s, a coloured appearance, visible and impinging; that `rūpa`—visible and impinging—which one has seen, sees, will see, or might see with the eye that is invisible and impinging: this is visible `rūpa`, this is the visible-form base, this is the visible-form `dhātu`.
+The `rūpa` that is derived from the four `mahābhūta`s, a coloured appearance, visible and resistant—blue, yellow, red, white, black, crimson, golden, the colour of a mango sprout, long, short, tiny, large, round, circular, four-sided, six-sided, eight-sided, sixteen-sided, low, high, shade, sunlight, light, darkness, clouds, mist, smoke, dust, the coloured appearance of the moon’s disc, the coloured appearance of the sun’s disc, the coloured appearance of the constellations, the coloured appearance of a mirror’s surface, the coloured appearance of gems, conchs, pearls, and beryl, the coloured appearance of gold and silver—or whatever other `rūpa` there is that is derived from the four `mahābhūta`s, a coloured appearance, visible and resistant; that `rūpa`—visible and resistant—which one has seen, sees, will see, or might see with the eye that is invisible and resistant: this is visible `rūpa`, this is the visible-form base, this is the visible-form `dhātu`.
 
 23.3 Idaṁ vuccati “rūpāyatanaṁ”.  
 *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①🆎(rūpa+āyatana)  
@@ -662,7 +695,7 @@ Of these, what is the sound base?
 24.2 Yo saddo catunnaṁ mahābhūtānaṁ upādāya anidassano sappaṭigho bherisaddo mudiṅgasaddo saṅkhasaddo paṇavasaddo gītasaddo vāditasaddo sammasaddo pāṇisaddo sattānaṁ nigghosasaddo dhātūnaṁ sannighātasaddo vātasaddo udakasaddo manussasaddo amanussasaddo, yo vā panaññopi atthi saddo catunnaṁ mahābhūtānaṁ upādāya anidassano sappaṭigho, yaṁ saddaṁ anidassanaṁ sappaṭighaṁ sotena anidassanena sappaṭighena suṇi vā suṇāti vā suṇissati vā suṇe vā, saddopeso saddāyatanampetaṁ saddadhātupesā.  
 *️⃣🤟🚹⨀①(ya) 🚹⨀①(sadda) 🚹⨂④(catu) 🚹⨂④🆎(mahā+bhūta) ⏏️(upādāya) 🚹⨀①🆎(na+nidassana) 🚹⨀①(sappaṭigha) 🚹⨀①🆎(bheri+sadda) 🚹⨀①🆎(mudiṅga+sadda) 🚹⨀①🆎(saṅkha+sadda) 🚹⨀①🆎(paṇava+sadda) 🚹⨀①🆎(gīta+sadda) 🚹⨀⓪🔽(ita)(vādita) 🚹⨀①(sadda) 🚹⨀①🆎(samma+sadda) 🚹⨀①🆎(pāṇi+sadda) 🚹⨂④🔽(ta)(satta) 🚹⨀①🆎(nigghosa+sadda) 🚹⨂④(dhātu) *️⃣🤟🚹⨀①(ta) 🚹⨀⓪(nighāta) 🚹⨀①(sadda) 🚹⨀⓪(vāta) 🚹⨀①(sadda) 🚹⨀⓪(udaka) 🚹⨀①(sadda) 🚹⨀①🆎(manussa+sadda) 🚹⨀①🆎(amanuss+sadda) *️⃣🤟🚹⨀①(ya) ⏏️(vā) *️⃣🤟🚹⨀①🆎(pana+añña) ⏏️(api) 🚹⨀①(atthi) 🚹⨀①(sadda) 🚹⨂④(catu) 🚹⨂④🆎(mahā+bhūta) ⏏️(upādāya) 🚹⨀①🆎(na+nidassana) 🚹⨀①(sappaṭigha) *️⃣🤟🚻⨀①(ya) 🚻⨀①(sadda) 🚻⨀①🆎(na+nidassana) 🚻⨀①(sappaṭigha) 🚻⨀③(sota) 🚻⨀③🆎(na+nidassana) 🚻⨀③(sappaṭigha) 🟢⨀🤟⏮(suṇāti) ⏏️(vā) 🟢⨀🤟▶️(suṇāti) ⏏️(vā) 🟢⨀🤟⏭(suṇāti) ⏏️(vā) 🔵⨀👆▶️(suṇāti) ⏏️(vā) 🚹⨀①(sadda) 🚹⨀①(pesa) 🚻⨀①🆎(sadda+āyatana) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚺⨀①🆎(sadda+dhātu) 🚹⨂①(pesa)  
 whoever | sound | for four | great component | derived | attribute-less | resisting | sound of the kettle drum | sound of drums | sound of conch shells | sound of cymbals | sound of a song | played | sound | sound of cymbals | clapping sound | clung | sound of shouting | component | one | striking down | sound | wind | sound | living in water | sound | sound of a human | non-human sound | whoever | or | and another | just | seeker | sound | for four | great component | derived | attribute-less | resisting | which | sound | attribute-less | resisting | stream | attribute-less | resisting | heard | or | hears | or | hears | or | hears | or | sound | embroidery | field of sounds | just | this | sounds | embroidery  
-The sound that is derived from the four `mahābhūta`s, invisible and impinging—the sound of a kettle-drum, the sound of a hand-drum, the sound of a conch, the sound of a small drum, the sound of singing, the sound of instrumental music, the sound of cymbals, the sound of clapping hands, the resounding noise of beings, the sound of `dhātu`s clashing together, the sound of wind, the sound of `mahābhūta`, the sound of humans, the sound of non-humans—or whatever other sound there is that is derived from the four `mahābhūta`s, invisible and impinging; that sound—invisible and impinging—which one has heard, hears, will hear, or might hear with the ear that is invisible and impinging: this is sound, this is the sound base, this is the sound `dhātu`.
+The sound that is derived from the four `mahābhūta`s, invisible and resistant—the sound of a kettle-drum, the sound of a hand-drum, the sound of a conch, the sound of a small drum, the sound of singing, the sound of instrumental music, the sound of cymbals, the sound of clapping hands, the resounding noise of beings, the sound of `dhātu`s clashing together, the sound of wind, the sound of `mahābhūta`, the sound of humans, the sound of non-humans—or whatever other sound there is that is derived from the four `mahābhūta`s, invisible and resistant; that sound—invisible and resistant—which one has heard, hears, will hear, or might hear with the ear that is invisible and resistant: this is sound, this is the sound base, this is the sound `dhātu`.
 
 24.3 Idaṁ vuccati “saddāyatanaṁ”.  
 *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①🆎(sadda+āyatana)  
@@ -679,7 +712,7 @@ Of these, what is the odour base?
 25.2 Yo gandho catunnaṁ mahābhūtānaṁ upādāya anidassano sappaṭigho mūlagandho sāragandho tacagandho pattagandho pupphagandho phalagandho āmagandho vissagandho sugandho duggandho, yo vā panaññopi atthi gandho catunnaṁ mahābhūtānaṁ upādāya anidassano sappaṭigho, yaṁ gandhaṁ anidassanaṁ sappaṭighaṁ ghānena anidassanena sappaṭighena ghāyi vā ghāyati vā ghāyissati vā ghāye vā, gandhopeso gandhāyatanampetaṁ gandhadhātupesā.  
 *️⃣🤟🚹⨀①(ya) 🚹⨀①(gandha) 🚹⨂④(catu) 🚹⨂④🆎(mahā+bhūta) ⏏️(upādāya) 🚹⨀①🆎(na+nidassana) 🚹⨀①(sappaṭigha) 🚹⨀①🆎(mūla+gandha) 🚹⨀①🆎(sāra+gandha) 🚹⨀①🆎(taca+gandha) 🚹⨀①🆎(patta+gandha) 🚹⨀①🆎(puppha+gandha) 🚹⨀①🆎(phala+gandha) 🚹⨀①🆎(āma+gandha) 🚹⨀①(vissagandha) 🚹⨀①🆎(su+gandha) 🚹⨀①🆎(dur+gandha) *️⃣🤟🚹⨀①(ya) ⏏️(vā) *️⃣🤟🚹⨀①🆎(pana+añña) ⏏️(api) 🚹⨀①(atthi) 🚹⨀①(gandha) 🚹⨂④(catu) 🚹⨂④🆎(mahā+bhūta) ⏏️(upādāya) 🚹⨀①🆎(na+nidassana) 🚹⨀①(sappaṭigha) *️⃣🤟🚻⨀①(ya) 🚻⨀①(gandha) 🚻⨀①🆎(na+nidassana) 🚻⨀①(sappaṭigha) 🚻⨀③(ghāna) 🚻⨀③🆎(na+nidassana) 🚻⨀③(sappaṭigha) 🟢⨀🤟⏮(ghāyati) ⏏️(vā) 🟢⨀🤟▶️(ghāyati) ⏏️(vā) 🟢⨀🤟⏭(ghāyati) ⏏️(vā) 🔵⨀👆▶️(ghāyati) ⏏️(vā) 🚹⨀①(gandha) 🚹⨀①(pesa) 🚻⨀①🆎(gandha+āyatana) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚺⨀①🆎(gandha+dhātu) 🚹⨂①(pesa)  
 whoever | smell | for four | great component | derived | attribute-less | resisting | root fragrance | fragrant hardwood | bark fragrance | leaf fragrance | floral fragrance | fruit fragrance | odour of raw meat | smell like that of raw flesh | fragrant | foul smelling | whoever | or | and another | just | seeker | smell | for four | great component | derived | attribute-less | resisting | which | smell | attribute-less | resisting | nose | attribute-less | resisting | smelled | or | smells | or | smells | or | smells | or | smell | embroidery | field of smells | just | this | smells | embroidery  
-The odour that is derived from the four `mahābhūta`s, invisible and impinging—the odour of roots, the odour of heartwood, the odour of bark, the odour of leaves, the odour of flowers, the odour of fruits, raw odour, fishy odour, fragrant odour, foul odour—or whatever other odour there is that is derived from the four `mahābhūta`s, invisible and impinging; that odour—invisible and impinging—which one has smelt, smells, will smell, or might smell with the nose that is invisible and impinging: this is odour, this is the odour base, this is the odour `dhātu`.
+The odour that is derived from the four `mahābhūta`s, invisible and resistant—the odour of roots, the odour of heartwood, the odour of bark, the odour of leaves, the odour of flowers, the odour of fruits, raw odour, fishy odour, fragrant odour, foul odour—or whatever other odour there is that is derived from the four `mahābhūta`s, invisible and resistant; that odour—invisible and resistant—which one has smelt, smells, will smell, or might smell with the nose that is invisible and resistant: this is odour, this is the odour base, this is the odour `dhātu`.
 
 25.3 Idaṁ vuccati “gandhāyatanaṁ”.  
 *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①🆎(gandha+āyatana)  
@@ -696,7 +729,7 @@ Of these, what is the flavour base?
 26.2 Yo raso catunnaṁ mahābhūtānaṁ upādāya anidassano sappaṭigho mūlaraso khandharaso tacaraso pattaraso puppharaso phalaraso ambilaṁ madhuraṁ tittakaṁ kaṭukaṁ loṇikaṁ khārikaṁ lambikaṁ kasāvo sādu asādu, yo vā panaññopi atthi raso catunnaṁ mahābhūtānaṁ upādāya anidassano sappaṭigho, yaṁ rasaṁ anidassanaṁ sappaṭighaṁ jivhāya anidassanāya sappaṭighāya sāyi vā sāyati vā sāyissati vā sāye vā, rasopeso rasāyatanampetaṁ rasadhātupesā.  
 *️⃣🤟🚹⨀①(ya) 🚹⨀①(rasa) 🚹⨂④(catu) 🚹⨂④🆎(mahā+bhūta) ⏏️(upādāya) 🚹⨀①🆎(na+nidassana) 🚹⨀①(sappaṭigha) 🚻⨀⓪(mūla) 🚹⨀①(rasa) 🚹⨀⓪(khandha) 🚹⨀①(rasa) 🚹⨀⓪(taca) 🚹⨀①(rasa) 🚹⨀①🆎(patta+rasa) 🚹⨀①🆎(puppha+rasa) 🚹⨀⓪🔽(anta)(phalanta) 🚹⨀①(rasa) 🚻⨀①(ambila) 🚻⨀①(madhura) 🚻⨀①🔽(ka)(tittaka) 🚻⨀①🔽(ka)(kaṭuka) 🚻⨀①🔽(ika)(loṇika) 🚻⨀①🔽(ika)(khārika) 🚻⨀①(lambī) *️⃣🤟🚻⨀①(ka) 🚹⨀①(kasāva) 🚹⨀①(sādu) 🚹⨀①🆎(na+sādu) *️⃣🤟🚹⨀①(ya) ⏏️(vā) *️⃣🤟🚹⨀①🆎(pana+añña) ⏏️(api) 🚹⨀①(atthi) 🚹⨀①(rasa) 🚹⨂④(catu) 🚹⨂④🆎(mahā+bhūta) ⏏️(upādāya) 🚹⨀①🆎(na+nidassana) 🚹⨀①(sappaṭigha) *️⃣🤟🚻⨀①(ya) 🚻⨀①(rasa) 🚻⨀①🆎(na+nidassana) 🚻⨀①(sappaṭigha) 🚻⨀④🆎(jivhā+a) 🚻⨀④🆎(na+nidassana) 🚻⨀④(sappaṭigha) 🚻⨀①(sāyī) ⏏️(vā) 🟢⨀🤟▶️(sāyati) ⏏️(vā) 🟢⨀🤟⏭(sāyati) ⏏️(vā) 🚻⨀⑦🔽(ya)(sāya) ⏏️(vā) 🚹⨀①(rasa) 🚹⨀①(pesa) 🚻⨀①🆎(rasa+āyatana) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚺⨀①🆎(rasa+dhātu) 🚹⨂①(pesa)  
 whoever | taste | for four | great component | derived | attribute-less | resisting | root | taste | collection | taste | skin | taste | juice from leaves | flower juice | splitting | taste | sour | sweet | bitter | severe | salty | alkaline | well-hung | who? | sediment | sweet | not sweet | whoever | or | and another | just | seeker | taste | for four | great component | derived | attribute-less | resisting | which | taste | attribute-less | resisting | with a tongue | attribute-less | resisting | lying | or | tastes | or | tastes | or | evening | or | taste | embroidery | field of tastes | just | this | tastes | embroidery  
-The flavour that is derived from the four `mahābhūta`s, invisible and impinging—the flavour of roots, the flavour of trunks, the flavour of bark, the flavour of leaves, the flavour of flowers, the flavour of fruits, sour, sweet, bitter, pungent, salty, alkaline, acrid, astringent, palatable, unpalatable—or whatever other flavour there is that is derived from the four `mahābhūta`s, invisible and impinging; that flavour—invisible and impinging—which one has tasted, tastes, will taste, or might taste with the tongue that is invisible and impinging: this is flavour, this is the flavour base, this is the flavour `dhātu`.
+The flavour that is derived from the four `mahābhūta`s, invisible and resistant—the flavour of roots, the flavour of trunks, the flavour of bark, the flavour of leaves, the flavour of flowers, the flavour of fruits, sour, sweet, bitter, pungent, salty, alkaline, acrid, astringent, palatable, unpalatable—or whatever other flavour there is that is derived from the four `mahābhūta`s, invisible and resistant; that flavour—invisible and resistant—which one has tasted, tastes, will taste, or might taste with the tongue that is invisible and resistant: this is flavour, this is the flavour base, this is the flavour `dhātu`.
 
 26.3 Idaṁ vuccati “rasāyatanaṁ”.  
 *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①🆎(rasa+āyatana)  
@@ -713,7 +746,7 @@ Of these, what is the tangible base?
 27.2 Pathavīdhātu tejodhātu vāyodhātu kakkhaḷaṁ mudukaṁ saṇhaṁ pharusaṁ sukhasamphassaṁ dukkhasamphassaṁ garukaṁ lahukaṁ, yaṁ phoṭṭhabbaṁ anidassanaṁ sappaṭighaṁ kāyena anidassanena sappaṭighena phusi vā phusati vā phusissati vā phuse vā, phoṭṭhabbopeso phoṭṭhabbāyatanampetaṁ phoṭṭhabbadhātupesā.  
 🚺⨀①🆎(pathavī+dhātu) 🚺⨀①🆎(tejo+dhātu) 🚺⨀①🆎(vāyo+dhātu) 🚻⨀①(kakkhaḷa) 🚻⨀①🔽(ka)(muduka) 🚻⨀①(saṇha) 🚻⨀①(pharusa) 🚻⨀①🆎(sukha+samphassa) 🚻⨀①🆎(dukkha+samphassa) 🚻⨀①🔽(ka)(garuka) 🚻⨀①🔽(ka)(lahuka) *️⃣🤟🚻⨀①(ya) 🚻⨀①🔽(tabba)(phoṭṭhabba) 🚻⨀①🆎(na+nidassana) 🚻⨀①(sappaṭigha) 🚹⨀③(kāya) 🚹⨀③🆎(na+nidassana) 🚹⨀③(sappaṭigha) 🚻⨀①(phusī) ⏏️(vā) 🟢⨀🤟▶️(phusati) ⏏️(vā) 🟢⨀🤟⏭(phusati) ⏏️(vā) 🔵⨀👆▶️(phusati) ⏏️(vā) 🚹⨀①🔽(tabba)(phoṭṭhabba) 🚹⨀①(pesa) 🚻⨀①🆎(phoṭṭhabba+āyatana) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚺⨀①🆎(phoṭṭhabba+dhātu) 🚹⨂①(pesa)  
 solids | fiery state | gas | hard | soft | smooth | harsh | pleasant to the touch | unpleasant to the touch | heavy | quick | which | tangible | attribute-less | resisting | body | attribute-less | resisting | experiencing | or | touches | or | touches | or | touches | or | tangible | embroidery | field of touch | just | this | physical sensations | embroidery  
-The earth `dhātu`, the fire `dhātu`, the air `dhātu`—hard, soft, smooth, rough, pleasant to the touch, painful to the touch, heavy, light—that tangible, invisible and impinging, which one has touched, touches, will touch, or might touch with the body that is invisible and impinging: this is the tangible, this is the tangible base, this is the tangible `dhātu`.
+The earth `dhātu`, the fire `dhātu`, the air `dhātu`—hard, soft, smooth, rough, pleasant to the touch, painful to the touch, heavy, light—that tangible, invisible and resistant, which one has touched, touches, will touch, or might touch with the body that is invisible and resistant: this is the tangible, this is the tangible base, this is the tangible `dhātu`.
 
 27.3 Idaṁ vuccati “phoṭṭhabbāyatanaṁ”.  
 *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①🆎(phoṭṭhabba+āyatana)  
@@ -730,7 +763,7 @@ Of these, what is the phenomena base?
 28.2 Vedanākkhandho, saññākkhandho, saṅkhārakkhandho, yañca rūpaṁ anidassanaappaṭighaṁ dhammāyatanapariyāpannaṁ, asaṅkhatā ca dhātu.  
 🚹⨀①🆎(vedanā+khandha) 🚹⨀①🆎(saññā+khandha) 🚹⨀①🆎(saṅkhāra+khandha) *️⃣🤟🚻⨀①(ya) ⏏️(ca) 🚻⨀①(rūpa) 🚻⨀①🆎(anidassana+appaṭigha) 🚻⨀⓪🆎(dhamma+āyatana) 🚻⨀①🔽(na)(pariyāpanna) 🚺⨀①🔽(ta)🆎(na+saṅkhata) ⏏️(ca) 🚺⨀①(dhātu)  
 collection of felt experience | collection of apperception | collection of mental activity | which | and | form | invisible and intangible | field of mental phenomena | comprehensive | unconstructed | and | component  
-The `vedanā` `khandha` (collection), the `saññā` (apperception) `khandha`, the `saṅkhāra` (mental construction) `khandha`, whatever `rūpa` is invisible and non-impinging and included in the phenomena base, and the unconstructed `dhātu`.
+The `vedanā` `khandha` (collection), the `saññā` (apperception) `khandha`, the `saṅkhāra` (mental construction) `khandha`, whatever `rūpa` is invisible and non-resistant and included in the phenomena base, and the `asaṅkhata` (unconstructed) `dhātu`.
 
 29.1 Tattha katamo vedanākkhandho?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(vedanā+khandha)  
@@ -810,7 +843,7 @@ This is called “the `saṅkhāra` `khandha`”.
 32.1 Tattha katamaṁ rūpaṁ anidassanaappaṭighaṁ dhammāyatanapariyāpannaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(rūpa) 🚻⨀①🆎(anidassana+appaṭigha) 🚻⨀⓪🆎(dhamma+āyatana) 🚻⨀①🔽(na)(pariyāpanna)  
 there | katamaṁ | form | invisible and intangible | field of mental phenomena | comprehensive  
-Among these, what is `rūpa` that is invisible, non-impinging, and included in the phenomena base?
+Among these, what is `rūpa` that is invisible, non-resistant, and included in the phenomena base?
 
 32.2 Itthindriyaṁ purisindriyaṁ…pe… kabaḷīkāro āhāro.  
 🚻⨀①🆎(itthi+indriya) 🚻⨀①🆎(purisa+indriya) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(kabaḷ+kāra) 🚹⨀①(āhāra)  
@@ -820,17 +853,17 @@ The female `indriya`, the male `indriya` … solid food.
 32.3 Idaṁ vuccati rūpaṁ “anidassanaappaṭighaṁ dhammāyatanapariyāpannaṁ”.  
 *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(rūpa) 🚻⨀①🆎(anidassana+appaṭigha) 🚻⨀⓪🆎(dhamma+āyatana) 🚻⨀①🔽(na)(pariyāpanna)  
 this | is said to be | form | invisible and intangible | field of mental phenomena | comprehensive  
-This is called `rūpa` that is “invisible, non-impinging, and included in the phenomena base”.
+This is called `rūpa` that is “invisible, non-resistant, and included in the phenomena base”.
 
 33.1 Tattha katamā asaṅkhatā dhātu?  
 ⏏️(tattha) ?(katamā) 🚹⨂①🔽(ta)🆎(na+saṅkhata) 🚹⨀①(dhātu)  
 there | katamā | unconstructed | component  
-Among these, what is the unconstructed `dhātu`?
+Among these, what is the `asaṅkhata` `dhātu`?
 
 33.2 Rāgakkhayo, dosakkhayo, mohakkhayo— ayaṁ vuccati “asaṅkhatā dhātu”.  
 🚹⨀①🆎(rāga+khaya) 🚹⨀①🆎(dosa+khaya) 🚹⨀①🆎(moha+khaya) *️⃣🤟🚹⨀①(ima) 🔴⨀🤟▶️(vacati) 🚹⨂①🔽(ta)🆎(na+saṅkhata) 🚹⨀①(dhātu)  
 wearing away of desire | wearing away of ill-will | wearing away of delusion | this | is said to be | unconstructed | component  
-The destruction of lust, the destruction of hatred, and the destruction of `moha` (delusion)—this is called the “unconstructed `dhātu`”.
+The destruction of passion, the destruction of hatred, and the destruction of `moha` (delusion)—this is called the “`asaṅkhata` `dhātu`”.
 
 34.1 Idaṁ vuccati dhammāyatanaṁ.  
 *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①🆎(dhamma+āyatana)  
@@ -882,9 +915,9 @@ Ten `āyatana`s lead neither to accumulation nor to dispersal. Two `āyatana`s m
 
 Ten `āyatana`s belong neither to one in training nor to one beyond training. Two `āyatana`s may belong to one in training, may belong to one beyond training, or may belong neither to one in training nor to one beyond training.
 
-Ten `āyatana`s are limited. Two `āyatana`s may be limited, may be exalted, or may be `appamaññā` (immeasurable).
+Ten `āyatana`s are limited. Two `āyatana`s may be limited, may be exalted, or may be `appamāṇa` (measureless).
 
-Ten `āyatana`s have no object. Two `āyatana`s may have a limited object, may have an exalted object, may have an `appamaññā` object, or should not be stated to be “having a limited object”, nor “having an exalted object”, nor “having an `appamaññā` object”.
+Ten `āyatana`s have no object. Two `āyatana`s may have a limited object, may have an exalted object, may have an `appamāṇa` object, or should not be stated to be “having a limited object”, nor “having an exalted object”, nor “having an `appamāṇa` object”.
 
 Ten `āyatana`s are middling. Two `āyatana`s may be inferior, may be middling, or may be superior.
 
@@ -902,7 +935,7 @@ They may be internal, may be external, or may be both `atta` (self) and external
 
 Ten `āyatana`s have no object. Two `āyatana`s may have a self object, may have an external object, may have both a self and an external object, or should not be stated to be “having a self object”, nor “having an external object”, nor “having both a self and an external object”.
 
-The visible-form base is visible and impinging. Nine `āyatana`s are invisible and impinging. Two `āyatana`s are invisible and non-impinging.
+The visible-form base is visible and resistant. Nine `āyatana`s are invisible and resistant. Two `āyatana`s are invisible and non-resistant.
 
 #### Dyads
 
@@ -914,7 +947,7 @@ Eleven `āyatana`s are not roots. The phenomena base may be a root or may be not
 
 ##### Short intermediate dyad
 
-Eleven `āyatana`s are having a cause. The phenomena base may be having a `paccaya` (cause) or may be without a cause. Eleven `āyatana`s are constructed. The phenomena base may be constructed or may be unconstructed. The visible-form base is visible. Eleven `āyatana`s are invisible. Ten `āyatana`s are impinging. Two `āyatana`s are non-impinging. Ten `āyatana`s are `rūpa`. The mind base is formless. The phenomena base may be `rūpa` or may be formless. Ten `āyatana`s are mundane. Two `āyatana`s may be mundane or may be supramundane; they are cognisable by some, and not cognisable by others.
+Eleven `āyatana`s are having a cause. The phenomena base may be having a `paccaya` (cause) or may be without a cause. Eleven `āyatana`s are `saṅkhata` (mental construction). The phenomena base may be `saṅkhata` or may be `asaṅkhata`. The visible-form base is visible. Eleven `āyatana`s are invisible. Ten `āyatana`s are resistant. Two `āyatana`s are non-resistant. Ten `āyatana`s are `rūpa`. The mind base is formless. The phenomena base may be `rūpa` or may be formless. Ten `āyatana`s are `lokiya` (of the world). Two `āyatana`s may be `lokiya` or may be `lokuttara` (beyond the world); they are cognisable by some, and not cognisable by others.
 
 ##### Corrupting-influence cluster
 
@@ -938,9 +971,9 @@ Eleven `āyatana`s are not `parāmāsa`s (misapprehensions). The phenomena base 
 
 ##### 2.3.2.10 Mahantaraduka
 
-Ten `āyatana`s are without an object. The mind base has an object. The phenomena base may have an object, or may be without an object. The mind base is mind. Eleven `āyatana`s are not mind. Eleven `āyatana`s are not `cetasika`s (mental factors). The phenomena base may be a `cetasika`, or may not be a `cetasika`. Ten `āyatana`s are dissociated from mind. The phenomena base may be associated with mind, or may be dissociated from mind. The mind base is not to be called “associated with mind” or “dissociated from mind”. Ten `āyatana`s are unjoined with mind. The phenomena base may be conjoined with mind, or may be unjoined with mind. The mind base is not to be called “conjoined with mind” or “unjoined with mind”. `saḷāyatana` (six sense bases) are not originated by mind. `saḷāyatana` may be originated by mind, or may not be originated by mind. Eleven `āyatana`s do not arise together with mind. The phenomena base may arise together with mind, or may not arise together with mind. Eleven `āyatana`s do not follow mind. The phenomena base may follow mind, or may not follow mind. Eleven `āyatana`s are not conjoined with and originated by mind. The phenomena base may be conjoined with and originated by mind, or may not be conjoined with and originated by mind. Eleven `āyatana`s do not arise together with, conjoined with, and originated by mind. The phenomena base may arise together with, conjoined with, and originated by mind, or may not arise together with, conjoined with, and originated by mind. Eleven `āyatana`s do not follow, conjoined with, and originated by mind. The phenomena base may follow, conjoined with, and originated by mind, or may not follow, conjoined with, and originated by mind.
+Ten `āyatana`s are without an object. The mind base has an object. The phenomena base may have an object, or may be without an object. The mind base is mind. Eleven `āyatana`s are not mind. Eleven `āyatana`s are not `cetasika`s (mental factors). The phenomena base may be a `cetasika`, or may not be a `cetasika`. Ten `āyatana`s are dissociated from mind. The phenomena base may be associated with mind, or may be dissociated from mind. The mind base is not to be called “associated with mind” or “dissociated from mind”. Ten `āyatana`s are unjoined with mind. The phenomena base may be conjoined with mind, or may be unjoined with mind. The mind base is not to be called “conjoined with mind” or “unjoined with mind”. Six `āyatana`s are not originated by mind. Six `āyatana`s may be originated by mind, or may not be originated by mind. Eleven `āyatana`s do not arise together with mind. The phenomena base may arise together with mind, or may not arise together with mind. Eleven `āyatana`s do not follow mind. The phenomena base may follow mind, or may not follow mind. Eleven `āyatana`s are not conjoined with and originated by mind. The phenomena base may be conjoined with and originated by mind, or may not be conjoined with and originated by mind. Eleven `āyatana`s do not arise together with, conjoined with, and originated by mind. The phenomena base may arise together with, conjoined with, and originated by mind, or may not arise together with, conjoined with, and originated by mind. Eleven `āyatana`s do not follow, conjoined with, and originated by mind. The phenomena base may follow, conjoined with, and originated by mind, or may not follow, conjoined with, and originated by mind.
 
-`saḷāyatana` are internal. `saḷāyatana` are external. Nine `āyatana`s are derived. Two `āyatana`s are not derived. The phenomena base may be derived, or may not be derived. Five `āyatana`s are fuel-derived. The sound base is not fuel-derived. `saḷāyatana` may be fuel-derived, or may not be fuel-derived.
+Six `āyatana`s are internal. Six `āyatana`s are external. Nine `āyatana`s are derived. Two `āyatana`s are not derived. The phenomena base may be derived, or may not be derived. Five `āyatana`s are fuel-derived. The sound base is not fuel-derived. `saḷāyatana` may be fuel-derived, or may not be fuel-derived.
 
 ##### The cluster on fuel.
 
@@ -1349,7 +1382,7 @@ Ten `āyatana`s are limited.
 48.2 Dvāyatanā siyā parittā, siyā mahaggatā, siyā appamāṇā.  
 ⚧⨂①(dvi) 🚻⨂①(āyatana) 🟢⨀🤟⏯(atthi) 🚻⨂①🔽(ta)(paritta) 🟢⨀🤟⏯(atthi) 🚻⨂①🆎(mahā+gata) 🟢⨀🤟⏯(atthi) 🚻⨂①🆎(na+pamāṇa)  
 two | sense base | could be | little | could be | enlarged | could be | immeasurable  
-Two `āyatana`s may be limited, may be exalted, or may be `appamaññā` (immeasurable).
+Two `āyatana`s may be limited, may be exalted, or may be `appamāṇa` (measureless).
 
 49.1 Dasāyatanā anārammaṇā.  
 🚻⨂①🆎(dasa+āyatana) 🚻⨂①🆎(na+ārammaṇa)  
@@ -1359,7 +1392,7 @@ Ten `āyatana`s have no object.
 49.2 Dvāyatanā siyā parittārammaṇā, siyā mahaggatārammaṇā, siyā appamāṇārammaṇā, siyā na vattabbā— “parittārammaṇā”tipi, “mahaggatārammaṇā”tipi, “appamāṇārammaṇā”tipi.  
 ⚧⨂①(dvi) 🚻⨂①(āyatana) 🟢⨀🤟⏯(atthi) 🚻⨀⓪🔽(ta)(paritta) 🚻⨂①(ārammaṇa) 🟢⨀🤟⏯(atthi) 🚻⨀⓪🆎(mahā+gata) 🚻⨂①(ārammaṇa) 🟢⨀🤟⏯(atthi) 🚻⨂①🆎(appamāṇa+ārammaṇa) 🟢⨀🤟⏯(atthi) ⏏️(na) 🚻⨂①🔽(tabba)(vattabba) 🚻⨀⓪🔽(ta)(paritta) 🚻⨂①(ārammaṇa) ⏏️(iti) 🚻⨀⓪🆎(mahā+gata) 🚻⨂①(ārammaṇa) ⏏️(iti) 🚻⨂①🆎(appamāṇa+ārammaṇa) ⏏️(iti)  
 two | sense base | could be | little | base | could be | enlarged | base | could be | immeasurable basis | could be | no | should be said | little | base | thus | enlarged | base | thus | immeasurable basis | thus  
-Two `āyatana`s may have a limited object, may have an exalted object, may have an `appamaññā` object, or should not be stated to be “having a limited object”, nor “having an exalted object”, nor “having an `appamaññā` object”.
+Two `āyatana`s may have a limited object, may have an exalted object, may have an `appamāṇa` object, or should not be stated to be “having a limited object”, nor “having an exalted object”, nor “having an `appamāṇa` object”.
 
 50.1 Dasāyatanā majjhimā.  
 🚻⨂①🆎(dasa+āyatana) 🚻⨂①(majjhima)  
@@ -1449,17 +1482,17 @@ Two `āyatana`s may have a self object, may have an external object, may have bo
 58.1 Rūpāyatanaṁ sanidassanasappaṭighaṁ.  
 🚻⨀①🆎(rūpa+āyatana) 🚻⨀①🆎(sanidassana+sappaṭigha)  
 field of forms | visible and tangible  
-The visible-form base is visible and impinging.
+The visible-form base is visible and resistant.
 
 58.2 Navāyatanā anidassanasappaṭighā.  
 ⚧⨂①(nava) 🚻⨂①(āyatana) 🚻⨂①🆎(anidassana+sappaṭigha)  
 nine | sense base | invisible and tangible  
-Nine `āyatana`s are invisible and impinging.
+Nine `āyatana`s are invisible and resistant.
 
 58.3 Dvāyatanā anidassanaappaṭighā.  
 ⚧⨂①(dvi) 🚻⨂①(āyatana) 🚻⨂①🆎(anidassana+appaṭigha)  
 two | sense base | invisible and intangible  
-Two `āyatana`s are invisible and non-impinging.
+Two `āyatana`s are invisible and non-resistant.
 
 #### Dyads
 
@@ -1556,13 +1589,13 @@ The phenomena base may be having a `paccaya` (cause) or may be without a cause.
 
 60.3 Ekādasāyatanā saṅkhatā.  
 ⚧⨂①🆎(eka+dasa) 🚻⨂①(āyatana) 🚻⨂①🔽(ta)(saṅkhata)  
-eleven | sense base | constructed  
-Eleven `āyatana`s are constructed.
+eleven | sense base | mental construction  
+Eleven `āyatana`s are `saṅkhata` (mental construction).
 
 60.4 Dhammāyatanaṁ siyā saṅkhataṁ, siyā asaṅkhataṁ.  
 🚻⨀①🆎(dhamma+āyatana) 🟢⨀🤟⏯(atthi) 🚻⨀①🔽(ta)(saṅkhata) 🟢⨀🤟⏯(atthi) 🚻⨀①🔽(ta)🆎(na+saṅkhata)  
-field of mental phenomena | could be | constructed | could be | unconstructed  
-The phenomena base may be constructed or may be unconstructed.
+field of mental phenomena | could be | mental construction | could be | unconstructed  
+The phenomena base may be `saṅkhata` or may be `asaṅkhata`.
 
 60.5 Rūpāyatanaṁ sanidassanaṁ.  
 🚻⨀①🆎(rūpa+āyatana) 🚻⨀①(sanidassana)  
@@ -1577,12 +1610,12 @@ Eleven `āyatana`s are invisible.
 60.7 Dasāyatanā sappaṭighā.  
 🚻⨂①🆎(dasa+āyatana) 🚻⨂①(sappaṭigha)  
 ten sense fields | resisting  
-Ten `āyatana`s are impinging.
+Ten `āyatana`s are resistant.
 
 60.8 Dvāyatanā appaṭighā.  
 ⚧⨂①(dvi) 🚻⨂①(āyatana) 🚻⨂①🆎(na+paṭigha)  
 two | sense base | unobstructed  
-Two `āyatana`s are non-impinging.
+Two `āyatana`s are non-resistant.
 
 60.9 Dasāyatanā rūpā.  
 🚻⨂①🆎(dasa+āyatana) 🚻⨂①(rūpa)  
@@ -1602,12 +1635,12 @@ The phenomena base may be `rūpa` or may be formless.
 60.12 Dasāyatanā lokiyā.  
 🚻⨂①🆎(dasa+āyatana) 🚻⨂①(lokiya)  
 ten sense fields | worldly  
-Ten `āyatana`s are mundane.
+Ten `āyatana`s are `lokiya`.
 
 60.13 Dvāyatanā siyā lokiyā, siyā lokuttarā; kenaci viññeyyā, kenaci na viññeyyā.  
 ⚧⨂①(dvi) 🚻⨂①(āyatana) 🟢⨀🤟⏯(atthi) 🚻⨂①(lokiya) 🟢⨀🤟⏯(atthi) 🚻⨂①🆎(loka+uttara) *️⃣🤟🚻⨀③(kaci) 🚺⨀①🔽(tabba)(viññeyya) *️⃣🤟🚹⨀③(kaci) 🚹⨀⓪(na) 🚹⨂①🔽(tabba)(viññeyya)  
 two | sense base | could be | worldly | could be | supra-mundane | someone | understandable | by anyone | negative prefix na | understandable  
-Two `āyatana`s may be mundane or may be supramundane; they are cognisable by some, and not cognisable by others.
+Two `āyatana`s may be `lokiya` or may be `lokuttara` (beyond the world); they are cognisable by some, and not cognisable by others.
 
 ##### Corrupting-influence cluster
 
@@ -2029,12 +2062,12 @@ The mind base is not to be called “conjoined with mind” or “unjoined with 
 66.14 Chāyatanā no cittasamuṭṭhānā.  
 ⚧⨂①(cha) 🚻⨂①(āyatana) *️⃣👆⚧⨂②(ahaṁ) 🚻⨂①🆎(citta+samuṭṭhāna)  
 six | sense base | us | originating from mind  
-`saḷāyatana` (six sense bases) are not originated by mind.
+Six `āyatana`s are not originated by mind.
 
 66.15 Chāyatanā siyā cittasamuṭṭhānā, siyā no cittasamuṭṭhānā.  
 ⚧⨂①(cha) 🚻⨂①(āyatana) 🟢⨀🤟⏯(atthi) 🚻⨂①🆎(citta+samuṭṭhāna) 🟢⨀🤟⏯(atthi) *️⃣👆⚧⨂②(ahaṁ) 🚻⨂①🆎(citta+samuṭṭhāna)  
 six | sense base | could be | originating from mind | could be | us | originating from mind  
-`saḷāyatana` may be originated by mind, or may not be originated by mind.
+Six `āyatana`s may be originated by mind, or may not be originated by mind.
 
 66.16 Ekādasāyatanā no cittasahabhuno.  
 ⚧⨂①🆎(eka+dasa) 🚻⨂①(āyatana) *️⃣👆⚧⨂②(ahaṁ) 🚻⨀⓪(citta) 🚻⨀④(sahabhū)  
@@ -2089,12 +2122,12 @@ The phenomena base may follow, conjoined with, and originated by mind, or may no
 67.1 Chāyatanā ajjhattikā.  
 ⚧⨂①(cha) 🚻⨂①(āyatana) 🚻⨂①🔽(ika)(ajjhattika)  
 six | sense base | internal  
-`saḷāyatana` are internal.
+Six `āyatana`s are internal.
 
 67.2 Chāyatanā bāhirā.  
 ⚧⨂①(cha) 🚻⨂①(āyatana) 🚻⨂①(bāhira)  
 six | sense base | outer  
-`saḷāyatana` are external.
+Six `āyatana`s are external.
 
 67.3 Navāyatanā upādā.  
 ⚧⨂①(nava) 🚻⨂①(āyatana) ⏏️(upādāya)  

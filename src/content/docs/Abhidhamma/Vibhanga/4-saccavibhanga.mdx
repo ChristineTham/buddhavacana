@@ -1,6 +1,7 @@
 ---
 title: "4 Saccavibhaṅga — Analysis of the Realisations"
-description: "Chapter 4 of the *Vibhaṅga* (*4 Saccavibhaṅga*), analysing the four noble realisations (*cattāri ariyasaccāni*) through Discourse, Abhidhamma, and Questioning methods."
+description: "Chapter 4 of the *Vibhaṅga* (*4 Saccavibhaṅga*), analysing the four realisations of the liberated (*cattāri ariyasaccāni*) through Discourse, Abhidhamma, and Questioning methods."
+tags: ["cattāri ariyasaccāni"]
 sidebar:
   label: "4 Saccavibhaṅga"
   order: 504
@@ -12,7 +13,7 @@ Source text: [30Vbh/4 Saccavibhaṅga](https://tipitaka2500.github.io/tipitaka/3
 
 ## Overview of the *Saccavibhaṅga*
 
-The *Saccavibhaṅga* analyses the four `ariyasacca`s (noble realisations): `dukkha` (suffering), its origin (`samudaya`), its cessation (`nirodha`), and the path (`magga`) leading to cessation. The *Suttantabhājanīya* gives the full sutta definitions of birth, ageing, death, sorrow, craving, relinquishment, and the noble eightfold path; the *Abhidhammabhājanīya* reframes the four realisations strictly in terms of craving, remaining defilements, wholesome/unwholesome states, and world-transcending path moments; and the *Pañhāpucchaka* classifies all four across the *Mātikā*.
+The *Saccavibhaṅga* analyses the four `ariyasacca`s (liberated realisations): `dukkha` (suffering), its origin (`samudaya`), its cessation (`nirodha`), and the path (`magga`) leading to cessation. The *Suttantabhājanīya* gives the full sutta definitions of birth, ageing, death, sorrow, craving, relinquishment, and the liberated eightfold path; the *Abhidhammabhājanīya* reframes the four realisations strictly in terms of craving, remaining defilements, wholesome/unwholesome states, and beyond the world path moments; and the *Pañhāpucchaka* classifies all four across the *Mātikā*.
 
 ```mermaid
 flowchart LR
@@ -34,7 +35,7 @@ config:
     width: 900
     height: 240
 ---
-sankey-beta
+sankey
 
 4 Saccavibhanga (534 units),4.1 Suttantabhajaniya (Discourse Analysis),117
 4 Saccavibhanga (534 units),4.2 Abhidhammabhajaniya (Abhidhamma Analysis),118
@@ -50,15 +51,89 @@ sankey-beta
 | 4.3 Pañhāpucchaka (Questioning) | *4.3 Pañhāpucchaka* | 299 |
 | **Total** | | **534** |
 
+### Sutta vs Abhidhamma Analysis of the Four Realisations of the Liberated (`Cattāri Ariyasaccāni`)
+
+```mermaid
+flowchart TB
+    S1["1. Dukkhasacca (Suffering)
+Sutta: Birth, ageing, death, 5 fuel-collections
+Abhidhamma: Remaining lokiya states & 5 collections"]
+    S2["2. Samudayasacca (Origin)
+Sutta: Craving (kāma, bhava, vibhava)
+Abhidhamma: Craving + remaining defilements & unwh./wh. kamma"]
+    S3["3. Nirodhasacca (Cessation)
+Sutta: Fading away & relinquishment of craving
+Abhidhamma: Unconstructed component (Asaṅkhatā Dhātu / Nibbāna)"]
+    S4["4. Maggasacca (Path)
+Sutta: Liberated Eightfold Path
+Abhidhamma: 8 path factors co-arising in Lokuttara path consciousness"]
+    S2 -->|"gives rise to"| S1
+    S4 -->|"realises"| S3
+    S4 -.->|"abandons"| S2
+```
+
+| Liberated Realisation | Sutta Framing (`4.1 Suttantabhājanīya`) | Abhidhamma Framing (`4.2 Abhidhammabhājanīya`) | Canonical Scope in *Vibhaṅga* 4.2 |
+| :--- | :--- | :--- | :--- |
+| 1. `Dukkha` | Birth, ageing, death, sorrow, lamentation, pain, grief, despair, association/separation, unfulfilled wishing, 5 `upādānakkhandha`s | Remaining `kilesa`s, remaining `akusala`, 3 `sāsava` `kusala` roots & states, `sāsava` `vipāka`, `kiriya`, and all `rūpa` | All `lokiya` mental & physical phenomena (5 `upādānakkhandha`s) |
+| 2. `Samudaya` | Threefold `taṇhā` (`kāma`, `bhava`, `vibhava`) arising & settling across 60 sensory loci | `Taṇhā` (craving) plus remaining `kilesa`s, remaining `akusala`, 3 `sāsava` `kusala` roots & remaining `sāsava` `kusala` states | Craving & all `sāsava` action-generating mental states |
+| 3. `Nirodha` | Remainderless fading away, cessation, relinquishing, release & non-attachment to `taṇhā` across 60 loci | Abandonment of `taṇhā`, remaining `kilesa`s, remaining `akusala`, and `sāsava` `kusala` states | 1 `asaṅkhatā dhātu` (`nibbāna` — extinguishment) |
+| 4. `Magga` | Liberated Eightfold Path (`sammādiṭṭhi` to `sammāsamādhi`, culminating in the 4 `jhāna`s) | 8 path factors co-arising in `lokuttara` `jhāna` (leading out, non-accumulating, abandoning wrong views) | 8 `cetasika`s in the 4 `lokuttara` `magga` minds |
+
+### The 60-Locus Sensory Matrix of `Taṇhā` Arising & Ceasing (`4.1`)
+
+Both `dukkhasamudaya` (where `taṇhā` arises and settles) and `dukkhanirodha` (where `taṇhā` is abandoned and ceases) map onto "whatever in the world is likeable and pleasant" across **10 experiential layers × 6 sense bases = 60 loci**:
+
+| Layer | Eye / Form | Ear / Sound | Nose / Odour | Tongue / Flavour | Body / Tangible | Mind / Mental Object |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1. Internal `āyatana` | Eye | Ear | Nose | Tongue | Body | Mind |
+| 2. External `āyatana` | Visible `rūpa` | Sound | Odour | Flavour | Tangible | Mental object |
+| 3. `Viññāṇa` (Consciousness) | Eye-`viññāṇa` | Ear-`viññāṇa` | Nose-`viññāṇa` | Tongue-`viññāṇa` | Body-`viññāṇa` | Mind-`viññāṇa` |
+| 4. `Phassa` (Contact) | Eye-contact | Ear-contact | Nose-contact | Tongue-contact | Body-contact | Mind-contact |
+| 5. `Vedanā` (Feeling) | Born of eye-contact | Born of ear-contact | Born of nose-contact | Born of tongue-contact | Born of body-contact | Born of mind-contact |
+| 6. `Saññā` (Apperception) | Of visible `rūpa` | Of sound | Of odour | Of flavour | Of tangible | Of mental object |
+| 7. `Sañcetanā` (Intention) | Regarding `rūpa` | Regarding sound | Regarding odour | Regarding flavour | Regarding tangible | Regarding mental object |
+| 8. `Taṇhā` (Craving) | For visible `rūpa` | For sound | For odour | For flavour | For tangible | For mental object |
+| 9. `Vitakka` (Thought) | About `rūpa` | About sound | About odour | About flavour | About tangible | About mental object |
+| 10. `Vicāra` (Examination) | Of visible `rūpa` | Of sound | Of odour | Of flavour | Of tangible | Of mental object |
+
+### The 22-Triad *Pañhāpucchaka* Classification Matrix (`4.3`, Units 822–843)
+
+Summary of how all four realisations classify across the 22 *Dhammasaṅgaṇī* triads (*Tikamātikā*):
+
+| # | Triad (*Tika*) | `Dukkhasacca` | `Samudayasacca` | `Nirodhasacca` | `Maggasacca` |
+| ---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | `Kusala` (Ethical) | `kusala`, `akusala`, or `abyākata` | `akusala` | `abyākata` | `kusala` |
+| 2 | `Vedanā` (Feeling) | Pleasant, painful, neutral, or N/A (`rūpa`) | Pleasant or neutral | N/A (not associated) | Pleasant or neutral |
+| 3 | `Vipāka` (Result) | `vipāka`, result-producing, or neither | Result-producing | Neither | Result-producing |
+| 4 | `Upādinna` (Fuel-taken) | Fuel-taken & fuel-liable, or not fuel-taken & fuel-liable | Not fuel-taken, fuel-liable | Neither fuel-taken nor fuel-liable | Neither fuel-taken nor fuel-liable |
+| 5 | `Saṅkiliṭṭha` (Polluted) | Polluted & polluting, or unpolluted & polluting | Polluted & polluting | Unpolluted & non-polluting | Unpolluted & non-polluting |
+| 6 | `Vitakka` (Application) | All 3 modes, or N/A | With `vitakka` & `vicāra` | Without `vitakka` or `vicāra` | All 3 modes (by `jhāna` level) |
+| 7 | `Pīti` (Joy) | `pīti`, `sukha`, `upekkhā`, or N/A | `pīti`, `sukha`, or `upekkhā` | N/A | `pīti`, `sukha`, or `upekkhā` |
+| 8 | `Dassana` (Abandoning) | By seeing, by cultivation, or neither | By seeing or by cultivation | Neither | Neither |
+| 9 | `Dassanahetuka` (Roots) | Roots abandoned by seeing, cultivation, or neither | Roots abandoned by seeing or cultivation | Not having such roots | Not having such roots |
+| 10 | `Ācayagāmi` (Accumulation) | Leading to accumulation or neither | Leading to accumulation | Neither | Leading to non-accumulation (`apacayagāmi`) |
+| 11 | `Sekkha` (Training) | Neither `sekkha` nor `asekkha` | Neither `sekkha` nor `asekkha` | Neither `sekkha` nor `asekkha` | `sekkha` (trainee) |
+| 12 | `Paritta` (Scope) | `paritta` (limited) or `mahaggata` (exalted) | `paritta` (limited) | `appamāṇa` (measureless) | `appamāṇa` (measureless) |
+| 13 | `Parittārammaṇa` (Object scope) | Limited, exalted, measureless, or N/A | Limited, exalted, or N/A (not measureless) | `anārammaṇa` (objectless) | `appamāṇārammaṇa` (measureless object) |
+| 14 | `Hīna` (Grade) | `hīna` (inferior) or `majjhima` (medium) | `hīna` (inferior) | `paṇīta` (superior) | `paṇīta` (superior) |
+| 15 | `Micchatta` (Destiny) | Fixed in wrongness or unfixed | Fixed in wrongness or unfixed | Unfixed (`aniyata`) | Fixed in rightness (`sammattaniyata`) |
+| 16 | `Maggārammaṇa` (Path relation) | May take `magga` as object / dominant; not `magga`-rooted | None of the three | `anārammaṇa` (objectless) | `magga`-rooted; may have `magga`-dominant (not object) |
+| 17 | `Uppanna` (Arising) | Arisen, unarisen, or bound-to-arise | Arisen or unarisen (not bound-to-arise) | N/A (none of the three) | Arisen or unarisen (not bound-to-arise) |
+| 18 | `Atīta` (Time) | Past, future, or present | Past, future, or present | N/A (outside time) | Past, future, or present |
+| 19 | `Atītārammaṇa` (Time of object) | Past, future, present, or N/A | Past, future, present, or N/A | `anārammaṇa` (objectless) | N/A (`nibbāna` is outside time) |
+| 20 | `Ajjhatta` (Internal/External) | Internal, external, or both | Internal, external, or both | External (`bahiddhā`) | Internal, external, or both |
+| 21 | `Ajjhattārammaṇa` (Object domain) | Internal, external, both, or N/A | Internal, external, or both | `anārammaṇa` (objectless) | External object (`bahiddhārammaṇa`) |
+| 22 | `Sanidassana` (Visibility) | Visible-impinging, invisible-impinging, or invisible-non-impinging | Invisible & non-impinging | Invisible & non-impinging | Invisible & non-impinging |
+
 ### Key Pāḷi–English Technical Terms
 
 | Original Pāḷi | English Gloss | Role in This Chapter |
 | --- | --- | --- |
-| `ariyasacca` | noble realisation | The four foundational diagnostic realisations of early Buddhism |
+| `ariyasacca` | liberated realisation | The four foundational diagnostic realisations of early Buddhism |
 | `dukkha` | suffering | Unsatisfactoriness inherent in birth, ageing, death, and the five fuel-collections |
 | `samudaya` | origin | Craving (`taṇhā`) and associated defilements that sustain becoming |
 | `nirodha` | cessation | Complete fading away and relinquishment of craving |
-| `magga` | path | The eightfold path culminating in world-transcending insight |
+| `magga` | path | The eightfold path culminating in beyond the world insight |
 
 ## 4.1 Suttantabhājanīya (Discourse Analysis)
 
@@ -66,13 +141,13 @@ sankey-beta
 <TabItem label="My Translation">
 (189.)
 
-There are four noble `ariyasaccāni` (realisations): the `ariyasacca` (noble realisation) of `dukkha` (suffering), the `ariyasacca` of the `samudaya` (origin) of `dukkha`, the `ariyasacca` of the `nirodha` (cessation) of `dukkha`, and the `ariyasacca` of the `magga` (path) leading to the `nirodha` of `dukkha`.
+There are four `ariyasaccāni` (realisations of the liberated): the `ariyasacca` (liberated realisation) of `dukkha` (suffering), the `ariyasacca` of the `samudaya` (origin) of `dukkha`, the `ariyasacca` of the `nirodha` (cessation) of `dukkha`, and the `ariyasacca` of the `magga` (path) leading to the `nirodha` of `dukkha`.
 
 #### Realisation of Suffering
 
 (190.)
 
-Of these, what is the noble `ariyasacca` of `dukkha`? `jāti` (Birth) is `dukkha`, ageing is `dukkha`, death is `dukkha`, sorrow, lamentation, pain, grief, and `upāyāsa` (despair) are `dukkha`; association with the unloved is `dukkha`, separation from the loved is `dukkha`, not getting what one wishes for is `dukkha`; in brief, the five `khandha`s (collections) of `upādāna` (fuel) are `dukkha`.
+Of these, what is the `ariyasacca` (liberated realisation) of `dukkha`? `jāti` (Birth) is `dukkha`, ageing is `dukkha`, death is `dukkha`, sorrow, lamentation, pain, grief, and `upāyāsa` (despair) are `dukkha`; association with the unloved is `dukkha`, separation from the loved is `dukkha`, not getting what one wishes for is `dukkha`; in brief, the five `khandha`s (collections) of `upādāna` (fuel) are `dukkha`.
 
 (191.)
 
@@ -122,7 +197,7 @@ To beings subject to ageing… to beings subject to illness… to beings subject
 
 (202.)
 
-Of these, what in brief are the five `upādānakkhandha`s that are `dukkha`? Namely: the `rūpa` `upādānakkhandha` (collection of fuel), the `vedanā` `upādānakkhandha`, the `saññā` (apperception) `upādānakkhandha`, the `saṅkhāra` (mental construction) `upādānakkhandha`, and the `viññāṇa` (consciousness) `upādānakkhandha`. These are called “in brief, the five `upādānakkhandha`s that are `dukkha`”.
+Of these, what in brief are the five `upādānakkhandha`s (collection of fuel) that are `dukkha`? Namely: the `rūpa` `upādānakkhandha` (collection of fuel), the `vedanā` `upādānakkhandha`, the `saññā` (apperception) `upādānakkhandha`, the `saṅkhāra` (mental construction) `upādānakkhandha`, and the `viññāṇa` (consciousness) `upādānakkhandha`. These are called “in brief, the five `upādānakkhandha`s that are `dukkha`”.
 
 This is called the “`ariyasacca` of `dukkha`”.
 
@@ -130,7 +205,7 @@ This is called the “`ariyasacca` of `dukkha`”.
 
 (203.)
 
-Of these, what is the `ariyasacca` of the origin of `dukkha`? It is this `taṇhā` (craving) that leads to `ponobhavikā` (appearing again), accompanied by delight and lust, seeking delight here and there; namely: `taṇhā` for sensual pleasures, `bhavataṇhā` (craving for existence), and `vibhavataṇhā` (craving for non-existence).
+Of these, what is the `ariyasacca` of the origin of `dukkha`? It is this `taṇhā` (craving) that leads to `ponobhavikā` (appearing again), accompanied by delight and passion, seeking delight here and there; namely: `taṇhā` for sensual pleasures, `bhavataṇhā` (craving for existence), and `vibhavataṇhā` (craving for non-existence).
 
 Now where does this `taṇhā`, when arising, arise; and where, when settling, does it settle? Whatever in the world is appealing and pleasant, there this `taṇhā`, when arising, arises; there, when settling, it settles.
 
@@ -204,7 +279,7 @@ Among these, what is `sammāājīva`? Here an `ariyasāvaka` (disciple of the li
 
 Among these, what is `sammāvāyāma`? Here a bhikkhu generates desire for the non-arising of unarisen bad unwholesome phenomena, strives, rouses `viriya` (energy), exerts the `citta` (mind), and endeavours. He generates desire for the abandoning of arisen bad unwholesome phenomena, strives, rouses `viriya`, exerts the `citta`, and endeavours. He generates desire for the arising of unarisen wholesome phenomena, strives, rouses `viriya`, exerts the mind, and endeavours. He generates desire for the persistence, non-loss, increase, `vepulla` (maturity), `bhāvanā` (mental cultivation), and fulfilment of arisen wholesome phenomena, strives, rouses `viriya`, exerts the mind, and endeavours. This is called “`sammāvāyāma`”.
 
-Among these, what is `sammāsati`? Here a bhikkhu dwells contemplating the body in the body, ardent, clearly comprehending, and aware, having put away covetousness and `domanassa` regarding the world. He dwells contemplating `vedanā`s in `vedanā`s … the mind in the mind … phenomena in phenomena, ardent, clearly comprehending, and aware, having put away covetousness and `domanassa` regarding the world. This is called “`sammāsati`”.
+Among these, what is `sammāsati`? Here a bhikkhu dwells contemplating the body in the body, ardent, clearly comprehending, and aware, having put away longing and `domanassa` regarding the world. He dwells contemplating `vedanā`s in `vedanā`s … the mind in the mind … phenomena in phenomena, ardent, clearly comprehending, and aware, having put away longing and `domanassa` regarding the world. This is called “`sammāsati`”.
 
 Among these, what is `sammāsamādhi`? Here a bhikkhu, secluded from sensual pleasures, secluded from unwholesome phenomena, enters and dwells in the first `jhāna` (mental disposition), which has initial application and sustained application, and joy and pleasure born of seclusion. With the stilling of initial application and sustained application, he enters and dwells in the second `jhāna`, which has internal `saddhā` (confidence) and singleness of mind, without initial application and without sustained application, with joy and pleasure born of `samādhi` (focus). With the fading away of joy, he dwells `upekkhā` (equanimity), aware, and clearly comprehending, and experiences pleasure with the body, entering and dwelling in the third `jhāna`, of which the liberated ones declare: “`upekkhā`, aware, dwelling pleasantly”. With the abandoning of pleasure and the abandoning of `dukkha`, and with the previous passing away of gladness and `domanassa`, he enters and dwells in the fourth `jhāna`, which is neither-suffering-nor-pleasant, purity of `upekkhā` and `sati` (awareness). This is called “`sammāsamādhi`”.
 
@@ -516,7 +591,7 @@ The Suttanta division.
 1.1 Cattāri ariyasaccāni— dukkhaṁ ariyasaccaṁ, dukkhasamudayaṁ ariyasaccaṁ, dukkhanirodhaṁ ariyasaccaṁ, dukkhanirodhagāminī paṭipadā ariyasaccaṁ.  
 🚻⨂①(catu) 🚻⨂①🆎(ariya+sacca) 🚻⨀①(dukkha) 🚻⨀①🆎(ariya+sacca) 🚹⨀②🆎(dukkha+samudaya) 🚻⨀①🆎(ariya+sacca) 🚹⨀②🆎(dukkha+nirodha) 🚻⨀①🆎(ariya+sacca) 🚺⨀①🆎(dukkhanirodha+gāmī) 🚺⨀①(paṭipadā) 🚻⨀①🆎(ariya+sacca)  
 four | realisation | suffering | realisation | source of stress | realisation | end of suffering | realisation | leading to the cessation of suffering | way | realisation  
-There are four noble `ariyasaccāni` (realisations): the `ariyasacca` (noble realisation) of `dukkha` (suffering), the `ariyasacca` of the `samudaya` (origin) of `dukkha`, the `ariyasacca` of the `nirodha` (cessation) of `dukkha`, and the `ariyasacca` of the `magga` (path) leading to the `nirodha` of `dukkha`.
+There are four `ariyasaccāni` (realisations of the liberated): the `ariyasacca` (liberated realisation) of `dukkha` (suffering), the `ariyasacca` of the `samudaya` (origin) of `dukkha`, the `ariyasacca` of the `nirodha` (cessation) of `dukkha`, and the `ariyasacca` of the `magga` (path) leading to the `nirodha` of `dukkha`.
 
 #### Realisation of Suffering
 
@@ -525,7 +600,7 @@ There are four noble `ariyasaccāni` (realisations): the `ariyasacca` (noble rea
 2.1 Tattha katamaṁ dukkhaṁ ariyasaccaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(dukkha) 🚻⨀①🆎(ariya+sacca)  
 there | katamaṁ | suffering | realisation  
-Of these, what is the noble `ariyasacca` of `dukkha`?
+Of these, what is the `ariyasacca` (liberated realisation) of `dukkha`?
 
 2.2 Jātipi dukkhā, jarāpi dukkhā, maraṇampi dukkhaṁ, sokaparidevadukkhadomanassupāyāsāpi dukkhā, appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṁ na labhati tampi dukkhaṁ, saṁkhittena pañcupādānakkhandhā dukkhā.  
 🚺⨀①(jāti) ⏏️(api) 🚺⨀①(dukkha) 🚺⨀⓪(jarā) ⏏️(api) 🚺⨀①(dukkha) 🚻⨀①(maraṇa) ⏏️(api) 🚻⨀①(dukkha) ?(sokaparidevadukkhadomanassupāyāsa) ⏏️(api) 🚺⨀①(dukkha) 🚹⨂③🆎(na+piya) 🚹⨀①(sampayoga) 🚹⨀①(dukkha) 🚹⨂③(piya) 🚹⨀①(vippayoga) 🚹⨀①(dukkha) *️⃣🤟🚻⨀①(ya) ⏏️(api) 🚻⨀①🔽(anta)(icchanta) ⏏️(na) 🟢⨀🤟▶️(labhati) *️⃣🤟🚻⨀①(ta) ⏏️(api) 🚻⨀①(dukkha) 🚻⨀③🔽(ta)(saṁkhitta) 🚹⨂①🆎(pañca+upādāna+khandha) 🚹⨂①(dukkha)  
@@ -723,7 +798,7 @@ Of these, what is the `ariyasacca` of the origin of `dukkha`?
 17.2 Yāyaṁ taṇhā ponobhavikā nandirāgasahagatā tatratatrābhinandinī, seyyathidaṁ— kāmataṇhā, bhavataṇhā, vibhavataṇhā.  
 *️⃣🤟🚺⨀①(ya) *️⃣🤟🚺⨀①(ima) 🚺⨀①(taṇhā) 🚺⨀①(ponobhavika) 🚺⨀①🆎(nandī+rāga+sahagata) 🚺⨀①🆎(tatra+tatra+abhinandī) *️⃣🤟🚻⨀①(ta) ⏏️(yathā) *️⃣🤟🚻⨀①(ima) 🚺⨀①🆎(kāma+taṇhā) 🚺⨀①🆎(bhava+taṇhā) 🚺⨀①🆎(vibhava+taṇhā)  
 whatever | this | craving | appearing again | accompanied by delight and desire | who takes delight here and there | that | like | this | craving for sensual pleasure | craving for existence | craving for non-existence  
-It is this `taṇhā` (craving) that leads to `ponobhavikā` (appearing again), accompanied by delight and lust, seeking delight here and there; namely: `taṇhā` for sensual pleasures, `bhavataṇhā` (craving for existence), and `vibhavataṇhā` (craving for non-existence).
+It is this `taṇhā` (craving) that leads to `ponobhavikā` (appearing again), accompanied by delight and passion, seeking delight here and there; namely: `taṇhā` for sensual pleasures, `bhavataṇhā` (craving for existence), and `vibhavataṇhā` (craving for non-existence).
 
 18.1 Sā kho panesā taṇhā kattha uppajjamānā uppajjati, kattha nivisamānā nivisati?  
 *️⃣🤟🚺⨀①(ta) ⏏️(kho) ⏏️(pana) *️⃣🤟🚺⨀①(eta) 🚺⨀①(taṇhā) 🔵⨀👆⏮(katthati) 🚺⨀①🔽(māna)(uppajjamāna) 🟢⨀🤟▶️(uppajjati) 🔵⨀👆⏮(katthati) 🚺⨀①🔽(māna)(nivisamāna) 🟢⨀🤟▶️(nivisati)  
@@ -1086,12 +1161,12 @@ Among these, what is `sammāsati`?
 50.2 Idha bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṁ.  
 ⏏️(idha) 🚹⨀①(bhikkhu) 🚹⨀⑦(kāya) 🚹⨀①🆎(kāya+anupassī) 🟢⨀🤟▶️(viharati) 🚹⨀①(ātāpī) 🚹⨀①(sampajāna) 🚹⨀①(satimant) 🚹⨀⓪🔽(ya)(vineyya) 🚹⨀⑦(loka) 🚹⨀②🆎(abhijjhā+domanassa)  
 here | bhikkhu | body | observing the body | lives | avid | clearly aware | awareness | instructible | world | covetousness and depression  
-Here a bhikkhu dwells contemplating the body in the body, ardent, clearly comprehending, and aware, having put away covetousness and `domanassa` regarding the world.
+Here a bhikkhu dwells contemplating the body in the body, ardent, clearly comprehending, and aware, having put away longing and `domanassa` regarding the world.
 
 50.3 Vedanāsu…pe… citte…pe… dhammesu dhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṁ.  
 🚺⨂⑦(vedanā) 🚹⨂②(pa) 🚹⨂②(citta) 🚹⨂②(pa) 🚹⨂⑦(dhamma) 🚹⨂①🆎(dhamma+anupassī) 🟢⨀🤟▶️(viharati) 🚹⨂①(ātāpī) 🚹⨀①(sampajāna) 🚹⨀①(satimant) 🚹⨀⓪🔽(ya)(vineyya) 🚹⨀⑦(loka) 🚹⨀②🆎(abhijjhā+domanassa)  
 feeling | drinking | mind | drinking | phenomenon | observing phenomena | lives | avid | clearly aware | awareness | instructible | world | covetousness and depression  
-He dwells contemplating `vedanā`s in `vedanā`s … the mind in the mind … phenomena in phenomena, ardent, clearly comprehending, and aware, having put away covetousness and `domanassa` regarding the world.
+He dwells contemplating `vedanā`s in `vedanā`s … the mind in the mind … phenomena in phenomena, ardent, clearly comprehending, and aware, having put away longing and `domanassa` regarding the world.
 
 50.4 Ayaṁ vuccati “sammāsati”.  
 *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①🆎(sammā+sati)  
@@ -1154,9 +1229,9 @@ Among these, what is `dukkha`? The remaining pollutions, the remaining unwholeso
 
 Among these, what is the `nirodha` of `dukkha`? The abandoning of `taṇhā`—this is called the “`nirodha` of `dukkha`”.
 
-Among these, what is the `magga` leading to the `nirodha` of `dukkha`? Here, at the time when a bhikkhu develops the world-transcending `jhāna`, leading out, tending to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … he enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge; at that time there is the eightfold `magga`: `sammādiṭṭhi` … `sammāsamādhi`.
+Among these, what is the `magga` leading to the `nirodha` of `dukkha`? Here, at the time when a bhikkhu develops the `lokuttara` (beyond the world) `jhāna`, leading out, tending to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … he enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge; at that time there is the eightfold `magga`: `sammādiṭṭhi` … `sammāsamādhi`.
 
-Among these, what is `sammādiṭṭhi`? That `paññā` (wisdom), `paññā` … non-delusion, investigation of phenomena, `sammādiṭṭhi`, the `bojjhaṅga` (factor of awakening) of investigation of phenomena, a `maggaṅga` (path factor), included in the path—this is called “`sammādiṭṭhi`”.
+Among these, what is `sammādiṭṭhi`? That `paññā` (understanding), `paññā` … non-delusion, investigation of phenomena, `sammādiṭṭhi`, the `bojjhaṅga` (factor of awakening) of investigation of phenomena, a `maggaṅga` (path factor), included in the path—this is called “`sammādiṭṭhi`”.
 
 Among these, what is `sammāsaṅkappa`? That thought, initial application … `sammāsaṅkappa`, a `maggaṅga`, included in the path—this is called “`sammāsaṅkappa`”.
 
@@ -1180,91 +1255,91 @@ Among these, what is `dukkha`? The remaining unwholesome phenomena, the three wh
 
 Among these, what is the `nirodha` of `dukkha`? The abandoning of `taṇhā` and of the remaining pollutions—this is called the “`nirodha` of `dukkha`”.
 
-Among these, what is the `magga` leading to the `nirodha` of `dukkha`? Here, at the time when a bhikkhu develops the world-transcending `jhāna`, leading out, tending to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … he enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge; at that time there is the eightfold `magga`—`sammādiṭṭhi` … `sammāsamādhi`. This is called the “`magga` leading to the `nirodha` of `dukkha`”. The remaining phenomena are associated with the `magga` leading to the `nirodha` of `dukkha`.
+Among these, what is the `magga` leading to the `nirodha` of `dukkha`? Here, at the time when a bhikkhu develops the `lokuttara` `jhāna`, leading out, tending to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … he enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge; at that time there is the eightfold `magga`—`sammādiṭṭhi` … `sammāsamādhi`. This is called the “`magga` leading to the `nirodha` of `dukkha`”. The remaining phenomena are associated with the `magga` leading to the `nirodha` of `dukkha`.
 
 (208.)
 
-Therein, what is the origin of `dukkha`? `taṇhā`, the remaining pollutions, and the remaining unwholesome phenomena — this is called the “origin of `dukkha`”.
+Of these, what is the origin of `dukkha`? `taṇhā`, the remaining pollutions, and the remaining unwholesome phenomena — this is called the “origin of `dukkha`”.
 
-Therein, what is `dukkha`? The three wholesome roots subject to defilements, the remaining wholesome phenomena subject to defilements, the resultants of wholesome and unwholesome phenomena subject to defilements, those functional phenomena that are neither wholesome nor unwholesome nor the resultants of `kamma` (action), and all `rūpa` — this is called “`dukkha`”.
+Of these, what is `dukkha`? The three wholesome roots subject to defilements, the remaining wholesome phenomena subject to defilements, the resultants of wholesome and unwholesome phenomena subject to defilements, those functional phenomena that are neither wholesome nor unwholesome nor the resultants of `kamma` (action), and all `rūpa` — this is called “`dukkha`”.
 
-Therein, what is the `nirodha` of `dukkha`? The abandoning of `taṇhā`, of the remaining pollutions, and of the remaining unwholesome phenomena — this is called the “`nirodha` of `dukkha`”.
+Of these, what is the `nirodha` of `dukkha`? The abandoning of `taṇhā`, of the remaining pollutions, and of the remaining unwholesome phenomena — this is called the “`nirodha` of `dukkha`”.
 
-Therein, what is the practice leading to the `nirodha` of `dukkha`? Here, at whatever time a bhikkhu develops a world-transcending `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is the eight-factored `magga`: `sammādiṭṭhi`… `sammāsamādhi`. This is called the “practice leading to the `nirodha` of `dukkha`”. The remaining phenomena are associated with the practice leading to the `nirodha` of `dukkha`.
+Of these, what is the practice leading to the `nirodha` of `dukkha`? Here, at whatever time a bhikkhu develops a `lokuttara` `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is the eight-factored `magga`: `sammādiṭṭhi`… `sammāsamādhi`. This is called the “practice leading to the `nirodha` of `dukkha`”. The remaining phenomena are associated with the practice leading to the `nirodha` of `dukkha`.
 
 (209.)
 
-Therein, what is the origin of `dukkha`? `taṇhā`, the remaining pollutions, the remaining unwholesome phenomena, and the three wholesome roots subject to defilements — this is called the “origin of `dukkha`”.
+Of these, what is the origin of `dukkha`? `taṇhā`, the remaining pollutions, the remaining unwholesome phenomena, and the three wholesome roots subject to defilements — this is called the “origin of `dukkha`”.
 
-Therein, what is `dukkha`? The remaining wholesome phenomena subject to defilements, the resultants of wholesome and unwholesome phenomena subject to defilements, those functional phenomena that are neither wholesome nor unwholesome nor the resultants of kamma, and all `rūpa` — this is called “`dukkha`”.
+Of these, what is `dukkha`? The remaining wholesome phenomena subject to defilements, the resultants of wholesome and unwholesome phenomena subject to defilements, those functional phenomena that are neither wholesome nor unwholesome nor the resultants of kamma, and all `rūpa` — this is called “`dukkha`”.
 
-Therein, what is the `nirodha` of `dukkha`? The abandoning of `taṇhā`, of the remaining pollutions, of the remaining unwholesome phenomena, and of the three wholesome roots subject to defilements — this is called the “`nirodha` of `dukkha`”.
+Of these, what is the `nirodha` of `dukkha`? The abandoning of `taṇhā`, of the remaining pollutions, of the remaining unwholesome phenomena, and of the three wholesome roots subject to defilements — this is called the “`nirodha` of `dukkha`”.
 
-Therein, what is the practice leading to the `nirodha` of `dukkha`? Here, at whatever time a bhikkhu develops a world-transcending `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is the eight-factored `magga`: `sammādiṭṭhi`… `sammāsamādhi`. This is called the “practice leading to the `nirodha` of `dukkha`”. The remaining phenomena are associated with the practice leading to the `nirodha` of `dukkha`.
+Of these, what is the practice leading to the `nirodha` of `dukkha`? Here, at whatever time a bhikkhu develops a `lokuttara` `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is the eight-factored `magga`: `sammādiṭṭhi`… `sammāsamādhi`. This is called the “practice leading to the `nirodha` of `dukkha`”. The remaining phenomena are associated with the practice leading to the `nirodha` of `dukkha`.
 
 (210.)
 
-Therein, what is the origin of `dukkha`? `taṇhā`, the remaining pollutions, the remaining unwholesome phenomena, the three wholesome roots subject to defilements, and the remaining wholesome phenomena subject to defilements — this is called the “origin of `dukkha`”.
+Of these, what is the origin of `dukkha`? `taṇhā`, the remaining pollutions, the remaining unwholesome phenomena, the three wholesome roots subject to defilements, and the remaining wholesome phenomena subject to defilements — this is called the “origin of `dukkha`”.
 
-Therein, what is `dukkha`? The resultants of wholesome and unwholesome phenomena subject to `āsava`s (defilements), those functional phenomena that are neither wholesome nor unwholesome nor the resultants of kamma, and all `rūpa` — this is called “`dukkha`”.
+Of these, what is `dukkha`? The resultants of wholesome and unwholesome phenomena subject to `āsava`s (defilements), those functional phenomena that are neither wholesome nor unwholesome nor the resultants of kamma, and all `rūpa` — this is called “`dukkha`”.
 
-Therein, what is the `nirodha` of `dukkha`? The abandoning of `taṇhā`, of the remaining pollutions, of the remaining unwholesome phenomena, of the three wholesome roots subject to defilements, and of the remaining wholesome phenomena subject to defilements — this is called the “`nirodha` of `dukkha`”.
+Of these, what is the `nirodha` of `dukkha`? The abandoning of `taṇhā`, of the remaining pollutions, of the remaining unwholesome phenomena, of the three wholesome roots subject to defilements, and of the remaining wholesome phenomena subject to defilements — this is called the “`nirodha` of `dukkha`”.
 
-Therein, what is the practice leading to the `nirodha` of `dukkha`? Here, at whatever time a bhikkhu develops a world-transcending `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is the eight-factored `magga`: `sammādiṭṭhi`… `sammāsamādhi`. This is called the “practice leading to the `nirodha` of `dukkha`”. The remaining phenomena are associated with the practice leading to the `nirodha` of `dukkha`.
+Of these, what is the practice leading to the `nirodha` of `dukkha`? Here, at whatever time a bhikkhu develops a `lokuttara` `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is the eight-factored `magga`: `sammādiṭṭhi`… `sammāsamādhi`. This is called the “practice leading to the `nirodha` of `dukkha`”. The remaining phenomena are associated with the practice leading to the `nirodha` of `dukkha`.
 
 (211.)
 
 Four realisations: `dukkha`, the origin of `dukkha`, the `nirodha` of `dukkha`, and the practice leading to the `nirodha` of `dukkha`.
 
-Therein, what is the origin of `dukkha`? `taṇhā` — this is called the “origin of `dukkha`”.
+Of these, what is the origin of `dukkha`? `taṇhā` — this is called the “origin of `dukkha`”.
 
-Therein, what is `dukkha`? The remaining pollutions, the remaining unwholesome phenomena, the three wholesome roots subject to defilements, the remaining wholesome phenomena subject to defilements, the resultants of wholesome and unwholesome phenomena subject to defilements, those functional phenomena that are neither wholesome nor unwholesome nor the resultants of kamma, and all `rūpa` — this is called “`dukkha`”.
+Of these, what is `dukkha`? The remaining pollutions, the remaining unwholesome phenomena, the three wholesome roots subject to defilements, the remaining wholesome phenomena subject to defilements, the resultants of wholesome and unwholesome phenomena subject to defilements, those functional phenomena that are neither wholesome nor unwholesome nor the resultants of kamma, and all `rūpa` — this is called “`dukkha`”.
 
-Therein, what is the `nirodha` of `dukkha`? The abandoning of `taṇhā` — this is called the “`nirodha` of `dukkha`”.
+Of these, what is the `nirodha` of `dukkha`? The abandoning of `taṇhā` — this is called the “`nirodha` of `dukkha`”.
 
-Therein, what is the practice leading to the `nirodha` of `dukkha`? Here, at whatever time a bhikkhu develops a world-transcending `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is the five-factored `magga`: `sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvāyāma`, `sammāsati`, and `sammāsamādhi`.
+Of these, what is the practice leading to the `nirodha` of `dukkha`? Here, at whatever time a bhikkhu develops a `lokuttara` `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is the five-factored `magga`: `sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvāyāma`, `sammāsati`, and `sammāsamādhi`.
 
-Therein, what is `sammādiṭṭhi`? Whatever `paññā`, discernment… non-delusion, investigation of phenomena, `sammādiṭṭhi`, the `bojjhaṅga` of investigation of phenomena, a `maggaṅga` included in the path — this is called “`sammādiṭṭhi`”.
+Of these, what is `sammādiṭṭhi`? Whatever `paññā`, discernment… non-delusion, investigation of phenomena, `sammādiṭṭhi`, the `bojjhaṅga` of investigation of phenomena, a `maggaṅga` included in the path — this is called “`sammādiṭṭhi`”.
 
-Therein, what is `sammāsaṅkappa`? Whatever thought, initial thought… `sammāsaṅkappa`, a `maggaṅga` included in the path — this is called “`sammāsaṅkappa`”.
+Of these, what is `sammāsaṅkappa`? Whatever thought, initial thought… `sammāsaṅkappa`, a `maggaṅga` included in the path — this is called “`sammāsaṅkappa`”.
 
-Therein, what is `sammāvāyāma`? Whatever mental arousal of `viriya`… `sammāvāyāma`, the `bojjhaṅga` of `viriya`, a `maggaṅga` included in the path — this is called “`sammāvāyāma`”.
+Of these, what is `sammāvāyāma`? Whatever mental arousal of `viriya`… `sammāvāyāma`, the `bojjhaṅga` of `viriya`, a `maggaṅga` included in the path — this is called “`sammāvāyāma`”.
 
-Therein, what is `sammāsati`? Whatever `sati`, `sati`… `sammāsati`, the `bojjhaṅga` of `sati`, a `maggaṅga` included in the path — this is called “`sammāsati`”.
+Of these, what is `sammāsati`? Whatever `sati`, `sati`… `sammāsati`, the `bojjhaṅga` of `sati`, a `maggaṅga` included in the path — this is called “`sammāsati`”.
 
-Therein, what is `sammāsamādhi`? Whatever steadiness of mind… `sammāsamādhi`, the `bojjhaṅga` of `samādhi`, a `maggaṅga` included in the path — this is called “`sammāsamādhi`”. This is called the “practice leading to the `nirodha` of `dukkha`”. The remaining phenomena are associated with the practice leading to the `nirodha` of `dukkha`.
+Of these, what is `sammāsamādhi`? Whatever steadiness of mind… `sammāsamādhi`, the `bojjhaṅga` of `samādhi`, a `maggaṅga` included in the path — this is called “`sammāsamādhi`”. This is called the “practice leading to the `nirodha` of `dukkha`”. The remaining phenomena are associated with the practice leading to the `nirodha` of `dukkha`.
 
 (212.)
 
-Therein, what is the origin of `dukkha`? `taṇhā`, the remaining pollutions, the remaining unwholesome phenomena, the three wholesome roots subject to defilements, and the remaining wholesome phenomena subject to defilements — this is called the “origin of `dukkha`”.
+Of these, what is the origin of `dukkha`? `taṇhā`, the remaining pollutions, the remaining unwholesome phenomena, the three wholesome roots subject to defilements, and the remaining wholesome phenomena subject to defilements — this is called the “origin of `dukkha`”.
 
-Therein, what is `dukkha`? The resultants of wholesome and unwholesome phenomena subject to defilements, those functional phenomena that are neither wholesome nor unwholesome nor the resultants of kamma, and all `rūpa` — this is called “`dukkha`”.
+Of these, what is `dukkha`? The resultants of wholesome and unwholesome phenomena subject to defilements, those functional phenomena that are neither wholesome nor unwholesome nor the resultants of kamma, and all `rūpa` — this is called “`dukkha`”.
 
-Therein, what is the `nirodha` of `dukkha`? The abandoning of `taṇhā`, of the remaining pollutions, of the remaining unwholesome phenomena, of the three wholesome roots subject to defilements, and of the remaining wholesome phenomena subject to defilements — this is called the “`nirodha` of `dukkha`”.
+Of these, what is the `nirodha` of `dukkha`? The abandoning of `taṇhā`, of the remaining pollutions, of the remaining unwholesome phenomena, of the three wholesome roots subject to defilements, and of the remaining wholesome phenomena subject to defilements — this is called the “`nirodha` of `dukkha`”.
 
-Therein, what is the practice leading to the `nirodha` of `dukkha`? Here, at whatever time a bhikkhu develops a world-transcending `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is the five-factored `magga`: `sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvāyāma`, `sammāsati`, and `sammāsamādhi`. This is called the “practice leading to the `nirodha` of `dukkha`”. The remaining phenomena are associated with the practice leading to the `nirodha` of `dukkha`.
+Of these, what is the practice leading to the `nirodha` of `dukkha`? Here, at whatever time a bhikkhu develops a `lokuttara` `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is the five-factored `magga`: `sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvāyāma`, `sammāsati`, and `sammāsamādhi`. This is called the “practice leading to the `nirodha` of `dukkha`”. The remaining phenomena are associated with the practice leading to the `nirodha` of `dukkha`.
 
 (213.)
 
 Four realisations: `dukkha`, the origin of `dukkha`, the `nirodha` of `dukkha`, and the practice leading to the `nirodha` of `dukkha`.
 
-Therein, what is the origin of `dukkha`? `taṇhā` — this is called the “origin of `dukkha`”.
+Of these, what is the origin of `dukkha`? `taṇhā` — this is called the “origin of `dukkha`”.
 
-Therein, what is `dukkha`? The remaining pollutions, the remaining unwholesome phenomena, the three wholesome roots subject to defilements, the remaining wholesome phenomena subject to defilements, the resultants of wholesome and unwholesome phenomena subject to defilements, those functional phenomena that are neither wholesome nor unwholesome nor the resultants of kamma, and all `rūpa` — this is called “`dukkha`”.
+Of these, what is `dukkha`? The remaining pollutions, the remaining unwholesome phenomena, the three wholesome roots subject to defilements, the remaining wholesome phenomena subject to defilements, the resultants of wholesome and unwholesome phenomena subject to defilements, those functional phenomena that are neither wholesome nor unwholesome nor the resultants of kamma, and all `rūpa` — this is called “`dukkha`”.
 
-Therein, what is the `nirodha` of `dukkha`? The abandoning of `taṇhā` — this is called the “`nirodha` of `dukkha`”.
+Of these, what is the `nirodha` of `dukkha`? The abandoning of `taṇhā` — this is called the “`nirodha` of `dukkha`”.
 
-Therein, what is the practice leading to the `nirodha` of `dukkha`? Here, at whatever time a bhikkhu develops a world-transcending `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is `phassa`… non-distraction. This is called the “practice leading to the `nirodha` of `dukkha`”.
+Of these, what is the practice leading to the `nirodha` of `dukkha`? Here, at whatever time a bhikkhu develops a `lokuttara` `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is `phassa`… non-distraction. This is called the “practice leading to the `nirodha` of `dukkha`”.
 
 (214.)
 
-Therein, what is the origin of `dukkha`? `taṇhā`, the remaining pollutions, the remaining unwholesome phenomena, the three wholesome roots subject to defilements, and the remaining wholesome phenomena subject to defilements — this is called the “origin of `dukkha`”.
+Of these, what is the origin of `dukkha`? `taṇhā`, the remaining pollutions, the remaining unwholesome phenomena, the three wholesome roots subject to defilements, and the remaining wholesome phenomena subject to defilements — this is called the “origin of `dukkha`”.
 
-Therein, what is `dukkha`? The resultants of wholesome and unwholesome phenomena subject to defilements, those functional phenomena that are neither wholesome nor unwholesome nor the resultants of kamma, and all `rūpa` — this is called “`dukkha`”.
+Of these, what is `dukkha`? The resultants of wholesome and unwholesome phenomena subject to defilements, those functional phenomena that are neither wholesome nor unwholesome nor the resultants of kamma, and all `rūpa` — this is called “`dukkha`”.
 
-Therein, what is the `nirodha` of `dukkha`? The abandoning of `taṇhā`, of the remaining pollutions, of the remaining unwholesome phenomena, of the three wholesome roots subject to defilements, and of the remaining wholesome phenomena subject to defilements — this is called the “`nirodha` of `dukkha`”.
+Of these, what is the `nirodha` of `dukkha`? The abandoning of `taṇhā`, of the remaining pollutions, of the remaining unwholesome phenomena, of the three wholesome roots subject to defilements, and of the remaining wholesome phenomena subject to defilements — this is called the “`nirodha` of `dukkha`”.
 
-Therein, what is the practice leading to the `nirodha` of `dukkha`? Here, at whatever time a bhikkhu develops a world-transcending `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is `phassa`… non-distraction. This is called the “practice leading to the `nirodha` of `dukkha`”.
+Of these, what is the practice leading to the `nirodha` of `dukkha`? Here, at whatever time a bhikkhu develops a `lokuttara` `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is `phassa`… non-distraction. This is called the “practice leading to the `nirodha` of `dukkha`”.
 
 End of the Abhidhamma analysis.
 </TabItem>
@@ -1564,7 +1639,7 @@ Among these, what is the `magga` leading to the `nirodha` of `dukkha`?
 58.2 Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā, vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye aṭṭhaṅgiko maggo hoti sammādiṭṭhi…pe… sammāsamādhi.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(loka+uttara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①🔽(ika)(niyyānika) 🚹⨀②🆎(apacaya+gāmī) 🚻⨂④🆎(diṭṭhi+gata) 🚻⨀④(pahāna) 🚻⨀④(paṭhama) 🚺⨀④(bhūmi) 🚺⨀④(patti) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚺⨀②🆎(dukkha+paṭipadā) 🚺⨀②🆎(dandha+ābhiñña) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①🆎(aṭṭha+aṅgika) 🚹⨀①(magga) 🟢⨀🤟▶️(hoti) 🚹⨀①🆎(sammā+diṭṭhi) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(sammā+samādhi)  
 here | bhikkhu | in whoever | time | supra-mundane | mental disposition | cultivates | emancipating | making for the undoing of rebirth | belief | giving up | first | earth | reaching | is separate | only | desires | watches | first | mental disposition | becomes fully ordained | lives | difficult way | with slow understanding | in that | time | with eight parts | path | is | having right view | watches | right focus  
-Here, at the time when a bhikkhu develops the world-transcending `jhāna`, leading out, tending to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … he enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge; at that time there is the eightfold `magga`: `sammādiṭṭhi` … `sammāsamādhi`.
+Here, at the time when a bhikkhu develops the `lokuttara` (beyond the world) `jhāna`, leading out, tending to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … he enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge; at that time there is the eightfold `magga`: `sammādiṭṭhi` … `sammāsamādhi`.
 
 59.1 Tattha katamā sammādiṭṭhi?  
 ⏏️(tattha) ?(katamā) 🚹⨀①🆎(sammā+diṭṭhi)  
@@ -1574,7 +1649,7 @@ Among these, what is `sammādiṭṭhi`?
 59.2 Yā paññā pajānanā…pe… amoho dhammavicayo sammādiṭṭhi dhammavicayasambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— ayaṁ vuccati “sammādiṭṭhi”.  
 *️⃣🤟🚺⨀①(ya) 🚺⨀①(paññā) 🚺⨀①(pajānanā) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(na+moha) 🚹⨀①🆎(dhamma+vicaya) 🚹⨀①🆎(sammā+diṭṭhi) 🚹⨀①🆎(dhammavicaya+sambojjhaṅga) 🚻⨀①🆎(magga+aṅga) 🚻⨀⓪(magga) 🚻⨀①🔽(na)(pariyāpanna) 🚻⨀①(aya) 🔴⨀🤟▶️(vacati) 🚻⨀①🆎(sammā+diṭṭhi)  
 whatever | wisdom | understanding | watches | wisdom | investigation of reality | having right view | investigation of reality as an component | path factor | road | comprehensive | good luck | is said to be | having right view  
-That `paññā` (wisdom), `paññā` … non-delusion, investigation of phenomena, `sammādiṭṭhi`, the `bojjhaṅga` (factor of awakening) of investigation of phenomena, a `maggaṅga` (path factor), included in the path—this is called “`sammādiṭṭhi`”.
+That `paññā` (understanding), `paññā` … non-delusion, investigation of phenomena, `sammādiṭṭhi`, the `bojjhaṅga` (factor of awakening) of investigation of phenomena, a `maggaṅga` (path factor), included in the path—this is called “`sammādiṭṭhi`”.
 
 60.1 Tattha katamo sammāsaṅkappo?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(sammā+saṅkappa)  
@@ -1696,7 +1771,7 @@ Among these, what is the `magga` leading to the `nirodha` of `dukkha`?
 70.2 Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā, vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye aṭṭhaṅgiko maggo hoti— sammādiṭṭhi…pe… sammāsamādhi.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(loka+uttara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①🔽(ika)(niyyānika) 🚹⨀②🆎(apacaya+gāmī) 🚻⨂④🆎(diṭṭhi+gata) 🚻⨀④(pahāna) 🚻⨀④(paṭhama) 🚺⨀④(bhūmi) 🚺⨀④(patti) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚺⨀②🆎(dukkha+paṭipadā) 🚺⨀②🆎(dandha+ābhiñña) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①🆎(aṭṭha+aṅgika) 🚹⨀①(magga) 🟢⨀🤟▶️(hoti) 🚹⨀①🆎(sammā+diṭṭhi) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(sammā+samādhi)  
 here | bhikkhu | in whoever | time | supra-mundane | mental disposition | cultivates | emancipating | making for the undoing of rebirth | belief | giving up | first | earth | reaching | is separate | only | desires | watches | first | mental disposition | becomes fully ordained | lives | difficult way | with slow understanding | in that | time | with eight parts | path | is | having right view | watches | right focus  
-Here, at the time when a bhikkhu develops the world-transcending `jhāna`, leading out, tending to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … he enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge; at that time there is the eightfold `magga`—`sammādiṭṭhi` … `sammāsamādhi`.
+Here, at the time when a bhikkhu develops the `lokuttara` `jhāna`, leading out, tending to dispersal, for the abandoning of `diṭṭhi`s, for the attainment of the first stage, secluded from sensual pleasures … he enters and dwells in the first `jhāna`, with difficult progress and sluggish direct knowledge; at that time there is the eightfold `magga`—`sammādiṭṭhi` … `sammāsamādhi`.
 
 70.3 Ayaṁ vuccati— “dukkhanirodhagāminī paṭipadā”.  
 *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①🆎(dukkhanirodha+gāmī) 🚺⨀①(paṭipadā)  
@@ -1713,7 +1788,7 @@ The remaining phenomena are associated with the `magga` leading to the `nirodha`
 71.1 Tattha katamo dukkhasamudayo?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(dukkha+samudaya)  
 there | katamo | source of stress  
-Therein, what is the origin of `dukkha`?
+Of these, what is the origin of `dukkha`?
 
 71.2 Taṇhā ca avasesā ca kilesā, avasesā ca akusalā dhammā— ayaṁ vuccati “dukkhasamudayo”.  
 🚺⨀①(taṇhā) ⏏️(ca) 🚺⨀①(avasesa) ⏏️(ca) 🚹⨂①(kilesa) 🚹⨂①(avasesa) ⏏️(ca) 🚹⨂①🆎(na+kusala) 🚹⨂①(dhamma) *️⃣🤟🚹⨀①(ima) 🔴⨀🤟▶️(vacati) 🚹⨀①🆎(dukkha+samudaya)  
@@ -1723,7 +1798,7 @@ craving | and | remaining | and | defilement | remaining | and | unwholesome | p
 72.1 Tattha katamaṁ dukkhaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(dukkha)  
 there | katamaṁ | suffering  
-Therein, what is `dukkha`?
+Of these, what is `dukkha`?
 
 72.2 Tīṇi ca kusalamūlāni sāsavāni, avasesā ca sāsavā kusalā dhammā, sāsavā ca kusalākusalānaṁ dhammānaṁ vipākā, ye ca dhammā kiriyā neva kusalā nākusalā na ca kammavipākā, sabbañca rūpaṁ— idaṁ vuccati “dukkhaṁ”.  
 🚻⨂①(ti) ⏏️(ca) 🚻⨂①🆎(kusala+mūla) 🚻⨂①🆎(sa+āsava) 🚻⨂①(avasesa) ⏏️(ca) 🚻⨂①🆎(sa+āsava) 🚻⨂①(kusala) 🚻⨂①(dhamma) 🚻⨂①🆎(sa+āsava) ⏏️(ca) 🚻⨂④🆎(kusala+akusala) 🚻⨂④(dhamma) 🚻⨂①(vipāka) *️⃣🤟🚻⨂①(ya) ⏏️(ca) 🚻⨂①(dhamma) 🚻⨂①(kiriya) ⏏️(na) ⏏️(eva) 🚻⨂①(kusala) 🚻⨂①🆎(na+na+kusala) ⏏️(na) ⏏️(ca) 🚹⨂①🆎(kamma+vipāka) 🚹⨀②(sabba) 🚻⨀①(rūpa) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(dukkha)  
@@ -1733,7 +1808,7 @@ The three wholesome roots subject to defilements, the remaining wholesome phenom
 73.1 Tattha katamo dukkhanirodho?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(dukkha+nirodha)  
 there | katamo | end of suffering  
-Therein, what is the `nirodha` of `dukkha`?
+Of these, what is the `nirodha` of `dukkha`?
 
 73.2 Taṇhāya ca, avasesānañca kilesānaṁ, avasesānañca akusalānaṁ dhammānaṁ pahānaṁ— ayaṁ vuccati “dukkhanirodho”.  
 🚺⨀③(taṇha) ⏏️(ca) 🚺⨂④(avasesa) ⏏️(ca) 🚹⨂④(kilesa) 🚹⨂④(avasesa) ⏏️(ca) 🚹⨂④🆎(na+kusala) 🚹⨂④(dhamma) 🚻⨀①(pahāna) 🚻⨀①(aya) 🔴⨀🤟▶️(vacati) 🚹⨀①🆎(dukkha+nirodha)  
@@ -1743,12 +1818,12 @@ The abandoning of `taṇhā`, of the remaining pollutions, and of the remaining 
 74.1 Tattha katamā dukkhanirodhagāminī paṭipadā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①🆎(dukkhanirodha+gāmī) 🚺⨀①(paṭipadā)  
 there | katamā | leading to the cessation of suffering | way  
-Therein, what is the practice leading to the `nirodha` of `dukkha`?
+Of these, what is the practice leading to the `nirodha` of `dukkha`?
 
 74.2 Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye aṭṭhaṅgiko maggo hoti— sammādiṭṭhi…pe… sammāsamādhi.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(loka+uttara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①🔽(ika)(niyyānika) 🚹⨀②🆎(apacaya+gāmī) 🚻⨂④🆎(diṭṭhi+gata) 🚻⨀④(pahāna) 🚻⨀④(paṭhama) 🚺⨀④(bhūmi) 🚺⨀④(patti) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚺⨀②🆎(dukkha+paṭipadā) 🚺⨀②🆎(dandha+ābhiñña) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①🆎(aṭṭha+aṅgika) 🚹⨀①(magga) 🟢⨀🤟▶️(hoti) 🚹⨀①🆎(sammā+diṭṭhi) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(sammā+samādhi)  
 here | bhikkhu | in whoever | time | supra-mundane | mental disposition | cultivates | emancipating | making for the undoing of rebirth | belief | giving up | first | earth | reaching | is separate | only | desires | watches | first | mental disposition | becomes fully ordained | lives | difficult way | with slow understanding | in that | time | with eight parts | path | is | having right view | watches | right focus  
-Here, at whatever time a bhikkhu develops a world-transcending `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is the eight-factored `magga`: `sammādiṭṭhi`… `sammāsamādhi`.
+Here, at whatever time a bhikkhu develops a `lokuttara` `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is the eight-factored `magga`: `sammādiṭṭhi`… `sammāsamādhi`.
 
 74.3 Ayaṁ vuccati “dukkhanirodhagāminī paṭipadā”.  
 *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①🆎(dukkhanirodha+gāmī) 🚺⨀①(paṭipadā)  
@@ -1765,7 +1840,7 @@ The remaining phenomena are associated with the practice leading to the `nirodha
 75.1 Tattha katamo dukkhasamudayo?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(dukkha+samudaya)  
 there | katamo | source of stress  
-Therein, what is the origin of `dukkha`?
+Of these, what is the origin of `dukkha`?
 
 75.2 Taṇhā ca avasesā ca kilesā, avasesā ca akusalā dhammā, tīṇi ca kusalamūlāni sāsavāni— ayaṁ vuccati “dukkhasamudayo”.  
 🚺⨀①(taṇhā) ⏏️(ca) 🚺⨀①(avasesa) ⏏️(ca) 🚹⨂①(kilesa) 🚹⨂①(avasesa) ⏏️(ca) 🚹⨂①🆎(na+kusala) 🚹⨂①(dhamma) 🚻⨂①(ti) ⏏️(ca) 🚻⨂①🆎(kusala+mūla) 🚻⨂①🆎(sa+āsava) 🚻⨀①(aya) 🔴⨀🤟▶️(vacati) 🚹⨀①🆎(dukkha+samudaya)  
@@ -1775,7 +1850,7 @@ craving | and | remaining | and | defilement | remaining | and | unwholesome | p
 76.1 Tattha katamaṁ dukkhaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(dukkha)  
 there | katamaṁ | suffering  
-Therein, what is `dukkha`?
+Of these, what is `dukkha`?
 
 76.2 Avasesā ca sāsavā kusalā dhammā, sāsavā ca kusalākusalānaṁ dhammānaṁ vipākā, ye ca dhammā kiriyā neva kusalā nākusalā na ca kammavipākā, sabbañca rūpaṁ— idaṁ vuccati “dukkhaṁ”.  
 🚹⨂①(avasesa) ⏏️(ca) 🚹⨂①🆎(sa+āsava) 🚹⨂①(kusalā) 🚹⨂①(dhamma) 🚹⨂①🆎(sa+āsava) ⏏️(ca) 🚹⨂④🆎(kusala+akusala) 🚹⨂④(dhamma) 🚹⨂①(vipāka) *️⃣🤟🚹⨂①(ya) ⏏️(ca) 🚹⨂①(dhamma) 🚻⨂①(kiriya) ⏏️(na) ⏏️(eva) 🚻⨂①(kusala) 🚻⨂①🆎(na+na+kusala) ⏏️(na) ⏏️(ca) 🚹⨂①🆎(kamma+vipāka) 🚹⨀②(sabba) 🚻⨀①(rūpa) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(dukkha)  
@@ -1785,7 +1860,7 @@ The remaining wholesome phenomena subject to defilements, the resultants of whol
 77.1 Tattha katamo dukkhanirodho?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(dukkha+nirodha)  
 there | katamo | end of suffering  
-Therein, what is the `nirodha` of `dukkha`?
+Of these, what is the `nirodha` of `dukkha`?
 
 77.2 Taṇhāya ca, avasesānañca kilesānaṁ, avasesānañca akusalānaṁ dhammānaṁ, tiṇṇañca kusalamūlānaṁ sāsavānaṁ pahānaṁ— ayaṁ vuccati “dukkhanirodho”.  
 🚺⨀③(taṇha) ⏏️(ca) 🚺⨂④(avasesa) ⏏️(ca) 🚹⨂④(kilesa) 🚹⨂④(avasesa) ⏏️(ca) 🚹⨂④🆎(na+kusala) 🚹⨂④(dhamma) 🚹⨂⑥(ti) 🚻⨂⑥🆎(kusala+mūla) 🚻⨂⑥🆎(sa+āsava) 🚻⨀①(pahāna) 🚻⨀①(aya) 🔴⨀🤟▶️(vacati) 🚹⨀①🆎(dukkha+nirodha)  
@@ -1795,12 +1870,12 @@ The abandoning of `taṇhā`, of the remaining pollutions, of the remaining unwh
 78.1 Tattha katamā dukkhanirodhagāminī paṭipadā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①🆎(dukkhanirodha+gāmī) 🚺⨀①(paṭipadā)  
 there | katamā | leading to the cessation of suffering | way  
-Therein, what is the practice leading to the `nirodha` of `dukkha`?
+Of these, what is the practice leading to the `nirodha` of `dukkha`?
 
 78.2 Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye aṭṭhaṅgiko maggo hoti— sammādiṭṭhi…pe… sammāsamādhi.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(loka+uttara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①🔽(ika)(niyyānika) 🚹⨀②🆎(apacaya+gāmī) 🚻⨂④🆎(diṭṭhi+gata) 🚻⨀④(pahāna) 🚻⨀④(paṭhama) 🚺⨀④(bhūmi) 🚺⨀④(patti) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚺⨀②🆎(dukkha+paṭipadā) 🚺⨀②🆎(dandha+ābhiñña) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①🆎(aṭṭha+aṅgika) 🚹⨀①(magga) 🟢⨀🤟▶️(hoti) 🚹⨀①🆎(sammā+diṭṭhi) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(sammā+samādhi)  
 here | bhikkhu | in whoever | time | supra-mundane | mental disposition | cultivates | emancipating | making for the undoing of rebirth | belief | giving up | first | earth | reaching | is separate | only | desires | watches | first | mental disposition | becomes fully ordained | lives | difficult way | with slow understanding | in that | time | with eight parts | path | is | having right view | watches | right focus  
-Here, at whatever time a bhikkhu develops a world-transcending `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is the eight-factored `magga`: `sammādiṭṭhi`… `sammāsamādhi`.
+Here, at whatever time a bhikkhu develops a `lokuttara` `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is the eight-factored `magga`: `sammādiṭṭhi`… `sammāsamādhi`.
 
 78.3 Ayaṁ vuccati “dukkhanirodhagāminī paṭipadā”.  
 *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①🆎(dukkhanirodha+gāmī) 🚺⨀①(paṭipadā)  
@@ -1817,7 +1892,7 @@ The remaining phenomena are associated with the practice leading to the `nirodha
 79.1 Tattha katamo dukkhasamudayo?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(dukkha+samudaya)  
 there | katamo | source of stress  
-Therein, what is the origin of `dukkha`?
+Of these, what is the origin of `dukkha`?
 
 79.2 Taṇhā ca, avasesā ca kilesā, avasesā ca akusalā dhammā, tīṇi ca kusalamūlāni sāsavāni, avasesā ca sāsavā kusalā dhammā— ayaṁ vuccati “dukkhasamudayo”.  
 🚺⨀①(taṇhā) ⏏️(ca) 🚺⨀①(avasesa) ⏏️(ca) 🚹⨂①(kilesa) 🚹⨂①(avasesa) ⏏️(ca) 🚹⨂①🆎(na+kusala) 🚹⨂①(dhamma) 🚻⨂①(ti) ⏏️(ca) 🚻⨂①🆎(kusala+mūla) 🚻⨂①🆎(sa+āsava) 🚻⨂①(avasesa) ⏏️(ca) 🚻⨂①🆎(sa+āsava) 🚻⨂①(kusala) 🚻⨂①(dhamma) 🚻⨀①(aya) 🔴⨀🤟▶️(vacati) 🚹⨀①🆎(dukkha+samudaya)  
@@ -1827,7 +1902,7 @@ craving | and | remaining | and | defilement | remaining | and | unwholesome | p
 80.1 Tattha katamaṁ dukkhaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(dukkha)  
 there | katamaṁ | suffering  
-Therein, what is `dukkha`?
+Of these, what is `dukkha`?
 
 80.2 Sāsavā kusalākusalānaṁ dhammānaṁ vipākā, ye ca dhammā kiriyā neva kusalā nākusalā na ca kammavipākā, sabbañca rūpaṁ— idaṁ vuccati “dukkhaṁ”.  
 🚹⨂①🆎(sa+āsava) 🚹⨂④🆎(kusala+akusala) 🚹⨂④(dhamma) 🚹⨂①(vipāka) *️⃣🤟🚹⨂①(ya) ⏏️(ca) 🚹⨂①(dhamma) 🚻⨂①(kiriya) ⏏️(na) ⏏️(eva) 🚻⨂①(kusala) 🚻⨂①🆎(na+na+kusala) ⏏️(na) ⏏️(ca) 🚹⨂①🆎(kamma+vipāka) 🚹⨀②(sabba) 🚻⨀①(rūpa) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(dukkha)  
@@ -1837,7 +1912,7 @@ The resultants of wholesome and unwholesome phenomena subject to `āsava`s (defi
 81.1 Tattha katamo dukkhanirodho?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(dukkha+nirodha)  
 there | katamo | end of suffering  
-Therein, what is the `nirodha` of `dukkha`?
+Of these, what is the `nirodha` of `dukkha`?
 
 81.2 Taṇhāya ca, avasesānañca kilesānaṁ, avasesānañca akusalānaṁ dhammānaṁ, tiṇṇañca kusalamūlānaṁ sāsavānaṁ, avasesānañca sāsavānaṁ kusalānaṁ dhammānaṁ pahānaṁ— ayaṁ vuccati “dukkhanirodho”.  
 🚺⨀③(taṇha) ⏏️(ca) 🚺⨂④(avasesa) ⏏️(ca) 🚹⨂④(kilesa) 🚹⨂④(avasesa) ⏏️(ca) 🚹⨂④🆎(na+kusala) 🚹⨂④(dhamma) 🚹⨂⑥(ti) 🚻⨂⑥🆎(kusala+mūla) 🚻⨂⑥🆎(sa+āsava) 🚻⨂⑥(avasesa) ⏏️(ca) 🚻⨂⑥🆎(sa+āsava) 🚻⨂⑥(kusala) 🚻⨂⑥(dhamma) 🚻⨀①(pahāna) 🚻⨀①(aya) 🔴⨀🤟▶️(vacati) 🚹⨀①🆎(dukkha+nirodha)  
@@ -1847,12 +1922,12 @@ The abandoning of `taṇhā`, of the remaining pollutions, of the remaining unwh
 82.1 Tattha katamā dukkhanirodhagāminī paṭipadā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①🆎(dukkhanirodha+gāmī) 🚺⨀①(paṭipadā)  
 there | katamā | leading to the cessation of suffering | way  
-Therein, what is the practice leading to the `nirodha` of `dukkha`?
+Of these, what is the practice leading to the `nirodha` of `dukkha`?
 
 82.2 Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā, vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye aṭṭhaṅgiko maggo hoti— sammādiṭṭhi…pe… sammāsamādhi.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(loka+uttara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①🔽(ika)(niyyānika) 🚹⨀②🆎(apacaya+gāmī) 🚻⨂④🆎(diṭṭhi+gata) 🚻⨀④(pahāna) 🚻⨀④(paṭhama) 🚺⨀④(bhūmi) 🚺⨀④(patti) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚺⨀②🆎(dukkha+paṭipadā) 🚺⨀②🆎(dandha+ābhiñña) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①🆎(aṭṭha+aṅgika) 🚹⨀①(magga) 🟢⨀🤟▶️(hoti) 🚹⨀①🆎(sammā+diṭṭhi) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(sammā+samādhi)  
 here | bhikkhu | in whoever | time | supra-mundane | mental disposition | cultivates | emancipating | making for the undoing of rebirth | belief | giving up | first | earth | reaching | is separate | only | desires | watches | first | mental disposition | becomes fully ordained | lives | difficult way | with slow understanding | in that | time | with eight parts | path | is | having right view | watches | right focus  
-Here, at whatever time a bhikkhu develops a world-transcending `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is the eight-factored `magga`: `sammādiṭṭhi`… `sammāsamādhi`.
+Here, at whatever time a bhikkhu develops a `lokuttara` `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is the eight-factored `magga`: `sammādiṭṭhi`… `sammāsamādhi`.
 
 82.3 Ayaṁ vuccati “dukkhanirodhagāminī paṭipadā”.  
 *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①🆎(dukkhanirodha+gāmī) 🚺⨀①(paṭipadā)  
@@ -1874,7 +1949,7 @@ Four realisations: `dukkha`, the origin of `dukkha`, the `nirodha` of `dukkha`, 
 84.1 Tattha katamo dukkhasamudayo?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(dukkha+samudaya)  
 there | katamo | source of stress  
-Therein, what is the origin of `dukkha`?
+Of these, what is the origin of `dukkha`?
 
 84.2 Taṇhā— ayaṁ vuccati “dukkhasamudayo”.  
 🚺⨀①(taṇhā) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚹⨀①🆎(dukkha+samudaya)  
@@ -1884,7 +1959,7 @@ craving | this | is said to be | source of stress
 85.1 Tattha katamaṁ dukkhaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(dukkha)  
 there | katamaṁ | suffering  
-Therein, what is `dukkha`?
+Of these, what is `dukkha`?
 
 85.2 Avasesā ca kilesā, avasesā ca akusalā dhammā, tīṇi ca kusalamūlāni sāsavāni, avasesā ca sāsavā kusalā dhammā, sāsavā ca kusalākusalānaṁ dhammānaṁ vipākā, ye ca dhammā kiriyā neva kusalā nākusalā na ca kammavipākā, sabbañca rūpaṁ— idaṁ vuccati “dukkhaṁ”.  
 🚹⨂①(avasesa) ⏏️(ca) 🚹⨂①(kilesa) 🚹⨂①(avasesa) ⏏️(ca) 🚹⨂①🆎(na+kusala) 🚹⨂①(dhamma) 🚻⨂①(ti) ⏏️(ca) 🚻⨂①🆎(kusala+mūla) 🚻⨂①🆎(sa+āsava) 🚻⨂①(avasesa) ⏏️(ca) 🚻⨂①🆎(sa+āsava) 🚻⨂①(kusala) 🚻⨂①(dhamma) 🚻⨂①🆎(sa+āsava) ⏏️(ca) 🚻⨂④🆎(kusala+akusala) 🚻⨂④(dhamma) 🚻⨂①(vipāka) *️⃣🤟🚻⨂①(ya) ⏏️(ca) 🚻⨂①(dhamma) 🚻⨂①(kiriya) ⏏️(na) ⏏️(eva) 🚻⨂①(kusala) 🚻⨂①🆎(na+na+kusala) ⏏️(na) ⏏️(ca) 🚹⨂①🆎(kamma+vipāka) 🚹⨀②(sabba) 🚻⨀①(rūpa) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(dukkha)  
@@ -1894,7 +1969,7 @@ The remaining pollutions, the remaining unwholesome phenomena, the three wholeso
 86.1 Tattha katamo dukkhanirodho?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(dukkha+nirodha)  
 there | katamo | end of suffering  
-Therein, what is the `nirodha` of `dukkha`?
+Of these, what is the `nirodha` of `dukkha`?
 
 86.2 Taṇhāya pahānaṁ— ayaṁ vuccati “dukkhanirodho”.  
 🚺⨀③(taṇha) 🚻⨀①(pahāna) 🚻⨀①(aya) 🔴⨀🤟▶️(vacati) 🚹⨀①🆎(dukkha+nirodha)  
@@ -1904,17 +1979,17 @@ The abandoning of `taṇhā` — this is called the “`nirodha` of `dukkha`”.
 87.1 Tattha katamā dukkhanirodhagāminī paṭipadā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①🆎(dukkhanirodha+gāmī) 🚺⨀①(paṭipadā)  
 there | katamā | leading to the cessation of suffering | way  
-Therein, what is the practice leading to the `nirodha` of `dukkha`?
+Of these, what is the practice leading to the `nirodha` of `dukkha`?
 
 87.2 Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā, vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye pañcaṅgiko maggo hoti— sammādiṭṭhi, sammāsaṅkappo, sammāvāyāmo, sammāsati, sammāsamādhi.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(loka+uttara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①🔽(ika)(niyyānika) 🚹⨀②🆎(apacaya+gāmī) 🚻⨂④🆎(diṭṭhi+gata) 🚻⨀④(pahāna) 🚻⨀④(paṭhama) 🚺⨀④(bhūmi) 🚺⨀④(patti) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚺⨀②🆎(dukkha+paṭipadā) 🚺⨀②🆎(dandha+ābhiñña) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①🆎(pañca+aṅgika) 🚹⨀①(magga) 🟢⨀🤟▶️(hoti) 🚹⨀①🆎(sammā+diṭṭhi) 🚹⨀①🆎(sammā+saṅkappa) 🚹⨀①🆎(sammā+vāyāma) 🚹⨀①🆎(sammā+sati) 🚹⨀①🆎(sammā+samādhi)  
 here | bhikkhu | in whoever | time | supra-mundane | mental disposition | cultivates | emancipating | making for the undoing of rebirth | belief | giving up | first | earth | reaching | is separate | only | desires | watches | first | mental disposition | becomes fully ordained | lives | difficult way | with slow understanding | in that | time | consisting of five parts | path | is | having right view | right resolve | right effort | with right awareness | right focus  
-Here, at whatever time a bhikkhu develops a world-transcending `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is the five-factored `magga`: `sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvāyāma`, `sammāsati`, and `sammāsamādhi`.
+Here, at whatever time a bhikkhu develops a `lokuttara` `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is the five-factored `magga`: `sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvāyāma`, `sammāsati`, and `sammāsamādhi`.
 
 88.1 Tattha katamā sammādiṭṭhi?  
 ⏏️(tattha) ?(katamā) 🚹⨀①🆎(sammā+diṭṭhi)  
 there | katamā | having right view  
-Therein, what is `sammādiṭṭhi`?
+Of these, what is `sammādiṭṭhi`?
 
 88.2 Yā paññā pajānanā…pe… amoho dhammavicayo sammādiṭṭhi dhammavicayasambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— ayaṁ vuccati “sammādiṭṭhi”.  
 *️⃣🤟🚺⨀①(ya) 🚺⨀①(paññā) 🚺⨀①(pajānanā) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(na+moha) 🚹⨀①🆎(dhamma+vicaya) 🚹⨀①🆎(sammā+diṭṭhi) 🚹⨀①🆎(dhammavicaya+sambojjhaṅga) 🚻⨀①🆎(magga+aṅga) 🚻⨀⓪(magga) 🚻⨀①🔽(na)(pariyāpanna) 🚻⨀①(aya) 🔴⨀🤟▶️(vacati) 🚻⨀①🆎(sammā+diṭṭhi)  
@@ -1924,7 +1999,7 @@ Whatever `paññā`, discernment… non-delusion, investigation of phenomena, `s
 89.1 Tattha katamo sammāsaṅkappo?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(sammā+saṅkappa)  
 there | katamo | right resolve  
-Therein, what is `sammāsaṅkappa`?
+Of these, what is `sammāsaṅkappa`?
 
 89.2 Yo takko vitakko…pe… sammāsaṅkappo maggaṅgaṁ maggapariyāpannaṁ— ayaṁ vuccati “sammāsaṅkappo”.  
 *️⃣🤟🚹⨀①(ya) 🚹⨀①(takka) 🚹⨀①(vitakka) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(sammā+saṅkappa) 🚻⨀①🆎(magga+aṅga) 🚻⨀⓪(magga) 🚻⨀①🔽(na)(pariyāpanna) 🚻⨀①(aya) 🔴⨀🤟▶️(vacati) 🚹⨀①🆎(sammā+saṅkappa)  
@@ -1934,7 +2009,7 @@ Whatever thought, initial thought… `sammāsaṅkappa`, a `maggaṅga` included
 90.1 Tattha katamo sammāvāyāmo?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(sammā+vāyāma)  
 there | katamo | right effort  
-Therein, what is `sammāvāyāma`?
+Of these, what is `sammāvāyāma`?
 
 90.2 Yo cetasiko vīriyārambho…pe… sammāvāyāmo vīriyasambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— ayaṁ vuccati “sammāvāyāmo”.  
 *️⃣🤟🚹⨀①(ya) 🚹⨀①🔽(ika)(cetasika) 🚹⨀①🆎(vīriya+ārambha) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(sammā+vāyāma) 🚹⨀①🆎(vīriya+sambojjhaṅga) 🚻⨀①🆎(magga+aṅga) 🚻⨀⓪(magga) 🚻⨀①🔽(na)(pariyāpanna) 🚻⨀①(aya) 🔴⨀🤟▶️(vacati) 🚹⨀①🆎(sammā+vāyāma)  
@@ -1944,7 +2019,7 @@ Whatever mental arousal of `viriya`… `sammāvāyāma`, the `bojjhaṅga` of `v
 91.1 Tattha katamā sammāsati?  
 ⏏️(tattha) ?(katamā) 🚹⨀①🆎(sammā+sati)  
 there | katamā | with right awareness  
-Therein, what is `sammāsati`?
+Of these, what is `sammāsati`?
 
 91.2 Yā sati anussati…pe… sammāsati satisambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— ayaṁ vuccati “sammāsati”.  
 *️⃣🤟🚺⨀①(ya) 🚺⨀①(sati) 🚺⨀①(anussati) 🔵⨀👆▶️(pāti) 🚺⨀①🆎(sammā+sati) 🚹⨀①🆎(sati+sambojjhaṅga) 🚻⨀①🆎(magga+aṅga) 🚻⨀⓪(magga) 🚻⨀①🔽(na)(pariyāpanna) 🚻⨀①(aya) 🔴⨀🤟▶️(vacati) 🚻⨀①🆎(sammā+sati)  
@@ -1954,7 +2029,7 @@ Whatever `sati`, `sati`… `sammāsati`, the `bojjhaṅga` of `sati`, a `magga�
 92.1 Tattha katamo sammāsamādhi?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(sammā+samādhi)  
 there | katamo | right focus  
-Therein, what is `sammāsamādhi`?
+Of these, what is `sammāsamādhi`?
 
 92.2 Yā cittassa ṭhiti…pe… sammāsamādhi samādhisambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— ayaṁ vuccati “sammāsamādhi”.  
 *️⃣🤟🚺⨀①(ya) 🚹⨀④(citta) 🚺⨀①(ṭhiti) 🔵⨀👆▶️(pāti) 🚺⨀①🆎(sammā+samādhi) 🚹⨀①🆎(samādhi+sambojjhaṅga) 🚻⨀①🆎(magga+aṅga) 🚻⨀⓪(magga) 🚻⨀①🔽(na)(pariyāpanna) 🚻⨀①(aya) 🔴⨀🤟▶️(vacati) 🚻⨀①🆎(sammā+samādhi)  
@@ -1976,7 +2051,7 @@ The remaining phenomena are associated with the practice leading to the `nirodha
 93.1 Tattha katamo dukkhasamudayo?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(dukkha+samudaya)  
 there | katamo | source of stress  
-Therein, what is the origin of `dukkha`?
+Of these, what is the origin of `dukkha`?
 
 93.2 Taṇhā ca, avasesā ca kilesā, avasesā ca akusalā dhammā, tīṇi ca kusalamūlāni sāsavāni, avasesā ca sāsavā kusalā dhammā— ayaṁ vuccati “dukkhasamudayo”.  
 🚺⨀①(taṇhā) ⏏️(ca) 🚺⨀①(avasesa) ⏏️(ca) 🚹⨂①(kilesa) 🚹⨂①(avasesa) ⏏️(ca) 🚹⨂①🆎(na+kusala) 🚹⨂①(dhamma) 🚻⨂①(ti) ⏏️(ca) 🚻⨂①🆎(kusala+mūla) 🚻⨂①🆎(sa+āsava) 🚻⨂①(avasesa) ⏏️(ca) 🚻⨂①🆎(sa+āsava) 🚻⨂①(kusala) 🚻⨂①(dhamma) 🚻⨀①(aya) 🔴⨀🤟▶️(vacati) 🚹⨀①🆎(dukkha+samudaya)  
@@ -1986,7 +2061,7 @@ craving | and | remaining | and | defilement | remaining | and | unwholesome | p
 94.1 Tattha katamaṁ dukkhaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(dukkha)  
 there | katamaṁ | suffering  
-Therein, what is `dukkha`?
+Of these, what is `dukkha`?
 
 94.2 Sāsavā kusalākusalānaṁ dhammānaṁ vipākā, ye ca dhammā kiriyā neva kusalā nākusalā na ca kammavipākā, sabbañca rūpaṁ— idaṁ vuccati “dukkhaṁ”.  
 🚹⨂①🆎(sa+āsava) 🚹⨂④🆎(kusala+akusala) 🚹⨂④(dhamma) 🚹⨂①(vipāka) *️⃣🤟🚹⨂①(ya) ⏏️(ca) 🚹⨂①(dhamma) 🚻⨂①(kiriya) ⏏️(na) ⏏️(eva) 🚻⨂①(kusala) 🚻⨂①🆎(na+na+kusala) ⏏️(na) ⏏️(ca) 🚹⨂①🆎(kamma+vipāka) 🚹⨀②(sabba) 🚻⨀①(rūpa) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(dukkha)  
@@ -1996,7 +2071,7 @@ The resultants of wholesome and unwholesome phenomena subject to defilements, th
 95.1 Tattha katamo dukkhanirodho?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(dukkha+nirodha)  
 there | katamo | end of suffering  
-Therein, what is the `nirodha` of `dukkha`?
+Of these, what is the `nirodha` of `dukkha`?
 
 95.2 Taṇhāya ca, avasesānañca kilesānaṁ, avasesānañca akusalānaṁ dhammānaṁ, tiṇṇañca kusalamūlānaṁ sāsavānaṁ, avasesānañca sāsavānaṁ kusalānaṁ dhammānaṁ pahānaṁ— ayaṁ vuccati “dukkhanirodho”.  
 🚺⨀③(taṇha) ⏏️(ca) 🚺⨂④(avasesa) ⏏️(ca) 🚹⨂④(kilesa) 🚹⨂④(avasesa) ⏏️(ca) 🚹⨂④🆎(na+kusala) 🚹⨂④(dhamma) 🚹⨂⑥(ti) 🚻⨂⑥🆎(kusala+mūla) 🚻⨂⑥🆎(sa+āsava) 🚻⨂⑥(avasesa) ⏏️(ca) 🚻⨂⑥🆎(sa+āsava) 🚻⨂⑥(kusala) 🚻⨂⑥(dhamma) 🚻⨀①(pahāna) 🚻⨀①(aya) 🔴⨀🤟▶️(vacati) 🚹⨀①🆎(dukkha+nirodha)  
@@ -2006,12 +2081,12 @@ The abandoning of `taṇhā`, of the remaining pollutions, of the remaining unwh
 96.1 Tattha katamā dukkhanirodhagāminī paṭipadā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①🆎(dukkhanirodha+gāmī) 🚺⨀①(paṭipadā)  
 there | katamā | leading to the cessation of suffering | way  
-Therein, what is the practice leading to the `nirodha` of `dukkha`?
+Of these, what is the practice leading to the `nirodha` of `dukkha`?
 
 96.2 Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā, vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye pañcaṅgiko maggo hoti— sammādiṭṭhi, sammāsaṅkappo, sammāvāyāmo, sammāsati, sammāsamādhi.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(loka+uttara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①🔽(ika)(niyyānika) 🚹⨀②🆎(apacaya+gāmī) 🚻⨂④🆎(diṭṭhi+gata) 🚻⨀④(pahāna) 🚻⨀④(paṭhama) 🚺⨀④(bhūmi) 🚺⨀④(patti) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚺⨀②🆎(dukkha+paṭipadā) 🚺⨀②🆎(dandha+ābhiñña) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①🆎(pañca+aṅgika) 🚹⨀①(magga) 🟢⨀🤟▶️(hoti) 🚹⨀①🆎(sammā+diṭṭhi) 🚹⨀①🆎(sammā+saṅkappa) 🚹⨀①🆎(sammā+vāyāma) 🚹⨀①🆎(sammā+sati) 🚹⨀①🆎(sammā+samādhi)  
 here | bhikkhu | in whoever | time | supra-mundane | mental disposition | cultivates | emancipating | making for the undoing of rebirth | belief | giving up | first | earth | reaching | is separate | only | desires | watches | first | mental disposition | becomes fully ordained | lives | difficult way | with slow understanding | in that | time | consisting of five parts | path | is | having right view | right resolve | right effort | with right awareness | right focus  
-Here, at whatever time a bhikkhu develops a world-transcending `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is the five-factored `magga`: `sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvāyāma`, `sammāsati`, and `sammāsamādhi`.
+Here, at whatever time a bhikkhu develops a `lokuttara` `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is the five-factored `magga`: `sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvāyāma`, `sammāsati`, and `sammāsamādhi`.
 
 96.3 Ayaṁ vuccati “dukkhanirodhagāminī paṭipadā”.  
 *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①🆎(dukkhanirodha+gāmī) 🚺⨀①(paṭipadā)  
@@ -2033,7 +2108,7 @@ Four realisations: `dukkha`, the origin of `dukkha`, the `nirodha` of `dukkha`, 
 98.1 Tattha katamo dukkhasamudayo?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(dukkha+samudaya)  
 there | katamo | source of stress  
-Therein, what is the origin of `dukkha`?
+Of these, what is the origin of `dukkha`?
 
 98.2 Taṇhā— ayaṁ vuccati “dukkhasamudayo”.  
 🚺⨀①(taṇhā) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚹⨀①🆎(dukkha+samudaya)  
@@ -2043,7 +2118,7 @@ craving | this | is said to be | source of stress
 99.1 Tattha katamaṁ dukkhaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(dukkha)  
 there | katamaṁ | suffering  
-Therein, what is `dukkha`?
+Of these, what is `dukkha`?
 
 99.2 Avasesā ca kilesā, avasesā ca akusalā dhammā, tīṇi ca kusalamūlāni sāsavāni, avasesā ca sāsavā kusalā dhammā, sāsavā ca kusalākusalānaṁ dhammānaṁ vipākā, ye ca dhammā kiriyā neva kusalā nākusalā na ca kammavipākā, sabbañca rūpaṁ— idaṁ vuccati “dukkhaṁ”.  
 🚹⨂①(avasesa) ⏏️(ca) 🚹⨂①(kilesa) 🚹⨂①(avasesa) ⏏️(ca) 🚹⨂①🆎(na+kusala) 🚹⨂①(dhamma) 🚻⨂①(ti) ⏏️(ca) 🚻⨂①🆎(kusala+mūla) 🚻⨂①🆎(sa+āsava) 🚻⨂①(avasesa) ⏏️(ca) 🚻⨂①🆎(sa+āsava) 🚻⨂①(kusala) 🚻⨂①(dhamma) 🚻⨂①🆎(sa+āsava) ⏏️(ca) 🚻⨂④🆎(kusala+akusala) 🚻⨂④(dhamma) 🚻⨂①(vipāka) *️⃣🤟🚻⨂①(ya) ⏏️(ca) 🚻⨂①(dhamma) 🚻⨂①(kiriya) ⏏️(na) ⏏️(eva) 🚻⨂①(kusala) 🚻⨂①🆎(na+na+kusala) ⏏️(na) ⏏️(ca) 🚹⨂①🆎(kamma+vipāka) 🚹⨀②(sabba) 🚻⨀①(rūpa) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(dukkha)  
@@ -2053,7 +2128,7 @@ The remaining pollutions, the remaining unwholesome phenomena, the three wholeso
 100.1 Tattha katamo dukkhanirodho?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(dukkha+nirodha)  
 there | katamo | end of suffering  
-Therein, what is the `nirodha` of `dukkha`?
+Of these, what is the `nirodha` of `dukkha`?
 
 100.2 Taṇhāya pahānaṁ— ayaṁ vuccati “dukkhanirodho”.  
 🚺⨀③(taṇha) 🚻⨀①(pahāna) 🚻⨀①(aya) 🔴⨀🤟▶️(vacati) 🚹⨀①🆎(dukkha+nirodha)  
@@ -2063,12 +2138,12 @@ The abandoning of `taṇhā` — this is called the “`nirodha` of `dukkha`”.
 101.1 Tattha katamā dukkhanirodhagāminī paṭipadā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①🆎(dukkhanirodha+gāmī) 🚺⨀①(paṭipadā)  
 there | katamā | leading to the cessation of suffering | way  
-Therein, what is the practice leading to the `nirodha` of `dukkha`?
+Of these, what is the practice leading to the `nirodha` of `dukkha`?
 
 101.2 Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(loka+uttara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①🔽(ika)(niyyānika) 🚹⨀②🆎(apacaya+gāmī) 🚻⨂④🆎(diṭṭhi+gata) 🚻⨀④(pahāna) 🚻⨀④(paṭhama) 🚺⨀④(bhūmi) 🚺⨀④(patti) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚺⨀②🆎(dukkha+paṭipadā) 🚺⨀②🆎(dandha+ābhiñña) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①(phassa) 🟢⨀🤟▶️(hoti) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(na+vikkhepa) 🟢⨀🤟▶️(hoti)  
 here | bhikkhu | in whoever | time | supra-mundane | mental disposition | cultivates | emancipating | making for the undoing of rebirth | belief | giving up | first | earth | reaching | is separate | only | desires | watches | first | mental disposition | becomes fully ordained | lives | difficult way | with slow understanding | in that | time | contact | is | watches | calmness | is  
-Here, at whatever time a bhikkhu develops a world-transcending `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is `phassa`… non-distraction.
+Here, at whatever time a bhikkhu develops a `lokuttara` `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is `phassa`… non-distraction.
 
 101.3 Ayaṁ vuccati “dukkhanirodhagāminī paṭipadā”.  
 *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①🆎(dukkhanirodha+gāmī) 🚺⨀①(paṭipadā)  
@@ -2080,7 +2155,7 @@ This is called the “practice leading to the `nirodha` of `dukkha`”.
 102.1 Tattha katamo dukkhasamudayo?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(dukkha+samudaya)  
 there | katamo | source of stress  
-Therein, what is the origin of `dukkha`?
+Of these, what is the origin of `dukkha`?
 
 102.2 Taṇhā ca, avasesā ca kilesā, avasesā ca akusalā dhammā, tīṇi ca kusalamūlāni sāsavāni, avasesā ca sāsavā kusalā dhammā— ayaṁ vuccati “dukkhasamudayo”.  
 🚺⨀①(taṇhā) ⏏️(ca) 🚺⨀①(avasesa) ⏏️(ca) 🚹⨂①(kilesa) 🚹⨂①(avasesa) ⏏️(ca) 🚹⨂①🆎(na+kusala) 🚹⨂①(dhamma) 🚻⨂①(ti) ⏏️(ca) 🚻⨂①🆎(kusala+mūla) 🚻⨂①🆎(sa+āsava) 🚻⨂①(avasesa) ⏏️(ca) 🚻⨂①🆎(sa+āsava) 🚻⨂①(kusala) 🚻⨂①(dhamma) 🚻⨀①(aya) 🔴⨀🤟▶️(vacati) 🚹⨀①🆎(dukkha+samudaya)  
@@ -2090,7 +2165,7 @@ craving | and | remaining | and | defilement | remaining | and | unwholesome | p
 103.1 Tattha katamaṁ dukkhaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(dukkha)  
 there | katamaṁ | suffering  
-Therein, what is `dukkha`?
+Of these, what is `dukkha`?
 
 103.2 Sāsavā kusalākusalānaṁ dhammānaṁ vipākā, ye ca dhammā kiriyā neva kusalā nākusalā na ca kammavipākā, sabbañca rūpaṁ— idaṁ vuccati “dukkhaṁ”.  
 🚹⨂①🆎(sa+āsava) 🚹⨂④🆎(kusala+akusala) 🚹⨂④(dhamma) 🚹⨂①(vipāka) *️⃣🤟🚹⨂①(ya) ⏏️(ca) 🚹⨂①(dhamma) 🚻⨂①(kiriya) ⏏️(na) ⏏️(eva) 🚻⨂①(kusala) 🚻⨂①🆎(na+na+kusala) ⏏️(na) ⏏️(ca) 🚹⨂①🆎(kamma+vipāka) 🚹⨀②(sabba) 🚻⨀①(rūpa) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(dukkha)  
@@ -2100,7 +2175,7 @@ The resultants of wholesome and unwholesome phenomena subject to defilements, th
 104.1 Tattha katamo dukkhanirodho?  
 ⏏️(tattha) ?(katamo) 🚹⨀①🆎(dukkha+nirodha)  
 there | katamo | end of suffering  
-Therein, what is the `nirodha` of `dukkha`?
+Of these, what is the `nirodha` of `dukkha`?
 
 104.2 Taṇhāya ca, avasesānañca kilesānaṁ, avasesānañca akusalānaṁ dhammānaṁ, tiṇṇañca kusalamūlānaṁ sāsavānaṁ, avasesānañca sāsavānaṁ kusalānaṁ dhammānaṁ pahānaṁ— ayaṁ vuccati “dukkhanirodho”.  
 🚺⨀③(taṇha) ⏏️(ca) 🚺⨂④(avasesa) ⏏️(ca) 🚹⨂④(kilesa) 🚹⨂④(avasesa) ⏏️(ca) 🚹⨂④🆎(na+kusala) 🚹⨂④(dhamma) 🚹⨂⑥(ti) 🚻⨂⑥🆎(kusala+mūla) 🚻⨂⑥🆎(sa+āsava) 🚻⨂⑥(avasesa) ⏏️(ca) 🚻⨂⑥🆎(sa+āsava) 🚻⨂⑥(kusala) 🚻⨂⑥(dhamma) 🚻⨀①(pahāna) 🚻⨀①(aya) 🔴⨀🤟▶️(vacati) 🚹⨀①🆎(dukkha+nirodha)  
@@ -2110,12 +2185,12 @@ The abandoning of `taṇhā`, of the remaining pollutions, of the remaining unwh
 105.1 Tattha katamā dukkhanirodhagāminī paṭipadā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①🆎(dukkhanirodha+gāmī) 🚺⨀①(paṭipadā)  
 there | katamā | leading to the cessation of suffering | way  
-Therein, what is the practice leading to the `nirodha` of `dukkha`?
+Of these, what is the practice leading to the `nirodha` of `dukkha`?
 
 105.2 Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(loka+uttara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①🔽(ika)(niyyānika) 🚹⨀②🆎(apacaya+gāmī) 🚻⨂④🆎(diṭṭhi+gata) 🚻⨀④(pahāna) 🚻⨀④(paṭhama) 🚺⨀④(bhūmi) 🚺⨀④(patti) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚺⨀②🆎(dukkha+paṭipadā) 🚺⨀②🆎(dandha+ābhiñña) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①(phassa) 🟢⨀🤟▶️(hoti) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(na+vikkhepa) 🟢⨀🤟▶️(hoti)  
 here | bhikkhu | in whoever | time | supra-mundane | mental disposition | cultivates | emancipating | making for the undoing of rebirth | belief | giving up | first | earth | reaching | is separate | only | desires | watches | first | mental disposition | becomes fully ordained | lives | difficult way | with slow understanding | in that | time | contact | is | watches | calmness | is  
-Here, at whatever time a bhikkhu develops a world-transcending `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is `phassa`… non-distraction.
+Here, at whatever time a bhikkhu develops a `lokuttara` `jhāna` that leads out, leads to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna` — of painful practice and slow direct knowledge — at that time there is `phassa`… non-distraction.
 
 105.3 Ayaṁ vuccati “dukkhanirodhagāminī paṭipadā”.  
 *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①🆎(dukkhanirodha+gāmī) 🚺⨀①(paṭipadā)  
@@ -2167,9 +2242,9 @@ The realisation of origin is leading to accumulation. The realisation of the `ma
 
 The realisation of the `magga` is of a trainee. Three realisations are neither of a trainee nor of one beyond training.
 
-The realisation of origin is limited. Two realisations are `appamaññā` (immeasurable). The realisation of `dukkha` may be limited or may be exalted.
+The realisation of origin is limited. Two realisations are `appamāṇa` (measureless). The realisation of `dukkha` may be limited or may be exalted.
 
-The realisation of `nirodha` is without an object. The realisation of the `magga` has an `appamaññā` object. The realisation of origin may have a limited object, may have an exalted object and not an `appamaññā` object, or may not be called “having a limited object”, nor “having an exalted object”. The realisation of `dukkha` may have a limited object, may have an exalted object, may have an `appamaññā` object, or may not be called “having a limited object”, nor “having an exalted object”, nor “having an `appamaññā` object”.
+The realisation of `nirodha` is without an object. The realisation of the `magga` has an `appamāṇa` object. The realisation of origin may have a limited object, may have an exalted object and not an `appamāṇa` object, or may not be called “having a limited object”, nor “having an exalted object”. The realisation of `dukkha` may have a limited object, may have an exalted object, may have an `appamāṇa` object, or may not be called “having a limited object”, nor “having an exalted object”, nor “having an `appamāṇa` object”.
 
 The realisation of origin is inferior. Two realisations are superior. The realisation of `dukkha` may be inferior or may be medium.
 
@@ -2187,7 +2262,7 @@ The realisation of `nirodha` is external. Three realisations may be `atta` (self
 
 The realisation of `nirodha` is without an object. The realisation of the `magga` has an external object. The realisation of origin may have a self object, may have an external object, or may have both a self and an external object. The realisation of `dukkha` may have a self object, may have an external object, may have both a self and an external object, or may not be called “having a self object”, nor “having an external object”, nor “having both a self and an external object”.
 
-Three realisations are non-visible and non-impinging. The realisation of `dukkha` may be visible and impinging, may be non-visible and impinging, or may be non-visible and non-impinging.
+Three realisations are non-visible and non-resistant. The realisation of `dukkha` may be visible and resistant, may be non-visible and resistant, or may be non-visible and non-resistant.
 
 #### Dyads.
 
@@ -2199,7 +2274,7 @@ The realisation of origin is a root. The realisation of `nirodha` is not a root.
 
 ##### The lesser intermediate dyads.
 
-Three realisations are caused. The realisation of `nirodha` is uncaused. Three realisations are constructed. The realisation of `nirodha` is unconstructed. Three realisations are non-visible. The realisation of `dukkha` may be visible or may be non-visible. Three realisations are non-impinging. The realisation of `dukkha` may be impinging or may be non-impinging. Three realisations are formless. The realisation of `dukkha` may be `rūpa` or may be formless. Two realisations are mundane. Two realisations are transcendent; they are to be cognised by some and not to be cognised by some.
+Three realisations are caused. The realisation of `nirodha` is uncaused. Three realisations are `saṅkhata` (mental construction). The realisation of `nirodha` is `asaṅkhata` (unconstructed). Three realisations are non-visible. The realisation of `dukkha` may be visible or may be non-visible. Three realisations are non-resistant. The realisation of `dukkha` may be resistant or may be non-resistant. Three realisations are formless. The realisation of `dukkha` may be `rūpa` or may be formless. Two realisations are `lokiya` (of the world). Two realisations are `lokuttara` (beyond the world); they are to be cognised by some and not to be cognised by some.
 
 ##### The defilement cluster.
 
@@ -2673,7 +2748,7 @@ The realisation of origin is limited.
 120.2 Dve saccā appamāṇā.  
 ⚧⨂①(dvi) 🚹⨂①🔽(ya)(sacca) 🚹⨂①🆎(na+pamāṇa)  
 two | truth | immeasurable  
-Two realisations are `appamaññā` (immeasurable).
+Two realisations are `appamāṇa` (measureless).
 
 120.3 Dukkhasaccaṁ siyā parittaṁ, siyā mahaggataṁ.  
 🚻⨀①🆎(dukkha+sacca) 🟢⨀🤟⏯(atthi) 🚻⨀①🔽(ta)(paritta) 🟢⨀🤟⏯(atthi) 🚻⨀①🆎(mahā+gata)  
@@ -2688,17 +2763,17 @@ The realisation of `nirodha` is without an object.
 121.2 Maggasaccaṁ appamāṇārammaṇaṁ.  
 🚻⨀①🆎(magga+sacca) 🚻⨀①🆎(appamāṇa+ārammaṇa)  
 truth of the path | immeasurable basis  
-The realisation of the `magga` has an `appamaññā` object.
+The realisation of the `magga` has an `appamāṇa` object.
 
 121.3 Samudayasaccaṁ siyā parittārammaṇaṁ, siyā mahaggatārammaṇaṁ na appamāṇārammaṇaṁ, siyā na vattabbaṁ— “parittārammaṇan”tipi, “mahaggatārammaṇan”tipi.  
 🚻⨀①🆎(samudaya+sacca) 🟢⨀🤟⏯(atthi) 🚻⨀⓪🔽(ta)(paritta) 🚻⨀①(ārammaṇa) 🟢⨀🤟⏯(atthi) 🚻⨀⓪🆎(mahā+gata) 🚻⨀①(ārammaṇa) ⏏️(na) 🚻⨀①🆎(appamāṇa+ārammaṇa) 🟢⨀🤟⏯(atthi) ⏏️(na) 🚻⨀①🔽(tabba)(vattabba) 🚻⨀⓪🔽(ta)(paritta) 🚻⨀⓪(ārammaṇa) 🔼(an) ⏏️(iti) 🚻⨀⓪🆎(mahā+gata) 🚻⨀⓪(ārammaṇa) 🔼(an) ⏏️(iti)  
 second noble truth | could be | little | base | could be | enlarged | base | no | immeasurable basis | could be | no | should be said | little | base | not | thus | enlarged | base | not | thus  
-The realisation of origin may have a limited object, may have an exalted object and not an `appamaññā` object, or may not be called “having a limited object”, nor “having an exalted object”.
+The realisation of origin may have a limited object, may have an exalted object and not an `appamāṇa` object, or may not be called “having a limited object”, nor “having an exalted object”.
 
 121.4 Dukkhasaccaṁ siyā parittārammaṇaṁ, siyā mahaggatārammaṇaṁ, siyā appamāṇārammaṇaṁ, siyā na vattabbaṁ— “parittārammaṇan”tipi, “mahaggatārammaṇan”tipi, “appamāṇārammaṇan”tipi.  
 🚻⨀①🆎(dukkha+sacca) 🟢⨀🤟⏯(atthi) 🚻⨀⓪🔽(ta)(paritta) 🚻⨀①(ārammaṇa) 🟢⨀🤟⏯(atthi) 🚻⨀⓪🆎(mahā+gata) 🚻⨀①(ārammaṇa) 🟢⨀🤟⏯(atthi) 🚻⨀①🆎(appamāṇa+ārammaṇa) 🟢⨀🤟⏯(atthi) ⏏️(na) 🚻⨀①🔽(tabba)(vattabba) 🚻⨀⓪🔽(ta)(paritta) 🚻⨀⓪(ārammaṇa) 🔼(an) ⏏️(iti) 🚻⨀⓪🆎(mahā+gata) 🚻⨀⓪(ārammaṇa) 🔼(an) ⏏️(iti) 🚻⨀⓪🆎(appamāṇa+ārammaṇa) 🔼(an) ⏏️(iti)  
 truth of suffering | could be | little | base | could be | enlarged | base | could be | immeasurable basis | could be | no | should be said | little | base | not | thus | enlarged | base | not | thus | immeasurable basis | not | thus  
-The realisation of `dukkha` may have a limited object, may have an exalted object, may have an `appamaññā` object, or may not be called “having a limited object”, nor “having an exalted object”, nor “having an `appamaññā` object”.
+The realisation of `dukkha` may have a limited object, may have an exalted object, may have an `appamāṇa` object, or may not be called “having a limited object”, nor “having an exalted object”, nor “having an `appamāṇa` object”.
 
 122.1 Samudayasaccaṁ hīnaṁ.  
 🚻⨀①🆎(samudaya+sacca) 🚻⨀①🔽(na)(hīna)  
@@ -2823,12 +2898,12 @@ The realisation of `dukkha` may have a self object, may have an external object,
 130.1 Tīṇi saccāni anidassanaappaṭighā.  
 🚻⨂①(ti) 🚻⨂①🔽(ya)(sacca) 🚻⨂①🆎(anidassana+appaṭigha)  
 three | truth | invisible and intangible  
-Three realisations are non-visible and non-impinging.
+Three realisations are non-visible and non-resistant.
 
 130.2 Dukkhasaccaṁ siyā sanidassanasappaṭighaṁ, siyā anidassanasappaṭighaṁ, siyā anidassanaappaṭighaṁ.  
 🚻⨀①🆎(dukkha+sacca) 🟢⨀🤟⏯(atthi) 🚻⨀①🆎(sanidassana+sappaṭigha) 🟢⨀🤟⏯(atthi) 🚻⨀①🆎(anidassana+sappaṭigha) 🟢⨀🤟⏯(atthi) 🚻⨀①🆎(anidassana+appaṭigha)  
 truth of suffering | could be | visible and tangible | could be | invisible and tangible | could be | invisible and intangible  
-The realisation of `dukkha` may be visible and impinging, may be non-visible and impinging, or may be non-visible and non-impinging.
+The realisation of `dukkha` may be visible and resistant, may be non-visible and resistant, or may be non-visible and non-resistant.
 
 #### Dyads.
 
@@ -2955,13 +3030,13 @@ The realisation of `nirodha` is uncaused.
 
 132.3 Tīṇi saccāni saṅkhatā.  
 🚻⨂①(ti) 🚻⨂①🔽(ya)(sacca) 🚻⨂①🔽(ta)(saṅkhata)  
-three | truth | constructed  
-Three realisations are constructed.
+three | truth | mental construction  
+Three realisations are `saṅkhata` (mental construction).
 
 132.4 Nirodhasaccaṁ asaṅkhataṁ.  
 🚻⨀①🆎(nirodha+sacca) 🚻⨀①🔽(ta)🆎(na+saṅkhata)  
 truth of cessation | unconstructed  
-The realisation of `nirodha` is unconstructed.
+The realisation of `nirodha` is `asaṅkhata` (unconstructed).
 
 132.5 Tīṇi saccāni anidassanā.  
 🚻⨂①(ti) 🚻⨂①🔽(ya)(sacca) 🚻⨂①🆎(na+nidassana)  
@@ -2976,12 +3051,12 @@ The realisation of `dukkha` may be visible or may be non-visible.
 132.7 Tīṇi saccāni appaṭighā.  
 🚻⨂①(ti) 🚻⨂①🔽(ya)(sacca) 🚻⨂①🆎(na+paṭigha)  
 three | truth | unobstructed  
-Three realisations are non-impinging.
+Three realisations are non-resistant.
 
 132.8 Dukkhasaccaṁ siyā sappaṭighaṁ, siyā appaṭighaṁ.  
 🚻⨀①🆎(dukkha+sacca) 🟢⨀🤟⏯(atthi) 🚻⨀①(sappaṭigha) 🟢⨀🤟⏯(atthi) 🚻⨀①🆎(na+paṭigha)  
 truth of suffering | could be | resisting | could be | unobstructed  
-The realisation of `dukkha` may be impinging or may be non-impinging.
+The realisation of `dukkha` may be resistant or may be non-resistant.
 
 132.9 Tīṇi saccāni arūpāni.  
 🚻⨂①(ti) 🚻⨂①🔽(ya)(sacca) 🚻⨂①🆎(na+rūpa)  
@@ -2996,12 +3071,12 @@ The realisation of `dukkha` may be `rūpa` or may be formless.
 132.11 Dve saccā lokiyā.  
 ⚧⨂①(dvi) 🚹⨂①🔽(ya)(sacca) 🚹⨂①(lokiya)  
 two | truth | worldly  
-Two realisations are mundane.
+Two realisations are `lokiya`.
 
 132.12 Dve saccā lokuttarā; kenaci viññeyyā, kenaci na viññeyyā.  
 ⚧⨂①(dvi) 🚹⨂①🔽(ya)(sacca) 🚹⨂①🆎(loka+uttara) *️⃣🤟🚹⨀③(kaci) 🚹⨂①🔽(tabba)(viññeyya) *️⃣🤟🚹⨀③(kaci) 🚹⨀⓪(na) 🚹⨂①🔽(tabba)(viññeyya)  
 two | truth | supra-mundane | by anyone | understandable | by anyone | negative prefix na | understandable  
-Two realisations are transcendent; they are to be cognised by some and not to be cognised by some.
+Two realisations are `lokuttara`; they are to be cognised by some and not to be cognised by some.
 
 ##### The defilement cluster.
 

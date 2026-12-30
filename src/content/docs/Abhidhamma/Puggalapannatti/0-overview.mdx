@@ -1,0 +1,110 @@
+---
+title: "Puggalapaññatti — Designation of Individuals"
+description: "Overview of the *Puggalapaññatti* (*31Pu*), the fourth book of the Theravāda Abhidhamma Piṭaka, classifying human character types, ethical dispositions, and stages of awakening in ascending numerical order from Ones (*Ekaka*) to Tens (*Dasaka*) across 550 units."
+sidebar:
+  label: "Overview"
+  order: 700
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import PuggalapannattiOverviewMatrix from '../../../../components/PuggalapannattiOverviewMatrix.astro';
+
+Source text: *31Pu Puggalapaññattipāḷi* (*World Tipiṭaka Edition*).
+
+The ***Puggalapaññatti*** ("Designation of Individuals") is the fourth book of the Abhidhamma Piṭaka. Unlike the impersonal phenomenal analyses of the *Dhammasaṅgaṇī*, *Vibhaṅga*, and *Dhātukathā*, it focuses on conventional person-designations (`puggalapaññatti`)—classifying character traits, ethical conduct, learning capacities, similes from nature, and stages of liberation in *Aṅguttara Nikāya* style from the **Group of Ones** (*Ekaka*) to the **Group of Tens** (*Dasaka*).
+
+## Structural Architecture of the *Puggalapaññatti*
+
+```mermaid
+flowchart TB
+    ROOT["Puggalapaññattipāḷi (31Pu — 550 Units)"]
+    M["1 Mātikā — 6 Paññattis & 10 Uddesas (174 units)"]
+    N["2 Niddesa — Detailed Expositions (375 units)"]
+    ROOT --> M
+    ROOT --> N
+    N --> N1["2.1–2.3: Ones (45) · Twos (47) · Threes (56)"]
+    N --> N2["2.4: Fours — 30 Tetrads & Gradual Training (152)"]
+    N --> N3["2.5–2.10: Fives (36) · Sixes (7) · Sevens (15) · Eights (2) · Nines (10) · Tens (5)"]
+```
+
+*Translated unit volume across the Mātikā and all ten Niddesa chapters of the Puggalapaññatti (550 units total):*
+
+```mermaid
+---
+config:
+  sankey:
+    width: 900
+    height: 620
+---
+sankey
+
+Puggalapannatti (550 units),Opening Homage,1
+Puggalapannatti (550 units),1 Matika (Summary Tables),174
+Puggalapannatti (550 units),2 Niddesa (Expositions),375
+2 Niddesa (Expositions),2.1 Ekaka 1s,45
+2 Niddesa (Expositions),2.2 Duka 2s,47
+2 Niddesa (Expositions),2.3 Tika 3s,56
+2 Niddesa (Expositions),2.4 Catukka 4s,152
+2 Niddesa (Expositions),2.5 Pancaka 5s,36
+2 Niddesa (Expositions),2.6 Chakka 6s,7
+2 Niddesa (Expositions),2.7 Sattaka 7s,15
+2 Niddesa (Expositions),2.8 Atthaka 8s,2
+2 Niddesa (Expositions),2.9 Navaka 9s,10
+2 Niddesa (Expositions),2.10 Dasaka 10s,5
+```
+
+*Proportional unit weight of the ten Niddesa exposition chapters (375 units total, led by 2.4 Catukka at 40.5%):*
+
+```mermaid
+treemap-beta
+"2 Niddesa (375 units)"
+    "Core Character & Simile Chapters (1s–5s)"
+        "2.4 Catukka (4s)": 152
+        "2.3 Tika (3s)": 56
+        "2.2 Duka (2s)": 47
+        "2.1 Ekaka (1s)": 45
+        "2.5 Pancaka (5s)": 36
+    "Liberated Hierarchy Chapters (6s–10s)"
+        "2.7 Sattaka (7s)": 15
+        "2.9 Navaka (9s)": 10
+        "2.6 Chakka (6s)": 7
+        "2.10 Dasaka (10s)": 5
+        "2.8 Atthaka (8s)": 2
+```
+
+## Chapters of the *Puggalapaññatti* at a Glance
+
+<PuggalapannattiOverviewMatrix />
+
+## Core Pāḷi–English Technical Glossary
+
+All twelve *Puggalapaññatti* pages follow the consistent `buddhavacana` literal, anti-reification terminology established across the *Dhammasaṅgaṇī*, *Vibhaṅga*, *Dhātukathā*, and *Abhidhammatthasaṅgaha*.
+
+| Original Pāḷi | English Gloss | Role in the *Puggalapaññatti* |
+| --- | --- | --- |
+| `paññatti` / `puggala` | designation / individual | Conventional designation of a person alongside `khandha`, `āyatana`, `dhātu`, `sacca`, `indriya` |
+| `puthujjana` / `gotrabhū` | ordinary person / lineage-crosser | Unawakened person vs. transitional state entering the liberated lineage |
+| `sekkha` / `asekkha` | trainee / non-trainee | The seven liberated trainees vs. the liberated `arahant` |
+| `āsava` / `saññojana` | defilement / bond | Mental impurities and the ten bonds abandoned across the four stages of awakening |
+| `sīla` / `samādhi` / `paññā` | ethical conduct / focus / understanding | The threefold training used to measure character and progress |
+| `saddhā` / `sati` / `jhāna` | confidence / awareness / mental disposition | Core faculties and cultivated states in the Gradual Training |
+
+## Opening Homage
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+1\. Homage to that Bhagavā, the Liberated One, the Perfectly Awakened One.
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+1\. Namo tassa Bhagavato Arahato Sammāsambuddhassa.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+1\. 𑀦𑀫𑁄 𑀢𑀲𑁆𑀲 𑀪𑀕𑀯𑀢𑁄 𑀅𑀭𑀳𑀢𑁄 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑁆𑀩𑀼𑀤𑁆𑀥𑀲𑁆𑀲.
+</TabItem>
+<TabItem label="Interlinear">
+1.1 Namo tassa Bhagavato Arahato Sammāsambuddhassa.  
+⏏️(namas) *️⃣🤟🚹⨀④(ta) 🚹⨀④(bhagavant) 🚹⨀④(arahant) 🚹⨀④🆎(sammā+sambuddha)  
+homage | to that | Blessed One | Liberated One | Perfectly Awakened One  
+Homage to that Bhagavā, the Liberated One, the Perfectly Awakened One.
+</TabItem>
+</Tabs>

@@ -1,0 +1,124 @@
+---
+title: "Dhātukathā — Discussion of Components"
+description: "Overview of the *Dhātukathā* (*31Dht*), the third book of the Theravāda Abhidhamma Piṭaka, systematically testing all internal and *Dhammasaṅgaṇī* categories for inclusion and mental association across the 5 collections (*khandha*), 12 sense bases (*āyatana*), and 18 components (*dhātu*) via fourteen analytical methods (*naya*)."
+sidebar:
+  label: "Overview"
+  order: 600
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import DhatukathaNayaMatrix from '../../../../components/DhatukathaNayaMatrix.astro';
+
+Source text: *31Dht Dhātukathāpāḷi* (*World Tipiṭaka Edition*).
+
+The ***Dhātukathā*** ("Discussion of Components") is the third book of the Abhidhamma Piṭaka. Functioning as a rigorous set-theoretic relational calculus, it takes every doctrinal category—105 internal items (*Abbhantaramātikā*) plus the entire *Dhammasaṅgaṇī* matrix of 22 triads and 100 dyads (*Bāhiramātikā*)—and tests how each relates to the **5 `khandha`s (collections)**, **12 `āyatana`s (sense bases)**, and **18 `dhātu`s (components)** through **fourteen `naya`s (methods)** of inclusion (`saṅgaha`), non-inclusion (`asaṅgaha`), mental association (`sampayoga`), and dissociation (`vippayoga`).
+
+## Structural Architecture of the *Dhātukathā*
+
+```mermaid
+flowchart TB
+    ROOT["Dhātukathāpāḷi (31Dht — 643 Units)"]
+    U["1 Uddesa — 5 Analytical Matrices (33 units)"]
+    N1["Nayas 1–5: Inclusion Calculus (Saṅgaha / Asaṅgaha)"]
+    N2["Nayas 6–10: Association Calculus (Sampayoga / Vippayoga)"]
+    N3["Nayas 11–14: Cross-Domain Bridges (Inclusion ↔ Association)"]
+
+    ROOT --> U
+    ROOT --> N1
+    ROOT --> N2
+    ROOT --> N3
+
+    N1 --> N1L["2.1 Direct · 2.2 Incl→Unincl · 2.3 Unincl→Incl · 2.4 Incl→Incl · 2.5 Unincl→Unincl"]
+    N2 --> N2L["2.6 Direct · 2.7 Assoc→Dissoc · 2.8 Dissoc→Assoc · 2.9 Assoc→Assoc · 2.10 Dissoc→Dissoc"]
+    N3 --> N3L["2.11 Incl→Assoc/Dissoc · 2.12 Assoc→Incl/Unincl · 2.13 Unincl→Assoc/Dissoc · 2.14 Dissoc→Incl/Unincl"]
+```
+
+*Translated unit volume across the Uddesa and all fourteen Nayas of the Dhātukathā (643 units total):*
+
+```mermaid
+---
+config:
+  sankey:
+    width: 900
+    height: 680
+---
+sankey
+
+Dhatukatha (643 units),Opening Homage,1
+Dhatukatha (643 units),1 Uddesa (Matrices),33
+Dhatukatha (643 units),Nayas 1-5 (Inclusion),270
+Dhatukatha (643 units),Nayas 6-10 (Association),198
+Dhatukatha (643 units),Nayas 11-14 (Mixed Bridges),141
+Nayas 1-5 (Inclusion),2.1 Pathamanaya,183
+Nayas 1-5 (Inclusion),2.2 Dutiyanaya,10
+Nayas 1-5 (Inclusion),2.3 Tatiyanaya,15
+Nayas 1-5 (Inclusion),2.4 Catutthanaya,7
+Nayas 1-5 (Inclusion),2.5 Pancamanaya,55
+Nayas 6-10 (Association),2.6 Chatthanaya,82
+Nayas 6-10 (Association),2.7 Sattamanaya,13
+Nayas 6-10 (Association),2.8 Atthamanaya,5
+Nayas 6-10 (Association),2.9 Navamanaya,38
+Nayas 6-10 (Association),2.10 Dasamanaya,60
+Nayas 11-14 (Mixed Bridges),2.11 Ekadasamanaya,10
+Nayas 11-14 (Mixed Bridges),2.12 Dvadasamanaya,35
+Nayas 11-14 (Mixed Bridges),2.13 Terasamanaya,29
+Nayas 11-14 (Mixed Bridges),2.14 Cuddasamanaya,67
+```
+
+## Set-Theoretic Relational Matrix of the 14 Nayas
+
+<DhatukathaNayaMatrix />
+
+## The Fourteen Methods (*Cuddasa Nayā*) at a Glance
+
+| Chapter | Original Pāḷi | English Gloss | Units |
+| --- | --- | --- | ---: |
+| [1 Uddesa](1-uddesa/) | *Uddesa* | Five Analytical Matrices (14 Nayas, 105 Internal, External) | 33 |
+| [2.1 Paṭhamanaya](2-1-pathamanaya/) | *Saṅgahāsaṅgahapadaniddesa* | Inclusion and Non-Inclusion | 183 |
+| [2.2 Dutiyanaya](2-2-dutiyanaya/) | *Saṅgahitena Asaṅgahitapadaniddesa* | Unincluded by the Included | 10 |
+| [2.3 Tatiyanaya](2-3-tatiyanaya/) | *Asaṅgahitena Saṅgahitapadaniddesa* | Included by the Unincluded | 15 |
+| [2.4 Catutthanaya](2-4-catutthanaya/) | *Saṅgahitena Saṅgahitapadaniddesa* | Included by the Included | 7 |
+| [2.5 Pañcamanaya](2-5-pancamanaya/) | *Asaṅgahitena Asaṅgahitapadaniddesa* | Unincluded by the Unincluded | 55 |
+| [2.6 Chaṭṭhanaya](2-6-chatthanaya/) | *Sampayogavippayogapadaniddesa* | Association and Dissociation | 82 |
+| [2.7 Sattamanaya](2-7-sattamanaya/) | *Sampayuttena Vippayuttapadaniddesa* | Dissociated from the Associated | 13 |
+| [2.8 Aṭṭhamanaya](2-8-atthamanaya/) | *Vippayuttena Sampayuttapadaniddesa* | Associated with the Dissociated | 5 |
+| [2.9 Navamanaya](2-9-navamanaya/) | *Sampayuttena Sampayuttapadaniddesa* | Associated with the Associated | 38 |
+| [2.10 Dasamanaya](2-10-dasamanaya/) | *Vippayuttena Vippayuttapadaniddesa* | Dissociated from the Dissociated | 60 |
+| [2.11 Ekādasamanaya](2-11-ekadasamanaya/) | *Saṅgahitena Sampayuttavippayuttapadaniddesa* | Associated & Dissociated from the Included | 10 |
+| [2.12 Dvādasamanaya](2-12-dvadasamanaya/) | *Sampayuttena Saṅgahitāsaṅgahitapadaniddesa* | Included & Unincluded by the Associated | 35 |
+| [2.13 Terasamanaya](2-13-terasamanaya/) | *Asaṅgahitena Sampayuttavippayuttapadaniddesa* | Associated & Dissociated from the Unincluded | 29 |
+| [2.14 Cuddasamanaya](2-14-cuddasamanaya/) | *Vippayuttena Saṅgahitāsaṅgahitapadaniddesa* | Included & Unincluded by the Dissociated | 67 |
+| **Total** | **1 *Uddesa* + 14 *Nayas* (+ Homage)** | | **643** |
+
+## Core Pāḷi–English Technical Glossary
+
+All sixteen *Dhātukathā* pages follow the consistent `buddhavacana` literal, anti-reification terminology established across the *Dhammasaṅgaṇī*, *Vibhaṅga*, and *Abhidhammatthasaṅgaha*.
+
+| Original Pāḷi | English Gloss | Role in the *Dhātukathā* |
+| --- | --- | --- |
+| `saṅgaha` / `asaṅgaha` | inclusion / non-inclusion | Whether a phenomenon belongs to a `khandha`, `āyatana`, or `dhātu` |
+| `sampayoga` / `vippayoga` | association / dissociation | Whether mental states share arising, ceasing, base, and object |
+| `khandha` / `āyatana` / `dhātu` | collection / sense base / component | The three reference taxonomies (5, 12, and 18) |
+| `naya` / `mātikā` | method / matrix | The 14 combinatorial operations and 5 foundational lists |
+| `asaṅkhata` / `saṅkhata` | unconstructed / mental construction | `nibbāna` (excluded from the 5 `khandha`s, included in `dhammāyatana`/`dhammadhātu`) vs. constructed phenomena |
+| `sabhāga` / `visabhāga` | like-category / unlike-category | Matching vs. non-matching taxonomic classes |
+
+## Opening Homage
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+1\. Homage to that Bhagavā, the Liberated One, the Perfectly Awakened One.
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+1\. Namo tassa Bhagavato Arahato Sammāsambuddhassa.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+1\. 𑀦𑀫𑁄 𑀢𑀲𑁆𑀲 𑀪𑀕𑀯𑀢𑁄 𑀅𑀭𑀳𑀢𑁄 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑁆𑀩𑀼𑀤𑁆𑀥𑀲𑁆𑀲.
+</TabItem>
+<TabItem label="Interlinear">
+1.1 Namo tassa Bhagavato Arahato Sammāsambuddhassa.  
+⏏️(namas) *️⃣🤟🚹⨀④(ta) 🚹⨀④(bhagavant) 🚹⨀④(arahant) 🚹⨀④🆎(sammā+sambuddha)  
+homage | to that | Blessed One | Liberated One | Perfectly Awakened One  
+Homage to that Bhagavā, the Liberated One, the Perfectly Awakened One.
+</TabItem>
+</Tabs>

@@ -1,0 +1,187 @@
+---
+// Unified Ninefold Liberated Individuals Criteria Matrix (Puggalapaññatti 2.1, 2.6, 2.7, 2.8, 2.9, 2.10)
+interface NobleRow {
+  rank: number;
+  pali: string;
+  gloss: string;
+  group: 'self' | 'arahant' | 'trainee' | 'path';
+  awakening: string;
+  vimokkha: string;
+  asavas: string;
+  faculty: string;
+  stage: string;
+}
+
+const NOBLES: NobleRow[] = [
+  {
+    rank: 1,
+    pali: 'Sammāsambuddha',
+    gloss: 'Perfectly awakened one',
+    group: 'self',
+    awakening: 'Self-awakened + omniscience & powers',
+    vimokkha: 'Complete mastery',
+    asavas: 'All exhausted',
+    faculty: 'All perfected',
+    stage: 'Asekkha (Teacher of all)',
+  },
+  {
+    rank: 2,
+    pali: 'Paccekasambuddha',
+    gloss: 'Solitary awakened one',
+    group: 'self',
+    awakening: 'Self-awakened (no omniscience/powers)',
+    vimokkha: 'Complete mastery',
+    asavas: 'All exhausted',
+    faculty: 'Self-perfected',
+    stage: 'Asekkha (Satisfied)',
+  },
+  {
+    rank: 3,
+    pali: 'Ubhatobhāgavimutta',
+    gloss: 'Liberated in both ways',
+    group: 'arahant',
+    awakening: 'Via a teacher',
+    vimokkha: 'Touches 8 vimokkhas bodily',
+    asavas: 'All exhausted',
+    faculty: 'Samādhi + Paññā',
+    stage: 'Arahant fruit (Asekkha)',
+  },
+  {
+    rank: 4,
+    pali: 'Paññāvimutta',
+    gloss: 'Liberated by understanding',
+    group: 'arahant',
+    awakening: 'Via a teacher',
+    vimokkha: 'Does not touch 8 vimokkhas',
+    asavas: 'All exhausted',
+    faculty: 'Paññā predominant',
+    stage: 'Arahant fruit (Asekkha)',
+  },
+  {
+    rank: 5,
+    pali: 'Kāyasakkhī',
+    gloss: 'Bodily witness',
+    group: 'trainee',
+    awakening: 'Via a teacher',
+    vimokkha: 'Touches 8 vimokkhas bodily',
+    asavas: 'Some exhausted',
+    faculty: 'Samādhi predominant',
+    stage: 'Sekkha (6 middle stages)',
+  },
+  {
+    rank: 6,
+    pali: 'Diṭṭhippatta',
+    gloss: 'Attained to view',
+    group: 'trainee',
+    awakening: 'Via a teacher',
+    vimokkha: 'Does not touch 8 vimokkhas',
+    asavas: 'Some exhausted (clear paññā)',
+    faculty: 'Paññā predominant',
+    stage: 'Sekkha (Fruit of Dhammānusārī)',
+  },
+  {
+    rank: 7,
+    pali: 'Saddhāvimutta',
+    gloss: 'Liberated by confidence',
+    group: 'trainee',
+    awakening: 'Via a teacher',
+    vimokkha: 'Does not touch 8 vimokkhas',
+    asavas: 'Some exhausted (less than #6)',
+    faculty: 'Saddhā predominant',
+    stage: 'Sekkha (Fruit of Saddhānusārī)',
+  },
+  {
+    rank: 8,
+    pali: 'Dhammānusārī',
+    gloss: 'Follower of the teaching',
+    group: 'path',
+    awakening: 'Via a teacher',
+    vimokkha: '—',
+    asavas: 'Abandoning first 3 bonds',
+    faculty: 'Paññā predominant',
+    stage: 'Stream-entry Path → #6 in fruit',
+  },
+  {
+    rank: 9,
+    pali: 'Saddhānusārī',
+    gloss: 'Follower by confidence',
+    group: 'path',
+    awakening: 'Via a teacher',
+    vimokkha: '—',
+    asavas: 'Abandoning first 3 bonds',
+    faculty: 'Saddhā predominant',
+    stage: 'Stream-entry Path → #7 in fruit',
+  },
+];
+---
+
+<div class="ni-matrix-wrap not-content" tabindex="0" role="region" aria-label="Ninefold Liberated Individuals Criteria Matrix">
+  <table class="ni-matrix">
+    <thead>
+      <tr>
+        <th class="ni-rank">#</th>
+        <th class="ni-left">Liberated Individual</th>
+        <th class="ni-left">Awakening Source</th>
+        <th class="ni-left">Eight Vimokkhas</th>
+        <th class="ni-left">Exhaustion of Āsavas</th>
+        <th class="ni-left">Dominant Faculty</th>
+        <th class="ni-left">Canonical Stage</th>
+      </tr>
+    </thead>
+    <tbody>
+      {NOBLES.map((r) => (
+        <tr class={`ni-g-${r.group}`}>
+          <td class="ni-rank">{r.rank}</td>
+          <td class="ni-left"><strong>{r.pali}</strong><br /><span class="ni-gloss">{r.gloss}</span></td>
+          <td class="ni-left">{r.awakening}</td>
+          <td class="ni-left">{r.vimokkha}</td>
+          <td class="ni-left">{r.asavas}</td>
+          <td class="ni-left">{r.faculty}</td>
+          <td class="ni-left">{r.stage}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+
+<style is:global>
+.ni-matrix-wrap {
+  overflow-x: auto;
+  margin: 1.25rem 0 1.5rem;
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 0.5rem;
+  background: var(--sl-color-bg);
+  font-family: var(--sl-font);
+  color: var(--sl-color-text);
+}
+.ni-matrix {
+  display: table;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.75rem;
+  line-height: 1.32;
+  margin: 0;
+}
+.ni-matrix th,
+.ni-matrix td {
+  border-right: 1px solid var(--sl-color-hairline);
+  border-bottom: 1px solid var(--sl-color-hairline);
+  padding: 0.34rem 0.5rem;
+  vertical-align: middle;
+}
+.ni-matrix thead th {
+  background: var(--sl-color-bg-nav);
+  color: var(--sl-color-white);
+  font-weight: 600;
+  white-space: nowrap;
+  text-align: left;
+}
+.ni-matrix .ni-rank { text-align: center; font-weight: 700; white-space: nowrap; width: 2.2rem; }
+.ni-matrix .ni-left { text-align: left; white-space: nowrap; }
+.ni-matrix .ni-gloss { font-size: 0.68rem; color: var(--sl-color-gray-2); font-weight: 400; }
+.ni-matrix tr.ni-g-self td:first-child { background: color-mix(in srgb, #9333ea 18%, transparent); }
+.ni-matrix tr.ni-g-arahant td:first-child { background: color-mix(in srgb, #16a34a 18%, transparent); }
+.ni-matrix tr.ni-g-trainee td:first-child { background: color-mix(in srgb, #2563eb 16%, transparent); }
+.ni-matrix tr.ni-g-path td:first-child { background: color-mix(in srgb, #d97706 16%, transparent); }
+</style>

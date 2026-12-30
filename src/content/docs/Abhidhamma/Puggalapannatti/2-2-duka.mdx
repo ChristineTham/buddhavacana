@@ -1,0 +1,1695 @@
+---
+title: "2.2 Dukapuggalapaññatti — Group of Twos"
+description: "Dukapuggalapaññatti of the *Puggalapaññatti* (*31Pu/2/2.2*): 26 pairs of individuals (47 units)."
+sidebar:
+  label: "2.2 Duka (2s)"
+  order: 703
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+
+Source text: *31Pu/2/2.2* (*World Tipiṭaka Edition*).
+
+## Overview of 2.2 Duka (2s)
+
+Analyses twenty-six contrasting pairs of individuals: nine unwholesome character pairs (anger/grudge, disparagement/domineering, envy/stinginess, fraud/deceit, shamelessness/recklessness, obstinacy/bad friends, unguarded senses/immoderation, muddled awareness/non-comprehension, failed ethics/failed view), internal vs. external bonds, their nine wholesome counterparts, and seven relational dyads (rare people, hard/easy to satisfy, increasing/non-increasing `āsava`s, inclination, and satisfied/satisfier).
+
+```mermaid
+flowchart LR
+    subgraph U["Unwholesome Pairs (221–238)"]
+        U1["Anger & Grudge · Disparaging & Domineering"]
+        U2["Envy & Stinginess · Fraud & Deceit"]
+        U3["Shameless & Reckless · Obstinate & Bad Friends"]
+        U4["Unguarded Senses & Immoderate · Muddled Sati & Non-comprehending"]
+        U5["Failing in Sīla & View"]
+    end
+    subgraph B["Bonds (239–240)"]
+        B1["5 Lower Bonds (Internal) vs. 5 Higher Bonds (External)"]
+    end
+    subgraph W["Wholesome Pairs (241–258)"]
+        W1["Angerless & Non-grudge · Non-disparaging & Non-domineering"]
+        W2["Unenvying & Unstingy · Unfraudulent & Undeceitful"]
+        W3["Conscientious & Scrupulous · Amenable & Good Friends"]
+        W4["Guarded Senses & Moderate · Established Sati & Comprehending"]
+        W5["Accomplished in Sīla & View"]
+    end
+    subgraph S["Special Dyads (259–266)"]
+        S1["Rare · Hard/Easy to Satisfy · Āsavas · Inclination · Satisfied/Satisfier"]
+    end
+    U --> B --> W --> S
+```
+
+```mermaid
+classDiagram
+    class UnwholesomeDyads_1_to_9 {
+        +1 Anger & Grudge
+        +2 Disparagement & Domineering
+        +3 Envy & Stinginess
+        +4 Fraudulence & Deceit
+        +5 Shamelessness & Recklessness
+        +6 Obstinacy & Bad Friends
+        +7 Unguarded Senses & Immoderation
+        +8 Muddled Sati & Non-comprehension
+        +9 Failing in Sila & Failing in View
+    }
+    class BondPivot_10 {
+        +Internal Bonds : 5 lower sannojanas
+        +External Bonds : 5 higher sannojanas
+    }
+    class WholesomeDyads_11_to_19 {
+        +11 Angerless & Non-grudge
+        +12 Non-disparaging & Non-domineering
+        +13 Unenvying & Unstingy
+        +14 Unfraudulent & Undeceitful
+        +15 Conscientious & Scrupulous
+        +16 Amenable & Good Friends
+        +17 Guarded Senses & Moderation
+        +18 Established Sati & Comprehension
+        +19 Accomplished in Sila & View
+    }
+    class SpecialRelationalDyads_20_to_26 {
+        +20 Rare : benefactor & grateful
+        +21-22 Hard vs Easy to satisfy
+        +23-24 Asavas increasing vs non-increasing
+        +25 Inferior vs Superior inclination
+        +26 Satisfied vs Satisfier of others
+    }
+    UnwholesomeDyads_1_to_9 <--> WholesomeDyads_11_to_19 : exact mirror symmetry
+    UnwholesomeDyads_1_to_9 --> BondPivot_10
+    BondPivot_10 --> WholesomeDyads_11_to_19
+    WholesomeDyads_11_to_19 --> SpecialRelationalDyads_20_to_26
+```
+
+### Complete 26-Pair Mirror Table
+
+#### Mirror Pairs 1–9 vs. 11–19 (with Pair 10 Bond Pivot)
+
+| Unwholesome Pair (Units 221–238) | Wholesome Counterpart (Units 241–258) | Ethical Axis |
+| --- | --- | --- |
+| 1. Angry & Grudge-bearing (`kodhana`, `upanāhī`) | 11. Angerless & Non-grudge-bearing | Acute vs. stored hostility |
+| 2. Disparaging & Domineering (`makkhī`, `paḷāsī`) | 12. Non-disparaging & Non-domineering | Belittling vs. presumptuous rivalry |
+| 3. Envious & Stingy (`issukī`, `maccharī`) | 13. Unenvying & Unstingy | Resenting others' gain vs. 5 kinds of stinginess |
+| 4. Fraudulent & Deceitful (`saṭha`, `māyāvī`) | 14. Unfraudulent & Undeceitful | Pretentious trickery vs. concealing misconduct |
+| 5. Shameless & Reckless (`ahirika`, `anottappī`) | 15. Conscientious & Scrupulous (`hirimā`, `ottappī`) | Absence vs. presence of moral restraint |
+| 6. Obstinate & Bad Friends (`dubbaca`, `pāpamitta`) | 16. Amenable & Good Friends (`suvaca`, `kalyāṇamitta`) | Admonishability & companionship |
+| 7. Unguarded Senses & Immoderate in Eating | 17. Guarded Sense Doors & Moderate in Eating | Sensory & physical discipline |
+| 8. Muddled `sati` & Lacking Clear Comprehension | 18. Established `sati` & Clearly Comprehending | Presence & clarity of awareness |
+| 9. Failing in `sīla` & Failing in View | 19. Accomplished in `sīla` & Accomplished in View | Conduct & doctrinal foundations |
+| **10. Internal vs. External Bonds (Units 239–240)** | **5 lower `saññojana`s vs. 5 higher `saññojana`s** | **Structural pivot between unwholesome & wholesome** |
+
+#### Special Relational Dyads (Pairs 20–26, Units 259–266)
+
+| Pair | Unit | First Individual | Second Individual |
+| --- | ---: | --- | --- |
+| 20. Rare in the world | 259 | One who initiates kindness (*pubbakārī*) | One who is grateful and thankful (*kataññū katavedī*) |
+| 21. Hard to satisfy | 260 | One who hoards whatever they obtain | One who squanders whatever they obtain |
+| 22. Easy to satisfy | 261 | One who does not hoard what they obtain | One who does not squander what they obtain |
+| 23. `Āsava`s increase | 262 | Remorse over what does not warrant remorse | No remorse over what warrants remorse |
+| 24. `Āsava`s do not increase | 263 | No remorse over what does not warrant remorse | Remorse over what warrants remorse |
+| 25. Inclination (*adhimutti*) | 264–265 | Inferior: immoral associating with immoral | Superior: ethical associating with ethical |
+| 26. Satisfaction (*titta*) | 266 | Satisfied (*paccekasambuddha*s & `arahant` disciples) | Satisfied & satisfies others (`sammāsambuddha`) |
+
+## Translated Text
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+(45.)
+
+221\. And what `puggala` (individual) is an angry person? Therein, what is anger? Whatever is anger, getting angry, the state of being angry, aversion, being averse, the state of being averse, malice, being malicious, the state of being malicious, hostility, opposition, fierceness, abruptness, and displeasure of `citta` (mind)—this is called anger. A person in whom this anger is unabandoned—this person is called “an angry person”.
+
+(46.)
+
+222\. And what `puggala` is a grudge-bearing person? Therein, what is holding a grudge? At the earlier time there is anger; at the later time there is holding a grudge. Whatever is such holding a grudge, harbouring resentment, the state of harbouring resentment, storing up, setting down, fixing firmly, continually tying together, binding persistently, and hardening of anger—this is called holding a grudge. A person in whom this grudge is unabandoned—this person is called “a grudge-bearing person”.
+
+(47.)
+
+223\. And what `puggala` is a disparaging person? Therein, what is disparagement? Whatever is disparagement, belittling, the state of belittling, callousness, and callous conduct—this is called disparagement. A person in whom this disparagement is unabandoned—this person is called “a disparaging person”.
+
+(48.)
+
+224\. And what `puggala` is a domineering person? Therein, what is domineering? Whatever is domineering, competing presumptuously, the state of competing presumptuously, rivalry, grounds for dispute, yoking oneself as an equal, and refusal to yield—this is called domineering. A person in whom this domineering is unabandoned—this person is called “a domineering person”.
+
+(49.)
+
+225\. And what `puggala` is an envious person? Therein, what is envy? Whatever is envy, envying, the state of envying, jealousy, being jealous, and the state of being jealous at the gains, honour, respect, reverence, homage, and offerings received by others—this is called envy. A person in whom this envy is unabandoned—this person is called “an envious person”.
+
+(50.)
+
+226\. And what `puggala` is a stingy person? Therein, what is stinginess? Five kinds of stinginess—stinginess regarding dwellings, stinginess regarding supporting families, stinginess regarding gains, stinginess regarding praise, and stinginess regarding teachings. Whatever is such stinginess, being stingy, the state of being stingy, avarice, meanness, sour-facedness, and tight-fistedness of `citta`—this is called stinginess. A person in whom this stinginess is unabandoned—this person is called “a stingy person”.
+
+(51.)
+
+227\. And what `puggala` is a fraudulent person? Therein, what is fraudulence? Here a certain person is fraudulent and thoroughly fraudulent. Whatever therein is fraud, fraudulence, trickery, harshness, crookedness, pretentiousness, and boasting—this is called fraudulence. A person in whom this fraudulence is unabandoned—this person is called “a fraudulent person”.
+
+(52.)
+
+228\. And what `puggala` is a deceitful person? Therein, what is deceit? Here a certain person, having engaged in bodily misconduct, verbal misconduct, and mental misconduct, forms an bad wish in order to conceal it: they wish, “May no one know me”; they think, “May no one know me”; they speak, “May no one know me”; they act with the body, “May no one know me”. Whatever is such deceit, deceitfulness, overreaching, cheating, trickery, evasion, dodging, hiding, concealing, covering over, disguising, keeping unclear, keeping unexposed, covering up, and crooked behaviour—this is called deceit. A person in whom this deceit is unabandoned—this person is called “a deceitful person”.
+
+(53.)
+
+229\. And what `puggala` is a shameless person? Therein, what is shamelessness? Not feeling ashamed of what one ought to be ashamed of, not feeling ashamed of committing bad, unwholesome states—this is called shamelessness. A person endowed with this shamelessness is “a shameless person”.
+
+(54.)
+
+230\. And what `puggala` is a reckless person? Therein, what is recklessness? Not fearing the consequences of what one ought to fear, not fearing the consequences of committing bad, unwholesome states—this is called recklessness. A person endowed with this recklessness is “a reckless person”.
+
+(55.)
+
+231\. And what `puggala` is an obstinate person? Therein, what is obstinacy? When spoken to in accordance with the teaching, obstinacy, intractability, being hard to admonish, taking the opposite stance, delighting in contradiction, disrespect, irreverence, lack of deference, and lack of courtesy—this is called obstinacy. A person endowed with this obstinacy is “an obstinate person”.
+
+(56.)
+
+232\. And what `puggala` is a person with bad friends? Therein, what is having bad friends? Associating with, resorting to, keeping company with, frequenting, attending upon, being devoted to, being attached to, and leaning towards individuals who lack `saddhā` (confidence), lack `sīla` (ethical conduct), have little learning, are stingy, and lack `paññā` (understanding)—this is called having bad friends. A person endowed with this bad friendship is “a person with bad friends”.
+
+(57.)
+
+233\. And what `puggala` is one unguarded in the sense doors? Therein, what is being unguarded in the sense doors? Here a certain person, having seen a visible `rūpa` (form) with the eye, seizes on its sign and seizes on its features; since, if they dwell leaving the eye `indriya` (faculty) unrestrained, bad, unwholesome states of covetousness and distress would flow in upon them, they do not practise for its restraint, do not guard the eye `indriya`, and do not undertake restraint of the eye `indriya`. Having heard a sound with the ear … having smelled an odour with the nose … having tasted a flavour with the tongue … having touched a tangible with the body … having cognised a mental phenomenon with the mind, they seize on its sign and seize on its features; since, if they dwell leaving the mind `indriya` unrestrained, bad, unwholesome states of covetousness and distress would flow in upon them, they do not practise for its restraint, do not guard the mind `indriya`, and do not undertake restraint of the mind `indriya`. Whatever is this non-guarding, non-protection, non-watchfulness, and non-restraint of these six `indriya`s—this is called being unguarded in the sense doors. A person endowed with this lack of guarding in the sense doors is “one unguarded in the sense doors”.
+
+(58.)
+
+234\. And what `puggala` is one immoderate in eating? Therein, what is immoderation in eating? Here a certain person takes food without reflection and unwisely, for amusement, for intoxication, for adornment, and for beautification; whatever therein is discontent, immoderation, and lack of reflection regarding food—this is called immoderation in eating. A person endowed with this immoderation in eating is “one immoderate in eating”.
+
+(59.)
+
+235\. And what `puggala` is one of muddled `sati` (awareness)? Therein, what is muddled `sati`? Whatever is lack of `sati`, non-recollection, non-remembrance, forgetfulness, inability to recall, inability to retain, superficiality, and obliviousness—this is called muddled `sati`. A person endowed with this muddled `sati` is “one of muddled `sati`”.
+
+(60.)
+
+236\. And what `puggala` is one lacking clear comprehension? Therein, what is lack of clear comprehension? Whatever is not knowing, not seeing, non-breakthrough, non-awakening, non-comprehension, non-penetration, failure to grasp, failure to fathom, failure to consider, failure to review, failure to experience directly, foolishness, childishness, lack of clear comprehension, delusion, infatuation, bewilderment, `avijjā` (ignorance), the flood of `avijjā`, the yoke of `avijjā`, the underlying tendency of `avijjā`, the obsession of `avijjā`, the bolt of `avijjā`, delusion, the unwholesome root—this is called lack of clear comprehension. A person endowed with this lack of clear comprehension is “one lacking clear comprehension”.
+
+(61.)
+
+237\. And what `puggala` is one failing in `sīla`? Therein, what is failure in `sīla`? Bodily transgression, verbal transgression, and bodily-and-verbal transgression—this is called failure in `sīla`. All unethical conduct is failure in `sīla`. A person endowed with this failure in `sīla` is “one failing in `sīla`”.
+
+(62.)
+
+238\. And what `puggala` is one failing in view? Therein, what is failure in view? “There is nothing given, nothing offered, nothing sacrificed; there is no fruit or `vipāka` (resultant) of good and bad actions; there is no this world, no other world; there is no mother, no father; there are no spontaneously reborn beings; there are no `samaṇa`s (wanderer) and brahmins in the world who have gone rightly and practised rightly, who declare this world and the other world having realised them for themselves through direct knowledge.” Whatever is such view, holding of views, thicket of views, wilderness of views, wriggling of views, vacillation of views, `saññojana` (bond) of views, seizure, fixation, insistence, misapprehension, wrong path, false course, falsity, sectarian ground, and inverted grasp—this is called failure in view. All wrong view is failure in view. A person endowed with this failure in view is “one failing in view”.
+
+(63.)
+
+239\. And what `puggala` is one with internal `saññojana`s? A person in whom the five lower `saññojana`s are unabandoned—this person is called “one with internal `saññojana`s”.
+
+(64.)
+
+240\. And what `puggala` is one with external `saññojana`s? A person in whom the five higher `saññojana`s are unabandoned—this person is called “one with external `saññojana`s”.
+
+(65.)
+
+241\. And what `puggala` is an angerless person? Therein, what is anger? Whatever is anger, getting angry, the state of being angry, aversion, being averse, the state of being averse, malice, being malicious, the state of being malicious, hostility, opposition, fierceness, abruptness, and displeasure of `citta`—this is called anger. A person in whom this anger is abandoned—this person is called “an angerless person”.
+
+(66.)
+
+242\. And what `puggala` is a non-grudge-bearing person? Therein, what is holding a grudge? At the earlier time there is anger; at the later time there is holding a grudge; whatever is such holding a grudge, harbouring resentment, the state of harbouring resentment, storing up, setting down, fixing firmly, continually tying together, binding persistently, and hardening of anger—this is called holding a grudge. A person in whom this grudge is abandoned—this person is called “a non-grudge-bearing person”.
+
+(67.)
+
+243\. And what `puggala` is a non-disparaging person? Therein, what is disparagement? Whatever is disparagement, belittling, the state of belittling, callousness, and callous conduct—this is called disparagement. A person in whom this disparagement is abandoned—this person is called “a non-disparaging person”.
+
+(68.)
+
+244\. And what `puggala` is a non-domineering person? Therein, what is domineering? Whatever is domineering, competing presumptuously, the state of competing presumptuously, rivalry, grounds for dispute, yoking oneself as an equal, and refusal to yield—this is called domineering. A person in whom this domineering is abandoned—this person is called “a non-domineering person”.
+
+(69.)
+
+245\. And what `puggala` is an unenvying person? Therein, what is envy? Whatever is envy, envying, the state of envying, jealousy, being jealous, and the state of being jealous at the gains, honour, respect, reverence, homage, and offerings received by others—this is called envy. A person in whom this envy is abandoned—this person is called “an unenvying person”.
+
+(70.)
+
+246\. And what `puggala` is an unstingy person? Therein, what is stinginess? Five kinds of stinginess—stinginess regarding dwellings, stinginess regarding supporting families, stinginess regarding gains, stinginess regarding praise, and stinginess regarding teachings. Whatever is such stinginess, being stingy, the state of being stingy, avarice, meanness, sour-facedness, and tight-fistedness of `citta`—this is called stinginess. A person in whom this stinginess is abandoned—this person is called “an unstingy person”.
+
+(71.)
+
+247\. And what `puggala` is an unfraudulent person? Therein, what is fraudulence? Here a certain person is fraudulent and thoroughly fraudulent. Whatever therein is fraud, fraudulence, trickery, harshness, crookedness, pretentiousness, and boasting—this is called fraudulence. A person in whom this fraudulence is abandoned—this person is called “an unfraudulent person”.
+
+(72.)
+
+248\. And what `puggala` is an undeceitful person? Therein, what is deceit? Here a certain person, having engaged in bodily misconduct, verbal misconduct, and mental misconduct, forms an bad wish in order to conceal it: they wish, “May no one know me”; they think, “May no one know me”; they speak, “May no one know me”; they act with the body, “May no one know me”. Whatever is such deceit, deceitfulness, overreaching, cheating, trickery, evasion, dodging, hiding, concealing, covering over, disguising, keeping unclear, keeping unexposed, covering up, and crooked behaviour—this is called deceit. A person in whom this deceit is abandoned—this person is called “an undeceitful person”.
+
+(73.)
+
+249\. And what `puggala` is a conscientious person? Therein, what is conscience? Feeling ashamed of what one ought to be ashamed of, feeling ashamed of committing bad, unwholesome states—this is called conscience. A person endowed with this conscience is “a conscientious person”.
+
+(74.)
+
+250\. And what `puggala` is a scrupulous person? Therein, what is scruple? Fearing the consequences of what one ought to fear, fearing the consequences of committing bad, unwholesome states—this is called scruple. A person endowed with this scruple is “a scrupulous person”.
+
+(75.)
+
+251\. And what `puggala` is an amenable person? Therein, what is amenability? When spoken to in accordance with the teaching, amenability, tractability, being easy to admonish, not taking the opposite stance, not delighting in contradiction, respect, reverence, deference, and courtesy—this is called amenability. A person endowed with this amenability is “an amenable person”.
+
+(76.)
+
+252\. And what `puggala` is a person with good friends? Therein, what is having good friends? Associating with, resorting to, keeping company with, frequenting, attending upon, being devoted to, being attached to, and leaning towards individuals who have `saddhā`, observe `sīla`, have great learning, are generous, and have `paññā`—this is called having good friends. A person endowed with this good friendship is “a person with good friends”.
+
+(77.)
+
+253\. And what `puggala` is one guarded in the sense doors? Therein, what is being guarded in the sense doors? Here a certain person, having seen a visible `rūpa` with the eye, does not seize on its sign and does not seize on its features; since, if they dwell leaving the eye `indriya` unrestrained, bad, unwholesome states of covetousness and distress would flow in upon them, they practise for its restraint, guard the eye `indriya`, and undertake restraint of the eye `indriya`. Having heard a sound with the ear … having smelled an odour with the nose … having tasted a flavour with the tongue … having touched a tangible with the body … having cognised a mental phenomenon with the mind, they do not seize on its sign and do not seize on its features; since, if they dwell leaving the mind `indriya` unrestrained, bad, unwholesome states of covetousness and distress would flow in upon them, they practise for its restraint, guard the mind `indriya`, and undertake restraint of the mind `indriya`. Whatever is this guarding, protection, watchfulness, and restraint of these six `indriya`s—this is called being guarded in the sense doors. A person endowed with this guarding in the sense doors is “one guarded in the sense doors”.
+
+(78.)
+
+254\. And what `puggala` is one moderate in eating? Therein, what is moderation in eating? Here a certain person takes food reflecting wisely: “Neither for amusement, nor for intoxication, nor for adornment, nor for beautification; only for the maintenance and sustenance of this body, for keeping it from harm, and for supporting `brahmacariya` (the optimal life). Thus I shall end old feeling and not produce new feeling, and there will be maintenance for me, blamelessness, and living in comfort.” Whatever therein is contentment, moderation, and reflection regarding food—this is called moderation in eating. A person endowed with this moderation in eating is “one moderate in eating”.
+
+(79.)
+
+255\. And what `puggala` is one with established `sati`? Therein, what is `sati`? Whatever is `sati`, recollection, remembrance, keeping in mind, bearing in mind, non-superficiality, non-forgetfulness, `sati`, the `sati` `indriya`, the power of `sati`, and right `sati`—this is called `sati`. A person endowed with this `sati` is “one with established `sati`”.
+
+(80.)
+
+256\. And what `puggala` is one clearly comprehending? Therein, what is clear comprehension? Whatever is `paññā`, understanding, investigation, thorough investigation, investigation of phenomena, discernment, discrimination, differentiation, erudition, proficiency, subtlety, analysis, reflection, scrutiny, breadth, sagacity, guidance, insight, clear comprehension, goad, `paññā`, the `paññā` `indriya`, the power of `paññā`, the sword of `paññā`, the palace of `paññā`, the light of `paññā`, the lustre of `paññā`, the lamp of `paññā`, the jewel of `paññā`, non-delusion, investigation of phenomena, and right view—this is called clear comprehension. A person endowed with this clear comprehension is “one clearly comprehending”.
+
+(81.)
+
+257\. And what `puggala` is one accomplished in `sīla`? Therein, what is accomplishment in `sīla`? Bodily non-transgression, verbal non-transgression, and bodily-and-verbal non-transgression—this is called accomplishment in `sīla`. All restraint of `sīla` is accomplishment in `sīla`. A person endowed with this accomplishment in `sīla` is “one accomplished in `sīla`”.
+
+(82.)
+
+258\. And what `puggala` is one accomplished in view? Therein, what is accomplishment in view? “There is what is given, there is what is offered, there is what is sacrificed; there is fruit and `vipāka` of good and bad actions; there is this world, there is the other world; there is mother, there is father; there are spontaneously reborn beings; there are `samaṇa`s and brahmins in the world who have gone rightly and practised rightly, who declare this world and the other world having realised them for themselves through direct knowledge.” Whatever is such `paññā`, understanding … non-delusion, investigation of phenomena, and right view—this is called accomplishment in view. All right view is accomplishment in view. A person endowed with this accomplishment in view is “one accomplished in view”.
+
+(83.)
+
+259\. What two `puggala`s are rare in the world? One who initiates kindness, and one who is grateful and thankful—these two individuals are rare in the world.
+
+(84.)
+
+260\. What two `puggala`s are hard to satisfy? One who hoards whatever they obtain, and one who squanders whatever they obtain—these two individuals are “hard to satisfy”.
+
+(85.)
+
+261\. What two `puggala`s are easy to satisfy? One who does not hoard whatever they obtain, and one who does not squander whatever they obtain—these two individuals are “easy to satisfy”.
+
+(86.)
+
+262\. Of what two `puggala`s do the `āsava`s (defilements) increase? One who feels scrupulous remorse over what does not warrant remorse, and one who feels no remorse over what warrants remorse—of these two individuals the `āsava`s increase.
+
+(87.)
+
+263\. Of what two `puggala`s do the `āsava`s not increase? One who feels no remorse over what does not warrant remorse, and one who feels remorse over what warrants remorse—of these two individuals the `āsava`s do not increase.
+
+(88.)
+
+264\. And what `puggala` is one of inferior inclination? Here a certain person lacks `sīla` and is of bad character, and they associate with, frequent, and wait upon another who lacks `sīla` and is of bad character—this person is called “one of inferior inclination”.
+
+(89.)
+
+265\. And what `puggala` is one of superior inclination? Here a certain person observes `sīla` and is of good character, and they associate with, frequent, and wait upon another who observes `sīla` and is of good character—this person is called “one of superior inclination”.
+
+(90.)
+
+266\. And what `puggala` is one who is satisfied? Solitary awakened ones and the liberated disciples of the Tathāgata are satisfied. A perfectly awakened one is both satisfied and one who satisfies others.
+
+267\. Exposition of the Group of Twos.
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+(45.)
+
+221\. Katamo ca puggalo kodhano? Tattha katamo kodho? Yo kodho kujjhanā kujjhitattaṁ doso dussanā dussitattaṁ byāpatti byāpajjanā byāpajjitattaṁ virodho paṭivirodho caṇḍikkaṁ asuropo anattamanatā cittassa— ayaṁ vuccati kodho. Yassa puggalassa ayaṁ kodho appahīno— ayaṁ vuccati puggalo “kodhano”.
+
+(46.)
+
+222\. Katamo ca puggalo upanāhī? Tattha katamo upanāho? Pubbakālaṁ kodho aparakālaṁ upanāho. Yo evarūpo upanāho upanayhanā upanayhitattaṁ aṭṭhapanā ṭhapanā saṇṭhapanā anusaṁsandanā anuppabandhanā daḷhīkammaṁ kodhassa— ayaṁ vuccati upanāho. Yassa puggalassa ayaṁ upanāho appahīno— ayaṁ vuccati puggalo “upanāhī”.
+
+(47.)
+
+223\. Katamo ca puggalo makkhī? Tattha katamo makkho? Yo makkho makkhāyanā makkhāyitattaṁ niṭṭhuriyaṁ niṭṭhuriyakammaṁ— ayaṁ vuccati makkho. Yassa puggalassa ayaṁ makkho appahīno— ayaṁ vuccati puggalo “makkhī”.
+
+(48.)
+
+224\. Katamo ca puggalo paḷāsī? Tattha katamo paḷāso? Yo paḷāso paḷāsāyanā paḷāsāyitattaṁ paḷāsāhāro vivādaṭṭhānaṁ yugaggāho appaṭinissaggo— ayaṁ vuccati paḷāso. Yassa puggalassa ayaṁ paḷāso appahīno— ayaṁ vuccati puggalo “paḷāsī”.
+
+(49.)
+
+225\. Katamo ca puggalo issukī? Tattha katamā issā? Yā paralābhasakkāragarukāramānanavandanapūjanāsu issā issāyanā issāyitattaṁ usūyā usūyanā usūyitattaṁ— ayaṁ vuccati issā. Yassa puggalassa ayaṁ issā appahīnā— ayaṁ vuccati puggalo “issukī”.
+
+(50.)
+
+226\. Katamo ca puggalo maccharī? Tattha katamaṁ macchariyaṁ? Pañca macchariyāni— āvāsamacchariyaṁ, kulamacchariyaṁ, lābhamacchariyaṁ, vaṇṇamacchariyaṁ, dhammamacchariyaṁ. Yaṁ evarūpaṁ maccheraṁ maccharāyanā maccharāyitattaṁ vevicchaṁ kadariyaṁ kaṭukañcukatā aggahitattaṁ cittassa— idaṁ vuccati macchariyaṁ. Yassa puggalassa idaṁ macchariyaṁ appahīnaṁ— ayaṁ vuccati puggalo “maccharī”.
+
+(51.)
+
+227\. Katamo ca puggalo saṭho? Tattha katamaṁ sāṭheyyaṁ? Idhekacco saṭho hoti parisaṭho. Yaṁ tattha saṭhaṁ saṭhatā sāṭheyyaṁ kakkaratā kakkariyaṁ parikkhattatā pārikkhattiyaṁ— idaṁ vuccati sāṭheyyaṁ. Yassa puggalassa idaṁ sāṭheyyaṁ appahīnaṁ— ayaṁ vuccati puggalo “saṭho”.
+
+(52.)
+
+228\. Katamo ca puggalo māyāvī? Tattha katamā māyā? Idhekacco kāyena duccaritaṁ caritvā vācāya duccaritaṁ caritvā manasā duccaritaṁ caritvā tassa paṭicchādanahetu pāpikaṁ icchaṁ paṇidahati— “mā maṁ jaññā”ti icchati, “mā maṁ jaññā”ti saṅkappati “mā maṁ jaññā”ti vācaṁ bhāsati, “mā maṁ jaññā”ti kāyena parakkamati. Yā evarūpā māyā māyāvitā accāsarā vañcanā nikati vikiraṇā pariharaṇā gūhanā parigūhanā chādanā paṭicchādanā anuttānīkammaṁ anāvikammaṁ vocchādanā pāpakiriyā— ayaṁ vuccati māyā. Yassa puggalassa ayaṁ māyā appahīnā— ayaṁ vuccati puggalo “māyāvī”.
+
+(53.)
+
+229\. Katamo ca puggalo ahiriko? Tattha katamaṁ ahirikaṁ? Yaṁ na hirīyati hiriyitabbena na hirīyati pāpakānaṁ akusalānaṁ dhammānaṁ samāpattiyā— idaṁ vuccati ahirikaṁ. Iminā ahirikena samannāgato puggalo “ahiriko”.
+
+(54.)
+
+230\. Katamo ca puggalo anottappī? Tattha katamaṁ anottappaṁ? Yaṁ na ottappati ottappitabbena na ottappati pāpakānaṁ akusalānaṁ dhammānaṁ samāpattiyā— idaṁ vuccati anottappaṁ. Iminā anottappena samannāgato puggalo “anottappī”.
+
+(55.)
+
+231\. Katamo ca puggalo dubbaco? Tattha katamā dovacassatā? Sahadhammike vuccamāne dovacassāyaṁ dovacassiyaṁ dovacassatā vippaṭikulaggāhitā vipaccanīkasātatā anādariyaṁ anādariyatā agāravatā appatissavatā— ayaṁ vuccati dovacassatā. Imāya dovacassatāya samannāgato puggalo “dubbaco”.
+
+(56.)
+
+232\. Katamo ca puggalo pāpamitto? Tattha katamā pāpamittatā? Ye te puggalā assaddhā dussīlā appassutā maccharino duppaññā, yā tesaṁ sevanā nisevanā saṁsevanā bhajanā sambhajanā bhatti sambhatti sampavaṅkatā— ayaṁ vuccati pāpamittatā. Imāya pāpamittatāya samannāgato puggalo “pāpamitto”.
+
+(57.)
+
+233\. Katamo ca puggalo indriyesu aguttadvāro? Tattha katamā indriyesu aguttadvāratā? Idhekacco puggalo cakkhunā rūpaṁ disvā nimittaggāhī hoti anubyañjanaggāhī; yatvādhikaraṇamenaṁ cakkhundriyaṁ asaṁvutaṁ viharantaṁ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṁ, tassa saṁvarāya na paṭipajjati, na rakkhati cakkhundriyaṁ, cakkhundriye na saṁvaraṁ āpajjati. Sotena saddaṁ sutvā…pe… ghānena gandhaṁ ghāyitvā…pe… jivhāya rasaṁ sāyitvā…pe… kāyena phoṭṭhabbaṁ phusitvā…pe… manasā dhammaṁ viññāya nimittaggāhī hoti anubyañjanaggāhī; yatvādhikaraṇamenaṁ manindriyaṁ asaṁvutaṁ viharantaṁ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṁ, tassa saṁvarāya na paṭipajjati, na rakkhati manindriyaṁ, manindriye na saṁvaraṁ āpajjati. Yā imesaṁ channaṁ indriyānaṁ agutti agopanā anārakkho asaṁvaro— ayaṁ vuccati indriyesu aguttadvāratā. Imāya indriyesu aguttadvāratāya samannāgato puggalo “indriyesu aguttadvāro”.
+
+(58.)
+
+234\. Katamo ca puggalo bhojane amattaññū? Tattha katamā bhojane amattaññutā? Idhekacco puggalo appaṭisaṅkhā ayoniso āhāraṁ āhāreti davāya madāya maṇḍanāya vibhūsanāya, yā tattha asantuṭṭhitā amattaññutā appaṭisaṅkhā bhojane— ayaṁ vuccati bhojane amattaññutā. Imāya bhojane amattaññutāya samannāgato puggalo “bhojane amattaññū”.
+
+(59.)
+
+235\. Katamo ca puggalo muṭṭhassati? Tattha katamaṁ muṭṭhassaccaṁ? Yā assati ananussati appaṭissati assati assaraṇatā adhāraṇatā pilāpanatā sammussanatā— idaṁ vuccati muṭṭhassaccaṁ. Iminā muṭṭhassaccena samannāgato puggalo “muṭṭhassati”.
+
+(60.)
+
+236\. Katamo ca puggalo asampajāno? Tattha katamaṁ asampajaññaṁ? Yaṁ aññāṇaṁ adassanaṁ anabhisamayo ananubodho asambodho appaṭivedho asaṅgāhaṇā apariyogāhaṇā asamapekkhaṇā apaccavekkhaṇā apaccakkhakammaṁ dummejjhaṁ bālyaṁ asampajaññaṁ moho pamoho sammoho avijjā avijjogho avijjāyogo avijjānusayo avijjāpariyuṭṭhānaṁ avijjālaṅgī moho akusalamūlaṁ— idaṁ vuccati asampajaññaṁ. Iminā asampajaññena samannāgato puggalo “asampajāno”.
+
+(61.)
+
+237\. Katamo ca puggalo sīlavipanno? Tattha katamā sīlavipatti? Kāyiko vītikkamo vācasiko vītikkamo kāyikavācasiko vītikkamo— ayaṁ vuccati sīlavipatti. Sabbampi dussilyaṁ sīlavipatti. Imāya sīlavipattiyā samannāgato puggalo “sīlavipanno”.
+
+(62.)
+
+238\. Katamo ca puggalo diṭṭhivipanno? Tattha katamā diṭṭhivipatti? “Natthi dinnaṁ, natthi yiṭṭhaṁ, natthi hutaṁ, natthi sukatadukkaṭānaṁ kammānaṁ phalaṁ vipāko, natthi ayaṁ loko, natthi paro loko, natthi mātā, natthi pitā, natthi sattā opapātikā, natthi loke samaṇabrāhmaṇā sammaggatā sammāpaṭipannā ye imañca lokaṁ parañca lokaṁ sayaṁ abhiññā sacchikatvā pavedentī”ti. Yā evarūpā diṭṭhi diṭṭhigataṁ diṭṭhigahanaṁ diṭṭhikantāro diṭṭhivisūkāyikaṁ diṭṭhivipphanditaṁ diṭṭhisaṁyojanaṁ gāho paṭiggāho abhiniveso parāmāso kummaggo micchāpatho micchattaṁ titthāyatanaṁ vipariyāsaggāho, ayaṁ vuccati diṭṭhivipatti. Sabbāpi micchādiṭṭhi diṭṭhivipatti. Imāya diṭṭhivipattiyā samannāgato puggalo “diṭṭhivipanno”.
+
+(63.)
+
+239\. Katamo ca puggalo ajjhattasaṁyojano? Yassa puggalassa pañcorambhāgiyāni saṁyojanāni appahīnāni— ayaṁ vuccati puggalo “ajjhattasaṁyojano”.
+
+(64.)
+
+240\. Katamo ca puggalo bahiddhāsaṁyojano? Yassa puggalassa pañcuddhambhāgiyāni saṁyojanāni appahīnāni— ayaṁ vuccati puggalo “bahiddhāsaṁyojano”.
+
+(65.)
+
+241\. Katamo ca puggalo akkodhano? Tattha katamo kodho? Yo kodho kujjhanā kujjhitattaṁ doso dussanā dussitattaṁ byāpatti byāpajjanā byāpajjitattaṁ virodho paṭivirodho caṇḍikkaṁ asuropo anattamanatā cittassa— ayaṁ vuccati kodho. Yassa puggalassa ayaṁ kodho pahīno— ayaṁ vuccati puggalo “akkodhano”.
+
+(66.)
+
+242\. Katamo ca puggalo anupanāhī? Tattha katamo upanāho? Pubbakālaṁ kodho aparakālaṁ upanāho yo evarūpo upanāho upanayhanā upanayhitattaṁ aṭṭhapanā ṭhapanā saṇṭhapanā anusaṁsandanā anuppabandhanā daḷhīkammaṁ kodhassa— ayaṁ vuccati upanāho. Yassa puggalassa ayaṁ upanāho pahīno— ayaṁ vuccati puggalo “anupanāhī”.
+
+(67.)
+
+243\. Katamo ca puggalo amakkhī? Tattha katamo makkho? Yo makkho makkhāyanā makkhāyitattaṁ niṭṭhuriyaṁ niṭṭhuriyakammaṁ— ayaṁ vuccati makkho. Yassa puggalassa ayaṁ makkho pahīno— ayaṁ vuccati puggalo “amakkhī”.
+
+(68.)
+
+244\. Katamo ca puggalo apaḷāsī? Tattha katamo paḷāso? Yo paḷāso paḷāsāyanā paḷāsāyitattaṁ paḷāsāhāro vivādaṭṭhānaṁ yugaggāho appaṭinissaggo— ayaṁ vuccati paḷāso. Yassa puggalassa ayaṁ paḷāso pahīno— ayaṁ vuccati puggalo “apaḷāsī”.
+
+(69.)
+
+245\. Katamo ca puggalo anissukī? Tattha katamā issā? Yā paralābhasakkāragarukāramānanavandanapūjanāsu issā issāyanā issāyitattaṁ usūyā usūyanā usūyitattaṁ— ayaṁ vuccati issā. Yassa puggalassa ayaṁ issā pahīnā— ayaṁ vuccati puggalo “anissukī”.
+
+(70.)
+
+246\. Katamo ca puggalo amaccharī? Tattha katamaṁ macchariyaṁ? Pañca macchariyāni— āvāsamacchariyaṁ, kulamacchariyaṁ, lābhamacchariyaṁ, vaṇṇamacchariyaṁ, dhammamacchariyaṁ. Yaṁ evarūpaṁ maccheraṁ maccharāyanā maccharāyitattaṁ vevicchaṁ kadariyaṁ kaṭukañcukatā aggahitattaṁ cittassa— idaṁ vuccati macchariyaṁ. Yassa puggalassa idaṁ macchariyaṁ pahīnaṁ— ayaṁ vuccati puggalo “amaccharī”.
+
+(71.)
+
+247\. Katamo ca puggalo asaṭho? Tattha katamaṁ sāṭheyyaṁ? Idhekacco saṭho hoti parisaṭho. Yaṁ tattha saṭhaṁ saṭhatā sāṭheyyaṁ kakkaratā kakkariyaṁ parikkhattatā pārikkhattiyaṁ— idaṁ vuccati sāṭheyyaṁ. Yassa puggalassa idaṁ sāṭheyyaṁ pahīnaṁ— ayaṁ vuccati puggalo “asaṭho”.
+
+(72.)
+
+248\. Katamo ca puggalo amāyāvī? Tattha katamā māyā? Idhekacco puggalo kāyena duccaritaṁ caritvā vācāya duccaritaṁ caritvā manasā duccaritaṁ caritvā tassa paṭicchādanahetu pāpikaṁ icchaṁ paṇidahati— “mā maṁ jaññā”ti icchati, “mā maṁ jaññā”ti saṅkappati, “mā maṁ jaññā”ti vācaṁ bhāsati, “mā maṁ jaññā”ti kāyena parakkamati. Yā evarūpā māyā māyāvitā accāsarā vañcanā nikati vikiraṇā pariharaṇā gūhanā parigūhanā chādanā paṭicchādanā anuttānīkammaṁ anāvikammaṁ vocchādanā pāpakiriyā— ayaṁ vuccati māyā. Yassa puggalassa ayaṁ māyā pahīnā— ayaṁ vuccati puggalo “amāyāvī”.
+
+(73.)
+
+249\. Katamo ca puggalo hirimā? Tattha katamā hirī? Yaṁ hirīyati hiriyitabbena hirīyati pāpakānaṁ akusalānaṁ dhammānaṁ samāpattiyā— ayaṁ vuccati hirī. Imāya hiriyā samannāgato puggalo “hirimā”.
+
+(74.)
+
+250\. Katamo ca puggalo ottappī? Tattha katamaṁ ottappaṁ? Yaṁ ottappati ottappitabbena ottappati pāpakānaṁ akusalānaṁ dhammānaṁ samāpattiyā— idaṁ vuccati ottappaṁ. Iminā ottappena samannāgato puggalo “ottappī”.
+
+(75.)
+
+251\. Katamo ca puggalo suvaco? Tattha katamā sovacassatā? Sahadhammike vuccamāne sovacassāyaṁ sovacassiyaṁ sovacassatā avippaṭikulaggāhitā avipaccanīkasātatā sādariyaṁ sādariyatā sagāravatā sappatissavatā— ayaṁ vuccati sovacassatā. Imāya sovacassatāya samannāgato puggalo “suvaco”.
+
+(76.)
+
+252\. Katamo ca puggalo kalyāṇamitto? Tattha katamā kalyāṇamittatā? Ye te puggalā saddhā sīlavanto bahussutā cāgavanto paññavanto, yā tesaṁ sevanā nisevanā saṁsevanā bhajanā sambhajanā bhatti sambhatti sampavaṅkatā— ayaṁ vuccati kalyāṇamittatā. Imāya kalyāṇamittatāya samannāgato puggalo “kalyāṇamitto”.
+
+(77.)
+
+253\. Katamo ca puggalo indriyesu guttadvāro? Tattha katamā indriyesu guttadvāratā? Idhekacco puggalo cakkhunā rūpaṁ disvā na nimittaggāhī hoti nānubyañjanaggāhī; yatvādhikaraṇamenaṁ cakkhundriyaṁ asaṁvutaṁ viharantaṁ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṁ, tassa saṁvarāya paṭipajjati, rakkhati cakkhundriyaṁ cakkhundriye saṁvaraṁ āpajjati. Sotena saddaṁ sutvā…pe… ghānena gandhaṁ ghāyitvā…pe… jivhāya rasaṁ sāyitvā…pe… kāyena phoṭṭhabbaṁ phusitvā…pe… manasā dhammaṁ viññāya na nimittaggāhī hoti nānubyañjanaggāhī; yatvādhikaraṇamenaṁ manindriyaṁ asaṁvutaṁ viharantaṁ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṁ, tassa saṁvarāya paṭipajjati, rakkhati manindriyaṁ, manindriye saṁvaraṁ āpajjati. Yā imesaṁ channaṁ indriyānaṁ gutti gopanā ārakkho saṁvaro— ayaṁ vuccati indriyesu guttadvāratā. Imāya indriyesu guttadvāratāya samannāgato puggalo “indriyesu guttadvāro”.
+
+(78.)
+
+254\. Katamo ca puggalo bhojane mattaññū? Tattha katamā bhojane mattaññutā? Idhekacco puggalo paṭisaṅkhā yoniso āhāraṁ āhāreti— “neva davāya, na madāya, na maṇḍanāya, na vibhūsanāya; yāvadeva imassa kāyassa ṭhitiyā yāpanāya vihiṁsūparatiyā brahmacariyānuggahāya. Iti purāṇañca vedanaṁ paṭihaṅkhāmi, navañca vedanaṁ na uppādessāmi, yātrā ca me bhavissati anavajjatā ca phāsuvihāro cā”ti. Yā tattha santuṭṭhitā mattaññutā paṭisaṅkhā bhojane— ayaṁ vuccati bhojane mattaññutā. Imāya bhojane mattaññutāya samannāgato puggalo “bhojane mattaññū”.
+
+(79.)
+
+255\. Katamo ca puggalo upaṭṭhitassati? Tattha katamā sati? Yā sati anussati paṭissati sati saraṇatā dhāraṇatā apilāpanatā asammussanatā sati satindriyaṁ satibalaṁ sammāsati— ayaṁ vuccati sati. Imāya satiyā samannāgato puggalo “upaṭṭhitassati”.
+
+(80.)
+
+256\. Katamo ca puggalo sampajāno? Tattha katamaṁ sampajaññaṁ? Yā paññā pajānanā vicayo pavicayo dhammavicayo sallakkhaṇā upalakkhaṇā paccupalakkhaṇā paṇḍiccaṁ kosallaṁ nepuññaṁ vebhabyā cintā upaparikkhā bhūrī medhā pariṇāyikā vipassanā sampajaññaṁ patodo paññā paññindriyaṁ paññābalaṁ paññāsatthaṁ paññāpāsādo paññāāloko paññāobhāso paññāpajjoto paññāratanaṁ amoho dhammavicayo sammādiṭṭhi— idaṁ vuccati sampajaññaṁ. Iminā sampajaññena samannāgato puggalo “sampajāno”.
+
+(81.)
+
+257\. Katamo ca puggalo sīlasampanno? Tattha katamā sīlasampadā? Kāyiko avītikkamo vācasiko avītikkamo kāyikavācasiko avītikkamo— ayaṁ vuccati sīlasampadā. Sabbopi sīlasaṁvaro sīlasampadā. Imāya sīlasampadāya samannāgato puggalo “sīlasampanno”.
+
+(82.)
+
+258\. Katamo ca puggalo diṭṭhisampanno? Tattha katamā diṭṭhisampadā? “Atthi dinnaṁ, atthi yiṭṭhaṁ, atthi hutaṁ, atthi sukatadukkaṭānaṁ kammānaṁ phalaṁ vipāko, atthi ayaṁ loko, atthi paro loko, atthi mātā, atthi pitā, atthi sattā opapātikā, atthi loke samaṇabrāhmaṇā sammaggatā sammāpaṭipannā ye imañca lokaṁ parañca lokaṁ sayaṁ abhiññā sacchikatvā pavedentī”ti. Yā evarūpā paññā pajānanā…pe… amoho dhammavicayo sammādiṭṭhi— ayaṁ vuccati diṭṭhisampadā. Sabbāpi sammādiṭṭhi diṭṭhisampadā. Imāya diṭṭhisampadāya samannāgato puggalo “diṭṭhisampanno”.
+
+(83.)
+
+259\. Katame dve puggalā dullabhā lokasmiṁ? Yo ca pubbakārī, yo ca kataññū katavedī— ime dve puggalā dullabhā lokasmiṁ.
+
+(84.)
+
+260\. Katame dve puggalā duttappayā? Yo ca laddhaṁ laddhaṁ nikkhipati, yo ca laddhaṁ laddhaṁ vissajjeti— ime dve puggalā “duttappayā”.
+
+(85.)
+
+261\. Katame dve puggalā sutappayā? Yo ca laddhaṁ laddhaṁ na nikkhipati, yo ca laddhaṁ laddhaṁ na vissajjeti— ime dve puggalā “sutappayā”.
+
+(86.)
+
+262\. Katamesaṁ dvinnaṁ puggalānaṁ āsavā vaḍḍhanti? Yo ca na kukkuccāyitabbaṁ kukkuccāyati, yo ca kukkuccāyitabbaṁ na kukkuccāyati— imesaṁ dvinnaṁ puggalānaṁ āsavā vaḍḍhanti.
+
+(87.)
+
+263\. Katamesaṁ dvinnaṁ puggalānaṁ āsavā na vaḍḍhanti? Yo ca na kukkuccāyitabbaṁ na kukkuccāyati, yo ca kukkuccāyitabbaṁ kukkuccāyati— imesaṁ dvinnaṁ puggalānaṁ āsavā na vaḍḍhanti.
+
+(88.)
+
+264\. Katamo ca puggalo hīnādhimutto? Idhekacco puggalo dussīlo hoti pāpadhammo, so aññaṁ dussīlaṁ pāpadhammaṁ sevati bhajati payirupāsati— ayaṁ vuccati puggalo “hīnādhimutto”.
+
+(89.)
+
+265\. Katamo ca puggalo paṇītādhimutto? Idhekacco puggalo sīlavā hoti kalyāṇadhammo, so aññaṁ sīlavantaṁ kalyāṇadhammaṁ sevati bhajati payirupāsati— ayaṁ vuccati puggalo “paṇītādhimutto”.
+
+(90.)
+
+266\. Katamo ca puggalo titto? Paccekasambuddhā ye ca tathāgatassa sāvakā arahanto tittā. Sammāsambuddho titto ca tappetā ca.
+
+267\. Dukaniddeso.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+(45.)
+
+221\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀓𑁄𑀥𑀦𑁄? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀓𑁄𑀥𑁄? 𑀬𑁄 𑀓𑁄𑀥𑁄 𑀓𑀼𑀚𑁆𑀛𑀦𑀸 𑀓𑀼𑀚𑁆𑀛𑀺𑀢𑀢𑁆𑀢𑀁 𑀤𑁄𑀲𑁄 𑀤𑀼𑀲𑁆𑀲𑀦𑀸 𑀤𑀼𑀲𑁆𑀲𑀺𑀢𑀢𑁆𑀢𑀁 𑀩𑁆𑀬𑀸𑀧𑀢𑁆𑀢𑀺 𑀩𑁆𑀬𑀸𑀧𑀚𑁆𑀚𑀦𑀸 𑀩𑁆𑀬𑀸𑀧𑀚𑁆𑀚𑀺𑀢𑀢𑁆𑀢𑀁 𑀯𑀺𑀭𑁄𑀥𑁄 𑀧𑀝𑀺𑀯𑀺𑀭𑁄𑀥𑁄 𑀘𑀡𑁆𑀟𑀺𑀓𑁆𑀓𑀁 𑀅𑀲𑀼𑀭𑁄𑀧𑁄 𑀅𑀦𑀢𑁆𑀢𑀫𑀦𑀢𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀓𑁄𑀥𑁄. 𑀬𑀲𑁆𑀲 𑀧𑀼𑀕𑁆𑀕𑀮𑀲𑁆𑀲 𑀅𑀬𑀁 𑀓𑁄𑀥𑁄 𑀅𑀧𑁆𑀧𑀳𑀻𑀦𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀓𑁄𑀥𑀦𑁄”.
+
+(46.)
+
+222\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀉𑀧𑀦𑀸𑀳𑀻? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀉𑀧𑀦𑀸𑀳𑁄? 𑀧𑀼𑀩𑁆𑀩𑀓𑀸𑀮𑀁 𑀓𑁄𑀥𑁄 𑀅𑀧𑀭𑀓𑀸𑀮𑀁 𑀉𑀧𑀦𑀸𑀳𑁄. 𑀬𑁄 𑀏𑀯𑀭𑀽𑀧𑁄 𑀉𑀧𑀦𑀸𑀳𑁄 𑀉𑀧𑀦𑀬𑁆𑀳𑀦𑀸 𑀉𑀧𑀦𑀬𑁆𑀳𑀺𑀢𑀢𑁆𑀢𑀁 𑀅𑀝𑁆𑀞𑀧𑀦𑀸 𑀞𑀧𑀦𑀸 𑀲𑀡𑁆𑀞𑀧𑀦𑀸 𑀅𑀦𑀼𑀲𑀁𑀲𑀦𑁆𑀤𑀦𑀸 𑀅𑀦𑀼𑀧𑁆𑀧𑀩𑀦𑁆𑀥𑀦𑀸 𑀤𑀴𑁆𑀳𑀻𑀓𑀫𑁆𑀫𑀁 𑀓𑁄𑀥𑀲𑁆𑀲— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀉𑀧𑀦𑀸𑀳𑁄. 𑀬𑀲𑁆𑀲 𑀧𑀼𑀕𑁆𑀕𑀮𑀲𑁆𑀲 𑀅𑀬𑀁 𑀉𑀧𑀦𑀸𑀳𑁄 𑀅𑀧𑁆𑀧𑀳𑀻𑀦𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀉𑀧𑀦𑀸𑀳𑀻”.
+
+(47.)
+
+223\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀫𑀓𑁆𑀔𑀻? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀫𑀓𑁆𑀔𑁄? 𑀬𑁄 𑀫𑀓𑁆𑀔𑁄 𑀫𑀓𑁆𑀔𑀸𑀬𑀦𑀸 𑀫𑀓𑁆𑀔𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀦𑀺𑀝𑁆𑀞𑀼𑀭𑀺𑀬𑀁 𑀦𑀺𑀝𑁆𑀞𑀼𑀭𑀺𑀬𑀓𑀫𑁆𑀫𑀁— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀫𑀓𑁆𑀔𑁄. 𑀬𑀲𑁆𑀲 𑀧𑀼𑀕𑁆𑀕𑀮𑀲𑁆𑀲 𑀅𑀬𑀁 𑀫𑀓𑁆𑀔𑁄 𑀅𑀧𑁆𑀧𑀳𑀻𑀦𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀫𑀓𑁆𑀔𑀻”.
+
+(48.)
+
+224\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀧𑀴𑀸𑀲𑀻? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀧𑀴𑀸𑀲𑁄? 𑀬𑁄 𑀧𑀴𑀸𑀲𑁄 𑀧𑀴𑀸𑀲𑀸𑀬𑀦𑀸 𑀧𑀴𑀸𑀲𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀧𑀴𑀸𑀲𑀸𑀳𑀸𑀭𑁄 𑀯𑀺𑀯𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀁 𑀬𑀼𑀕𑀕𑁆𑀕𑀸𑀳𑁄 𑀅𑀧𑁆𑀧𑀝𑀺𑀦𑀺𑀲𑁆𑀲𑀕𑁆𑀕𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀴𑀸𑀲𑁄. 𑀬𑀲𑁆𑀲 𑀧𑀼𑀕𑁆𑀕𑀮𑀲𑁆𑀲 𑀅𑀬𑀁 𑀧𑀴𑀸𑀲𑁄 𑀅𑀧𑁆𑀧𑀳𑀻𑀦𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀧𑀴𑀸𑀲𑀻”.
+
+(49.)
+
+225\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀇𑀲𑁆𑀲𑀼𑀓𑀻? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀇𑀲𑁆𑀲𑀸? 𑀬𑀸 𑀧𑀭𑀮𑀸𑀪𑀲𑀓𑁆𑀓𑀸𑀭𑀕𑀭𑀼𑀓𑀸𑀭𑀫𑀸𑀦𑀦𑀯𑀦𑁆𑀤𑀦𑀧𑀽𑀚𑀦𑀸𑀲𑀼 𑀇𑀲𑁆𑀲𑀸 𑀇𑀲𑁆𑀲𑀸𑀬𑀦𑀸 𑀇𑀲𑁆𑀲𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀉𑀲𑀽𑀬𑀸 𑀉𑀲𑀽𑀬𑀦𑀸 𑀉𑀲𑀽𑀬𑀺𑀢𑀢𑁆𑀢𑀁— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀇𑀲𑁆𑀲𑀸. 𑀬𑀲𑁆𑀲 𑀧𑀼𑀕𑁆𑀕𑀮𑀲𑁆𑀲 𑀅𑀬𑀁 𑀇𑀲𑁆𑀲𑀸 𑀅𑀧𑁆𑀧𑀳𑀻𑀦𑀸— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀇𑀲𑁆𑀲𑀼𑀓𑀻”.
+
+(50.)
+
+226\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀫𑀘𑁆𑀙𑀭𑀻? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁? 𑀧𑀜𑁆𑀘 𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀸𑀦𑀺— 𑀆𑀯𑀸𑀲𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁, 𑀓𑀼𑀮𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁, 𑀮𑀸𑀪𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁, 𑀯𑀡𑁆𑀡𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁, 𑀥𑀫𑁆𑀫𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁. 𑀬𑀁 𑀏𑀯𑀭𑀽𑀧𑀁 𑀫𑀘𑁆𑀙𑁂𑀭𑀁 𑀫𑀘𑁆𑀙𑀭𑀸𑀬𑀦𑀸 𑀫𑀘𑁆𑀙𑀭𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀯𑁂𑀯𑀺𑀘𑁆𑀙𑀁 𑀓𑀤𑀭𑀺𑀬𑀁 𑀓𑀝𑀼𑀓𑀜𑁆𑀘𑀼𑀓𑀢𑀸 𑀅𑀕𑁆𑀕𑀳𑀺𑀢𑀢𑁆𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁. 𑀬𑀲𑁆𑀲 𑀧𑀼𑀕𑁆𑀕𑀮𑀲𑁆𑀲 𑀇𑀤𑀁 𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁 𑀅𑀧𑁆𑀧𑀳𑀻𑀦𑀁— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀫𑀘𑁆𑀙𑀭𑀻”.
+
+(51.)
+
+227\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀲𑀞𑁄? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀲𑀸𑀞𑁂𑀬𑁆𑀬𑀁? 𑀇𑀥𑁂𑀓𑀘𑁆𑀘𑁄 𑀲𑀞𑁄 𑀳𑁄𑀢𑀺 𑀧𑀭𑀺𑀲𑀞𑁄. 𑀬𑀁 𑀢𑀢𑁆𑀣 𑀲𑀞𑀁 𑀲𑀞𑀢𑀸 𑀲𑀸𑀞𑁂𑀬𑁆𑀬𑀁 𑀓𑀓𑁆𑀓𑀭𑀢𑀸 𑀓𑀓𑁆𑀓𑀭𑀺𑀬𑀁 𑀧𑀭𑀺𑀓𑁆𑀔𑀢𑁆𑀢𑀢𑀸 𑀧𑀸𑀭𑀺𑀓𑁆𑀔𑀢𑁆𑀢𑀺𑀬𑀁— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀲𑀸𑀞𑁂𑀬𑁆𑀬𑀁. 𑀬𑀲𑁆𑀲 𑀧𑀼𑀕𑁆𑀕𑀮𑀲𑁆𑀲 𑀇𑀤𑀁 𑀲𑀸𑀞𑁂𑀬𑁆𑀬𑀁 𑀅𑀧𑁆𑀧𑀳𑀻𑀦𑀁— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀲𑀞𑁄”.
+
+(52.)
+
+228\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀫𑀸𑀬𑀸𑀯𑀻? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀫𑀸𑀬𑀸? 𑀇𑀥𑁂𑀓𑀘𑁆𑀘𑁄 𑀓𑀸𑀬𑁂𑀦 𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀁 𑀘𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀸𑀘𑀸𑀬 𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀁 𑀘𑀭𑀺𑀢𑁆𑀯𑀸 𑀫𑀦𑀲𑀸 𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀁 𑀘𑀭𑀺𑀢𑁆𑀯𑀸 𑀢𑀲𑁆𑀲 𑀧𑀝𑀺𑀘𑁆𑀙𑀸𑀤𑀦𑀳𑁂𑀢𑀼 𑀧𑀸𑀧𑀺𑀓𑀁 𑀇𑀘𑁆𑀙𑀁 𑀧𑀡𑀺𑀤𑀳𑀢𑀺— “𑀫𑀸 𑀫𑀁 𑀚𑀜𑁆𑀜𑀸”𑀢𑀺 𑀇𑀘𑁆𑀙𑀢𑀺, “𑀫𑀸 𑀫𑀁 𑀚𑀜𑁆𑀜𑀸”𑀢𑀺 𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑀢𑀺 “𑀫𑀸 𑀫𑀁 𑀚𑀜𑁆𑀜𑀸”𑀢𑀺 𑀯𑀸𑀘𑀁 𑀪𑀸𑀲𑀢𑀺, “𑀫𑀸 𑀫𑀁 𑀚𑀜𑁆𑀜𑀸”𑀢𑀺 𑀓𑀸𑀬𑁂𑀦 𑀧𑀭𑀓𑁆𑀓𑀫𑀢𑀺. 𑀬𑀸 𑀏𑀯𑀭𑀽𑀧𑀸 𑀫𑀸𑀬𑀸 𑀫𑀸𑀬𑀸𑀯𑀺𑀢𑀸 𑀅𑀘𑁆𑀘𑀸𑀲𑀭𑀸 𑀯𑀜𑁆𑀘𑀦𑀸 𑀦𑀺𑀓𑀢𑀺 𑀯𑀺𑀓𑀺𑀭𑀡𑀸 𑀧𑀭𑀺𑀳𑀭𑀡𑀸 𑀕𑀽𑀳𑀦𑀸 𑀧𑀭𑀺𑀕𑀽𑀳𑀦𑀸 𑀙𑀸𑀤𑀦𑀸 𑀧𑀝𑀺𑀘𑁆𑀙𑀸𑀤𑀦𑀸 𑀅𑀦𑀼𑀢𑁆𑀢𑀸𑀦𑀻𑀓𑀫𑁆𑀫𑀁 𑀅𑀦𑀸𑀯𑀺𑀓𑀫𑁆𑀫𑀁 𑀯𑁄𑀘𑁆𑀙𑀸𑀤𑀦𑀸 𑀧𑀸𑀧𑀓𑀺𑀭𑀺𑀬𑀸— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀫𑀸𑀬𑀸. 𑀬𑀲𑁆𑀲 𑀧𑀼𑀕𑁆𑀕𑀮𑀲𑁆𑀲 𑀅𑀬𑀁 𑀫𑀸𑀬𑀸 𑀅𑀧𑁆𑀧𑀳𑀻𑀦𑀸— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀫𑀸𑀬𑀸𑀯𑀻”.
+
+(53.)
+
+229\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀅𑀳𑀺𑀭𑀺𑀓𑁄? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀅𑀳𑀺𑀭𑀺𑀓𑀁? 𑀬𑀁 𑀦 𑀳𑀺𑀭𑀻𑀬𑀢𑀺 𑀳𑀺𑀭𑀺𑀬𑀺𑀢𑀩𑁆𑀩𑁂𑀦 𑀦 𑀳𑀺𑀭𑀻𑀬𑀢𑀺 𑀧𑀸𑀧𑀓𑀸𑀦𑀁 𑀅𑀓𑀼𑀲𑀮𑀸𑀦𑀁 𑀥𑀫𑁆𑀫𑀸𑀦𑀁 𑀲𑀫𑀸𑀧𑀢𑁆𑀢𑀺𑀬𑀸— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀅𑀳𑀺𑀭𑀺𑀓𑀁. 𑀇𑀫𑀺𑀦𑀸 𑀅𑀳𑀺𑀭𑀺𑀓𑁂𑀦 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀅𑀳𑀺𑀭𑀺𑀓𑁄”.
+
+(54.)
+
+230\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀅𑀦𑁄𑀢𑁆𑀢𑀧𑁆𑀧𑀻? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀅𑀦𑁄𑀢𑁆𑀢𑀧𑁆𑀧𑀁? 𑀬𑀁 𑀦 𑀑𑀢𑁆𑀢𑀧𑁆𑀧𑀢𑀺 𑀑𑀢𑁆𑀢𑀧𑁆𑀧𑀺𑀢𑀩𑁆𑀩𑁂𑀦 𑀦 𑀑𑀢𑁆𑀢𑀧𑁆𑀧𑀢𑀺 𑀧𑀸𑀧𑀓𑀸𑀦𑀁 𑀅𑀓𑀼𑀲𑀮𑀸𑀦𑀁 𑀥𑀫𑁆𑀫𑀸𑀦𑀁 𑀲𑀫𑀸𑀧𑀢𑁆𑀢𑀺𑀬𑀸— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀅𑀦𑁄𑀢𑁆𑀢𑀧𑁆𑀧𑀁. 𑀇𑀫𑀺𑀦𑀸 𑀅𑀦𑁄𑀢𑁆𑀢𑀧𑁆𑀧𑁂𑀦 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀅𑀦𑁄𑀢𑁆𑀢𑀧𑁆𑀧𑀻”.
+
+(55.)
+
+231\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀤𑀼𑀩𑁆𑀩𑀘𑁄? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀤𑁄𑀯𑀘𑀲𑁆𑀲𑀢𑀸? 𑀲𑀳𑀥𑀫𑁆𑀫𑀺𑀓𑁂 𑀯𑀼𑀘𑁆𑀘𑀫𑀸𑀦𑁂 𑀤𑁄𑀯𑀘𑀲𑁆𑀲𑀸𑀬𑀁 𑀤𑁄𑀯𑀘𑀲𑁆𑀲𑀺𑀬𑀁 𑀤𑁄𑀯𑀘𑀲𑁆𑀲𑀢𑀸 𑀯𑀺𑀧𑁆𑀧𑀝𑀺𑀓𑀼𑀮𑀕𑁆𑀕𑀸𑀳𑀺𑀢𑀸 𑀯𑀺𑀧𑀘𑁆𑀘𑀦𑀻𑀓𑀲𑀸𑀢𑀢𑀸 𑀅𑀦𑀸𑀤𑀭𑀺𑀬𑀁 𑀅𑀦𑀸𑀤𑀭𑀺𑀬𑀢𑀸 𑀅𑀕𑀸𑀭𑀯𑀢𑀸 𑀅𑀧𑁆𑀧𑀢𑀺𑀲𑁆𑀲𑀯𑀢𑀸— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀤𑁄𑀯𑀘𑀲𑁆𑀲𑀢𑀸. 𑀇𑀫𑀸𑀬 𑀤𑁄𑀯𑀘𑀲𑁆𑀲𑀢𑀸𑀬 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀤𑀼𑀩𑁆𑀩𑀘𑁄”.
+
+(56.)
+
+232\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀧𑀸𑀧𑀫𑀺𑀢𑁆𑀢𑁄? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀧𑀸𑀧𑀫𑀺𑀢𑁆𑀢𑀢𑀸? 𑀬𑁂 𑀢𑁂 𑀧𑀼𑀕𑁆𑀕𑀮𑀸 𑀅𑀲𑁆𑀲𑀤𑁆𑀥𑀸 𑀤𑀼𑀲𑁆𑀲𑀻𑀮𑀸 𑀅𑀧𑁆𑀧𑀲𑁆𑀲𑀼𑀢𑀸 𑀫𑀘𑁆𑀙𑀭𑀺𑀦𑁄 𑀤𑀼𑀧𑁆𑀧𑀜𑁆𑀜𑀸, 𑀬𑀸 𑀢𑁂𑀲𑀁 𑀲𑁂𑀯𑀦𑀸 𑀦𑀺𑀲𑁂𑀯𑀦𑀸 𑀲𑀁𑀲𑁂𑀯𑀦𑀸 𑀪𑀚𑀦𑀸 𑀲𑀫𑁆𑀪𑀚𑀦𑀸 𑀪𑀢𑁆𑀢𑀺 𑀲𑀫𑁆𑀪𑀢𑁆𑀢𑀺 𑀲𑀫𑁆𑀧𑀯𑀗𑁆𑀓𑀢𑀸— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀸𑀧𑀫𑀺𑀢𑁆𑀢𑀢𑀸. 𑀇𑀫𑀸𑀬 𑀧𑀸𑀧𑀫𑀺𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀧𑀸𑀧𑀫𑀺𑀢𑁆𑀢𑁄”.
+
+(57.)
+
+233\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂𑀲𑀼 𑀅𑀕𑀼𑀢𑁆𑀢𑀤𑁆𑀯𑀸𑀭𑁄? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂𑀲𑀼 𑀅𑀕𑀼𑀢𑁆𑀢𑀤𑁆𑀯𑀸𑀭𑀢𑀸? 𑀇𑀥𑁂𑀓𑀘𑁆𑀘𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀘𑀓𑁆𑀔𑀼𑀦𑀸 𑀭𑀽𑀧𑀁 𑀤𑀺𑀲𑁆𑀯𑀸 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀕𑁆𑀕𑀸𑀳𑀻 𑀳𑁄𑀢𑀺 𑀅𑀦𑀼𑀩𑁆𑀬𑀜𑁆𑀚𑀦𑀕𑁆𑀕𑀸𑀳𑀻; 𑀬𑀢𑁆𑀯𑀸𑀥𑀺𑀓𑀭𑀡𑀫𑁂𑀦𑀁 𑀘𑀓𑁆𑀔𑀼𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀅𑀲𑀁𑀯𑀼𑀢𑀁 𑀯𑀺𑀳𑀭𑀦𑁆𑀢𑀁 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀸 𑀧𑀸𑀧𑀓𑀸 𑀅𑀓𑀼𑀲𑀮𑀸 𑀥𑀫𑁆𑀫𑀸 𑀅𑀦𑁆𑀯𑀸𑀲𑁆𑀲𑀯𑁂𑀬𑁆𑀬𑀼𑀁, 𑀢𑀲𑁆𑀲 𑀲𑀁𑀯𑀭𑀸𑀬 𑀦 𑀧𑀝𑀺𑀧𑀚𑁆𑀚𑀢𑀺, 𑀦 𑀭𑀓𑁆𑀔𑀢𑀺 𑀘𑀓𑁆𑀔𑀼𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁, 𑀘𑀓𑁆𑀔𑀼𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂 𑀦 𑀲𑀁𑀯𑀭𑀁 𑀆𑀧𑀚𑁆𑀚𑀢𑀺. 𑀲𑁄𑀢𑁂𑀦 𑀲𑀤𑁆𑀤𑀁 𑀲𑀼𑀢𑁆𑀯𑀸…𑀧𑁂… 𑀖𑀸𑀦𑁂𑀦 𑀕𑀦𑁆𑀥𑀁 𑀖𑀸𑀬𑀺𑀢𑁆𑀯𑀸…𑀧𑁂… 𑀚𑀺𑀯𑁆𑀳𑀸𑀬 𑀭𑀲𑀁 𑀲𑀸𑀬𑀺𑀢𑁆𑀯𑀸…𑀧𑁂… 𑀓𑀸𑀬𑁂𑀦 𑀨𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀁 𑀨𑀼𑀲𑀺𑀢𑁆𑀯𑀸…𑀧𑁂… 𑀫𑀦𑀲𑀸 𑀥𑀫𑁆𑀫𑀁 𑀯𑀺𑀜𑁆𑀜𑀸𑀬 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀕𑁆𑀕𑀸𑀳𑀻 𑀳𑁄𑀢𑀺 𑀅𑀦𑀼𑀩𑁆𑀬𑀜𑁆𑀚𑀦𑀕𑁆𑀕𑀸𑀳𑀻; 𑀬𑀢𑁆𑀯𑀸𑀥𑀺𑀓𑀭𑀡𑀫𑁂𑀦𑀁 𑀫𑀦𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀅𑀲𑀁𑀯𑀼𑀢𑀁 𑀯𑀺𑀳𑀭𑀦𑁆𑀢𑀁 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀸 𑀧𑀸𑀧𑀓𑀸 𑀅𑀓𑀼𑀲𑀮𑀸 𑀥𑀫𑁆𑀫𑀸 𑀅𑀦𑁆𑀯𑀸𑀲𑁆𑀲𑀯𑁂𑀬𑁆𑀬𑀼𑀁, 𑀢𑀲𑁆𑀲 𑀲𑀁𑀯𑀭𑀸𑀬 𑀦 𑀧𑀝𑀺𑀧𑀚𑁆𑀚𑀢𑀺, 𑀦 𑀭𑀓𑁆𑀔𑀢𑀺 𑀫𑀦𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁, 𑀫𑀦𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂 𑀦 𑀲𑀁𑀯𑀭𑀁 𑀆𑀧𑀚𑁆𑀚𑀢𑀺. 𑀬𑀸 𑀇𑀫𑁂𑀲𑀁 𑀙𑀦𑁆𑀦𑀁 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸𑀦𑀁 𑀅𑀕𑀼𑀢𑁆𑀢𑀺 𑀅𑀕𑁄𑀧𑀦𑀸 𑀅𑀦𑀸𑀭𑀓𑁆𑀔𑁄 𑀅𑀲𑀁𑀯𑀭𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂𑀲𑀼 𑀅𑀕𑀼𑀢𑁆𑀢𑀤𑁆𑀯𑀸𑀭𑀢𑀸. 𑀇𑀫𑀸𑀬 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂𑀲𑀼 𑀅𑀕𑀼𑀢𑁆𑀢𑀤𑁆𑀯𑀸𑀭𑀢𑀸𑀬 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂𑀲𑀼 𑀅𑀕𑀼𑀢𑁆𑀢𑀤𑁆𑀯𑀸𑀭𑁄”.
+
+(58.)
+
+234\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀪𑁄𑀚𑀦𑁂 𑀅𑀫𑀢𑁆𑀢𑀜𑁆𑀜𑀽? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀪𑁄𑀚𑀦𑁂 𑀅𑀫𑀢𑁆𑀢𑀜𑁆𑀜𑀼𑀢𑀸? 𑀇𑀥𑁂𑀓𑀘𑁆𑀘𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀅𑀧𑁆𑀧𑀝𑀺𑀲𑀗𑁆𑀔𑀸 𑀅𑀬𑁄𑀦𑀺𑀲𑁄 𑀆𑀳𑀸𑀭𑀁 𑀆𑀳𑀸𑀭𑁂𑀢𑀺 𑀤𑀯𑀸𑀬 𑀫𑀤𑀸𑀬 𑀫𑀡𑁆𑀟𑀦𑀸𑀬 𑀯𑀺𑀪𑀽𑀲𑀦𑀸𑀬, 𑀬𑀸 𑀢𑀢𑁆𑀣 𑀅𑀲𑀦𑁆𑀢𑀼𑀝𑁆𑀞𑀺𑀢𑀸 𑀅𑀫𑀢𑁆𑀢𑀜𑁆𑀜𑀼𑀢𑀸 𑀅𑀧𑁆𑀧𑀝𑀺𑀲𑀗𑁆𑀔𑀸 𑀪𑁄𑀚𑀦𑁂— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀪𑁄𑀚𑀦𑁂 𑀅𑀫𑀢𑁆𑀢𑀜𑁆𑀜𑀼𑀢𑀸. 𑀇𑀫𑀸𑀬 𑀪𑁄𑀚𑀦𑁂 𑀅𑀫𑀢𑁆𑀢𑀜𑁆𑀜𑀼𑀢𑀸𑀬 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀪𑁄𑀚𑀦𑁂 𑀅𑀫𑀢𑁆𑀢𑀜𑁆𑀜𑀽”.
+
+(59.)
+
+235\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀫𑀼𑀝𑁆𑀞𑀲𑁆𑀲𑀢𑀺? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀫𑀼𑀝𑁆𑀞𑀲𑁆𑀲𑀘𑁆𑀘𑀁? 𑀬𑀸 𑀅𑀲𑁆𑀲𑀢𑀺 𑀅𑀦𑀦𑀼𑀲𑁆𑀲𑀢𑀺 𑀅𑀧𑁆𑀧𑀝𑀺𑀲𑁆𑀲𑀢𑀺 𑀅𑀲𑁆𑀲𑀢𑀺 𑀅𑀲𑁆𑀲𑀭𑀡𑀢𑀸 𑀅𑀥𑀸𑀭𑀡𑀢𑀸 𑀧𑀺𑀮𑀸𑀧𑀦𑀢𑀸 𑀲𑀫𑁆𑀫𑀼𑀲𑁆𑀲𑀦𑀢𑀸— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀫𑀼𑀝𑁆𑀞𑀲𑁆𑀲𑀘𑁆𑀘𑀁. 𑀇𑀫𑀺𑀦𑀸 𑀫𑀼𑀝𑁆𑀞𑀲𑁆𑀲𑀘𑁆𑀘𑁂𑀦 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀫𑀼𑀝𑁆𑀞𑀲𑁆𑀲𑀢𑀺”.
+
+(60.)
+
+236\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀅𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀅𑀲𑀫𑁆𑀧𑀚𑀜𑁆𑀜𑀁? 𑀬𑀁 𑀅𑀜𑁆𑀜𑀸𑀡𑀁 𑀅𑀤𑀲𑁆𑀲𑀦𑀁 𑀅𑀦𑀪𑀺𑀲𑀫𑀬𑁄 𑀅𑀦𑀦𑀼𑀩𑁄𑀥𑁄 𑀅𑀲𑀫𑁆𑀩𑁄𑀥𑁄 𑀅𑀧𑁆𑀧𑀝𑀺𑀯𑁂𑀥𑁄 𑀅𑀲𑀗𑁆𑀕𑀸𑀳𑀡𑀸 𑀅𑀧𑀭𑀺𑀬𑁄𑀕𑀸𑀳𑀡𑀸 𑀅𑀲𑀫𑀧𑁂𑀓𑁆𑀔𑀡𑀸 𑀅𑀧𑀘𑁆𑀘𑀯𑁂𑀓𑁆𑀔𑀡𑀸 𑀅𑀧𑀘𑁆𑀘𑀓𑁆𑀔𑀓𑀫𑁆𑀫𑀁 𑀤𑀼𑀫𑁆𑀫𑁂𑀚𑁆𑀛𑀁 𑀩𑀸𑀮𑁆𑀬𑀁 𑀅𑀲𑀫𑁆𑀧𑀚𑀜𑁆𑀜𑀁 𑀫𑁄𑀳𑁄 𑀧𑀫𑁄𑀳𑁄 𑀲𑀫𑁆𑀫𑁄𑀳𑁄 𑀅𑀯𑀺𑀚𑁆𑀚𑀸 𑀅𑀯𑀺𑀚𑁆𑀚𑁄𑀖𑁄 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀬𑁄𑀕𑁄 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀦𑀼𑀲𑀬𑁄 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀧𑀭𑀺𑀬𑀼𑀝𑁆𑀞𑀸𑀦𑀁 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀮𑀗𑁆𑀕𑀻 𑀫𑁄𑀳𑁄 𑀅𑀓𑀼𑀲𑀮𑀫𑀽𑀮𑀁— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀅𑀲𑀫𑁆𑀧𑀚𑀜𑁆𑀜𑀁. 𑀇𑀫𑀺𑀦𑀸 𑀅𑀲𑀫𑁆𑀧𑀚𑀜𑁆𑀜𑁂𑀦 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀅𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄”.
+
+(61.)
+
+237\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀲𑀻𑀮𑀯𑀺𑀧𑀦𑁆𑀦𑁄? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀲𑀻𑀮𑀯𑀺𑀧𑀢𑁆𑀢𑀺? 𑀓𑀸𑀬𑀺𑀓𑁄 𑀯𑀻𑀢𑀺𑀓𑁆𑀓𑀫𑁄 𑀯𑀸𑀘𑀲𑀺𑀓𑁄 𑀯𑀻𑀢𑀺𑀓𑁆𑀓𑀫𑁄 𑀓𑀸𑀬𑀺𑀓𑀯𑀸𑀘𑀲𑀺𑀓𑁄 𑀯𑀻𑀢𑀺𑀓𑁆𑀓𑀫𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀲𑀻𑀮𑀯𑀺𑀧𑀢𑁆𑀢𑀺. 𑀲𑀩𑁆𑀩𑀫𑁆𑀧𑀺 𑀤𑀼𑀲𑁆𑀲𑀺𑀮𑁆𑀬𑀁 𑀲𑀻𑀮𑀯𑀺𑀧𑀢𑁆𑀢𑀺. 𑀇𑀫𑀸𑀬 𑀲𑀻𑀮𑀯𑀺𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀲𑀻𑀮𑀯𑀺𑀧𑀦𑁆𑀦𑁄”.
+
+(62.)
+
+238\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀤𑀺𑀝𑁆𑀞𑀺𑀯𑀺𑀧𑀦𑁆𑀦𑁄? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀤𑀺𑀝𑁆𑀞𑀺𑀯𑀺𑀧𑀢𑁆𑀢𑀺? “𑀦𑀢𑁆𑀣𑀺 𑀤𑀺𑀦𑁆𑀦𑀁, 𑀦𑀢𑁆𑀣𑀺 𑀬𑀺𑀝𑁆𑀞𑀁, 𑀦𑀢𑁆𑀣𑀺 𑀳𑀼𑀢𑀁, 𑀦𑀢𑁆𑀣𑀺 𑀲𑀼𑀓𑀢𑀤𑀼𑀓𑁆𑀓𑀝𑀸𑀦𑀁 𑀓𑀫𑁆𑀫𑀸𑀦𑀁 𑀨𑀮𑀁 𑀯𑀺𑀧𑀸𑀓𑁄, 𑀦𑀢𑁆𑀣𑀺 𑀅𑀬𑀁 𑀮𑁄𑀓𑁄, 𑀦𑀢𑁆𑀣𑀺 𑀧𑀭𑁄 𑀮𑁄𑀓𑁄, 𑀦𑀢𑁆𑀣𑀺 𑀫𑀸𑀢𑀸, 𑀦𑀢𑁆𑀣𑀺 𑀧𑀺𑀢𑀸, 𑀦𑀢𑁆𑀣𑀺 𑀲𑀢𑁆𑀢𑀸 𑀑𑀧𑀧𑀸𑀢𑀺𑀓𑀸, 𑀦𑀢𑁆𑀣𑀺 𑀮𑁄𑀓𑁂 𑀲𑀫𑀡𑀩𑁆𑀭𑀸𑀳𑁆𑀫𑀡𑀸 𑀲𑀫𑁆𑀫𑀕𑁆𑀕𑀢𑀸 𑀲𑀫𑁆𑀫𑀸𑀧𑀝𑀺𑀧𑀦𑁆𑀦𑀸 𑀬𑁂 𑀇𑀫𑀜𑁆𑀘 𑀮𑁄𑀓𑀁 𑀧𑀭𑀜𑁆𑀘 𑀮𑁄𑀓𑀁 𑀲𑀬𑀁 𑀅𑀪𑀺𑀜𑁆𑀜𑀸 𑀲𑀘𑁆𑀙𑀺𑀓𑀢𑁆𑀯𑀸 𑀧𑀯𑁂𑀤𑁂𑀦𑁆𑀢𑀻”𑀢𑀺. 𑀬𑀸 𑀏𑀯𑀭𑀽𑀧𑀸 𑀤𑀺𑀝𑁆𑀞𑀺 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀳𑀦𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀓𑀦𑁆𑀢𑀸𑀭𑁄 𑀤𑀺𑀝𑁆𑀞𑀺𑀯𑀺𑀲𑀽𑀓𑀸𑀬𑀺𑀓𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀯𑀺𑀧𑁆𑀨𑀦𑁆𑀤𑀺𑀢𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀲𑀁𑀬𑁄𑀚𑀦𑀁 𑀕𑀸𑀳𑁄 𑀧𑀝𑀺𑀕𑁆𑀕𑀸𑀳𑁄 𑀅𑀪𑀺𑀦𑀺𑀯𑁂𑀲𑁄 𑀧𑀭𑀸𑀫𑀸𑀲𑁄 𑀓𑀼𑀫𑁆𑀫𑀕𑁆𑀕𑁄 𑀫𑀺𑀘𑁆𑀙𑀸𑀧𑀣𑁄 𑀫𑀺𑀘𑁆𑀙𑀢𑁆𑀢𑀁 𑀢𑀺𑀢𑁆𑀣𑀸𑀬𑀢𑀦𑀁 𑀯𑀺𑀧𑀭𑀺𑀬𑀸𑀲𑀕𑁆𑀕𑀸𑀳𑁄, 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀤𑀺𑀝𑁆𑀞𑀺𑀯𑀺𑀧𑀢𑁆𑀢𑀺. 𑀲𑀩𑁆𑀩𑀸𑀧𑀺 𑀫𑀺𑀘𑁆𑀙𑀸𑀤𑀺𑀝𑁆𑀞𑀺 𑀤𑀺𑀝𑁆𑀞𑀺𑀯𑀺𑀧𑀢𑁆𑀢𑀺. 𑀇𑀫𑀸𑀬 𑀤𑀺𑀝𑁆𑀞𑀺𑀯𑀺𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀤𑀺𑀝𑁆𑀞𑀺𑀯𑀺𑀧𑀦𑁆𑀦𑁄”.
+
+(63.)
+
+239\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀲𑀁𑀬𑁄𑀚𑀦𑁄? 𑀬𑀲𑁆𑀲 𑀧𑀼𑀕𑁆𑀕𑀮𑀲𑁆𑀲 𑀧𑀜𑁆𑀘𑁄𑀭𑀫𑁆𑀪𑀸𑀕𑀺𑀬𑀸𑀦𑀺 𑀲𑀁𑀬𑁄𑀚𑀦𑀸𑀦𑀺 𑀅𑀧𑁆𑀧𑀳𑀻𑀦𑀸𑀦𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀲𑀁𑀬𑁄𑀚𑀦𑁄”.
+
+(64.)
+
+240\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀩𑀳𑀺𑀤𑁆𑀥𑀸𑀲𑀁𑀬𑁄𑀚𑀦𑁄? 𑀬𑀲𑁆𑀲 𑀧𑀼𑀕𑁆𑀕𑀮𑀲𑁆𑀲 𑀧𑀜𑁆𑀘𑀼𑀤𑁆𑀥𑀫𑁆𑀪𑀸𑀕𑀺𑀬𑀸𑀦𑀺 𑀲𑀁𑀬𑁄𑀚𑀦𑀸𑀦𑀺 𑀅𑀧𑁆𑀧𑀳𑀻𑀦𑀸𑀦𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀩𑀳𑀺𑀤𑁆𑀥𑀸𑀲𑀁𑀬𑁄𑀚𑀦𑁄”.
+
+(65.)
+
+241\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀅𑀓𑁆𑀓𑁄𑀥𑀦𑁄? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀓𑁄𑀥𑁄? 𑀬𑁄 𑀓𑁄𑀥𑁄 𑀓𑀼𑀚𑁆𑀛𑀦𑀸 𑀓𑀼𑀚𑁆𑀛𑀺𑀢𑀢𑁆𑀢𑀁 𑀤𑁄𑀲𑁄 𑀤𑀼𑀲𑁆𑀲𑀦𑀸 𑀤𑀼𑀲𑁆𑀲𑀺𑀢𑀢𑁆𑀢𑀁 𑀩𑁆𑀬𑀸𑀧𑀢𑁆𑀢𑀺 𑀩𑁆𑀬𑀸𑀧𑀚𑁆𑀚𑀦𑀸 𑀩𑁆𑀬𑀸𑀧𑀚𑁆𑀚𑀺𑀢𑀢𑁆𑀢𑀁 𑀯𑀺𑀭𑁄𑀥𑁄 𑀧𑀝𑀺𑀯𑀺𑀭𑁄𑀥𑁄 𑀘𑀡𑁆𑀟𑀺𑀓𑁆𑀓𑀁 𑀅𑀲𑀼𑀭𑁄𑀧𑁄 𑀅𑀦𑀢𑁆𑀢𑀫𑀦𑀢𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀓𑁄𑀥𑁄. 𑀬𑀲𑁆𑀲 𑀧𑀼𑀕𑁆𑀕𑀮𑀲𑁆𑀲 𑀅𑀬𑀁 𑀓𑁄𑀥𑁄 𑀧𑀳𑀻𑀦𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀅𑀓𑁆𑀓𑁄𑀥𑀦𑁄”.
+
+(66.)
+
+242\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀅𑀦𑀼𑀧𑀦𑀸𑀳𑀻? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀉𑀧𑀦𑀸𑀳𑁄? 𑀧𑀼𑀩𑁆𑀩𑀓𑀸𑀮𑀁 𑀓𑁄𑀥𑁄 𑀅𑀧𑀭𑀓𑀸𑀮𑀁 𑀉𑀧𑀦𑀸𑀳𑁄 𑀬𑁄 𑀏𑀯𑀭𑀽𑀧𑁄 𑀉𑀧𑀦𑀸𑀳𑁄 𑀉𑀧𑀦𑀬𑁆𑀳𑀦𑀸 𑀉𑀧𑀦𑀬𑁆𑀳𑀺𑀢𑀢𑁆𑀢𑀁 𑀅𑀝𑁆𑀞𑀧𑀦𑀸 𑀞𑀧𑀦𑀸 𑀲𑀡𑁆𑀞𑀧𑀦𑀸 𑀅𑀦𑀼𑀲𑀁𑀲𑀦𑁆𑀤𑀦𑀸 𑀅𑀦𑀼𑀧𑁆𑀧𑀩𑀦𑁆𑀥𑀦𑀸 𑀤𑀴𑁆𑀳𑀻𑀓𑀫𑁆𑀫𑀁 𑀓𑁄𑀥𑀲𑁆𑀲— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀉𑀧𑀦𑀸𑀳𑁄. 𑀬𑀲𑁆𑀲 𑀧𑀼𑀕𑁆𑀕𑀮𑀲𑁆𑀲 𑀅𑀬𑀁 𑀉𑀧𑀦𑀸𑀳𑁄 𑀧𑀳𑀻𑀦𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀅𑀦𑀼𑀧𑀦𑀸𑀳𑀻”.
+
+(67.)
+
+243\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀅𑀫𑀓𑁆𑀔𑀻? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀫𑀓𑁆𑀔𑁄? 𑀬𑁄 𑀫𑀓𑁆𑀔𑁄 𑀫𑀓𑁆𑀔𑀸𑀬𑀦𑀸 𑀫𑀓𑁆𑀔𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀦𑀺𑀝𑁆𑀞𑀼𑀭𑀺𑀬𑀁 𑀦𑀺𑀝𑁆𑀞𑀼𑀭𑀺𑀬𑀓𑀫𑁆𑀫𑀁— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀫𑀓𑁆𑀔𑁄. 𑀬𑀲𑁆𑀲 𑀧𑀼𑀕𑁆𑀕𑀮𑀲𑁆𑀲 𑀅𑀬𑀁 𑀫𑀓𑁆𑀔𑁄 𑀧𑀳𑀻𑀦𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀅𑀫𑀓𑁆𑀔𑀻”.
+
+(68.)
+
+244\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀅𑀧𑀴𑀸𑀲𑀻? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀧𑀴𑀸𑀲𑁄? 𑀬𑁄 𑀧𑀴𑀸𑀲𑁄 𑀧𑀴𑀸𑀲𑀸𑀬𑀦𑀸 𑀧𑀴𑀸𑀲𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀧𑀴𑀸𑀲𑀸𑀳𑀸𑀭𑁄 𑀯𑀺𑀯𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀁 𑀬𑀼𑀕𑀕𑁆𑀕𑀸𑀳𑁄 𑀅𑀧𑁆𑀧𑀝𑀺𑀦𑀺𑀲𑁆𑀲𑀕𑁆𑀕𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀴𑀸𑀲𑁄. 𑀬𑀲𑁆𑀲 𑀧𑀼𑀕𑁆𑀕𑀮𑀲𑁆𑀲 𑀅𑀬𑀁 𑀧𑀴𑀸𑀲𑁄 𑀧𑀳𑀻𑀦𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀅𑀧𑀴𑀸𑀲𑀻”.
+
+(69.)
+
+245\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀅𑀦𑀺𑀲𑁆𑀲𑀼𑀓𑀻? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀇𑀲𑁆𑀲𑀸? 𑀬𑀸 𑀧𑀭𑀮𑀸𑀪𑀲𑀓𑁆𑀓𑀸𑀭𑀕𑀭𑀼𑀓𑀸𑀭𑀫𑀸𑀦𑀦𑀯𑀦𑁆𑀤𑀦𑀧𑀽𑀚𑀦𑀸𑀲𑀼 𑀇𑀲𑁆𑀲𑀸 𑀇𑀲𑁆𑀲𑀸𑀬𑀦𑀸 𑀇𑀲𑁆𑀲𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀉𑀲𑀽𑀬𑀸 𑀉𑀲𑀽𑀬𑀦𑀸 𑀉𑀲𑀽𑀬𑀺𑀢𑀢𑁆𑀢𑀁— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀇𑀲𑁆𑀲𑀸. 𑀬𑀲𑁆𑀲 𑀧𑀼𑀕𑁆𑀕𑀮𑀲𑁆𑀲 𑀅𑀬𑀁 𑀇𑀲𑁆𑀲𑀸 𑀧𑀳𑀻𑀦𑀸— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀅𑀦𑀺𑀲𑁆𑀲𑀼𑀓𑀻”.
+
+(70.)
+
+246\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀅𑀫𑀘𑁆𑀙𑀭𑀻? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁? 𑀧𑀜𑁆𑀘 𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀸𑀦𑀺— 𑀆𑀯𑀸𑀲𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁, 𑀓𑀼𑀮𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁, 𑀮𑀸𑀪𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁, 𑀯𑀡𑁆𑀡𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁, 𑀥𑀫𑁆𑀫𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁. 𑀬𑀁 𑀏𑀯𑀭𑀽𑀧𑀁 𑀫𑀘𑁆𑀙𑁂𑀭𑀁 𑀫𑀘𑁆𑀙𑀭𑀸𑀬𑀦𑀸 𑀫𑀘𑁆𑀙𑀭𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀯𑁂𑀯𑀺𑀘𑁆𑀙𑀁 𑀓𑀤𑀭𑀺𑀬𑀁 𑀓𑀝𑀼𑀓𑀜𑁆𑀘𑀼𑀓𑀢𑀸 𑀅𑀕𑁆𑀕𑀳𑀺𑀢𑀢𑁆𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁. 𑀬𑀲𑁆𑀲 𑀧𑀼𑀕𑁆𑀕𑀮𑀲𑁆𑀲 𑀇𑀤𑀁 𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁 𑀧𑀳𑀻𑀦𑀁— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀅𑀫𑀘𑁆𑀙𑀭𑀻”.
+
+(71.)
+
+247\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀅𑀲𑀞𑁄? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀲𑀸𑀞𑁂𑀬𑁆𑀬𑀁? 𑀇𑀥𑁂𑀓𑀘𑁆𑀘𑁄 𑀲𑀞𑁄 𑀳𑁄𑀢𑀺 𑀧𑀭𑀺𑀲𑀞𑁄. 𑀬𑀁 𑀢𑀢𑁆𑀣 𑀲𑀞𑀁 𑀲𑀞𑀢𑀸 𑀲𑀸𑀞𑁂𑀬𑁆𑀬𑀁 𑀓𑀓𑁆𑀓𑀭𑀢𑀸 𑀓𑀓𑁆𑀓𑀭𑀺𑀬𑀁 𑀧𑀭𑀺𑀓𑁆𑀔𑀢𑁆𑀢𑀢𑀸 𑀧𑀸𑀭𑀺𑀓𑁆𑀔𑀢𑁆𑀢𑀺𑀬𑀁— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀲𑀸𑀞𑁂𑀬𑁆𑀬𑀁. 𑀬𑀲𑁆𑀲 𑀧𑀼𑀕𑁆𑀕𑀮𑀲𑁆𑀲 𑀇𑀤𑀁 𑀲𑀸𑀞𑁂𑀬𑁆𑀬𑀁 𑀧𑀳𑀻𑀦𑀁— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀅𑀲𑀞𑁄”.
+
+(72.)
+
+248\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀅𑀫𑀸𑀬𑀸𑀯𑀻? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀫𑀸𑀬𑀸? 𑀇𑀥𑁂𑀓𑀘𑁆𑀘𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀓𑀸𑀬𑁂𑀦 𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀁 𑀘𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀸𑀘𑀸𑀬 𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀁 𑀘𑀭𑀺𑀢𑁆𑀯𑀸 𑀫𑀦𑀲𑀸 𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀁 𑀘𑀭𑀺𑀢𑁆𑀯𑀸 𑀢𑀲𑁆𑀲 𑀧𑀝𑀺𑀘𑁆𑀙𑀸𑀤𑀦𑀳𑁂𑀢𑀼 𑀧𑀸𑀧𑀺𑀓𑀁 𑀇𑀘𑁆𑀙𑀁 𑀧𑀡𑀺𑀤𑀳𑀢𑀺— “𑀫𑀸 𑀫𑀁 𑀚𑀜𑁆𑀜𑀸”𑀢𑀺 𑀇𑀘𑁆𑀙𑀢𑀺, “𑀫𑀸 𑀫𑀁 𑀚𑀜𑁆𑀜𑀸”𑀢𑀺 𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑀢𑀺, “𑀫𑀸 𑀫𑀁 𑀚𑀜𑁆𑀜𑀸”𑀢𑀺 𑀯𑀸𑀘𑀁 𑀪𑀸𑀲𑀢𑀺, “𑀫𑀸 𑀫𑀁 𑀚𑀜𑁆𑀜𑀸”𑀢𑀺 𑀓𑀸𑀬𑁂𑀦 𑀧𑀭𑀓𑁆𑀓𑀫𑀢𑀺. 𑀬𑀸 𑀏𑀯𑀭𑀽𑀧𑀸 𑀫𑀸𑀬𑀸 𑀫𑀸𑀬𑀸𑀯𑀺𑀢𑀸 𑀅𑀘𑁆𑀘𑀸𑀲𑀭𑀸 𑀯𑀜𑁆𑀘𑀦𑀸 𑀦𑀺𑀓𑀢𑀺 𑀯𑀺𑀓𑀺𑀭𑀡𑀸 𑀧𑀭𑀺𑀳𑀭𑀡𑀸 𑀕𑀽𑀳𑀦𑀸 𑀧𑀭𑀺𑀕𑀽𑀳𑀦𑀸 𑀙𑀸𑀤𑀦𑀸 𑀧𑀝𑀺𑀘𑁆𑀙𑀸𑀤𑀦𑀸 𑀅𑀦𑀼𑀢𑁆𑀢𑀸𑀦𑀻𑀓𑀫𑁆𑀫𑀁 𑀅𑀦𑀸𑀯𑀺𑀓𑀫𑁆𑀫𑀁 𑀯𑁄𑀘𑁆𑀙𑀸𑀤𑀦𑀸 𑀧𑀸𑀧𑀓𑀺𑀭𑀺𑀬𑀸— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀫𑀸𑀬𑀸. 𑀬𑀲𑁆𑀲 𑀧𑀼𑀕𑁆𑀕𑀮𑀲𑁆𑀲 𑀅𑀬𑀁 𑀫𑀸𑀬𑀸 𑀧𑀳𑀻𑀦𑀸— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀅𑀫𑀸𑀬𑀸𑀯𑀻”.
+
+(73.)
+
+249\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀳𑀺𑀭𑀺𑀫𑀸? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀳𑀺𑀭𑀻? 𑀬𑀁 𑀳𑀺𑀭𑀻𑀬𑀢𑀺 𑀳𑀺𑀭𑀺𑀬𑀺𑀢𑀩𑁆𑀩𑁂𑀦 𑀳𑀺𑀭𑀻𑀬𑀢𑀺 𑀧𑀸𑀧𑀓𑀸𑀦𑀁 𑀅𑀓𑀼𑀲𑀮𑀸𑀦𑀁 𑀥𑀫𑁆𑀫𑀸𑀦𑀁 𑀲𑀫𑀸𑀧𑀢𑁆𑀢𑀺𑀬𑀸— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀳𑀺𑀭𑀻. 𑀇𑀫𑀸𑀬 𑀳𑀺𑀭𑀺𑀬𑀸 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀳𑀺𑀭𑀺𑀫𑀸”.
+
+(74.)
+
+250\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀑𑀢𑁆𑀢𑀧𑁆𑀧𑀻? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀑𑀢𑁆𑀢𑀧𑁆𑀧𑀁? 𑀬𑀁 𑀑𑀢𑁆𑀢𑀧𑁆𑀧𑀢𑀺 𑀑𑀢𑁆𑀢𑀧𑁆𑀧𑀺𑀢𑀩𑁆𑀩𑁂𑀦 𑀑𑀢𑁆𑀢𑀧𑁆𑀧𑀢𑀺 𑀧𑀸𑀧𑀓𑀸𑀦𑀁 𑀅𑀓𑀼𑀲𑀮𑀸𑀦𑀁 𑀥𑀫𑁆𑀫𑀸𑀦𑀁 𑀲𑀫𑀸𑀧𑀢𑁆𑀢𑀺𑀬𑀸— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀑𑀢𑁆𑀢𑀧𑁆𑀧𑀁. 𑀇𑀫𑀺𑀦𑀸 𑀑𑀢𑁆𑀢𑀧𑁆𑀧𑁂𑀦 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀑𑀢𑁆𑀢𑀧𑁆𑀧𑀻”.
+
+(75.)
+
+251\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀲𑀼𑀯𑀘𑁄? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀲𑁄𑀯𑀘𑀲𑁆𑀲𑀢𑀸? 𑀲𑀳𑀥𑀫𑁆𑀫𑀺𑀓𑁂 𑀯𑀼𑀘𑁆𑀘𑀫𑀸𑀦𑁂 𑀲𑁄𑀯𑀘𑀲𑁆𑀲𑀸𑀬𑀁 𑀲𑁄𑀯𑀘𑀲𑁆𑀲𑀺𑀬𑀁 𑀲𑁄𑀯𑀘𑀲𑁆𑀲𑀢𑀸 𑀅𑀯𑀺𑀧𑁆𑀧𑀝𑀺𑀓𑀼𑀮𑀕𑁆𑀕𑀸𑀳𑀺𑀢𑀸 𑀅𑀯𑀺𑀧𑀘𑁆𑀘𑀦𑀻𑀓𑀲𑀸𑀢𑀢𑀸 𑀲𑀸𑀤𑀭𑀺𑀬𑀁 𑀲𑀸𑀤𑀭𑀺𑀬𑀢𑀸 𑀲𑀕𑀸𑀭𑀯𑀢𑀸 𑀲𑀧𑁆𑀧𑀢𑀺𑀲𑁆𑀲𑀯𑀢𑀸— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀲𑁄𑀯𑀘𑀲𑁆𑀲𑀢𑀸. 𑀇𑀫𑀸𑀬 𑀲𑁄𑀯𑀘𑀲𑁆𑀲𑀢𑀸𑀬 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀲𑀼𑀯𑀘𑁄”.
+
+(76.)
+
+252\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀓𑀮𑁆𑀬𑀸𑀡𑀫𑀺𑀢𑁆𑀢𑁄? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀓𑀮𑁆𑀬𑀸𑀡𑀫𑀺𑀢𑁆𑀢𑀢𑀸? 𑀬𑁂 𑀢𑁂 𑀧𑀼𑀕𑁆𑀕𑀮𑀸 𑀲𑀤𑁆𑀥𑀸 𑀲𑀻𑀮𑀯𑀦𑁆𑀢𑁄 𑀩𑀳𑀼𑀲𑁆𑀲𑀼𑀢𑀸 𑀘𑀸𑀕𑀯𑀦𑁆𑀢𑁄 𑀧𑀜𑁆𑀜𑀯𑀦𑁆𑀢𑁄, 𑀬𑀸 𑀢𑁂𑀲𑀁 𑀲𑁂𑀯𑀦𑀸 𑀦𑀺𑀲𑁂𑀯𑀦𑀸 𑀲𑀁𑀲𑁂𑀯𑀦𑀸 𑀪𑀚𑀦𑀸 𑀲𑀫𑁆𑀪𑀚𑀦𑀸 𑀪𑀢𑁆𑀢𑀺 𑀲𑀫𑁆𑀪𑀢𑁆𑀢𑀺 𑀲𑀫𑁆𑀧𑀯𑀗𑁆𑀓𑀢𑀸— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀓𑀮𑁆𑀬𑀸𑀡𑀫𑀺𑀢𑁆𑀢𑀢𑀸. 𑀇𑀫𑀸𑀬 𑀓𑀮𑁆𑀬𑀸𑀡𑀫𑀺𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀓𑀮𑁆𑀬𑀸𑀡𑀫𑀺𑀢𑁆𑀢𑁄”.
+
+(77.)
+
+253\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂𑀲𑀼 𑀕𑀼𑀢𑁆𑀢𑀤𑁆𑀯𑀸𑀭𑁄? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂𑀲𑀼 𑀕𑀼𑀢𑁆𑀢𑀤𑁆𑀯𑀸𑀭𑀢𑀸? 𑀇𑀥𑁂𑀓𑀘𑁆𑀘𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀘𑀓𑁆𑀔𑀼𑀦𑀸 𑀭𑀽𑀧𑀁 𑀤𑀺𑀲𑁆𑀯𑀸 𑀦 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀕𑁆𑀕𑀸𑀳𑀻 𑀳𑁄𑀢𑀺 𑀦𑀸𑀦𑀼𑀩𑁆𑀬𑀜𑁆𑀚𑀦𑀕𑁆𑀕𑀸𑀳𑀻; 𑀬𑀢𑁆𑀯𑀸𑀥𑀺𑀓𑀭𑀡𑀫𑁂𑀦𑀁 𑀘𑀓𑁆𑀔𑀼𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀅𑀲𑀁𑀯𑀼𑀢𑀁 𑀯𑀺𑀳𑀭𑀦𑁆𑀢𑀁 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀸 𑀧𑀸𑀧𑀓𑀸 𑀅𑀓𑀼𑀲𑀮𑀸 𑀥𑀫𑁆𑀫𑀸 𑀅𑀦𑁆𑀯𑀸𑀲𑁆𑀲𑀯𑁂𑀬𑁆𑀬𑀼𑀁, 𑀢𑀲𑁆𑀲 𑀲𑀁𑀯𑀭𑀸𑀬 𑀧𑀝𑀺𑀧𑀚𑁆𑀚𑀢𑀺, 𑀭𑀓𑁆𑀔𑀢𑀺 𑀘𑀓𑁆𑀔𑀼𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀘𑀓𑁆𑀔𑀼𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂 𑀲𑀁𑀯𑀭𑀁 𑀆𑀧𑀚𑁆𑀚𑀢𑀺. 𑀲𑁄𑀢𑁂𑀦 𑀲𑀤𑁆𑀤𑀁 𑀲𑀼𑀢𑁆𑀯𑀸…𑀧𑁂… 𑀖𑀸𑀦𑁂𑀦 𑀕𑀦𑁆𑀥𑀁 𑀖𑀸𑀬𑀺𑀢𑁆𑀯𑀸…𑀧𑁂… 𑀚𑀺𑀯𑁆𑀳𑀸𑀬 𑀭𑀲𑀁 𑀲𑀸𑀬𑀺𑀢𑁆𑀯𑀸…𑀧𑁂… 𑀓𑀸𑀬𑁂𑀦 𑀨𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀁 𑀨𑀼𑀲𑀺𑀢𑁆𑀯𑀸…𑀧𑁂… 𑀫𑀦𑀲𑀸 𑀥𑀫𑁆𑀫𑀁 𑀯𑀺𑀜𑁆𑀜𑀸𑀬 𑀦 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀕𑁆𑀕𑀸𑀳𑀻 𑀳𑁄𑀢𑀺 𑀦𑀸𑀦𑀼𑀩𑁆𑀬𑀜𑁆𑀚𑀦𑀕𑁆𑀕𑀸𑀳𑀻; 𑀬𑀢𑁆𑀯𑀸𑀥𑀺𑀓𑀭𑀡𑀫𑁂𑀦𑀁 𑀫𑀦𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀅𑀲𑀁𑀯𑀼𑀢𑀁 𑀯𑀺𑀳𑀭𑀦𑁆𑀢𑀁 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀸 𑀧𑀸𑀧𑀓𑀸 𑀅𑀓𑀼𑀲𑀮𑀸 𑀥𑀫𑁆𑀫𑀸 𑀅𑀦𑁆𑀯𑀸𑀲𑁆𑀲𑀯𑁂𑀬𑁆𑀬𑀼𑀁, 𑀢𑀲𑁆𑀲 𑀲𑀁𑀯𑀭𑀸𑀬 𑀧𑀝𑀺𑀧𑀚𑁆𑀚𑀢𑀺, 𑀭𑀓𑁆𑀔𑀢𑀺 𑀫𑀦𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁, 𑀫𑀦𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂 𑀲𑀁𑀯𑀭𑀁 𑀆𑀧𑀚𑁆𑀚𑀢𑀺. 𑀬𑀸 𑀇𑀫𑁂𑀲𑀁 𑀙𑀦𑁆𑀦𑀁 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸𑀦𑀁 𑀕𑀼𑀢𑁆𑀢𑀺 𑀕𑁄𑀧𑀦𑀸 𑀆𑀭𑀓𑁆𑀔𑁄 𑀲𑀁𑀯𑀭𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂𑀲𑀼 𑀕𑀼𑀢𑁆𑀢𑀤𑁆𑀯𑀸𑀭𑀢𑀸. 𑀇𑀫𑀸𑀬 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂𑀲𑀼 𑀕𑀼𑀢𑁆𑀢𑀤𑁆𑀯𑀸𑀭𑀢𑀸𑀬 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂𑀲𑀼 𑀕𑀼𑀢𑁆𑀢𑀤𑁆𑀯𑀸𑀭𑁄”.
+
+(78.)
+
+254\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀪𑁄𑀚𑀦𑁂 𑀫𑀢𑁆𑀢𑀜𑁆𑀜𑀽? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀪𑁄𑀚𑀦𑁂 𑀫𑀢𑁆𑀢𑀜𑁆𑀜𑀼𑀢𑀸? 𑀇𑀥𑁂𑀓𑀘𑁆𑀘𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀧𑀝𑀺𑀲𑀗𑁆𑀔𑀸 𑀬𑁄𑀦𑀺𑀲𑁄 𑀆𑀳𑀸𑀭𑀁 𑀆𑀳𑀸𑀭𑁂𑀢𑀺— “𑀦𑁂𑀯 𑀤𑀯𑀸𑀬, 𑀦 𑀫𑀤𑀸𑀬, 𑀦 𑀫𑀡𑁆𑀟𑀦𑀸𑀬, 𑀦 𑀯𑀺𑀪𑀽𑀲𑀦𑀸𑀬; 𑀬𑀸𑀯𑀤𑁂𑀯 𑀇𑀫𑀲𑁆𑀲 𑀓𑀸𑀬𑀲𑁆𑀲 𑀞𑀺𑀢𑀺𑀬𑀸 𑀬𑀸𑀧𑀦𑀸𑀬 𑀯𑀺𑀳𑀺𑀁𑀲𑀽𑀧𑀭𑀢𑀺𑀬𑀸 𑀩𑁆𑀭𑀳𑁆𑀫𑀘𑀭𑀺𑀬𑀸𑀦𑀼𑀕𑁆𑀕𑀳𑀸𑀬. 𑀇𑀢𑀺 𑀧𑀼𑀭𑀸𑀡𑀜𑁆𑀘 𑀯𑁂𑀤𑀦𑀁 𑀧𑀝𑀺𑀳𑀗𑁆𑀔𑀸𑀫𑀺, 𑀦𑀯𑀜𑁆𑀘 𑀯𑁂𑀤𑀦𑀁 𑀦 𑀉𑀧𑁆𑀧𑀸𑀤𑁂𑀲𑁆𑀲𑀸𑀫𑀺, 𑀬𑀸𑀢𑁆𑀭𑀸 𑀘 𑀫𑁂 𑀪𑀯𑀺𑀲𑁆𑀲𑀢𑀺 𑀅𑀦𑀯𑀚𑁆𑀚𑀢𑀸 𑀘 𑀨𑀸𑀲𑀼𑀯𑀺𑀳𑀸𑀭𑁄 𑀘𑀸”𑀢𑀺. 𑀬𑀸 𑀢𑀢𑁆𑀣 𑀲𑀦𑁆𑀢𑀼𑀝𑁆𑀞𑀺𑀢𑀸 𑀫𑀢𑁆𑀢𑀜𑁆𑀜𑀼𑀢𑀸 𑀧𑀝𑀺𑀲𑀗𑁆𑀔𑀸 𑀪𑁄𑀚𑀦𑁂— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀪𑁄𑀚𑀦𑁂 𑀫𑀢𑁆𑀢𑀜𑁆𑀜𑀼𑀢𑀸. 𑀇𑀫𑀸𑀬 𑀪𑁄𑀚𑀦𑁂 𑀫𑀢𑁆𑀢𑀜𑁆𑀜𑀼𑀢𑀸𑀬 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀪𑁄𑀚𑀦𑁂 𑀫𑀢𑁆𑀢𑀜𑁆𑀜𑀽”.
+
+(79.)
+
+255\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀉𑀧𑀝𑁆𑀞𑀺𑀢𑀲𑁆𑀲𑀢𑀺? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀲𑀢𑀺? 𑀬𑀸 𑀲𑀢𑀺 𑀅𑀦𑀼𑀲𑁆𑀲𑀢𑀺 𑀧𑀝𑀺𑀲𑁆𑀲𑀢𑀺 𑀲𑀢𑀺 𑀲𑀭𑀡𑀢𑀸 𑀥𑀸𑀭𑀡𑀢𑀸 𑀅𑀧𑀺𑀮𑀸𑀧𑀦𑀢𑀸 𑀅𑀲𑀫𑁆𑀫𑀼𑀲𑁆𑀲𑀦𑀢𑀸 𑀲𑀢𑀺 𑀲𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀢𑀺𑀩𑀮𑀁 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀲𑀢𑀺. 𑀇𑀫𑀸𑀬 𑀲𑀢𑀺𑀬𑀸 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀉𑀧𑀝𑁆𑀞𑀺𑀢𑀲𑁆𑀲𑀢𑀺”.
+
+(80.)
+
+256\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀲𑀫𑁆𑀧𑀚𑀜𑁆𑀜𑀁? 𑀬𑀸 𑀧𑀜𑁆𑀜𑀸 𑀧𑀚𑀸𑀦𑀦𑀸 𑀯𑀺𑀘𑀬𑁄 𑀧𑀯𑀺𑀘𑀬𑁄 𑀥𑀫𑁆𑀫𑀯𑀺𑀘𑀬𑁄 𑀲𑀮𑁆𑀮𑀓𑁆𑀔𑀡𑀸 𑀉𑀧𑀮𑀓𑁆𑀔𑀡𑀸 𑀧𑀘𑁆𑀘𑀼𑀧𑀮𑀓𑁆𑀔𑀡𑀸 𑀧𑀡𑁆𑀟𑀺𑀘𑁆𑀘𑀁 𑀓𑁄𑀲𑀮𑁆𑀮𑀁 𑀦𑁂𑀧𑀼𑀜𑁆𑀜𑀁 𑀯𑁂𑀪𑀩𑁆𑀬𑀸 𑀘𑀺𑀦𑁆𑀢𑀸 𑀉𑀧𑀧𑀭𑀺𑀓𑁆𑀔𑀸 𑀪𑀽𑀭𑀻 𑀫𑁂𑀥𑀸 𑀧𑀭𑀺𑀡𑀸𑀬𑀺𑀓𑀸 𑀯𑀺𑀧𑀲𑁆𑀲𑀦𑀸 𑀲𑀫𑁆𑀧𑀚𑀜𑁆𑀜𑀁 𑀧𑀢𑁄𑀤𑁄 𑀧𑀜𑁆𑀜𑀸 𑀧𑀜𑁆𑀜𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀧𑀜𑁆𑀜𑀸𑀩𑀮𑀁 𑀧𑀜𑁆𑀜𑀸𑀲𑀢𑁆𑀣𑀁 𑀧𑀜𑁆𑀜𑀸𑀧𑀸𑀲𑀸𑀤𑁄 𑀧𑀜𑁆𑀜𑀸𑀆𑀮𑁄𑀓𑁄 𑀧𑀜𑁆𑀜𑀸𑀑𑀪𑀸𑀲𑁄 𑀧𑀜𑁆𑀜𑀸𑀧𑀚𑁆𑀚𑁄𑀢𑁄 𑀧𑀜𑁆𑀜𑀸𑀭𑀢𑀦𑀁 𑀅𑀫𑁄𑀳𑁄 𑀥𑀫𑁆𑀫𑀯𑀺𑀘𑀬𑁄 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀲𑀫𑁆𑀧𑀚𑀜𑁆𑀜𑀁. 𑀇𑀫𑀺𑀦𑀸 𑀲𑀫𑁆𑀧𑀚𑀜𑁆𑀜𑁂𑀦 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄”.
+
+(81.)
+
+257\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀲𑀻𑀮𑀲𑀫𑁆𑀧𑀦𑁆𑀦𑁄? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀲𑀻𑀮𑀲𑀫𑁆𑀧𑀤𑀸? 𑀓𑀸𑀬𑀺𑀓𑁄 𑀅𑀯𑀻𑀢𑀺𑀓𑁆𑀓𑀫𑁄 𑀯𑀸𑀘𑀲𑀺𑀓𑁄 𑀅𑀯𑀻𑀢𑀺𑀓𑁆𑀓𑀫𑁄 𑀓𑀸𑀬𑀺𑀓𑀯𑀸𑀘𑀲𑀺𑀓𑁄 𑀅𑀯𑀻𑀢𑀺𑀓𑁆𑀓𑀫𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀲𑀻𑀮𑀲𑀫𑁆𑀧𑀤𑀸. 𑀲𑀩𑁆𑀩𑁄𑀧𑀺 𑀲𑀻𑀮𑀲𑀁𑀯𑀭𑁄 𑀲𑀻𑀮𑀲𑀫𑁆𑀧𑀤𑀸. 𑀇𑀫𑀸𑀬 𑀲𑀻𑀮𑀲𑀫𑁆𑀧𑀤𑀸𑀬 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀲𑀻𑀮𑀲𑀫𑁆𑀧𑀦𑁆𑀦𑁄”.
+
+(82.)
+
+258\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀤𑀺𑀝𑁆𑀞𑀺𑀲𑀫𑁆𑀧𑀦𑁆𑀦𑁄? 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀤𑀺𑀝𑁆𑀞𑀺𑀲𑀫𑁆𑀧𑀤𑀸? “𑀅𑀢𑁆𑀣𑀺 𑀤𑀺𑀦𑁆𑀦𑀁, 𑀅𑀢𑁆𑀣𑀺 𑀬𑀺𑀝𑁆𑀞𑀁, 𑀅𑀢𑁆𑀣𑀺 𑀳𑀼𑀢𑀁, 𑀅𑀢𑁆𑀣𑀺 𑀲𑀼𑀓𑀢𑀤𑀼𑀓𑁆𑀓𑀝𑀸𑀦𑀁 𑀓𑀫𑁆𑀫𑀸𑀦𑀁 𑀨𑀮𑀁 𑀯𑀺𑀧𑀸𑀓𑁄, 𑀅𑀢𑁆𑀣𑀺 𑀅𑀬𑀁 𑀮𑁄𑀓𑁄, 𑀅𑀢𑁆𑀣𑀺 𑀧𑀭𑁄 𑀮𑁄𑀓𑁄, 𑀅𑀢𑁆𑀣𑀺 𑀫𑀸𑀢𑀸, 𑀅𑀢𑁆𑀣𑀺 𑀧𑀺𑀢𑀸, 𑀅𑀢𑁆𑀣𑀺 𑀲𑀢𑁆𑀢𑀸 𑀑𑀧𑀧𑀸𑀢𑀺𑀓𑀸, 𑀅𑀢𑁆𑀣𑀺 𑀮𑁄𑀓𑁂 𑀲𑀫𑀡𑀩𑁆𑀭𑀸𑀳𑁆𑀫𑀡𑀸 𑀲𑀫𑁆𑀫𑀕𑁆𑀕𑀢𑀸 𑀲𑀫𑁆𑀫𑀸𑀧𑀝𑀺𑀧𑀦𑁆𑀦𑀸 𑀬𑁂 𑀇𑀫𑀜𑁆𑀘 𑀮𑁄𑀓𑀁 𑀧𑀭𑀜𑁆𑀘 𑀮𑁄𑀓𑀁 𑀲𑀬𑀁 𑀅𑀪𑀺𑀜𑁆𑀜𑀸 𑀲𑀘𑁆𑀙𑀺𑀓𑀢𑁆𑀯𑀸 𑀧𑀯𑁂𑀤𑁂𑀦𑁆𑀢𑀻”𑀢𑀺. 𑀬𑀸 𑀏𑀯𑀭𑀽𑀧𑀸 𑀧𑀜𑁆𑀜𑀸 𑀧𑀚𑀸𑀦𑀦𑀸…𑀧𑁂… 𑀅𑀫𑁄𑀳𑁄 𑀥𑀫𑁆𑀫𑀯𑀺𑀘𑀬𑁄 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀤𑀺𑀝𑁆𑀞𑀺𑀲𑀫𑁆𑀧𑀤𑀸. 𑀲𑀩𑁆𑀩𑀸𑀧𑀺 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺 𑀤𑀺𑀝𑁆𑀞𑀺𑀲𑀫𑁆𑀧𑀤𑀸. 𑀇𑀫𑀸𑀬 𑀤𑀺𑀝𑁆𑀞𑀺𑀲𑀫𑁆𑀧𑀤𑀸𑀬 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀤𑀺𑀝𑁆𑀞𑀺𑀲𑀫𑁆𑀧𑀦𑁆𑀦𑁄”.
+
+(83.)
+
+259\. 𑀓𑀢𑀫𑁂 𑀤𑁆𑀯𑁂 𑀧𑀼𑀕𑁆𑀕𑀮𑀸 𑀤𑀼𑀮𑁆𑀮𑀪𑀸 𑀮𑁄𑀓𑀲𑁆𑀫𑀺𑀁? 𑀬𑁄 𑀘 𑀧𑀼𑀩𑁆𑀩𑀓𑀸𑀭𑀻, 𑀬𑁄 𑀘 𑀓𑀢𑀜𑁆𑀜𑀽 𑀓𑀢𑀯𑁂𑀤𑀻— 𑀇𑀫𑁂 𑀤𑁆𑀯𑁂 𑀧𑀼𑀕𑁆𑀕𑀮𑀸 𑀤𑀼𑀮𑁆𑀮𑀪𑀸 𑀮𑁄𑀓𑀲𑁆𑀫𑀺𑀁.
+
+(84.)
+
+260\. 𑀓𑀢𑀫𑁂 𑀤𑁆𑀯𑁂 𑀧𑀼𑀕𑁆𑀕𑀮𑀸 𑀤𑀼𑀢𑁆𑀢𑀧𑁆𑀧𑀬𑀸? 𑀬𑁄 𑀘 𑀮𑀤𑁆𑀥𑀁 𑀮𑀤𑁆𑀥𑀁 𑀦𑀺𑀓𑁆𑀔𑀺𑀧𑀢𑀺, 𑀬𑁄 𑀘 𑀮𑀤𑁆𑀥𑀁 𑀮𑀤𑁆𑀥𑀁 𑀯𑀺𑀲𑁆𑀲𑀚𑁆𑀚𑁂𑀢𑀺— 𑀇𑀫𑁂 𑀤𑁆𑀯𑁂 𑀧𑀼𑀕𑁆𑀕𑀮𑀸 “𑀤𑀼𑀢𑁆𑀢𑀧𑁆𑀧𑀬𑀸”.
+
+(85.)
+
+261\. 𑀓𑀢𑀫𑁂 𑀤𑁆𑀯𑁂 𑀧𑀼𑀕𑁆𑀕𑀮𑀸 𑀲𑀼𑀢𑀧𑁆𑀧𑀬𑀸? 𑀬𑁄 𑀘 𑀮𑀤𑁆𑀥𑀁 𑀮𑀤𑁆𑀥𑀁 𑀦 𑀦𑀺𑀓𑁆𑀔𑀺𑀧𑀢𑀺, 𑀬𑁄 𑀘 𑀮𑀤𑁆𑀥𑀁 𑀮𑀤𑁆𑀥𑀁 𑀦 𑀯𑀺𑀲𑁆𑀲𑀚𑁆𑀚𑁂𑀢𑀺— 𑀇𑀫𑁂 𑀤𑁆𑀯𑁂 𑀧𑀼𑀕𑁆𑀕𑀮𑀸 “𑀲𑀼𑀢𑀧𑁆𑀧𑀬𑀸”.
+
+(86.)
+
+262\. 𑀓𑀢𑀫𑁂𑀲𑀁 𑀤𑁆𑀯𑀺𑀦𑁆𑀦𑀁 𑀧𑀼𑀕𑁆𑀕𑀮𑀸𑀦𑀁 𑀆𑀲𑀯𑀸 𑀯𑀟𑁆𑀠𑀦𑁆𑀢𑀺? 𑀬𑁄 𑀘 𑀦 𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀸𑀬𑀺𑀢𑀩𑁆𑀩𑀁 𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀸𑀬𑀢𑀺, 𑀬𑁄 𑀘 𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀸𑀬𑀺𑀢𑀩𑁆𑀩𑀁 𑀦 𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀸𑀬𑀢𑀺— 𑀇𑀫𑁂𑀲𑀁 𑀤𑁆𑀯𑀺𑀦𑁆𑀦𑀁 𑀧𑀼𑀕𑁆𑀕𑀮𑀸𑀦𑀁 𑀆𑀲𑀯𑀸 𑀯𑀟𑁆𑀠𑀦𑁆𑀢𑀺.
+
+(87.)
+
+263\. 𑀓𑀢𑀫𑁂𑀲𑀁 𑀤𑁆𑀯𑀺𑀦𑁆𑀦𑀁 𑀧𑀼𑀕𑁆𑀕𑀮𑀸𑀦𑀁 𑀆𑀲𑀯𑀸 𑀦 𑀯𑀟𑁆𑀠𑀦𑁆𑀢𑀺? 𑀬𑁄 𑀘 𑀦 𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀸𑀬𑀺𑀢𑀩𑁆𑀩𑀁 𑀦 𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀸𑀬𑀢𑀺, 𑀬𑁄 𑀘 𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀸𑀬𑀺𑀢𑀩𑁆𑀩𑀁 𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀸𑀬𑀢𑀺— 𑀇𑀫𑁂𑀲𑀁 𑀤𑁆𑀯𑀺𑀦𑁆𑀦𑀁 𑀧𑀼𑀕𑁆𑀕𑀮𑀸𑀦𑀁 𑀆𑀲𑀯𑀸 𑀦 𑀯𑀟𑁆𑀠𑀦𑁆𑀢𑀺.
+
+(88.)
+
+264\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀳𑀻𑀦𑀸𑀥𑀺𑀫𑀼𑀢𑁆𑀢𑁄? 𑀇𑀥𑁂𑀓𑀘𑁆𑀘𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀤𑀼𑀲𑁆𑀲𑀻𑀮𑁄 𑀳𑁄𑀢𑀺 𑀧𑀸𑀧𑀥𑀫𑁆𑀫𑁄, 𑀲𑁄 𑀅𑀜𑁆𑀜𑀁 𑀤𑀼𑀲𑁆𑀲𑀻𑀮𑀁 𑀧𑀸𑀧𑀥𑀫𑁆𑀫𑀁 𑀲𑁂𑀯𑀢𑀺 𑀪𑀚𑀢𑀺 𑀧𑀬𑀺𑀭𑀼𑀧𑀸𑀲𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀳𑀻𑀦𑀸𑀥𑀺𑀫𑀼𑀢𑁆𑀢𑁄”.
+
+(89.)
+
+265\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀧𑀡𑀻𑀢𑀸𑀥𑀺𑀫𑀼𑀢𑁆𑀢𑁄? 𑀇𑀥𑁂𑀓𑀘𑁆𑀘𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀲𑀻𑀮𑀯𑀸 𑀳𑁄𑀢𑀺 𑀓𑀮𑁆𑀬𑀸𑀡𑀥𑀫𑁆𑀫𑁄, 𑀲𑁄 𑀅𑀜𑁆𑀜𑀁 𑀲𑀻𑀮𑀯𑀦𑁆𑀢𑀁 𑀓𑀮𑁆𑀬𑀸𑀡𑀥𑀫𑁆𑀫𑀁 𑀲𑁂𑀯𑀢𑀺 𑀪𑀚𑀢𑀺 𑀧𑀬𑀺𑀭𑀼𑀧𑀸𑀲𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 “𑀧𑀡𑀻𑀢𑀸𑀥𑀺𑀫𑀼𑀢𑁆𑀢𑁄”.
+
+(90.)
+
+266\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀢𑀺𑀢𑁆𑀢𑁄? 𑀧𑀘𑁆𑀘𑁂𑀓𑀲𑀫𑁆𑀩𑀼𑀤𑁆𑀥𑀸 𑀬𑁂 𑀘 𑀢𑀣𑀸𑀕𑀢𑀲𑁆𑀲 𑀲𑀸𑀯𑀓𑀸 𑀅𑀭𑀳𑀦𑁆𑀢𑁄 𑀢𑀺𑀢𑁆𑀢𑀸. 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑁆𑀩𑀼𑀤𑁆𑀥𑁄 𑀢𑀺𑀢𑁆𑀢𑁄 𑀘 𑀢𑀧𑁆𑀧𑁂𑀢𑀸 𑀘.
+
+267\. 𑀤𑀼𑀓𑀦𑀺𑀤𑁆𑀤𑁂𑀲𑁄.
+</TabItem>
+<TabItem label="Interlinear">
+(45.)
+
+1.1 Katamo ca puggalo kodhano?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,fromkujjhati(kodhana)  
+which | and | individual | angry  
+And what `puggala` (individual) is an angry person?
+
+1.2 Tattha katamo kodho?  
+⏏️(tattha) ?🚹⨀①(katama) masc,fromkujjhati(kodha 1.1)  
+therein | which | anger  
+Therein, what is anger?
+
+1.3 Yo kodho kujjhanā kujjhitattaṁ doso dussanā dussitattaṁ byāpatti byāpajjanā byāpajjitattaṁ virodho paṭivirodho caṇḍikkaṁ asuropo anattamanatā cittassa— ayaṁ vuccati kodho.  
+pron,🚹①⨀ofya(yo) masc,fromkujjhati(kodha 1.1) 🚺(kujjhanā) ?(kujjhitattaṁ) masc,fromdussati(dosa 1.1) nt,act,fromdussati(dussana 1.1) ?(dussitattaṁ) fem,abstr,frombyāpajjati(byāpatti) fem,abstr,act,frombyāpajjati(byāpajjanā) ?(byāpajjitattaṁ) masc,fromvirundhati(virodha) 🚹(paṭivirodha) nt,abstr,fromcaṇḍa(caṇḍikka) 🚹(asura)+⏮ofoseti(opi) fem,abstr,comp,fromnaanattamana🆎(naan+atta+manas+tāanattamana+tā) adj,fromcitteti(citta 2.1) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) masc,fromkujjhati(kodha 1.1)  
+whoever | anger | anger, irritation | kujjhitattaṁ | aversion | hating | dussitattaṁ | failure | having ill-will | byāpajjitattaṁ | opposition | opposition, hostility | ferocity | titan + deposited | irritation | decorated | this | is called | anger  
+Whatever is anger, getting angry, the state of being angry, aversion, being averse, the state of being averse, malice, being malicious, the state of being malicious, hostility, opposition, fierceness, abruptness, and displeasure of `citta` (mind)—this is called anger.
+
+1.4 Yassa puggalassa ayaṁ kodho appahīno— ayaṁ vuccati puggalo “kodhano”.  
+pron,🚹&🚻④⨀ofya(yassa) 🚹⨀⑥(puggala) *️⃣🚹⨀①(ima) masc,fromkujjhati(kodha 1.1) ppofnapajahati(appahīna) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚹⨀①(puggala) adj,fromkujjhati(kodhana)  
+to whom | of an individual | this | anger | not removed | this | is called | individual | angry  
+A person in whom this anger is unabandoned—this person is called “an angry person”.
+
+(46.)
+
+2.1 Katamo ca puggalo upanāhī?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,fromupanayhati(upanāhī)  
+which | and | individual | resentful  
+And what `puggala` is a grudge-bearing person?
+
+2.2 Tattha katamo upanāho?  
+⏏️(tattha) ?🚹⨀①(katama) masc,fromupanayhati(upanāha)  
+therein | which | resentment  
+Therein, what is holding a grudge?
+
+2.3 Pubbakālaṁ kodho aparakālaṁ upanāho.  
+masc,comp(pubbakāla) masc,fromkujjhati(kodha 1.1) masc,comp(aparakāla) masc,fromupanayhati(upanāha)  
+initial time, first time | anger | subsequent time, later time | resentment  
+At the earlier time there is anger; at the later time there is holding a grudge.
+
+2.4 Yo evarūpo upanāho upanayhanā upanayhitattaṁ aṭṭhapanā ṭhapanā saṇṭhapanā anusaṁsandanā anuppabandhanā daḷhīkammaṁ kodhassa— ayaṁ vuccati upanāho.  
+pron,🚹①⨀ofya(yo) adj,comp🆎(evaṃ+rūpa) masc,fromupanayhati(upanāha) 🚺(upanayhanā) ?(upanayhitattaṁ) ⏏️(na)+fem,abstr,act,fromṭhapeti(ṭhapanā) fem,abstr,act,fromṭhapeti(ṭhapanā) 🚻(saṇṭhapana) ?(anusaṁsandanā) 🚺(anuppabandhanā) nt,comp🆎(daḷhadaḷhī+kamma) masc,fromkujjhati(kodha 1.1) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) masc,fromupanayhati(upanāha)  
+whoever | such | resentment | ill-will, enmity | upanayhitattaṁ | not + setting up | setting up | adjustment, establishing | anusaṁsandanā | continuance | consolidation | anger | this | is called | resentment  
+Whatever is such holding a grudge, harbouring resentment, the state of harbouring resentment, storing up, setting down, fixing firmly, continually tying together, binding persistently, and hardening of anger—this is called holding a grudge.
+
+2.5 Yassa puggalassa ayaṁ upanāho appahīno— ayaṁ vuccati puggalo “upanāhī”.  
+pron,🚹&🚻④⨀ofya(yassa) 🚹⨀⑥(puggala) *️⃣🚹⨀①(ima) masc,fromupanayhati(upanāha) ppofnapajahati(appahīna) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚹⨀①(puggala) adj,fromupanayhati(upanāhī)  
+to whom | of an individual | this | resentment | not removed | this | is called | individual | resentful  
+A person in whom this grudge is unabandoned—this person is called “a grudge-bearing person”.
+
+(47.)
+
+3.1 Katamo ca puggalo makkhī?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,frommakkheti(makkhī)  
+which | and | individual | who slanders  
+And what `puggala` is a disparaging person?
+
+3.2 Tattha katamo makkho?  
+⏏️(tattha) ?🚹⨀①(katama) masc,frommakkheti(makkha)  
+therein | which | depreciating  
+Therein, what is disparagement?
+
+3.3 Yo makkho makkhāyanā makkhāyitattaṁ niṭṭhuriyaṁ niṭṭhuriyakammaṁ— ayaṁ vuccati makkho.  
+pron,🚹①⨀ofya(yo) masc,frommakkheti(makkha) masc,frommakkheti(makkha)+nt,act,frometi(ayana) ?(makkhāyitattaṁ) 🚻(niṭṭhuriya) ?(niṭṭhuriyakammaṁ) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) masc,frommakkheti(makkha)  
+whoever | depreciating | depreciating + going | makkhāyitattaṁ | harshness, roughness | niṭṭhuriyakammaṁ | this | is called | depreciating  
+Whatever is disparagement, belittling, the state of belittling, callousness, and callous conduct—this is called disparagement.
+
+3.4 Yassa puggalassa ayaṁ makkho appahīno— ayaṁ vuccati puggalo “makkhī”.  
+pron,🚹&🚻④⨀ofya(yassa) 🚹⨀⑥(puggala) *️⃣🚹⨀①(ima) masc,frommakkheti(makkha) ppofnapajahati(appahīna) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚹⨀①(puggala) adj,frommakkheti(makkhī)  
+to whom | of an individual | this | depreciating | not removed | this | is called | individual | who slanders  
+A person in whom this disparagement is unabandoned—this person is called “a disparaging person”.
+
+(48.)
+
+4.1 Katamo ca puggalo paḷāsī?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,frompaḷāsa(paḷāsī)  
+which | and | individual | who rivals  
+And what `puggala` is a domineering person?
+
+4.2 Tattha katamo paḷāso?  
+⏏️(tattha) ?🚹⨀①(katama) masc,abstr(paḷāsa)  
+therein | which | rivalry  
+Therein, what is domineering?
+
+4.3 Yo paḷāso paḷāsāyanā paḷāsāyitattaṁ paḷāsāhāro vivādaṭṭhānaṁ yugaggāho appaṭinissaggo— ayaṁ vuccati paḷāso.  
+pron,🚹①⨀ofya(yo) masc,abstr(paḷāsa) masc,abstr(paḷāsa)+nt,act,frometi(ayana) ?(paḷāsāyitattaṁ) masc,abstr(paḷāsa)+adj,incomps,fromharati(hāra) ?(vivādaṭṭhānaṁ) masc,comp(yugaggāha) masc,fromnapaṭinissagga(appaṭinissagga) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) masc,abstr(paḷāsa)  
+whoever | rivalry | rivalry + going | paḷāsāyitattaṁ | rivalry + carrying | vivādaṭṭhānaṁ | competition, rivalry, challenging | not giving up | this | is called | rivalry  
+Whatever is domineering, competing presumptuously, the state of competing presumptuously, rivalry, grounds for dispute, yoking oneself as an equal, and refusal to yield—this is called domineering.
+
+4.4 Yassa puggalassa ayaṁ paḷāso appahīno— ayaṁ vuccati puggalo “paḷāsī”.  
+pron,🚹&🚻④⨀ofya(yassa) 🚹⨀⑥(puggala) *️⃣🚹⨀①(ima) masc,abstr(paḷāsa) ppofnapajahati(appahīna) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚹⨀①(puggala) adj,frompaḷāsa(paḷāsī)  
+to whom | of an individual | this | rivalry | not removed | this | is called | individual | who rivals  
+A person in whom this domineering is unabandoned—this person is called “a domineering person”.
+
+(49.)
+
+5.1 Katamo ca puggalo issukī?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,fromissā(issukī)  
+which | and | individual | who is jealous  
+And what `puggala` is an envious person?
+
+5.2 Tattha katamā issā?  
+⏏️(tattha) ?🚺⨀①(katama) fem,abstr,fromissati(issā)  
+therein | which | jealousy  
+Therein, what is envy?
+
+5.3 Yā paralābhasakkāragarukāramānanavandanapūjanāsu issā issāyanā issāyitattaṁ usūyā usūyanā usūyitattaṁ— ayaṁ vuccati issā.  
+pron,🚺①⨀&⨂ofya(yā) fem,comp🆎(para+lābha+sakkāra+garukāra+mānana+vandana+pūjanā) fem,abstr,fromissati(issā) 🚹(issa)+nt,act,frometi(ayana) ?(issāyitattaṁ) fem,abstr,fromusūyati(usūyā) 🚺(usūyanā) ?(usūyitattaṁ) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) fem,abstr,fromissati(issā)  
+whatever | another's gain | jealousy | bear + going | issāyitattaṁ | jealousy | envy, jealousy | usūyitattaṁ | this | is called | jealousy  
+Whatever is envy, envying, the state of envying, jealousy, being jealous, and the state of being jealous at the gains, honour, respect, reverence, homage, and offerings received by others—this is called envy.
+
+5.4 Yassa puggalassa ayaṁ issā appahīnā— ayaṁ vuccati puggalo “issukī”.  
+pron,🚹&🚻④⨀ofya(yassa) 🚹⨀⑥(puggala) *️⃣🚹⨀①(ima) fem,abstr,fromissati(issā) ppofnapajahati(appahīna) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚹⨀①(puggala) adj,fromissā(issukī)  
+to whom | of an individual | this | jealousy | not removed | this | is called | individual | who is jealous  
+A person in whom this envy is unabandoned—this person is called “an envious person”.
+
+(50.)
+
+6.1 Katamo ca puggalo maccharī?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,frommacchara(maccharī)  
+which | and | individual | selfish  
+And what `puggala` is a stingy person?
+
+6.2 Tattha katamaṁ macchariyaṁ?  
+⏏️(tattha) ?🚻⨀①(katama) nt,abstr,frommacchara(macchariya)  
+therein | which | selfishness  
+Therein, what is stinginess?
+
+6.3 Pañca macchariyāni— āvāsamacchariyaṁ, kulamacchariyaṁ, lābhamacchariyaṁ, vaṇṇamacchariyaṁ, dhammamacchariyaṁ.  
+card,⚧️⨂(pañca) nt,abstr,frommacchara(macchariya) nt,abstr,comp🆎(āvāsa+macchariya) nt,abstr,comp🆎(kula+macchariya) nt,abstr,comp🆎(lābha+macchariya) nt,abstr,comp🆎(vaṇṇa+macchariya) nt,abstr,comp🆎(dhamma+macchariya)  
+five | selfishness | stinginess about lodgings | stinginess about supporting families | stinginess with material gains | stinginess about praise | stinginess about the Dhamma  
+Five kinds of stinginess—stinginess regarding dwellings, stinginess regarding supporting families, stinginess regarding gains, stinginess regarding praise, and stinginess regarding teachings.
+
+6.4 Yaṁ evarūpaṁ maccheraṁ maccharāyanā maccharāyitattaṁ vevicchaṁ kadariyaṁ kaṭukañcukatā aggahitattaṁ cittassa— idaṁ vuccati macchariyaṁ.  
+pron,🚻①⨀ofya(yaṃ) adj,comp🆎(evaṃ+rūpa) nt,abstr,frommacchara(macchera) adj,frommacchara(maccharī)+nt,act,frometi(ayana) ?(maccharāyitattaṁ) nt,fromvivicchā(veviccha) adj,comp,fromariya🆎(kukad+ariya) adj(kaṭu)+🚹(kañcuka)+pron,🚺①⨂ofta(tā 1.1) ?(aggahitattaṁ) adj,fromcitteti(citta 2.1) pron,🚻①⨀ofima(idaṃ) 🟢⨀🤟⏹️(vuccati) nt,abstr,frommacchara(macchariya)  
+which | such | selfishness | selfish + going | maccharāyitattaṁ | wanting to have | miserly | bitter + covering + they | aggahitattaṁ | decorated | this | is called | selfishness  
+Whatever is such stinginess, being stingy, the state of being stingy, avarice, meanness, sour-facedness, and tight-fistedness of `citta`—this is called stinginess.
+
+6.5 Yassa puggalassa idaṁ macchariyaṁ appahīnaṁ— ayaṁ vuccati puggalo “maccharī”.  
+pron,🚹&🚻④⨀ofya(yassa) 🚹⨀⑥(puggala) pron,🚻①⨀ofima(idaṃ) nt,abstr,frommacchara(macchariya) ppofnapajahati(appahīna) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚹⨀①(puggala) adj,frommacchara(maccharī)  
+to whom | of an individual | this | selfishness | not removed | this | is called | individual | selfish  
+A person in whom this stinginess is unabandoned—this person is called “a stingy person”.
+
+(51.)
+
+7.1 Katamo ca puggalo saṭho?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj(saṭha)  
+which | and | individual | devious  
+And what `puggala` is a fraudulent person?
+
+7.2 Tattha katamaṁ sāṭheyyaṁ?  
+⏏️(tattha) ?🚻⨀①(katama) nt,abstr,fromsaṭha(sāṭheyya)  
+therein | which | treachery  
+Therein, what is fraudulence?
+
+7.3 Idhekacco saṭho hoti parisaṭho.  
+⏏️(idha)+*️⃣🚹⨀①(ekacca) adj(saṭha) 🟢⨀🤟▶️(hoti) ?(parisaṭho)  
+here a certain | devious | is | parisaṭho  
+Here a certain person is fraudulent and thoroughly fraudulent.
+
+7.4 Yaṁ tattha saṭhaṁ saṭhatā sāṭheyyaṁ kakkaratā kakkariyaṁ parikkhattatā pārikkhattiyaṁ— idaṁ vuccati sāṭheyyaṁ.  
+pron,🚻①⨀ofya(yaṃ) ⏏️(tattha) adj(saṭha) fem,abstr(saṭhatā) nt,abstr,fromsaṭha(sāṭheyya) 🚹(kakkara)+pron,🚺①⨂ofta(tā 1.1) ?(kakkariyaṁ) fem,fromparikkhata(parikkhattatā) fem,fromparikkhata(pārikkhattiyā) pron,🚻①⨀ofima(idaṃ) 🟢⨀🤟⏹️(vuccati) nt,abstr,fromsaṭha(sāṭheyya)  
+which | therein | devious | craft | treachery | partridge + they | kakkariyaṁ | state of being adorned | state of being adorned | this | is called | treachery  
+Whatever therein is fraud, fraudulence, trickery, harshness, crookedness, pretentiousness, and boasting—this is called fraudulence.
+
+7.5 Yassa puggalassa idaṁ sāṭheyyaṁ appahīnaṁ— ayaṁ vuccati puggalo “saṭho”.  
+pron,🚹&🚻④⨀ofya(yassa) 🚹⨀⑥(puggala) pron,🚻①⨀ofima(idaṃ) nt,abstr,fromsaṭha(sāṭheyya) ppofnapajahati(appahīna) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚹⨀①(puggala) adj(saṭha)  
+to whom | of an individual | this | treachery | not removed | this | is called | individual | devious  
+A person in whom this fraudulence is unabandoned—this person is called “a fraudulent person”.
+
+(52.)
+
+8.1 Katamo ca puggalo māyāvī?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,frommāyā(māyāvī)  
+which | and | individual | deceitful  
+And what `puggala` is a deceitful person?
+
+8.2 Tattha katamā māyā?  
+⏏️(tattha) ?🚺⨀①(katama) 🚺(māyā)  
+therein | which | fraud  
+Therein, what is deceit?
+
+8.3 Idhekacco kāyena duccaritaṁ caritvā vācāya duccaritaṁ caritvā manasā duccaritaṁ caritvā tassa paṭicchādanahetu pāpikaṁ icchaṁ paṇidahati— “mā maṁ jaññā”ti icchati, “mā maṁ jaññā”ti saṅkappati “mā maṁ jaññā”ti vācaṁ bhāsati, “mā maṁ jaññā”ti kāyena parakkamati.  
+⏏️(idha)+*️⃣🚹⨀①(ekacca) masc,fromcināti(kāya 1.1) adj,fromcarita(duccarita) absofcarati(caritvā 1.1) ind,adv,③⨀ofvācā(vācāya) adj,fromcarita(duccarita) absofcarati(caritvā 1.1) masc,③⨀ofmanas,manogroup(manasā) adj,fromcarita(duccarita) absofcarati(caritvā 1.1) *️⃣🤟🚹⨀④(ta) ind,adv,comp🆎(paṭicchādana+hetu) adj,frompāpa(pāpaka 1.1) adj,incomps,fromicchati🆎(iccha+a) ▶️(paṇidahati) fem,incomps(mā 2.1) pron,👆②⨀ofahaṃ(maṃ) gerofjānāti(jaññā) ⏏️(iti) ▶️(icchati 1.1) fem,incomps(mā 2.1) pron,👆②⨀ofahaṃ(maṃ) gerofjānāti(jaññā) ⏏️(iti) ▶️(saṅkappati) fem,incomps(mā 2.1) pron,👆②⨀ofahaṃ(maṃ) gerofjānāti(jaññā) ⏏️(iti) adj,incomps,fromvācā🆎(vacvāc+ā+avācā+a) ▶️(bhāsati 1.1) fem,incomps(mā 2.1) pron,👆②⨀ofahaṃ(maṃ) gerofjānāti(jaññā) ⏏️(iti) masc,fromcināti(kāya 1.1) ▶️(parakkamati)  
+here a certain | body | bad | having walked | verbally | bad | having walked | by mind | bad | having walked | to that | in order to conceal | bad | wishing | intends | moon | me | knowing | thus | wishes | moon | me | knowing | thus | thinks | moon | me | knowing | thus | talking | speaks | moon | me | knowing | thus | body | makes an effort  
+Here a certain person, having engaged in bodily misconduct, verbal misconduct, and mental misconduct, forms an bad wish in order to conceal it: they wish, “May no one know me”; they think, “May no one know me”; they speak, “May no one know me”; they act with the body, “May no one know me”.
+
+8.4 Yā evarūpā māyā māyāvitā accāsarā vañcanā nikati vikiraṇā pariharaṇā gūhanā parigūhanā chādanā paṭicchādanā anuttānīkammaṁ anāvikammaṁ vocchādanā pāpakiriyā— ayaṁ vuccati māyā.  
+pron,🚺①⨀&⨂ofya(yā) adj,comp🆎(evaṃ+rūpa) 🚺(māyā) fem,abstr,frommāyāvī(māyāvitā) 🚹(acci)+prpofnasarati(asaranta) fem,abstr,act,fromvañceti(vañcanā) fem,fromnikaroti(nikati) nt,act,fromvikirati(vikiraṇa) 🚺(pariharaṇā) 🚻(gūhana) 🚺(parigūhanā) nt,act,fromchādeti(chādana) nt,act,frompaṭicchādeti(paṭicchādana) ?(anuttānīkammaṁ) nt,comp,fromnaāvikaroti🆎(naan+āvi+kamma) fem,abstr,act,fromvocchādeti(vocchādanā) fem,abstr,comp(pāpakiriyā) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚺(māyā)  
+whatever | such | fraud | deception | flame + not remembering | cheating, fraud | counterfeiting | investing wealth | keeping on, protection, attention | concealment | hiding, concealment | covering | hiding | anuttānīkammaṁ | not openly revealing | covering | doing evil deeds | this | is called | fraud  
+Whatever is such deceit, deceitfulness, overreaching, cheating, trickery, evasion, dodging, hiding, concealing, covering over, disguising, keeping unclear, keeping unexposed, covering up, and crooked behaviour—this is called deceit.
+
+8.5 Yassa puggalassa ayaṁ māyā appahīnā— ayaṁ vuccati puggalo “māyāvī”.  
+pron,🚹&🚻④⨀ofya(yassa) 🚹⨀⑥(puggala) *️⃣🚹⨀①(ima) 🚺(māyā) ppofnapajahati(appahīna) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚹⨀①(puggala) adj,frommāyā(māyāvī)  
+to whom | of an individual | this | fraud | not removed | this | is called | individual | deceitful  
+A person in whom this deceit is unabandoned—this person is called “a deceitful person”.
+
+(53.)
+
+9.1 Katamo ca puggalo ahiriko?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,fromnahiri(ahirika)  
+which | and | individual | shameless  
+And what `puggala` is a shameless person?
+
+9.2 Tattha katamaṁ ahirikaṁ?  
+⏏️(tattha) ?🚻⨀①(katama) adj,fromnahiri(ahirika)  
+therein | which | shameless  
+Therein, what is shamelessness?
+
+9.3 Yaṁ na hirīyati hiriyitabbena na hirīyati pāpakānaṁ akusalānaṁ dhammānaṁ samāpattiyā— idaṁ vuccati ahirikaṁ.  
+pron,🚻①⨀ofya(yaṃ) ⏏️(na) ▶️(hirīyati) ptp(hiriyitabba) ⏏️(na) ▶️(hirīyati) adj,frompāpa(pāpaka 1.1) adj,fromnakusala(akusala) adj,fromdharati(dhamma 1.10) fem,abstr,fromsamāpajjati(samāpatti) pron,🚻①⨀ofima(idaṃ) 🟢⨀🤟⏹️(vuccati) adj,fromnahiri(ahirika)  
+which | not | is ashamed | to be ashamed of | not | is ashamed | bad | unskilful | of such nature | attainment | this | is called | shameless  
+Not feeling ashamed of what one ought to be ashamed of, not feeling ashamed of committing bad, unwholesome states—this is called shamelessness.
+
+9.4 Iminā ahirikena samannāgato puggalo “ahiriko”.  
+pron,🚹&🚻③⨀ofima(iminā) adj,fromnahiri(ahirika) ppofsaṃanuā√gam(samannāgata) 🚹⨀①(puggala) adj,fromnahiri(ahirika)  
+with this | shameless | possessing | individual | shameless  
+A person endowed with this shamelessness is “a shameless person”.
+
+(54.)
+
+10.1 Katamo ca puggalo anottappī?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,fromnaottappa(anottappī)  
+which | and | individual | shameless  
+And what `puggala` is a reckless person?
+
+10.2 Tattha katamaṁ anottappaṁ?  
+⏏️(tattha) ?🚻⨀①(katama) nt,fromnaottappati(anottappa)  
+therein | which | no regret  
+Therein, what is recklessness?
+
+10.3 Yaṁ na ottappati ottappitabbena na ottappati pāpakānaṁ akusalānaṁ dhammānaṁ samāpattiyā— idaṁ vuccati anottappaṁ.  
+pron,🚻①⨀ofya(yaṃ) ⏏️(na) ▶️(ottappati) ⏮ofottappati(ottappi)+pron,incomps,🚻①&②⨀ofta(tad)+masc,agent(vena) ⏏️(na) ▶️(ottappati) adj,frompāpa(pāpaka 1.1) adj,fromnakusala(akusala) adj,fromdharati(dhamma 1.10) fem,abstr,fromsamāpajjati(samāpatti) pron,🚻①⨀ofima(idaṃ) 🟢⨀🤟⏹️(vuccati) nt,fromnaottappati(anottappa)  
+which | not | regrets | felt a sense of guilt, was afraid of evil + that thing + basket weaver | not | regrets | bad | unskilful | of such nature | attainment | this | is called | no regret  
+Not fearing the consequences of what one ought to fear, not fearing the consequences of committing bad, unwholesome states—this is called recklessness.
+
+10.4 Iminā anottappena samannāgato puggalo “anottappī”.  
+pron,🚹&🚻③⨀ofima(iminā) nt,fromnaottappati(anottappa) ppofsaṃanuā√gam(samannāgata) 🚹⨀①(puggala) adj,fromnaottappa(anottappī)  
+with this | no regret | possessing | individual | shameless  
+A person endowed with this recklessness is “a reckless person”.
+
+(55.)
+
+11.1 Katamo ca puggalo dubbaco?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,fromvacas(dubbaca)  
+which | and | individual | hard to talk to  
+And what `puggala` is an obstinate person?
+
+11.2 Tattha katamā dovacassatā?  
+⏏️(tattha) ?🚺⨀①(katama) fem,abstr,fromdovacassa(dovacassatā)  
+therein | which | unruliness  
+Therein, what is obstinacy?
+
+11.3 Sahadhammike vuccamāne dovacassāyaṁ dovacassiyaṁ dovacassatā vippaṭikulaggāhitā vipaccanīkasātatā anādariyaṁ anādariyatā agāravatā appatissavatā— ayaṁ vuccati dovacassatā.  
+adj,comp,fromsahadhamma🆎(saha+dhamma+ikasahadhamma+ika) prpofvuccati(vuccamāna) ?(dovacassāyaṁ) ?(dovacassiyaṁ) fem,abstr,fromdovacassa(dovacassatā) ?(vippaṭikulaggāhitā) adj,frompaccanīka(vipaccanīka)+ppof√san(sāta)+pron,🚺①⨂ofta(tā 1.1) nt,abstr,fromnaādara(anādariya) 🚻(anādari)+ppofyamati(yata) fem,abstr(agāravatā) adj,fromnapaṭissuṇāti(appatissava)+pron,🚺①⨂ofta(tā 1.1) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) fem,abstr,fromdovacassa(dovacassatā)  
+legal | being spoken to | dovacassāyaṁ | dovacassiyaṁ | unruliness | vippaṭikulaggāhitā | mutually opposed + pleasant + they | disrespect | disrespect, disregard + controlled | fact of having no respect | not agreeable + they | this | is called | unruliness  
+When spoken to in accordance with the teaching, obstinacy, intractability, being hard to admonish, taking the opposite stance, delighting in contradiction, disrespect, irreverence, lack of deference, and lack of courtesy—this is called obstinacy.
+
+11.4 Imāya dovacassatāya samannāgato puggalo “dubbaco”.  
+pron,🚺③⨀ofima(imāya) fem,abstr,fromdovacassa(dovacassatā) ppofsaṃanuā√gam(samannāgata) 🚹⨀①(puggala) adj,fromvacas(dubbaca)  
+by this | unruliness | possessing | individual | hard to talk to  
+A person endowed with this obstinacy is “an obstinate person”.
+
+(56.)
+
+12.1 Katamo ca puggalo pāpamitto?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,comp🆎(pāpa+mitta)  
+which | and | individual | with evil friends  
+And what `puggala` is a person with bad friends?
+
+12.2 Tattha katamā pāpamittatā?  
+⏏️(tattha) ?🚺⨀①(katama) fem,abstr,comp,frompāpamitta🆎(pāpa+mitta+tāpāpamitta+tā)  
+therein | which | bad friendship  
+Therein, what is having bad friends?
+
+12.3 Ye te puggalā assaddhā dussīlā appassutā maccharino duppaññā, yā tesaṁ sevanā nisevanā saṁsevanā bhajanā sambhajanā bhatti sambhatti sampavaṅkatā— ayaṁ vuccati pāpamittatā.  
+pron,🚹&🚻①⨂ofya(ye) pron,🚹①⨂ofta(te 1.1) 🚹⨂①(puggala) adj,fromnasaddhā(assaddha) adj,fromsīla(dussīla) adj,comp🆎(appa+suta) adj,frommacchara(maccharī) adj,frompañña(duppañña) pron,🚺①⨀&⨂ofya(yā) pron,🚹&🚻④⨂ofta(tesaṃ) fem,abstr,act,fromsevati(sevanā) 🚻(nisevana) 🚺(saṃsevanā) nt,frombhajati(bhajana) ▶️(sambhoti)+🚹⨂ofjana(janā) fem,abstr,frombhajati(bhatti) adj,fromsambhatta(sambhattī) fem,abstr,fromsampavaṅka(sampavaṅkatā) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) fem,abstr,comp,frompāpamitta🆎(pāpa+mitta+tāpāpamitta+tā)  
+whoever | they | individuals | faithless | unprincipled | ignorant | selfish | foolish | whatever | for them | associating | associating | associating | association with | arises + men | association | associating | friendship | this | is called | bad friendship  
+Associating with, resorting to, keeping company with, frequenting, attending upon, being devoted to, being attached to, and leaning towards individuals who lack `saddhā` (confidence), lack `sīla` (ethical conduct), have little learning, are stingy, and lack `paññā` (understanding)—this is called having bad friends.
+
+12.4 Imāya pāpamittatāya samannāgato puggalo “pāpamitto”.  
+pron,🚺③⨀ofima(imāya) fem,abstr,comp,frompāpamitta🆎(pāpa+mitta+tāpāpamitta+tā) ppofsaṃanuā√gam(samannāgata) 🚹⨀①(puggala) adj,comp🆎(pāpa+mitta)  
+by this | bad friendship | possessing | individual | with evil friends  
+A person endowed with this bad friendship is “a person with bad friends”.
+
+(57.)
+
+13.1 Katamo ca puggalo indriyesu aguttadvāro?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) nt,abstr,fromindra(indriya) adj,comp🆎(naa+gutta+dvāra)  
+which | and | individual | sense | not guarding the doors  
+And what `puggala` is one unguarded in the sense doors?
+
+13.2 Tattha katamā indriyesu aguttadvāratā?  
+⏏️(tattha) ?🚺⨀①(katama) nt,abstr,fromindra(indriya) fem,abstr,comp🆎(agutta+dvāratā)  
+therein | which | sense | fact of having unguarded doors  
+Therein, what is being unguarded in the sense doors?
+
+13.3 Idhekacco puggalo cakkhunā rūpaṁ disvā nimittaggāhī hoti anubyañjanaggāhī; yatvādhikaraṇamenaṁ cakkhundriyaṁ asaṁvutaṁ viharantaṁ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṁ, tassa saṁvarāya na paṭipajjati, na rakkhati cakkhundriyaṁ, cakkhundriye na saṁvaraṁ āpajjati.  
+⏏️(idha)+*️⃣🚹⨀①(ekacca) 🚹⨀①(puggala) 🚻(cakkhu) adj,incomps🆎(rūp+a) absof√dis(disvā) adj,comp🆎(nimitta+gāhī) 🟢⨀🤟▶️(hoti) adj,comp🆎(anubyañjanāni+gāhī) sandhi,adv+🚻+pron(yatvādhikaraṇamenaṃ) nt,abstr,comp🆎(cakkhu+indriya) ppofnasaṃvarati(asaṃvuta) ▶️(viharati) masc,abstr,comp🆎(abhijjhā+domanassa) adj,frompāpa(pāpaka 1.1) adj,fromnakusala(akusala) adj,fromdharati(dhamma 1.10) ▶️(anvāssavati) *️⃣🤟🚹⨀④(ta) masc,fromsaṃvarati(saṃvara) ⏏️(na) ▶️(paṭipajjati) ⏏️(na) ▶️(rakkhati) nt,abstr,comp🆎(cakkhu+indriya) nt,abstr,comp🆎(cakkhu+indriya) ⏏️(na) masc,fromsaṃvarati(saṃvara) ▶️(āpajjati)  
+here a certain | individual | eye | of character | having seen | fuel the external characteristics | is | enticed by the details | on account of which this | sense of sight | unenclosed | lives | covetousness and depression | bad | unskilful | of such nature | streams in | to that | control | not | follows a path | not | protects | sense of sight | sense of sight | not | control | comes to  
+Here a certain person, having seen a visible `rūpa` (form) with the eye, seizes on its sign and seizes on its features; since, if they dwell leaving the eye `indriya` (faculty) unrestrained, bad, unwholesome states of covetousness and distress would flow in upon them, they do not practise for its restraint, do not guard the eye `indriya`, and do not undertake restraint of the eye `indriya`.
+
+13.4 Sotena saddaṁ sutvā…pe… ghānena gandhaṁ ghāyitvā…pe… jivhāya rasaṁ sāyitvā…pe… kāyena phoṭṭhabbaṁ phusitvā…pe… manasā dhammaṁ viññāya nimittaggāhī hoti anubyañjanaggāhī; yatvādhikaraṇamenaṁ manindriyaṁ asaṁvutaṁ viharantaṁ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṁ, tassa saṁvarāya na paṭipajjati, na rakkhati manindriyaṁ, manindriye na saṁvaraṁ āpajjati.  
+masc,fromsavati(sota 1.1) 🚹(sadda) absofsuṇāti(sutvā) abbr(pe) nt,fromghāyati(ghāna) 🚹(gandha) absofghāyati(ghāyitvā) abbr(pe) 🚺(jivhā) 🚹(rasa) absofsāyati(sāyitvā) abbr(pe) masc,fromcināti(kāya 1.1) ptp(phoṭṭhabba) absofphusati(phusitvā) abbr(pe) masc,③⨀ofmanas,manogroup(manasā) adj,fromdharati(dhamma 1.10) gerofvijānāti(viññāya) adj,comp🆎(nimitta+gāhī) 🟢⨀🤟▶️(hoti) adj,comp🆎(anubyañjanāni+gāhī) sandhi,adv+🚻+pron(yatvādhikaraṇamenaṃ) nt,abstr,comp🆎(mano+indriya) ppofnasaṃvarati(asaṃvuta) ▶️(viharati) masc,abstr,comp🆎(abhijjhā+domanassa) adj,frompāpa(pāpaka 1.1) adj,fromnakusala(akusala) adj,fromdharati(dhamma 1.10) ▶️(anvāssavati) *️⃣🤟🚹⨀④(ta) masc,fromsaṃvarati(saṃvara) ⏏️(na) ▶️(paṭipajjati) ⏏️(na) ▶️(rakkhati) nt,abstr,comp🆎(mano+indriya) nt,abstr,comp🆎(mano+indriya) ⏏️(na) masc,fromsaṃvarati(saṃvara) ▶️(āpajjati)  
+stream | sound | having heard | … | nose | smell | having smelled | … | tongue | taste | having tasted | … | body | tangible | having felt | … | by mind | of such nature | knowing | fuel the external characteristics | is | enticed by the details | on account of which this | power of mind | unenclosed | lives | covetousness and depression | bad | unskilful | of such nature | streams in | to that | control | not | follows a path | not | protects | power of mind | power of mind | not | control | comes to  
+Having heard a sound with the ear … having smelled an odour with the nose … having tasted a flavour with the tongue … having touched a tangible with the body … having cognised a mental phenomenon with the mind, they seize on its sign and seize on its features; since, if they dwell leaving the mind `indriya` unrestrained, bad, unwholesome states of covetousness and distress would flow in upon them, they do not practise for its restraint, do not guard the mind `indriya`, and do not undertake restraint of the mind `indriya`.
+
+13.5 Yā imesaṁ channaṁ indriyānaṁ agutti agopanā anārakkho asaṁvaro— ayaṁ vuccati indriyesu aguttadvāratā.  
+pron,🚺①⨀&⨂ofya(yā) pron,🚹&🚻④⨂ofima(imesaṃ) card,⚧️④⨂ofcha(channaṃ) 🚻⨂⑥(indriya) 🚺(agutti) 🚺(agopanā) adj,fromnaārakkhati(anārakkha) masc,fromnasaṃvarati(asaṃvara) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) nt,abstr,fromindra(indriya) fem,abstr,comp🆎(agutta+dvāratā)  
+whatever | for these | for six | of faculties | non-protection | not-tending | without guard | no control | this | is called | sense | fact of having unguarded doors  
+Whatever is this non-guarding, non-protection, non-watchfulness, and non-restraint of these six `indriya`s—this is called being unguarded in the sense doors.
+
+13.6 Imāya indriyesu aguttadvāratāya samannāgato puggalo “indriyesu aguttadvāro”.  
+pron,🚺③⨀ofima(imāya) nt,abstr,fromindra(indriya) fem,abstr,comp🆎(agutta+dvāratā) ppofsaṃanuā√gam(samannāgata) 🚹⨀①(puggala) nt,abstr,fromindra(indriya) adj,comp🆎(naa+gutta+dvāra)  
+by this | sense | fact of having unguarded doors | possessing | individual | sense | not guarding the doors  
+A person endowed with this lack of guarding in the sense doors is “one unguarded in the sense doors”.
+
+(58.)
+
+14.1 Katamo ca puggalo bhojane amattaññū?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) nt,frombhuñjati(bhojana) adj,comp🆎(naa+matta+ñū)  
+which | and | individual | food | immoderate  
+And what `puggala` is one immoderate in eating?
+
+14.2 Tattha katamā bhojane amattaññutā?  
+⏏️(tattha) ?🚺⨀①(katama) nt,frombhuñjati(bhojana) fem,abstr,comp🆎(naa+matta+ñu+tāamattaññu+tā)  
+therein | which | food | immoderation  
+Therein, what is immoderation in eating?
+
+14.3 Idhekacco puggalo appaṭisaṅkhā ayoniso āhāraṁ āhāreti davāya madāya maṇḍanāya vibhūsanāya, yā tattha asantuṭṭhitā amattaññutā appaṭisaṅkhā bhojane— ayaṁ vuccati bhojane amattaññutā.  
+⏏️(idha)+*️⃣🚹⨀①(ekacca) 🚹⨀①(puggala) gerofnapaṭisaṅkhāti(appaṭisaṅkhā) ind,adv,⑤⨀ofnayoni(ayoniso) masc,fromāharati(āhāra) pr,causofāharati(āhāreti) masc,④⨀ofdava(davāya) masc,④⨀ofmada(madāya) nt,④⨀ofmaṇḍana(maṇḍanāya) nt,④⨀ofvibhūsana(vibhūsanāya) pron,🚺①⨀&⨂ofya(yā) ⏏️(tattha) fem,abstr,fromnasantuṭṭhi(asantuṭṭhitā) fem,abstr,comp🆎(naa+matta+ñu+tāamattaññu+tā) gerofnapaṭisaṅkhāti(appaṭisaṅkhā) nt,frombhuñjati(bhojana) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) nt,frombhuñjati(bhojana) fem,abstr,comp🆎(naa+matta+ñu+tāamattaññu+tā)  
+here a certain | individual | without reflecting | improperly | food | eats | for fun | for intoxication | for embellishment | for embellishment | whatever | therein | dissatisfaction | immoderation | without reflecting | food | this | is called | food | immoderation  
+Here a certain person takes food without reflection and unwisely, for amusement, for intoxication, for adornment, and for beautification; whatever therein is discontent, immoderation, and lack of reflection regarding food—this is called immoderation in eating.
+
+14.4 Imāya bhojane amattaññutāya samannāgato puggalo “bhojane amattaññū”.  
+pron,🚺③⨀ofima(imāya) nt,frombhuñjati(bhojana) fem,abstr,comp🆎(naa+matta+ñu+tāamattaññu+tā) ppofsaṃanuā√gam(samannāgata) 🚹⨀①(puggala) nt,frombhuñjati(bhojana) adj,comp🆎(naa+matta+ñū)  
+by this | food | immoderation | possessing | individual | food | immoderate  
+A person endowed with this immoderation in eating is “one immoderate in eating”.
+
+(59.)
+
+15.1 Katamo ca puggalo muṭṭhassati?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,comp🆎(muṭṭha+sati+īmuṭṭhassati+ī)  
+which | and | individual | unmindful  
+And what `puggala` is one of muddled `sati` (awareness)?
+
+15.2 Tattha katamaṁ muṭṭhassaccaṁ?  
+⏏️(tattha) ?🚻⨀①(katama) nt,abstr,comp,frommuṭṭhassati🆎(muṭṭha+sacca)  
+therein | which | lack of awareness  
+Therein, what is muddled `sati`?
+
+15.3 Yā assati ananussati appaṭissati assati assaraṇatā adhāraṇatā pilāpanatā sammussanatā— idaṁ vuccati muṭṭhassaccaṁ.  
+pron,🚺①⨀&⨂ofya(yā) ▶️(assati 2.1) ⏏️(na)+fem,abstr,fromanussarati(anussati) fem,abstr,fromnapaṭisarati(appaṭissati) ▶️(assati 2.1) ⏏️(na)+fem,abstr,fromsaraṇa(saraṇatā 1.1) 🚺(adhāraṇatā) ?(pilāpanatā) 🚺(sammussanatā) pron,🚻①⨀ofima(idaṃ) 🟢⨀🤟⏹️(vuccati) nt,abstr,comp,frommuṭṭhassati🆎(muṭṭha+sacca)  
+whatever | abandons | not + memory | lack of continuous awareness | abandons | not + fact of taking refuge | fact of not remembering | pilāpanatā | forgetfulness | this | is called | lack of awareness  
+Whatever is lack of `sati`, non-recollection, non-remembrance, forgetfulness, inability to recall, inability to retain, superficiality, and obliviousness—this is called muddled `sati`.
+
+15.4 Iminā muṭṭhassaccena samannāgato puggalo “muṭṭhassati”.  
+pron,🚹&🚻③⨀ofima(iminā) nt,abstr,comp,frommuṭṭhassati🆎(muṭṭha+sacca) ppofsaṃanuā√gam(samannāgata) 🚹⨀①(puggala) adj,comp🆎(muṭṭha+sati+īmuṭṭhassati+ī)  
+with this | lack of awareness | possessing | individual | unmindful  
+A person endowed with this muddled `sati` is “one of muddled `sati`”.
+
+(60.)
+
+16.1 Katamo ca puggalo asampajāno?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,fromnasampajānāti(asampajāna)  
+which | and | individual | not clearly aware  
+And what `puggala` is one lacking clear comprehension?
+
+16.2 Tattha katamaṁ asampajaññaṁ?  
+⏏️(tattha) ?🚻⨀①(katama) nt,abstr,fromnasampajāna(asampajañña)  
+therein | which | lack of attentiveness  
+Therein, what is lack of clear comprehension?
+
+16.3 Yaṁ aññāṇaṁ adassanaṁ anabhisamayo ananubodho asambodho appaṭivedho asaṅgāhaṇā apariyogāhaṇā asamapekkhaṇā apaccavekkhaṇā apaccakkhakammaṁ dummejjhaṁ bālyaṁ asampajaññaṁ moho pamoho sammoho avijjā avijjogho avijjāyogo avijjānusayo avijjāpariyuṭṭhānaṁ avijjālaṅgī moho akusalamūlaṁ— idaṁ vuccati asampajaññaṁ.  
+pron,🚻①⨀ofya(yaṃ) nt,act,fromnajānāti(aññāṇa 1.1) 🚻(adassana) masc,fromnaabhisameti(anabhisamaya) masc,fromnaanubujjhati(ananubodha) masc,fromnasambujjhati(asambodha) masc,fromnapaṭivijjhati(appaṭivedha) ⏏️(na)+masc,fromsaṅgaṇhāti(saṅgāha)+🚻(iṇa) ⏏️(na)+▶️(pariyogāhati)+🚻(iṇa) nt,act,fromnasamapekkhati(asamapekkhaṇa) fem,abstr,act,fromnapaccavekkhati(apaccavekkhaṇā) nt,comp🆎(naa+paccavekkha+kamma) nt,abstr,fromdummedha(dummejjha) nt,abstr,frombāla(bālya) nt,abstr,fromnasampajāna(asampajañña) masc,frommuyhati(moha) masc,frompamuyhati(pamoha) masc,fromsammuyhati(sammoha) fem,abstr(avijjā) masc,comp🆎(avijjā+ogha) masc,comp🆎(avijjā+yoga) masc,comp🆎(avijjā+anusaya) ?(avijjāpariyuṭṭhānaṁ) fem,abstr(avijjā)+🚺(laṅgī) masc,frommuyhati(moha) nt,comp🆎(akusala+mūla) pron,🚻①⨀ofima(idaṃ) 🟢⨀🤟⏹️(vuccati) nt,abstr,fromnasampajāna(asampajañña)  
+which | ignorance | out of sight | not getting | non-comprehension | imperfect understanding | non-penetration | not + accumulation + debt | not + dives into, fathoms, penetrates, scrutinizes + debt | not paying proper attention | not reviewing | ?? unseen action | stupidity | foolishness | lack of attentiveness | illusion | bewilderment | confusion | ignorance | flood of ignorance | yoke of ignorance | underlying tendency towards ignorance | avijjāpariyuṭṭhānaṁ | ignorance + bolt | illusion | bad root | this | is called | lack of attentiveness  
+Whatever is not knowing, not seeing, non-breakthrough, non-awakening, non-comprehension, non-penetration, failure to grasp, failure to fathom, failure to consider, failure to review, failure to experience directly, foolishness, childishness, lack of clear comprehension, delusion, infatuation, bewilderment, `avijjā` (ignorance), the flood of `avijjā`, the yoke of `avijjā`, the underlying tendency of `avijjā`, the obsession of `avijjā`, the bolt of `avijjā`, delusion, the unwholesome root—this is called lack of clear comprehension.
+
+16.4 Iminā asampajaññena samannāgato puggalo “asampajāno”.  
+pron,🚹&🚻③⨀ofima(iminā) nt,abstr,fromnasampajāna(asampajañña) ppofsaṃanuā√gam(samannāgata) 🚹⨀①(puggala) adj,fromnasampajānāti(asampajāna)  
+with this | lack of attentiveness | possessing | individual | not clearly aware  
+A person endowed with this lack of clear comprehension is “one lacking clear comprehension”.
+
+(61.)
+
+17.1 Katamo ca puggalo sīlavipanno?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,comp🆎(sīla+vipanna)  
+which | and | individual | who has transgressed the moral precepts  
+And what `puggala` is one failing in `sīla`?
+
+17.2 Tattha katamā sīlavipatti?  
+⏏️(tattha) ?🚺⨀①(katama) fem,comp🆎(sīla+vipatti)  
+therein | which | failure in morality  
+Therein, what is failure in `sīla`?
+
+17.3 Kāyiko vītikkamo vācasiko vītikkamo kāyikavācasiko vītikkamo— ayaṁ vuccati sīlavipatti.  
+adj,fromkāya(kāyika) masc,fromvītikkamati(vītikkama) adj,fromvacas(vācasika) masc,fromvītikkamati(vītikkama) adj,comp🆎(kāyika+vācasika) masc,fromvītikkamati(vītikkama) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) fem,comp🆎(sīla+vipatti)  
+bodily | transgression | verbal | transgression | bodily and verbal | transgression | this | is called | failure in morality  
+Bodily transgression, verbal transgression, and bodily-and-verbal transgression—this is called failure in `sīla`.
+
+17.4 Sabbampi dussilyaṁ sīlavipatti.  
+pron,adj(sabba) nt,abstr,fromdussīla(dussilya) fem,comp🆎(sīla+vipatti)  
+all | unprincipled behaviour | failure in morality  
+All unethical conduct is failure in `sīla`.
+
+17.5 Imāya sīlavipattiyā samannāgato puggalo “sīlavipanno”.  
+pron,🚺③⨀ofima(imāya) fem,comp🆎(sīla+vipatti) ppofsaṃanuā√gam(samannāgata) 🚹⨀①(puggala) adj,comp🆎(sīla+vipanna)  
+by this | failure in morality | possessing | individual | who has transgressed the moral precepts  
+A person endowed with this failure in `sīla` is “one failing in `sīla`”.
+
+(62.)
+
+18.1 Katamo ca puggalo diṭṭhivipanno?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,comp🆎(diṭṭhi+vipanna)  
+which | and | individual | who has wrong view  
+And what `puggala` is one failing in view?
+
+18.2 Tattha katamā diṭṭhivipatti?  
+⏏️(tattha) ?🚺⨀①(katama) fem,comp🆎(diṭṭhi+vipatti)  
+therein | which | failure in view  
+Therein, what is failure in view?
+
+18.3 “Natthi dinnaṁ, natthi yiṭṭhaṁ, natthi hutaṁ, natthi sukatadukkaṭānaṁ kammānaṁ phalaṁ vipāko, natthi ayaṁ loko, natthi paro loko, natthi mātā, natthi pitā, natthi sattā opapātikā, natthi loke samaṇabrāhmaṇā sammaggatā sammāpaṭipannā ye imañca lokaṁ parañca lokaṁ sayaṁ abhiññā sacchikatvā pavedentī”ti.  
+pr,fromnaatthi(natthi) ppofdadāti(dinna) pr,fromnaatthi(natthi) ppofyajati(yiṭṭha) pr,fromnaatthi(natthi) nt,ppofjuhati(huta) pr,fromnaatthi(natthi) adj,comp🆎(sukata+dukkaṭa) nt,irreg,fromkaroti(kamma) nt,fromphalati(phala 1.1) masc,fromvipaccati(vipāka) pr,fromnaatthi(natthi) *️⃣🚹⨀①(ima) 🚹(loka) pr,fromnaatthi(natthi) ind,adv(paro) 🚹(loka) pr,fromnaatthi(natthi) 🚺(mātar) pr,fromnaatthi(natthi) masc,incomps,frompitar🆎(pitar+ā) pr,fromnaatthi(natthi) ppofsajjati(satta 3.1) adj,fromupapāta(opapātika) pr,fromnaatthi(natthi) 🚹(loka) 🚹pl,comp🆎(samaṇā+brāhmaṇa+āsamaṇabrāhmaṇa+ā) adj,comp🆎(sammā+gata) adj,comp🆎(sammā+paṭipanna) pron,🚹&🚻①⨂ofya(ye) sandhi,pron+ind(imañca) 🚹(loka) sandhi,adj+ind(parañca) 🚹(loka) ind,adv,fromsa(sayaṃ) fem,abstr,fromabhijānāti(abhiññā) absofsacchikaroti,compvb🆎(sacchi+katvā) prpofpavedeti(pavedenta) ⏏️(iti)  
+is not | given | is not | given | is not | oblation | is not | well done and badly done | action | fruit | result | is not | this | world | is not | further | world | is not | mother | is not | father | is not | clung | spontaneously reborn | is not | world | ascetics and Brahmans | practicing correctly | practising correctly | whoever | and this | world | and the next | world | by one's own | direct knowledge | having personally experienced | declaring, making known | thus  
+“There is nothing given, nothing offered, nothing sacrificed; there is no fruit or `vipāka` (resultant) of good and bad actions; there is no this world, no other world; there is no mother, no father; there are no spontaneously reborn beings; there are no `samaṇa`s and brahmins in the world who have gone rightly and practised rightly, who declare this world and the other world having realised them for themselves through direct knowledge.
+
+18.4 Yā evarūpā diṭṭhi diṭṭhigataṁ diṭṭhigahanaṁ diṭṭhikantāro diṭṭhivisūkāyikaṁ diṭṭhivipphanditaṁ diṭṭhisaṁyojanaṁ gāho paṭiggāho abhiniveso parāmāso kummaggo micchāpatho micchattaṁ titthāyatanaṁ vipariyāsaggāho, ayaṁ vuccati diṭṭhivipatti.  
+pron,🚺①⨀&⨂ofya(yā) adj,comp🆎(evaṃ+rūpa) adj,incomps🆎(dis+ti) nt,comp🆎(diṭṭhi+gata) nt,comp🆎(diṭṭhi+gahana) masc,comp🆎(diṭṭhi+kantāra) ?(diṭṭhivisūkāyikaṁ) masc,comp🆎(diṭṭhi+vipphandita) nt,comp🆎(diṭṭhi+saṃyojana) adj,incomps,fromgaṇhāti🆎(gahgāh+a) masc,frompaṭiggaṇhāti(paṭiggāha) masc,fromabhinivisati(abhinivesa) masc,fromparāmasati(parāmāsa) masc,comp,frommagga🆎(ku+magga) ind,adv(micchā)+🚹(patha) 🚻(micchatta) nt,comp🆎(tittha+āyatana) 🚹(vipariyāsa)+adj,incomps,fromgaṇhāti(gāha 1.1) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) fem,comp🆎(diṭṭhi+vipatti)  
+whatever | such | with a view | belief | jungle of views | wasteland of views | diṭṭhivisūkāyikaṁ | writhing of views | bond of belief | holding | expected destination | adherence | seizing | bad road | false + path | falsehood | field of religion | derangement + holding | this | is called | failure in view  
+Whatever is such view, holding of views, thicket of views, wilderness of views, wriggling of views, vacillation of views, `saññojana` (bond) of views, seizure, fixation, insistence, misapprehension, wrong path, false course, falsity, sectarian ground, and inverted grasp—this is called failure in view.
+
+18.5 Sabbāpi micchādiṭṭhi diṭṭhivipatti.  
+pron,adj(sabba) adj,comp🆎(micchā+diṭṭhi) fem,comp🆎(diṭṭhi+vipatti)  
+all | having wrong view | failure in view  
+All wrong view is failure in view.
+
+18.6 Imāya diṭṭhivipattiyā samannāgato puggalo “diṭṭhivipanno”.  
+pron,🚺③⨀ofima(imāya) fem,comp🆎(diṭṭhi+vipatti) ppofsaṃanuā√gam(samannāgata) 🚹⨀①(puggala) adj,comp🆎(diṭṭhi+vipanna)  
+by this | failure in view | possessing | individual | who has wrong view  
+A person endowed with this failure in view is “one failing in view”.
+
+(63.)
+
+19.1 Katamo ca puggalo ajjhattasaṁyojano?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,comp🆎(ajjhatta+saṃyojana)  
+which | and | individual | fettered internally  
+And what `puggala` is one with internal `saññojana`s?
+
+19.2 Yassa puggalassa pañcorambhāgiyāni saṁyojanāni appahīnāni— ayaṁ vuccati puggalo “ajjhattasaṁyojano”.  
+pron,🚹&🚻④⨀ofya(yassa) 🚹⨀⑥(puggala) adj,comp🆎(pañca+orambhāgiya) 🚻⨂①(saṁyojana) ppofnapajahati(appahīna) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚹⨀①(puggala) adj,comp🆎(ajjhatta+saṃyojana)  
+to whom | of an individual | five lower | bonds | not removed | this | is called | individual | fettered internally  
+A person in whom the five lower `saññojana`s are unabandoned—this person is called “one with internal `saññojana`s”.
+
+(64.)
+
+20.1 Katamo ca puggalo bahiddhāsaṁyojano?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,comp🆎(bahiddhā+saṃyojana)  
+which | and | individual | fettered externally  
+And what `puggala` is one with external `saññojana`s?
+
+20.2 Yassa puggalassa pañcuddhambhāgiyāni saṁyojanāni appahīnāni— ayaṁ vuccati puggalo “bahiddhāsaṁyojano”.  
+pron,🚹&🚻④⨀ofya(yassa) 🚹⨀⑥(puggala) adj,comp🆎(pañca+uddhambhāgiya) 🚻⨂①(saṁyojana) ppofnapajahati(appahīna) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚹⨀①(puggala) adj,comp🆎(bahiddhā+saṃyojana)  
+to whom | of an individual | five higher | bonds | not removed | this | is called | individual | fettered externally  
+A person in whom the five higher `saññojana`s are unabandoned—this person is called “one with external `saññojana`s”.
+
+(65.)
+
+21.1 Katamo ca puggalo akkodhano?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,fromnakujjhati(akkodhana)  
+which | and | individual | without anger  
+And what `puggala` is an angerless person?
+
+21.2 Tattha katamo kodho?  
+⏏️(tattha) ?🚹⨀①(katama) masc,fromkujjhati(kodha 1.1)  
+therein | which | anger  
+Therein, what is anger?
+
+21.3 Yo kodho kujjhanā kujjhitattaṁ doso dussanā dussitattaṁ byāpatti byāpajjanā byāpajjitattaṁ virodho paṭivirodho caṇḍikkaṁ asuropo anattamanatā cittassa— ayaṁ vuccati kodho.  
+pron,🚹①⨀ofya(yo) masc,fromkujjhati(kodha 1.1) 🚺(kujjhanā) ?(kujjhitattaṁ) masc,fromdussati(dosa 1.1) nt,act,fromdussati(dussana 1.1) ?(dussitattaṁ) fem,abstr,frombyāpajjati(byāpatti) fem,abstr,act,frombyāpajjati(byāpajjanā) ?(byāpajjitattaṁ) masc,fromvirundhati(virodha) 🚹(paṭivirodha) nt,abstr,fromcaṇḍa(caṇḍikka) 🚹(asura)+⏮ofoseti(opi) fem,abstr,comp,fromnaanattamana🆎(naan+atta+manas+tāanattamana+tā) adj,fromcitteti(citta 2.1) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) masc,fromkujjhati(kodha 1.1)  
+whoever | anger | anger, irritation | kujjhitattaṁ | aversion | hating | dussitattaṁ | failure | having ill-will | byāpajjitattaṁ | opposition | opposition, hostility | ferocity | titan + deposited | irritation | decorated | this | is called | anger  
+Whatever is anger, getting angry, the state of being angry, aversion, being averse, the state of being averse, malice, being malicious, the state of being malicious, hostility, opposition, fierceness, abruptness, and displeasure of `citta`—this is called anger.
+
+21.4 Yassa puggalassa ayaṁ kodho pahīno— ayaṁ vuccati puggalo “akkodhano”.  
+pron,🚹&🚻④⨀ofya(yassa) 🚹⨀⑥(puggala) *️⃣🚹⨀①(ima) masc,fromkujjhati(kodha 1.1) ppofpajahati(pahīna) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚹⨀①(puggala) adj,fromnakujjhati(akkodhana)  
+to whom | of an individual | this | anger | abandoned | this | is called | individual | without anger  
+A person in whom this anger is abandoned—this person is called “an angerless person”.
+
+(66.)
+
+22.1 Katamo ca puggalo anupanāhī?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,fromnaupanayhati(anupanāhī)  
+which | and | individual | not resentful  
+And what `puggala` is a non-grudge-bearing person?
+
+22.2 Tattha katamo upanāho?  
+⏏️(tattha) ?🚹⨀①(katama) masc,fromupanayhati(upanāha)  
+therein | which | resentment  
+Therein, what is holding a grudge?
+
+22.3 Pubbakālaṁ kodho aparakālaṁ upanāho yo evarūpo upanāho upanayhanā upanayhitattaṁ aṭṭhapanā ṭhapanā saṇṭhapanā anusaṁsandanā anuppabandhanā daḷhīkammaṁ kodhassa— ayaṁ vuccati upanāho.  
+masc,comp(pubbakāla) masc,fromkujjhati(kodha 1.1) masc,comp(aparakāla) masc,fromupanayhati(upanāha) pron,🚹①⨀ofya(yo) adj,comp🆎(evaṃ+rūpa) masc,fromupanayhati(upanāha) 🚺(upanayhanā) ?(upanayhitattaṁ) ⏏️(na)+fem,abstr,act,fromṭhapeti(ṭhapanā) fem,abstr,act,fromṭhapeti(ṭhapanā) 🚻(saṇṭhapana) ?(anusaṁsandanā) 🚺(anuppabandhanā) nt,comp🆎(daḷhadaḷhī+kamma) masc,fromkujjhati(kodha 1.1) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) masc,fromupanayhati(upanāha)  
+initial time, first time | anger | subsequent time, later time | resentment | whoever | such | resentment | ill-will, enmity | upanayhitattaṁ | not + setting up | setting up | adjustment, establishing | anusaṁsandanā | continuance | consolidation | anger | this | is called | resentment  
+At the earlier time there is anger; at the later time there is holding a grudge; whatever is such holding a grudge, harbouring resentment, the state of harbouring resentment, storing up, setting down, fixing firmly, continually tying together, binding persistently, and hardening of anger—this is called holding a grudge.
+
+22.4 Yassa puggalassa ayaṁ upanāho pahīno— ayaṁ vuccati puggalo “anupanāhī”.  
+pron,🚹&🚻④⨀ofya(yassa) 🚹⨀⑥(puggala) *️⃣🚹⨀①(ima) masc,fromupanayhati(upanāha) ppofpajahati(pahīna) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚹⨀①(puggala) adj,fromnaupanayhati(anupanāhī)  
+to whom | of an individual | this | resentment | abandoned | this | is called | individual | not resentful  
+A person in whom this grudge is abandoned—this person is called “a non-grudge-bearing person”.
+
+(67.)
+
+23.1 Katamo ca puggalo amakkhī?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,fromnamakkheti(amakkhī)  
+which | and | individual | who does not slander  
+And what `puggala` is a non-disparaging person?
+
+23.2 Tattha katamo makkho?  
+⏏️(tattha) ?🚹⨀①(katama) masc,frommakkheti(makkha)  
+therein | which | depreciating  
+Therein, what is disparagement?
+
+23.3 Yo makkho makkhāyanā makkhāyitattaṁ niṭṭhuriyaṁ niṭṭhuriyakammaṁ— ayaṁ vuccati makkho.  
+pron,🚹①⨀ofya(yo) masc,frommakkheti(makkha) masc,frommakkheti(makkha)+nt,act,frometi(ayana) ?(makkhāyitattaṁ) 🚻(niṭṭhuriya) ?(niṭṭhuriyakammaṁ) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) masc,frommakkheti(makkha)  
+whoever | depreciating | depreciating + going | makkhāyitattaṁ | harshness, roughness | niṭṭhuriyakammaṁ | this | is called | depreciating  
+Whatever is disparagement, belittling, the state of belittling, callousness, and callous conduct—this is called disparagement.
+
+23.4 Yassa puggalassa ayaṁ makkho pahīno— ayaṁ vuccati puggalo “amakkhī”.  
+pron,🚹&🚻④⨀ofya(yassa) 🚹⨀⑥(puggala) *️⃣🚹⨀①(ima) masc,frommakkheti(makkha) ppofpajahati(pahīna) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚹⨀①(puggala) adj,fromnamakkheti(amakkhī)  
+to whom | of an individual | this | depreciating | abandoned | this | is called | individual | who does not slander  
+A person in whom this disparagement is abandoned—this person is called “a non-disparaging person”.
+
+(68.)
+
+24.1 Katamo ca puggalo apaḷāsī?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,fromnapaḷāsa(apaḷāsī)  
+which | and | individual | who does not rival  
+And what `puggala` is a non-domineering person?
+
+24.2 Tattha katamo paḷāso?  
+⏏️(tattha) ?🚹⨀①(katama) masc,abstr(paḷāsa)  
+therein | which | rivalry  
+Therein, what is domineering?
+
+24.3 Yo paḷāso paḷāsāyanā paḷāsāyitattaṁ paḷāsāhāro vivādaṭṭhānaṁ yugaggāho appaṭinissaggo— ayaṁ vuccati paḷāso.  
+pron,🚹①⨀ofya(yo) masc,abstr(paḷāsa) masc,abstr(paḷāsa)+nt,act,frometi(ayana) ?(paḷāsāyitattaṁ) masc,abstr(paḷāsa)+adj,incomps,fromharati(hāra) ?(vivādaṭṭhānaṁ) masc,comp(yugaggāha) masc,fromnapaṭinissagga(appaṭinissagga) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) masc,abstr(paḷāsa)  
+whoever | rivalry | rivalry + going | paḷāsāyitattaṁ | rivalry + carrying | vivādaṭṭhānaṁ | competition, rivalry, challenging | not giving up | this | is called | rivalry  
+Whatever is domineering, competing presumptuously, the state of competing presumptuously, rivalry, grounds for dispute, yoking oneself as an equal, and refusal to yield—this is called domineering.
+
+24.4 Yassa puggalassa ayaṁ paḷāso pahīno— ayaṁ vuccati puggalo “apaḷāsī”.  
+pron,🚹&🚻④⨀ofya(yassa) 🚹⨀⑥(puggala) *️⃣🚹⨀①(ima) masc,abstr(paḷāsa) ppofpajahati(pahīna) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚹⨀①(puggala) adj,fromnapaḷāsa(apaḷāsī)  
+to whom | of an individual | this | rivalry | abandoned | this | is called | individual | who does not rival  
+A person in whom this domineering is abandoned—this person is called “a non-domineering person”.
+
+(69.)
+
+25.1 Katamo ca puggalo anissukī?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,fromnaissā(anissukī)  
+which | and | individual | who is not jealous  
+And what `puggala` is an unenvying person?
+
+25.2 Tattha katamā issā?  
+⏏️(tattha) ?🚺⨀①(katama) fem,abstr,fromissati(issā)  
+therein | which | jealousy  
+Therein, what is envy?
+
+25.3 Yā paralābhasakkāragarukāramānanavandanapūjanāsu issā issāyanā issāyitattaṁ usūyā usūyanā usūyitattaṁ— ayaṁ vuccati issā.  
+pron,🚺①⨀&⨂ofya(yā) fem,comp🆎(para+lābha+sakkāra+garukāra+mānana+vandana+pūjanā) fem,abstr,fromissati(issā) 🚹(issa)+nt,act,frometi(ayana) ?(issāyitattaṁ) fem,abstr,fromusūyati(usūyā) 🚺(usūyanā) ?(usūyitattaṁ) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) fem,abstr,fromissati(issā)  
+whatever | another's gain | jealousy | bear + going | issāyitattaṁ | jealousy | envy, jealousy | usūyitattaṁ | this | is called | jealousy  
+Whatever is envy, envying, the state of envying, jealousy, being jealous, and the state of being jealous at the gains, honour, respect, reverence, homage, and offerings received by others—this is called envy.
+
+25.4 Yassa puggalassa ayaṁ issā pahīnā— ayaṁ vuccati puggalo “anissukī”.  
+pron,🚹&🚻④⨀ofya(yassa) 🚹⨀⑥(puggala) *️⃣🚹⨀①(ima) fem,abstr,fromissati(issā) ppofpajahati(pahīna) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚹⨀①(puggala) adj,fromnaissā(anissukī)  
+to whom | of an individual | this | jealousy | abandoned | this | is called | individual | who is not jealous  
+A person in whom this envy is abandoned—this person is called “an unenvying person”.
+
+(70.)
+
+26.1 Katamo ca puggalo amaccharī?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,fromnamacchara(amaccharī)  
+which | and | individual | free from avarice  
+And what `puggala` is an unstingy person?
+
+26.2 Tattha katamaṁ macchariyaṁ?  
+⏏️(tattha) ?🚻⨀①(katama) nt,abstr,frommacchara(macchariya)  
+therein | which | selfishness  
+Therein, what is stinginess?
+
+26.3 Pañca macchariyāni— āvāsamacchariyaṁ, kulamacchariyaṁ, lābhamacchariyaṁ, vaṇṇamacchariyaṁ, dhammamacchariyaṁ.  
+card,⚧️⨂(pañca) nt,abstr,frommacchara(macchariya) nt,abstr,comp🆎(āvāsa+macchariya) nt,abstr,comp🆎(kula+macchariya) nt,abstr,comp🆎(lābha+macchariya) nt,abstr,comp🆎(vaṇṇa+macchariya) nt,abstr,comp🆎(dhamma+macchariya)  
+five | selfishness | stinginess about lodgings | stinginess about supporting families | stinginess with material gains | stinginess about praise | stinginess about the Dhamma  
+Five kinds of stinginess—stinginess regarding dwellings, stinginess regarding supporting families, stinginess regarding gains, stinginess regarding praise, and stinginess regarding teachings.
+
+26.4 Yaṁ evarūpaṁ maccheraṁ maccharāyanā maccharāyitattaṁ vevicchaṁ kadariyaṁ kaṭukañcukatā aggahitattaṁ cittassa— idaṁ vuccati macchariyaṁ.  
+pron,🚻①⨀ofya(yaṃ) adj,comp🆎(evaṃ+rūpa) nt,abstr,frommacchara(macchera) adj,frommacchara(maccharī)+nt,act,frometi(ayana) ?(maccharāyitattaṁ) nt,fromvivicchā(veviccha) adj,comp,fromariya🆎(kukad+ariya) adj(kaṭu)+🚹(kañcuka)+pron,🚺①⨂ofta(tā 1.1) ?(aggahitattaṁ) adj,fromcitteti(citta 2.1) pron,🚻①⨀ofima(idaṃ) 🟢⨀🤟⏹️(vuccati) nt,abstr,frommacchara(macchariya)  
+which | such | selfishness | selfish + going | maccharāyitattaṁ | wanting to have | miserly | bitter + covering + they | aggahitattaṁ | decorated | this | is called | selfishness  
+Whatever is such stinginess, being stingy, the state of being stingy, avarice, meanness, sour-facedness, and tight-fistedness of `citta`—this is called stinginess.
+
+26.5 Yassa puggalassa idaṁ macchariyaṁ pahīnaṁ— ayaṁ vuccati puggalo “amaccharī”.  
+pron,🚹&🚻④⨀ofya(yassa) 🚹⨀⑥(puggala) pron,🚻①⨀ofima(idaṃ) nt,abstr,frommacchara(macchariya) ppofpajahati(pahīna) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚹⨀①(puggala) adj,fromnamacchara(amaccharī)  
+to whom | of an individual | this | selfishness | abandoned | this | is called | individual | free from avarice  
+A person in whom this stinginess is abandoned—this person is called “an unstingy person”.
+
+(71.)
+
+27.1 Katamo ca puggalo asaṭho?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,fromnasaṭha(asaṭha)  
+which | and | individual | honest  
+And what `puggala` is an unfraudulent person?
+
+27.2 Tattha katamaṁ sāṭheyyaṁ?  
+⏏️(tattha) ?🚻⨀①(katama) nt,abstr,fromsaṭha(sāṭheyya)  
+therein | which | treachery  
+Therein, what is fraudulence?
+
+27.3 Idhekacco saṭho hoti parisaṭho.  
+⏏️(idha)+*️⃣🚹⨀①(ekacca) adj(saṭha) 🟢⨀🤟▶️(hoti) ?(parisaṭho)  
+here a certain | devious | is | parisaṭho  
+Here a certain person is fraudulent and thoroughly fraudulent.
+
+27.4 Yaṁ tattha saṭhaṁ saṭhatā sāṭheyyaṁ kakkaratā kakkariyaṁ parikkhattatā pārikkhattiyaṁ— idaṁ vuccati sāṭheyyaṁ.  
+pron,🚻①⨀ofya(yaṃ) ⏏️(tattha) adj(saṭha) fem,abstr(saṭhatā) nt,abstr,fromsaṭha(sāṭheyya) 🚹(kakkara)+pron,🚺①⨂ofta(tā 1.1) ?(kakkariyaṁ) fem,fromparikkhata(parikkhattatā) fem,fromparikkhata(pārikkhattiyā) pron,🚻①⨀ofima(idaṃ) 🟢⨀🤟⏹️(vuccati) nt,abstr,fromsaṭha(sāṭheyya)  
+which | therein | devious | craft | treachery | partridge + they | kakkariyaṁ | state of being adorned | state of being adorned | this | is called | treachery  
+Whatever therein is fraud, fraudulence, trickery, harshness, crookedness, pretentiousness, and boasting—this is called fraudulence.
+
+27.5 Yassa puggalassa idaṁ sāṭheyyaṁ pahīnaṁ— ayaṁ vuccati puggalo “asaṭho”.  
+pron,🚹&🚻④⨀ofya(yassa) 🚹⨀⑥(puggala) pron,🚻①⨀ofima(idaṃ) nt,abstr,fromsaṭha(sāṭheyya) ppofpajahati(pahīna) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚹⨀①(puggala) adj,fromnasaṭha(asaṭha)  
+to whom | of an individual | this | treachery | abandoned | this | is called | individual | honest  
+A person in whom this fraudulence is abandoned—this person is called “an unfraudulent person”.
+
+(72.)
+
+28.1 Katamo ca puggalo amāyāvī?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,fromnamāyā(amāyāvī)  
+which | and | individual | not deceitful  
+And what `puggala` is an undeceitful person?
+
+28.2 Tattha katamā māyā?  
+⏏️(tattha) ?🚺⨀①(katama) 🚺(māyā)  
+therein | which | fraud  
+Therein, what is deceit?
+
+28.3 Idhekacco puggalo kāyena duccaritaṁ caritvā vācāya duccaritaṁ caritvā manasā duccaritaṁ caritvā tassa paṭicchādanahetu pāpikaṁ icchaṁ paṇidahati— “mā maṁ jaññā”ti icchati, “mā maṁ jaññā”ti saṅkappati, “mā maṁ jaññā”ti vācaṁ bhāsati, “mā maṁ jaññā”ti kāyena parakkamati.  
+⏏️(idha)+*️⃣🚹⨀①(ekacca) 🚹⨀①(puggala) masc,fromcināti(kāya 1.1) adj,fromcarita(duccarita) absofcarati(caritvā 1.1) ind,adv,③⨀ofvācā(vācāya) adj,fromcarita(duccarita) absofcarati(caritvā 1.1) masc,③⨀ofmanas,manogroup(manasā) adj,fromcarita(duccarita) absofcarati(caritvā 1.1) *️⃣🤟🚹⨀④(ta) ind,adv,comp🆎(paṭicchādana+hetu) adj,frompāpa(pāpaka 1.1) adj,incomps,fromicchati🆎(iccha+a) ▶️(paṇidahati) fem,incomps(mā 2.1) pron,👆②⨀ofahaṃ(maṃ) gerofjānāti(jaññā) ⏏️(iti) ▶️(icchati 1.1) fem,incomps(mā 2.1) pron,👆②⨀ofahaṃ(maṃ) gerofjānāti(jaññā) ⏏️(iti) ▶️(saṅkappati) fem,incomps(mā 2.1) pron,👆②⨀ofahaṃ(maṃ) gerofjānāti(jaññā) ⏏️(iti) adj,incomps,fromvācā🆎(vacvāc+ā+avācā+a) ▶️(bhāsati 1.1) fem,incomps(mā 2.1) pron,👆②⨀ofahaṃ(maṃ) gerofjānāti(jaññā) ⏏️(iti) masc,fromcināti(kāya 1.1) ▶️(parakkamati)  
+here a certain | individual | body | bad | having walked | verbally | bad | having walked | by mind | bad | having walked | to that | in order to conceal | bad | wishing | intends | moon | me | knowing | thus | wishes | moon | me | knowing | thus | thinks | moon | me | knowing | thus | talking | speaks | moon | me | knowing | thus | body | makes an effort  
+Here a certain person, having engaged in bodily misconduct, verbal misconduct, and mental misconduct, forms an bad wish in order to conceal it: they wish, “May no one know me”; they think, “May no one know me”; they speak, “May no one know me”; they act with the body, “May no one know me”.
+
+28.4 Yā evarūpā māyā māyāvitā accāsarā vañcanā nikati vikiraṇā pariharaṇā gūhanā parigūhanā chādanā paṭicchādanā anuttānīkammaṁ anāvikammaṁ vocchādanā pāpakiriyā— ayaṁ vuccati māyā.  
+pron,🚺①⨀&⨂ofya(yā) adj,comp🆎(evaṃ+rūpa) 🚺(māyā) fem,abstr,frommāyāvī(māyāvitā) 🚹(acci)+prpofnasarati(asaranta) fem,abstr,act,fromvañceti(vañcanā) fem,fromnikaroti(nikati) nt,act,fromvikirati(vikiraṇa) 🚺(pariharaṇā) 🚻(gūhana) 🚺(parigūhanā) nt,act,fromchādeti(chādana) nt,act,frompaṭicchādeti(paṭicchādana) ?(anuttānīkammaṁ) nt,comp,fromnaāvikaroti🆎(naan+āvi+kamma) fem,abstr,act,fromvocchādeti(vocchādanā) fem,abstr,comp(pāpakiriyā) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚺(māyā)  
+whatever | such | fraud | deception | flame + not remembering | cheating, fraud | counterfeiting | investing wealth | keeping on, protection, attention | concealment | hiding, concealment | covering | hiding | anuttānīkammaṁ | not openly revealing | covering | doing evil deeds | this | is called | fraud  
+Whatever is such deceit, deceitfulness, overreaching, cheating, trickery, evasion, dodging, hiding, concealing, covering over, disguising, keeping unclear, keeping unexposed, covering up, and crooked behaviour—this is called deceit.
+
+28.5 Yassa puggalassa ayaṁ māyā pahīnā— ayaṁ vuccati puggalo “amāyāvī”.  
+pron,🚹&🚻④⨀ofya(yassa) 🚹⨀⑥(puggala) *️⃣🚹⨀①(ima) 🚺(māyā) ppofpajahati(pahīna) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚹⨀①(puggala) adj,fromnamāyā(amāyāvī)  
+to whom | of an individual | this | fraud | abandoned | this | is called | individual | not deceitful  
+A person in whom this deceit is abandoned—this person is called “an undeceitful person”.
+
+(73.)
+
+29.1 Katamo ca puggalo hirimā?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,fromhiri(hirimant)  
+which | and | individual | having a conscience  
+And what `puggala` is a conscientious person?
+
+29.2 Tattha katamā hirī?  
+⏏️(tattha) ?🚺⨀①(katama) 🚺(hirī)  
+therein | which | conscience  
+Therein, what is conscience?
+
+29.3 Yaṁ hirīyati hiriyitabbena hirīyati pāpakānaṁ akusalānaṁ dhammānaṁ samāpattiyā— ayaṁ vuccati hirī.  
+pron,🚻①⨀ofya(yaṃ) ▶️(hirīyati) ptp(hiriyitabba) ▶️(hirīyati) adj,frompāpa(pāpaka 1.1) adj,fromnakusala(akusala) adj,fromdharati(dhamma 1.10) fem,abstr,fromsamāpajjati(samāpatti) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚺(hirī)  
+which | is ashamed | to be ashamed of | is ashamed | bad | unskilful | of such nature | attainment | this | is called | conscience  
+Feeling ashamed of what one ought to be ashamed of, feeling ashamed of committing bad, unwholesome states—this is called conscience.
+
+29.4 Imāya hiriyā samannāgato puggalo “hirimā”.  
+pron,🚺③⨀ofima(imāya) fem,abstr(hiri) ppofsaṃanuā√gam(samannāgata) 🚹⨀①(puggala) adj,fromhiri(hirimant)  
+by this | conscience | possessing | individual | having a conscience  
+A person endowed with this conscience is “a conscientious person”.
+
+(74.)
+
+30.1 Katamo ca puggalo ottappī?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,fromotappati(ottappī)  
+which | and | individual | afraid of wrong  
+And what `puggala` is a scrupulous person?
+
+30.2 Tattha katamaṁ ottappaṁ?  
+⏏️(tattha) ?🚻⨀①(katama) ⏮ofottappati(ottappi)  
+therein | which | felt a sense of guilt, was afraid of evil  
+Therein, what is scruple?
+
+30.3 Yaṁ ottappati ottappitabbena ottappati pāpakānaṁ akusalānaṁ dhammānaṁ samāpattiyā— idaṁ vuccati ottappaṁ.  
+pron,🚻①⨀ofya(yaṃ) ▶️(ottappati) ⏮ofottappati(ottappi)+pron,incomps,🚻①&②⨀ofta(tad)+masc,agent(vena) ▶️(ottappati) adj,frompāpa(pāpaka 1.1) adj,fromnakusala(akusala) adj,fromdharati(dhamma 1.10) fem,abstr,fromsamāpajjati(samāpatti) pron,🚻①⨀ofima(idaṃ) 🟢⨀🤟⏹️(vuccati) ⏮ofottappati(ottappi)  
+which | regrets | felt a sense of guilt, was afraid of evil + that thing + basket weaver | regrets | bad | unskilful | of such nature | attainment | this | is called | felt a sense of guilt, was afraid of evil  
+Fearing the consequences of what one ought to fear, fearing the consequences of committing bad, unwholesome states—this is called scruple.
+
+30.4 Iminā ottappena samannāgato puggalo “ottappī”.  
+pron,🚹&🚻③⨀ofima(iminā) nt,fromottappati(ottappa) ppofsaṃanuā√gam(samannāgata) 🚹⨀①(puggala) adj,fromotappati(ottappī)  
+with this | regret | possessing | individual | afraid of wrong  
+A person endowed with this scruple is “a scrupulous person”.
+
+(75.)
+
+31.1 Katamo ca puggalo suvaco?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,fromvacas(suvaca)  
+which | and | individual | easy to instruct  
+And what `puggala` is an amenable person?
+
+31.2 Tattha katamā sovacassatā?  
+⏏️(tattha) ?🚺⨀①(katama) fem,abstr,fromsovacassa(sovacassatā)  
+therein | which | suavity  
+Therein, what is amenability?
+
+31.3 Sahadhammike vuccamāne sovacassāyaṁ sovacassiyaṁ sovacassatā avippaṭikulaggāhitā avipaccanīkasātatā sādariyaṁ sādariyatā sagāravatā sappatissavatā— ayaṁ vuccati sovacassatā.  
+adj,comp,fromsahadhamma🆎(saha+dhamma+ikasahadhamma+ika) prpofvuccati(vuccamāna) ?(sovacassāyaṁ) ?(sovacassiyaṁ) fem,abstr,fromsovacassa(sovacassatā) ?(avippaṭikulaggāhitā) ⏏️(na)+adj,frompaccanīka(vipaccanīka)+ppof√san(sāta)+pron,🚺①⨂ofta(tā 1.1) ?(sādariyaṁ) ?(sādariyatā) fem,abstr,fromgārava(sagāravatā) ▶️(sappati)+prpofsavati(savanta 1.1) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) fem,abstr,fromsovacassa(sovacassatā)  
+legal | being spoken to | sovacassāyaṁ | sovacassiyaṁ | suavity | avippaṭikulaggāhitā | not + mutually opposed + pleasant + they | sādariyaṁ | sādariyatā | respect | crawls, creeps + flowing | this | is called | suavity  
+When spoken to in accordance with the teaching, amenability, tractability, being easy to admonish, not taking the opposite stance, not delighting in contradiction, respect, reverence, deference, and courtesy—this is called amenability.
+
+31.4 Imāya sovacassatāya samannāgato puggalo “suvaco”.  
+pron,🚺③⨀ofima(imāya) fem,abstr,fromsovacassa(sovacassatā) ppofsaṃanuā√gam(samannāgata) 🚹⨀①(puggala) adj,fromvacas(suvaca)  
+by this | suavity | possessing | individual | easy to instruct  
+A person endowed with this amenability is “an amenable person”.
+
+(76.)
+
+32.1 Katamo ca puggalo kalyāṇamitto?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,comp🆎(kalyāṇa+mitta)  
+which | and | individual | with excellent friends  
+And what `puggala` is a person with good friends?
+
+32.2 Tattha katamā kalyāṇamittatā?  
+⏏️(tattha) ?🚺⨀①(katama) fem,abstr,comp,fromkalyāṇamitta🆎(kalyāṇa+mittatā)  
+therein | which | fact of having excellent friendship  
+Therein, what is having good friends?
+
+32.3 Ye te puggalā saddhā sīlavanto bahussutā cāgavanto paññavanto, yā tesaṁ sevanā nisevanā saṁsevanā bhajanā sambhajanā bhatti sambhatti sampavaṅkatā— ayaṁ vuccati kalyāṇamittatā.  
+pron,🚹&🚻①⨂ofya(ye) pron,🚹①⨂ofta(te 1.1) 🚹⨂①(puggala) 🚺⨀①(saddhā) adj,fromsīla(sīlavant) adj,comp🆎(bahu+suta) adj,fromcāga(cāgavant) adj,frompaññā(paññavant) pron,🚺①⨀&⨂ofya(yā) pron,🚹&🚻④⨂ofta(tesaṃ) fem,abstr,act,fromsevati(sevanā) 🚻(nisevana) 🚺(saṃsevanā) nt,frombhajati(bhajana) ▶️(sambhoti)+🚹⨂ofjana(janā) fem,abstr,frombhajati(bhatti) adj,fromsambhatta(sambhattī) fem,abstr,fromsampavaṅka(sampavaṅkatā) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) fem,abstr,comp,fromkalyāṇamitta🆎(kalyāṇa+mittatā)  
+whoever | they | individuals | confidence | virtuous | very learned | generous | wise | whatever | for them | associating | associating | associating | association with | arises + men | association | associating | friendship | this | is called | fact of having excellent friendship  
+Associating with, resorting to, keeping company with, frequenting, attending upon, being devoted to, being attached to, and leaning towards individuals who have `saddhā`, observe `sīla`, have great learning, are generous, and have `paññā`—this is called having good friends.
+
+32.4 Imāya kalyāṇamittatāya samannāgato puggalo “kalyāṇamitto”.  
+pron,🚺③⨀ofima(imāya) fem,abstr,comp,fromkalyāṇamitta🆎(kalyāṇa+mittatā) ppofsaṃanuā√gam(samannāgata) 🚹⨀①(puggala) adj,comp🆎(kalyāṇa+mitta)  
+by this | fact of having excellent friendship | possessing | individual | with excellent friends  
+A person endowed with this good friendship is “a person with good friends”.
+
+(77.)
+
+33.1 Katamo ca puggalo indriyesu guttadvāro?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) nt,abstr,fromindra(indriya) adj,comp🆎(gutta+dvāra)  
+which | and | individual | sense | guarding the doors  
+And what `puggala` is one guarded in the sense doors?
+
+33.2 Tattha katamā indriyesu guttadvāratā?  
+⏏️(tattha) ?🚺⨀①(katama) nt,abstr,fromindra(indriya) fem,abstr,comp🆎(gutta+dvāra+tāguttadvāra+tā)  
+therein | which | sense | control of the senses  
+Therein, what is being guarded in the sense doors?
+
+33.3 Idhekacco puggalo cakkhunā rūpaṁ disvā na nimittaggāhī hoti nānubyañjanaggāhī; yatvādhikaraṇamenaṁ cakkhundriyaṁ asaṁvutaṁ viharantaṁ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṁ, tassa saṁvarāya paṭipajjati, rakkhati cakkhundriyaṁ cakkhundriye saṁvaraṁ āpajjati.  
+⏏️(idha)+*️⃣🚹⨀①(ekacca) 🚹⨀①(puggala) 🚻(cakkhu) adj,incomps🆎(rūp+a) absof√dis(disvā) ⏏️(na) adj,comp🆎(nimitta+gāhī) 🟢⨀🤟▶️(hoti) adj,comp🆎(na+anubyañjana+gāhī) sandhi,adv+🚻+pron(yatvādhikaraṇamenaṃ) nt,abstr,comp🆎(cakkhu+indriya) ppofnasaṃvarati(asaṃvuta) ▶️(viharati) masc,abstr,comp🆎(abhijjhā+domanassa) adj,frompāpa(pāpaka 1.1) adj,fromnakusala(akusala) adj,fromdharati(dhamma 1.10) ▶️(anvāssavati) *️⃣🤟🚹⨀④(ta) masc,fromsaṃvarati(saṃvara) ▶️(paṭipajjati) ▶️(rakkhati) nt,abstr,comp🆎(cakkhu+indriya) nt,abstr,comp🆎(cakkhu+indriya) masc,fromsaṃvarati(saṃvara) ▶️(āpajjati)  
+here a certain | individual | eye | of character | having seen | not | fuel the external characteristics | is | not enticed by the details | on account of which this | sense of sight | unenclosed | lives | covetousness and depression | bad | unskilful | of such nature | streams in | to that | control | follows a path | protects | sense of sight | sense of sight | control | comes to  
+Here a certain person, having seen a visible `rūpa` with the eye, does not seize on its sign and does not seize on its features; since, if they dwell leaving the eye `indriya` unrestrained, bad, unwholesome states of covetousness and distress would flow in upon them, they practise for its restraint, guard the eye `indriya`, and undertake restraint of the eye `indriya`.
+
+33.4 Sotena saddaṁ sutvā…pe… ghānena gandhaṁ ghāyitvā…pe… jivhāya rasaṁ sāyitvā…pe… kāyena phoṭṭhabbaṁ phusitvā…pe… manasā dhammaṁ viññāya na nimittaggāhī hoti nānubyañjanaggāhī; yatvādhikaraṇamenaṁ manindriyaṁ asaṁvutaṁ viharantaṁ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṁ, tassa saṁvarāya paṭipajjati, rakkhati manindriyaṁ, manindriye saṁvaraṁ āpajjati.  
+masc,fromsavati(sota 1.1) 🚹(sadda) absofsuṇāti(sutvā) abbr(pe) nt,fromghāyati(ghāna) 🚹(gandha) absofghāyati(ghāyitvā) abbr(pe) 🚺(jivhā) 🚹(rasa) absofsāyati(sāyitvā) abbr(pe) masc,fromcināti(kāya 1.1) ptp(phoṭṭhabba) absofphusati(phusitvā) abbr(pe) masc,③⨀ofmanas,manogroup(manasā) adj,fromdharati(dhamma 1.10) gerofvijānāti(viññāya) ⏏️(na) adj,comp🆎(nimitta+gāhī) 🟢⨀🤟▶️(hoti) adj,comp🆎(na+anubyañjana+gāhī) sandhi,adv+🚻+pron(yatvādhikaraṇamenaṃ) nt,abstr,comp🆎(mano+indriya) ppofnasaṃvarati(asaṃvuta) ▶️(viharati) masc,abstr,comp🆎(abhijjhā+domanassa) adj,frompāpa(pāpaka 1.1) adj,fromnakusala(akusala) adj,fromdharati(dhamma 1.10) ▶️(anvāssavati) *️⃣🤟🚹⨀④(ta) masc,fromsaṃvarati(saṃvara) ▶️(paṭipajjati) ▶️(rakkhati) nt,abstr,comp🆎(mano+indriya) nt,abstr,comp🆎(mano+indriya) masc,fromsaṃvarati(saṃvara) ▶️(āpajjati)  
+stream | sound | having heard | … | nose | smell | having smelled | … | tongue | taste | having tasted | … | body | tangible | having felt | … | by mind | of such nature | knowing | not | fuel the external characteristics | is | not enticed by the details | on account of which this | power of mind | unenclosed | lives | covetousness and depression | bad | unskilful | of such nature | streams in | to that | control | follows a path | protects | power of mind | power of mind | control | comes to  
+Having heard a sound with the ear … having smelled an odour with the nose … having tasted a flavour with the tongue … having touched a tangible with the body … having cognised a mental phenomenon with the mind, they do not seize on its sign and do not seize on its features; since, if they dwell leaving the mind `indriya` unrestrained, bad, unwholesome states of covetousness and distress would flow in upon them, they practise for its restraint, guard the mind `indriya`, and undertake restraint of the mind `indriya`.
+
+33.5 Yā imesaṁ channaṁ indriyānaṁ gutti gopanā ārakkho saṁvaro— ayaṁ vuccati indriyesu guttadvāratā.  
+pron,🚺①⨀&⨂ofya(yā) pron,🚹&🚻④⨂ofima(imesaṃ) card,⚧️④⨂ofcha(channaṃ) 🚻⨂⑥(indriya) fem,abstr,fromgopeti(gutti) fem,abstr,act,from(gopanā) masc,agent,fromārakkhati(ārakkha) masc,fromsaṃvarati(saṃvara) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) nt,abstr,fromindra(indriya) fem,abstr,comp🆎(gutta+dvāra+tāguttadvāra+tā)  
+whatever | for these | for six | of faculties | guarding | protecting | guard | control | this | is called | sense | control of the senses  
+Whatever is this guarding, protection, watchfulness, and restraint of these six `indriya`s—this is called being guarded in the sense doors.
+
+33.6 Imāya indriyesu guttadvāratāya samannāgato puggalo “indriyesu guttadvāro”.  
+pron,🚺③⨀ofima(imāya) nt,abstr,fromindra(indriya) fem,abstr,comp🆎(gutta+dvāra+tāguttadvāra+tā) ppofsaṃanuā√gam(samannāgata) 🚹⨀①(puggala) nt,abstr,fromindra(indriya) adj,comp🆎(gutta+dvāra)  
+by this | sense | control of the senses | possessing | individual | sense | guarding the doors  
+A person endowed with this guarding in the sense doors is “one guarded in the sense doors”.
+
+(78.)
+
+34.1 Katamo ca puggalo bhojane mattaññū?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) nt,frombhuñjati(bhojana) adj,comp🆎(matta+ñū)  
+which | and | individual | food | knowing the correct measure  
+And what `puggala` is one moderate in eating?
+
+34.2 Tattha katamā bhojane mattaññutā?  
+⏏️(tattha) ?🚺⨀①(katama) nt,frombhuñjati(bhojana) fem,abstr,comp,frommattaññu🆎(matta+ñū+tāmattaññu+tā)  
+therein | which | food | moderation  
+Therein, what is moderation in eating?
+
+34.3 Idhekacco puggalo paṭisaṅkhā yoniso āhāraṁ āhāreti— “neva davāya, na madāya, na maṇḍanāya, na vibhūsanāya; yāvadeva imassa kāyassa ṭhitiyā yāpanāya vihiṁsūparatiyā brahmacariyānuggahāya.  
+⏏️(idha)+*️⃣🚹⨀①(ekacca) 🚹⨀①(puggala) fem,abstr,frompaṭisaṅkhāti(paṭisaṅkhā) ind,adv,⑤⨀ofyoni(yoniso) masc,fromāharati(āhāra) pr,causofāharati(āhāreti) ⏏️(na+eva) masc,④⨀ofdava(davāya) ⏏️(na) masc,④⨀ofmada(madāya) ⏏️(na) nt,④⨀ofmaṇḍana(maṇḍanāya) ⏏️(na) nt,④⨀ofvibhūsana(vibhūsanāya) sandhi,adv+ind(yāvadeva) pron,🚹④⨀ofima(imassa) masc,fromcināti(kāya 1.1) fem,④⨀ofṭhiti(ṭhitiyā) nt,④⨀ofyāpana(yāpanāya) fem,comp,④⨀ofvihiṃsūparati🆎(vihiṃsā+uparati+iyāvihiṃsūparati+iyā) masc,comp,④⨀ofbrahmacariyānuggaha🆎(brahmacariya+anuggaha+āyabrahmacariyānuggaha+āya)  
+here a certain | individual | reflection, judgement, consideration | properly | food | eats | neither | for fun | not | for intoxication | not | for embellishment | not | for embellishment | as much as | for this | body | for the continuity | for sustenance | for preventing harm | to support the spiritual practice  
+Here a certain person takes food reflecting wisely: “Neither for amusement, nor for intoxication, nor for adornment, nor for beautification; only for the maintenance and sustenance of this body, for keeping it from harm, and for supporting `brahmacariya` (the optimal life).
+
+34.4 Iti purāṇañca vedanaṁ paṭihaṅkhāmi, navañca vedanaṁ na uppādessāmi, yātrā ca me bhavissati anavajjatā ca phāsuvihāro cā”ti.  
+⏏️(iti) adj,frompura(purāṇa) fem,fromvedeti(vedanā) ⏭👆⨀ofpaṭihaṅkhati,irregformofpaṭihanissati(paṭihaṅkhāmi) adj(nava 1.1) fem,fromvedeti(vedanā) ⏏️(na) pr,causofuppajjati(uppādeti) fem,fromyāti(yātrā) ⏏️(ca) pron,👆②⨀ofahaṃ(me) ⏭ofbhavati(bhavissati) fem,abstr,fromnaavajja(anavajjatā) ⏏️(ca) masc,comp🆎(phāsu+vihāra) letter,🚹(ca 1.2) ⏏️(iti)  
+thus | of old | felt experience | I will destroy | new | felt experience | not | produces | way of keeping going | and | myself | could be | blamelessness | and | comfortable existence | letter c | thus  
+Thus I shall end old feeling and not produce new feeling, and there will be maintenance for me, blamelessness, and living in comfort.
+
+34.5 Yā tattha santuṭṭhitā mattaññutā paṭisaṅkhā bhojane— ayaṁ vuccati bhojane mattaññutā.  
+pron,🚺①⨀&⨂ofya(yā) ⏏️(tattha) fem,abstr,fromsantuṭṭhi(santuṭṭhitā) fem,abstr,comp,frommattaññu🆎(matta+ñū+tāmattaññu+tā) fem,abstr,frompaṭisaṅkhāti(paṭisaṅkhā) nt,frombhuñjati(bhojana) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) nt,frombhuñjati(bhojana) fem,abstr,comp,frommattaññu🆎(matta+ñū+tāmattaññu+tā)  
+whatever | therein | contentment | moderation | reflection, judgement, consideration | food | this | is called | food | moderation  
+Whatever therein is contentment, moderation, and reflection regarding food—this is called moderation in eating.
+
+34.6 Imāya bhojane mattaññutāya samannāgato puggalo “bhojane mattaññū”.  
+pron,🚺③⨀ofima(imāya) nt,frombhuñjati(bhojana) fem,abstr,comp,frommattaññu🆎(matta+ñū+tāmattaññu+tā) ppofsaṃanuā√gam(samannāgata) 🚹⨀①(puggala) nt,frombhuñjati(bhojana) adj,comp🆎(matta+ñū)  
+by this | food | moderation | possessing | individual | food | knowing the correct measure  
+A person endowed with this moderation in eating is “one moderate in eating”.
+
+(79.)
+
+35.1 Katamo ca puggalo upaṭṭhitassati?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,comp🆎(upaṭṭhita+satī)  
+which | and | individual | with presence of mind  
+And what `puggala` is one with established `sati`?
+
+35.2 Tattha katamā sati?  
+⏏️(tattha) ?🚺⨀①(katama) 🚺⨀①(sati)  
+therein | which | awareness  
+Therein, what is `sati`?
+
+35.3 Yā sati anussati paṭissati sati saraṇatā dhāraṇatā apilāpanatā asammussanatā sati satindriyaṁ satibalaṁ sammāsati— ayaṁ vuccati sati.  
+pron,🚺①⨀&⨂ofya(yā) 🚺⨀①(sati) fem,abstr,fromanussarati(anussati) fem,abstr,frompaṭisarati(paṭissati) 🚺⨀①(sati) fem,abstr,fromsaraṇa(saraṇatā 1.1) nt,act,incomps,fromdhāreti(dhāraṇa)+pron,🚺①⨂ofta(tā 1.1) 🚺(apilāpanatā) ⏏️(na)+🚺(sammussanatā) 🚺⨀①(sati) nt,abstr,comp🆎(sati+indriya) nt,comp🆎(sati+bala) adj,comp🆎(sammā+sati) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚺⨀①(sati)  
+whatever | awareness | memory | continuous awareness | awareness | fact of taking refuge | carrying + they | state of non-drifting | not + forgetfulness | awareness | faculty of awareness | power that is awareness | with correct present moment awareness | this | is called | awareness  
+Whatever is `sati`, recollection, remembrance, keeping in mind, bearing in mind, non-superficiality, non-forgetfulness, `sati`, the `sati` `indriya`, the power of `sati`, and right `sati`—this is called `sati`.
+
+35.4 Imāya satiyā samannāgato puggalo “upaṭṭhitassati”.  
+pron,🚺③⨀ofima(imāya) prp,🚺⑦⨀ofsanta,⑦abs(satiyā) ppofsaṃanuā√gam(samannāgata) 🚹⨀①(puggala) adj,comp🆎(upaṭṭhita+satī)  
+by this | when being present | possessing | individual | with presence of mind  
+A person endowed with this `sati` is “one with established `sati`”.
+
+(80.)
+
+36.1 Katamo ca puggalo sampajāno?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,fromsampajānāti(sampajāna)  
+which | and | individual | clearly aware  
+And what `puggala` is one clearly comprehending?
+
+36.2 Tattha katamaṁ sampajaññaṁ?  
+⏏️(tattha) ?🚻⨀①(katama) nt,abstr,fromsampajāna(sampajañña)  
+therein | which | attentiveness  
+Therein, what is clear comprehension?
+
+36.3 Yā paññā pajānanā vicayo pavicayo dhammavicayo sallakkhaṇā upalakkhaṇā paccupalakkhaṇā paṇḍiccaṁ kosallaṁ nepuññaṁ vebhabyā cintā upaparikkhā bhūrī medhā pariṇāyikā vipassanā sampajaññaṁ patodo paññā paññindriyaṁ paññābalaṁ paññāsatthaṁ paññāpāsādo paññāāloko paññāobhāso paññāpajjoto paññāratanaṁ amoho dhammavicayo sammādiṭṭhi— idaṁ vuccati sampajaññaṁ.  
+pron,🚺①⨀&⨂ofya(yā) fem,abstr,frompajānāti(paññā) fem,abstr,act,frompajānāti(pajānanā) masc,fromvicināti(vicaya) 🚹(pavicaya) masc,incomps,comp🆎(dhamma+vicaya) 🚺(sallakkhaṇā) 🚺(upalakkhaṇā) 🚹(pati 2.1)+🚺(upalakkhaṇā) nt,abstr,frompaṇḍita(paṇḍicca) nt,abstr,fromkusala(kosalla) 🚻(nepuñña) fem,abstr,fromvibhabya(vebhabyā) fem,abstr,fromcinteti(cintā) fem,abstr,fromupaparikkhati(upaparikkhā) adj(bhūri) fem,abstr,incomps🆎(medh+ā) pron(para)+masc,fromiṇa(iṇāyika) fem,abstr,act,fromvipassati(vipassanā) nt,abstr,fromsampajāna(sampajañña) masc,frompatudati(patoda) fem,abstr,frompajānāti(paññā) nt,abstr,comp🆎(paññā+indriya) nt,comp🆎(paññā+bala) nt,comp🆎(paññā+sattha) masc,comp🆎(paññā+pāsāda) fem,abstr,frompajānāti(paññā)+masc,fromāloketi(āloka) fem,abstr,frompajānāti(paññā)+masc,fromobhāsati(obhāsa 1.1) masc,comp🆎(paññā+pajjota) ?(paññāratanaṁ) masc,fromnamuyhati(amoha) masc,incomps,comp🆎(dhamma+vicaya) adj,comp🆎(sammā+diṭṭhi) pron,🚻①⨀ofima(idaṃ) 🟢⨀🤟⏹️(vuccati) nt,abstr,fromsampajāna(sampajañña)  
+whatever | wisdom | understanding | investigation | investigation | investigation of reality | discernment, consideration | discrimination | lord + discrimination | wisdom | skill | skill | discrimination | thought | exploration | vast | wisdom | other + creditor | insight | attentiveness | whip | wisdom | power of wisdom | power that is insight | sword of understanding | palace of understanding | wisdom + light | wisdom + light | wisdom as a light-source | paññāratanaṁ | wisdom | investigation of reality | having right view | this | is called | attentiveness  
+Whatever is `paññā`, understanding, investigation, thorough investigation, investigation of phenomena, discernment, discrimination, differentiation, erudition, proficiency, subtlety, analysis, reflection, scrutiny, breadth, sagacity, guidance, insight, clear comprehension, goad, `paññā`, the `paññā` `indriya`, the power of `paññā`, the sword of `paññā`, the palace of `paññā`, the light of `paññā`, the lustre of `paññā`, the lamp of `paññā`, the jewel of `paññā`, non-delusion, investigation of phenomena, and right view—this is called clear comprehension.
+
+36.4 Iminā sampajaññena samannāgato puggalo “sampajāno”.  
+pron,🚹&🚻③⨀ofima(iminā) nt,abstr,fromsampajāna(sampajañña) ppofsaṃanuā√gam(samannāgata) 🚹⨀①(puggala) adj,fromsampajānāti(sampajāna)  
+with this | attentiveness | possessing | individual | clearly aware  
+A person endowed with this clear comprehension is “one clearly comprehending”.
+
+(81.)
+
+37.1 Katamo ca puggalo sīlasampanno?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,comp🆎(sīla+sampanna)  
+which | and | individual | of excellent morality  
+And what `puggala` is one accomplished in `sīla`?
+
+37.2 Tattha katamā sīlasampadā?  
+⏏️(tattha) ?🚺⨀①(katama) fem,abstr,comp🆎(sīla+sampadā)  
+therein | which | attainment of virtue  
+Therein, what is accomplishment in `sīla`?
+
+37.3 Kāyiko avītikkamo vācasiko avītikkamo kāyikavācasiko avītikkamo— ayaṁ vuccati sīlasampadā.  
+adj,fromkāya(kāyika) masc,fromnavītikkamati(avītikkama) adj,fromvacas(vācasika) masc,fromnavītikkamati(avītikkama) adj,comp🆎(kāyika+vācasika) masc,fromnavītikkamati(avītikkama) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) fem,abstr,comp🆎(sīla+sampadā)  
+bodily | non-transgression | verbal | non-transgression | bodily and verbal | non-transgression | this | is called | attainment of virtue  
+Bodily non-transgression, verbal non-transgression, and bodily-and-verbal non-transgression—this is called accomplishment in `sīla`.
+
+37.4 Sabbopi sīlasaṁvaro sīlasampadā.  
+pron,adj(sabba) masc,comp🆎(sīla+saṃvara) fem,abstr,comp🆎(sīla+sampadā)  
+all | ethical restraint | attainment of virtue  
+All restraint of `sīla` is accomplishment in `sīla`.
+
+37.5 Imāya sīlasampadāya samannāgato puggalo “sīlasampanno”.  
+pron,🚺③⨀ofima(imāya) fem,abstr,comp🆎(sīla+sampadā) ppofsaṃanuā√gam(samannāgata) 🚹⨀①(puggala) adj,comp🆎(sīla+sampanna)  
+by this | attainment of virtue | possessing | individual | of excellent morality  
+A person endowed with this accomplishment in `sīla` is “one accomplished in `sīla`”.
+
+(82.)
+
+38.1 Katamo ca puggalo diṭṭhisampanno?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj,comp🆎(diṭṭhi+sampanna)  
+which | and | individual | having right view  
+And what `puggala` is one accomplished in view?
+
+38.2 Tattha katamā diṭṭhisampadā?  
+⏏️(tattha) ?🚺⨀①(katama) fem,abstr,comp🆎(diṭṭhi+sampadā)  
+therein | which | right view  
+Therein, what is accomplishment in view?
+
+38.3 “Atthi dinnaṁ, atthi yiṭṭhaṁ, atthi hutaṁ, atthi sukatadukkaṭānaṁ kammānaṁ phalaṁ vipāko, atthi ayaṁ loko, atthi paro loko, atthi mātā, atthi pitā, atthi sattā opapātikā, atthi loke samaṇabrāhmaṇā sammaggatā sammāpaṭipannā ye imañca lokaṁ parañca lokaṁ sayaṁ abhiññā sacchikatvā pavedentī”ti.  
+▶️(atthi 1.1) ppofdadāti(dinna) ▶️(atthi 1.1) ppofyajati(yiṭṭha) ▶️(atthi 1.1) nt,ppofjuhati(huta) ▶️(atthi 1.1) adj,comp🆎(sukata+dukkaṭa) nt,irreg,fromkaroti(kamma) nt,fromphalati(phala 1.1) masc,fromvipaccati(vipāka) ▶️(atthi 1.1) *️⃣🚹⨀①(ima) 🚹(loka) ▶️(atthi 1.1) ind,adv(paro) 🚹(loka) ▶️(atthi 1.1) 🚺(mātar) ▶️(atthi 1.1) masc,incomps,frompitar🆎(pitar+ā) ▶️(atthi 1.1) ppofsajjati(satta 3.1) adj,fromupapāta(opapātika) ▶️(atthi 1.1) 🚹(loka) 🚹pl,comp🆎(samaṇā+brāhmaṇa+āsamaṇabrāhmaṇa+ā) adj,comp🆎(sammā+gata) adj,comp🆎(sammā+paṭipanna) pron,🚹&🚻①⨂ofya(ye) sandhi,pron+ind(imañca) 🚹(loka) sandhi,adj+ind(parañca) 🚹(loka) ind,adv,fromsa(sayaṃ) fem,abstr,fromabhijānāti(abhiññā) absofsacchikaroti,compvb🆎(sacchi+katvā) prpofpavedeti(pavedenta) ⏏️(iti)  
+there is | given | there is | given | there is | oblation | there is | well done and badly done | action | fruit | result | there is | this | world | there is | further | world | there is | mother | there is | father | there is | clung | spontaneously reborn | there is | world | ascetics and Brahmans | practicing correctly | practising correctly | whoever | and this | world | and the next | world | by one's own | direct knowledge | having personally experienced | declaring, making known | thus  
+“There is what is given, there is what is offered, there is what is sacrificed; there is fruit and `vipāka` of good and bad actions; there is this world, there is the other world; there is mother, there is father; there are spontaneously reborn beings; there are `samaṇa`s and brahmins in the world who have gone rightly and practised rightly, who declare this world and the other world having realised them for themselves through direct knowledge.
+
+38.4 Yā evarūpā paññā pajānanā…pe… amoho dhammavicayo sammādiṭṭhi— ayaṁ vuccati diṭṭhisampadā.  
+pron,🚺①⨀&⨂ofya(yā) adj,comp🆎(evaṃ+rūpa) fem,abstr,frompajānāti(paññā) fem,abstr,act,frompajānāti(pajānanā) abbr(pe) masc,fromnamuyhati(amoha) masc,incomps,comp🆎(dhamma+vicaya) adj,comp🆎(sammā+diṭṭhi) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) fem,abstr,comp🆎(diṭṭhi+sampadā)  
+whatever | such | wisdom | understanding | … | wisdom | investigation of reality | having right view | this | is called | right view  
+Whatever is such `paññā`, understanding … non-delusion, investigation of phenomena, and right view—this is called accomplishment in view.
+
+38.5 Sabbāpi sammādiṭṭhi diṭṭhisampadā.  
+pron,adj(sabba) adj,comp🆎(sammā+diṭṭhi) fem,abstr,comp🆎(diṭṭhi+sampadā)  
+all | having right view | right view  
+All right view is accomplishment in view.
+
+38.6 Imāya diṭṭhisampadāya samannāgato puggalo “diṭṭhisampanno”.  
+pron,🚺③⨀ofima(imāya) fem,abstr,comp🆎(diṭṭhi+sampadā) ppofsaṃanuā√gam(samannāgata) 🚹⨀①(puggala) adj,comp🆎(diṭṭhi+sampanna)  
+by this | right view | possessing | individual | having right view  
+A person endowed with this accomplishment in view is “one accomplished in view”.
+
+(83.)
+
+39.1 Katame dve puggalā dullabhā lokasmiṁ?  
+?🚹⨂①(katama) card,⚧️⨂(dve) 🚹⨂①(puggala) adj,fromlabha(dullabha) 🚹(loka)  
+which | two | individuals | difficult to find | world  
+What two `puggala`s are rare in the world?
+
+39.2 Yo ca pubbakārī, yo ca kataññū katavedī— ime dve puggalā dullabhā lokasmiṁ.  
+pron,🚹①⨀ofya(yo) ⏏️(ca) adj,comp🆎(pubba+kārī) pron,🚹①⨀ofya(yo) ⏏️(ca) adj,comp🆎(kata+ñū) adj,comp🆎(kata+vedī) *️⃣🚹⨂①(ima) card,⚧️⨂(dve) 🚹⨂①(puggala) adj,fromlabha(dullabha) 🚹(loka)  
+whoever | and | who helps before being asked | whoever | and | grateful | grateful | these | two | individuals | difficult to find | world  
+One who initiates kindness, and one who is grateful and thankful—these two individuals are rare in the world.
+
+(84.)
+
+40.1 Katame dve puggalā duttappayā?  
+?🚹⨂①(katama) card,⚧️⨂(dve) 🚹⨂①(puggala) adj,fromtappaya(duttappaya)  
+which | two | individuals | hard to satisfy  
+What two `puggala`s are hard to satisfy?
+
+40.2 Yo ca laddhaṁ laddhaṁ nikkhipati, yo ca laddhaṁ laddhaṁ vissajjeti— ime dve puggalā “duttappayā”.  
+pron,🚹①⨀ofya(yo) ⏏️(ca) ptpoflabhati(laddha) ptpoflabhati(laddha) ▶️(nikkhipati) pron,🚹①⨀ofya(yo) ⏏️(ca) ptpoflabhati(laddha) ptpoflabhati(laddha) pr,causofvissajjati(vissajjeti) *️⃣🚹⨂①(ima) card,⚧️⨂(dve) 🚹⨂①(puggala) adj,fromtappaya(duttappaya)  
+whoever | and | could be obtained | could be obtained | throws down | whoever | and | could be obtained | could be obtained | gives away | these | two | individuals | hard to satisfy  
+One who hoards whatever they obtain, and one who squanders whatever they obtain—these two individuals are “hard to satisfy”.
+
+(85.)
+
+41.1 Katame dve puggalā sutappayā?  
+?🚹⨂①(katama) card,⚧️⨂(dve) 🚹⨂①(puggala) adj,fromtappaya(sutappaya)  
+which | two | individuals | easily satisfied  
+What two `puggala`s are easy to satisfy?
+
+41.2 Yo ca laddhaṁ laddhaṁ na nikkhipati, yo ca laddhaṁ laddhaṁ na vissajjeti— ime dve puggalā “sutappayā”.  
+pron,🚹①⨀ofya(yo) ⏏️(ca) ptpoflabhati(laddha) ptpoflabhati(laddha) ⏏️(na) ▶️(nikkhipati) pron,🚹①⨀ofya(yo) ⏏️(ca) ptpoflabhati(laddha) ptpoflabhati(laddha) ⏏️(na) pr,causofvissajjati(vissajjeti) *️⃣🚹⨂①(ima) card,⚧️⨂(dve) 🚹⨂①(puggala) adj,fromtappaya(sutappaya)  
+whoever | and | could be obtained | could be obtained | not | throws down | whoever | and | could be obtained | could be obtained | not | gives away | these | two | individuals | easily satisfied  
+One who does not hoard whatever they obtain, and one who does not squander whatever they obtain—these two individuals are “easy to satisfy”.
+
+(86.)
+
+42.1 Katamesaṁ dvinnaṁ puggalānaṁ āsavā vaḍḍhanti?  
+pron,interr,fromka(katama) card,⚧️⑥⨂ofdvi(dvinnaṃ) 🚹⨂⑥(puggala) 🚹⨂①(āsava) ▶️(vaḍḍhati)  
+what? | of two | of individuals | defilements | increases  
+Of what two `puggala`s do the `āsava`s (defilements) increase?
+
+42.2 Yo ca na kukkuccāyitabbaṁ kukkuccāyati, yo ca kukkuccāyitabbaṁ na kukkuccāyati— imesaṁ dvinnaṁ puggalānaṁ āsavā vaḍḍhanti.  
+pron,🚹①⨀ofya(yo) ⏏️(ca) ⏏️(na) nt,ptpofkukkuccāyati(kukkuccāyitabba) pr,denoofkukkucca(kukkuccāyati) pron,🚹①⨀ofya(yo) ⏏️(ca) nt,ptpofkukkuccāyati(kukkuccāyitabba) ⏏️(na) pr,denoofkukkucca(kukkuccāyati) pron,🚹&🚻④⨂ofima(imesaṃ) card,⚧️⑥⨂ofdvi(dvinnaṃ) 🚹⨂⑥(puggala) 🚹⨂①(āsava) ▶️(vaḍḍhati)  
+whoever | and | not | which should be anxious about | feels anxious | whoever | and | which should be anxious about | not | feels anxious | for these | of two | of individuals | defilements | increases  
+One who feels scrupulous remorse over what does not warrant remorse, and one who feels no remorse over what warrants remorse—of these two individuals the `āsava`s increase.
+
+(87.)
+
+43.1 Katamesaṁ dvinnaṁ puggalānaṁ āsavā na vaḍḍhanti?  
+pron,interr,fromka(katama) card,⚧️⑥⨂ofdvi(dvinnaṃ) 🚹⨂⑥(puggala) 🚹⨂①(āsava) ⏏️(na) ▶️(vaḍḍhati)  
+what? | of two | of individuals | defilements | not | increases  
+Of what two `puggala`s do the `āsava`s not increase?
+
+43.2 Yo ca na kukkuccāyitabbaṁ na kukkuccāyati, yo ca kukkuccāyitabbaṁ kukkuccāyati— imesaṁ dvinnaṁ puggalānaṁ āsavā na vaḍḍhanti.  
+pron,🚹①⨀ofya(yo) ⏏️(ca) ⏏️(na) nt,ptpofkukkuccāyati(kukkuccāyitabba) ⏏️(na) pr,denoofkukkucca(kukkuccāyati) pron,🚹①⨀ofya(yo) ⏏️(ca) nt,ptpofkukkuccāyati(kukkuccāyitabba) pr,denoofkukkucca(kukkuccāyati) pron,🚹&🚻④⨂ofima(imesaṃ) card,⚧️⑥⨂ofdvi(dvinnaṃ) 🚹⨂⑥(puggala) 🚹⨂①(āsava) ⏏️(na) ▶️(vaḍḍhati)  
+whoever | and | not | which should be anxious about | not | feels anxious | whoever | and | which should be anxious about | feels anxious | for these | of two | of individuals | defilements | not | increases  
+One who feels no remorse over what does not warrant remorse, and one who feels remorse over what warrants remorse—of these two individuals the `āsava`s do not increase.
+
+(88.)
+
+44.1 Katamo ca puggalo hīnādhimutto?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) ppofhāyati(hīna)+ppofadhimuccati(adhimutta)  
+which | and | individual | low + inclined  
+And what `puggala` is one of inferior inclination?
+
+44.2 Idhekacco puggalo dussīlo hoti pāpadhammo, so aññaṁ dussīlaṁ pāpadhammaṁ sevati bhajati payirupāsati— ayaṁ vuccati puggalo “hīnādhimutto”.  
+⏏️(idha)+*️⃣🚹⨀①(ekacca) 🚹⨀①(puggala) 🚹⨀①🆎(du+sīla) 🟢⨀🤟▶️(hoti) adj,comp🆎(pāpa+dhamma) pron,🚹①⨀ofta(so 1.1) pron(añña 1.1) adj,fromsīla(dussīla) adj,comp🆎(pāpa+dhamma) ▶️(sevati) ▶️(bhajati 1.1) ▶️(payirupāsati) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚹⨀①(puggala) ppofhāyati(hīna)+ppofadhimuccati(adhimutta)  
+here a certain | individual | lacking ethical conduct | is | evil-natured | he | another | unprincipled | evil-natured | associates | associates | associates closely | this | is called | individual | low + inclined  
+Here a certain person lacks `sīla` and is of bad character, and they associate with, frequent, and wait upon another who lacks `sīla` and is of bad character—this person is called “one of inferior inclination”.
+
+(89.)
+
+45.1 Katamo ca puggalo paṇītādhimutto?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) ppofpaṇeti(paṇīta)+ppofadhimuccati(adhimutta)  
+which | and | individual | fine + inclined  
+And what `puggala` is one of superior inclination?
+
+45.2 Idhekacco puggalo sīlavā hoti kalyāṇadhammo, so aññaṁ sīlavantaṁ kalyāṇadhammaṁ sevati bhajati payirupāsati— ayaṁ vuccati puggalo “paṇītādhimutto”.  
+⏏️(idha)+*️⃣🚹⨀①(ekacca) 🚹⨀①(puggala) 🚹⨀①(sīlavant) 🟢⨀🤟▶️(hoti) adj,comp🆎(kalyāṇa+dhamma) pron,🚹①⨀ofta(so 1.1) pron(añña 1.1) adj,fromsīla(sīlavant) adj,comp🆎(kalyāṇa+dhamma) ▶️(sevati) ▶️(bhajati 1.1) ▶️(payirupāsati) *️⃣🚹⨀①(ima) 🟢⨀🤟⏹️(vuccati) 🚹⨀①(puggala) ppofpaṇeti(paṇīta)+ppofadhimuccati(adhimutta)  
+here a certain | individual | observing ethical conduct | is | good-natured | he | another | virtuous | good-natured | associates | associates | associates closely | this | is called | individual | fine + inclined  
+Here a certain person observes `sīla` and is of good character, and they associate with, frequent, and wait upon another who observes `sīla` and is of good character—this person is called “one of superior inclination”.
+
+(90.)
+
+46.1 Katamo ca puggalo titto?  
+?🚹⨀①(katama) ⏏️(ca) 🚹⨀①(puggala) adj(titta 1.1)  
+which | and | individual | bitter  
+And what `puggala` is one who is satisfied?
+
+46.2 Paccekasambuddhā ye ca tathāgatassa sāvakā arahanto tittā.  
+masc,comp🆎(pacceka+sambuddha) pron,🚹&🚻①⨂ofya(ye) ⏏️(ca) masc,comp🆎(tathā+gatatatha+āgata) masc,agent,fromsuṇāti(sāvaka) masc,irreg,fromarahati(arahant) adj(titta 1.1)  
+privately awakened Buddha | whoever | and | Such Become | disciple | awakened being | bitter  
+Solitary awakened ones and the liberated disciples of the Tathāgata are satisfied.
+
+46.3 Sammāsambuddho titto ca tappetā ca.  
+masc,comp🆎(sammā+sambuddha) adj(titta 1.1) ⏏️(ca) masc,agent,fromtappeti(tappetar) ⏏️(ca)  
+perfectly awakened Buddha | bitter | and | satisfier | and  
+A perfectly awakened one is both satisfied and one who satisfies others.
+
+47.1 Dukaniddeso.  
+nt,fromdvi(duka)+masc,fromniddisati(niddesa)  
+pair + analytical description  
+Exposition of the Group of Twos.
+</TabItem>
+</Tabs>
+

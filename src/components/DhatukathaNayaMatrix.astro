@@ -1,0 +1,108 @@
+---
+// Complete 14-Naya Set-Theoretic Relational Calculus Matrix of the Dhātukathā
+interface NayaRow {
+  num: string;
+  slug: string;
+  pali: string;
+  gloss: string;
+  domain: 'Inclusion (1–5)' | 'Association (6–10)' | 'Cross-Domain (11–14)';
+  domainCls: string;
+  formula: string;
+  scope: string;
+  units: number;
+}
+
+const NAYAS: NayaRow[] = [
+  { num: '2.1', slug: '2-1-pathamanaya', pali: 'Paṭhamanaya', gloss: 'Inclusion & Non-Inclusion', domain: 'Inclusion (1–5)', domainCls: 'dk-inc', formula: 'Incl(X), ¬Incl(X)', scope: 'All internal (105) + external (122)', units: 183 },
+  { num: '2.2', slug: '2-2-dutiyanaya', pali: 'Dutiyanaya', gloss: 'Unincluded by the Included', domain: 'Inclusion (1–5)', domainCls: 'dk-inc', formula: 'Incl_K(X) ∩ ¬Incl_AD(X)', scope: '42 material / mixed-material terms', units: 10 },
+  { num: '2.3', slug: '2-3-tatiyanaya', pali: 'Tatiyanaya', gloss: 'Included by the Unincluded', domain: 'Inclusion (1–5)', domainCls: 'dk-inc', formula: '¬Incl_K(X) ∩ Incl_AD(X)', scope: '90 dhammāyatana / dhammadhātu terms', units: 15 },
+  { num: '2.4', slug: '2-4-catutthanaya', pali: 'Catutthanaya', gloss: 'Included by the Included', domain: 'Inclusion (1–5)', domainCls: 'dk-inc', formula: 'Incl(Incl(X))', scope: '69 qualifying terms (reflexive)', units: 7 },
+  { num: '2.5', slug: '2-5-pancamanaya', pali: 'Pañcamanaya', gloss: 'Unincluded by the Unincluded', domain: 'Inclusion (1–5)', domainCls: 'dk-inc', formula: '¬Incl(¬Incl(X))', scope: 'All terms except 22 excluded', units: 55 },
+  { num: '2.6', slug: '2-6-chatthanaya', pali: 'Chaṭṭhanaya', gloss: 'Association & Dissociation', domain: 'Association (6–10)', domainCls: 'dk-ass', formula: 'Assoc(X), Dissoc(X)', scope: 'All terms (123 yield no assoc.)', units: 82 },
+  { num: '2.7', slug: '2-7-sattamanaya', pali: 'Sattamanaya', gloss: 'Dissociated from the Associated', domain: 'Association (6–10)', domainCls: 'dk-ass', formula: 'Dissoc(Assoc(X))', scope: '37 mental terms', units: 13 },
+  { num: '2.8', slug: '2-8-atthamanaya', pali: 'Aṭṭhamanaya', gloss: 'Associated with the Dissociated', domain: 'Association (6–10)', domainCls: 'dk-ass', formula: 'Assoc(Dissoc(X))', scope: 'All except 47 vacuous terms', units: 5 },
+  { num: '2.9', slug: '2-9-navamanaya', pali: 'Navamanaya', gloss: 'Associated with the Associated', domain: 'Association (6–10)', domainCls: 'dk-ass', formula: 'Assoc(Assoc(X))', scope: '120 qualifying mental terms', units: 38 },
+  { num: '2.10', slug: '2-10-dasamanaya', pali: 'Dasamanaya', gloss: 'Dissociated from the Dissociated', domain: 'Association (6–10)', domainCls: 'dk-ass', formula: 'Dissoc(Dissoc(X))', scope: 'All except 123 excluded terms', units: 60 },
+  { num: '2.11', slug: '2-11-ekadasamanaya', pali: 'Ekādasamanaya', gloss: 'Assoc. & Dissoc. from the Included', domain: 'Cross-Domain (11–14)', domainCls: 'dk-mix', formula: 'Assoc/Dissoc(Incl(X))', scope: '69 terms (matches Naya 4)', units: 10 },
+  { num: '2.12', slug: '2-12-dvadasamanaya', pali: 'Dvādasamanaya', gloss: 'Incl. & Unincl. by the Associated', domain: 'Cross-Domain (11–14)', domainCls: 'dk-mix', formula: 'Incl/¬Incl(Assoc(X))', scope: '120 terms (matches Naya 9)', units: 35 },
+  { num: '2.13', slug: '2-13-terasamanaya', pali: 'Terasamanaya', gloss: 'Assoc. & Dissoc. from the Unincluded', domain: 'Cross-Domain (11–14)', domainCls: 'dk-mix', formula: 'Assoc/Dissoc(¬Incl(X))', scope: 'All except 22 (matches Naya 5)', units: 29 },
+  { num: '2.14', slug: '2-14-cuddasamanaya', pali: 'Cuddasamanaya', gloss: 'Incl. & Unincl. by the Dissociated', domain: 'Cross-Domain (11–14)', domainCls: 'dk-mix', formula: 'Incl/¬Incl(Dissoc(X))', scope: 'All except 47 (matches Naya 8)', units: 67 },
+];
+const totalUnits = NAYAS.reduce((s, r) => s + r.units, 0);
+---
+
+<div class="dk-matrix-wrap not-content" tabindex="0" role="region" aria-label="Fourteen Nayas Set-Theoretic Matrix of the Dhātukathā">
+  <table class="dk-matrix">
+    <thead>
+      <tr>
+        <th>Naya</th>
+        <th>Domain</th>
+        <th>English Gloss</th>
+        <th>Relational Operation</th>
+        <th>Qualifying Scope</th>
+        <th class="dk-num">Units</th>
+      </tr>
+    </thead>
+    <tbody>
+      {NAYAS.map((r) => (
+        <tr>
+          <td><strong>{r.num}</strong> {r.pali}</td>
+          <td><span class={`dk-pill ${r.domainCls}`}>{r.domain}</span></td>
+          <td>{r.gloss}</td>
+          <td><code>{r.formula}</code></td>
+          <td>{r.scope}</td>
+          <td class="dk-num">{r.units}</td>
+        </tr>
+      ))}
+    </tbody>
+    <tfoot>
+      <tr>
+        <th colspan="5" class="dk-left">Total across all 14 Nayas (+ 33 Uddesa + 1 Opening Homage = 643 units)</th>
+        <td class="dk-num">{totalUnits}</td>
+      </tr>
+    </tfoot>
+  </table>
+</div>
+
+<style is:global>
+.dk-matrix-wrap {
+  overflow-x: auto;
+  margin: 1.25rem 0 1.5rem;
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 0.5rem;
+  background: var(--sl-color-bg);
+  font-family: var(--sl-font);
+  color: var(--sl-color-text);
+}
+.dk-matrix {
+  display: table;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.78rem;
+  line-height: 1.32;
+  margin: 0;
+}
+.dk-matrix th,
+.dk-matrix td {
+  border-right: 1px solid var(--sl-color-hairline);
+  border-bottom: 1px solid var(--sl-color-hairline);
+  padding: 0.36rem 0.55rem;
+  text-align: left;
+  vertical-align: middle;
+}
+.dk-matrix thead th,
+.dk-matrix tfoot th,
+.dk-matrix tfoot td {
+  background: var(--sl-color-bg-nav);
+  color: var(--sl-color-white);
+  font-weight: 600;
+}
+.dk-matrix .dk-num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.dk-matrix .dk-left { text-align: left; }
+.dk-matrix code { font-size: 0.73rem; background: color-mix(in srgb, var(--sl-color-bg-nav) 70%, transparent); padding: 0.1rem 0.3rem; border-radius: 0.25rem; white-space: nowrap; }
+.dk-pill { display: inline-block; padding: 0.1rem 0.45rem; border-radius: 999px; font-size: 0.7rem; font-weight: 600; white-space: nowrap; }
+.dk-pill.dk-inc { color: #2563eb; background: color-mix(in srgb, #2563eb 15%, transparent); }
+.dk-pill.dk-ass { color: #16a34a; background: color-mix(in srgb, #16a34a 15%, transparent); }
+.dk-pill.dk-mix { color: #9333ea; background: color-mix(in srgb, #9333ea 15%, transparent); }
+</style>

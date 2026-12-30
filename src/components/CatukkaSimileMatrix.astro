@@ -1,0 +1,169 @@
+---
+// 2×2 Combinatorial Matrix of the Eight Nature & Object Similes in Puggalapaññatti 2.4 Catukka
+interface SimileRow {
+  num: string;
+  units: string;
+  simile: string;
+  axis: string;
+  aOnly: string;
+  bOnly: string;
+  both: string;
+  neither: string;
+}
+
+const SIMILES: SimileRow[] = [
+  {
+    num: '8',
+    units: '353–358',
+    simile: 'Rainclouds (Valāhaka)',
+    axis: 'Speech (A) × Action (B)',
+    aOnly: 'Thunders, no rain (speaks, does not act)',
+    bOnly: 'Rains, no thunder (acts, does not speak)',
+    both: 'Thunders & rains (speaks & acts)',
+    neither: 'Neither thunders nor rains',
+  },
+  {
+    num: '9',
+    units: '359–364',
+    simile: 'Mice (Mūsika)',
+    axis: 'Mastering texts (A) × Realising 4 Saccas (B)',
+    aOnly: 'Digs burrow, does not live in it',
+    bOnly: 'Lives in burrow without digging it',
+    both: 'Both digs and lives in burrow',
+    neither: 'Neither digs nor lives in burrow',
+  },
+  {
+    num: '10',
+    units: '365–370',
+    simile: 'Mangoes (Amba)',
+    axis: 'Inspiring demeanour (A) × Realising 4 Saccas (B)',
+    aOnly: 'Unripe looking ripe (outer form only)',
+    bOnly: 'Ripe looking unripe (inner realisation only)',
+    both: 'Ripe looking ripe (both outer & inner)',
+    neither: 'Unripe looking unripe (neither)',
+  },
+  {
+    num: '11',
+    units: '371–376',
+    simile: 'Pots (Kumbha)',
+    axis: 'Inspiring demeanour (A) × Realising 4 Saccas (B)',
+    aOnly: 'Empty & covered (outer form only)',
+    bOnly: 'Full & uncovered (inner realisation only)',
+    both: 'Full & covered (both outer & inner)',
+    neither: 'Empty & uncovered (neither)',
+  },
+  {
+    num: '12',
+    units: '377–382',
+    simile: 'Water Pools (Udakarahada)',
+    axis: 'Inspiring demeanour (A) × Realising 4 Saccas (B)',
+    aOnly: 'Shallow appearing deep (outer form only)',
+    bOnly: 'Deep appearing shallow (inner only)',
+    both: 'Deep appearing deep (both)',
+    neither: 'Shallow appearing shallow (neither)',
+  },
+  {
+    num: '13',
+    units: '383–388',
+    simile: 'Oxen (Balibadda)',
+    axis: 'Fierce to own herd (A) × Fierce to other herd (B)',
+    aOnly: 'Fierce to own assembly only',
+    bOnly: 'Fierce to outside assembly only',
+    both: 'Fierce to both own & outside',
+    neither: 'Gentle to both own & outside (ideal)',
+  },
+  {
+    num: '14',
+    units: '389–394',
+    simile: 'Venomous Snakes (Āsīvisa)',
+    axis: 'Quick anger (A) × Lasting anger (B)',
+    aOnly: 'Quick venom, not fierce (frequent, brief)',
+    bOnly: 'Fierce venom, not quick (rare, persistent)',
+    both: 'Quick & fierce (frequent & persistent)',
+    neither: 'Neither quick nor fierce (ideal)',
+  },
+  {
+    num: '21',
+    units: '419–424',
+    simile: 'Trees (Rukkha)',
+    axis: 'Own character (A) × Retinue character (B)',
+    aOnly: 'Heartwood surrounded by sapwood',
+    bOnly: 'Sapwood surrounded by heartwood',
+    both: 'Heartwood surrounded by heartwood',
+    neither: 'Sapwood surrounded by sapwood',
+  },
+];
+---
+
+<div class="cs-matrix-wrap not-content" tabindex="0" role="region" aria-label="Eight 2×2 Nature and Object Similes in Puggalapaññatti 2.4 Catukka">
+  <table class="cs-matrix">
+    <thead>
+      <tr>
+        <th class="cs-left">Tetrad</th>
+        <th class="cs-left">Simile &amp; Units</th>
+        <th class="cs-left">Doctrinal Axes (A × B)</th>
+        <th class="cs-col-a">A Only (+, −)</th>
+        <th class="cs-col-b">B Only (−, +)</th>
+        <th class="cs-col-ab">Both (+, +)</th>
+        <th class="cs-col-0">Neither (−, −)</th>
+      </tr>
+    </thead>
+    <tbody>
+      {SIMILES.map((r) => (
+        <tr>
+          <td class="cs-num">#{r.num}</td>
+          <td class="cs-left"><strong>{r.simile}</strong><br /><span class="cs-units">Units {r.units}</span></td>
+          <td class="cs-left cs-axis">{r.axis}</td>
+          <td class="cs-cell cs-a">{r.aOnly}</td>
+          <td class="cs-cell cs-b">{r.bOnly}</td>
+          <td class="cs-cell cs-ab">{r.both}</td>
+          <td class="cs-cell cs-0">{r.neither}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+
+<style is:global>
+.cs-matrix-wrap {
+  overflow-x: auto;
+  margin: 1.25rem 0 1.5rem;
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 0.5rem;
+  background: var(--sl-color-bg);
+  font-family: var(--sl-font);
+  color: var(--sl-color-text);
+}
+.cs-matrix {
+  display: table;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.74rem;
+  line-height: 1.32;
+  margin: 0;
+}
+.cs-matrix th,
+.cs-matrix td {
+  border-right: 1px solid var(--sl-color-hairline);
+  border-bottom: 1px solid var(--sl-color-hairline);
+  padding: 0.36rem 0.48rem;
+  vertical-align: top;
+}
+.cs-matrix thead th {
+  background: var(--sl-color-bg-nav);
+  color: var(--sl-color-white);
+  font-weight: 600;
+  white-space: nowrap;
+  text-align: left;
+}
+.cs-matrix .cs-num { text-align: center; font-weight: 700; white-space: nowrap; }
+.cs-matrix .cs-left { text-align: left; white-space: nowrap; }
+.cs-matrix .cs-units { font-size: 0.67rem; color: var(--sl-color-gray-2); font-weight: 400; }
+.cs-matrix .cs-axis { white-space: normal; min-width: 9.5rem; font-weight: 500; }
+.cs-matrix .cs-cell { min-width: 9.5rem; white-space: normal; }
+.cs-matrix td.cs-a { background: color-mix(in srgb, #d97706 10%, transparent); }
+.cs-matrix td.cs-b { background: color-mix(in srgb, #2563eb 10%, transparent); }
+.cs-matrix td.cs-ab { background: color-mix(in srgb, #16a34a 11%, transparent); }
+.cs-matrix td.cs-0 { background: color-mix(in srgb, #64748b 9%, transparent); }
+</style>

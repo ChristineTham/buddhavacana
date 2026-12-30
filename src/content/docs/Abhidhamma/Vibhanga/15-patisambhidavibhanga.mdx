@@ -1,6 +1,6 @@
 ---
 title: "15 Paṭisambhidāvibhaṅga — Analysis of the Analytical Knowledges"
-description: "Chapter 15 of the *Vibhaṅga* (*15 Paṭisambhidāvibhaṅga*), analysing the four analytical knowledges (*catasso paṭisambhidā*: meaning, principles, language, and perspicuity) through Discourse, Abhidhamma, and Questioning methods."
+description: "Chapter 15 of the *Vibhaṅga* (*15 Paṭisambhidāvibhaṅga*), analysing the four analytical knowledges (*catasso paṭisambhidā*: meaning, principles, language, and articulation) through Discourse, Abhidhamma, and Questioning methods."
 sidebar:
   label: "15 Paṭisambhidāvibhaṅga"
   order: 515
@@ -12,7 +12,7 @@ Source text: [30Vbh/15 Paṭisambhidāvibhaṅga](https://tipitaka2500.github.io
 
 ## Overview of the *Paṭisambhidāvibhaṅga*
 
-The *Paṭisambhidāvibhaṅga* analyses the four `paṭisambhidā`s (analytical knowledges): `atthapaṭisambhidā` (knowledge of meaning/effects), `dhammapaṭisambhidā` (knowledge of principles/causes), `niruttipaṭisambhidā` (knowledge of linguistic expression), and `paṭibhānapaṭisambhidā` (knowledge of perspicuity/ready wit). The *Suttantabhājanīya* illustrates them via the four realisations, contingent coarising, and canonical textual divisions, while the *Abhidhammabhājanīya* defines their occurrence across mundane and world-transcending minds.
+The *Paṭisambhidāvibhaṅga* analyses the four `paṭisambhidā`s (analytical knowledges): `atthapaṭisambhidā` (knowledge of meaning/effects), `dhammapaṭisambhidā` (knowledge of principles/causes), `niruttipaṭisambhidā` (knowledge of linguistic expression), and `paṭibhānapaṭisambhidā` (knowledge of articulation/ready wit). The *Suttantabhājanīya* illustrates them via the four realisations, contingent coarising, and canonical textual divisions, while the *Abhidhammabhājanīya* defines their occurrence across `lokiya` and beyond the world minds.
 
 ```mermaid
 flowchart LR
@@ -34,7 +34,7 @@ config:
     width: 900
     height: 240
 ---
-sankey-beta
+sankey
 
 15 Patisambhidavibhanga (244 units),15.1 Suttantabhajaniya (Discourse Analysis),25
 15 Patisambhidavibhanga (244 units),15.2 Abhidhammabhajaniya (Abhidhamma Analysis),163
@@ -50,6 +50,41 @@ sankey-beta
 | 15.3 Pañhāpucchaka (Questioning) | *15.3 Pañhāpucchaka* | 56 |
 | **Total** | | **244** |
 
+### The Four Analytical Knowledges (`Catasso Paṭisambhidā`) & Six Canonical Sections
+
+```mermaid
+classDiagram
+class Attha["1. Atthapaṭisambhidā (Meaning / Effects)"] {
+  Knowledge of results, suffering, cessation
+  & meaning of doctrinal statements
+}
+class Dhamma["2. Dhammapaṭisambhidā (Principles / Causes)"] {
+  Knowledge of causes, origin, path
+  & the 9 canonical textual genres
+}
+class Nirutti["3. Niruttipaṭisambhidā (Language)"] {
+  Knowledge of precise linguistic expression
+  of both meaning and principle
+}
+class Patibhana["4. Paṭibhānapaṭisambhidā (Articulation)"] {
+  Knowledge of the preceding knowledges
+  & lucid, context-sensitive exposition
+}
+Dhamma --> Attha : causal principle → effect
+Dhamma --> Nirutti : expressed via language
+Attha --> Nirutti : expressed via language
+Nirutti --> Patibhana : integrated into ready articulation
+```
+
+| Section in `15.1 Suttantabhājanīya` | How the Four `Paṭisambhidā`s Apply |
+| :--- | :--- |
+| 1. Summary Section | General definition of meaning, principle, language, and articulation |
+| 2. Realisation Section | Knowledge of the four realisations of the liberated (`dukkha`, `samudaya`, `nirodha`, `magga`) |
+| 3. Root Section | Knowledge of causal roots (`hetu`) vs their results (`hetuphala`) |
+| 4. Principles Section | Knowledge of phenomena arisen vs their conditioning causes |
+| 5. Contingent Coarising Section | Knowledge of each link of `paṭiccasamuppāda` as cause (`dhamma`) and effect (`attha`) |
+| 6. Scriptural Learning Section | Mastering the 9 genres of teaching (`sutta`, `geyya`, `veyyākaraṇa`, `gāthā`, `udāna`, `itivuttaka`, `jātaka`, `abbhutadhamma`, `vedalla`) and their meaning |
+
 ### Key Pāḷi–English Technical Terms
 
 | Original Pāḷi | English Gloss | Role in This Chapter |
@@ -58,7 +93,7 @@ sankey-beta
 | `atthapaṭisambhidā` | analytical knowledge of meaning | Knowledge of results, suffering, and cessation |
 | `dhammapaṭisambhidā` | analytical knowledge of principles | Knowledge of causes, origin, and path |
 | `niruttipaṭisambhidā` | analytical knowledge of language | Knowledge of precise linguistic expression of meaning and principle |
-| `paṭibhānapaṭisambhidā` | analytical knowledge of perspicuity | Knowledge of knowledges and lucid, context-sensitive exposition |
+| `paṭibhānapaṭisambhidā` | analytical knowledge of articulation | Knowledge of knowledges and lucid, context-sensitive exposition |
 
 ## 15.1 Suttantabhājanīya (Discourse Analysis)
 
@@ -104,7 +139,7 @@ There are four `paṭisambhidā`s: `paṭisambhidā` of meaning, `paṭisambhid�
 
 There are four `paṭisambhidā`s: `paṭisambhidā` of meaning, `paṭisambhidā` of principles, `paṭisambhidā` of language, and `paṭisambhidā` of eloquence.
 
-Therein, what is `paṭisambhidā` of principles? Here a bhikkhu knows the teaching: discourses, mixed prose and verse, expositions, verses, inspired utterances, Itivuttaka, birth stories, marvellous accounts, and catechisms. This is called “`paṭisambhidā` of principles”. They know the meaning of each and every utterance: “This is the meaning of this utterance; this is the meaning of this utterance.” This is called “`paṭisambhidā` of meaning”; knowledge of the linguistic expression of those principles is `paṭisambhidā` of language; knowledge of those knowledges is `paṭisambhidā` of eloquence. This is the scriptural learning section.
+Of these, what is `paṭisambhidā` of principles? Here a bhikkhu knows the teaching: discourses, mixed prose and verse, expositions, verses, inspired utterances, Itivuttaka, birth stories, marvellous accounts, and catechisms. This is called “`paṭisambhidā` of principles”. They know the meaning of each and every utterance: “This is the meaning of this utterance; this is the meaning of this utterance.” This is called “`paṭisambhidā` of meaning”; knowledge of the linguistic expression of those principles is `paṭisambhidā` of language; knowledge of those knowledges is `paṭisambhidā` of eloquence. This is the scriptural learning section.
 
 Discourse analysis.
 </TabItem>
@@ -318,7 +353,7 @@ There are four `paṭisambhidā`s: `paṭisambhidā` of meaning, `paṭisambhid�
 8.1 Tattha katamā dhammapaṭisambhidā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①🆎(dhamma+paṭisambhidā)  
 there | katamā | analytical understanding of natural causes  
-Therein, what is `paṭisambhidā` of principles?
+Of these, what is `paṭisambhidā` of principles?
 
 8.2 Idha bhikkhu dhammaṁ jānāti— suttaṁ geyyaṁ veyyākaraṇaṁ gāthaṁ udānaṁ itivuttakaṁ jātakaṁ abbhutadhammaṁ vedallaṁ.  
 ⏏️(idha) 🚹⨀①(bhikkhu) 🚻⨀①(dhamma) 🟢⨀🤟▶️(jānāti) 🚻⨀①🔽(ta)(sutta) 🚻⨀①(geyya) 🚻⨀①(veyyākaraṇa) 🚺⨀②(gāthā) 🚹⨀②(udāna) 🚻⨀①🔽(ka)(itivuttaka) 🚻⨀①🔽(ka)(jātaka) 🚻⨀①🆎(abbhuta+dhamma) 🚻⨀①(vedalla)  
@@ -468,13 +503,13 @@ There are three `paṭisambhidā`s: `paṭisambhidā` of meaning, `paṭisambhid
 
 Which phenomena are indeterminate? At the time when one cultivates the `magga` for rebirth in the formless realm, having completely surmounted the `āyatana` of nothingness, accompanied by the `saññā` of the `āyatana` of neither-apperception-nor-non-apperception, with the abandoning of pleasure … enters and dwells in the fourth `jhāna`—at that time there is `phassa` … there is non-distraction. These phenomena are wholesome. As the resultant of that very formless-sphere wholesome kamma having been done and accumulated, having completely surmounted the `āyatana` of nothingness, accompanied by the `saññā` of the `āyatana` of neither-apperception-nor-non-apperception, with the abandoning of pleasure … one enters and dwells in the fourth `jhāna`—at that time there is `phassa` … there is non-distraction. These phenomena are indeterminate. Knowledge concerning these phenomena is `paṭisambhidā` of meaning. Knowledge concerning the linguistic expression of those phenomena, in whatever language there is an `paññatti` of those phenomena, is `paṭisambhidā` of language. The knowledge by which one knows those knowledges—“these knowledges illuminate this meaning”—that knowledge of knowledges is `paṭisambhidā` of discernment.
 
-##### Supramundane
+##### Beyond the World
 
 (740.)
 
 There are three `paṭisambhidā`s: `paṭisambhidā` of meaning, `paṭisambhidā` of language, and `paṭisambhidā` of discernment.
 
-Which phenomena are indeterminate? At the time when one cultivates a supramundane `jhāna` that leads out, goes to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, quite secluded from sensual pleasures … enters and dwells in the first `jhāna`, of difficult practice and slow direct knowledge—at that time there is `phassa` … there is non-distraction. These phenomena are wholesome. As the resultant of that very supramundane wholesome kamma having been done and cultivated, quite secluded from sensual pleasures … one enters and dwells in the first `jhāna`, of difficult practice and slow direct knowledge, emptiness—at that time there is `phassa` … there is non-distraction. These phenomena are indeterminate. Knowledge concerning these phenomena is `paṭisambhidā` of meaning. Knowledge concerning the linguistic expression of those phenomena, in whatever language there is an `paññatti` of those phenomena, is `paṭisambhidā` of language. The knowledge by which one knows those knowledges—“these knowledges illuminate this meaning”—that knowledge of knowledges is `paṭisambhidā` of discernment.
+Which phenomena are indeterminate? At the time when one cultivates a `lokuttara` (beyond the world) `jhāna` that leads out, goes to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, quite secluded from sensual pleasures … enters and dwells in the first `jhāna`, of difficult practice and slow direct knowledge—at that time there is `phassa` … there is non-distraction. These phenomena are wholesome. As the resultant of that very `lokuttara` wholesome kamma having been done and cultivated, quite secluded from sensual pleasures … one enters and dwells in the first `jhāna`, of difficult practice and slow direct knowledge, emptiness—at that time there is `phassa` … there is non-distraction. These phenomena are indeterminate. Knowledge concerning these phenomena is `paṭisambhidā` of meaning. Knowledge concerning the linguistic expression of those phenomena, in whatever language there is an `paññatti` of those phenomena, is `paṭisambhidā` of language. The knowledge by which one knows those knowledges—“these knowledges illuminate this meaning”—that knowledge of knowledges is `paṭisambhidā` of discernment.
 
 ##### Unwholesome Resultant
 
@@ -1466,7 +1501,7 @@ Knowledge concerning the linguistic expression of those phenomena, in whatever l
 by which | knowledge | they | knowledge | knows | this | knowledge | this | expressing the meaning | away from | ' ' | knowledge | knowledge | analytical understanding of eloquence  
 The knowledge by which one knows those knowledges—“these knowledges illuminate this meaning”—that knowledge of knowledges is `paṭisambhidā` of discernment.
 
-##### Supramundane
+##### Beyond the World
 
 (740.)
 
@@ -1483,7 +1518,7 @@ Which phenomena are indeterminate?
 41.2 Yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti.  
 *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(loka+uttara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①🔽(ika)(niyyānika) 🚹⨀②🆎(apacaya+gāmī) 🚻⨂④🆎(diṭṭhi+gata) 🚻⨀④(pahāna) 🚻⨀④(paṭhama) 🚺⨀④(bhūmi) 🚺⨀④(patti) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚺⨀②🆎(dukkha+paṭipadā) 🚺⨀②🆎(dandha+ābhiñña) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①(phassa) 🟢⨀🤟▶️(hoti) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(na+vikkhepa) 🟢⨀🤟▶️(hoti)  
 in whoever | time | supra-mundane | mental disposition | cultivates | emancipating | making for the undoing of rebirth | belief | giving up | first | earth | reaching | is separate | only | desires | watches | first | mental disposition | becomes fully ordained | lives | difficult way | with slow understanding | in that | time | contact | is | watches | calmness | is  
-At the time when one cultivates a supramundane `jhāna` that leads out, goes to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, quite secluded from sensual pleasures … enters and dwells in the first `jhāna`, of difficult practice and slow direct knowledge—at that time there is `phassa` … there is non-distraction.
+At the time when one cultivates a `lokuttara` (beyond the world) `jhāna` that leads out, goes to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, quite secluded from sensual pleasures … enters and dwells in the first `jhāna`, of difficult practice and slow direct knowledge—at that time there is `phassa` … there is non-distraction.
 
 41.3 Ime dhammā kusalā.  
 *️⃣🤟🚹⨂①(ima) 🚹⨂①(dhamma) 🚹⨂①(kusalā)  
@@ -1493,7 +1528,7 @@ These phenomena are wholesome.
 41.4 Tasseva lokuttarassa kusalassa kammassa katattā bhāvitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ suññataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti.  
 *️⃣🤟🚹⨀④(ta) ⏏️(eva) 🚹⨀④🆎(loka+uttara) 🚹⨀④(kusala) 🚻⨀④(kamma) 🚻⨂①(katatta) 🚻⨂①🆎(bhāvita+atta) 🚻⨀①(vipāka) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚺⨀②🆎(dukkha+paṭipadā) 🚺⨀②🆎(dandha+ābhiñña) 🚺⨀②(suññata) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①(phassa) 🟢⨀🤟▶️(hoti) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(na+vikkhepa) 🟢⨀🤟▶️(hoti)  
 to him | only | supra-mundane | wholesome | action | fact of having done | awakened | resultant | is separate | only | desires | watches | first | mental disposition | becomes fully ordained | lives | difficult way | with slow understanding | empty | in that | time | contact | is | watches | calmness | is  
-As the resultant of that very supramundane wholesome kamma having been done and cultivated, quite secluded from sensual pleasures … one enters and dwells in the first `jhāna`, of difficult practice and slow direct knowledge, emptiness—at that time there is `phassa` … there is non-distraction.
+As the resultant of that very `lokuttara` wholesome kamma having been done and cultivated, quite secluded from sensual pleasures … one enters and dwells in the first `jhāna`, of difficult practice and slow direct knowledge, emptiness—at that time there is `phassa` … there is non-distraction.
 
 41.5 Ime dhammā abyākatā.  
 *️⃣🤟🚹⨂①(ima) 🚹⨂①(dhamma) 🚹⨂①🔽(ta)🆎(na+byākata)  
@@ -1766,9 +1801,9 @@ Three `paṭisambhidā`s may lead to accumulation, or may lead neither to accumu
 
 Three `paṭisambhidā`s belong neither to one in training nor to one beyond training; `paṭisambhidā` of meaning may belong to one in training, may belong to one beyond training, or may belong neither to one in training nor to one beyond training.
 
-Three `paṭisambhidā`s are limited; `paṭisambhidā` of meaning may be limited, or may be `appamaññā` (immeasurable).
+Three `paṭisambhidā`s are limited; `paṭisambhidā` of meaning may be limited, or may be `appamāṇa` (measureless).
 
-`paṭisambhidā` of language has a limited object; three `paṭisambhidā`s may have a limited object, may have an exalted object, or may have an `appamaññā` object.
+`paṭisambhidā` of language has a limited object; three `paṭisambhidā`s may have a limited object, may have an exalted object, or may have an `appamāṇa` object.
 
 Three `paṭisambhidā`s are middling; `paṭisambhidā` of meaning may be middling, or may be superior.
 
@@ -1786,7 +1821,7 @@ They may be internal, may be external, or may be both `atta` (self) and external
 
 `paṭisambhidā` of language has an external object; three `paṭisambhidā`s may have a self object, may have an external object, or may have both a self and an external object.
 
-They are invisible and non-impinging.
+They are invisible and non-resistant.
 
 #### Dyads
 
@@ -1798,11 +1833,11 @@ They are roots, with root, associated with root, both roots and with root, both 
 
 ##### Short intermediate dyads
 
-They are with a cause, constructed, invisible, non-impinging, and formless; three `paṭisambhidā`s are mundane; `paṭisambhidā` of meaning may be mundane, or may be world-transcending; they are cognisable by some, and not cognisable by others.
+They are with a cause, `saṅkhata` (mental construction), invisible, non-resistant, and formless; three `paṭisambhidā`s are `lokiya` (of the world); `paṭisambhidā` of meaning may be `lokiya`, or may be `lokuttara` (beyond the world); they are cognisable by some, and not cognisable by others.
 
-##### Ferment cluster
+##### `Āsava` (defilement) cluster
 
-They are not ferments. Three `paṭisambhidā`s are with ferments; `paṭisambhidā` of meaning may be with ferments, or may be without ferments. Dissociated from ferments. Three `paṭisambhidā`s are not to be called “both ferments and with ferments”, they are both with ferments and not ferments; `paṭisambhidā` of meaning is not to be called “both a ferment and with ferments”, it may be both with ferments and not a ferment, or it may not be called “both with ferments and not a ferment”. They are not to be called “both ferments and associated with ferments” or “both associated with ferments and not ferments”. Three `paṭisambhidā`s are dissociated from ferments and with ferments; `paṭisambhidā` of meaning may be dissociated from ferments and with ferments, or dissociated from ferments and without ferments.
+They are not `āsava`s. Three `paṭisambhidā`s are with `āsava`s; `paṭisambhidā` of meaning may be with `āsava`s, or may be without `āsava`s. Dissociated from `āsava`s. Three `paṭisambhidā`s are not to be called “both `āsava`s and with `āsava`s”, they are both with `āsava`s and not `āsava`s; `paṭisambhidā` of meaning is not to be called “both an `āsava` and with `āsava`s”, it may be both with `āsava`s and not an `āsava`, or it may not be called “both with `āsava`s and not an `āsava`”. They are not to be called “both `āsava`s and associated with `āsava`s” or “both associated with `āsava`s and not `āsava`s”. Three `paṭisambhidā`s are dissociated from `āsava`s and with `āsava`s; `paṭisambhidā` of meaning may be dissociated from `āsava`s and with `āsava`s, or dissociated from `āsava`s and without `āsava`s.
 
 ##### Bond cluster and following
 
@@ -1814,7 +1849,7 @@ Having an object. Not mind, `cetasika`s (mental factors), associated with mind, 
 
 ##### Fuel cluster and following
 
-Not `upādāna`… not `kilesa`s (defilements)… not to be abandoned by seeing. Not to be abandoned by `bhāvanā`. Not having roots to be abandoned by seeing. Not having roots to be abandoned by `bhāvanā`. Three `paṭisambhidā`s are with initial thought; `paṭisambhidā` of meaning may be with initial thought, or may be without initial thought. Three `paṭisambhidā`s are with sustained thought; `paṭisambhidā` of meaning may be with sustained thought, or may be without sustained thought. May be with rapture, or may be without rapture. May be accompanied by rapture, or may not be accompanied by rapture. May be accompanied by pleasure, or may not be accompanied by pleasure. May be accompanied by `upekkhā`, or may not be accompanied by `upekkhā`. Three `paṭisambhidā`s are of the sense-sphere; `paṭisambhidā` of meaning may be of the sense-sphere, or may not be of the sense-sphere. Not of the form-sphere. Not of the formless-sphere. Three `paṭisambhidā`s are included; `paṭisambhidā` of meaning may be included, or may be unincluded. Three `paṭisambhidā`s do not lead out; `paṭisambhidā` of meaning may lead out, or may not lead out. Three `paṭisambhidā`s are unfixed; `paṭisambhidā` of meaning may be fixed, or may be unfixed. Three `paṭisambhidā`s are surpassable; `paṭisambhidā` of meaning may be surpassable, or may be unsurpassable. Without conflict.
+Not `upādāna`… not `kilesa`s (defilements)… not to be abandoned by seeing. Not to be abandoned by `bhāvanā`. Not having roots to be abandoned by seeing. Not having roots to be abandoned by `bhāvanā`. Three `paṭisambhidā`s are with initial thought; `paṭisambhidā` of meaning may be with initial thought, or may be without initial thought. Three `paṭisambhidā`s are with sustained thought; `paṭisambhidā` of meaning may be with sustained thought, or may be without sustained thought. May be with `pīti` (joy), or may be without `pīti`. May be accompanied by `pīti`, or may not be accompanied by `pīti`. May be accompanied by pleasure, or may not be accompanied by pleasure. May be accompanied by `upekkhā`, or may not be accompanied by `upekkhā`. Three `paṭisambhidā`s are of the sense-sphere; `paṭisambhidā` of meaning may be of the sense-sphere, or may not be of the sense-sphere. Not of the form-sphere. Not of the formless-sphere. Three `paṭisambhidā`s are included; `paṭisambhidā` of meaning may be included, or may be unincluded. Three `paṭisambhidā`s do not lead out; `paṭisambhidā` of meaning may lead out, or may not lead out. Three `paṭisambhidā`s are unfixed; `paṭisambhidā` of meaning may be fixed, or may be unfixed. Three `paṭisambhidā`s are surpassable; `paṭisambhidā` of meaning may be surpassable, or may be unsurpassable. Without conflict.
 
 End of the interrogation.
 
@@ -2075,12 +2110,12 @@ Three `paṭisambhidā`s belong neither to one in training nor to one beyond tra
 67.1 Tisso paṭisambhidā parittā; atthapaṭisambhidā siyā parittā, siyā appamāṇā.  
 🚺⨂①(ti) 🚺⨂①(paṭisambhidā) 🚺⨂①(parittā) 🚺⨂①🆎(attha+paṭisambhidā) 🟢⨀🤟⏯(atthi) 🚺⨂①(parittā) 🟢⨀🤟⏯(atthi) 🚺⨂①🆎(na+pamāṇa)  
 three | analytical knowledge | protection | analytical understanding of meaning | could be | protection | could be | immeasurable  
-Three `paṭisambhidā`s are limited; `paṭisambhidā` of meaning may be limited, or may be `appamaññā` (immeasurable).
+Three `paṭisambhidā`s are limited; `paṭisambhidā` of meaning may be limited, or may be `appamāṇa` (measureless).
 
 68.1 Niruttipaṭisambhidā parittārammaṇā; tisso paṭisambhidā siyā parittārammaṇā, siyā mahaggatārammaṇā, siyā appamāṇārammaṇā.  
 🚺⨀①🆎(nirutti+paṭisambhidā) 🚹⨀⓪🔽(ta)(paritta) 🚹⨂①🆎(ā+ramma+aṇa) 🚺⨂①(ti) 🚺⨂①(paṭisambhidā) 🟢⨀🤟⏯(atthi) 🚹⨀⓪🔽(ta)(paritta) 🚹⨂①🆎(ā+ramma+aṇa) 🟢⨀🤟⏯(atthi) 🚹⨀⓪🆎(mahā+gata) 🚹⨂①🆎(ā+ramma+aṇa) 🟢⨀🤟⏯(atthi) 🚹⨂①(appamāṇārammaṇa)  
 analytical understanding of language | little | based on | three | analytical knowledge | could be | little | based on | could be | enlarged | based on | could be | having an infinite basis  
-`paṭisambhidā` of language has a limited object; three `paṭisambhidā`s may have a limited object, may have an exalted object, or may have an `appamaññā` object.
+`paṭisambhidā` of language has a limited object; three `paṭisambhidā`s may have a limited object, may have an exalted object, or may have an `appamāṇa` object.
 
 69.1 Tisso paṭisambhidā majjhimā; atthapaṭisambhidā siyā majjhimā, siyā paṇītā.  
 🚺⨂①(ti) 🚺⨂①(paṭisambhidā) 🚺⨂①(majjhima) 🚺⨂①🆎(attha+paṭisambhidā) 🟢⨀🤟⏯(atthi) 🚺⨂①(majjhima) 🟢⨀🤟⏯(atthi) 🚺⨂①🔽(ta)(paṇīta)  
@@ -2125,7 +2160,7 @@ analytical understanding of language | external | based on | three | analytical 
 77.1 Anidassanaappaṭighā.  
 🚹⨂①🆎(anidassana+appaṭigha)  
 invisible and intangible  
-They are invisible and non-impinging.
+They are invisible and non-resistant.
 
 #### Dyads
 
@@ -2142,40 +2177,40 @@ They are roots, with root, associated with root, both roots and with root, both 
 
 79.1 Sappaccayā, saṅkhatā, anidassanā, appaṭighā, arūpā, tisso paṭisambhidā lokiyā, atthapaṭisambhidā siyā lokiyā, siyā lokuttarā, kenaci viññeyyā, kenaci na viññeyyā.  
 🚹⨂①(sappaccaya) 🚹⨂①🔽(ta)(saṅkhata) 🚹⨂①🆎(na+nidassana) 🚹⨂①🆎(na+paṭigha) 🚹⨂①🆎(na+rūpa) 🚺⨂①(ti) 🚺⨂①(paṭisambhidā) 🚺⨂①(lokiya) 🚺⨂①🆎(attha+paṭisambhidā) 🟢⨀🤟⏯(atthi) 🚺⨂①(lokiya) 🟢⨀🤟⏯(atthi) 🚺⨂①🆎(loka+uttara) *️⃣🤟🚹⨀③(kaci) 🚹⨂①🔽(tabba)(viññeyya) *️⃣🤟🚹⨀③(kaci) 🚹⨀⓪(na) 🚹⨂①🔽(tabba)(viññeyya)  
-cause | constructed | attribute-less | unobstructed | formless | three | analytical knowledge | worldly | analytical understanding of meaning | could be | worldly | could be | supra-mundane | by anyone | understandable | by anyone | negative prefix na | understandable  
-They are with a cause, constructed, invisible, non-impinging, and formless; three `paṭisambhidā`s are mundane; `paṭisambhidā` of meaning may be mundane, or may be world-transcending; they are cognisable by some, and not cognisable by others.
+cause | mental construction | attribute-less | unobstructed | formless | three | analytical knowledge | worldly | analytical understanding of meaning | could be | worldly | could be | supra-mundane | by anyone | understandable | by anyone | negative prefix na | understandable  
+They are with a cause, `saṅkhata` (mental construction), invisible, non-resistant, and formless; three `paṭisambhidā`s are `lokiya`; `paṭisambhidā` of meaning may be `lokiya`, or may be `lokuttara` (beyond the world); they are cognisable by some, and not cognisable by others.
 
 ##### Ferment cluster
 
 80.1 No āsavā.  
 ⏏️(no) 🚹⨂①(āsava)  
 no | defilement  
-They are not ferments.
+They are not `āsava`s.
 
 80.2 Tisso paṭisambhidā sāsavā; atthapaṭisambhidā siyā sāsavā, siyā anāsavā.  
 🚺⨂①(ti) 🚺⨂①(paṭisambhidā) 🚺⨂①🆎(sa+āsava) 🚺⨂①🆎(attha+paṭisambhidā) 🟢⨀🤟⏯(atthi) 🚺⨂①🆎(sa+āsava) 🟢⨀🤟⏯(atthi) 🚺⨂①🆎(na+āsava)  
 three | analytical knowledge | with defilement | analytical understanding of meaning | could be | with defilement | could be | without defilement  
-Three `paṭisambhidā`s are with ferments; `paṭisambhidā` of meaning may be with ferments, or may be without ferments.
+Three `paṭisambhidā`s are with `āsava`s; `paṭisambhidā` of meaning may be with `āsava`s, or may be without `āsava`s.
 
 80.3 Āsavavippayuttā.  
 🔵⨀👆⏮(āsavati) 🚹⨂①🔽(ta)(vippayutta)  
 flowed | separated  
-Dissociated from ferments.
+Dissociated from `āsava`s.
 
 80.4 Tisso paṭisambhidā na vattabbā “āsavā ceva sāsavā cā”ti, sāsavā ceva no ca āsavā; atthapaṭisambhidā na vattabbā “āsavo ceva sāsavā cā”ti, siyā sāsavā ceva no ca āsavo, siyā na vattabbā “sāsavā ceva no ca āsavo”ti.  
 🚺⨂①(ti) 🚺⨂①(paṭisambhidā) ⏏️(na) 🚺⨂①🔽(tabba)(vattabba) 🚹⨂①(āsava) ⏏️(ce) ⏏️(eva) 🚹⨂①🆎(sa+āsava) ⏏️(ca) ⏏️(iti) 🚹⨂①🆎(sa+āsava) ⏏️(ce) ⏏️(eva) *️⃣👆⚧⨂②(ahaṁ) ⏏️(ca) 🚹⨂①(āsava) 🚺⨂①🆎(attha+paṭisambhidā) ⏏️(na) 🚺⨂①🔽(tabba)(vattabba) 🚹⨀①(āsava) ⏏️(ce) ⏏️(eva) 🚹⨂①🆎(sa+āsava) ⏏️(ca) ⏏️(iti) 🟢⨀🤟⏯(atthi) 🚹⨂①🆎(sa+āsava) ⏏️(ce) ⏏️(eva) *️⃣👆⚧⨂②(ahaṁ) ⏏️(ca) 🚹⨀①(āsava) 🟢⨀🤟⏯(atthi) 🚹⨀⓪(na) 🚹⨂①🔽(tabba)(vattabba) 🚹⨂①🆎(sa+āsava) ⏏️(ce) ⏏️(eva) *️⃣👆⚧⨂②(ahaṁ) ⏏️(ca) 🚹⨀①(āsava) ⏏️(iti)  
 three | analytical knowledge | no | should be said | defilement | if | only | with defilement | letter c | ' ' | with defilement | if | only | us | and | defilement | analytical understanding of meaning | no | should be said | defilement | if | only | with defilement | letter c | ' ' | could be | with defilement | if | only | us | and | defilement | could be | negative prefix na | should be said | with defilement | if | only | us | and | defilement | ' '  
-Three `paṭisambhidā`s are not to be called “both ferments and with ferments”, they are both with ferments and not ferments; `paṭisambhidā` of meaning is not to be called “both a ferment and with ferments”, it may be both with ferments and not a ferment, or it may not be called “both with ferments and not a ferment”.
+Three `paṭisambhidā`s are not to be called “both `āsava`s and with `āsava`s”, they are both with `āsava`s and not `āsava`s; `paṭisambhidā` of meaning is not to be called “both an `āsava` and with `āsava`s”, it may be both with `āsava`s and not an `āsava`, or it may not be called “both with `āsava`s and not an `āsava`”.
 
 80.5 Na vattabbā “āsavā ceva āsavasampayuttā cā”tipi, “āsavasampayuttā ceva no ca āsavā”tipi.  
 ⏏️(na) 🚹⨂①🔽(tabba)(vattabba) 🚹⨂①(āsava) ⏏️(ce) ⏏️(eva) 🚹⨀⓪(āsava) 🚹⨂①🔽(ta)(sampayutta) ⏏️(ca) ⏏️(iti) 🚹⨀⓪(āsava) 🚹⨂①🔽(ta)(sampayutta) ⏏️(ce) ⏏️(eva) *️⃣👆⚧⨂②(ahaṁ) ⏏️(ca) 🚹⨂①(āsava) ⏏️(iti)  
 no | should be said | defilement | if | only | defilement | associated | letter c | thus | defilement | associated | if | only | us | and | defilement | thus  
-They are not to be called “both ferments and associated with ferments” or “both associated with ferments and not ferments”.
+They are not to be called “both `āsava`s and associated with `āsava`s” or “both associated with `āsava`s and not `āsava`s”.
 
 80.6 Tisso paṭisambhidā āsavavippayuttā sāsavā; atthapaṭisambhidā siyā āsavavippayuttā sāsavā, siyā āsavavippayuttā anāsavā.  
 🚺⨂①(ti) 🚺⨂①(paṭisambhidā) 🔵⨀👆⏮(āsavati) 🚺⨂①🔽(ta)(vippayutta) 🚺⨂①🆎(sa+āsava) 🚺⨂①🆎(attha+paṭisambhidā) 🟢⨀🤟⏯(atthi) 🔵⨀👆⏮(āsavati) 🚺⨂①🔽(ta)(vippayutta) 🚺⨂①🆎(sa+āsava) 🟢⨀🤟⏯(atthi) 🔵⨀👆⏮(āsavati) 🚺⨂①🔽(ta)(vippayutta) 🚺⨂①🆎(na+āsava)  
 three | analytical knowledge | flowed | separated | with defilement | analytical understanding of meaning | could be | flowed | separated | with defilement | could be | flowed | separated | without defilement  
-Three `paṭisambhidā`s are dissociated from ferments and with ferments; `paṭisambhidā` of meaning may be dissociated from ferments and with ferments, or dissociated from ferments and without ferments.
+Three `paṭisambhidā`s are dissociated from `āsava`s and with `āsava`s; `paṭisambhidā` of meaning may be dissociated from `āsava`s and with `āsava`s, or dissociated from `āsava`s and without `āsava`s.
 
 ##### Bond cluster and following
 
@@ -2236,12 +2271,12 @@ Three `paṭisambhidā`s are with sustained thought; `paṭisambhidā` of meanin
 83.7 Siyā sappītikā, siyā appītikā.  
 🟢⨀🤟⏯(atthi) 🚹⨂①🔽(ka)(sappītika) 🟢⨀🤟⏯(atthi) 🚺⨀①(appīti) *️⃣🤟🚺⨀①(ka)  
 could be | with delight | could be | dislike | what?  
-May be with rapture, or may be without rapture.
+May be with `pīti`, or may be without `pīti`.
 
 83.8 Siyā pītisahagatā, siyā na pītisahagatā.  
 🟢⨀🤟⏯(atthi) 🚹⨂①🆎(pīti+sahagata) 🟢⨀🤟⏯(atthi) ⏏️(na) 🚹⨂①🆎(pīti+sahagata)  
 could be | filled with delight | could be | no | filled with delight  
-May be accompanied by rapture, or may not be accompanied by rapture.
+May be accompanied by `pīti`, or may not be accompanied by `pīti`.
 
 83.9 Siyā sukhasahagatā, siyā na sukhasahagatā.  
 🟢⨀🤟⏯(atthi) 🚹⨂①🆎(sukha+sahagata) 🟢⨀🤟⏯(atthi) ⏏️(na) 🚹⨂①🆎(sukha+sahagata)  

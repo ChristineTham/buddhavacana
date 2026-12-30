@@ -1,0 +1,128 @@
+---
+// 18-Chapter Method Coverage & Unit Volume Matrix of the Vibhaṅga (8,525 units total)
+interface VbhRow {
+  ch: number;
+  pali: string;
+  gloss: string;
+  sutta: boolean;
+  abhi: boolean;
+  panha: boolean;
+  other: string;
+  units: number;
+}
+
+const CHAPTERS: VbhRow[] = [
+  { ch: 1, pali: 'Khandhavibhaṅga', gloss: '5 Collections', sutta: true, abhi: true, panha: true, other: '', units: 1398 },
+  { ch: 2, pali: 'Āyatanavibhaṅga', gloss: '12 Sense Bases', sutta: true, abhi: true, panha: true, other: '', units: 342 },
+  { ch: 3, pali: 'Dhātuvibhaṅga', gloss: '18 Components', sutta: true, abhi: true, panha: true, other: '', units: 398 },
+  { ch: 4, pali: 'Saccavibhaṅga', gloss: '4 Liberated Realisations', sutta: true, abhi: true, panha: true, other: '', units: 534 },
+  { ch: 5, pali: 'Indriyavibhaṅga', gloss: '22 Faculties', sutta: false, abhi: true, panha: true, other: '', units: 390 },
+  { ch: 6, pali: 'Paṭiccasamuppādavibhaṅga', gloss: '12 Contingent Links', sutta: true, abhi: true, panha: false, other: '', units: 970 },
+  { ch: 7, pali: 'Satipaṭṭhānavibhaṅga', gloss: '4 Foundations of Awareness', sutta: true, abhi: true, panha: true, other: '', units: 267 },
+  { ch: 8, pali: 'Sammappadhānavibhaṅga', gloss: '4 Right Exertions', sutta: true, abhi: true, panha: true, other: '', units: 235 },
+  { ch: 9, pali: 'Iddhipādavibhaṅga', gloss: '4 Bases of Accomplishment', sutta: true, abhi: true, panha: true, other: '', units: 243 },
+  { ch: 10, pali: 'Bojjhaṅgavibhaṅga', gloss: '7 Awakening Factors', sutta: true, abhi: true, panha: true, other: '', units: 168 },
+  { ch: 11, pali: 'Maggaṅgavibhaṅga', gloss: '8 Liberated Path Factors', sutta: true, abhi: true, panha: true, other: '', units: 167 },
+  { ch: 12, pali: 'Jhānavibhaṅga', gloss: 'Mental Dispositions', sutta: true, abhi: true, panha: true, other: '', units: 557 },
+  { ch: 13, pali: 'Appamaññāvibhaṅga', gloss: '4 Immeasurables', sutta: true, abhi: true, panha: true, other: '', units: 251 },
+  { ch: 14, pali: 'Sikkhāpadavibhaṅga', gloss: '5 Training Precepts', sutta: false, abhi: true, panha: true, other: '', units: 94 },
+  { ch: 15, pali: 'Paṭisambhidāvibhaṅga', gloss: '4 Analytical Knowledges', sutta: true, abhi: true, panha: true, other: '', units: 244 },
+  { ch: 16, pali: 'Ñāṇavibhaṅga', gloss: 'Knowledge (1s–10s)', sutta: false, abhi: false, panha: false, other: 'Mātikā + Niddesa', units: 644 },
+  { ch: 17, pali: 'Khuddakavatthuvibhaṅga', gloss: 'Minor Topics (1s–10s)', sutta: false, abhi: false, panha: false, other: 'Mātikā + Niddesa', units: 895 },
+  { ch: 18, pali: 'Dhammahadayavibhaṅga', gloss: 'Heart of Principles', sutta: false, abhi: false, panha: false, other: '12 Synoptic Vāras', units: 728 },
+];
+
+const totalUnits = CHAPTERS.reduce((s, r) => s + r.units, 0);
+const maxUnits = Math.max(...CHAPTERS.map((r) => r.units));
+---
+
+<div class="vbh-matrix-wrap not-content" tabindex="0" role="region" aria-label="Vibhaṅga 18-Chapter Method Coverage Matrix">
+  <table class="vbh-matrix">
+    <thead>
+      <tr>
+        <th class="vm-left">Chapter</th>
+        <th class="vm-left">Subject</th>
+        <th>Suttanta</th>
+        <th>Abhidhamma</th>
+        <th>Pañhāpucchaka</th>
+        <th class="vm-left">Special Structure</th>
+        <th class="vm-num">Units</th>
+        <th class="vm-bar-col">Relative Volume</th>
+      </tr>
+    </thead>
+    <tbody>
+      {CHAPTERS.map((r) => (
+        <tr>
+          <td class="vm-left"><strong>{r.ch}.</strong> {r.pali}</td>
+          <td class="vm-left">{r.gloss}</td>
+          <td class={r.sutta ? 'vm-hit vm-s' : ''}>{r.sutta ? '■' : '—'}</td>
+          <td class={r.abhi ? 'vm-hit vm-a' : ''}>{r.abhi ? '■' : '—'}</td>
+          <td class={r.panha ? 'vm-hit vm-p' : ''}>{r.panha ? '■' : '—'}</td>
+          <td class="vm-left vm-other">{r.other || '—'}</td>
+          <td class="vm-num">{r.units.toLocaleString()}</td>
+          <td class="vm-bar-col">
+            <div class="vm-bar-bg"><div class="vm-bar-fill" style={`width:${Math.round((r.units / maxUnits) * 100)}%`}></div></div>
+          </td>
+        </tr>
+      ))}
+    </tbody>
+    <tfoot>
+      <tr>
+        <th colspan="2" class="vm-left">Total (18 Chapters)</th>
+        <td>{CHAPTERS.filter((r) => r.sutta).length}</td>
+        <td>{CHAPTERS.filter((r) => r.abhi).length}</td>
+        <td>{CHAPTERS.filter((r) => r.panha).length}</td>
+        <td class="vm-left">3 special chapters</td>
+        <td class="vm-num">{totalUnits.toLocaleString()}</td>
+        <td></td>
+      </tr>
+    </tfoot>
+  </table>
+</div>
+
+<style is:global>
+.vbh-matrix-wrap {
+  overflow-x: auto;
+  margin: 1.25rem 0 1.5rem;
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 0.5rem;
+  background: var(--sl-color-bg);
+  font-family: var(--sl-font);
+  color: var(--sl-color-text);
+}
+.vbh-matrix {
+  display: table;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.76rem;
+  line-height: 1.3;
+  margin: 0;
+}
+.vbh-matrix th,
+.vbh-matrix td {
+  border-right: 1px solid var(--sl-color-hairline);
+  border-bottom: 1px solid var(--sl-color-hairline);
+  padding: 0.32rem 0.5rem;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.vbh-matrix thead th,
+.vbh-matrix tfoot th,
+.vbh-matrix tfoot td {
+  background: var(--sl-color-bg-nav);
+  color: var(--sl-color-white);
+  font-weight: 600;
+}
+.vbh-matrix .vm-left { text-align: left; }
+.vbh-matrix .vm-num { text-align: right; font-variant-numeric: tabular-nums; }
+.vbh-matrix .vm-other { font-size: 0.72rem; color: var(--sl-color-gray-2); }
+.vbh-matrix td.vm-hit { font-weight: 700; }
+.vbh-matrix td.vm-s { color: #2563eb; background: color-mix(in srgb, #2563eb 14%, transparent); }
+.vbh-matrix td.vm-a { color: #9333ea; background: color-mix(in srgb, #9333ea 14%, transparent); }
+.vbh-matrix td.vm-p { color: #16a34a; background: color-mix(in srgb, #16a34a 14%, transparent); }
+.vbh-matrix .vm-bar-col { min-width: 7rem; }
+.vm-bar-bg { height: 0.6rem; background: color-mix(in srgb, var(--sl-color-gray-5) 35%, transparent); border-radius: 999px; overflow: hidden; }
+.vm-bar-fill { height: 100%; background: var(--sl-color-accent); border-radius: 999px; }
+</style>

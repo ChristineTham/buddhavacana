@@ -90,8 +90,32 @@ function socialImage(image: ImageMetadata, site: URL) {
 	return socialImages.get(image)!;
 }
 
+/** Canonical logical order for Abhidhamma sidebar subgroups: Sangaha primer first, then the 7 Piṭaka books. */
+const ABHIDHAMMA_ORDER = [
+	"Sangaha",
+	"Dhammasangani",
+	"Vibhanga",
+	"Dhatukatha",
+	"Puggalapannatti",
+	"Kathavatthu",
+	"Yamaka",
+	"Patthana",
+];
+
+function reorderAbhidhammaSidebar(sidebar: StarlightRouteData["sidebar"]) {
+	const abhidhamma = sidebar.find((entry) => entry.type === "group" && entry.label === "Abhidhamma");
+	if (!abhidhamma || abhidhamma.type !== "group") return;
+	const rank = (entry: StarlightRouteData["sidebar"][number]) => {
+		if (entry.type !== "group") return -1;
+		const idx = ABHIDHAMMA_ORDER.indexOf(entry.label);
+		return idx === -1 ? ABHIDHAMMA_ORDER.length : idx;
+	};
+	abhidhamma.entries.sort((a, b) => rank(a) - rank(b) || a.label.localeCompare(b.label));
+}
+
 export const onRequest = defineRouteMiddleware(async (context) => {
 	const route = context.locals.starlightRoute;
+	reorderAbhidhammaSidebar(route.sidebar);
 	const site = context.site;
 	if (!site || route.id === "404") return;
 	const home = new URL(import.meta.env.BASE_URL, site);

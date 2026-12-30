@@ -7,6 +7,7 @@ sidebar:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import DhammahadayaMatrix from '../../../../components/DhammahadayaMatrix.astro';
 
 Source text: [30Vbh/18 Dhammahadayavibhaṅga](https://tipitaka2500.github.io/tipitaka/30Vbh/18.html) (*World Tipiṭaka Edition*).
 
@@ -39,7 +40,7 @@ flowchart LR
     ROOT --> S10
     S11["18.11 Rūpaduka (Dyad of Form) — 19 units"]
     ROOT --> S11
-    S12["18.12 Lokiyaduka (Dyad of the Mundane) — 35 units"]
+    S12["18.12 Lokiyaduka (Dyad of the Lokiya) — 35 units"]
     ROOT --> S12
 ```
 
@@ -52,7 +53,7 @@ config:
     width: 900
     height: 516
 ---
-sankey-beta
+sankey
 
 18 Dhammahadayavibhanga (728 units),18.1 Sabbasangahikavara (All-Inclusive Section),33
 18 Dhammahadayavibhanga (728 units),18.2 Uppattanuppattivara (Arising and Non-Arising Section),98
@@ -65,7 +66,7 @@ sankey-beta
 18 Dhammahadayavibhanga (728 units),18.9 Ditthasutadidassanavara (Seen Heard Sensed and Cognised Section),18
 18 Dhammahadayavibhanga (728 units),18.10 Tikadidassanavara (Triads and So Forth Section),136
 18 Dhammahadayavibhanga (728 units),18.11 Rupaduka (Dyad of Form),19
-18 Dhammahadayavibhanga (728 units),18.12 Lokiyaduka (Dyad of the Mundane),35
+18 Dhammahadayavibhanga (728 units),18.12 Lokiyaduka (Dyad of the Lokiya),35
 ```
 
 ### Section Breakdown
@@ -83,8 +84,32 @@ sankey-beta
 | 18.9 Diṭṭhasutādidassanavāra (Seen, Heard, Sensed, and Cognised Section) | *18.9 Diṭṭhasutādidassanavāra* | 18 |
 | 18.10 Tikādidassanavāra (Triads and So Forth Section) | *18.10 Tikādidassanavāra* | 136 |
 | 18.11 Rūpaduka (Dyad of Form) | *18.11 Rūpaduka* | 19 |
-| 18.12 Lokiyaduka (Dyad of the Mundane) | *18.12 Lokiyaduka* | 35 |
+| 18.12 Lokiyaduka (Dyad of the `lokiya` (of the world)) | *18.12 Lokiyaduka* | 35 |
 | **Total** | | **728** |
+
+### Synoptic Matrix: Twelve Doctrinal Categories Across Cosmological Planes (`18.1`–`18.2`)
+
+<DhammahadayaMatrix />
+
+### Taxonomy of the Twelve Synoptic Sections (`Vāra`)
+
+```mermaid
+treeView
+"18 Dhammahadayavibhaṅga — Twelve Synoptic Vāras"
+  "Foundational Enumeration & Cosmology (18.1–18.6)"
+    "18.1 Sabbasaṅgāhikavāra: All 12 core categories enumerated in full"
+    "18.2 Uppattānuppattivāra: Arising across Kāma, Rūpa, Arūpa, and Unincluded"
+    "18.3 Pariyāpannāpariyāpannavāra: Included in cyclic realms vs unincluded (lokuttara)"
+    "18.4 Dhammadassanavāra: Manifestation across planes & beings"
+    "18.5 Bhūmantaradassanavāra: Differences across planes of existence"
+    "18.6 Uppādakakammaāyuppamāṇavāra: Productive kamma & cosmological lifespans"
+  "Epistemic & Mātikā Cross-Classifications (18.7–18.12)"
+    "18.7 Abhiññeyyādivāra: Directly knowable, abandonable, realisable, cultivable"
+    "18.8 Sārammaṇānārammaṇavāra: With object (mental) vs without object (form & nibbāna)"
+    "18.9 Diṭṭhasutādidassanavāra: Seen, heard, sensed, and cognised"
+    "18.10 Tikādidassanavāra: Classification by the 22 Dhammasaṅgaṇī triads"
+    "18.11 Rūpaduka & 18.12 Lokiyaduka: Closing dyads of form and the lokiya/lokuttara"
+```
 
 ### Key Pāḷi–English Technical Terms
 
@@ -94,7 +119,7 @@ sankey-beta
 | `bhūmi` | plane | Sensual, form, formless, and unincluded planes of existence |
 | `āhāra` | nutriment | Four sustenances: edible food, contact, mental intention, consciousness |
 | `sārammaṇa` / `anārammaṇa` | with object / without object | Distinction between intentional mental states and physical/unconstructed states |
-| `lokiya` / `lokuttara` | mundane / supramundane | Final dyad contrasting worldly and world-transcending realities |
+| `lokiya` / `lokuttara` | `lokiya` / beyond the world | Final dyad contrasting worldly and beyond the world realities |
 
 ## 18.1 Sabbasaṅgāhikavāra (All-Inclusive Section)
 
@@ -108,57 +133,57 @@ Five `khandha`s, twelve bases, eighteen `dhātu`s, four realisations, twenty-two
 
 (979.)
 
-Therein, what are the five `khandha`s? The `khandha` of `rūpa` (form), the `khandha` of `vedanā`, the `khandha` of `saññā`, the `khandha` of `saṅkhāra`s (mental constructions), the `khandha` of `viññāṇa` (consciousness) — these are called the “five `khandha`s”.
+Of these, what are the five `khandha`s? The `khandha` of `rūpa` (form), the `khandha` of `vedanā`, the `khandha` of `saññā`, the `khandha` of `saṅkhāra`s (mental constructions), the `khandha` of `viññāṇa` (consciousness) — these are called the “five `khandha`s”.
 
 (980.)
 
-Therein, what are the twelve bases? The eye base, the `rūpa` base, the ear base, the sound base, the nose base, the odour base, the tongue base, the taste base, the body base, the tangible base, the mind base, the mental-phenomenon base — these are called the “twelve bases”.
+Of these, what are the twelve bases? The eye base, the `rūpa` base, the ear base, the sound base, the nose base, the odour base, the tongue base, the taste base, the body base, the tangible base, the mind base, the mental-phenomenon base — these are called the “twelve bases”.
 
 (981.)
 
-Therein, what are the eighteen `dhātu`s? The eye `dhātu`, the `rūpa` `dhātu`, the eye-consciousness `dhātu`, the ear `dhātu`, the sound `dhātu`, the ear-consciousness `dhātu`, the nose `dhātu`, the odour `dhātu`, the nose-consciousness `dhātu`, the tongue `dhātu`, the taste `dhātu`, the tongue-consciousness `dhātu`, the body `dhātu`, the tangible `dhātu`, the body-consciousness `dhātu`, the mind `dhātu`, the mental-phenomenon `dhātu`, the mind-consciousness `dhātu` — these are called the “eighteen `dhātu`s”.
+Of these, what are the eighteen `dhātu`s? The eye `dhātu`, the `rūpa` `dhātu`, the eye-consciousness `dhātu`, the ear `dhātu`, the sound `dhātu`, the ear-consciousness `dhātu`, the nose `dhātu`, the odour `dhātu`, the nose-consciousness `dhātu`, the tongue `dhātu`, the taste `dhātu`, the tongue-consciousness `dhātu`, the body `dhātu`, the tangible `dhātu`, the body-consciousness `dhātu`, the mind `dhātu`, the mental-phenomenon `dhātu`, the mind-consciousness `dhātu` — these are called the “eighteen `dhātu`s”.
 
 (982.)
 
-Therein, what are the four realisations? The realisation of `dukkha` (suffering), the realisation of `samudaya` (origin), the realisation of `nirodha` (cessation), the realisation of the `magga` (path) — these are called the “four realisations”.
+Of these, what are the four realisations? The realisation of `dukkha` (suffering), the realisation of `samudaya` (origin), the realisation of `nirodha` (cessation), the realisation of the `magga` (path) — these are called the “four realisations”.
 
 (983.)
 
-Therein, what are the twenty-two `indriya`s? The eye `indriya`, the ear `indriya`, the nose `indriya`, the tongue `indriya`, the body `indriya`, the mind `indriya`, the female `indriya`, the male `indriya`, the life `indriya`, the pleasure `indriya`, the `dukkha` `indriya`, the gladness `indriya`, the `domanassa` (displeasure) `indriya`, the `upekkhā` (equanimity) `indriya`, the `saddhā` (confidence) `indriya`, the `viriya` (energy) `indriya`, the `sati` (awareness) `indriya`, the `samādhi` (focus) `indriya`, the `paññā` (wisdom) `indriya`, the “I will come to know the unknown” `indriya`, the final-knowledge `indriya`, the “one who has come to know” `indriya` — these are called the “twenty-two `indriya`s”.
+Of these, what are the twenty-two `indriya`s? The eye `indriya`, the ear `indriya`, the nose `indriya`, the tongue `indriya`, the body `indriya`, the mind `indriya`, the female `indriya`, the male `indriya`, the life `indriya`, the pleasure `indriya`, the `dukkha` `indriya`, the gladness `indriya`, the `domanassa` (displeasure) `indriya`, the `upekkhā` (equanimity) `indriya`, the `saddhā` (confidence) `indriya`, the `viriya` (energy) `indriya`, the `sati` (awareness) `indriya`, the `samādhi` (focus) `indriya`, the `paññā` (understanding) `indriya`, the “I will come to know the unknown” `indriya`, the final-knowledge `indriya`, the “one who has come to know” `indriya` — these are called the “twenty-two `indriya`s”.
 
 (984.)
 
-Therein, what are the nine roots? Three wholesome roots, three unwholesome roots, three indeterminate roots.
+Of these, what are the nine roots? Three wholesome roots, three unwholesome roots, three indeterminate roots.
 
-Therein, what are the three wholesome roots? Non-greed is a wholesome root, non-aversion is a wholesome root, non-delusion is a wholesome root — these are the three wholesome roots.
+Of these, what are the three wholesome roots? Non-greed is a wholesome root, non-aversion is a wholesome root, non-delusion is a wholesome root — these are the three wholesome roots.
 
-Therein, what are the three unwholesome roots? `lobha` (greed) is an unwholesome root, aversion is an unwholesome root, `moha` (delusion) is an unwholesome root — these are the three unwholesome roots.
+Of these, what are the three unwholesome roots? `lobha` (greed) is an unwholesome root, aversion is an unwholesome root, `moha` (delusion) is an unwholesome root — these are the three unwholesome roots.
 
-Therein, what are the three indeterminate roots? Non-greed, non-aversion, and non-delusion as the resultant of `kusala` (wholesome) phenomena or in functional indeterminate phenomena — these are the three indeterminate roots. These are called the “nine roots”.
+Of these, what are the three indeterminate roots? Non-greed, non-aversion, and non-delusion as the resultant of `kusala` (wholesome) phenomena or in functional indeterminate phenomena — these are the three indeterminate roots. These are called the “nine roots”.
 
 (985.)
 
-Therein, what are the four `āhāra`s? Edible `āhāra`, `phassa` `āhāra`, mental-intention `āhāra`, `viññāṇa` `āhāra` — these are called the “four `āhāra`s”.
+Of these, what are the four `āhāra`s? Edible `āhāra`, `phassa` `āhāra`, mental-intention `āhāra`, `viññāṇa` `āhāra` — these are called the “four `āhāra`s”.
 
 (986.)
 
-Therein, what are the seven contacts? Eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, mind-component `phassa`, mind-consciousness-component `phassa` — these are called the “seven contacts”.
+Of these, what are the seven contacts? Eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, mind-component `phassa`, mind-consciousness-component `phassa` — these are called the “seven contacts”.
 
 (987.)
 
-Therein, what are the seven `vedanā`s? `vedanā` born of eye-contact, `vedanā` born of ear-contact, `vedanā` born of nose-contact, `vedanā` born of tongue-contact, `vedanā` born of body-contact, `vedanā` born of mind-component `phassa`, `vedanā` born of mind-consciousness-component `phassa` — these are called the “seven `vedanā`s”.
+Of these, what are the seven `vedanā`s? `vedanā` born of eye-contact, `vedanā` born of ear-contact, `vedanā` born of nose-contact, `vedanā` born of tongue-contact, `vedanā` born of body-contact, `vedanā` born of mind-component `phassa`, `vedanā` born of mind-consciousness-component `phassa` — these are called the “seven `vedanā`s”.
 
 (988.)
 
-Therein, what are the seven `saññā`s? `saññā` born of eye-contact, `saññā` born of ear-contact, `saññā` born of nose-contact, `saññā` born of tongue-contact, `saññā` born of body-contact, `saññā` born of mind-component `phassa`, `saññā` born of mind-consciousness-component `phassa` — these are called the “seven `saññā`s”.
+Of these, what are the seven `saññā`s? `saññā` born of eye-contact, `saññā` born of ear-contact, `saññā` born of nose-contact, `saññā` born of tongue-contact, `saññā` born of body-contact, `saññā` born of mind-component `phassa`, `saññā` born of mind-consciousness-component `phassa` — these are called the “seven `saññā`s”.
 
 (989.)
 
-Therein, what are the seven intentions? Intention born of eye-contact, intention born of ear-contact, intention born of nose-contact, intention born of tongue-contact, intention born of body-contact, intention born of mind-component `phassa`, intention born of mind-consciousness-component `phassa` — these are called the “seven intentions”.
+Of these, what are the seven intentions? Intention born of eye-contact, intention born of ear-contact, intention born of nose-contact, intention born of tongue-contact, intention born of body-contact, intention born of mind-component `phassa`, intention born of mind-consciousness-component `phassa` — these are called the “seven intentions”.
 
 (990.)
 
-Therein, what are the seven minds? Eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, the mind `dhātu`, the mind-consciousness `dhātu` — these are called the “seven minds”.
+Of these, what are the seven minds? Eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, the mind `dhātu`, the mind-consciousness `dhātu` — these are called the “seven minds”.
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (978.)
@@ -300,7 +325,7 @@ Five `khandha`s, twelve bases, eighteen `dhātu`s, four realisations, twenty-two
 3.1 Tattha katame pañcakkhandhā?  
 ⏏️(tattha) ?(katame) 🚹⨂①🆎(pañca+khandha)  
 there | katame | five collections  
-Therein, what are the five `khandha`s?
+Of these, what are the five `khandha`s?
 
 3.2 Rūpakkhandho, vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho— ime vuccanti “pañcakkhandhā”.  
 🚹⨀①🆎(rūpa+khandha) 🚹⨀①🆎(vedanā+khandha) 🚹⨀①🆎(saññā+khandha) 🚹⨀①🆎(saṅkhāra+khandha) 🚹⨀①🆎(viññāṇa+khandha) *️⃣🤟🚹⨂①(ima) 🔴⨂🤟▶️(vacati) 🚹⨂①🆎(pañca+khandha)  
@@ -312,7 +337,7 @@ The `khandha` of `rūpa` (form), the `khandha` of `vedanā`, the `khandha` of `s
 4.1 Tattha katamāni dvādasāyatanāni?  
 ⏏️(tattha) ?(katamāni) ⚧⨂①🆎(dve+dasa) 🚻⨂①(āyatana)  
 there | katamāni | twelve | sense base  
-Therein, what are the twelve bases?
+Of these, what are the twelve bases?
 
 4.2 Cakkhāyatanaṁ, rūpāyatanaṁ, sotāyatanaṁ, saddāyatanaṁ, ghānāyatanaṁ, gandhāyatanaṁ, jivhāyatanaṁ, rasāyatanaṁ, kāyāyatanaṁ, phoṭṭhabbāyatanaṁ, manāyatanaṁ, dhammāyatanaṁ— imāni vuccanti “dvādasāyatanāni”.  
 🚻⨀①🆎(cakkhu+āyatana) 🚻⨀①🆎(rūpa+āyatana) 🚻⨀①🆎(sota+āyatana) 🚻⨀①🆎(sadda+āyatana) 🚻⨀①🆎(ghāna+āyatana) 🚻⨀①🆎(gandha+āyatana) 🚻⨀①🆎(jivhā+āyatana) 🚻⨀①🆎(rasa+āyatana) 🚻⨀①🆎(kāya+āyatana) 🚻⨀①🆎(phoṭṭhabba+āyatana) 🚻⨀①🆎(manas+āyatana) 🚻⨀①🆎(dhamma+āyatana) *️⃣🤟🚻⨂①(ima) 🔴⨂🤟▶️(vacati) ⚧⨂①🆎(dve+dasa) 🚻⨂①(āyatana)  
@@ -324,7 +349,7 @@ The eye base, the `rūpa` base, the ear base, the sound base, the nose base, the
 5.1 Tattha katamā aṭṭhārasa dhātuyo?  
 ⏏️(tattha) ?(katamā) ⚧⨂①🆎(aṭṭha+dasa) 🚺⨂①(dhātu)  
 there | katamā | eighteen | component  
-Therein, what are the eighteen `dhātu`s?
+Of these, what are the eighteen `dhātu`s?
 
 5.2 Cakkhudhātu, rūpadhātu, cakkhuviññāṇadhātu, sotadhātu, saddadhātu, sotaviññāṇadhātu, ghānadhātu, gandhadhātu, ghānaviññāṇadhātu, jivhādhātu, rasadhātu, jivhāviññāṇadhātu, kāyadhātu, phoṭṭhabbadhātu, kāyaviññāṇadhātu, manodhātu, dhammadhātu, manoviññāṇadhātu— imā vuccanti “aṭṭhārasa dhātuyo”.  
 🚺⨀①🆎(cakkhu+dhātu) 🚺⨀①🆎(rūpa+dhātu) 🚺⨀①🆎(cakkhuviññāṇa+dhātu) 🚺⨀①🆎(sota+dhātu) 🚺⨀①🆎(sadda+dhātu) 🚺⨀①🆎(sotaviññāṇa+dhātu) 🚺⨀①🆎(ghāna+dhātu) 🚺⨀①🆎(gandha+dhātu) 🚺⨀①🆎(ghānaviññāṇa+dhātu) 🚺⨀①🆎(jivhā+dhātu) 🚺⨀①🆎(rasa+dhātu) 🚺⨀①🆎(jivhāviññāṇa+dhātu) 🚺⨀①🆎(kāya+dhātu) 🚺⨀①🆎(phoṭṭhabba+dhātu) 🚺⨀①🆎(kāyaviññāṇa+dhātu) 🚺⨀①🆎(mano+dhātu) 🚺⨀①🆎(dhamma+dhātu) 🚺⨀①🆎(manoviññāṇa+dhātu) *️⃣🤟🚺⨂①(ima) 🔴⨂🤟▶️(vacati) ⚧⨂①🆎(aṭṭha+dasa) 🚺⨂①(dhātu)  
@@ -336,7 +361,7 @@ The eye `dhātu`, the `rūpa` `dhātu`, the eye-consciousness `dhātu`, the ear 
 6.1 Tattha katamāni cattāri saccāni?  
 ⏏️(tattha) ?(katamāni) 🚻⨂①(catu) 🚻⨂①🔽(ya)(sacca)  
 there | katamāni | four | truth  
-Therein, what are the four realisations?
+Of these, what are the four realisations?
 
 6.2 Dukkhasaccaṁ, samudayasaccaṁ, nirodhasaccaṁ, maggasaccaṁ— imāni vuccanti “cattāri saccāni”.  
 🚻⨀①🆎(dukkha+sacca) 🚻⨀①🆎(samudaya+sacca) 🚻⨀①🆎(nirodha+sacca) 🚻⨀①🆎(magga+sacca) *️⃣🤟🚻⨂①(ima) 🔴⨂🤟▶️(vacati) 🚻⨂①(catu) 🚻⨂①🔽(ya)(sacca)  
@@ -348,19 +373,19 @@ The realisation of `dukkha` (suffering), the realisation of `samudaya` (origin),
 7.1 Tattha katamāni bāvīsatindriyāni?  
 ⏏️(tattha) ?(katamāni) 🚺⨀①🆎(dvi+vīsati) 🚻⨂①(indriya)  
 there | katamāni | twenty-two | faculty  
-Therein, what are the twenty-two `indriya`s?
+Of these, what are the twenty-two `indriya`s?
 
 7.2 Cakkhundriyaṁ, sotindriyaṁ, ghānindriyaṁ, jivhindriyaṁ, kāyindriyaṁ, manindriyaṁ, itthindriyaṁ, purisindriyaṁ, jīvitindriyaṁ, sukhindriyaṁ, dukkhindriyaṁ, somanassindriyaṁ, domanassindriyaṁ, upekkhindriyaṁ, saddhindriyaṁ, vīriyindriyaṁ, satindriyaṁ, samādhindriyaṁ, paññindriyaṁ, anaññātaññassāmītindriyaṁ, aññindriyaṁ, aññātāvindriyaṁ— imāni vuccanti “bāvīsatindriyāni”.  
 🚻⨀①🆎(cakkhu+indriya) 🚻⨀①🆎(sota+indriya) 🚻⨀①🆎(ghāna+indriya) 🚻⨀①🆎(jivhā+indriya) 🚻⨀①🆎(kāya+indriya) 🚻⨀①🆎(mano+indriya) 🚻⨀①🆎(itthi+indriya) 🚻⨀①🆎(purisa+indriya) 🚻⨀①🆎(jīvita+indriya) 🚻⨀①🆎(sukha+indriya) 🚻⨀①🆎(dukkha+indriya) 🚻⨀①🆎(somanassa+indriya) 🚻⨀①🆎(domanassa+indriya) 🚻⨀①🆎(upekkhā+indriya) 🚻⨀①🆎(saddhā+indriya) 🚻⨀①🆎(vīriya+indriya) 🚻⨀①🆎(sati+indriya) 🚻⨀①🆎(samādhi+indriya) 🚻⨀①🆎(paññā+indriya) 🚻⨀①🆎(anaññātaññassāmīti+indriya) 🚻⨀①🆎(aññā+indriya) 🚻⨀①🆎(aññātāvī+indriya) *️⃣🤟🚻⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀①🆎(dvi+vīsati) 🚻⨂①(indriya)  
 sense of sight | sense of hearing | sense of smell | sense of taste | sense of touch | power of mind | femininity | masculinity | life faculty | physical comfort | suffering | power of mental pleasure | mental suffering | power of equipoise | power of confidence | power of effort | faculty of awareness | power of a collected mind | power of wisdom | faculty that senses 'I will know | faculty of awakening | faculty of one who is awakened | this | is said to be | twenty-two | faculty  
-The eye `indriya`, the ear `indriya`, the nose `indriya`, the tongue `indriya`, the body `indriya`, the mind `indriya`, the female `indriya`, the male `indriya`, the life `indriya`, the pleasure `indriya`, the `dukkha` `indriya`, the gladness `indriya`, the `domanassa` (displeasure) `indriya`, the `upekkhā` (equanimity) `indriya`, the `saddhā` (confidence) `indriya`, the `viriya` (energy) `indriya`, the `sati` (awareness) `indriya`, the `samādhi` (focus) `indriya`, the `paññā` (wisdom) `indriya`, the “I will come to know the unknown” `indriya`, the final-knowledge `indriya`, the “one who has come to know” `indriya` — these are called the “twenty-two `indriya`s”.
+The eye `indriya`, the ear `indriya`, the nose `indriya`, the tongue `indriya`, the body `indriya`, the mind `indriya`, the female `indriya`, the male `indriya`, the life `indriya`, the pleasure `indriya`, the `dukkha` `indriya`, the gladness `indriya`, the `domanassa` (displeasure) `indriya`, the `upekkhā` (equanimity) `indriya`, the `saddhā` (confidence) `indriya`, the `viriya` (energy) `indriya`, the `sati` (awareness) `indriya`, the `samādhi` (focus) `indriya`, the `paññā` (understanding) `indriya`, the “I will come to know the unknown” `indriya`, the final-knowledge `indriya`, the “one who has come to know” `indriya` — these are called the “twenty-two `indriya`s”.
 
 (984.)
 
 8.1 Tattha katame nava hetū?  
 ⏏️(tattha) ?(katame) ⚧⨂①(nava) 🚹⨂①(hetu)  
 there | katame | nine | root  
-Therein, what are the nine roots?
+Of these, what are the nine roots?
 
 8.2 Tayo kusalahetū, tayo akusalahetū, tayo abyākatahetū.  
 🚹⨂①(ti) 🚹⨂①🆎(kusala+hetu) 🚹⨂①(ti) 🚹⨂①(akusalahetu) 🚹⨂①(ti) 🚹⨂①🆎(abyākata+hetu)  
@@ -370,7 +395,7 @@ Three wholesome roots, three unwholesome roots, three indeterminate roots.
 9.1 Tattha katame tayo kusalahetū?  
 ⏏️(tattha) ?(katame) 🚹⨂①(ti) 🚹⨂①🆎(kusala+hetu)  
 there | katame | three | wholesome cause  
-Therein, what are the three wholesome roots?
+Of these, what are the three wholesome roots?
 
 9.2 Alobho kusalahetu, adoso kusalahetu, amoho kusalahetu— ime tayo kusalahetū.  
 🚹⨀①🆎(na+lobha) 🚹⨀①🆎(kusala+hetu) 🚹⨀①🆎(na+dosa) 🚹⨀①🆎(kusala+hetu) 🚹⨀①🆎(na+moha) 🚹⨀①🆎(kusala+hetu) *️⃣🤟🚹⨂①(ima) 🚹⨂①(ti) 🚹⨂①🆎(kusala+hetu)  
@@ -380,7 +405,7 @@ Non-greed is a wholesome root, non-aversion is a wholesome root, non-delusion is
 10.1 Tattha katame tayo akusalahetū?  
 ⏏️(tattha) ?(katame) 🚹⨂①(ti) 🚹⨂①(akusalahetu)  
 there | katame | three | cause of the unwholesome  
-Therein, what are the three unwholesome roots?
+Of these, what are the three unwholesome roots?
 
 10.2 Lobho akusalahetu, doso akusalahetu, moho akusalahetu— ime tayo akusalahetū.  
 🚹⨀①(lobha) 🚹⨀①(akusalahetu) 🚹⨀①(dosa) 🚹⨀①(akusalahetu) 🚹⨀①(moha) 🚹⨀①(akusalahetu) *️⃣🤟🚹⨂①(ima) 🚹⨂①(ti) 🚹⨂①(akusalahetu)  
@@ -390,7 +415,7 @@ greed | cause of the unwholesome | aversion | cause of the unwholesome | illusio
 11.1 Tattha katame tayo abyākatahetū?  
 ⏏️(tattha) ?(katame) 🚹⨂①(ti) 🚹⨂①🆎(abyākata+hetu)  
 there | katame | three | indeterminate cause  
-Therein, what are the three indeterminate roots?
+Of these, what are the three indeterminate roots?
 
 11.2 Kusalānaṁ vā dhammānaṁ vipākato kiriyābyākatesu vā dhammesu alobho, adoso, amoho— ime tayo abyākatahetū.  
 🚹⨂④(kusala) ⏏️(vā) 🚹⨂④(dhamma) 🚹⨂⑤(vipāka) 🚻⨂①(kiriya) 🚻⨂⑦🔽(ta)(byākata) ⏏️(vā) 🚻⨂⑦(dhamma) 🚹⨀①🆎(na+lobha) 🚹⨀①🆎(na+dosa) 🚹⨀①🆎(na+moha) *️⃣🤟🚹⨂①(ima) 🚹⨂①(ti) 🚹⨂①🆎(abyākata+hetu)  
@@ -407,7 +432,7 @@ These are called the “nine roots”.
 12.1 Tattha katame cattāro āhārā?  
 ⏏️(tattha) ?(katame) 🚹⨂①(catu) 🚹⨂①(āhāra)  
 there | katame | four | food  
-Therein, what are the four `āhāra`s?
+Of these, what are the four `āhāra`s?
 
 12.2 Kabaḷīkārāhāro, phassāhāro, manosañcetanāhāro, viññāṇāhāro— ime vuccanti “cattāro āhārā”.  
 🚹⨀①🆎(kabaḷīkāra+āhāra) 🚹⨀①🆎(phassa+āhāra) 🚹⨀①🆎(manosañcetanā+āhāra) 🚹⨀①🆎(viññāṇa+āhāra) *️⃣🤟🚹⨂①(ima) 🔴⨂🤟▶️(vacati) 🚹⨂①(catu) 🚹⨂①(āhāra)  
@@ -419,7 +444,7 @@ Edible `āhāra`, `phassa` `āhāra`, mental-intention `āhāra`, `viññāṇa`
 13.1 Tattha katame satta phassā?  
 ⏏️(tattha) ?(katame) ⚧⨂①(satta) 🚹⨂①(phassa)  
 there | katame | seven | contact  
-Therein, what are the seven contacts?
+Of these, what are the seven contacts?
 
 13.2 Cakkhusamphasso, sotasamphasso, ghānasamphasso, jivhāsamphasso, kāyasamphasso, manodhātusamphasso, manoviññāṇadhātusamphasso— ime vuccanti “satta phassā”.  
 🚹⨀①🆎(cakkhu+samphassa) 🚹⨀①🆎(sota+samphassa) 🚹⨀①🆎(ghāna+samphassa) 🚹⨀①🆎(jivhā+samphassa) 🚹⨀①🆎(kāya+samphassa) 🚺⨀①🆎(mano+dhātu) 🚹⨀①(samphassa) 🚺⨀①🆎(manoviññāṇa+dhātu) 🚹⨀①(samphassa) *️⃣🤟🚹⨂①(ima) 🔴⨂🤟▶️(vacati) ⚧⨂①(satta) 🚹⨂①(phassa)  
@@ -431,7 +456,7 @@ Eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, mind-compo
 14.1 Tattha katamā satta vedanā?  
 ⏏️(tattha) ?(katamā) ⚧⨂①(satta) 🚺⨂①(vedanā)  
 there | katamā | seven | feeling  
-Therein, what are the seven `vedanā`s?
+Of these, what are the seven `vedanā`s?
 
 14.2 Cakkhusamphassajā vedanā, sotasamphassajā vedanā, ghānasamphassajā vedanā, jivhāsamphassajā vedanā, kāyasamphassajā vedanā, manodhātusamphassajā vedanā, manoviññāṇadhātusamphassajā vedanā— imā vuccanti “satta vedanā”.  
 🚹⨂①🆎(cakkhu+samphassaja) 🚹⨂①🆎(vedanā+a) 🚹⨂①🆎(sota+samphassaja) 🚹⨂①🆎(vedanā+a) 🚹⨂①🆎(ghāna+samphassaja) 🚹⨂①🆎(vedanā+a) 🚹⨂①🆎(jivhā+samphassaja) 🚹⨂①🆎(vedanā+a) 🚹⨂①🆎(kāya+samphassaja) 🚹⨂①🆎(vedanā+a) 🚺⨀①🆎(mano+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(vedanā) 🚺⨀①🆎(manoviññāṇa+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(vedanā) *️⃣🤟🚺⨂①(ima) 🔴⨂🤟▶️(vacati) ⚧⨂①(satta) 🚺⨂①(vedanā)  
@@ -443,7 +468,7 @@ caused by eye contact | with feeling | caused by contact with the ear | with fee
 15.1 Tattha katamā satta saññā?  
 ⏏️(tattha) ?(katamā) ⚧⨂①(satta) 🚺⨂①(saññā)  
 there | katamā | seven | apperception  
-Therein, what are the seven `saññā`s?
+Of these, what are the seven `saññā`s?
 
 15.2 Cakkhusamphassajā saññā, sotasamphassajā saññā, ghānasamphassajā saññā, jivhāsamphassajā saññā, kāyasamphassajā saññā, manodhātusamphassajā saññā, manoviññāṇadhātusamphassajā saññā— imā vuccanti “satta saññā”.  
 🚹⨂①🆎(cakkhu+samphassaja) 🚹⨂①🆎(saññā+a) 🚹⨂①🆎(sota+samphassaja) 🚹⨂①🆎(saññā+a) 🚹⨂①🆎(ghāna+samphassaja) 🚹⨂①🆎(saññā+a) 🚹⨂①🆎(jivhā+samphassaja) 🚹⨂①🆎(saññā+a) 🚹⨂①🆎(kāya+samphassaja) 🚹⨂①🆎(saññā+a) 🚺⨀①🆎(mano+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(saññā) 🚺⨀①🆎(manoviññāṇa+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(saññā) *️⃣🤟🚺⨂①(ima) 🔴⨂🤟▶️(vacati) ⚧⨂①(satta) 🚺⨂①(saññā)  
@@ -455,7 +480,7 @@ caused by eye contact | apperception | caused by contact with the ear | appercep
 16.1 Tattha katamā satta cetanā?  
 ⏏️(tattha) ?(katamā) ⚧⨂①(satta) 🚺⨂①(cetanā)  
 there | katamā | seven | intending  
-Therein, what are the seven intentions?
+Of these, what are the seven intentions?
 
 16.2 Cakkhusamphassajā cetanā, sotasamphassajā cetanā, ghānasamphassajā cetanā, jivhāsamphassajā cetanā, kāyasamphassajā cetanā, manodhātusamphassajā cetanā, manoviññāṇadhātusamphassajā cetanā— imā vuccanti “satta cetanā”.  
 🚹⨂①🆎(cakkhu+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨂①🆎(sota+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨂①🆎(ghāna+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨂①🆎(jivhā+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨂①🆎(kāya+samphassaja) 🚹⨂①🆎(cete+anā) 🚺⨀①🆎(mano+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(cetanā) 🚺⨀①🆎(manoviññāṇa+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(cetanā) *️⃣🤟🚺⨂①(ima) 🔴⨂🤟▶️(vacati) ⚧⨂①(satta) 🚺⨂①(cetanā)  
@@ -467,7 +492,7 @@ Intention born of eye-contact, intention born of ear-contact, intention born of 
 17.1 Tattha katamāni satta cittāni?  
 ⏏️(tattha) ?(katamāni) ⚧⨂①(satta) 🚻⨂①(citta)  
 there | katamāni | seven | mind  
-Therein, what are the seven minds?
+Of these, what are the seven minds?
 
 17.2 Cakkhuviññāṇaṁ, sotaviññāṇaṁ, ghānaviññāṇaṁ, jivhāviññāṇaṁ, kāyaviññāṇaṁ, manodhātu, manoviññāṇadhātu— imāni vuccanti “satta cittāni”.  
 🚻⨀①🆎(cakkhu+viññāṇa) 🚻⨀①🆎(sota+viññāṇa) 🚻⨀①🆎(ghāna+viññāṇa) 🚻⨀①🆎(jivhā+viññāṇa) 🚻⨀①🆎(kāya+viññāṇa) 🚺⨀①🆎(mano+dhātu) 🚺⨀①🆎(manoviññāṇa+dhātu) *️⃣🤟🚻⨂①(ima) 🔴⨂🤟▶️(vacati) ⚧⨂①(satta) 🚻⨂①(citta)  
@@ -484,35 +509,35 @@ Eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, 
 
 (991.)
 
-In the faculty-desire `dhātu`, how many `khandha`s, how many bases, how many `dhātu`s, how many realisations, how many `indriya`s, how many roots, how many `āhāra`s, how many contacts, how many `vedanā`s, how many `saññā`s, how many intentions, how many minds?
+In the faculty-desire `dhātu`, how many `khandha`s, how many bases, how many `dhātu`s, how many realisations, how many `indriya`s (faculty), how many roots, how many `āhāra`s, how many contacts, how many `vedanā`s, how many `saññā`s (apperception), how many intentions, how many minds?
 
 In the faculty-desire `dhātu`, there are five `khandha`s, twelve bases, eighteen `dhātu`s, three realisations, twenty-two `indriya`s, nine roots, four `āhāra`s, seven contacts, seven `vedanā`s, seven `saññā`s, seven intentions, seven minds.
 
 (992.)
 
-Therein, what are the five `khandha`s in the sense-desire `dhātu`? The `khandha` of `rūpa`, the `khandha` of `vedanā`, the `khandha` of `saññā`, the `khandha` of `saṅkhāra`s, the `khandha` of `viññāṇa` — these are called the “five `khandha`s in the sense-desire `dhātu`”.
+Of these, what are the five `khandha`s in the sense-desire `dhātu`? The `khandha` of `rūpa`, the `khandha` of `vedanā`, the `khandha` of `saññā`, the `khandha` of `saṅkhāra`s (mental construction), the `khandha` of `viññāṇa` — these are called the “five `khandha`s in the sense-desire `dhātu`”.
 
-Therein, what are the twelve bases in the sense-desire `dhātu`? The eye base, the `rūpa` base, the ear base, the sound base, the nose base, the odour base, the tongue base, the taste base, the body base, the tangible base, the mind base, the mental-phenomenon base — these are called the “twelve bases in the sense-desire `dhātu`”.
+Of these, what are the twelve bases in the sense-desire `dhātu`? The eye base, the `rūpa` base, the ear base, the sound base, the nose base, the odour base, the tongue base, the taste base, the body base, the tangible base, the mind base, the mental-phenomenon base — these are called the “twelve bases in the sense-desire `dhātu`”.
 
-Therein, what are the eighteen `dhātu`s in the sense-desire `dhātu`? The eye `dhātu`, the `rūpa` `dhātu`, the eye-consciousness `dhātu`, the ear `dhātu`, the sound `dhātu`, the ear-consciousness `dhātu`, the nose `dhātu`, the odour `dhātu`, the nose-consciousness `dhātu`, the tongue `dhātu`, the taste `dhātu`, the tongue-consciousness `dhātu`, the body `dhātu`, the tangible `dhātu`, the body-consciousness `dhātu`, the mind `dhātu`, the mental-phenomenon `dhātu`, the mind-consciousness `dhātu` — these are called the “eighteen `dhātu`s in the sense-desire `dhātu`”.
+Of these, what are the eighteen `dhātu`s in the sense-desire `dhātu`? The eye `dhātu`, the `rūpa` `dhātu`, the eye-consciousness `dhātu`, the ear `dhātu`, the sound `dhātu`, the ear-consciousness `dhātu`, the nose `dhātu`, the odour `dhātu`, the nose-consciousness `dhātu`, the tongue `dhātu`, the taste `dhātu`, the tongue-consciousness `dhātu`, the body `dhātu`, the tangible `dhātu`, the body-consciousness `dhātu`, the mind `dhātu`, the mental-phenomenon `dhātu`, the mind-consciousness `dhātu` — these are called the “eighteen `dhātu`s in the sense-desire `dhātu`”.
 
-Therein, what are the three realisations in the sense-desire `dhātu`? The realisation of `dukkha`, the realisation of origin, the realisation of the `magga` — these are called the “three realisations in the sense-desire `dhātu`”.
+Of these, what are the three realisations in the sense-desire `dhātu`? The realisation of `dukkha`, the realisation of origin, the realisation of the `magga` — these are called the “three realisations in the sense-desire `dhātu`”.
 
-Therein, what are the twenty-two `indriya`s in the faculty-desire `dhātu`? The eye `indriya`, the ear `indriya`… the “one who has come to know” `indriya` — these are called the “twenty-two `indriya`s in the faculty-desire `dhātu`”.
+Of these, what are the twenty-two `indriya`s in the faculty-desire `dhātu`? The eye `indriya`, the ear `indriya`… the “one who has come to know” `indriya` — these are called the “twenty-two `indriya`s in the faculty-desire `dhātu`”.
 
-Therein, what are the nine roots in the sense-desire `dhātu`? Three wholesome roots, three unwholesome roots, three indeterminate roots… these are called the “nine roots in the sense-desire `dhātu`”.
+Of these, what are the nine roots in the sense-desire `dhātu`? Three wholesome roots, three unwholesome roots, three indeterminate roots… these are called the “nine roots in the sense-desire `dhātu`”.
 
-Therein, what are the four `āhāra`s in the sense-desire `dhātu`? Edible `āhāra`, `phassa` `āhāra`, mental-intention `āhāra`, `viññāṇa` `āhāra` — these are called the “four `āhāra`s in the sense-desire `dhātu`”.
+Of these, what are the four `āhāra`s in the sense-desire `dhātu`? Edible `āhāra`, `phassa` `āhāra`, mental-intention `āhāra`, `viññāṇa` `āhāra` — these are called the “four `āhāra`s in the sense-desire `dhātu`”.
 
-Therein, what are the seven contacts in the sense-desire `dhātu`? Eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, mind-component `phassa`, mind-consciousness-component `phassa` — these are called the “seven contacts in the sense-desire `dhātu`”.
+Of these, what are the seven contacts in the sense-desire `dhātu`? Eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, mind-component `phassa`, mind-consciousness-component `phassa` — these are called the “seven contacts in the sense-desire `dhātu`”.
 
-Therein, what are the seven `vedanā`s in the sense-desire `dhātu`? `vedanā` born of eye-contact, `vedanā` born of ear-contact, `vedanā` born of nose-contact, `vedanā` born of tongue-contact, `vedanā` born of body-contact, `vedanā` born of mind-component `phassa`, `vedanā` born of mind-consciousness-component `phassa` — these are called the “seven `vedanā`s in the sense-desire `dhātu`”.
+Of these, what are the seven `vedanā`s in the sense-desire `dhātu`? `vedanā` born of eye-contact, `vedanā` born of ear-contact, `vedanā` born of nose-contact, `vedanā` born of tongue-contact, `vedanā` born of body-contact, `vedanā` born of mind-component `phassa`, `vedanā` born of mind-consciousness-component `phassa` — these are called the “seven `vedanā`s in the sense-desire `dhātu`”.
 
-Therein, what are the seven `saññā`s in the sense-desire `dhātu`? `saññā` born of eye-contact, `saññā` born of ear-contact, `saññā` born of nose-contact, `saññā` born of tongue-contact, `saññā` born of body-contact, `saññā` born of mind-component `phassa`, `saññā` born of mind-consciousness-component `phassa` — these are called the “seven `saññā`s in the sense-desire `dhātu`”.
+Of these, what are the seven `saññā`s in the sense-desire `dhātu`? `saññā` born of eye-contact, `saññā` born of ear-contact, `saññā` born of nose-contact, `saññā` born of tongue-contact, `saññā` born of body-contact, `saññā` born of mind-component `phassa`, `saññā` born of mind-consciousness-component `phassa` — these are called the “seven `saññā`s in the sense-desire `dhātu`”.
 
-Therein, what are the seven intentions in the sense-desire `dhātu`? Intention born of eye-contact, intention born of ear-contact, intention born of nose-contact, intention born of tongue-contact, intention born of body-contact, intention born of mind-component `phassa`, intention born of mind-consciousness-component `phassa` — these are called the “seven intentions in the sense-desire `dhātu`”.
+Of these, what are the seven intentions in the sense-desire `dhātu`? Intention born of eye-contact, intention born of ear-contact, intention born of nose-contact, intention born of tongue-contact, intention born of body-contact, intention born of mind-component `phassa`, intention born of mind-consciousness-component `phassa` — these are called the “seven intentions in the sense-desire `dhātu`”.
 
-Therein, what are the seven minds in the sense-desire `dhātu`? Eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, the mind `dhātu`, the mind-consciousness `dhātu` — these are called the “seven minds in the sense-desire `dhātu`”.
+Of these, what are the seven minds in the sense-desire `dhātu`? Eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, the mind `dhātu`, the mind-consciousness `dhātu` — these are called the “seven minds in the sense-desire `dhātu`”.
 
 #### Form component
 
@@ -524,29 +549,29 @@ In the form `dhātu`, there are five `khandha`s, six bases, nine `dhātu`s, thre
 
 (994.)
 
-Therein, what are the five `khandha`s in the form `dhātu`? The `khandha` of `rūpa`, the `khandha` of `vedanā`, the `khandha` of `saññā`, the `khandha` of `saṅkhāra`s, the `khandha` of `viññāṇa` — these are called the “five `khandha`s in the form `dhātu`”.
+Of these, what are the five `khandha`s in the form `dhātu`? The `khandha` of `rūpa`, the `khandha` of `vedanā`, the `khandha` of `saññā`, the `khandha` of `saṅkhāra`s, the `khandha` of `viññāṇa` — these are called the “five `khandha`s in the form `dhātu`”.
 
-Therein, what are the six bases in the form `dhātu`? The eye base, the `rūpa` base, the ear base, the sound base, the mind base, the mental-phenomenon base — these are called the “six bases in the form `dhātu`”.
+Of these, what are the six bases in the form `dhātu`? The eye base, the `rūpa` base, the ear base, the sound base, the mind base, the mental-phenomenon base — these are called the “six bases in the form `dhātu`”.
 
-Therein, what are the nine `dhātu`s in the form `dhātu`? The eye `dhātu`, the `rūpa` `dhātu`, the eye-consciousness `dhātu`, the ear `dhātu`, the sound `dhātu`, the ear-consciousness `dhātu`, the mind `dhātu`, the mental-phenomenon `dhātu`, the mind-consciousness `dhātu` — these are called the “nine `dhātu`s in the form `dhātu`”.
+Of these, what are the nine `dhātu`s in the form `dhātu`? The eye `dhātu`, the `rūpa` `dhātu`, the eye-consciousness `dhātu`, the ear `dhātu`, the sound `dhātu`, the ear-consciousness `dhātu`, the mind `dhātu`, the mental-phenomenon `dhātu`, the mind-consciousness `dhātu` — these are called the “nine `dhātu`s in the form `dhātu`”.
 
-Therein, what are the three realisations in the form `dhātu`? The realisation of `dukkha`, the realisation of origin, the realisation of the `magga` — these are called the “three realisations in the form `dhātu`”.
+Of these, what are the three realisations in the form `dhātu`? The realisation of `dukkha`, the realisation of origin, the realisation of the `magga` — these are called the “three realisations in the form `dhātu`”.
 
-Therein, what are the fourteen `indriya`s in the form `dhātu`? The eye `indriya`, the ear `indriya`, the mind `indriya`, the life `indriya`, the gladness `indriya`, the `upekkhā` `indriya`, the `saddhā` `indriya`, the `viriya` `indriya`, the `sati` `indriya`, the `samādhi` `indriya`, the `paññā` `indriya`, the “I will come to know the unknown” `indriya`, the final-knowledge `indriya`, the “one who has come to know” `indriya` — these are called the “fourteen `indriya`s in the form `dhātu`”.
+Of these, what are the fourteen `indriya`s in the form `dhātu`? The eye `indriya`, the ear `indriya`, the mind `indriya`, the life `indriya`, the gladness `indriya`, the `upekkhā` `indriya`, the `saddhā` `indriya`, the `viriya` `indriya`, the `sati` `indriya`, the `samādhi` `indriya`, the `paññā` `indriya`, the “I will come to know the unknown” `indriya`, the final-knowledge `indriya`, the “one who has come to know” `indriya` — these are called the “fourteen `indriya`s in the form `dhātu`”.
 
-Therein, what are the eight roots in the form `dhātu`? Three wholesome roots, two unwholesome roots, three indeterminate roots.
+Of these, what are the eight roots in the form `dhātu`? Three wholesome roots, two unwholesome roots, three indeterminate roots.
 
-Therein, what are the three wholesome roots? Non-greed is a wholesome root, non-aversion is a wholesome root, non-delusion is a wholesome root — these are the three wholesome roots.
+Of these, what are the three wholesome roots? Non-greed is a wholesome root, non-aversion is a wholesome root, non-delusion is a wholesome root — these are the three wholesome roots.
 
-Therein, what are the two unwholesome roots? `lobha` is an unwholesome root, `moha` is an unwholesome root — these are the two unwholesome roots.
+Of these, what are the two unwholesome roots? `lobha` is an unwholesome root, `moha` is an unwholesome root — these are the two unwholesome roots.
 
-Therein, what are the three indeterminate roots? Non-greed, non-aversion, and non-delusion as the resultant of wholesome phenomena or in functional indeterminate phenomena — these are the three indeterminate roots. These are called the eight roots in the form `dhātu`.
+Of these, what are the three indeterminate roots? Non-greed, non-aversion, and non-delusion as the resultant of wholesome phenomena or in functional indeterminate phenomena — these are the three indeterminate roots. These are called the eight roots in the form `dhātu`.
 
-Therein, what are the three `āhāra`s in the form `dhātu`? `phassa` `āhāra`, mental-intention `āhāra`, `viññāṇa` `āhāra` — these are called the “three `āhāra`s in the form `dhātu`”.
+Of these, what are the three `āhāra`s in the form `dhātu`? `phassa` `āhāra`, mental-intention `āhāra`, `viññāṇa` `āhāra` — these are called the “three `āhāra`s in the form `dhātu`”.
 
-Therein, what are the four contacts in the form `dhātu`? Eye `phassa`, ear `phassa`, mind-component `phassa`, and mind-consciousness-component `phassa`—these are called the “four contacts in the form `dhātu`”.
+Of these, what are the four contacts in the form `dhātu`? Eye `phassa`, ear `phassa`, mind-component `phassa`, and mind-consciousness-component `phassa`—these are called the “four contacts in the form `dhātu`”.
 
-Therein, what are the four `vedanā`s … four `saññā`s … four intentions … four minds in the form `dhātu`? Eye `viññāṇa`, ear `viññāṇa`, the mind `dhātu`, and the mind-consciousness `dhātu`—these are called the “four minds in the form `dhātu`”.
+Of these, what are the four `vedanā`s … four `saññā`s … four intentions … four minds in the form `dhātu`? Eye `viññāṇa`, ear `viññāṇa`, the mind `dhātu`, and the mind-consciousness `dhātu`—these are called the “four minds in the form `dhātu`”.
 
 #### The formless component
 
@@ -558,23 +583,23 @@ In the formless `dhātu` there are four `khandha`s, two bases, two `dhātu`s, th
 
 (996.)
 
-Therein, what are the four `khandha`s in the formless `dhātu`? The `vedanā` `khandha`, the `saññā` `khandha`, the mental-construction `khandha`, and the `viññāṇa` `khandha`—these are called the “four `khandha`s in the formless `dhātu`”.
+Of these, what are the four `khandha`s in the formless `dhātu`? The `vedanā` `khandha`, the `saññā` `khandha`, the mental-construction `khandha`, and the `viññāṇa` `khandha`—these are called the “four `khandha`s in the formless `dhātu`”.
 
-Therein, what are the two bases in the formless `dhātu`? The mind base and the phenomena base—these are called the “two bases in the formless `dhātu`”.
+Of these, what are the two bases in the formless `dhātu`? The mind base and the phenomena base—these are called the “two bases in the formless `dhātu`”.
 
-Therein, what are the two `dhātu`s in the formless `dhātu`? The mind-consciousness `dhātu` and the phenomena `dhātu`—these are called the “two `dhātu`s in the formless `dhātu`”.
+Of these, what are the two `dhātu`s in the formless `dhātu`? The mind-consciousness `dhātu` and the phenomena `dhātu`—these are called the “two `dhātu`s in the formless `dhātu`”.
 
-Therein, what are the three realisations in the formless `dhātu`? The realisation of `dukkha`, the realisation of origin, and the realisation of the `magga`—these are called the “three realisations in the formless `dhātu`”.
+Of these, what are the three realisations in the formless `dhātu`? The realisation of `dukkha`, the realisation of origin, and the realisation of the `magga`—these are called the “three realisations in the formless `dhātu`”.
 
-Therein, what are the eleven `indriya`s in the formless `dhātu`? The mind `indriya`, the life `indriya`, the gladness `indriya`, the `upekkhā` `indriya`, the `saddhā` `indriya`, the `viriya` `indriya`, the `sati` `indriya`, the `samādhi` `indriya`, the `paññā` `indriya`, the final-knowledge `indriya`, and the one-who-has-known `indriya`—these are called the “eleven `indriya`s in the formless `dhātu`”.
+Of these, what are the eleven `indriya`s in the formless `dhātu`? The mind `indriya`, the life `indriya`, the gladness `indriya`, the `upekkhā` `indriya`, the `saddhā` `indriya`, the `viriya` `indriya`, the `sati` `indriya`, the `samādhi` `indriya`, the `paññā` `indriya`, the final-knowledge `indriya`, and the one-who-has-known `indriya`—these are called the “eleven `indriya`s in the formless `dhātu`”.
 
-Therein, what are the eight roots in the formless `dhātu`? Three wholesome roots, two unwholesome roots, and three indeterminate roots … these are called the “eight roots in the formless `dhātu`”.
+Of these, what are the eight roots in the formless `dhātu`? Three wholesome roots, two unwholesome roots, and three indeterminate roots … these are called the “eight roots in the formless `dhātu`”.
 
-Therein, what are the three `āhāra`s in the formless `dhātu`? `phassa` `āhāra`, mental-intention `āhāra`, and `viññāṇa` `āhāra`—these are called the “three `āhāra`s in the formless `dhātu`”.
+Of these, what are the three `āhāra`s in the formless `dhātu`? `phassa` `āhāra`, mental-intention `āhāra`, and `viññāṇa` `āhāra`—these are called the “three `āhāra`s in the formless `dhātu`”.
 
-Therein, what is the one `phassa` in the formless `dhātu`? Mind-consciousness-component `phassa`—this is called the “one `phassa` in the formless `dhātu`”.
+Of these, what is the one `phassa` in the formless `dhātu`? Mind-consciousness-component `phassa`—this is called the “one `phassa` in the formless `dhātu`”.
 
-Therein, what is the one `vedanā` … one `saññā` … one intention … one mind in the formless `dhātu`? The mind-consciousness `dhātu`—this is called the “one mind in the formless `dhātu`”.
+Of these, what is the one `vedanā` … one `saññā` … one intention … one mind in the formless `dhātu`? The mind-consciousness `dhātu`—this is called the “one mind in the formless `dhātu`”.
 
 #### The unincluded
 
@@ -586,27 +611,27 @@ In the unincluded there are four `khandha`s, two bases, two `dhātu`s, two reali
 
 (998.)
 
-Therein, what are the four `khandha`s in the unincluded? The `vedanā` `khandha`, the `saññā` `khandha`, the mental-construction `khandha`, and the `viññāṇa` `khandha`—these are called the “four `khandha`s in the unincluded”.
+Of these, what are the four `khandha`s in the unincluded? The `vedanā` `khandha`, the `saññā` `khandha`, the mental-construction `khandha`, and the `viññāṇa` `khandha`—these are called the “four `khandha`s in the unincluded”.
 
-Therein, what are the two bases in the unincluded? The mind base and the phenomena base—these are called the “two bases in the unincluded”.
+Of these, what are the two bases in the unincluded? The mind base and the phenomena base—these are called the “two bases in the unincluded”.
 
-Therein, what are the two `dhātu`s in the unincluded? The mind-consciousness `dhātu` and the phenomena `dhātu`—these are called the “two `dhātu`s in the unincluded”.
+Of these, what are the two `dhātu`s in the unincluded? The mind-consciousness `dhātu` and the phenomena `dhātu`—these are called the “two `dhātu`s in the unincluded”.
 
-Therein, what are the two realisations in the unincluded? The realisation of the `magga` and the realisation of `nirodha`—these are called the “two realisations in the unincluded”.
+Of these, what are the two realisations in the unincluded? The realisation of the `magga` and the realisation of `nirodha`—these are called the “two realisations in the unincluded”.
 
-Therein, what are the twelve `indriya`s in the unincluded? The mind `indriya`, the life `indriya`, the gladness `indriya`, the `upekkhā` `indriya`, the `saddhā` `indriya`, the `viriya` `indriya`, the `sati` `indriya`, the `samādhi` `indriya`, the `paññā` `indriya`, the I-shall-know-the-unknown `indriya`, the final-knowledge `indriya`, and the one-who-has-known `indriya`—these are called the “twelve `indriya`s in the unincluded”.
+Of these, what are the twelve `indriya`s in the unincluded? The mind `indriya`, the life `indriya`, the gladness `indriya`, the `upekkhā` `indriya`, the `saddhā` `indriya`, the `viriya` `indriya`, the `sati` `indriya`, the `samādhi` `indriya`, the `paññā` `indriya`, the I-shall-know-the-unknown `indriya`, the final-knowledge `indriya`, and the one-who-has-known `indriya`—these are called the “twelve `indriya`s in the unincluded”.
 
-Therein, what are the six roots in the unincluded? Three wholesome roots and three indeterminate roots.
+Of these, what are the six roots in the unincluded? Three wholesome roots and three indeterminate roots.
 
-Therein, what are the three wholesome roots? Non-greed is a wholesome root, non-hatred is a wholesome root, and non-delusion is a wholesome root—these are the three wholesome roots.
+Of these, what are the three wholesome roots? Non-greed is a wholesome root, non-hatred is a wholesome root, and non-delusion is a wholesome root—these are the three wholesome roots.
 
-Therein, what are the three indeterminate roots? Non-greed, non-hatred, and non-delusion as the resultant of wholesome phenomena—these are the three indeterminate roots. These are called the “six roots in the unincluded”.
+Of these, what are the three indeterminate roots? Non-greed, non-hatred, and non-delusion as the resultant of wholesome phenomena—these are the three indeterminate roots. These are called the “six roots in the unincluded”.
 
-Therein, what are the three `āhāra`s in the unincluded? `phassa` `āhāra`, mental-intention `āhāra`, and `viññāṇa` `āhāra`—these are called the “three `āhāra`s in the unincluded”.
+Of these, what are the three `āhāra`s in the unincluded? `phassa` `āhāra`, mental-intention `āhāra`, and `viññāṇa` `āhāra`—these are called the “three `āhāra`s in the unincluded”.
 
-Therein, what is the one `phassa` in the unincluded? Mind-consciousness-component `phassa`—this is called the “one `phassa` in the unincluded”.
+Of these, what is the one `phassa` in the unincluded? Mind-consciousness-component `phassa`—this is called the “one `phassa` in the unincluded”.
 
-Therein, what is the one `vedanā` … one `saññā` … one intention … one mind in the unincluded? The mind-consciousness `dhātu`—this is called the “one mind in the unincluded”.
+Of these, what is the one `vedanā` … one `saññā` … one intention … one mind in the unincluded? The mind-consciousness `dhātu`—this is called the “one mind in the unincluded”.
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 #### 18.2.1 Kāmadhātu
@@ -886,7 +911,7 @@ In the faculty-desire `dhātu`, there are five `khandha`s, twelve bases, eightee
 20.1 Tattha katame kāmadhātuyā pañcakkhandhā?  
 ⏏️(tattha) ?(katame) 🚺⨀③🆎(kāma+dhātu) 🚹⨀③🆎(pañca+khandha)  
 there | katame | realm of desire | five collections  
-Therein, what are the five `khandha`s in the sense-desire `dhātu`?
+Of these, what are the five `khandha`s in the sense-desire `dhātu`?
 
 20.2 Rūpakkhandho, vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho— ime vuccanti “kāmadhātuyā pañcakkhandhā”.  
 🚹⨀①🆎(rūpa+khandha) 🚹⨀①🆎(vedanā+khandha) 🚹⨀①🆎(saññā+khandha) 🚹⨀①🆎(saṅkhāra+khandha) 🚹⨀①🆎(viññāṇa+khandha) *️⃣🤟🚹⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(kāma+dhātu) 🚹⨀③🆎(pañca+khandha)  
@@ -896,7 +921,7 @@ The `khandha` of `rūpa`, the `khandha` of `vedanā`, the `khandha` of `saññā
 21.1 Tattha katamāni kāmadhātuyā dvādasāyatanāni?  
 ⏏️(tattha) ?(katamāni) 🚺⨀③🆎(kāma+dhātu) ⚧⨂①🆎(dve+dasa) 🚻⨂①(āyatana)  
 there | katamāni | realm of desire | twelve | sense base  
-Therein, what are the twelve bases in the sense-desire `dhātu`?
+Of these, what are the twelve bases in the sense-desire `dhātu`?
 
 21.2 Cakkhāyatanaṁ, rūpāyatanaṁ, sotāyatanaṁ, saddāyatanaṁ, ghānāyatanaṁ, gandhāyatanaṁ, jivhāyatanaṁ, rasāyatanaṁ, kāyāyatanaṁ, phoṭṭhabbāyatanaṁ, manāyatanaṁ, dhammāyatanaṁ— imāni vuccanti “kāmadhātuyā dvādasāyatanāni”.  
 🚻⨀①🆎(cakkhu+āyatana) 🚻⨀①🆎(rūpa+āyatana) 🚻⨀①🆎(sota+āyatana) 🚻⨀①🆎(sadda+āyatana) 🚻⨀①🆎(ghāna+āyatana) 🚻⨀①🆎(gandha+āyatana) 🚻⨀①🆎(jivhā+āyatana) 🚻⨀①🆎(rasa+āyatana) 🚻⨀①🆎(kāya+āyatana) 🚻⨀①🆎(phoṭṭhabba+āyatana) 🚻⨀①🆎(manas+āyatana) 🚻⨀①🆎(dhamma+āyatana) *️⃣🤟🚻⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(kāma+dhātu) ⚧⨂①🆎(dve+dasa) 🚻⨂①(āyatana)  
@@ -906,7 +931,7 @@ The eye base, the `rūpa` base, the ear base, the sound base, the nose base, the
 22.1 Tattha katamā kāmadhātuyā aṭṭhārasa dhātuyo?  
 ⏏️(tattha) ?(katamā) 🚺⨀③🆎(kāma+dhātu) ⚧⨂①🆎(aṭṭha+dasa) 🚺⨂①(dhātu)  
 there | katamā | realm of desire | eighteen | component  
-Therein, what are the eighteen `dhātu`s in the sense-desire `dhātu`?
+Of these, what are the eighteen `dhātu`s in the sense-desire `dhātu`?
 
 22.2 Cakkhudhātu, rūpadhātu, cakkhuviññāṇadhātu, sotadhātu, saddadhātu, sotaviññāṇadhātu, ghānadhātu, gandhadhātu, ghānaviññāṇadhātu, jivhādhātu, rasadhātu, jivhāviññāṇadhātu, kāyadhātu, phoṭṭhabbadhātu, kāyaviññāṇadhātu, manodhātu, dhammadhātu, manoviññāṇadhātu— imā vuccanti “kāmadhātuyā aṭṭhārasa dhātuyo”.  
 🚺⨀①🆎(cakkhu+dhātu) 🚺⨀①🆎(rūpa+dhātu) 🚺⨀①🆎(cakkhuviññāṇa+dhātu) 🚺⨀①🆎(sota+dhātu) 🚺⨀①🆎(sadda+dhātu) 🚺⨀①🆎(sotaviññāṇa+dhātu) 🚺⨀①🆎(ghāna+dhātu) 🚺⨀①🆎(gandha+dhātu) 🚺⨀①🆎(ghānaviññāṇa+dhātu) 🚺⨀①🆎(jivhā+dhātu) 🚺⨀①🆎(rasa+dhātu) 🚺⨀①🆎(jivhāviññāṇa+dhātu) 🚺⨀①🆎(kāya+dhātu) 🚺⨀①🆎(phoṭṭhabba+dhātu) 🚺⨀①🆎(kāyaviññāṇa+dhātu) 🚺⨀①🆎(mano+dhātu) 🚺⨀①🆎(dhamma+dhātu) 🚺⨀①🆎(manoviññāṇa+dhātu) *️⃣🤟🚺⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(kāma+dhātu) ⚧⨂①🆎(aṭṭha+dasa) 🚺⨂①(dhātu)  
@@ -916,7 +941,7 @@ The eye `dhātu`, the `rūpa` `dhātu`, the eye-consciousness `dhātu`, the ear 
 23.1 Tattha katamāni kāmadhātuyā tīṇi saccāni?  
 ⏏️(tattha) ?(katamāni) 🚺⨀③🆎(kāma+dhātu) 🚻⨂①(ti) 🚻⨂①🔽(ya)(sacca)  
 there | katamāni | realm of desire | three | truth  
-Therein, what are the three realisations in the sense-desire `dhātu`?
+Of these, what are the three realisations in the sense-desire `dhātu`?
 
 23.2 Dukkhasaccaṁ, samudayasaccaṁ, maggasaccaṁ— imāni vuccanti “kāmadhātuyā tīṇi saccāni”.  
 🚻⨀①🆎(dukkha+sacca) 🚻⨀①🆎(samudaya+sacca) 🚻⨀①🆎(magga+sacca) *️⃣🤟🚻⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(kāma+dhātu) 🚻⨂①(ti) 🚻⨂①🔽(ya)(sacca)  
@@ -926,7 +951,7 @@ The realisation of `dukkha`, the realisation of origin, the realisation of the `
 24.1 Tattha katamāni kāmadhātuyā bāvīsatindriyāni?  
 ⏏️(tattha) ?(katamāni) 🚺⨀③🆎(kāma+dhātu) 🚺⨀①🆎(dvi+vīsati) 🚻⨂①(indriya)  
 there | katamāni | realm of desire | twenty-two | faculty  
-Therein, what are the twenty-two `indriya`s in the faculty-desire `dhātu`?
+Of these, what are the twenty-two `indriya`s in the faculty-desire `dhātu`?
 
 24.2 Cakkhundriyaṁ, sotindriyaṁ…pe… aññātāvindriyaṁ— imāni vuccanti “kāmadhātuyā bāvīsatindriyāni”.  
 🚻⨀①🆎(cakkhu+indriya) 🚻⨀①🆎(sota+indriya) 🔵⨀👆▶️(pāti) 🚻⨀①🆎(aññātāvī+indriya) *️⃣🤟🚻⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(kāma+dhātu) 🚺⨀①🆎(dvi+vīsati) 🚻⨂①(indriya)  
@@ -936,7 +961,7 @@ The eye `indriya`, the ear `indriya`… the “one who has come to know” `indr
 25.1 Tattha katame kāmadhātuyā nava hetū?  
 ⏏️(tattha) ?(katame) 🚺⨀③🆎(kāma+dhātu) ⚧⨂①(nava) 🚹⨂①(hetu)  
 there | katame | realm of desire | nine | root  
-Therein, what are the nine roots in the sense-desire `dhātu`?
+Of these, what are the nine roots in the sense-desire `dhātu`?
 
 25.2 Tayo kusalahetū, tayo akusalahetū, tayo abyākatahetū…pe… ime vuccanti “kāmadhātuyā nava hetū”.  
 🚹⨂①(ti) 🚹⨂①🆎(kusala+hetu) 🚹⨂①(ti) 🚹⨂①(akusalahetu) 🚹⨂①(ti) 🚹⨂①🆎(abyākata+hetu) 🚹⨂②(pa) *️⃣🤟🚹⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(kāma+dhātu) ⚧⨂①(nava) 🚹⨂①(hetu)  
@@ -946,7 +971,7 @@ Three wholesome roots, three unwholesome roots, three indeterminate roots… the
 26.1 Tattha katame kāmadhātuyā cattāro āhārā?  
 ⏏️(tattha) ?(katame) 🚺⨀③🆎(kāma+dhātu) 🚹⨂①(catu) 🚹⨂①(āhāra)  
 there | katame | realm of desire | four | food  
-Therein, what are the four `āhāra`s in the sense-desire `dhātu`?
+Of these, what are the four `āhāra`s in the sense-desire `dhātu`?
 
 26.2 Kabaḷīkārāhāro, phassāhāro, manosañcetanāhāro, viññāṇāhāro— ime vuccanti “kāmadhātuyā cattāro āhārā”.  
 🚹⨀①🆎(kabaḷīkāra+āhāra) 🚹⨀①🆎(phassa+āhāra) 🚹⨀①🆎(manosañcetanā+āhāra) 🚹⨀①🆎(viññāṇa+āhāra) *️⃣🤟🚹⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(kāma+dhātu) 🚹⨂①(catu) 🚹⨂①(āhāra)  
@@ -956,7 +981,7 @@ Edible `āhāra`, `phassa` `āhāra`, mental-intention `āhāra`, `viññāṇa`
 27.1 Tattha katame kāmadhātuyā satta phassā?  
 ⏏️(tattha) ?(katame) 🚺⨀③🆎(kāma+dhātu) ⚧⨂①(satta) 🚹⨂①(phassa)  
 there | katame | realm of desire | seven | contact  
-Therein, what are the seven contacts in the sense-desire `dhātu`?
+Of these, what are the seven contacts in the sense-desire `dhātu`?
 
 27.2 Cakkhusamphasso sotasamphasso, ghānasamphasso, jivhāsamphasso, kāyasamphasso, manodhātusamphasso, manoviññāṇadhātusamphasso— ime vuccanti “kāmadhātuyā satta phassā”.  
 🚹⨀①🆎(cakkhu+samphassa) 🚹⨀①🆎(sota+samphassa) 🚹⨀①🆎(ghāna+samphassa) 🚹⨀①🆎(jivhā+samphassa) 🚹⨀①🆎(kāya+samphassa) 🚺⨀①🆎(mano+dhātu) 🚹⨀①(samphassa) 🚺⨀①🆎(manoviññāṇa+dhātu) 🚹⨀①(samphassa) *️⃣🤟🚹⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(kāma+dhātu) ⚧⨂①(satta) 🚹⨂①(phassa)  
@@ -966,7 +991,7 @@ Eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, mind-compo
 28.1 Tattha katamā kāmadhātuyā satta vedanā?  
 ⏏️(tattha) ?(katamā) 🚺⨀③🆎(kāma+dhātu) ⚧⨂①(satta) 🚺⨂①(vedanā)  
 there | katamā | realm of desire | seven | feeling  
-Therein, what are the seven `vedanā`s in the sense-desire `dhātu`?
+Of these, what are the seven `vedanā`s in the sense-desire `dhātu`?
 
 28.2 Cakkhusamphassajā vedanā, sotasamphassajā vedanā, ghānasamphassajā vedanā, jivhāsamphassajā vedanā, kāyasamphassajā vedanā, manodhātusamphassajā vedanā, manoviññāṇadhātusamphassajā vedanā— imā vuccanti “kāmadhātuyā satta vedanā”.  
 🚹⨂①🆎(cakkhu+samphassaja) 🚹⨂①🆎(vedanā+a) 🚹⨂①🆎(sota+samphassaja) 🚹⨂①🆎(vedanā+a) 🚹⨂①🆎(ghāna+samphassaja) 🚹⨂①🆎(vedanā+a) 🚹⨂①🆎(jivhā+samphassaja) 🚹⨂①🆎(vedanā+a) 🚹⨂①🆎(kāya+samphassaja) 🚹⨂①🆎(vedanā+a) 🚺⨀①🆎(mano+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(vedanā) 🚺⨀①🆎(manoviññāṇa+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(vedanā) *️⃣🤟🚺⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(kāma+dhātu) ⚧⨂①(satta) 🚺⨂①(vedanā)  
@@ -976,7 +1001,7 @@ caused by eye contact | with feeling | caused by contact with the ear | with fee
 29.1 Tattha katamā kāmadhātuyā satta saññā?  
 ⏏️(tattha) ?(katamā) 🚺⨀③🆎(kāma+dhātu) ⚧⨂①(satta) 🚺⨂①(saññā)  
 there | katamā | realm of desire | seven | apperception  
-Therein, what are the seven `saññā`s in the sense-desire `dhātu`?
+Of these, what are the seven `saññā`s in the sense-desire `dhātu`?
 
 29.2 Cakkhusamphassajā saññā, sotasamphassajā saññā, ghānasamphassajā saññā, jivhāsamphassajā saññā, kāyasamphassajā saññā, manodhātusamphassajā saññā, manoviññāṇadhātusamphassajā saññā— imā vuccanti “kāmadhātuyā satta saññā”.  
 🚹⨂①🆎(cakkhu+samphassaja) 🚹⨂①🆎(saññā+a) 🚹⨂①🆎(sota+samphassaja) 🚹⨂①🆎(saññā+a) 🚹⨂①🆎(ghāna+samphassaja) 🚹⨂①🆎(saññā+a) 🚹⨂①🆎(jivhā+samphassaja) 🚹⨂①🆎(saññā+a) 🚹⨂①🆎(kāya+samphassaja) 🚹⨂①🆎(saññā+a) 🚺⨀①🆎(mano+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(saññā) 🚺⨀①🆎(manoviññāṇa+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(saññā) *️⃣🤟🚺⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(kāma+dhātu) ⚧⨂①(satta) 🚺⨂①(saññā)  
@@ -986,7 +1011,7 @@ caused by eye contact | apperception | caused by contact with the ear | appercep
 30.1 Tattha katamā kāmadhātuyā satta cetanā?  
 ⏏️(tattha) ?(katamā) 🚺⨀③🆎(kāma+dhātu) ⚧⨂①(satta) 🚺⨂①(cetanā)  
 there | katamā | realm of desire | seven | intending  
-Therein, what are the seven intentions in the sense-desire `dhātu`?
+Of these, what are the seven intentions in the sense-desire `dhātu`?
 
 30.2 Cakkhusamphassajā cetanā, sotasamphassajā cetanā, ghānasamphassajā cetanā, jivhāsamphassajā cetanā, kāyasamphassajā cetanā, manodhātusamphassajā cetanā, manoviññāṇadhātusamphassajā cetanā— imā vuccanti “kāmadhātuyā satta cetanā”.  
 🚹⨂①🆎(cakkhu+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨂①🆎(sota+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨂①🆎(ghāna+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨂①🆎(jivhā+samphassaja) 🚹⨂①🆎(cete+anā) 🚹⨂①🆎(kāya+samphassaja) 🚹⨂①🆎(cete+anā) 🚺⨀①🆎(mano+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(cetanā) 🚺⨀①🆎(manoviññāṇa+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(cetanā) *️⃣🤟🚺⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(kāma+dhātu) ⚧⨂①(satta) 🚺⨂①(cetanā)  
@@ -996,7 +1021,7 @@ Intention born of eye-contact, intention born of ear-contact, intention born of 
 31.1 Tattha katamāni kāmadhātuyā satta cittāni?  
 ⏏️(tattha) ?(katamāni) 🚺⨀③🆎(kāma+dhātu) ⚧⨂①(satta) 🚻⨂①(citta)  
 there | katamāni | realm of desire | seven | mind  
-Therein, what are the seven minds in the sense-desire `dhātu`?
+Of these, what are the seven minds in the sense-desire `dhātu`?
 
 31.2 Cakkhuviññāṇaṁ, sotaviññāṇaṁ, ghānaviññāṇaṁ, jivhāviññāṇaṁ, kāyaviññāṇaṁ, manodhātu, manoviññāṇadhātu— imāni vuccanti “kāmadhātuyā satta cittāni”.  
 🚻⨀①🆎(cakkhu+viññāṇa) 🚻⨀①🆎(sota+viññāṇa) 🚻⨀①🆎(ghāna+viññāṇa) 🚻⨀①🆎(jivhā+viññāṇa) 🚻⨀①🆎(kāya+viññāṇa) 🚺⨀①🆎(mano+dhātu) 🚺⨀①🆎(manoviññāṇa+dhātu) *️⃣🤟🚻⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(kāma+dhātu) ⚧⨂①(satta) 🚻⨂①(citta)  
@@ -1022,7 +1047,7 @@ In the form `dhātu`, there are five `khandha`s, six bases, nine `dhātu`s, thre
 34.1 Tattha katame rūpadhātuyā pañcakkhandhā?  
 ⏏️(tattha) ?(katame) 🚺⨀③🆎(rūpa+dhātu) 🚹⨀③🆎(pañca+khandha)  
 there | katame | realm of form | five collections  
-Therein, what are the five `khandha`s in the form `dhātu`?
+Of these, what are the five `khandha`s in the form `dhātu`?
 
 34.2 Rūpakkhandho, vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho— ime vuccanti “rūpadhātuyā pañcakkhandhā”.  
 🚹⨀①🆎(rūpa+khandha) 🚹⨀①🆎(vedanā+khandha) 🚹⨀①🆎(saññā+khandha) 🚹⨀①🆎(saṅkhāra+khandha) 🚹⨀①🆎(viññāṇa+khandha) *️⃣🤟🚹⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(rūpa+dhātu) 🚹⨀③🆎(pañca+khandha)  
@@ -1032,7 +1057,7 @@ The `khandha` of `rūpa`, the `khandha` of `vedanā`, the `khandha` of `saññā
 35.1 Tattha katamāni rūpadhātuyā cha āyatanāni?  
 ⏏️(tattha) ?(katamāni) 🚺⨀③🆎(rūpa+dhātu) ⚧⨂①(cha) 🚻⨂①(āyatana)  
 there | katamāni | realm of form | six | sense base  
-Therein, what are the six bases in the form `dhātu`?
+Of these, what are the six bases in the form `dhātu`?
 
 35.2 Cakkhāyatanaṁ, rūpāyatanaṁ, sotāyatanaṁ, saddāyatanaṁ, manāyatanaṁ, dhammāyatanaṁ— imāni vuccanti “rūpadhātuyā cha āyatanāni”.  
 🚻⨀①🆎(cakkhu+āyatana) 🚻⨀①🆎(rūpa+āyatana) 🚻⨀①🆎(sota+āyatana) 🚻⨀①🆎(sadda+āyatana) 🚻⨀①🆎(manas+āyatana) 🚻⨀①🆎(dhamma+āyatana) *️⃣🤟🚻⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(rūpa+dhātu) ⚧⨂①(cha) 🚻⨂①(āyatana)  
@@ -1042,7 +1067,7 @@ The eye base, the `rūpa` base, the ear base, the sound base, the mind base, the
 36.1 Tattha katamā rūpadhātuyā nava dhātuyo?  
 ⏏️(tattha) ?(katamā) 🚺⨀③🆎(rūpa+dhātu) ⚧⨂①(nava) 🚺⨂①(dhātu)  
 there | katamā | realm of form | nine | component  
-Therein, what are the nine `dhātu`s in the form `dhātu`?
+Of these, what are the nine `dhātu`s in the form `dhātu`?
 
 36.2 Cakkhudhātu, rūpadhātu, cakkhuviññāṇadhātu, sotadhātu, saddadhātu, sotaviññāṇadhātu, manodhātu, dhammadhātu, manoviññāṇadhātu— imā vuccanti “rūpadhātuyā nava dhātuyo”.  
 🚺⨀①🆎(cakkhu+dhātu) 🚺⨀①🆎(rūpa+dhātu) 🚺⨀①🆎(cakkhuviññāṇa+dhātu) 🚺⨀①🆎(sota+dhātu) 🚺⨀①🆎(sadda+dhātu) 🚺⨀①🆎(sotaviññāṇa+dhātu) 🚺⨀①🆎(mano+dhātu) 🚺⨀①🆎(dhamma+dhātu) 🚺⨀①🆎(manoviññāṇa+dhātu) *️⃣🤟🚺⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(rūpa+dhātu) ⚧⨂①(nava) 🚺⨂①(dhātu)  
@@ -1052,7 +1077,7 @@ The eye `dhātu`, the `rūpa` `dhātu`, the eye-consciousness `dhātu`, the ear 
 37.1 Tattha katamāni rūpadhātuyā tīṇi saccāni?  
 ⏏️(tattha) ?(katamāni) 🚺⨀③🆎(rūpa+dhātu) 🚻⨂①(ti) 🚻⨂①🔽(ya)(sacca)  
 there | katamāni | realm of form | three | truth  
-Therein, what are the three realisations in the form `dhātu`?
+Of these, what are the three realisations in the form `dhātu`?
 
 37.2 Dukkhasaccaṁ, samudayasaccaṁ, maggasaccaṁ— imāni vuccanti “rūpadhātuyā tīṇi saccāni”.  
 🚻⨀①🆎(dukkha+sacca) 🚻⨀①🆎(samudaya+sacca) 🚻⨀①🆎(magga+sacca) *️⃣🤟🚻⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(rūpa+dhātu) 🚻⨂①(ti) 🚻⨂①🔽(ya)(sacca)  
@@ -1062,7 +1087,7 @@ The realisation of `dukkha`, the realisation of origin, the realisation of the `
 38.1 Tattha katamāni rūpadhātuyā cuddasindriyāni?  
 ⏏️(tattha) ?(katamāni) 🚺⨀③🆎(rūpa+dhātu) ⚧⨂①🆎(cha+dasa) 🚻⨂①(indriya)  
 there | katamāni | realm of form | fourteen | faculty  
-Therein, what are the fourteen `indriya`s in the form `dhātu`?
+Of these, what are the fourteen `indriya`s in the form `dhātu`?
 
 38.2 Cakkhundriyaṁ, sotindriyaṁ, manindriyaṁ, jīvitindriyaṁ, somanassindriyaṁ, upekkhindriyaṁ, saddhindriyaṁ, vīriyindriyaṁ, satindriyaṁ, samādhindriyaṁ, paññindriyaṁ, anaññātaññassāmītindriyaṁ, aññindriyaṁ, aññātāvindriyaṁ— imāni vuccanti “rūpadhātuyā cuddasindriyāni”.  
 🚻⨀①🆎(cakkhu+indriya) 🚻⨀①🆎(sota+indriya) 🚻⨀①🆎(mano+indriya) 🚻⨀①🆎(jīvita+indriya) 🚻⨀①🆎(somanassa+indriya) 🚻⨀①🆎(upekkhā+indriya) 🚻⨀①🆎(saddhā+indriya) 🚻⨀①🆎(vīriya+indriya) 🚻⨀①🆎(sati+indriya) 🚻⨀①🆎(samādhi+indriya) 🚻⨀①🆎(paññā+indriya) 🚻⨀①🆎(anaññātaññassāmīti+indriya) 🚻⨀①🆎(aññā+indriya) 🚻⨀①🆎(aññātāvī+indriya) *️⃣🤟🚻⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(rūpa+dhātu) ⚧⨂①🆎(cha+dasa) 🚻⨂①(indriya)  
@@ -1072,7 +1097,7 @@ The eye `indriya`, the ear `indriya`, the mind `indriya`, the life `indriya`, th
 39.1 Tattha katame rūpadhātuyā aṭṭha hetū?  
 ⏏️(tattha) ?(katame) 🚺⨀③🆎(rūpa+dhātu) ⚧⨂①(aṭṭha) 🚹⨂①(hetu)  
 there | katame | realm of form | eight | root  
-Therein, what are the eight roots in the form `dhātu`?
+Of these, what are the eight roots in the form `dhātu`?
 
 39.2 Tayo kusalahetū, dve akusalahetū, tayo abyākatahetū.  
 🚹⨂①(ti) 🚹⨂①🆎(kusala+hetu) ⚧⨂①(dvi) 🚹⨂①(akusalahetu) 🚹⨂①(ti) 🚹⨂①🆎(abyākata+hetu)  
@@ -1082,7 +1107,7 @@ Three wholesome roots, two unwholesome roots, three indeterminate roots.
 40.1 Tattha katame tayo kusalahetū?  
 ⏏️(tattha) ?(katame) 🚹⨂①(ti) 🚹⨂①🆎(kusala+hetu)  
 there | katame | three | wholesome cause  
-Therein, what are the three wholesome roots?
+Of these, what are the three wholesome roots?
 
 40.2 Alobho kusalahetu, adoso kusalahetu, amoho kusalahetu— ime tayo kusalahetū.  
 🚹⨀①🆎(na+lobha) 🚹⨀①🆎(kusala+hetu) 🚹⨀①🆎(na+dosa) 🚹⨀①🆎(kusala+hetu) 🚹⨀①🆎(na+moha) 🚹⨀①🆎(kusala+hetu) *️⃣🤟🚹⨂①(ima) 🚹⨂①(ti) 🚹⨂①🆎(kusala+hetu)  
@@ -1092,7 +1117,7 @@ Non-greed is a wholesome root, non-aversion is a wholesome root, non-delusion is
 41.1 Tattha katame dve akusalahetū?  
 ⏏️(tattha) ?(katame) ⚧⨂①(dvi) 🚹⨂①(akusalahetu)  
 there | katame | two | cause of the unwholesome  
-Therein, what are the two unwholesome roots?
+Of these, what are the two unwholesome roots?
 
 41.2 Lobho akusalahetu, moho akusalahetu— ime dve akusalahetū.  
 🚹⨀①(lobha) 🚹⨀①(akusalahetu) 🚹⨀①(moha) 🚹⨀①(akusalahetu) *️⃣🤟🚹⨂①(ima) ⚧⨂①(dvi) 🚹⨂①(akusalahetu)  
@@ -1102,7 +1127,7 @@ greed | cause of the unwholesome | illusion | cause of the unwholesome | this | 
 42.1 Tattha katame tayo abyākatahetū?  
 ⏏️(tattha) ?(katame) 🚹⨂①(ti) 🚹⨂①🆎(abyākata+hetu)  
 there | katame | three | indeterminate cause  
-Therein, what are the three indeterminate roots?
+Of these, what are the three indeterminate roots?
 
 42.2 Kusalānaṁ vā dhammānaṁ vipākato kiriyābyākatesu vā dhammesu alobho, adoso, amoho— ime tayo abyākatahetū.  
 🚹⨂④(kusala) ⏏️(vā) 🚹⨂④(dhamma) 🚹⨂⑤(vipāka) 🚻⨂①(kiriya) 🚻⨂⑦🔽(ta)(byākata) ⏏️(vā) 🚻⨂⑦(dhamma) 🚹⨀①🆎(na+lobha) 🚹⨀①🆎(na+dosa) 🚹⨀①🆎(na+moha) *️⃣🤟🚹⨂①(ima) 🚹⨂①(ti) 🚹⨂①🆎(abyākata+hetu)  
@@ -1117,7 +1142,7 @@ These are called the eight roots in the form `dhātu`.
 43.1 Tattha katame rūpadhātuyā tayo āhārā?  
 ⏏️(tattha) ?(katame) 🚺⨀③🆎(rūpa+dhātu) 🚹⨂①(ti) 🚹⨂①(āhāra)  
 there | katame | realm of form | three | food  
-Therein, what are the three `āhāra`s in the form `dhātu`?
+Of these, what are the three `āhāra`s in the form `dhātu`?
 
 43.2 Phassāhāro, manosañcetanāhāro, viññāṇāhāro— ime vuccanti “rūpadhātuyā tayo āhārā”.  
 🚹⨀①🆎(phassa+āhāra) 🚹⨀①🆎(manosañcetanā+āhāra) 🚹⨀①🆎(viññāṇa+āhāra) *️⃣🤟🚹⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(rūpa+dhātu) 🚹⨂①(ti) 🚹⨂①(āhāra)  
@@ -1127,7 +1152,7 @@ sustenance that is sense experience | sustenance that is mental intention | sust
 44.1 Tattha katame rūpadhātuyā cattāro phassā?  
 ⏏️(tattha) ?(katame) 🚺⨀③🆎(rūpa+dhātu) 🚹⨂①(catu) 🚹⨂①(phassa)  
 there | katame | realm of form | four | contact  
-Therein, what are the four contacts in the form `dhātu`?
+Of these, what are the four contacts in the form `dhātu`?
 
 44.2 Cakkhusamphasso, sotasamphasso, manodhātusamphasso, manoviññāṇadhātusamphasso— ime vuccanti “rūpadhātuyā cattāro phassā”.  
 🚹⨀①🆎(cakkhu+samphassa) 🚹⨀①🆎(sota+samphassa) 🚺⨀①🆎(mano+dhātu) 🚹⨀①(samphassa) 🚺⨀①🆎(manoviññāṇa+dhātu) 🚹⨀①(samphassa) *️⃣🤟🚹⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(rūpa+dhātu) 🚹⨂①(catu) 🚹⨂①(phassa)  
@@ -1137,7 +1162,7 @@ Eye `phassa`, ear `phassa`, mind-component `phassa`, and mind-consciousness-comp
 45.1 Tattha katamā rūpadhātuyā catasso vedanā…pe… catasso saññā…pe… catasso cetanā…pe… cattāri cittāni?  
 ⏏️(tattha) ?(katamā) 🚺⨀③🆎(rūpa+dhātu) 🚺⨂①(catu) 🚺⨂①(vedanā) 🚹⨂②(pa) 🚺⨂①(catu) 🚺⨂①(saññā) 🚹⨂②(pa) 🚺⨂①(catu) 🚺⨂①(cetanā) 🚹⨂②(pa) 🚻⨂①(catu) 🚻⨂①(citta)  
 there | katamā | realm of form | four | feeling | drinking | four | apperception | drinking | four | intending | drinking | four | mind  
-Therein, what are the four `vedanā`s … four `saññā`s … four intentions … four minds in the form `dhātu`?
+Of these, what are the four `vedanā`s … four `saññā`s … four intentions … four minds in the form `dhātu`?
 
 45.2 Cakkhuviññāṇaṁ, sotaviññāṇaṁ, manodhātu, manoviññāṇadhātu— imāni vuccanti “rūpadhātuyā cattāri cittāni”.  
 🚻⨀①🆎(cakkhu+viññāṇa) 🚻⨀①🆎(sota+viññāṇa) 🚺⨀①🆎(mano+dhātu) 🚺⨀①🆎(manoviññāṇa+dhātu) *️⃣🤟🚻⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(rūpa+dhātu) 🚻⨂①(catu) 🚻⨂①(citta)  
@@ -1163,7 +1188,7 @@ In the formless `dhātu` there are four `khandha`s, two bases, two `dhātu`s, th
 48.1 Tattha katame arūpadhātuyā cattāro khandhā?  
 ⏏️(tattha) ?(katame) 🚺⨀③🆎(arūpa+dhātu) 🚹⨂①(catu) 🚹⨂①(khandhā)  
 there | katame | formless state | four | collections  
-Therein, what are the four `khandha`s in the formless `dhātu`?
+Of these, what are the four `khandha`s in the formless `dhātu`?
 
 48.2 Vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho— ime vuccanti “arūpadhātuyā cattāro khandhā”.  
 🚹⨀①🆎(vedanā+khandha) 🚹⨀①🆎(saññā+khandha) 🚹⨀①🆎(saṅkhāra+khandha) 🚹⨀①🆎(viññāṇa+khandha) *️⃣🤟🚹⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(arūpa+dhātu) 🚹⨂①(catu) 🚹⨂①(khandhā)  
@@ -1173,7 +1198,7 @@ The `vedanā` `khandha`, the `saññā` `khandha`, the mental-construction `khan
 49.1 Tattha katamāni arūpadhātuyā dve āyatanāni?  
 ⏏️(tattha) ?(katamāni) 🚺⨀③🆎(arūpa+dhātu) ⚧⨂①(dvi) 🚻⨂①(āyatana)  
 there | katamāni | formless state | two | sense base  
-Therein, what are the two bases in the formless `dhātu`?
+Of these, what are the two bases in the formless `dhātu`?
 
 49.2 Manāyatanaṁ, dhammāyatanaṁ— imāni vuccanti “arūpadhātuyā dve āyatanāni”.  
 🚻⨀①🆎(manas+āyatana) 🚻⨀①🆎(dhamma+āyatana) *️⃣🤟🚻⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(arūpa+dhātu) ⚧⨂①(dvi) 🚻⨂①(āyatana)  
@@ -1183,7 +1208,7 @@ The mind base and the phenomena base—these are called the “two bases in the 
 50.1 Tattha katamā arūpadhātuyā dve dhātuyo?  
 ⏏️(tattha) ?(katamā) 🚺⨀③🆎(arūpa+dhātu) ⚧⨂①(dvi) 🚺⨂①(dhātu)  
 there | katamā | formless state | two | component  
-Therein, what are the two `dhātu`s in the formless `dhātu`?
+Of these, what are the two `dhātu`s in the formless `dhātu`?
 
 50.2 Manoviññāṇadhātu, dhammadhātu— imā vuccanti “arūpadhātuyā dve dhātuyo”.  
 🚺⨀①🆎(manoviññāṇa+dhātu) 🚺⨀①🆎(dhamma+dhātu) *️⃣🤟🚺⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(arūpa+dhātu) ⚧⨂①(dvi) 🚺⨂①(dhātu)  
@@ -1193,7 +1218,7 @@ The mind-consciousness `dhātu` and the phenomena `dhātu`—these are called th
 51.1 Tattha katamāni arūpadhātuyā tīṇi saccāni?  
 ⏏️(tattha) ?(katamāni) 🚺⨀③🆎(arūpa+dhātu) 🚻⨂①(ti) 🚻⨂①🔽(ya)(sacca)  
 there | katamāni | formless state | three | truth  
-Therein, what are the three realisations in the formless `dhātu`?
+Of these, what are the three realisations in the formless `dhātu`?
 
 51.2 Dukkhasaccaṁ, samudayasaccaṁ, maggasaccaṁ— imāni vuccanti “arūpadhātuyā tīṇi saccāni”.  
 🚻⨀①🆎(dukkha+sacca) 🚻⨀①🆎(samudaya+sacca) 🚻⨀①🆎(magga+sacca) *️⃣🤟🚻⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(arūpa+dhātu) 🚻⨂①(ti) 🚻⨂①🔽(ya)(sacca)  
@@ -1203,7 +1228,7 @@ The realisation of `dukkha`, the realisation of origin, and the realisation of t
 52.1 Tattha katamāni arūpadhātuyā ekādasindriyāni?  
 ⏏️(tattha) ?(katamāni) 🚺⨀③🆎(arūpa+dhātu) ⚧⨂①🆎(eka+dasa) 🚻⨂①(indriya)  
 there | katamāni | formless state | eleven | faculty  
-Therein, what are the eleven `indriya`s in the formless `dhātu`?
+Of these, what are the eleven `indriya`s in the formless `dhātu`?
 
 52.2 Manindriyaṁ, jīvitindriyaṁ, somanassindriyaṁ, upekkhindriyaṁ, saddhindriyaṁ, vīriyindriyaṁ, satindriyaṁ, samādhindriyaṁ, paññindriyaṁ, aññindriyaṁ, aññātāvindriyaṁ— imāni vuccanti “arūpadhātuyā ekādasindriyāni”.  
 🚻⨀①🆎(mano+indriya) 🚻⨀①🆎(jīvita+indriya) 🚻⨀①🆎(somanassa+indriya) 🚻⨀①🆎(upekkhā+indriya) 🚻⨀①🆎(saddhā+indriya) 🚻⨀①🆎(vīriya+indriya) 🚻⨀①🆎(sati+indriya) 🚻⨀①🆎(samādhi+indriya) 🚻⨀①🆎(paññā+indriya) 🚻⨀①🆎(aññā+indriya) 🚻⨀①🆎(aññātāvī+indriya) *️⃣🤟🚻⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(arūpa+dhātu) ⚧⨂①🆎(eka+dasa) 🚻⨂①(indriya)  
@@ -1213,7 +1238,7 @@ The mind `indriya`, the life `indriya`, the gladness `indriya`, the `upekkhā` `
 53.1 Tattha katame arūpadhātuyā aṭṭha hetū?  
 ⏏️(tattha) ?(katame) 🚺⨀③🆎(arūpa+dhātu) ⚧⨂①(aṭṭha) 🚹⨂①(hetu)  
 there | katame | formless state | eight | root  
-Therein, what are the eight roots in the formless `dhātu`?
+Of these, what are the eight roots in the formless `dhātu`?
 
 53.2 Tayo kusalahetū, dve akusalahetū, tayo abyākatahetū…pe… ime vuccanti “arūpadhātuyā aṭṭha hetū”.  
 🚹⨂①(ti) 🚹⨂①🆎(kusala+hetu) ⚧⨂①(dvi) 🚹⨂①(akusalahetu) 🚹⨂①(ti) 🚹⨂①🆎(abyākata+hetu) 🚹⨂②(pa) *️⃣🤟🚹⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(arūpa+dhātu) ⚧⨂①(aṭṭha) 🚹⨂①(hetu)  
@@ -1223,7 +1248,7 @@ Three wholesome roots, two unwholesome roots, and three indeterminate roots … 
 54.1 Tattha katame arūpadhātuyā tayo āhārā?  
 ⏏️(tattha) ?(katame) 🚺⨀③🆎(arūpa+dhātu) 🚹⨂①(ti) 🚹⨂①(āhāra)  
 there | katame | formless state | three | food  
-Therein, what are the three `āhāra`s in the formless `dhātu`?
+Of these, what are the three `āhāra`s in the formless `dhātu`?
 
 54.2 Phassāhāro, manosañcetanāhāro, viññāṇāhāro— ime vuccanti “arūpadhātuyā tayo āhārā”.  
 🚹⨀①🆎(phassa+āhāra) 🚹⨀①🆎(manosañcetanā+āhāra) 🚹⨀①🆎(viññāṇa+āhāra) *️⃣🤟🚹⨂①(ima) 🔴⨂🤟▶️(vacati) 🚺⨀③🆎(arūpa+dhātu) 🚹⨂①(ti) 🚹⨂①(āhāra)  
@@ -1233,7 +1258,7 @@ sustenance that is sense experience | sustenance that is mental intention | sust
 55.1 Tattha katamo arūpadhātuyā eko phasso?  
 ⏏️(tattha) ?(katamo) 🚺⨀③🆎(arūpa+dhātu) *️⃣🤟🚹⨀①(eka) 🚹⨀①(phassa)  
 there | katamo | formless state | a | contact  
-Therein, what is the one `phassa` in the formless `dhātu`?
+Of these, what is the one `phassa` in the formless `dhātu`?
 
 55.2 Manoviññāṇadhātusamphasso— ayaṁ vuccati “arūpadhātuyā eko phasso”.  
 🚺⨀①🆎(manoviññāṇa+dhātu) 🚹⨀①(samphassa) *️⃣🤟🚹⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀③🆎(arūpa+dhātu) *️⃣🤟🚹⨀①(eka) 🚹⨀①(phassa)  
@@ -1243,7 +1268,7 @@ Mind-consciousness-component `phassa`—this is called the “one `phassa` in th
 56.1 Tattha katamā arūpadhātuyā ekā vedanā…pe… ekā saññā…pe… ekā cetanā…pe… ekaṁ cittaṁ?  
 ⏏️(tattha) ?(katamā) 🚺⨀③🆎(arūpa+dhātu) *️⃣🤟🚺⨀①(eka) 🚺⨀①(vedanā) 🔵⨀👆▶️(pāti) *️⃣🤟🚺⨀①(eka) 🚺⨀①(saññā) 🔵⨀👆▶️(pāti) *️⃣🤟🚺⨀①(eka) 🚺⨀①(cetanā) 🔵⨀👆▶️(pāti) *️⃣🤟🚻⨀①(eka) 🚻⨀①(citta)  
 there | katamā | formless state | one | feeling | watches | one | apperception | watches | one | intending | watches | a | mind  
-Therein, what is the one `vedanā` … one `saññā` … one intention … one mind in the formless `dhātu`?
+Of these, what is the one `vedanā` … one `saññā` … one intention … one mind in the formless `dhātu`?
 
 56.2 Manoviññāṇadhātu— idaṁ vuccati “arūpadhātuyā ekaṁ cittaṁ”.  
 🚺⨀①🆎(manoviññāṇa+dhātu) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀③🆎(arūpa+dhātu) *️⃣🤟🚻⨀①(eka) 🚻⨀①(citta)  
@@ -1269,7 +1294,7 @@ In the unincluded there are four `khandha`s, two bases, two `dhātu`s, two reali
 59.1 Tattha katame apariyāpanne cattāro khandhā?  
 ⏏️(tattha) ?(katame) 🚹⨂②(apariyāpanna) 🚹⨂①(catu) 🚹⨂①(khandhā)  
 there | katame | unincluded | four | collections  
-Therein, what are the four `khandha`s in the unincluded?
+Of these, what are the four `khandha`s in the unincluded?
 
 59.2 Vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho— ime vuccanti “apariyāpanne cattāro khandhā”.  
 🚹⨀①🆎(vedanā+khandha) 🚹⨀①🆎(saññā+khandha) 🚹⨀①🆎(saṅkhāra+khandha) 🚹⨀①🆎(viññāṇa+khandha) *️⃣🤟🚹⨂①(ima) 🔴⨂🤟▶️(vacati) 🚹⨂②(apariyāpanna) 🚹⨂①(catu) 🚹⨂①(khandhā)  
@@ -1279,7 +1304,7 @@ The `vedanā` `khandha`, the `saññā` `khandha`, the mental-construction `khan
 60.1 Tattha katamāni apariyāpanne dve āyatanāni?  
 ⏏️(tattha) ?(katamāni) 🚹⨂②(apariyāpanna) ⚧⨂①(dvi) 🚻⨂①(āyatana)  
 there | katamāni | unincluded | two | sense base  
-Therein, what are the two bases in the unincluded?
+Of these, what are the two bases in the unincluded?
 
 60.2 Manāyatanaṁ, dhammāyatanaṁ— imāni vuccanti “apariyāpanne dve āyatanāni”.  
 🚻⨀①🆎(manas+āyatana) 🚻⨀①🆎(dhamma+āyatana) *️⃣🤟🚻⨂①(ima) 🔴⨂🤟▶️(vacati) 🚻⨂②(apariyāpanna) ⚧⨂①(dvi) 🚻⨂①(āyatana)  
@@ -1289,7 +1314,7 @@ The mind base and the phenomena base—these are called the “two bases in the 
 61.1 Tattha katamā apariyāpanne dve dhātuyo?  
 ⏏️(tattha) ?(katamā) 🚹⨂②(apariyāpanna) ⚧⨂①(dvi) 🚺⨂①(dhātu)  
 there | katamā | unincluded | two | component  
-Therein, what are the two `dhātu`s in the unincluded?
+Of these, what are the two `dhātu`s in the unincluded?
 
 61.2 Manoviññāṇadhātu, dhammadhātu— imā vuccanti “apariyāpanne dve dhātuyo”.  
 🚺⨀①🆎(manoviññāṇa+dhātu) 🚺⨀①🆎(dhamma+dhātu) *️⃣🤟🚺⨂①(ima) 🔴⨂🤟▶️(vacati) 🚹⨂②(apariyāpanna) ⚧⨂①(dvi) 🚺⨂①(dhātu)  
@@ -1299,7 +1324,7 @@ The mind-consciousness `dhātu` and the phenomena `dhātu`—these are called th
 62.1 Tattha katamāni apariyāpanne dve saccāni?  
 ⏏️(tattha) ?(katamāni) 🚹⨂②(apariyāpanna) ⚧⨂①(dvi) 🚻⨂①🔽(ya)(sacca)  
 there | katamāni | unincluded | two | truth  
-Therein, what are the two realisations in the unincluded?
+Of these, what are the two realisations in the unincluded?
 
 62.2 Maggasaccaṁ, nirodhasaccaṁ— imāni vuccanti “apariyāpanne dve saccāni”.  
 🚻⨀①🆎(magga+sacca) 🚻⨀①🆎(nirodha+sacca) *️⃣🤟🚻⨂①(ima) 🔴⨂🤟▶️(vacati) 🚻⨂②(apariyāpanna) ⚧⨂①(dvi) 🚻⨂①🔽(ya)(sacca)  
@@ -1309,7 +1334,7 @@ The realisation of the `magga` and the realisation of `nirodha`—these are call
 63.1 Tattha katamāni apariyāpanne dvādasindriyāni?  
 ⏏️(tattha) ?(katamāni) 🚹⨂②(apariyāpanna) ⚧⨂①🆎(dve+dasa) 🚻⨂①(indriya)  
 there | katamāni | unincluded | twelve | faculty  
-Therein, what are the twelve `indriya`s in the unincluded?
+Of these, what are the twelve `indriya`s in the unincluded?
 
 63.2 Manindriyaṁ, jīvitindriyaṁ, somanassindriyaṁ, upekkhindriyaṁ, saddhindriyaṁ, vīriyindriyaṁ, satindriyaṁ, samādhindriyaṁ, paññindriyaṁ, anaññātaññassāmītindriyaṁ, aññindriyaṁ, aññātāvindriyaṁ— imāni vuccanti “apariyāpanne dvādasindriyāni”.  
 🚻⨀①🆎(mano+indriya) 🚻⨀①🆎(jīvita+indriya) 🚻⨀①🆎(somanassa+indriya) 🚻⨀①🆎(upekkhā+indriya) 🚻⨀①🆎(saddhā+indriya) 🚻⨀①🆎(vīriya+indriya) 🚻⨀①🆎(sati+indriya) 🚻⨀①🆎(samādhi+indriya) 🚻⨀①🆎(paññā+indriya) 🚻⨀①🆎(anaññātaññassāmīti+indriya) 🚻⨀①🆎(aññā+indriya) 🚻⨀①🆎(aññātāvī+indriya) *️⃣🤟🚻⨂①(ima) 🔴⨂🤟▶️(vacati) 🚻⨂②(apariyāpanna) ⚧⨂①🆎(dve+dasa) 🚻⨂①(indriya)  
@@ -1319,7 +1344,7 @@ The mind `indriya`, the life `indriya`, the gladness `indriya`, the `upekkhā` `
 64.1 Tattha katame apariyāpanne cha hetū?  
 ⏏️(tattha) ?(katame) 🚹⨂②(apariyāpanna) ⚧⨂①(cha) 🚹⨂①(hetu)  
 there | katame | unincluded | six | root  
-Therein, what are the six roots in the unincluded?
+Of these, what are the six roots in the unincluded?
 
 64.2 Tayo kusalahetū, tayo abyākatahetū.  
 🚹⨂①(ti) 🚹⨂①🆎(kusala+hetu) 🚹⨂①(ti) 🚹⨂①🆎(abyākata+hetu)  
@@ -1329,7 +1354,7 @@ Three wholesome roots and three indeterminate roots.
 65.1 Tattha katame tayo kusalahetū?  
 ⏏️(tattha) ?(katame) 🚹⨂①(ti) 🚹⨂①🆎(kusala+hetu)  
 there | katame | three | wholesome cause  
-Therein, what are the three wholesome roots?
+Of these, what are the three wholesome roots?
 
 65.2 Alobho kusalahetu, adoso kusalahetu, amoho kusalahetu— ime tayo kusalahetū.  
 🚹⨀①🆎(na+lobha) 🚹⨀①🆎(kusala+hetu) 🚹⨀①🆎(na+dosa) 🚹⨀①🆎(kusala+hetu) 🚹⨀①🆎(na+moha) 🚹⨀①🆎(kusala+hetu) *️⃣🤟🚹⨂①(ima) 🚹⨂①(ti) 🚹⨂①🆎(kusala+hetu)  
@@ -1339,7 +1364,7 @@ Non-greed is a wholesome root, non-hatred is a wholesome root, and non-delusion 
 66.1 Tattha katame tayo abyākatahetū?  
 ⏏️(tattha) ?(katame) 🚹⨂①(ti) 🚹⨂①🆎(abyākata+hetu)  
 there | katame | three | indeterminate cause  
-Therein, what are the three indeterminate roots?
+Of these, what are the three indeterminate roots?
 
 66.2 Kusalānaṁ dhammānaṁ vipākato alobho, adoso, amoho— ime tayo abyākatahetū.  
 🚹⨂④(kusala) 🚹⨂④(dhamma) 🚹⨂⑤(vipāka) 🚹⨀①🆎(na+lobha) 🚹⨀①🆎(na+dosa) 🚹⨀①🆎(na+moha) *️⃣🤟🚹⨂①(ima) 🚹⨂①(ti) 🚹⨂①🆎(abyākata+hetu)  
@@ -1354,7 +1379,7 @@ These are called the “six roots in the unincluded”.
 67.1 Tattha katame apariyāpanne tayo āhārā?  
 ⏏️(tattha) ?(katame) 🚹⨂②(apariyāpanna) 🚹⨂①(ti) 🚹⨂①(āhāra)  
 there | katame | unincluded | three | food  
-Therein, what are the three `āhāra`s in the unincluded?
+Of these, what are the three `āhāra`s in the unincluded?
 
 67.2 Phassāhāro, manosañcetanāhāro, viññāṇāhāro— ime vuccanti “apariyāpanne tayo āhārā”.  
 🚹⨀①🆎(phassa+āhāra) 🚹⨀①🆎(manosañcetanā+āhāra) 🚹⨀①🆎(viññāṇa+āhāra) *️⃣🤟🚹⨂①(ima) 🔴⨂🤟▶️(vacati) 🚹⨂②(apariyāpanna) 🚹⨂①(ti) 🚹⨂①(āhāra)  
@@ -1364,7 +1389,7 @@ sustenance that is sense experience | sustenance that is mental intention | sust
 68.1 Tattha katamo apariyāpanne eko phasso?  
 ⏏️(tattha) ?(katamo) 🚹⨂②(apariyāpanna) *️⃣🤟🚹⨀①(eka) 🚹⨀①(phassa)  
 there | katamo | unincluded | a | contact  
-Therein, what is the one `phassa` in the unincluded?
+Of these, what is the one `phassa` in the unincluded?
 
 68.2 Manoviññāṇadhātusamphasso— ayaṁ vuccati “apariyāpanne eko phasso”.  
 🚺⨀①🆎(manoviññāṇa+dhātu) 🚹⨀①(samphassa) *️⃣🤟🚹⨀①(ima) 🔴⨀🤟▶️(vacati) 🚹⨀⑦(apariyāpanna) *️⃣🤟🚹⨀①(eka) 🚹⨀①(phassa)  
@@ -1374,7 +1399,7 @@ Mind-consciousness-component `phassa`—this is called the “one `phassa` in th
 69.1 Tattha katamā apariyāpanne ekā vedanā…pe… ekā saññā…pe… ekā cetanā…pe… ekaṁ cittaṁ?  
 ⏏️(tattha) ?(katamā) 🚹⨂②(apariyāpanna) *️⃣🤟🚺⨂①(eka) 🚺⨂①(vedanā) 🚹⨂②(pa) *️⃣🤟🚺⨂①(eka) 🚺⨂①(saññā) 🚹⨂②(pa) *️⃣🤟🚺⨂①(eka) 🚺⨂①(cetanā) 🚹⨂②(pa) *️⃣🤟🚹⨀②(eka) 🚹⨀②(citta)  
 there | katamā | unincluded | a | feeling | drinking | a | apperception | drinking | a | intending | drinking | a | mind  
-Therein, what is the one `vedanā` … one `saññā` … one intention … one mind in the unincluded?
+Of these, what is the one `vedanā` … one `saññā` … one intention … one mind in the unincluded?
 
 69.2 Manoviññāṇadhātu— idaṁ vuccati “apariyāpanne ekaṁ cittaṁ”.  
 🚺⨀①🆎(manoviññāṇa+dhātu) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀⑦(apariyāpanna) *️⃣🤟🚻⨀①(eka) 🚻⨀①(citta)  
@@ -1403,7 +1428,7 @@ Sixteen `dhātu`s are included in the sensual `dhātu`; two `dhātu`s may be inc
 
 The realisation of origin is included in the sensual `dhātu`; two realisations are not included in the sensual `dhātu`; the realisation of `dukkha` may be included in the sensual `dhātu` or may not be included in the sensual `dhātu`.
 
-Ten `indriya`s are included in the sensual `dhātu`; three `indriya`s are not included in the sensual `dhātu`; nine `indriya`s may be included in the sensual `dhātu` or may not be included in the sensual `dhātu`.
+Ten `indriya`s (faculty) are included in the sensual `dhātu`; three `indriya`s are not included in the sensual `dhātu`; nine `indriya`s may be included in the sensual `dhātu` or may not be included in the sensual `dhātu`.
 
 Three unwholesome roots are included in the sensual `dhātu`; six roots may be included in the sensual `dhātu` or may not be included in the sensual `dhātu`.
 
@@ -1411,7 +1436,7 @@ Edible `āhāra` is included in the sensual `dhātu`; three `āhāra`s may be in
 
 Six contacts are included in the sensual `dhātu`; mind-consciousness-component `phassa` may be included in the sensual `dhātu` or may not be included in the sensual `dhātu`.
 
-Six `vedanā`s … six `saññā`s … six intentions … six minds are included in the sensual `dhātu`; the mind-consciousness `dhātu` may be included in the sensual `dhātu` or may not be included in the sensual `dhātu`.
+Six `vedanā`s … six `saññā`s (apperception) … six intentions … six minds are included in the sensual `dhātu`; the mind-consciousness `dhātu` may be included in the sensual `dhātu` or may not be included in the sensual `dhātu`.
 
 #### The form component
 
@@ -1949,7 +1974,7 @@ Six `vedanā`s … six `saññā`s … six intentions … six minds are included
 
 At the moment of rebirth in the sensuality `dhātu`, how many `khandha`s become manifest … how many minds become manifest?
 
-At the moment of rebirth in the sensuality `dhātu`, for all five `khandha`s become manifest; for some eleven bases become manifest; for some ten bases become manifest; for some another ten bases become manifest; for some nine bases become manifest; for some seven bases become manifest; for some eleven `dhātu`s become manifest; for some ten `dhātu`s become manifest; for some another ten `dhātu`s become manifest; for some nine `dhātu`s become manifest; for some seven `dhātu`s become manifest; for all one realisation becomes manifest; for some fourteen `indriya`s become manifest; for some thirteen `indriya`s become manifest; for some another thirteen `indriya`s become manifest; for some twelve `indriya`s become manifest; for some ten `indriya`s become manifest; for some nine `indriya`s become manifest; for some another nine `indriya`s become manifest; for some eight `indriya`s become manifest; for some another eight `indriya`s become manifest; for some seven `indriya`s become manifest; for some five `indriya`s become manifest; for some four `indriya`s become manifest; for some three roots become manifest; for some two roots become manifest; for some rootless `dhātu`s become manifest; for all four `āhāra`s become manifest; for all one `phassa` becomes manifest; for all one `vedanā` … one `saññā` … one intention … one mind becomes manifest.
+At the moment of rebirth in the sensuality `dhātu`, for all five `khandha`s become manifest; for some eleven bases become manifest; for some ten bases become manifest; for some another ten bases become manifest; for some nine bases become manifest; for some seven bases become manifest; for some eleven `dhātu`s become manifest; for some ten `dhātu`s become manifest; for some another ten `dhātu`s become manifest; for some nine `dhātu`s become manifest; for some seven `dhātu`s become manifest; for all one realisation becomes manifest; for some fourteen `indriya`s (faculty) become manifest; for some thirteen `indriya`s become manifest; for some another thirteen `indriya`s become manifest; for some twelve `indriya`s become manifest; for some ten `indriya`s become manifest; for some nine `indriya`s become manifest; for some another nine `indriya`s become manifest; for some eight `indriya`s become manifest; for some another eight `indriya`s become manifest; for some seven `indriya`s become manifest; for some five `indriya`s become manifest; for some four `indriya`s become manifest; for some three roots become manifest; for some two roots become manifest; for some rootless `dhātu`s become manifest; for all four `āhāra`s become manifest; for all one `phassa` becomes manifest; for all one `vedanā` … one `saññā` (apperception) … one intention … one mind becomes manifest.
 
 (1008.)
 
@@ -3062,21 +3087,21 @@ The mind-consciousness `dhātu`—at the moment of rebirth in the formless `dhā
 
 Sense-sphere phenomena, non-sense-sphere phenomena, form-sphere phenomena, non-form-sphere phenomena, formless-sphere phenomena, non-formless-sphere phenomena, included phenomena, unincluded phenomena.
 
-Which phenomena are sense-sphere? Setting the Avīci hell as the lower limit and taking within it the Paranimmitavasavattī devas as the upper limit—whatever `khandha`s, `dhātu`s, and bases range therein and are included therein: `rūpa`, `vedanā`, `saññā`, `saṅkhāra`s, `viññāṇa`—these phenomena are sense-sphere.
+Which phenomena are sense-sphere? Setting the Avīci hell as the lower limit and taking within it the Paranimmitavasavattī devas as the upper limit—whatever `khandha`s, `dhātu`s, and bases range here and are included here: `rūpa`, `vedanā`, `saññā` (apperception), `saṅkhāra`s (mental construction), `viññāṇa`—these phenomena are sense-sphere.
 
 Which phenomena are non-sense-sphere? Form-sphere, formless-sphere, and unincluded—these phenomena are non-sense-sphere.
 
-Which phenomena are form-sphere? Setting the Brahmā world as the lower limit and taking within it the Akaniṭṭha devas as the upper limit—whatever mind and mental-factor phenomena of one in attainment, or reborn there, or dwelling pleasantly in this present life range therein and are included therein—these phenomena are form-sphere.
+Which phenomena are form-sphere? Setting the Brahmā world as the lower limit and taking within it the Akaniṭṭha devas as the upper limit—whatever mind and mental-factor phenomena of one in attainment, or reborn there, or dwelling pleasantly in this present life range here and are included here—these phenomena are form-sphere.
 
 Which phenomena are non-form-sphere? Sense-sphere, formless-sphere, and unincluded—these phenomena are non-form-sphere.
 
-Which phenomena are formless-sphere? Setting the devas reborn in the base of infinite space as the lower limit and taking within it the devas reborn in the base of neither `saññā` nor non-apperception as the upper limit—whatever mind and mental-factor phenomena of one in attainment, or reborn there, or dwelling pleasantly in this present life range therein and are included therein—these phenomena are formless-sphere.
+Which phenomena are formless-sphere? Setting the devas reborn in the base of infinite space as the lower limit and taking within it the devas reborn in the base of neither `saññā` nor non-apperception as the upper limit—whatever mind and mental-factor phenomena of one in attainment, or reborn there, or dwelling pleasantly in this present life range here and are included here—these phenomena are formless-sphere.
 
 Which phenomena are non-formless-sphere? Sense-sphere, form-sphere, and unincluded—these phenomena are non-formless-sphere.
 
-Which phenomena are included? Wholesome, unwholesome, and indeterminate phenomena subject to ferments—sense-sphere, form-sphere, and formless-sphere—the `rūpa` `khandha`, the `vedanā` `khandha`, the `saññā` `khandha`, the `saṅkhāra` `khandha`, the `viññāṇa` `khandha`: these phenomena are included.
+Which phenomena are included? Wholesome, unwholesome, and indeterminate phenomena subject to `āsava`s—sense-sphere, form-sphere, and formless-sphere—the `rūpa` `khandha`, the `vedanā` `khandha`, the `saññā` `khandha`, the `saṅkhāra` `khandha`, the `viññāṇa` `khandha`: these phenomena are included.
 
-Which phenomena are unincluded? The paths, the fruits of the paths, and the unconstructed `dhātu`—these phenomena are unincluded.
+Which phenomena are unincluded? The paths, the fruits of the paths, and the `asaṅkhata` (unconstructed) `dhātu`—these phenomena are unincluded.
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (1020.)
@@ -3136,7 +3161,7 @@ Which phenomena are sense-sphere?
 167.2 Heṭṭhato avīcinirayaṁ pariyantaṁ karitvā, uparito paranimmitavasavattī deve antokaritvā, yaṁ etasmiṁ antare etthāvacarā ettha pariyāpannā khandhadhātuāyatanā; rūpaṁ, vedanā, saññā, saṅkhārā, viññāṇaṁ— ime dhammā kāmāvacarā.  
 ⏏️(heṭṭhato) 🚹⨀②🆎(avīci+niraya) 🚹⨀②(pariyanta) 🔽(tvā)(karoti) 🚺⨀⑤(upari) 🚺⨀①🆎(para+nimmita+vasa+vattī) 🚹⨀⑦(deva) 🔽(tvā)(antokaritvā) *️⃣🤟🚻⨀①(ya) *️⃣🤟🚻⨀⑦(eta) 🚻⨀⑦(antara) ⏏️(ettha) 🚺⨀①(avacara) ⏏️(ettha) 🚺⨀①🔽(na)(pariyāpanna) 🚻⨂①🆎(khandha+dhātu+āyatana) 🚻⨀①(rūpa) 🚺⨀①(vedanā) 🚺⨀①(saññā) 🚺⨀①(saṅkhāra) 🚻⨀①(viññāṇa) *️⃣🤟🚻⨂①(ima) 🚻⨂①(dhamma) 🚻⨂①🆎(kāma+avacara)  
 below | Avīci hell | end | having done | from above | who wield power over the creations | deva | having included | which | in this | space between | here | accustomed | here | comprehensive | collections | form | feeling | apperception | mental construction | consciousness | this | phenomenon | related to the realm of sense  
-Setting the Avīci hell as the lower limit and taking within it the Paranimmitavasavattī devas as the upper limit—whatever `khandha`s, `dhātu`s, and bases range therein and are included therein: `rūpa`, `vedanā`, `saññā`, `saṅkhāra`s, `viññāṇa`—these phenomena are sense-sphere.
+Setting the Avīci hell as the lower limit and taking within it the Paranimmitavasavattī devas as the upper limit—whatever `khandha`s, `dhātu`s, and bases range here and are included here: `rūpa`, `vedanā`, `saññā`, `saṅkhāra`s, `viññāṇa`—these phenomena are sense-sphere.
 
 168.1 Katame dhammā na kāmāvacarā?  
 ?(Katame) 🚹⨂①(dhamma) ⏏️(na) 🚹⨂①🆎(kāma+avacara)  
@@ -3156,7 +3181,7 @@ Which phenomena are form-sphere?
 169.2 Heṭṭhato brahmalokaṁ pariyantaṁ karitvā, uparito akaniṭṭhe deve antokaritvā, yaṁ etasmiṁ antare etthāvacarā ettha pariyāpannā samāpannassa vā upapannassa vā diṭṭhadhammasukhavihārissa vā cittacetasikā dhammā— ime dhammā rūpāvacarā.  
 ⏏️(heṭṭhato) 🚹⨀②🆎(brahma+loka) 🚹⨀②(pariyanta) 🔽(tvā)(karoti) 🚺⨀⑤(upari) 🚹⨀⑦(akaniṭṭha) 🚹⨀⑦(deva) 🔽(tvā)(antokaritvā) *️⃣🤟🚻⨀①(ya) *️⃣🤟🚻⨀⑦(eta) 🚻⨀⑦(antara) ⏏️(ettha) 🚺⨀①(avacara) ⏏️(ettha) 🚺⨀①🔽(na)(pariyāpanna) 🚹⨀④🔽(na)(samāpanna) ⏏️(vā) 🚹⨀④🔽(na)(upapanna) ⏏️(vā) 🚹⨀⓪🆎(diṭṭha+dhamma) 🚻⨀⑥🆎(sukha+vihārī) ⏏️(vā) 🚻⨂①🆎(citta+cetasika) 🚻⨂①(dhamma) *️⃣🤟🚻⨂①(ima) 🚻⨂①(dhamma) 🚻⨂①🆎(rūpa+avacara)  
 below | Brahma's realm | end | having done | from above | Akaniṭṭha | deva | having included | which | in this | space between | here | accustomed | here | comprehensive | entered | or | arose | or | who has seen the Dhamma | who lives at ease | or | mind and mind states | phenomenon | this | phenomenon | related to the realm of form  
-Setting the Brahmā world as the lower limit and taking within it the Akaniṭṭha devas as the upper limit—whatever mind and mental-factor phenomena of one in attainment, or reborn there, or dwelling pleasantly in this present life range therein and are included therein—these phenomena are form-sphere.
+Setting the Brahmā world as the lower limit and taking within it the Akaniṭṭha devas as the upper limit—whatever mind and mental-factor phenomena of one in attainment, or reborn there, or dwelling pleasantly in this present life range here and are included here—these phenomena are form-sphere.
 
 170.1 Katame dhammā na rūpāvacarā?  
 ?(Katame) 🚹⨂①(dhamma) ⏏️(na) 🚹⨂①🆎(rūpa+avacara)  
@@ -3176,7 +3201,7 @@ Which phenomena are formless-sphere?
 171.2 Heṭṭhato ākāsānañcāyatanūpage deve pariyantaṁ karitvā, uparito nevasaññānāsaññāyatanūpage deve antokaritvā, yaṁ etasmiṁ antare etthāvacarā ettha pariyāpannā samāpannassa vā upapannassa vā diṭṭhadhammasukhavihārissa vā cittacetasikā dhammā— ime dhammā arūpāvacarā.  
 ⏏️(heṭṭhato) 🚹⨂②🆎(ākāsānañcāyatana+upaga) 🚹⨂②(deva) 🚹⨀②(pariyanta) 🔽(tvā)(karoti) 🚺⨀⑤(upari) 🚹⨀⑦🆎(na+eva+saññā+na+asaññā+āyatana+upaga) 🚹⨀⑦(deva) 🔽(tvā)(antokaritvā) *️⃣🤟🚻⨀①(ya) *️⃣🤟🚻⨀⑦(eta) 🚻⨀⑦(antara) ⏏️(ettha) 🚺⨀①(avacara) ⏏️(ettha) 🚺⨀①🔽(na)(pariyāpanna) 🚹⨀④🔽(na)(samāpanna) ⏏️(vā) 🚹⨀④🔽(na)(upapanna) ⏏️(vā) 🚹⨀⓪🆎(diṭṭha+dhamma) 🚻⨀⑥🆎(sukha+vihārī) ⏏️(vā) 🚻⨂①🆎(citta+cetasika) 🚻⨂①(dhamma) *️⃣🤟🚻⨂①(ima) 🚻⨂①(dhamma) 🚻⨂①🆎(arūpa+avacara)  
 below | ākāsānañcāyatanūpagas | deva | end | having done | from above | gone to the dimension of neither | deva | having included | which | in this | space between | here | accustomed | here | comprehensive | entered | or | arose | or | who has seen the Dhamma | who lives at ease | or | mind and mind states | phenomenon | this | phenomenon | related to the formless realm  
-Setting the devas reborn in the base of infinite space as the lower limit and taking within it the devas reborn in the base of neither `saññā` nor non-apperception as the upper limit—whatever mind and mental-factor phenomena of one in attainment, or reborn there, or dwelling pleasantly in this present life range therein and are included therein—these phenomena are formless-sphere.
+Setting the devas reborn in the base of infinite space as the lower limit and taking within it the devas reborn in the base of neither `saññā` nor non-apperception as the upper limit—whatever mind and mental-factor phenomena of one in attainment, or reborn there, or dwelling pleasantly in this present life range here and are included here—these phenomena are formless-sphere.
 
 172.1 Katame dhammā na arūpāvacarā?  
 ?(Katame) 🚹⨂①(dhamma) ⏏️(na) 🚹⨂①🆎(arūpa+avacara)  
@@ -3196,7 +3221,7 @@ Which phenomena are included?
 173.2 Sāsavā kusalākusalābyākatā dhammā kāmāvacarā, rūpāvacarā, arūpāvacarā, rūpakkhandho, vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho— ime dhammā pariyāpannā.  
 🚹⨂①🆎(sa+āsava) 🚹⨂①🆎(kusala+akusala) 🚹⨂①🔽(ta)(byākata) 🚹⨂①(dhamma) 🚹⨂①🆎(kāma+avacara) 🚹⨂①🆎(rūpa+avacara) 🚹⨂①🆎(arūpa+avacara) 🚹⨀①🆎(rūpa+khandha) 🚹⨀①🆎(vedanā+khandha) 🚹⨀①🆎(saññā+khandha) 🚹⨀①🆎(saṅkhāra+khandha) 🚹⨀①🆎(viññāṇa+khandha) *️⃣🤟🚹⨂①(ima) 🚹⨂①(dhamma) 🚹⨂①🔽(na)(pariyāpanna)  
 with defilement | skilful and unskilful | answered | phenomenon | related to the realm of sense | related to the realm of form | related to the formless realm | material collection | collection of felt experience | collection of apperception | collection of mental activity | collection of consciousness | this | phenomenon | comprehensive  
-Wholesome, unwholesome, and indeterminate phenomena subject to ferments—sense-sphere, form-sphere, and formless-sphere—the `rūpa` `khandha`, the `vedanā` `khandha`, the `saññā` `khandha`, the `saṅkhāra` `khandha`, the `viññāṇa` `khandha`: these phenomena are included.
+Wholesome, unwholesome, and indeterminate phenomena subject to `āsava`s—sense-sphere, form-sphere, and formless-sphere—the `rūpa` `khandha`, the `vedanā` `khandha`, the `saññā` `khandha`, the `saṅkhāra` `khandha`, the `viññāṇa` `khandha`: these phenomena are included.
 
 174.1 Katame dhammā apariyāpannā?  
 ?(Katame) 🚹⨂①(dhamma) 🚹⨂①(apariyāpanna)  
@@ -3206,7 +3231,7 @@ Which phenomena are unincluded?
 174.2 Maggā ca, maggaphalāni ca, asaṅkhatā ca dhātu— ime dhammā apariyāpannā.  
 🚹⨂①(magga) ⏏️(ca) 🚻⨂①🆎(magga+phala) ⏏️(ca) 🚻⨂①🔽(ta)🆎(na+saṅkhata) ⏏️(ca) 🚺⨀①(dhātu) *️⃣🤟🚹⨂①(ima) 🚹⨂①(dhamma) 🚹⨂①(apariyāpanna)  
 path | and | path and fruition | and | unconstructed | and | component | this | phenomenon | unincluded  
-The paths, the fruits of the paths, and the unconstructed `dhātu`—these phenomena are unincluded.
+The paths, the fruits of the paths, and the `asaṅkhata` (unconstructed) `dhātu`—these phenomena are unincluded.
 </TabItem>
 </Tabs>
 
@@ -3278,7 +3303,7 @@ Having cultivated the second `jhāna` to a superior degree, where are they rebor
 
 Having cultivated the third `jhāna` to a limited degree, where are they reborn? Having cultivated the third `jhāna` to a limited degree, they are reborn in the company of the devas of Limited Glory. What is their lifespan? Sixteen aeons.
 
-Having cultivated the third `jhāna` to a middling degree, where are they reborn? Having cultivated the third `jhāna` to a middling degree, they are reborn in the company of the devas of `appamaññā` (immeasurable) Glory. What is their lifespan? Thirty-two aeons.
+Having cultivated the third `jhāna` to a middling degree, where are they reborn? Having cultivated the third `jhāna` to a middling degree, they are reborn in the company of the devas of `Appamāṇasubhā` (Measureless Glory). What is their lifespan? Thirty-two aeons.
 
 Having cultivated the third `jhāna` to a superior degree, where are they reborn? Having cultivated the third `jhāna` to a superior degree, they are reborn in the company of the devas of Refulgent Glory. What is their lifespan? Sixty-four aeons.
 
@@ -3310,7 +3335,7 @@ What is the lifespan of the deva who have reached the base of neither-appercepti
 
 (1029.)
 
-Raised up by the power of merit,  
+Raised up by the power of `puñña` (beneficial action),  
 having gone to the sensual and `rūpa` realms;  
 even having reached the summit of `bhava` (existence),  
 they return again to a bad destination.
@@ -3327,8 +3352,8 @@ develop the supreme `magga`.
 
 Having developed the pure `magga`  
 that plunges into `nibbāna` (extinguishment),  
-having fully understood all ferments,  
-they attain final Nibbāna, free of ferments.
+having fully understood all `āsava`s (defilements),  
+they attain final Nibbāna, free of `āsava`s.
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 #### 18.6.1 Uppādakakamma
@@ -4026,7 +4051,7 @@ Having cultivated the third `jhāna` to a middling degree, where are they reborn
 196.2 Tatiyaṁ jhānaṁ majjhimaṁ bhāvetvā appamāṇasubhānaṁ devānaṁ sahabyataṁ upapajjanti.  
 🚻⨀①(tatiya) 🚻⨀①(jhāna) 🚻⨀①(majjhima) 🔽(tvā)(bhāveti) 🚻⨂④🆎(appamāṇa+subha) 🚹⨂④(deva) 🚺⨀②🔽(tā)(sahabyatā) 🟢⨂🤟▶️(upapajjati)  
 third | mental disposition | middle | having cultivated | of appamāṇasubha | deva | companionship | is reborn  
-Having cultivated the third `jhāna` to a middling degree, they are reborn in the company of the devas of `appamaññā` (immeasurable) Glory.
+Having cultivated the third `jhāna` to a middling degree, they are reborn in the company of the devas of `Appamāṇasubhā` (Measureless Glory).
 
 196.3 Tesaṁ kittakaṁ āyuppamāṇaṁ?  
 *️⃣🤟🚹⨂④(ta) ?(kittakaṁ) 🚻⨀①🆎(āyu+pamāṇa)  
@@ -4273,7 +4298,7 @@ Sixteen `dhātu`s are to be directly known and to be fully understood; they are 
 
 The realisation of the origin is to be directly known, to be fully understood, and to be abandoned; it is neither to be developed nor to be realised. The realisation of the `magga` is to be directly known, to be fully understood, and to be developed; it is neither to be abandoned nor to be realised. The realisation of `nirodha` is to be directly known, to be fully understood, and to be realised; it is neither to be abandoned nor to be developed. The realisation of `dukkha` is to be directly known and to be fully understood; it may be to be abandoned, is not to be developed, is not to be realised, or may be not to be abandoned.
 
-Nine `indriya`s are to be directly known and to be fully understood; they are neither to be abandoned, nor to be developed, nor to be realised. The `indriya` of `domanassa` is to be directly known, to be fully understood, and to be abandoned; it is neither to be developed nor to be realised. The `indriya` of knowing what was unknown is to be directly known, to be fully understood, and to be developed; it is neither to be abandoned nor to be realised. The `indriya` of final knowledge is to be directly known and to be fully understood; it is not to be abandoned, may be to be developed, or may be to be realised. The `indriya` of one who has final knowledge is to be directly known, to be fully understood, and to be realised; it is neither to be abandoned nor to be developed. Three `indriya`s are to be directly known and to be fully understood; they are not to be abandoned, may be to be developed, may be to be realised, or may be not to be developed and to be realised. Six `indriya`s are to be directly known and to be fully understood; they may be to be abandoned, may be to be developed, may be to be realised, or may be neither to be abandoned, nor to be developed, nor to be realised.
+Nine `indriya`s (faculty) are to be directly known and to be fully understood; they are neither to be abandoned, nor to be developed, nor to be realised. The `indriya` of `domanassa` is to be directly known, to be fully understood, and to be abandoned; it is neither to be developed nor to be realised. The `indriya` of knowing what was unknown is to be directly known, to be fully understood, and to be developed; it is neither to be abandoned nor to be realised. The `indriya` of final knowledge is to be directly known and to be fully understood; it is not to be abandoned, may be to be developed, or may be to be realised. The `indriya` of one who has final knowledge is to be directly known, to be fully understood, and to be realised; it is neither to be abandoned nor to be developed. Three `indriya`s are to be directly known and to be fully understood; they are not to be abandoned, may be to be developed, may be to be realised, or may be not to be developed and to be realised. Six `indriya`s are to be directly known and to be fully understood; they may be to be abandoned, may be to be developed, may be to be realised, or may be neither to be abandoned, nor to be developed, nor to be realised.
 
 The three unwholesome roots are to be directly known, to be fully understood, and to be abandoned; they are neither to be developed nor to be realised. The three wholesome roots are to be directly known and to be fully understood; they are not to be abandoned, may be to be developed, are not to be realised, or may be not to be developed. The three indeterminate roots are to be directly known and to be fully understood; they are neither to be abandoned nor to be developed; they may be to be realised, or may be not to be realised.
 
@@ -4281,7 +4306,7 @@ Edible `āhāra` is to be directly known and to be fully understood; it is neith
 
 Six contacts are to be directly known and to be fully understood; they are neither to be abandoned, nor to be developed, nor to be realised. `phassa` of the mind-consciousness `dhātu` is to be directly known and to be fully understood; it may be to be abandoned, may be to be developed, may be to be realised, or may be neither to be abandoned, nor to be developed, nor to be realised.
 
-Six `vedanā`s … six `saññā`s … six intentions … six minds are to be directly known and to be fully understood; they are neither to be abandoned, nor to be developed, nor to be realised. The mind-consciousness `dhātu` is to be directly known and to be fully understood; it may be to be abandoned, may be to be developed, may be to be realised, or may be neither to be abandoned, nor to be developed, nor to be realised.
+Six `vedanā`s … six `saññā`s (apperception) … six intentions … six minds are to be directly known and to be fully understood; they are neither to be abandoned, nor to be developed, nor to be realised. The mind-consciousness `dhātu` is to be directly known and to be fully understood; it may be to be abandoned, may be to be developed, may be to be realised, or may be neither to be abandoned, nor to be developed, nor to be realised.
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (1030.)
@@ -4493,7 +4518,7 @@ Ten `dhātu`s are without an object. Seven `dhātu`s are having an object. The p
 
 Two realisations are having an object. The realisation of `nirodha` is without an object. The realisation of `dukkha` may be having an object, or may be without an object.
 
-Seven `indriya`s are without an object. Fourteen `indriya`s are having an object. The life `indriya` may be having an object, or may be without an object. Nine roots are having an object. Edible `āhāra` is without an object. Three `āhāra`s are having an object. Seven contacts … seven `vedanā`s … seven `saññā`s … seven intentions … seven minds are having an object.
+Seven `indriya`s (faculty) are without an object. Fourteen `indriya`s are having an object. The life `indriya` may be having an object, or may be without an object. Nine roots are having an object. Edible `āhāra` is without an object. Three `āhāra`s are having an object. Seven contacts … seven `vedanā`s … seven `saññā`s (apperception) … seven intentions … seven minds are having an object.
 
 (1034.)
 
@@ -4832,7 +4857,7 @@ The `rūpa` `dhātu` is seen, neither heard nor sensed, yet cognised. The sound 
 
 Three realisations are not seen, are not heard, are not sensed, and are cognised. The realisation of `dukkha` may be seen, or heard, or sensed, or cognised, or not seen, not heard, not sensed, and cognised.
 
-Twenty-two `indriya`s are not seen, are not heard, are not sensed, and are cognised. Nine roots are not seen, are not heard, are not sensed, and are cognised. Four `āhāra`s are not seen, are not heard, are not sensed, and are cognised. Seven contacts are not seen, are not heard, are not sensed, and are cognised. Seven `vedanā`s … seven `saññā`s … seven intentions … seven minds are not seen, are not heard, are not sensed, and are cognised.
+Twenty-two `indriya`s (faculty) are not seen, are not heard, are not sensed, and are cognised. Nine roots are not seen, are not heard, are not sensed, and are cognised. Four `āhāra`s are not seen, are not heard, are not sensed, and are cognised. Seven contacts are not seen, are not heard, are not sensed, and are cognised. Seven `vedanā`s … seven `saññā`s (apperception) … seven intentions … seven minds are not seen, are not heard, are not sensed, and are cognised.
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (1036.)
@@ -4977,9 +5002,9 @@ Of the five `khandha`s, how many are wholesome, how many unwholesome, how many i
 
 The `khandha` of `rūpa` is indeterminate. Four `khandha`s may be wholesome, unwholesome, or indeterminate. Ten bases are indeterminate. Two bases may be wholesome, unwholesome, or indeterminate. Sixteen `dhātu`s are indeterminate. Two `dhātu`s may be wholesome, unwholesome, or indeterminate. The realisation of arising is unwholesome. The realisation of the `magga` is wholesome. The realisation of `nirodha` is indeterminate. The realisation of `dukkha` may be wholesome, unwholesome, or indeterminate.
 
-Ten `indriya`s are indeterminate. The `indriya` of `domanassa` is unwholesome. The `indriya` of “I shall know the unknown” is wholesome. Four `indriya`s may be wholesome or indeterminate. Six `indriya`s may be wholesome, unwholesome, or indeterminate.
+Ten `indriya`s (faculty) are indeterminate. The `indriya` of `domanassa` is unwholesome. The `indriya` of “I shall know the unknown” is wholesome. Four `indriya`s may be wholesome or indeterminate. Six `indriya`s may be wholesome, unwholesome, or indeterminate.
 
-The three wholesome roots are wholesome. The three unwholesome roots are unwholesome. The three indeterminate roots are indeterminate. Edible `āhāra` is indeterminate. Three `āhāra`s may be wholesome, unwholesome, or indeterminate. Six contacts are indeterminate. `phassa` of the mind-consciousness `dhātu` may be wholesome, unwholesome, or indeterminate. Six `vedanā`s … six `saññā`s … six intentions … six minds are indeterminate. The mind-consciousness `dhātu` may be wholesome, unwholesome, or indeterminate.
+The three wholesome roots are wholesome. The three unwholesome roots are unwholesome. The three indeterminate roots are indeterminate. Edible `āhāra` is indeterminate. Three `āhāra`s may be wholesome, unwholesome, or indeterminate. Six contacts are indeterminate. `phassa` of the mind-consciousness `dhātu` may be wholesome, unwholesome, or indeterminate. Six `vedanā`s … six `saññā`s (apperception) … six intentions … six minds are indeterminate. The mind-consciousness `dhātu` may be wholesome, unwholesome, or indeterminate.
 
 #### Feeling Triad
 
@@ -5051,7 +5076,7 @@ Five contacts are grasped-at and favourable to `upādāna`. Mind-component `phas
 
 Of the five `khandha`s, how many are with directed thought and sustained thought, how many are without directed thought and with sustained thought only, how many are without directed thought and without sustained thought … of the seven minds, how many are with directed thought and sustained thought, how many are without directed thought and with sustained thought only, how many are without directed thought and without sustained thought?
 
-The `rūpa` `khandha` is without directed thought and without sustained thought. Three `khandha`s may be with directed thought and sustained thought, or without directed thought and with sustained thought only, or without directed thought and without sustained thought. The `saṅkhāra` `khandha` may be with directed thought and sustained thought, or without directed thought and with sustained thought only, or without directed thought and without sustained thought, or it should not be called “with directed thought and sustained thought”, “without directed thought and with sustained thought only”, or “without directed thought and without sustained thought”.
+The `rūpa` `khandha` is without directed thought and without sustained thought. Three `khandha`s may be with directed thought and sustained thought, or without directed thought and with sustained thought only, or without directed thought and without sustained thought. The `saṅkhāra` (mental construction) `khandha` may be with directed thought and sustained thought, or without directed thought and with sustained thought only, or without directed thought and without sustained thought, or it should not be called “with directed thought and sustained thought”, “without directed thought and with sustained thought only”, or “without directed thought and without sustained thought”.
 
 Ten bases are without directed thought and without sustained thought. The mind base may be with directed thought and sustained thought, or without directed thought and with sustained thought only, or without directed thought and without sustained thought. The mental-object base may be with directed thought and sustained thought, or without directed thought and with sustained thought only, or without directed thought and without sustained thought, or it should not be called “with directed thought and sustained thought”, “without directed thought and with sustained thought only”, or “without directed thought and without sustained thought”.
 
@@ -5964,7 +5989,7 @@ Five `vedanā`s … five `saññā`s … five intentions … five minds are with
 
 Of the five `khandha`s, how many are `rūpa`, how many are formless … of the seven minds, how many are `rūpa`, how many are formless?
 
-The `rūpa` `khandha` is `rūpa`. Four `khandha`s are formless. Ten bases are `rūpa`. The mind base is formless. The mental-object base may be `rūpa`, or it may be formless. Ten `dhātu`s are `rūpa`. Seven `dhātu`s are formless. The mental-object `dhātu` may be `rūpa`, or it may be formless. Three realisations are formless. The realisation of `dukkha` may be `rūpa`, or it may be formless. Seven `indriya`s are `rūpa`. Fourteen `indriya`s are formless. The life `indriya` may be `rūpa`, or it may be formless. Nine roots are formless. Edible `āhāra` is `rūpa`. Three `āhāra`s are formless. Seven contacts are formless. Seven `vedanā`s … seven `saññā`s … seven intentions and seven minds are formless.
+The `rūpa` `khandha` is `rūpa`. Four `khandha`s are formless. Ten bases are `rūpa`. The mind base is formless. The mental-object base may be `rūpa`, or it may be formless. Ten `dhātu`s are `rūpa`. Seven `dhātu`s are formless. The mental-object `dhātu` may be `rūpa`, or it may be formless. Three realisations are formless. The realisation of `dukkha` may be `rūpa`, or it may be formless. Seven `indriya`s (faculty) are `rūpa`. Fourteen `indriya`s are formless. The life `indriya` may be `rūpa`, or it may be formless. Nine roots are formless. Edible `āhāra` is `rūpa`. Three `āhāra`s are formless. Seven contacts are formless. Seven `vedanā`s … seven `saññā`s (apperception) … seven intentions and seven minds are formless.
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (1043.)
@@ -6080,22 +6105,22 @@ Seven `vedanā`s … seven `saññā`s … seven intentions and seven minds are 
 </TabItem>
 </Tabs>
 
-## 18.12 Lokiyaduka (Dyad of the Mundane)
+## 18.12 Lokiyaduka (Dyad of the `lokiya` (of the world))
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
 (1044.)
 
-Of the five `khandha`s, how many are mundane, how many are supramundane? Of the twelve bases, how many are mundane, how many are supramundane? Of the eighteen `dhātu`s, how many are mundane, how many are supramundane? Of the four realisations, how many are mundane, how many are supramundane … of the seven minds, how many are mundane, how many are supramundane?
+Of the five `khandha`s, how many are `lokiya` (of the world), how many are `lokuttara` (beyond the world)? Of the twelve bases, how many are `lokiya`, how many are `lokuttara`? Of the eighteen `dhātu`s, how many are `lokiya`, how many are `lokuttara`? Of the four realisations, how many are `lokiya`, how many are `lokuttara` … of the seven minds, how many are `lokiya`, how many are `lokuttara`?
 
-The `rūpa` `khandha` is mundane. Four `khandha`s may be mundane, or they may be supramundane. Ten bases are mundane. Two bases may be mundane, or they may be supramundane. Sixteen `dhātu`s are mundane. Two `dhātu`s may be mundane, or they may be supramundane. Two realisations are mundane. Two realisations are supramundane.
+The `rūpa` `khandha` is `lokiya`. Four `khandha`s may be `lokiya`, or they may be `lokuttara`. Ten bases are `lokiya`. Two bases may be `lokiya`, or they may be `lokuttara`. Sixteen `dhātu`s are `lokiya`. Two `dhātu`s may be `lokiya`, or they may be `lokuttara`. Two realisations are `lokiya`. Two realisations are `lokuttara`.
 
-Ten `indriya`s are mundane. Three `indriya`s are supramundane. Nine `indriya`s may be mundane, or they may be supramundane. Three unwholesome roots are mundane. Six roots may be mundane, or they may be supramundane. Edible `āhāra` is mundane. Three `āhāra`s may be mundane, or they may be supramundane. Six contacts are mundane. Mind-consciousness-component `phassa` may be mundane, or they may be supramundane. Six `vedanā`s are mundane. `vedanā` born of mind-consciousness-component `phassa` may be mundane, or they may be supramundane. Six `saññā`s are mundane. `saññā` born of mind-consciousness-component `phassa` may be mundane, or they may be supramundane. Six intentions are mundane. Intention born of mind-consciousness-component `phassa` may be mundane, or they may be supramundane. Six minds are mundane. The mind-consciousness `dhātu` may be mundane, or it may be supramundane.
+Ten `indriya`s (faculty) are `lokiya`. Three `indriya`s are `lokuttara`. Nine `indriya`s may be `lokiya`, or they may be `lokuttara`. Three unwholesome roots are `lokiya`. Six roots may be `lokiya`, or they may be `lokuttara`. Edible `āhāra` is `lokiya`. Three `āhāra`s may be `lokiya`, or they may be `lokuttara`. Six contacts are `lokiya`. Mind-consciousness-component `phassa` may be `lokiya`, or they may be `lokuttara`. Six `vedanā`s are `lokiya`. `vedanā` born of mind-consciousness-component `phassa` may be `lokiya`, or they may be `lokuttara`. Six `saññā`s (apperception) are `lokiya`. `saññā` born of mind-consciousness-component `phassa` may be `lokiya`, or they may be `lokuttara`. Six intentions are `lokiya`. Intention born of mind-consciousness-component `phassa` may be `lokiya`, or they may be `lokuttara`. Six minds are `lokiya`. The mind-consciousness `dhātu` may be `lokiya`, or it may be `lokuttara`.
 
 `Abhiññā` (experiential understanding), the two on having an object,  
 visible, wholesome, and `vedanā`;  
 resultant, and grasped-at,  
-directed thought, `rūpa`, and the mundane.
+directed thought, `rūpa`, and the `lokiya`.
 
 The Analysis of the Heart of Principles is concluded.
 
@@ -6143,147 +6168,147 @@ _𑀯𑀺𑀢𑀓𑁆𑀓𑀁 𑀭𑀽𑀧𑀮𑁄𑀓𑀺𑀬𑀸𑀢𑀺._
 281.1 Pañcannaṁ khandhānaṁ kati lokiyā, kati lokuttarā?  
 ⚧⨂④(pañca) 🚹⨂④(khandha) ?(kati) 🚹⨂①(lokiya) ?(kati) 🚹⨂①🆎(loka+uttara)  
 to five | collection | kati | worldly | kati | supra-mundane  
-Of the five `khandha`s, how many are mundane, how many are supramundane?
+Of the five `khandha`s, how many are `lokiya`, how many are `lokuttara` (beyond the world)?
 
 281.2 Dvādasannaṁ āyatanānaṁ kati lokiyā, kati lokuttarā?  
 ⚧⨂④🆎(dve+dasa) 🚻⨂④(āyatana) ?(kati) 🚻⨂①(lokiya) ?(kati) 🚻⨂①🆎(loka+uttara)  
 twelve | sense base | kati | worldly | kati | supra-mundane  
-Of the twelve bases, how many are mundane, how many are supramundane?
+Of the twelve bases, how many are `lokiya`, how many are `lokuttara`?
 
 281.3 Aṭṭhārasannaṁ dhātūnaṁ kati lokiyā, kati lokuttarā?  
 ⚧⨂④🆎(aṭṭha+dasa) 🚺⨂④(dhātu) ?(kati) 🚺⨂①(lokiya) ?(kati) 🚺⨂①🆎(loka+uttara)  
 eighteen | component | kati | worldly | kati | supra-mundane  
-Of the eighteen `dhātu`s, how many are mundane, how many are supramundane?
+Of the eighteen `dhātu`s, how many are `lokiya`, how many are `lokuttara`?
 
 281.4 Catunnaṁ saccānaṁ kati lokiyā, kati lokuttarā…pe… sattannaṁ cittānaṁ kati lokiyā, kati lokuttarā?  
 🚹⨂④(catu) 🚹⨂④🔽(ya)(sacca) ?(kati) 🚹⨂①(lokiya) ?(kati) 🚹⨂①🆎(loka+uttara) 🚹⨂②(pa) ⚧⨂④(satta) 🚹⨂④(citta) ?(kati) 🚹⨂①(lokiya) ?(kati) 🚹⨂①🆎(loka+uttara)  
 for four | truth | kati | worldly | kati | supra-mundane | drinking | to seven | mind | kati | worldly | kati | supra-mundane  
-Of the four realisations, how many are mundane, how many are supramundane … of the seven minds, how many are mundane, how many are supramundane?
+Of the four realisations, how many are `lokiya`, how many are `lokuttara` … of the seven minds, how many are `lokiya`, how many are `lokuttara`?
 
 282.1 Rūpakkhandho lokiyo.  
 🚹⨀①🆎(rūpa+khandha) 🚹⨀①(lokiya)  
 material collection | worldly  
-The `rūpa` `khandha` is mundane.
+The `rūpa` `khandha` is `lokiya`.
 
 282.2 Cattāro khandhā siyā lokiyā, siyā lokuttarā.  
 🚹⨂①(catu) 🚹⨂①(khandhā) 🟢⨀🤟⏯(atthi) 🚹⨂①(lokiya) 🟢⨀🤟⏯(atthi) 🚹⨂①🆎(loka+uttara)  
 four | collections | could be | worldly | could be | supra-mundane  
-Four `khandha`s may be mundane, or they may be supramundane.
+Four `khandha`s may be `lokiya`, or they may be `lokuttara`.
 
 282.3 Dasāyatanā lokiyā.  
 🚻⨂①🆎(dasa+āyatana) 🚻⨂①(lokiya)  
 ten sense fields | worldly  
-Ten bases are mundane.
+Ten bases are `lokiya`.
 
 282.4 Dve āyatanā siyā lokiyā, siyā lokuttarā.  
 ⚧⨂①(dvi) 🚻⨂①(āyatana) 🟢⨀🤟⏯(atthi) 🚻⨂①(lokiya) 🟢⨀🤟⏯(atthi) 🚻⨂①🆎(loka+uttara)  
 two | sense base | could be | worldly | could be | supra-mundane  
-Two bases may be mundane, or they may be supramundane.
+Two bases may be `lokiya`, or they may be `lokuttara`.
 
 282.5 Soḷasa dhātuyo lokiyā.  
 ⚧⨂①🆎(cha+dasa) 🚺⨂①(dhātu) 🚺⨂①(lokiya)  
 sixteen | component | worldly  
-Sixteen `dhātu`s are mundane.
+Sixteen `dhātu`s are `lokiya`.
 
 282.6 Dve dhātuyo siyā lokiyā, siyā lokuttarā.  
 ⚧⨂①(dvi) 🚺⨂①(dhātu) 🟢⨀🤟⏯(atthi) 🚺⨂①(lokiya) 🟢⨀🤟⏯(atthi) 🚺⨂①🆎(loka+uttara)  
 two | component | could be | worldly | could be | supra-mundane  
-Two `dhātu`s may be mundane, or they may be supramundane.
+Two `dhātu`s may be `lokiya`, or they may be `lokuttara`.
 
 282.7 Dve saccā lokiyā.  
 ⚧⨂①(dvi) 🚹⨂①🔽(ya)(sacca) 🚹⨂①(lokiya)  
 two | truth | worldly  
-Two realisations are mundane.
+Two realisations are `lokiya`.
 
 282.8 Dve saccā lokuttarā.  
 ⚧⨂①(dvi) 🚹⨂①🔽(ya)(sacca) 🚹⨂①🆎(loka+uttara)  
 two | truth | supra-mundane  
-Two realisations are supramundane.
+Two realisations are `lokuttara`.
 
 283.1 Dasindriyā lokiyā.  
 ⚧⨂①(dasa) 🚻⨂①(indriya) 🚻⨂①(lokiya)  
 ten | faculty | worldly  
-Ten `indriya`s are mundane.
+Ten `indriya`s are `lokiya`.
 
 283.2 Tīṇindriyā lokuttarā.  
 🚻⨂①🆎(tīṇi+indriya) 🚻⨂①🆎(loka+uttara)  
 three faculties | supra-mundane  
-Three `indriya`s are supramundane.
+Three `indriya`s are `lokuttara`.
 
 283.3 Navindriyā siyā lokiyā, siyā lokuttarā.  
 ⚧⨂①(nava) 🚻⨂①(indriya) 🟢⨀🤟⏯(atthi) 🚻⨂①(lokiya) 🟢⨀🤟⏯(atthi) 🚻⨂①🆎(loka+uttara)  
 nine | faculty | could be | worldly | could be | supra-mundane  
-Nine `indriya`s may be mundane, or they may be supramundane.
+Nine `indriya`s may be `lokiya`, or they may be `lokuttara`.
 
 283.4 Tayo akusalahetū lokiyā.  
 🚹⨂①(ti) 🚹⨂①(akusalahetu) 🚹⨂①(lokiya)  
 three | cause of the unwholesome | worldly  
-Three unwholesome roots are mundane.
+Three unwholesome roots are `lokiya`.
 
 283.5 Cha hetū siyā lokiyā, siyā lokuttarā.  
 ⚧⨂①(cha) 🚹⨂①(hetu) 🟢⨀🤟⏯(atthi) 🚹⨂①(lokiya) 🟢⨀🤟⏯(atthi) 🚹⨂①🆎(loka+uttara)  
 six | root | could be | worldly | could be | supra-mundane  
-Six roots may be mundane, or they may be supramundane.
+Six roots may be `lokiya`, or they may be `lokuttara`.
 
 283.6 Kabaḷīkāro āhāro lokiyo.  
 🚹⨀①🆎(kabaḷ+kāra) 🚹⨀①(āhāra) 🚹⨀①(lokiya)  
 material | food | worldly  
-Edible `āhāra` is mundane.
+Edible `āhāra` is `lokiya`.
 
 283.7 Tayo āhārā siyā lokiyā, siyā lokuttarā.  
 🚹⨂①(ti) 🚹⨂①(āhāra) 🟢⨀🤟⏯(atthi) 🚹⨂①(lokiya) 🟢⨀🤟⏯(atthi) 🚹⨂①🆎(loka+uttara)  
 three | food | could be | worldly | could be | supra-mundane  
-Three `āhāra`s may be mundane, or they may be supramundane.
+Three `āhāra`s may be `lokiya`, or they may be `lokuttara`.
 
 283.8 Cha phassā lokiyā.  
 ⚧⨂①(cha) 🚹⨂①(phassa) 🚹⨂①(lokiya)  
 six | contact | worldly  
-Six contacts are mundane.
+Six contacts are `lokiya`.
 
 283.9 Manoviññāṇadhātusamphasso siyā lokiyo, siyā lokuttaro.  
 🚺⨀①🆎(manoviññāṇa+dhātu) 🚹⨀①(samphassa) 🟢⨀🤟⏯(atthi) 🚹⨀①(lokiya) 🟢⨀🤟⏯(atthi) 🚹⨀①🆎(loka+uttara)  
 knowing | contact | could be | worldly | could be | supra-mundane  
-Mind-consciousness-component `phassa` may be mundane, or they may be supramundane.
+Mind-consciousness-component `phassa` may be `lokiya`, or they may be `lokuttara`.
 
 283.10 Cha vedanā lokiyā.  
 ⚧⨂①(cha) 🚺⨂①(vedanā) 🚺⨂①(lokiya)  
 six | feeling | worldly  
-Six `vedanā`s are mundane.
+Six `vedanā`s are `lokiya`.
 
 283.11 Manoviññāṇadhātusamphassajā vedanā siyā lokiyā, siyā lokuttarā.  
 🚺⨀①🆎(manoviññāṇa+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(vedanā) 🟢⨀🤟⏯(atthi) 🚺⨀①(lokiya) 🟢⨀🤟⏯(atthi) 🚺⨀①🆎(loka+uttara)  
 knowing | produced by contact | feeling | could be | worldly | could be | supra-mundane  
-`vedanā` born of mind-consciousness-component `phassa` may be mundane, or they may be supramundane.
+`vedanā` born of mind-consciousness-component `phassa` may be `lokiya`, or they may be `lokuttara`.
 
 283.12 Cha saññā lokiyā.  
 ⚧⨂①(cha) 🚺⨂①(saññā) 🚺⨂①(lokiya)  
 six | apperception | worldly  
-Six `saññā`s are mundane.
+Six `saññā`s are `lokiya`.
 
 283.13 Manoviññāṇadhātusamphassajā saññā siyā lokiyā, siyā lokuttarā.  
 🚺⨀①🆎(manoviññāṇa+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(saññā) 🟢⨀🤟⏯(atthi) 🚺⨀①(lokiya) 🟢⨀🤟⏯(atthi) 🚺⨀①🆎(loka+uttara)  
 knowing | produced by contact | apperception | could be | worldly | could be | supra-mundane  
-`saññā` born of mind-consciousness-component `phassa` may be mundane, or they may be supramundane.
+`saññā` born of mind-consciousness-component `phassa` may be `lokiya`, or they may be `lokuttara`.
 
 283.14 Cha cetanā lokiyā.  
 ⚧⨂①(cha) 🚺⨂①(cetanā) 🚺⨂①(lokiya)  
 six | intending | worldly  
-Six intentions are mundane.
+Six intentions are `lokiya`.
 
 283.15 Manoviññāṇadhātusamphassajā cetanā siyā lokiyā, siyā lokuttarā.  
 🚺⨀①🆎(manoviññāṇa+dhātu) 🚺⨀①🆎(samphassa+ja) 🚺⨀①(cetanā) 🟢⨀🤟⏯(atthi) 🚺⨀①(lokiya) 🟢⨀🤟⏯(atthi) 🚺⨀①🆎(loka+uttara)  
 knowing | produced by contact | intending | could be | worldly | could be | supra-mundane  
-Intention born of mind-consciousness-component `phassa` may be mundane, or they may be supramundane.
+Intention born of mind-consciousness-component `phassa` may be `lokiya`, or they may be `lokuttara`.
 
 283.16 Cha cittā lokiyā.  
 ⚧⨂①(cha) 🚹⨂①(citta) 🚹⨂①(lokiya)  
 six | mind | worldly  
-Six minds are mundane.
+Six minds are `lokiya`.
 
 283.17 Manoviññāṇadhātu siyā lokiyā, siyā lokuttarāti.  
 🚺⨀①🆎(manoviññāṇa+dhātu) 🟢⨀🤟⏯(atthi) 🚺⨀①(lokiya) 🟢⨀🤟⏯(atthi) 🚹⨀⓪🆎(loka+uttara) ⏏️(iti)  
 knowing | could be | worldly | could be | supra-mundane | thus  
-The mind-consciousness `dhātu` may be mundane, or it may be supramundane.
+The mind-consciousness `dhātu` may be `lokiya`, or it may be `lokuttara`.
 
 284.1 3256\. _Abhiññā dve sārammaṇā,_  
 🚺⨀①(abhiññā) ⚧⨂①(dvi) 🚹⨂①(sārammaṇa)  

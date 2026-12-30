@@ -1,0 +1,155 @@
+---
+// Complete 10-Chapter Taxonomy, Mātikā & Niddesa Volume Matrix of the Puggalapaññatti (550 units total)
+interface PpRow {
+  num: string;
+  pali: string;
+  card: string;
+  groups: number;
+  matika: number;
+  niddesa: number;
+  scope: string;
+  href: string;
+}
+
+const CHAPTERS: PpRow[] = [
+  { num: '2.1', pali: 'Ekaka', card: '1s', groups: 54, matika: 62, niddesa: 45, scope: 'Attainment stability, threshold, 7 liberated types, rebirth & path-fruit', href: '2-1-ekaka/' },
+  { num: '2.2', pali: 'Duka', card: '2s', groups: 26, matika: 28, niddesa: 47, scope: '9 unwholesome vs. 9 wholesome pairs, bonds & 7 relational dyads', href: '2-2-duka/' },
+  { num: '2.3', pali: 'Tika', card: '3s', groups: 17, matika: 19, niddesa: 56, scope: 'Hope, 3 patients, speech/mind/line/cloth similes, training & teachers', href: '2-3-tika/' },
+  { num: '2.4', pali: 'Catukka', card: '4s', groups: 30, matika: 32, niddesa: 152, scope: '2×2 combinatorics, 8 nature similes, Gradual Training & 4 lotuses', href: '2-4-catukka/' },
+  { num: '2.5', pali: 'Pañcaka', card: '5s', groups: 14, matika: 16, niddesa: 36, scope: 'Wrongdoing/remorse, 5 flaws, 5 warriors & 11 dhutaṅgas × 5 motives', href: '2-5-pancaka/' },
+  { num: '2.6', pali: 'Chakka', card: '6s', groups: 1, matika: 3, niddesa: 7, scope: '6 liberated archetypes (Buddhas, chief disciples, arahants & trainees)', href: '2-6-chakka/' },
+  { num: '2.7', pali: 'Sattaka', card: '7s', groups: 2, matika: 4, niddesa: 15, scope: '7 water-simile individuals & 7 liberated disciple types', href: '2-7-sattaka/' },
+  { num: '2.8', pali: 'Aṭṭhaka', card: '8s', groups: 1, matika: 3, niddesa: 2, scope: '4 path-possessors (maggasamaṅgī) + 4 fruit-possessors (phalasamaṅgī)', href: '2-8-atthaka/' },
+  { num: '2.9', pali: 'Navaka', card: '9s', groups: 1, matika: 3, niddesa: 10, scope: '2 self-awakened Buddhas + 7 liberated disciples unified', href: '2-9-navaka/' },
+  { num: '2.10', pali: 'Dasaka', card: '10s', groups: 1, matika: 4, niddesa: 5, scope: '5 completing here (idha niṭṭhā) + 5 completing beyond (idha vihāya)', href: '2-10-dasaka/' },
+];
+
+const totalGroups = CHAPTERS.reduce((s, r) => s + r.groups, 0);
+const totalMatika = CHAPTERS.reduce((s, r) => s + r.matika, 0);
+const totalNiddesa = CHAPTERS.reduce((s, r) => s + r.niddesa, 0);
+const maxTotal = Math.max(...CHAPTERS.map((r) => r.matika + r.niddesa));
+---
+
+<div class="pp-matrix-wrap not-content" tabindex="0" role="region" aria-label="Puggalapaññatti 10-Chapter Taxonomy and Volume Matrix">
+  <table class="pp-matrix">
+    <thead>
+      <tr>
+        <th class="pp-left">Chapter</th>
+        <th>Group</th>
+        <th class="pp-num">Sets</th>
+        <th class="pp-num">Mātikā</th>
+        <th class="pp-num">Niddesa</th>
+        <th class="pp-num">Combined</th>
+        <th class="pp-bar-col">Relative Volume</th>
+        <th class="pp-left">Thematic Scope</th>
+      </tr>
+    </thead>
+    <tbody>
+      {CHAPTERS.map((r) => {
+        const combined = r.matika + r.niddesa;
+        const mPct = Math.round((r.matika / maxTotal) * 100);
+        const nPct = Math.round((r.niddesa / maxTotal) * 100);
+        return (
+          <tr>
+            <td class="pp-left"><a href={r.href}><strong>{r.num}</strong> {r.pali}</a></td>
+            <td><span class="pp-pill">{r.card}</span></td>
+            <td class="pp-num">{r.groups}</td>
+            <td class="pp-num pp-m">{r.matika}</td>
+            <td class="pp-num pp-n">{r.niddesa}</td>
+            <td class="pp-num pp-tot">{combined}</td>
+            <td class="pp-bar-col">
+              <div class="pp-bar-bg" title={`Mātikā: ${r.matika}, Niddesa: ${r.niddesa}`}>
+                <div class="pp-bar-m" style={`width:${mPct}%`}></div>
+                <div class="pp-bar-n" style={`width:${nPct}%`}></div>
+              </div>
+            </td>
+            <td class="pp-left pp-scope">{r.scope}</td>
+          </tr>
+        );
+      })}
+    </tbody>
+    <tfoot>
+      <tr>
+        <th colspan="2" class="pp-left">Total (+ 1 Homage = 550 units)</th>
+        <td class="pp-num">{totalGroups}</td>
+        <td class="pp-num">{totalMatika}</td>
+        <td class="pp-num">{totalNiddesa}</td>
+        <td class="pp-num">{totalMatika + totalNiddesa}</td>
+        <td class="pp-legend">
+          <span class="pp-dot pp-dot-m"></span>Mātikā
+          <span class="pp-dot pp-dot-n"></span>Niddesa
+        </td>
+        <td class="pp-left pp-scope">6 foundational designations + 147 person groups</td>
+      </tr>
+    </tfoot>
+  </table>
+</div>
+
+<style is:global>
+.pp-matrix-wrap {
+  overflow-x: auto;
+  margin: 1.25rem 0 1.5rem;
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 0.5rem;
+  background: var(--sl-color-bg);
+  font-family: var(--sl-font);
+  color: var(--sl-color-text);
+}
+.pp-matrix {
+  display: table;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.76rem;
+  line-height: 1.32;
+  margin: 0;
+}
+.pp-matrix th,
+.pp-matrix td {
+  border-right: 1px solid var(--sl-color-hairline);
+  border-bottom: 1px solid var(--sl-color-hairline);
+  padding: 0.34rem 0.5rem;
+  text-align: center;
+  vertical-align: middle;
+}
+.pp-matrix thead th,
+.pp-matrix tfoot th,
+.pp-matrix tfoot td {
+  background: var(--sl-color-bg-nav);
+  color: var(--sl-color-white);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.pp-matrix .pp-left { text-align: left; white-space: nowrap; }
+.pp-matrix .pp-num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pp-matrix .pp-tot { font-weight: 700; }
+.pp-matrix td.pp-m { background: color-mix(in srgb, #2563eb 10%, transparent); }
+.pp-matrix td.pp-n { background: color-mix(in srgb, #0d9488 11%, transparent); }
+.pp-matrix .pp-pill {
+  display: inline-block;
+  padding: 0.08rem 0.38rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  background: var(--sl-color-bg-nav);
+  border: 1px solid var(--sl-color-hairline);
+}
+.pp-matrix .pp-bar-col { min-width: 7.5rem; }
+.pp-matrix .pp-bar-bg {
+  display: flex;
+  height: 0.58rem;
+  background: var(--sl-color-hairline-light);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.pp-matrix .pp-bar-m { background: #3b82f6; height: 100%; }
+.pp-matrix .pp-bar-n { background: #14b8a6; height: 100%; }
+.pp-matrix .pp-scope { white-space: normal; min-width: 16rem; font-size: 0.72rem; color: var(--sl-color-gray-2); }
+.pp-matrix a { color: var(--sl-color-text-accent); text-decoration: none; }
+.pp-matrix a:hover { text-decoration: underline; }
+.pp-matrix .pp-legend { font-size: 0.68rem; font-weight: 500; text-align: left; }
+.pp-matrix .pp-dot { display: inline-block; width: 0.5rem; height: 0.5rem; border-radius: 2px; margin: 0 0.25rem 0 0.4rem; vertical-align: middle; }
+.pp-matrix .pp-dot:first-child { margin-left: 0; }
+.pp-matrix .pp-dot-m { background: #3b82f6; }
+.pp-matrix .pp-dot-n { background: #14b8a6; }
+</style>

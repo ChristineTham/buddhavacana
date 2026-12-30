@@ -34,7 +34,7 @@ config:
     width: 900
     height: 240
 ---
-sankey-beta
+sankey
 
 13 Appamannavibhanga (251 units),13.1 Suttantabhajaniya (Discourse Analysis),103
 13 Appamannavibhanga (251 units),13.2 Abhidhammabhajaniya (Abhidhamma Analysis),102
@@ -49,6 +49,32 @@ sankey-beta
 | 13.2 Abhidhammabhājanīya (Abhidhamma Analysis) | *13.2 Abhidhammabhājanīya* | 102 |
 | 13.3 Pañhāpucchaka (Questioning) | *13.3 Pañhāpucchaka* | 46 |
 | **Total** | | **251** |
+
+### The Four Immeasurables (`Appamaññā`) — `Jhāna` Reach & Ultimate Factors
+
+| Immeasurable | Ultimate `Cetasika` | Object | 4-Fold Sutta `Jhāna` | 5-Fold Abhidhamma `Jhāna` | Opposing Hindrance / Far Enemy |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| 1. `Mettā` (Friendliness) | `Adosa` (Non-hatred) | Living beings (wishing well-being) | 1st–3rd | 1st–4th | Ill will (`byāpāda`) |
+| 2. `Karuṇā` (Compassion) | `Karuṇā` (`#50`) | Suffering beings | 1st–3rd | 1st–4th | Cruelty (`vihiṁsā`) |
+| 3. `Muditā` (Sympathetic Joy) | `Muditā` (`#51`) | Prosperous beings | 1st–3rd | 1st–4th | Envy / discontent (`arati` / `issā`) |
+| 4. `Upekkhā` (Equanimity) | `Tatramajjhattatā` | Beings as heirs to their `kamma` | 4th only | 5th only | Passion & resentment (`rāga` / `paṭigha`) |
+
+```mermaid
+classDiagram
+class Appamanna["4 Appamaññā (Immeasurables)"] {
+  Directional suffusion to all beings
+}
+class FirstThree["Mettā · Karuṇā · Muditā"] {
+  Accompanied by Somanassa (Joy)
+  1st–3rd Sutta / 1st–4th Abhidhamma Jhāna
+}
+class Fourth["Upekkhā (Equanimity)"] {
+  Accompanied by neutral feeling
+  4th Sutta / 5th Abhidhamma Jhāna only
+}
+Appamanna <|-- FirstThree
+Appamanna <|-- Fourth
+```
 
 ### Key Pāḷi–English Technical Terms
 
@@ -74,9 +100,9 @@ Four `appamaññā`s (immeasurables): here a bhikkhu dwells pervading one direct
 
 And how does a bhikkhu dwell pervading one direction with a mind accompanied by `mettā`? Just as one might feel `mettā` upon seeing a dear and agreeable person, even so one pervades all beings with `mettā`.
 
-Therein, what is `mettā`? Whatever `mettā` towards beings, acting with `mettā`, state of `mettā`, release of mind by `mettā`—this is called ‘`mettā`’.
+Of these, what is `mettā`? Whatever `mettā` towards beings, acting with `mettā`, state of `mettā`, release of mind by `mettā`—this is called ‘`mettā`’.
 
-Therein, what is `citta` (mind)? Whatever is `viññāṇa` (consciousness), mentality, intellect, heart, bright core, `viññāṇa`, `viññāṇa` `āyatana` (sense base), `viññāṇa` `indriya` (faculty), `viññāṇa`, `viññāṇa` `khandha` (collection), the corresponding consciousness-consciousness `dhātu` (component)—this is called ‘`viññāṇa`’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this loving-kindness. Therefore it is said: ‘with a mind accompanied by `mettā`’.
+Of these, what is `citta` (mind)? Whatever is `viññāṇa` (consciousness), mentality, intellect, heart, bright core, `viññāṇa`, `viññāṇa` `āyatana` (sense base), `viññāṇa` `indriya` (faculty), `viññāṇa`, `viññāṇa` `khandha` (collection), the corresponding consciousness-consciousness `dhātu` (component)—this is called ‘`viññāṇa`’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this loving-kindness. Therefore it is said: ‘with a mind accompanied by `mettā`’.
 
 (644.)
 
@@ -88,7 +114,7 @@ Therein, what is `citta` (mind)? Whatever is `viññāṇa` (consciousness), men
 
 (646.)
 
-‘Dwells’ means comports oneself, proceeds, maintains, keeps going, carries on, fares, dwells. Therefore it is said: ‘dwells’.
+‘Dwells’ means comports oneself, proceeds, maintains, keeps going, carries on, lives, dwells. Therefore it is said: ‘dwells’.
 
 (647.)
 
@@ -100,9 +126,9 @@ Therein, what is `citta` (mind)? Whatever is `viññāṇa` (consciousness), men
 
 (649.)
 
-As to ‘with a mind accompanied by `mettā`’, therein what is `mettā`? Whatever `mettā` towards beings, acting with `mettā`, state of `mettā`, release of mind by `mettā`—this is called ‘`mettā`’.
+As to ‘with a mind accompanied by `mettā`’, here what is `mettā`? Whatever `mettā` towards beings, acting with `mettā`, state of `mettā`, release of mind by `mettā`—this is called ‘`mettā`’.
 
-Therein, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this loving-kindness. Therefore it is said: ‘with a mind accompanied by `mettā`’.
+Of these, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this loving-kindness. Therefore it is said: ‘with a mind accompanied by `mettā`’.
 
 (650.)
 
@@ -122,9 +148,9 @@ Therein, what is mind? Whatever is mind, mentality, intellect … the correspond
 
 And how does a bhikkhu dwell pervading one direction with a mind accompanied by `karuṇā`? Just as one might feel `karuṇā` upon seeing a distressed and unfortunate person, even so one pervades all beings with `karuṇā`.
 
-Therein, what is `karuṇā`? Whatever `karuṇā` towards beings, acting with `karuṇā`, state of `karuṇā`, release of mind by `karuṇā`—this is called ‘`karuṇā`’.
+Of these, what is `karuṇā`? Whatever `karuṇā` towards beings, acting with `karuṇā`, state of `karuṇā`, release of mind by `karuṇā`—this is called ‘`karuṇā`’.
 
-Therein, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this `karuṇā`. Therefore it is said: ‘with a mind accompanied by `karuṇā`’.
+Of these, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this `karuṇā`. Therefore it is said: ‘with a mind accompanied by `karuṇā`’.
 
 (654.)
 
@@ -136,7 +162,7 @@ Therein, what is mind? Whatever is mind, mentality, intellect … the correspond
 
 (656.)
 
-‘Dwells’ means comports oneself, proceeds, maintains, keeps going, carries on, fares, dwells. Therefore it is said: ‘dwells’.
+‘Dwells’ means comports oneself, proceeds, maintains, keeps going, carries on, lives, dwells. Therefore it is said: ‘dwells’.
 
 (657.)
 
@@ -148,9 +174,9 @@ Therein, what is mind? Whatever is mind, mentality, intellect … the correspond
 
 (659.)
 
-As to ‘with a mind accompanied by `karuṇā`’, therein what is `karuṇā`? Whatever `karuṇā` towards beings, acting with `karuṇā`, state of `karuṇā`, release of mind by `karuṇā`—this is called ‘`karuṇā`’.
+As to ‘with a mind accompanied by `karuṇā`’, here what is `karuṇā`? Whatever `karuṇā` towards beings, acting with `karuṇā`, state of `karuṇā`, release of mind by `karuṇā`—this is called ‘`karuṇā`’.
 
-Therein, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this `karuṇā`. Therefore it is said: ‘with a mind accompanied by `karuṇā`’.
+Of these, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this `karuṇā`. Therefore it is said: ‘with a mind accompanied by `karuṇā`’.
 
 (660.)
 
@@ -170,9 +196,9 @@ Therein, what is mind? Whatever is mind, mentality, intellect … the correspond
 
 And how does a bhikkhu dwell pervading one direction with a mind accompanied by `muditā`? Just as one might feel `muditā` upon seeing a dear and agreeable person, even so one pervades all beings with `muditā`.
 
-Therein, what is `muditā`? Whatever `muditā` towards beings, acting with `muditā`, state of `muditā`, release of mind by `muditā`—this is called ‘`muditā`’.
+Of these, what is `muditā`? Whatever `muditā` towards beings, acting with `muditā`, state of `muditā`, release of mind by `muditā`—this is called ‘`muditā`’.
 
-Therein, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this `muditā`. Therefore it is said: ‘with a mind accompanied by `muditā`’.
+Of these, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this `muditā`. Therefore it is said: ‘with a mind accompanied by `muditā`’.
 
 (664.)
 
@@ -196,9 +222,9 @@ Therein, what is mind? Whatever is mind, mentality, intellect … the correspond
 
 (669.)
 
-As to ‘with a mind accompanied by `muditā`’, therein what is `muditā`? Whatever `muditā` towards beings, acting with `muditā`, state of `muditā`, release of mind by `muditā`—this is called ‘`muditā`’.
+As to ‘with a mind accompanied by `muditā`’, here what is `muditā`? Whatever `muditā` towards beings, acting with `muditā`, state of `muditā`, release of mind by `muditā`—this is called ‘`muditā`’.
 
-Therein, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this `muditā`. Therefore it is said: ‘with a mind accompanied by `muditā`’.
+Of these, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this `muditā`. Therefore it is said: ‘with a mind accompanied by `muditā`’.
 
 (670.)
 
@@ -218,9 +244,9 @@ Therein, what is mind? Whatever is mind, mentality, intellect … the correspond
 
 And how does a bhikkhu dwell pervading one direction with a mind accompanied by `upekkhā`? Just as one might feel `upekkhā` upon seeing a person who is neither agreeable nor disagreeable, even so one pervades all beings with `upekkhā`.
 
-Therein, what is `upekkhā`? Whatever `upekkhā` towards beings, acting with `upekkhā`, state of `upekkhā`, release of mind by `upekkhā`—this is called ‘`upekkhā`’.
+Of these, what is `upekkhā`? Whatever `upekkhā` towards beings, acting with `upekkhā`, state of `upekkhā`, release of mind by `upekkhā`—this is called ‘`upekkhā`’.
 
-Therein, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this `upekkhā`. Therefore it is said: ‘with a mind accompanied by `upekkhā`’.
+Of these, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this `upekkhā`. Therefore it is said: ‘with a mind accompanied by `upekkhā`’.
 
 (674.)
 
@@ -244,9 +270,9 @@ Therein, what is mind? Whatever is mind, mentality, intellect … the correspond
 
 (679.)
 
-As to ‘with a mind accompanied by `upekkhā`’, therein what is `upekkhā`? Whatever `upekkhā` towards beings, acting with `upekkhā`, state of `upekkhā`, release of mind by `upekkhā`—this is called ‘`upekkhā`’.
+As to ‘with a mind accompanied by `upekkhā`’, here what is `upekkhā`? Whatever `upekkhā` towards beings, acting with `upekkhā`, state of `upekkhā`, release of mind by `upekkhā`—this is called ‘`upekkhā`’.
 
-Therein, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this `upekkhā`. Therefore it is said: ‘with a mind accompanied by `upekkhā`’.
+Of these, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this `upekkhā`. Therefore it is said: ‘with a mind accompanied by `upekkhā`’.
 
 (680.)
 
@@ -720,7 +746,7 @@ Just as one might feel `mettā` upon seeing a dear and agreeable person, even so
 3.1 Tattha katamā mettā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(mettā)  
 there | katamā | goodwill  
-Therein, what is `mettā`?
+Of these, what is `mettā`?
 
 3.2 Yā sattesu metti mettāyanā mettāyitattaṁ mettācetovimutti— ayaṁ vuccati “mettā”.  
 *️⃣🤟🚺⨀①(ya) 🚹⨂⑦🔽(ta)(satta) 🚺⨀①(metti) 🚺⨀①(mettāyanā) 🟢⨀🤟⏮(mettāyati) 🚻⨀①🔽(ta)(tatta) 🚺⨀①🆎(mettā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(mettā)  
@@ -730,7 +756,7 @@ Whatever `mettā` towards beings, acting with `mettā`, state of `mettā`, relea
 4.1 Tattha katamaṁ cittaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(citta)  
 there | katamaṁ | mind  
-Therein, what is `citta` (mind)?
+Of these, what is `citta` (mind)?
 
 4.2 Yaṁ cittaṁ mano mānasaṁ hadayaṁ paṇḍaraṁ mano manāyatanaṁ manindriyaṁ viññāṇaṁ viññāṇakkhandho tajjāmanoviññāṇadhātu— idaṁ vuccati “cittaṁ”.  
 *️⃣🤟🚻⨀①(ya) 🚻⨀①(citta) 🚹⨀①(manas) 🚻⨀①(mānasa) 🚻⨀①🔽(ya)(hadaya) 🚻⨀①(paṇḍara) 🚹⨀①(manas) 🚻⨀①🆎(manas+āyatana) 🚻⨀①🆎(mano+indriya) 🚻⨀①(viññāṇa) 🚹⨀①🆎(viññāṇa+khandha) 🚹⨂①🔽(ya)(tajja) 🚺⨀①🆎(manoviññāṇa+dhātu) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(citta)  
@@ -766,7 +792,7 @@ having suffused | ' ' | having suffused | having focused
 7.1 “Viharatī”ti iriyati vattati pāleti yapeti yāpeti carati viharati.  
 🚺⨀①🔽(anta)(viharanta) ⏏️(iti) 🟢⨀🤟▶️(iriyati) 🟢⨀🤟▶️(vattati) 🟢⨀🤟▶️(pāleti) 🟠⨀🤟▶️(yāti) 🟠⨀🤟▶️(yāti) 🟢⨀🤟▶️(carati) 🟢⨀🤟▶️(viharati)  
 living | ' ' | behaves | proceeds | protects | keeps going | sustains oneself | walks | lives  
-‘Dwells’ means comports oneself, proceeds, maintains, keeps going, carries on, fares, dwells.
+‘Dwells’ means comports oneself, proceeds, maintains, keeps going, carries on, lives, dwells.
 
 7.2 Tena vuccati “viharatī”ti.  
 *️⃣🤟🚹⨀③(ta) 🔴⨀🤟▶️(vacati) 🚺⨀①🔽(anta)(viharanta) ⏏️(iti)  
@@ -797,7 +823,7 @@ This is an all-inclusive phrase: ‘everywhere, to all as to oneself, the entire
 10.1 “Mettāsahagatena cetasā”ti tattha katamā mettā?  
 🚹⨀③🆎(mettā+sahagata) 🚹⨀③(cetas) ⏏️(iti) ⏏️(tattha) ?(katamā) 🚺⨀①(mettā)  
 accompanied by goodwill | with mind | ' ' | there | katamā | goodwill  
-As to ‘with a mind accompanied by `mettā`’, therein what is `mettā`?
+As to ‘with a mind accompanied by `mettā`’, here what is `mettā`?
 
 10.2 Yā sattesu metti mettāyanā mettāyitattaṁ mettācetovimutti— ayaṁ vuccati “mettā”.  
 *️⃣🤟🚺⨀①(ya) 🚹⨂⑦🔽(ta)(satta) 🚺⨀①(metti) 🚺⨀①(mettāyanā) 🟢⨀🤟⏮(mettāyati) 🚻⨀①🔽(ta)(tatta) 🚺⨀①🆎(mettā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(mettā)  
@@ -807,7 +833,7 @@ Whatever `mettā` towards beings, acting with `mettā`, state of `mettā`, relea
 11.1 Tattha katamaṁ cittaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(citta)  
 there | katamaṁ | mind  
-Therein, what is mind?
+Of these, what is mind?
 
 11.2 Yaṁ cittaṁ mano mānasaṁ…pe… tajjāmanoviññāṇadhātu— idaṁ vuccati “cittaṁ”.  
 *️⃣🤟🚻⨀①(ya) 🚻⨀①(citta) 🚹⨀①(manas) 🚻⨀①(mānasa) 🔵⨀👆▶️(pāti) 🚺⨀①🔽(ya)(tajja) 🚺⨀①🆎(manoviññāṇa+dhātu) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(citta)  
@@ -862,7 +888,7 @@ Just as one might feel `karuṇā` upon seeing a distressed and unfortunate pers
 16.1 Tattha katamā karuṇā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(karuṇā)  
 there | katamā | compassion  
-Therein, what is `karuṇā`?
+Of these, what is `karuṇā`?
 
 16.2 Yā sattesu karuṇā karuṇāyanā karuṇāyitattaṁ karuṇācetovimutti— ayaṁ vuccati “karuṇā”.  
 *️⃣🤟🚺⨀①(ya) 🚹⨂⑦🔽(ta)(satta) 🚹⨂①(karuṇa) 🚹⨀⓪(karuṇa) 🚻⨂①(āyana) 🟢⨀🤟⏮(karuṇāyati) 🚻⨀①🔽(ta)(tatta) 🚺⨀①🆎(karuṇā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(karuṇā)  
@@ -872,7 +898,7 @@ Whatever `karuṇā` towards beings, acting with `karuṇā`, state of `karuṇ�
 17.1 Tattha katamaṁ cittaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(citta)  
 there | katamaṁ | mind  
-Therein, what is mind?
+Of these, what is mind?
 
 17.2 Yaṁ cittaṁ mano mānasaṁ…pe… tajjāmanoviññāṇadhātu— idaṁ vuccati “cittaṁ”.  
 *️⃣🤟🚻⨀①(ya) 🚻⨀①(citta) 🚹⨀①(manas) 🚻⨀①(mānasa) 🔵⨀👆▶️(pāti) 🚺⨀①🔽(ya)(tajja) 🚺⨀①🆎(manoviññāṇa+dhātu) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(citta)  
@@ -908,7 +934,7 @@ having suffused | ' ' | having suffused | having focused
 20.1 “Viharatī”ti iriyati vattati pāleti yapeti yāpeti carati viharati.  
 🚺⨀①🔽(anta)(viharanta) ⏏️(iti) 🟢⨀🤟▶️(iriyati) 🟢⨀🤟▶️(vattati) 🟢⨀🤟▶️(pāleti) 🟠⨀🤟▶️(yāti) 🟠⨀🤟▶️(yāti) 🟢⨀🤟▶️(carati) 🟢⨀🤟▶️(viharati)  
 living | ' ' | behaves | proceeds | protects | keeps going | sustains oneself | walks | lives  
-‘Dwells’ means comports oneself, proceeds, maintains, keeps going, carries on, fares, dwells.
+‘Dwells’ means comports oneself, proceeds, maintains, keeps going, carries on, lives, dwells.
 
 20.2 Tena vuccati “viharatī”ti.  
 *️⃣🤟🚹⨀③(ta) 🔴⨀🤟▶️(vacati) 🚺⨀①🔽(anta)(viharanta) ⏏️(iti)  
@@ -939,7 +965,7 @@ This is an all-inclusive phrase: ‘everywhere, to all as to oneself, the entire
 23.1 “Karuṇāsahagatena cetasā”ti tattha katamā karuṇā?  
 🚹⨀③🆎(karuṇā+sahagata) 🚹⨀③(cetas) ⏏️(iti) ⏏️(tattha) ?(katamā) 🚺⨀①(karuṇā)  
 accompanied by compassion | with mind | ' ' | there | katamā | compassion  
-As to ‘with a mind accompanied by `karuṇā`’, therein what is `karuṇā`?
+As to ‘with a mind accompanied by `karuṇā`’, here what is `karuṇā`?
 
 23.2 Yā sattesu karuṇā karuṇāyanā karuṇāyitattaṁ karuṇācetovimutti— ayaṁ vuccati “karuṇā”.  
 *️⃣🤟🚺⨀①(ya) 🚹⨂⑦🔽(ta)(satta) 🚹⨂①(karuṇa) 🚹⨀⓪(karuṇa) 🚻⨂①(āyana) 🟢⨀🤟⏮(karuṇāyati) 🚻⨀①🔽(ta)(tatta) 🚺⨀①🆎(karuṇā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(karuṇā)  
@@ -949,7 +975,7 @@ Whatever `karuṇā` towards beings, acting with `karuṇā`, state of `karuṇ�
 24.1 Tattha katamaṁ cittaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(citta)  
 there | katamaṁ | mind  
-Therein, what is mind?
+Of these, what is mind?
 
 24.2 Yaṁ cittaṁ mano mānasaṁ…pe… tajjāmanoviññāṇadhātu— idaṁ vuccati “cittaṁ”.  
 *️⃣🤟🚻⨀①(ya) 🚻⨀①(citta) 🚹⨀①(manas) 🚻⨀①(mānasa) 🔵⨀👆▶️(pāti) 🚺⨀①🔽(ya)(tajja) 🚺⨀①🆎(manoviññāṇa+dhātu) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(citta)  
@@ -1004,7 +1030,7 @@ Just as one might feel `muditā` upon seeing a dear and agreeable person, even s
 29.1 Tattha katamā muditā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(muditā)  
 there | katamā | happiness for others  
-Therein, what is `muditā`?
+Of these, what is `muditā`?
 
 29.2 Yā sattesu muditā muditāyanā muditāyitattaṁ muditācetovimutti— ayaṁ vuccati “muditā”.  
 *️⃣🤟🚺⨀①(ya) 🚹⨂⑦🔽(ta)(satta) 🚹⨂①🔽(ita)(mudita) 🚹⨀⓪🔽(ita)(mudita) 🚹⨂①(ayana) 🚹⨀⓪🔽(ita)(mudita) 🚹⨀①🔽(ita)(ayita) 🚻⨀①(atta) 🚺⨀①🆎(muditā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(muditā)  
@@ -1014,7 +1040,7 @@ Whatever `muditā` towards beings, acting with `muditā`, state of `muditā`, re
 30.1 Tattha katamaṁ cittaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(citta)  
 there | katamaṁ | mind  
-Therein, what is mind?
+Of these, what is mind?
 
 30.2 Yaṁ cittaṁ mano mānasaṁ…pe… tajjāmanoviññāṇadhātu— idaṁ vuccati “cittaṁ”.  
 *️⃣🤟🚻⨀①(ya) 🚻⨀①(citta) 🚹⨀①(manas) 🚻⨀①(mānasa) 🔵⨀👆▶️(pāti) 🚺⨀①🔽(ya)(tajja) 🚺⨀①🆎(manoviññāṇa+dhātu) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(citta)  
@@ -1076,7 +1102,7 @@ This is an all-inclusive phrase: ‘everywhere, to all as to oneself, the entire
 36.1 “Muditāsahagatena cetasā”ti tattha katamā muditā?  
 🚹⨀③🆎(muditā+sahagata) 🚹⨀③(cetas) ⏏️(iti) ⏏️(tattha) ?(katamā) 🚺⨀①(muditā)  
 accompanied by joy | with mind | ' ' | there | katamā | happiness for others  
-As to ‘with a mind accompanied by `muditā`’, therein what is `muditā`?
+As to ‘with a mind accompanied by `muditā`’, here what is `muditā`?
 
 36.2 Yā sattesu muditā muditāyanā muditāyitattaṁ muditācetovimutti— ayaṁ vuccati “muditā”.  
 *️⃣🤟🚺⨀①(ya) 🚹⨂⑦🔽(ta)(satta) 🚹⨂①🔽(ita)(mudita) 🚹⨀⓪🔽(ita)(mudita) 🚹⨂①(ayana) 🚹⨀⓪🔽(ita)(mudita) 🚹⨀①🔽(ita)(ayita) 🚻⨀①(atta) 🚺⨀①🆎(muditā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(muditā)  
@@ -1086,7 +1112,7 @@ Whatever `muditā` towards beings, acting with `muditā`, state of `muditā`, re
 37.1 Tattha katamaṁ cittaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(citta)  
 there | katamaṁ | mind  
-Therein, what is mind?
+Of these, what is mind?
 
 37.2 Yaṁ cittaṁ mano mānasaṁ…pe… tajjāmanoviññāṇadhātu— idaṁ vuccati “cittaṁ”.  
 *️⃣🤟🚻⨀①(ya) 🚻⨀①(citta) 🚹⨀①(manas) 🚻⨀①(mānasa) 🔵⨀👆▶️(pāti) 🚺⨀①🔽(ya)(tajja) 🚺⨀①🆎(manoviññāṇa+dhātu) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(citta)  
@@ -1141,7 +1167,7 @@ Just as one might feel `upekkhā` upon seeing a person who is neither agreeable 
 42.1 Tattha katamā upekkhā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(upekkhā)  
 there | katamā | equanimity  
-Therein, what is `upekkhā`?
+Of these, what is `upekkhā`?
 
 42.2 Yā sattesu upekkhā upekkhāyanā upekkhāyitattaṁ upekkhācetovimutti— ayaṁ vuccati “upekkhā”.  
 *️⃣🤟🚺⨀①(ya) 🚹⨂⑦🔽(ta)(satta) 🚹⨂①(upekkha) 🚹⨀⓪(upekkha) 🚹⨂①(ayana) 🔵⨀👆⏹(upeti) 🚹⨀①(akkhāyita) 🚻⨀①(atta) 🚺⨀①🆎(upekkhā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(upekkhā)  
@@ -1151,7 +1177,7 @@ Whatever `upekkhā` towards beings, acting with `upekkhā`, state of `upekkhā`,
 43.1 Tattha katamaṁ cittaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(citta)  
 there | katamaṁ | mind  
-Therein, what is mind?
+Of these, what is mind?
 
 43.2 Yaṁ cittaṁ mano mānasaṁ…pe… tajjāmanoviññāṇadhātu— idaṁ vuccati “cittaṁ”.  
 *️⃣🤟🚻⨀①(ya) 🚻⨀①(citta) 🚹⨀①(manas) 🚻⨀①(mānasa) 🔵⨀👆▶️(pāti) 🚺⨀①🔽(ya)(tajja) 🚺⨀①🆎(manoviññāṇa+dhātu) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(citta)  
@@ -1213,7 +1239,7 @@ This is an all-inclusive phrase: ‘everywhere, to all as to oneself, the entire
 49.1 “Upekkhāsahagatena cetasā”ti, tattha katamā upekkhā?  
 🚹⨀③🆎(upekkhā+sahagata) 🚹⨀③(cetas) ⏏️(iti) ⏏️(tattha) ?(katamā) 🚺⨀①(upekkhā)  
 accompanied by equanimity | with mind | ' ' | there | katamā | equanimity  
-As to ‘with a mind accompanied by `upekkhā`’, therein what is `upekkhā`?
+As to ‘with a mind accompanied by `upekkhā`’, here what is `upekkhā`?
 
 49.2 Yā sattesu upekkhā upekkhāyanā upekkhāyitattaṁ upekkhācetovimutti— ayaṁ vuccati “upekkhā”.  
 *️⃣🤟🚺⨀①(ya) 🚹⨂⑦🔽(ta)(satta) 🚹⨂①(upekkha) 🚹⨀⓪(upekkha) 🚹⨂①(ayana) 🔵⨀👆⏹(upeti) 🚹⨀①(akkhāyita) 🚻⨀①(atta) 🚺⨀①🆎(upekkhā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(upekkhā)  
@@ -1223,7 +1249,7 @@ Whatever `upekkhā` towards beings, acting with `upekkhā`, state of `upekkhā`,
 50.1 Tattha katamaṁ cittaṁ?  
 ⏏️(tattha) ?(katamaṁ) 🚻⨀①(citta)  
 there | katamaṁ | mind  
-Therein, what is mind?
+Of these, what is mind?
 
 50.2 Yaṁ cittaṁ mano mānasaṁ…pe… tajjāmanoviññāṇadhātu— idaṁ vuccati “cittaṁ”.  
 *️⃣🤟🚻⨀①(ya) 🚻⨀①(citta) 🚹⨀①(manas) 🚻⨀①(mānasa) 🔵⨀👆▶️(pāti) 🚺⨀①🔽(ya)(tajja) 🚺⨀①🆎(manoviññāṇa+dhātu) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨀①(citta)  
@@ -1280,11 +1306,11 @@ Four `appamaññā`s: `mettā`, `karuṇā`, `muditā`, `upekkhā`.
 
 (684.)
 
-Therein, what is `mettā`? Here, at a time when a bhikkhu mentally cultivates the `magga` (path) for rebirth in the `rūpa` (form) realm, quite secluded from sense desires … enters and dwells in the first `jhāna` (mental disposition), accompanied by `mettā`: whatever at that time is `mettā`, acting with `mettā`, the state of `mettā`, release of the mind through `mettā`: this is called “`mettā`”. The remaining phenomena are associated with friendliness.
+Of these, what is `mettā`? Here, at a time when a bhikkhu mentally cultivates the `magga` (path) for rebirth in the `rūpa` (form) realm, quite secluded from sense desires … enters and dwells in the first `jhāna` (mental disposition), accompanied by `mettā`: whatever at that time is `mettā`, acting with `mettā`, the state of `mettā`, release of the mind through `mettā`: this is called “`mettā`”. The remaining phenomena are associated with friendliness.
 
-Therein, what is `mettā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the subsiding of applied thought and sustained thought … enters and dwells in the second `jhāna`, accompanied by `mettā`: whatever at that time is `mettā`, acting with `mettā`, the state of `mettā`, release of the mind through `mettā`: this is called “`mettā`”. The remaining phenomena are associated with friendliness.
+Of these, what is `mettā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the subsiding of applied thought and sustained thought … enters and dwells in the second `jhāna`, accompanied by `mettā`: whatever at that time is `mettā`, acting with `mettā`, the state of `mettā`, release of the mind through `mettā`: this is called “`mettā`”. The remaining phenomena are associated with friendliness.
 
-Therein, what is `mettā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the fading away of joy … enters and dwells in the third `jhāna`, accompanied by `mettā`: whatever at that time is `mettā`, acting with `mettā`, the state of `mettā`, release of the mind through `mettā`: this is called “`mettā`”. The remaining phenomena are associated with friendliness.
+Of these, what is `mettā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the fading away of joy … enters and dwells in the third `jhāna`, accompanied by `mettā`: whatever at that time is `mettā`, acting with `mettā`, the state of `mettā`, release of the mind through `mettā`: this is called “`mettā`”. The remaining phenomena are associated with friendliness.
 
 (685.)
 
@@ -1298,11 +1324,11 @@ Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in th
 
 (686.)
 
-Therein, what is `karuṇā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, quite secluded from sense desires … enters and dwells in the first `jhāna`, accompanied by `karuṇā`: whatever at that time is `karuṇā`, acting with `karuṇā`, the state of `karuṇā`, release of the mind through `karuṇā`: this is called “`karuṇā`”. The remaining phenomena are associated with `karuṇā`.
+Of these, what is `karuṇā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, quite secluded from sense desires … enters and dwells in the first `jhāna`, accompanied by `karuṇā`: whatever at that time is `karuṇā`, acting with `karuṇā`, the state of `karuṇā`, release of the mind through `karuṇā`: this is called “`karuṇā`”. The remaining phenomena are associated with `karuṇā`.
 
-Therein, what is `karuṇā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the fading away of joy … enters and dwells in the second `jhāna`, accompanied by `karuṇā`: whatever at that time is `karuṇā`, acting with `karuṇā`, the state of `karuṇā`, release of the mind through `karuṇā`: this is called “`karuṇā`”. The remaining phenomena are associated with `karuṇā`.
+Of these, what is `karuṇā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the fading away of joy … enters and dwells in the second `jhāna`, accompanied by `karuṇā`: whatever at that time is `karuṇā`, acting with `karuṇā`, the state of `karuṇā`, release of the mind through `karuṇā`: this is called “`karuṇā`”. The remaining phenomena are associated with `karuṇā`.
 
-Therein, what is `karuṇā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the fading away of joy … enters and dwells in the third `jhāna`, accompanied by `karuṇā`: whatever at that time is `karuṇā`, acting with `karuṇā`, the state of `karuṇā`, release of the mind through `karuṇā`: this is called “`karuṇā`”. The remaining phenomena are associated with `karuṇā`.
+Of these, what is `karuṇā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the fading away of joy … enters and dwells in the third `jhāna`, accompanied by `karuṇā`: whatever at that time is `karuṇā`, acting with `karuṇā`, the state of `karuṇā`, release of the mind through `karuṇā`: this is called “`karuṇā`”. The remaining phenomena are associated with `karuṇā`.
 
 (687.)
 
@@ -1316,11 +1342,11 @@ Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in th
 
 (688.)
 
-Therein, what is appreciative joy? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, quite secluded from sense desires … enters and dwells in the first `jhāna`, accompanied by appreciative joy: whatever at that time is appreciative joy, acting with appreciative joy, the state of appreciative joy, release of the mind through appreciative joy: this is called “appreciative joy”. The remaining phenomena are associated with appreciative joy.
+Of these, what is appreciative joy? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, quite secluded from sense desires … enters and dwells in the first `jhāna`, accompanied by appreciative joy: whatever at that time is appreciative joy, acting with appreciative joy, the state of appreciative joy, release of the mind through appreciative joy: this is called “appreciative joy”. The remaining phenomena are associated with appreciative joy.
 
-Therein, what is appreciative joy? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the subsiding of applied thought and sustained thought … enters and dwells in the second `jhāna`, accompanied by appreciative joy: whatever at that time is appreciative joy, acting with appreciative joy, the state of appreciative joy, release of the mind through appreciative joy: this is called “appreciative joy”. The remaining phenomena are associated with appreciative joy.
+Of these, what is appreciative joy? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the subsiding of applied thought and sustained thought … enters and dwells in the second `jhāna`, accompanied by appreciative joy: whatever at that time is appreciative joy, acting with appreciative joy, the state of appreciative joy, release of the mind through appreciative joy: this is called “appreciative joy”. The remaining phenomena are associated with appreciative joy.
 
-Therein, what is appreciative joy? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the fading away of joy … enters and dwells in the third `jhāna`, accompanied by appreciative joy: whatever at that time is appreciative joy, acting with appreciative joy, the state of appreciative joy, release of the mind through appreciative joy: this is called “appreciative joy”. The remaining phenomena are associated with appreciative joy.
+Of these, what is appreciative joy? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the fading away of joy … enters and dwells in the third `jhāna`, accompanied by appreciative joy: whatever at that time is appreciative joy, acting with appreciative joy, the state of appreciative joy, release of the mind through appreciative joy: this is called “appreciative joy”. The remaining phenomena are associated with appreciative joy.
 
 (689.)
 
@@ -1334,7 +1360,7 @@ Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in th
 
 (690.)
 
-Therein, what is `upekkhā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the abandoning of pleasure … enters and dwells in the fourth `jhāna`, accompanied by `upekkhā`: whatever at that time is `upekkhā`, acting with `upekkhā`, the state of `upekkhā`, release of the mind through `upekkhā`: this is called “`upekkhā`”. The remaining phenomena are associated with `upekkhā`.
+Of these, what is `upekkhā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the abandoning of pleasure … enters and dwells in the fourth `jhāna`, accompanied by `upekkhā`: whatever at that time is `upekkhā`, acting with `upekkhā`, the state of `upekkhā`, release of the mind through `upekkhā`: this is called “`upekkhā`”. The remaining phenomena are associated with `upekkhā`.
 
 #### 13.2.2 Vipāka
 
@@ -1344,25 +1370,25 @@ The four `appamaññā`s: `mettā`, `karuṇā`, appreciative joy, and `upekkhā
 
 (692.)
 
-Therein, what is `mettā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, quite secluded from sense desires … enters and dwells in the first `jhāna`, accompanied by `mettā`, at that time there is `phassa` (contact) … there is non-distraction. These phenomena are wholesome. As the resultant of having done and accumulated that very form-sphere wholesome `kamma` (action), quite secluded from sense desires … he enters and dwells in the first `jhāna`, accompanied by `mettā`: whatever at that time is `mettā`, acting with `mettā`, the state of `mettā`, release of the mind through `mettā`: this is called “`mettā`”. The remaining phenomena are associated with friendliness.
+Of these, what is `mettā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, quite secluded from sense desires … enters and dwells in the first `jhāna`, accompanied by `mettā`, at that time there is `phassa` (contact) … there is non-distraction. These phenomena are wholesome. As the resultant of having done and accumulated that very form-sphere wholesome `kamma` (action), quite secluded from sense desires … he enters and dwells in the first `jhāna`, accompanied by `mettā`: whatever at that time is `mettā`, acting with `mettā`, the state of `mettā`, release of the mind through `mettā`: this is called “`mettā`”. The remaining phenomena are associated with friendliness.
 
-Therein, what is `mettā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the subsiding of applied thought and sustained thought … enters and dwells in the second `jhāna`, accompanied by `mettā`, at that time there is `phassa` … there is non-distraction. These phenomena are wholesome. As the resultant of having done and accumulated that very form-sphere wholesome action, with the subsiding of applied thought and sustained thought … enters and dwells in the second `jhāna` … third `jhāna` … first `jhāna` … second `jhāna` … third `jhāna` … fourth `jhāna`, accompanied by `mettā`: whatever at that time is `mettā`, acting with `mettā`, the state of `mettā`, release of the mind through `mettā`: this is called “`mettā`”. The remaining phenomena are associated with friendliness.
+Of these, what is `mettā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the subsiding of applied thought and sustained thought … enters and dwells in the second `jhāna`, accompanied by `mettā`, at that time there is `phassa` … there is non-distraction. These phenomena are wholesome. As the resultant of having done and accumulated that very form-sphere wholesome action, with the subsiding of applied thought and sustained thought … enters and dwells in the second `jhāna` … third `jhāna` … first `jhāna` … second `jhāna` … third `jhāna` … fourth `jhāna`, accompanied by `mettā`: whatever at that time is `mettā`, acting with `mettā`, the state of `mettā`, release of the mind through `mettā`: this is called “`mettā`”. The remaining phenomena are associated with friendliness.
 
 (693.)
 
-Therein, what is `karuṇā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, quite secluded from sense desires … enters and dwells in the first `jhāna`, accompanied by `karuṇā`, at that time there is `phassa` … there is non-distraction. These phenomena are wholesome. As the resultant of having done and accumulated that very form-sphere wholesome `karuṇā`, quite secluded from sense desires … he enters and dwells in the first `jhāna`, accompanied by `karuṇā`: whatever at that time is `karuṇā`, acting with `karuṇā`, the state of `karuṇā`, release of the mind through `karuṇā`: this is called “`karuṇā`”. The remaining phenomena are associated with `karuṇā`.
+Of these, what is `karuṇā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, quite secluded from sense desires … enters and dwells in the first `jhāna`, accompanied by `karuṇā`, at that time there is `phassa` … there is non-distraction. These phenomena are wholesome. As the resultant of having done and accumulated that very form-sphere wholesome `karuṇā`, quite secluded from sense desires … he enters and dwells in the first `jhāna`, accompanied by `karuṇā`: whatever at that time is `karuṇā`, acting with `karuṇā`, the state of `karuṇā`, release of the mind through `karuṇā`: this is called “`karuṇā`”. The remaining phenomena are associated with `karuṇā`.
 
-Therein, what is `karuṇā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the subsiding of applied thought and sustained thought … enters and dwells in the second `jhāna`, accompanied by `karuṇā`, at that time there is `phassa` … there is non-distraction. These phenomena are wholesome. Because that very form-sphere wholesome kamma has been done and accumulated, as a result, from the subsiding of directed thought and sustained thought… the second `jhāna`… the third `jhāna`… the first `jhāna`… the second `jhāna`… the third `jhāna`… entering and dwelling in the fourth `jhāna` accompanied by `karuṇā`—whatever `karuṇā`, being compassionate, state of `karuṇā`, release of mind through `karuṇā` there is on that occasion, this is called “`karuṇā`”. The remaining phenomena are associated with `karuṇā`.
+Of these, what is `karuṇā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the subsiding of applied thought and sustained thought … enters and dwells in the second `jhāna`, accompanied by `karuṇā`, at that time there is `phassa` … there is non-distraction. These phenomena are wholesome. Because that very form-sphere wholesome kamma has been done and accumulated, as a result, from the subsiding of directed thought and sustained thought… the second `jhāna`… the third `jhāna`… the first `jhāna`… the second `jhāna`… the third `jhāna`… entering and dwelling in the fourth `jhāna` accompanied by `karuṇā`—whatever `karuṇā`, being compassionate, state of `karuṇā`, release of mind through `karuṇā` there is on that occasion, this is called “`karuṇā`”. The remaining phenomena are associated with `karuṇā`.
 
 (694.)
 
-Therein, what is `muditā`? Here, on an occasion when a bhikkhu cultivates the `magga` for rebirth in the form sphere, secluded from sensual desires… enters and dwells in the first `jhāna` accompanied by `muditā`—on that occasion there is `phassa`… non-distraction. These phenomena are wholesome. Because that very form-sphere wholesome kamma has been done and accumulated, as a result, secluded from sensual desires… entering and dwelling in the first `jhāna` accompanied by `muditā`—whatever `muditā`, rejoicing with, state of `muditā`, release of mind through `muditā` there is on that occasion, this is called “`muditā`”. The remaining phenomena are associated with `muditā`.
+Of these, what is `muditā`? Here, on an occasion when a bhikkhu cultivates the `magga` for rebirth in the form sphere, secluded from sensual desires… enters and dwells in the first `jhāna` accompanied by `muditā`—on that occasion there is `phassa`… non-distraction. These phenomena are wholesome. Because that very form-sphere wholesome kamma has been done and accumulated, as a result, secluded from sensual desires… entering and dwelling in the first `jhāna` accompanied by `muditā`—whatever `muditā`, rejoicing with, state of `muditā`, release of mind through `muditā` there is on that occasion, this is called “`muditā`”. The remaining phenomena are associated with `muditā`.
 
-Therein, what is `muditā`? Here, on an occasion when a bhikkhu cultivates the `magga` for rebirth in the form sphere, from the subsiding of directed thought and sustained thought… enters and dwells in the second `jhāna` accompanied by `muditā`—on that occasion there is `phassa`… non-distraction. These phenomena are wholesome. Because that very form-sphere wholesome kamma has been done and accumulated, as a result, from the subsiding of directed thought and sustained thought… the second `jhāna`… the third `jhāna`… the first `jhāna`… the second `jhāna`… the third `jhāna`… entering and dwelling in the fourth `jhāna` accompanied by `muditā`—whatever `muditā`, rejoicing with, state of `muditā`, release of mind through `muditā` there is on that occasion, this is called “`muditā`”. The remaining phenomena are associated with `muditā`.
+Of these, what is `muditā`? Here, on an occasion when a bhikkhu cultivates the `magga` for rebirth in the form sphere, from the subsiding of directed thought and sustained thought… enters and dwells in the second `jhāna` accompanied by `muditā`—on that occasion there is `phassa`… non-distraction. These phenomena are wholesome. Because that very form-sphere wholesome kamma has been done and accumulated, as a result, from the subsiding of directed thought and sustained thought… the second `jhāna`… the third `jhāna`… the first `jhāna`… the second `jhāna`… the third `jhāna`… entering and dwelling in the fourth `jhāna` accompanied by `muditā`—whatever `muditā`, rejoicing with, state of `muditā`, release of mind through `muditā` there is on that occasion, this is called “`muditā`”. The remaining phenomena are associated with `muditā`.
 
 (695.)
 
-Therein, what is `upekkhā`? Here, on an occasion when a bhikkhu cultivates the `magga` for rebirth in the form sphere, with the abandoning of pleasure… enters and dwells in the fourth `jhāna` accompanied by `upekkhā`—on that occasion there is `phassa`… non-distraction. These phenomena are wholesome. Because that very form-sphere wholesome kamma has been done and accumulated, as a result, with the abandoning of pleasure and the abandoning of `dukkha` (suffering)… entering and dwelling in the fourth `jhāna` accompanied by `upekkhā`—whatever `upekkhā`, `upekkhā` evenly, state of `upekkhā`, release of mind through `upekkhā` there is on that occasion, this is called “`upekkhā`”. The remaining phenomena are associated with `upekkhā`.
+Of these, what is `upekkhā`? Here, on an occasion when a bhikkhu cultivates the `magga` for rebirth in the form sphere, with the abandoning of pleasure… enters and dwells in the fourth `jhāna` accompanied by `upekkhā`—on that occasion there is `phassa`… non-distraction. These phenomena are wholesome. Because that very form-sphere wholesome kamma has been done and accumulated, as a result, with the abandoning of pleasure and the abandoning of `dukkha` (suffering)… entering and dwelling in the fourth `jhāna` accompanied by `upekkhā`—whatever `upekkhā`, `upekkhā` evenly, state of `upekkhā`, release of mind through `upekkhā` there is on that occasion, this is called “`upekkhā`”. The remaining phenomena are associated with `upekkhā`.
 
 #### Functional
 
@@ -1372,13 +1398,13 @@ Four `appamaññā`s—`mettā`, `karuṇā`, `muditā`, `upekkhā`.
 
 (697.)
 
-Therein, what is `mettā`? Here, on an occasion when a bhikkhu cultivates a form-sphere `jhāna` that is functional, neither wholesome nor unwholesome nor a result of kamma, a pleasant dwelling in this present life, secluded from sensual desires… enters and dwells in the first `jhāna` accompanied by `mettā`—whatever `mettā`, being kindly, state of `mettā`, release of mind through `mettā` there is on that occasion, this is called “`mettā`”. The remaining phenomena are associated with loving-kindness.
+Of these, what is `mettā`? Here, on an occasion when a bhikkhu cultivates a form-sphere `jhāna` that is functional, neither wholesome nor unwholesome nor a result of kamma, a pleasant dwelling in this present life, secluded from sensual desires… enters and dwells in the first `jhāna` accompanied by `mettā`—whatever `mettā`, being kindly, state of `mettā`, release of mind through `mettā` there is on that occasion, this is called “`mettā`”. The remaining phenomena are associated with loving-kindness.
 
-Therein, what is `mettā`? Here, on an occasion when a bhikkhu cultivates a form-sphere `jhāna` that is functional, neither wholesome nor unwholesome nor a result of kamma, a pleasant dwelling in this present life, from the subsiding of directed thought and sustained thought… the second `jhāna`… the third `jhāna`… the first `jhāna`… the second `jhāna`… the third `jhāna`… enters and dwells in the fourth `jhāna` accompanied by `mettā`—whatever `mettā`, being kindly, state of `mettā`, release of mind through `mettā` there is on that occasion, this is called “`mettā`”. The remaining phenomena are associated with loving-kindness.
+Of these, what is `mettā`? Here, on an occasion when a bhikkhu cultivates a form-sphere `jhāna` that is functional, neither wholesome nor unwholesome nor a result of kamma, a pleasant dwelling in this present life, from the subsiding of directed thought and sustained thought… the second `jhāna`… the third `jhāna`… the first `jhāna`… the second `jhāna`… the third `jhāna`… enters and dwells in the fourth `jhāna` accompanied by `mettā`—whatever `mettā`, being kindly, state of `mettā`, release of mind through `mettā` there is on that occasion, this is called “`mettā`”. The remaining phenomena are associated with loving-kindness.
 
 (698.)
 
-Therein, what is `karuṇā`… therein, what is `muditā`… therein, what is `upekkhā`? Here, on an occasion when a bhikkhu cultivates a form-sphere `jhāna` that is functional, neither wholesome nor unwholesome nor a result of kamma, a pleasant dwelling in this present life, with the abandoning of pleasure and the abandoning of `dukkha`… enters and dwells in the fourth `jhāna` accompanied by `upekkhā`—whatever `upekkhā`, `upekkhā` evenly, state of `upekkhā`, release of mind through `upekkhā` there is on that occasion, this is called “`upekkhā`”. The remaining phenomena are associated with `upekkhā`.
+Of these, what is `karuṇā`… here, what is `muditā`… here, what is `upekkhā`? Here, on an occasion when a bhikkhu cultivates a form-sphere `jhāna` that is functional, neither wholesome nor unwholesome nor a result of kamma, a pleasant dwelling in this present life, with the abandoning of pleasure and the abandoning of `dukkha`… enters and dwells in the fourth `jhāna` accompanied by `upekkhā`—whatever `upekkhā`, `upekkhā` evenly, state of `upekkhā`, release of mind through `upekkhā` there is on that occasion, this is called “`upekkhā`”. The remaining phenomena are associated with `upekkhā`.
 
 The Abhidhamma analysis section.
 </TabItem>
@@ -1619,7 +1645,7 @@ Four `appamaññā`s: `mettā`, `karuṇā`, `muditā`, `upekkhā`.
 56.1 Tattha katamā mettā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(mettā)  
 there | katamā | goodwill  
-Therein, what is `mettā`?
+Of these, what is `mettā`?
 
 56.2 Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati mettāsahagataṁ, yā tasmiṁ samaye metti mettāyanā mettāyitattaṁ mettācetovimutti— ayaṁ vuccati “mettā”.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀⓪(rūpa) 🚺⨀③(upapatti) 🚻⨀①(magga) 🟠⨀🤟▶️(bhavati) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚻⨀①🆎(mettā+sahagata) *️⃣🤟🚺⨀①(ya) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚺⨀①(metti) 🚺⨀①(mettāyanā) 🟢⨀🤟⏮(mettāyati) 🚻⨀①🔽(ta)(tatta) 🚺⨀①🆎(mettā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(mettā)  
@@ -1634,7 +1660,7 @@ The remaining phenomena are associated with friendliness.
 57.1 Tattha katamā mettā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(mettā)  
 there | katamā | goodwill  
-Therein, what is `mettā`?
+Of these, what is `mettā`?
 
 57.2 Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vitakkavicārānaṁ vūpasamā…pe… dutiyaṁ jhānaṁ upasampajja viharati mettāsahagataṁ, yā tasmiṁ samaye metti mettāyanā mettāyitattaṁ mettācetovimutti— ayaṁ vuccati “mettā”.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀⓪(rūpa) 🚺⨀③(upapatti) 🚻⨀①(magga) 🟠⨀🤟▶️(bhavati) 🚹⨂④🆎(vitakkā+vicāra) 🚹⨂①(vūpasama) 🚹⨂②(pa) 🚹⨀②(dutiya) 🚹⨀②(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚹⨀②🆎(mettā+sahagata) *️⃣🤟🚺⨀①(ya) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚺⨀①(metti) 🚺⨀①(mettāyanā) 🟢⨀🤟⏮(mettāyati) 🚻⨀①🔽(ta)(tatta) 🚺⨀①🆎(mettā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(mettā)  
@@ -1649,7 +1675,7 @@ The remaining phenomena are associated with friendliness.
 58.1 Tattha katamā mettā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(mettā)  
 there | katamā | goodwill  
-Therein, what is `mettā`?
+Of these, what is `mettā`?
 
 58.2 Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti pītiyā ca virāgā…pe… tatiyaṁ jhānaṁ upasampajja viharati mettāsahagataṁ, yā tasmiṁ samaye metti mettāyanā mettāyitattaṁ mettācetovimutti— ayaṁ vuccati “mettā”.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀⓪(rūpa) 🚺⨀③(upapatti) 🚻⨀①(magga) 🟠⨀🤟▶️(bhavati) 🚺⨀③(pīti) ⏏️(ca) 🚺⨀①(virāga) 🔵⨀👆▶️(pāti) 🚻⨀①(tatiya) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚻⨀①🆎(mettā+sahagata) *️⃣🤟🚺⨀①(ya) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚺⨀①(metti) 🚺⨀①(mettāyanā) 🟢⨀🤟⏮(mettāyati) 🚻⨀①🔽(ta)(tatta) 🚺⨀①🆎(mettā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(mettā)  
@@ -1708,7 +1734,7 @@ The remaining phenomena are associated with friendliness.
 63.1 Tattha katamā karuṇā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(karuṇā)  
 there | katamā | compassion  
-Therein, what is `karuṇā`?
+Of these, what is `karuṇā`?
 
 63.2 Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati karuṇāsahagataṁ, yā tasmiṁ samaye karuṇā karuṇāyanā karuṇāyitattaṁ karuṇācetovimutti— ayaṁ vuccati “karuṇā”.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀⓪(rūpa) 🚺⨀③(upapatti) 🚻⨀①(magga) 🟠⨀🤟▶️(bhavati) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚻⨀①🆎(karuṇā+sahagata) *️⃣🤟🚺⨀①(ya) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚺⨀①(karuṇā) 🚺⨀⓪(karuṇā) 🚻⨂①(āyana) 🟢⨀🤟⏮(karuṇāyati) 🚻⨀①🔽(ta)(tatta) 🚺⨀①🆎(karuṇā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(karuṇā)  
@@ -1723,7 +1749,7 @@ The remaining phenomena are associated with `karuṇā`.
 64.1 Tattha katamā karuṇā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(karuṇā)  
 there | katamā | compassion  
-Therein, what is `karuṇā`?
+Of these, what is `karuṇā`?
 
 64.2 Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti pītiyā ca virāgā…pe… dutiyaṁ jhānaṁ upasampajja viharati karuṇāsahagataṁ, yā tasmiṁ samaye karuṇā karuṇāyanā karuṇāyitattaṁ karuṇācetovimutti— ayaṁ vuccati “karuṇā”.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀⓪(rūpa) 🚺⨀③(upapatti) 🚻⨀①(magga) 🟠⨀🤟▶️(bhavati) 🚺⨀③(pīti) ⏏️(ca) 🚺⨀①(virāga) 🔵⨀👆▶️(pāti) 🚻⨀①(dutiya) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚻⨀①🆎(karuṇā+sahagata) *️⃣🤟🚺⨀①(ya) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚺⨀①(karuṇā) 🚺⨀⓪(karuṇā) 🚻⨂①(āyana) 🟢⨀🤟⏮(karuṇāyati) 🚻⨀①🔽(ta)(tatta) 🚺⨀①🆎(karuṇā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(karuṇā)  
@@ -1738,7 +1764,7 @@ The remaining phenomena are associated with `karuṇā`.
 65.1 Tattha katamā karuṇā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(karuṇā)  
 there | katamā | compassion  
-Therein, what is `karuṇā`?
+Of these, what is `karuṇā`?
 
 65.2 Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti pītiyā ca virāgā…pe… tatiyaṁ jhānaṁ upasampajja viharati karuṇāsahagataṁ, yā tasmiṁ samaye karuṇā karuṇāyanā karuṇāyitattaṁ karuṇācetovimutti— ayaṁ vuccati “karuṇā”.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀⓪(rūpa) 🚺⨀③(upapatti) 🚻⨀①(magga) 🟠⨀🤟▶️(bhavati) 🚺⨀③(pīti) ⏏️(ca) 🚺⨀①(virāga) 🔵⨀👆▶️(pāti) 🚻⨀①(tatiya) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚻⨀①🆎(karuṇā+sahagata) *️⃣🤟🚺⨀①(ya) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚺⨀①(karuṇā) 🚺⨀⓪(karuṇā) 🚻⨂①(āyana) 🟢⨀🤟⏮(karuṇāyati) 🚻⨀①🔽(ta)(tatta) 🚺⨀①🆎(karuṇā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(karuṇā)  
@@ -1797,7 +1823,7 @@ The remaining phenomena are associated with `karuṇā`.
 70.1 Tattha katamā muditā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(muditā)  
 there | katamā | happiness for others  
-Therein, what is appreciative joy?
+Of these, what is appreciative joy?
 
 70.2 Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati muditāsahagataṁ, yā tasmiṁ samaye muditā muditāyanā muditāyitattaṁ muditācetovimutti— ayaṁ vuccati “muditā”.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀⓪(rūpa) 🚺⨀③(upapatti) 🚻⨀①(magga) 🟠⨀🤟▶️(bhavati) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚻⨀①🆎(muditā+sahagata) *️⃣🤟🚺⨀①(ya) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚺⨀①(muditā) 🚺⨀⓪(muditā) 🚺⨀①(ayana) 🚺⨀⓪(muditā) 🚹⨀①🔽(ita)(ayita) 🚻⨀①(atta) 🚺⨀①🆎(muditā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(muditā)  
@@ -1812,7 +1838,7 @@ The remaining phenomena are associated with appreciative joy.
 71.1 Tattha katamā muditā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(muditā)  
 there | katamā | happiness for others  
-Therein, what is appreciative joy?
+Of these, what is appreciative joy?
 
 71.2 Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vitakkavicārānaṁ vūpasamā…pe… dutiyaṁ jhānaṁ upasampajja viharati muditāsahagataṁ, yā tasmiṁ samaye muditā muditāyanā muditāyitattaṁ muditācetovimutti— ayaṁ vuccati “muditā”.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀⓪(rūpa) 🚺⨀③(upapatti) 🚻⨀①(magga) 🟠⨀🤟▶️(bhavati) 🚹⨂④🆎(vitakkā+vicāra) 🚹⨂①(vūpasama) 🚹⨂②(pa) 🚹⨀②(dutiya) 🚹⨀②(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚹⨀②🆎(muditā+sahagata) *️⃣🤟🚺⨀①(ya) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚺⨀①(muditā) 🚺⨀⓪(muditā) 🚺⨀①(ayana) 🚺⨀⓪(muditā) 🚹⨀①🔽(ita)(ayita) 🚻⨀①(atta) 🚺⨀①🆎(muditā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(muditā)  
@@ -1827,7 +1853,7 @@ The remaining phenomena are associated with appreciative joy.
 72.1 Tattha katamā muditā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(muditā)  
 there | katamā | happiness for others  
-Therein, what is appreciative joy?
+Of these, what is appreciative joy?
 
 72.2 Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti pītiyā ca virāgā…pe… tatiyaṁ jhānaṁ upasampajja viharati muditāsahagataṁ, yā tasmiṁ samaye muditā muditāyanā muditāyitattaṁ muditācetovimutti— ayaṁ vuccati “muditā”.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀⓪(rūpa) 🚺⨀③(upapatti) 🚻⨀①(magga) 🟠⨀🤟▶️(bhavati) 🚺⨀③(pīti) ⏏️(ca) 🚺⨀①(virāga) 🔵⨀👆▶️(pāti) 🚻⨀①(tatiya) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚻⨀①🆎(muditā+sahagata) *️⃣🤟🚺⨀①(ya) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚺⨀①(muditā) 🚺⨀⓪(muditā) 🚺⨀①(ayana) 🚺⨀⓪(muditā) 🚹⨀①🔽(ita)(ayita) 🚻⨀①(atta) 🚺⨀①🆎(muditā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(muditā)  
@@ -1886,7 +1912,7 @@ The remaining phenomena are associated with appreciative joy.
 77.1 Tattha katamā upekkhā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(upekkhā)  
 there | katamā | equanimity  
-Therein, what is `upekkhā`?
+Of these, what is `upekkhā`?
 
 77.2 Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti sukhassa ca pahānā…pe… catutthaṁ jhānaṁ upasampajja viharati upekkhāsahagataṁ, yā tasmiṁ samaye upekkhā upekkhāyanā upekkhāyitattaṁ upekkhācetovimutti— ayaṁ vuccati “upekkhā”.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀⓪(rūpa) 🚺⨀③(upapatti) 🚻⨀①(magga) 🟠⨀🤟▶️(bhavati) 🚻⨀④(sukha) ⏏️(ca) 🚻⨂①(pahāna) 🚹⨂②(pa) 🚹⨀②(catuttha) 🚹⨀②(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚹⨀②🆎(upekkhā+sahagata) *️⃣🤟🚺⨀①(ya) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚺⨀①(upekkhā) 🚺⨀⓪(upekkhā) 🚺⨀①(ayana) 🔵⨀👆⏹(upeti) 🚹⨀①(akkhāyita) 🚻⨀①(atta) 🚺⨀①🆎(upekkhā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(upekkhā)  
@@ -1912,7 +1938,7 @@ The four `appamaññā`s: `mettā`, `karuṇā`, appreciative joy, and `upekkhā
 79.1 Tattha katamā mettā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(mettā)  
 there | katamā | goodwill  
-Therein, what is `mettā`?
+Of these, what is `mettā`?
 
 79.2 Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati mettāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀⓪(rūpa) 🚺⨀③(upapatti) 🚻⨀①(magga) 🟠⨀🤟▶️(bhavati) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚻⨀①🆎(mettā+sahagata) *️⃣🤟🚻⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①(phassa) 🟢⨀🤟▶️(hoti) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(na+vikkhepa) 🟢⨀🤟▶️(hoti)  
@@ -1937,7 +1963,7 @@ The remaining phenomena are associated with friendliness.
 80.1 Tattha katamā mettā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(mettā)  
 there | katamā | goodwill  
-Therein, what is `mettā`?
+Of these, what is `mettā`?
 
 80.2 Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vitakkavicārānaṁ vūpasamā…pe… dutiyaṁ jhānaṁ upasampajja viharati mettāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀⓪(rūpa) 🚺⨀③(upapatti) 🚻⨀①(magga) 🟠⨀🤟▶️(bhavati) 🚹⨂④🆎(vitakkā+vicāra) 🚹⨂①(vūpasama) 🚹⨂②(pa) 🚹⨀②(dutiya) 🚹⨀②(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚹⨀②🆎(mettā+sahagata) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①(phassa) 🟢⨀🤟▶️(hoti) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(na+vikkhepa) 🟢⨀🤟▶️(hoti)  
@@ -1964,7 +1990,7 @@ The remaining phenomena are associated with friendliness.
 81.1 Tattha katamā karuṇā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(karuṇā)  
 there | katamā | compassion  
-Therein, what is `karuṇā`?
+Of these, what is `karuṇā`?
 
 81.2 Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati karuṇāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀⓪(rūpa) 🚺⨀③(upapatti) 🚻⨀①(magga) 🟠⨀🤟▶️(bhavati) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚻⨀①🆎(karuṇā+sahagata) *️⃣🤟🚻⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①(phassa) 🟢⨀🤟▶️(hoti) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(na+vikkhepa) 🟢⨀🤟▶️(hoti)  
@@ -1989,7 +2015,7 @@ The remaining phenomena are associated with `karuṇā`.
 82.1 Tattha katamā karuṇā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(karuṇā)  
 there | katamā | compassion  
-Therein, what is `karuṇā`?
+Of these, what is `karuṇā`?
 
 82.2 Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vitakkavicārānaṁ vūpasamā…pe… dutiyaṁ jhānaṁ upasampajja viharati karuṇāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀⓪(rūpa) 🚺⨀③(upapatti) 🚻⨀①(magga) 🟠⨀🤟▶️(bhavati) 🚹⨂④🆎(vitakkā+vicāra) 🚹⨂①(vūpasama) 🚹⨂②(pa) 🚹⨀②(dutiya) 🚹⨀②(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚹⨀②🆎(karuṇā+sahagata) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①(phassa) 🟢⨀🤟▶️(hoti) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(na+vikkhepa) 🟢⨀🤟▶️(hoti)  
@@ -2016,7 +2042,7 @@ The remaining phenomena are associated with `karuṇā`.
 83.1 Tattha katamā muditā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(muditā)  
 there | katamā | happiness for others  
-Therein, what is `muditā`?
+Of these, what is `muditā`?
 
 83.2 Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati muditāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀⓪(rūpa) 🚺⨀③(upapatti) 🚻⨀①(magga) 🟠⨀🤟▶️(bhavati) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🟢⨀🤘⏹(kāmeti) 🔵⨀👆▶️(pāti) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚻⨀①🆎(muditā+sahagata) *️⃣🤟🚻⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①(phassa) 🟢⨀🤟▶️(hoti) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(na+vikkhepa) 🟢⨀🤟▶️(hoti)  
@@ -2041,7 +2067,7 @@ The remaining phenomena are associated with `muditā`.
 84.1 Tattha katamā muditā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(muditā)  
 there | katamā | happiness for others  
-Therein, what is `muditā`?
+Of these, what is `muditā`?
 
 84.2 Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vitakkavicārānaṁ vūpasamā…pe… dutiyaṁ jhānaṁ upasampajja viharati muditāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀⓪(rūpa) 🚺⨀③(upapatti) 🚻⨀①(magga) 🟠⨀🤟▶️(bhavati) 🚹⨂④🆎(vitakkā+vicāra) 🚹⨂①(vūpasama) 🚹⨂②(pa) 🚹⨀②(dutiya) 🚹⨀②(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚹⨀②🆎(muditā+sahagata) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①(phassa) 🟢⨀🤟▶️(hoti) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(na+vikkhepa) 🟢⨀🤟▶️(hoti)  
@@ -2068,7 +2094,7 @@ The remaining phenomena are associated with `muditā`.
 85.1 Tattha katamā upekkhā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(upekkhā)  
 there | katamā | equanimity  
-Therein, what is `upekkhā`?
+Of these, what is `upekkhā`?
 
 85.2 Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti sukhassa ca pahānā…pe… catutthaṁ jhānaṁ upasampajja viharati upekkhāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀⓪(rūpa) 🚺⨀③(upapatti) 🚻⨀①(magga) 🟠⨀🤟▶️(bhavati) 🚻⨀④(sukha) ⏏️(ca) 🚻⨂①(pahāna) 🚹⨂②(pa) 🚹⨀②(catuttha) 🚹⨀②(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚹⨀②🆎(upekkhā+sahagata) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①(phassa) 🟢⨀🤟▶️(hoti) 🔵⨀👆▶️(pāti) 🚹⨀①🆎(na+vikkhepa) 🟢⨀🤟▶️(hoti)  
@@ -2104,7 +2130,7 @@ Four `appamaññā`s—`mettā`, `karuṇā`, `muditā`, `upekkhā`.
 87.1 Tattha katamā mettā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(mettā)  
 there | katamā | goodwill  
-Therein, what is `mettā`?
+Of these, what is `mettā`?
 
 87.2 Idha bhikkhu yasmiṁ samaye rūpāvacaraṁ jhānaṁ bhāveti kiriyaṁ neva kusalaṁ nākusalaṁ na ca kammavipākaṁ diṭṭhadhammasukhavihāraṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati mettāsahagataṁ, yā tasmiṁ samaye metti mettāyanā mettāyitattaṁ mettācetovimutti— ayaṁ vuccati “mettā”.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(rūpa+avacara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①(kiriya) ⏏️(na) ⏏️(eva) 🚻⨀①(kusala) 🚻⨀①🆎(na+na+kusala) ⏏️(na) ⏏️(ca) 🚹⨀②🆎(kamma+vipāka) 🚹⨀②🆎(diṭṭha+dhamma+sukha+vihāra) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🚹⨂③(kāma) 🚹⨂②(pa) 🚹⨀②(paṭhama) 🚹⨀②(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚹⨀②🆎(mettā+sahagata) *️⃣🤟🚺⨀①(ya) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚺⨀①(metti) 🚺⨀①(mettāyanā) 🟢⨀🤟⏮(mettāyati) 🚻⨀①🔽(ta)(tatta) 🚺⨀①🆎(mettā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(mettā)  
@@ -2119,7 +2145,7 @@ The remaining phenomena are associated with loving-kindness.
 88.1 Tattha katamā mettā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(mettā)  
 there | katamā | goodwill  
-Therein, what is `mettā`?
+Of these, what is `mettā`?
 
 88.2 Idha bhikkhu yasmiṁ samaye rūpāvacaraṁ jhānaṁ bhāveti kiriyaṁ neva kusalaṁ nākusalaṁ na ca kammavipākaṁ diṭṭhadhammasukhavihāraṁ vitakkavicārānaṁ vūpasamā…pe… dutiyaṁ jhānaṁ…pe… tatiyaṁ jhānaṁ…pe… paṭhamaṁ jhānaṁ…pe… dutiyaṁ jhānaṁ…pe… tatiyaṁ jhānaṁ…pe… catutthaṁ jhānaṁ upasampajja viharati mettāsahagataṁ, yā tasmiṁ samaye metti mettāyanā mettāyitattaṁ mettācetovimutti— ayaṁ vuccati “mettā”.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(rūpa+avacara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①(kiriya) ⏏️(na) ⏏️(eva) 🚻⨀①(kusala) 🚻⨀①🆎(na+na+kusala) ⏏️(na) ⏏️(ca) 🚹⨀②🆎(kamma+vipāka) 🚹⨀②🆎(diṭṭha+dhamma+sukha+vihāra) 🚹⨂④🆎(vitakkā+vicāra) 🚹⨂①(vūpasama) 🚹⨂②(pa) 🚹⨀②(dutiya) 🚹⨀②(jhāna) 🚹⨂②(pa) 🚹⨀②(tatiya) 🚹⨀②(jhāna) 🚹⨂②(pa) 🚹⨀②(paṭhama) 🚹⨀②(jhāna) 🚹⨂②(pa) 🚹⨀②(dutiya) 🚹⨀②(jhāna) 🚹⨂②(pa) 🚹⨀②(tatiya) 🚹⨀②(jhāna) 🚹⨂②(pa) 🚹⨀②(catuttha) 🚹⨀②(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚹⨀②🆎(mettā+sahagata) *️⃣🤟🚺⨀①(ya) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚺⨀①(metti) 🚺⨀①(mettāyanā) 🟢⨀🤟⏮(mettāyati) 🚻⨀①🔽(ta)(tatta) 🚺⨀①🆎(mettā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(mettā)  
@@ -2136,7 +2162,7 @@ The remaining phenomena are associated with loving-kindness.
 89.1 Tattha katamā karuṇā…pe… tattha katamā muditā…pe… tattha katamā upekkhā?  
 ⏏️(tattha) ?(katamā) 🚺⨀①(karuṇā) 🔵⨀👆▶️(pāti) ⏏️(tattha) ?(katamā) 🚺⨀①(muditā) 🔵⨀👆▶️(pāti) ⏏️(tattha) ?(katamā) 🚺⨀①(upekkhā)  
 there | katamā | compassion | watches | there | katamā | happiness for others | watches | there | katamā | equanimity  
-Therein, what is `karuṇā`… therein, what is `muditā`… therein, what is `upekkhā`?
+Of these, what is `karuṇā`… here, what is `muditā`… here, what is `upekkhā`?
 
 89.2 Idha bhikkhu yasmiṁ samaye rūpāvacaraṁ jhānaṁ bhāveti kiriyaṁ neva kusalaṁ nākusalaṁ na ca kammavipākaṁ diṭṭhadhammasukhavihāraṁ sukhassa ca pahānā dukkhassa ca pahānā…pe… catutthaṁ jhānaṁ upasampajja viharati upekkhāsahagataṁ, yā tasmiṁ samaye upekkhā upekkhāyanā upekkhāyitattaṁ upekkhācetovimutti— ayaṁ vuccati “upekkhā”.  
 ⏏️(idha) 🚹⨀①(bhikkhu) *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(rūpa+avacara) 🚻⨀①(jhāna) 🟠⨀🤟▶️(bhavati) 🚻⨀①(kiriya) ⏏️(na) ⏏️(eva) 🚻⨀①(kusala) 🚻⨀①🆎(na+na+kusala) ⏏️(na) ⏏️(ca) 🚹⨀②🆎(kamma+vipāka) 🚹⨀②🆎(diṭṭha+dhamma+sukha+vihāra) 🚹⨀④(sukha) ⏏️(ca) 🚻⨂①(pahāna) 🚻⨀④(dukkha) ⏏️(ca) 🚻⨂①(pahāna) 🚹⨂②(pa) 🚹⨀②(catuttha) 🚹⨀②(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚹⨀②🆎(upekkhā+sahagata) *️⃣🤟🚺⨀①(ya) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚺⨀①(upekkhā) 🚺⨀⓪(upekkhā) 🚺⨀①(ayana) 🔵⨀👆⏹(upeti) 🚹⨀①(akkhāyita) 🚻⨀①(atta) 🚺⨀①🆎(upekkhā+cetovimutti) *️⃣🤟🚺⨀①(ima) 🔴⨀🤟▶️(vacati) 🚺⨀①(upekkhā)  
@@ -2221,7 +2247,7 @@ They may be internal, may be external, or may be both `atta` (self) and external
 
 They have an external object.
 
-They are invisible and non-impinging.
+They are invisible and non-resistant.
 
 #### Dyads
 
@@ -2233,7 +2259,7 @@ They are invisible and non-impinging.
 
 ##### Short Intermediate Dyads
 
-They are with a cause, constructed, invisible, non-impinging, non-form, worldly, cognisable by some, not cognisable by others.
+They are with a cause, `saṅkhata` (mental construction), invisible, non-resistant, non-form, worldly, cognisable by some, not cognisable by others.
 
 ##### Cluster on Mental Outflows
 
@@ -2596,7 +2622,7 @@ They have an external object.
 118.1 Anidassanaappaṭighā.  
 🚹⨂①🆎(anidassana+appaṭigha)  
 invisible and intangible  
-They are invisible and non-impinging.
+They are invisible and non-resistant.
 
 #### Dyads
 
@@ -2628,8 +2654,8 @@ Three `appamaññā`s are not roots yet have a root; `mettā` is indeterminable 
 
 120.1 Sappaccayā, saṅkhatā, anidassanā, appaṭighā, arūpā, lokiyā, kenaci viññeyyā, kenaci na viññeyyā.  
 🚹⨂①(sappaccaya) 🚹⨂①🔽(ta)(saṅkhata) 🚹⨂①🆎(na+nidassana) 🚹⨂①🆎(na+paṭigha) 🚹⨂①🆎(na+rūpa) 🚹⨂①(lokiya) *️⃣🤟🚹⨀③(kaci) 🚹⨂①🔽(tabba)(viññeyya) *️⃣🤟🚹⨀③(kaci) 🚹⨀⓪(na) 🚹⨂①🔽(tabba)(viññeyya)  
-cause | constructed | attribute-less | unobstructed | formless | worldly | by anyone | understandable | by anyone | negative prefix na | understandable  
-They are with a cause, constructed, invisible, non-impinging, non-form, worldly, cognisable by some, not cognisable by others.
+cause | mental construction | attribute-less | unobstructed | formless | worldly | by anyone | understandable | by anyone | negative prefix na | understandable  
+They are with a cause, `saṅkhata` (mental construction), invisible, non-resistant, non-form, worldly, cognisable by some, not cognisable by others.
 
 ##### Cluster on Mental Outflows
 

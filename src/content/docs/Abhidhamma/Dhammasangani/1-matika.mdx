@@ -35,7 +35,7 @@ flowchart LR
 *Volume flow of the 164 Mātikā headings into triads, Abhidhamma dyad clusters, and Suttanta dyads:*
 
 ```mermaid
-sankey-beta
+sankey
 
 Matika (164),1.1 Tikamatika (Triads),22
 Matika (164),1.2 Dukamatika (Abhidhamma Dyads),100
@@ -45,6 +45,34 @@ Matika (164),1.3 Suttantikadukamatika (Suttanta Dyads),42
 1.2 Dukamatika (Abhidhamma Dyads),Mahantaraduka (Great Intermediate),14
 1.2 Dukamatika (Abhidhamma Dyads),Upadana & Kilesa Clusters,14
 1.2 Dukamatika (Abhidhamma Dyads),Pitthiduka (Final Dyads),18
+```
+
+### Proportional & Quantitative View of the 13 Abhidhamma Dyad Clusters (`100` Dyads)
+
+```mermaid
+xychart-beta horizontal
+    title "Dyads Across the 13 Abhidhamma Clusters (Total = 100)"
+    x-axis ["Pitthiduka", "Mahantaraduka", "Kilesa", "Culantaraduka", "Hetu", "Asava", "Sannojana", "Gantha", "Ogha", "Yoga", "Nivarana", "Upadana", "Paramasa"]
+    y-axis "Number of Dyads" 0 --> 20
+    bar [18, 14, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 5]
+```
+
+```mermaid
+treeView
+"Mātikā — 164 Analytical Headings"
+  "1.1 Tikamātikā (22 Triads)"
+    "Ethical & Affective (1–7): Kusala, Vedanā, Vipāka, Upādinna, Saṁkiliṭṭha, Vitakka, Pīti"
+    "Abandonment & Progress (8–11): Dassana, Dassana-hetuka, Ācayagāmi, Sekkha"
+    "Scope & Value (12–16): Paritta, Parittārammaṇa, Hīna, Micchattaniyata, Maggārammaṇa"
+    "Temporal, Spatial & Sensory (17–22): Uppanna, Atīta, Atītārammaṇa, Ajjhatta, Ajjhattārammaṇa, Sanidassana"
+  "1.2 Dukamātikā (100 Abhidhamma Dyads — 13 Clusters)"
+    "Roots & Short Intermediate (13): Hetugocchaka (6) · Cūḷantaraduka (7)"
+    "7 Defilement Clusters (41): Āsava (6) · Saññojana (6) · Gantha (6) · Ogha (6) · Yoga (6) · Nīvaraṇa (6) · Parāmāsa (5)"
+    "Great Intermediate (14): Mahantaraduka (14)"
+    "Fuel & Pollutions (14): Upādānagocchaka (6) · Kilesagocchaka (8)"
+    "Final Dyads (18): Piṭṭhiduka (18)"
+  "1.3 Suttantikadukamātikā (42 Suttanta Dyads)"
+    "Epistemic, Language, Views, Discipline, Faculties & Knowledges (42 pairs)"
 ```
 
 ### Summary Table: The 22 Triads (*Tikamātikā*) — Original Pāḷi & English Gloss
@@ -62,7 +90,7 @@ Matika (164),1.3 Suttantikadukamatika (Suttanta Dyads),42
 | 9 | *Dassanenapahātabbahetukattika* | *dassanena pahātabbahetukā* — roots abandonable by seeing | *bhāvanāya pahātabbahetukā* — roots abandonable by cultivation | *neva dassanena na bhāvanāya pahātabbahetukā* — roots abandonable by neither |
 | 10 | *Ācayagāmittika* | *ācayagāmino* — leading to accumulation | *apacayagāmino* — leading to dispersal | *nevācayagāmināpacayagāmino* — leading to neither |
 | 11 | *Sekkhattika* | *sekkhā* — of a trainee | *asekkhā* — of one beyond training | *nevasekkhanāsekkhā* — neither of a trainee nor beyond training |
-| 12 | *Parittattika* | *parittā* — limited (sense-sphere) | *mahaggatā* — exalted (form/formless) | *appamāṇā* — immeasurable (world-transcending) |
+| 12 | *Parittattika* | *parittā* — limited (sense-sphere) | *mahaggatā* — exalted (form/formless) | *appamāṇā* — immeasurable (beyond the world) |
 | 13 | *Parittārammaṇattika* | *parittārammaṇā* — with limited objects | *mahaggatārammaṇā* — with exalted objects | *appamāṇārammaṇā* — with immeasurable objects |
 | 14 | *Hīnattika* | *hīnā* — inferior | *majjhimā* — medium | *paṇītā* — superior |
 | 15 | *Micchattaniyatattika* | *micchattaniyatā* — fixed in wrongness | *sammattaniyatā* — fixed in rightness | *aniyatā* — unfixed |
@@ -72,14 +100,14 @@ Matika (164),1.3 Suttantikadukamatika (Suttanta Dyads),42
 | 19 | *Atītārammaṇattika* | *atītārammaṇā* — with past objects | *anāgatārammaṇā* — with future objects | *paccuppannārammaṇā* — with present objects |
 | 20 | *Ajjhattattika* | *ajjhattā* — internal | *bahiddhā* — external | *ajjhattabahiddhā* — internal and external |
 | 21 | *Ajjhattārammaṇattika* | *ajjhattārammaṇā* — with internal objects | *bahiddhārammaṇā* — with external objects | *ajjhattabahiddhārammaṇā* — with internal and external objects |
-| 22 | *Sanidassanattika* | *sanidassanasappaṭighā* — visible and impinging | *anidassanasappaṭighā* — invisible and impinging | *anidassanaappaṭighā* — invisible and non-impinging |
+| 22 | *Sanidassanattika* | *sanidassanasappaṭighā* — visible and resistant | *anidassanasappaṭighā* — invisible and resistant | *anidassanaappaṭighā* — invisible and non-resistant |
 
 ### Summary Table: The 13 Clusters of Abhidhamma Dyads (*Dukamātikā*, 100 Dyads)
 
 | # | Original Pāḷi Cluster | English Gloss | Dyads | Key Pāḷi Technical Terms & Glosses |
 | --- | --- | --- | --- | --- |
 | 1 | *Hetugocchaka* | Cluster of Roots | 6 | *hetu* (root), *sahetuka* (with root), *hetusampayutta* (associated with root) |
-| 2 | *Cūḷantaraduka* | Short Intermediate Dyads | 7 | *sappaccaya* (caused), *saṅkhata* (constructed), *sanidassana* (visible), *sappaṭigha* (impinging), *rūpī* (having form), *lokiya* (mundane), *kenaci viññeyya* (cognisable by some) |
+| 2 | *Cūḷantaraduka* | Short Intermediate Dyads | 7 | *sappaccaya* (caused), `saṅkhata` (mental construction), *sanidassana* (visible), *sappaṭigha* (resistant), *rūpī* (having form), `lokiya` (of the world), *kenaci viññeyya* (cognisable by some) |
 | 3 | *Āsavagocchaka* | Cluster of Defilements | 6 | *āsava* (defilement), *sāsava* (subject to defilements), *āsavasampayutta* (associated with defilements) |
 | 4 | *Saññojanagocchaka* | Cluster of Bonds | 6 | *saññojana* (bond), *saññojaniya* (subject to bonds), *saññojanasampayutta* (associated with bonds) |
 | 5 | *Ganthagocchaka* | Cluster of Knots | 6 | *gantha* (bodily knot), *ganthaniya* (subject to knots), *ganthasampayutta* (associated with knots) |
@@ -99,12 +127,11 @@ Matika (164),1.3 Suttantikadukamatika (Suttanta Dyads),42
 | Epistemic & ethical contrasts | 1–5 | *vijjābhāgī* / *avijjābhāgī* (partaking of knowledge / ignorance), *vijjūpama* / *vajirūpama* (lightning / diamond), *bāla* / *paṇḍita* (foolish / wise), *kaṇha* / *sukka* (dark / bright), *tapanīya* / *atapanīya* (causing remorse / not causing remorse) |
 | Language & basic duality | 6–10 | *adhivacana* (designation), *nirutti* (expression), *paññatti* (informational concept), *nāma* / *rūpa* (name / form), *avijjā* / *bhavataṇhā* (ignorance / craving for existence) |
 | Speculative views (*diṭṭhi*) | 11–14 | *bhavadiṭṭhi* / *vibhavadiṭṭhi* (existence / non-existence), *sassatadiṭṭhi* / *ucchedadiṭṭhi* (eternalism / annihilationism), *antavā* / *anantavā* (finite / infinite), *pubbantānudiṭṭhi* / *aparantānudiṭṭhi* (past / future views) |
-| Moral & disciplinary pairs | 15–20 | *ahirika* / *anottappa* (shamelessness / recklessness), *hiri* / *ottappa* (shame / moral dread), *dovacassatā* / *sovacassatā* (difficult / easy to admonish), *āpatti* / *samāpatti* (skill in offences / attainments) |
+| Moral & disciplinary pairs | 15–20 | *ahirika* / *anottappa* (shamelessness / recklessness), *hiri* / *ottappa* (shame / fear of wrongdoing), *dovacassatā* / *sovacassatā* (difficult / easy to admonish), *āpatti* / *samāpatti* (skill in offences / attainments) |
 | Analytical skills & faculties | 21–32 | *dhātu* / *manasikāra* (components / attention), *āyatana* / *paṭiccasamuppāda* (sense-bases / contingent coarising), *ṭhāna* / *aṭṭhāna* (possible / impossible), *ajjava* / *maddava* (uprightness / gentleness), *khanti* / *soracca* (patience / mildness), *sati* / *sampajañña* (awareness / clear comprehension), *samatha* / *vipassanā* (serenity / insight) |
 | Virtues, failures, & knowledges | 33–42 | *samathanimitta* / *paggāhanimitta* (serenity / exertion), *sīlavipatti* / *diṭṭhivipatti* (moral / view failure & accomplishment), *saṁvega* / *padhāna* (urgency / effort), *khaye ñāṇa* / *anuppāde ñāṇa* (knowledge of destruction / non-arising) |
 
 ## 1.1 Tikamātikā (Matrix of Triads)
-
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
 #### 1.1.1 Kusalattika
@@ -119,9 +146,9 @@ Indeterminate phenomena.
 
 Phenomena associated with pleasant `vedanā` (feeling).
 
-Phenomena associated with painful feeling.
+Phenomena associated with painful `vedanā`.
 
-Phenomena associated with neither-painful-nor-pleasant feeling.
+Phenomena associated with neither-painful-nor-pleasant `vedanā`.
 
 #### 1.1.3 Triad of Result
 
@@ -133,19 +160,19 @@ Phenomena neither resultant nor subject to giving result.
 
 #### 1.1.4 Triad of the Fuel-Taken
 
-Phenomena fuel-taken and subject to fuel.
+Phenomena fuel-taken and subject to `upādāna` (fuel).
 
-Phenomena not fuel-taken but subject to fuel.
+Phenomena not fuel-taken but subject to `upādāna`.
 
-Phenomena neither fuel-taken nor subject to fuel.
+Phenomena neither fuel-taken nor subject to `upādāna`.
 
 #### 1.1.5 Triad of the Polluted
 
-Phenomena polluted and subject to pollution.
+Phenomena polluted and subject to `kilesa` (pollution).
 
-Phenomena unpolluted but subject to pollution.
+Phenomena unpolluted but subject to `kilesa`.
 
-Phenomena unpolluted and not subject to pollution. ### 1.1.6 Triad of Initial Application.
+Phenomena unpolluted and not subject to `kilesa`. ### 1.1.6 Triad of Initial Application.
 
 #### 1.1.6 Vitakkattika
 
@@ -201,7 +228,7 @@ Limited phenomena.
 
 Exalted phenomena.
 
-Immeasurable phenomena.
+`appamāṇa` (measureless) phenomena.
 
 #### 1.1.13 Triad of Having Limited Objects
 
@@ -209,7 +236,7 @@ Phenomena with limited objects.
 
 Phenomena with exalted objects.
 
-Phenomena with immeasurable objects.
+Phenomena with `appamāṇa` objects.
 
 #### 1.1.14 Triad of the Inferior
 
@@ -231,9 +258,9 @@ Unfixed phenomena.
 
 Phenomena with the `magga` (path) as object.
 
-Phenomena with the path as root.
+Phenomena with the `magga` as root.
 
-Phenomena with the path as predominance. ### 1.1.17 Triad of the Arisen.
+Phenomena with the `magga` as predominance. ### 1.1.17 Triad of the Arisen.
 
 #### 1.1.17 Uppannattika
 
@@ -261,7 +288,7 @@ Phenomena with present objects. ### 1.1.20 Triad of the Internal.
 
 #### 1.1.20 Ajjhattattika
 
-`Ajjhattā` (self) phenomena.
+Internal phenomena.
 
 External phenomena.
 
@@ -277,11 +304,11 @@ Phenomena with internal and external objects. ### 1.1.22 Triad of the Visible.
 
 #### 1.1.22 Sanidassanattika
 
-Visible and impinging phenomena.
+Visible and resistant phenomena.
 
-Invisible and impinging phenomena.
+Invisible and resistant phenomena.
 
-Invisible and non-impinging phenomena.
+Invisible and non-resistant phenomena.
 
 The Matrix of Triads.
 </TabItem>
@@ -671,12 +698,12 @@ Phenomena associated with pleasant `vedanā` (feeling).
 5.1 Dukkhāya vedanāya sampayuttā dhammā.  
 🚻⨀④(dukkha) 🚺⨀③(vedanā) 🚹⨂①🔽(ta)(sampayutta) 🚹⨂①(dhamma)  
 suffering | feeling | associated | phenomena  
-Phenomena associated with painful feeling.
+Phenomena associated with painful `vedanā`.
 
 6.1 Adukkhamasukhāya vedanāya sampayuttā dhammā.  
 🚺⨀③🆎(adukkhaṁ+asukha) 🚺⨀③(vedanā) 🚹⨂①🔽(ta)(sampayutta) 🚹⨂①(dhamma)  
 neutral | feeling | associated | phenomena  
-Phenomena associated with neither-painful-nor-pleasant feeling.
+Phenomena associated with neither-painful-nor-pleasant `vedanā`.
 
 #### 1.1.3 Triad of Result
 
@@ -700,34 +727,34 @@ Phenomena neither resultant nor subject to giving result.
 10.1 Upādinnupādāniyā dhammā.  
 🚹⨀⓪🔽(na)(upādinna) 🚹⨂①🔽(tabba)(upādāniya) 🚹⨂①(dhamma)  
 grasped | graspable | phenomena  
-Phenomena fuel-taken and subject to fuel.
+Phenomena fuel-taken and subject to `upādāna` (fuel).
 
 11.1 Anupādinnupādāniyā dhammā.  
 🚹⨀⓪🔽(na)🆎(na+upādinna) 🚹⨂①🔽(tabba)(upādāniya) 🚹⨂①(dhamma)  
 not grasped | graspable | phenomena  
-Phenomena not fuel-taken but subject to fuel.
+Phenomena not fuel-taken but subject to `upādāna`.
 
 12.1 Anupādinnaanupādāniyā dhammā.  
 🚹⨀⓪🔽(na)🆎(na+upādinna) 🚹⨂①🔽(tabba)🆎(na+upādāniya) 🚹⨂①(dhamma)  
 not grasped | (abhi) ungraspable | phenomena  
-Phenomena neither fuel-taken nor subject to fuel.
+Phenomena neither fuel-taken nor subject to `upādāna`.
 
 #### 1.1.5 Triad of the Polluted
 
 13.1 Saṁkiliṭṭhasaṁkilesikā dhammā.  
 🚹⨀⓪🔽(ta)(saṁkiliṭṭha) 🚹⨂①🔽(ika)(saṁkilesika) 🚹⨂①(dhamma)  
 (of an object) dirtied | defiling | phenomena  
-Phenomena polluted and subject to pollution.
+Phenomena polluted and subject to `kilesa` (pollution).
 
 14.1 Asaṁkiliṭṭhasaṁkilesikā dhammā.  
 🚹⨀⓪🔽(ta)🆎(na+saṁkiliṭṭha) 🚹⨂①🔽(ika)(saṁkilesika) 🚹⨂①(dhamma)  
 untarnished | defiling | phenomena  
-Phenomena unpolluted but subject to pollution.
+Phenomena unpolluted but subject to `kilesa`.
 
 15.1 Asaṁkiliṭṭhaasaṁkilesikā dhammā.  
 🚹⨀⓪🔽(ta)🆎(na+saṁkiliṭṭha) 🚹⨂①🔽(ika)(asaṁkilesika) 🚹⨂①(dhamma)  
 untarnished | not defiling | phenomena  
-Phenomena unpolluted and not subject to pollution. ### 1.1.6 Triad of Initial Application.
+Phenomena unpolluted and not subject to `kilesa`. ### 1.1.6 Triad of Initial Application.
 
 #### 1.1.6 Vitakkattika
 
@@ -846,7 +873,7 @@ Exalted phenomena.
 36.1 Appamāṇā dhammā.  
 🚹⨂①🆎(na+pamāṇa) 🚹⨂①(dhamma)  
 immeasurable | phenomena  
-Immeasurable phenomena.
+`appamāṇa` (measureless) phenomena.
 
 #### 1.1.13 Triad of Having Limited Objects
 
@@ -863,7 +890,7 @@ Phenomena with exalted objects.
 39.1 Appamāṇārammaṇā dhammā.  
 🚻⨂①🆎(appamāṇa+ārammaṇa) 🚹⨂①(dhamma)  
 immeasurable basis | phenomena  
-Phenomena with immeasurable objects.
+Phenomena with `appamāṇa` objects.
 
 #### 1.1.14 Triad of the Inferior
 
@@ -909,12 +936,12 @@ Phenomena with the `magga` (path) as object.
 47.1 Maggahetukā dhammā.  
 🚹⨀⓪(magga) 🚹⨂①🔽(ka)(hetuka) 🚹⨂①(dhamma)  
 path | having a cause | phenomena  
-Phenomena with the path as root.
+Phenomena with the `magga` as root.
 
 48.1 Maggādhipatino dhammā.  
 🚹⨀⓪(magga) 🚹⨀④(adhipati) 🚹⨂①(dhamma)  
 path | lord | phenomena  
-Phenomena with the path as predominance. ### 1.1.17 Triad of the Arisen.
+Phenomena with the `magga` as predominance. ### 1.1.17 Triad of the Arisen.
 
 #### 1.1.17 Uppannattika
 
@@ -972,7 +999,7 @@ Phenomena with present objects. ### 1.1.20 Triad of the Internal.
 58.1 Ajjhattā dhammā.  
 🚹⨂①(ajjhatta) 🚹⨂①(dhamma)  
 self | phenomena  
-`Ajjhattā` (self) phenomena.
+Internal phenomena.
 
 59.1 Bahiddhā dhammā.  
 ⏏️(bahiddhā) 🚹⨂①(dhamma)  
@@ -1006,17 +1033,17 @@ Phenomena with internal and external objects. ### 1.1.22 Triad of the Visible.
 64.1 Sanidassanasappaṭighā dhammā.  
 🚹⨂①🆎(sanidassana+sappaṭigha) 🚹⨂①(dhamma)  
 visible and tangible | phenomena  
-Visible and impinging phenomena.
+Visible and resistant phenomena.
 
 65.1 Anidassanasappaṭighā dhammā.  
 🚹⨂①🆎(anidassana+sappaṭigha) 🚹⨂①(dhamma)  
 invisible and tangible | phenomena  
-Invisible and impinging phenomena.
+Invisible and resistant phenomena.
 
 66.1 Anidassanaappaṭighā dhammā.  
 🚹⨂①🆎(anidassana+appaṭigha) 🚹⨂①(dhamma)  
 invisible and intangible | phenomena  
-Invisible and non-impinging phenomena.
+Invisible and non-resistant phenomena.
 
 67.1 Tikamātikā.  
 🚹⨀⓪🔽(ka)(tika) 🚺⨀①(mātikā)  
@@ -1026,7 +1053,6 @@ The Matrix of Triads.
 </Tabs>
 
 ## 1.2 Dukamātikā (Abhidhamma Matrix of Dyads)
-
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
 #### 1.2.1.1 Hetuduka
@@ -1073,11 +1099,11 @@ Caused phenomena.
 
 Uncaused phenomena.
 
-#### 1.2.2.2 Dyad of the Constructed
+#### 1.2.2.2 Dyad of Mental Construction
 
-Constructed phenomena.
+`saṅkhata` (mental construction) phenomena.
 
-Unconstructed phenomena. ### 1.2.2.3 Dyad of the Visible.
+`asaṅkhata` (unconstructed) phenomena. ### 1.2.2.3 Dyad of the Visible.
 
 #### 1.2.2.3 Sanidassanaduka
 
@@ -1085,35 +1111,35 @@ Visible phenomena.
 
 Invisible phenomena.
 
-#### 1.2.2.4 Dyad of the Impinging
+#### 1.2.2.4 Dyad of the Resistant
 
-Impinging phenomena.
+Resistant phenomena.
 
-Non-impinging phenomena.
+Non-resistant phenomena.
 
 #### 1.2.2.5 Dyad of Having Form
 
-Phenomena `rūpino` (form).
+Phenomena `rūpin` (form).
 
-Phenomena without form. ### 1.2.2.6 Dyad of the Mundane.
+Phenomena without `rūpa` (form). ### 1.2.2.6 Dyad of the `lokiya` (of the world).
 
 #### 1.2.2.6 Lokiyaduka
 
-Mundane phenomena.
+`lokiya` phenomena.
 
-Transcendent phenomena.
+`lokuttara` (beyond the world) phenomena.
 
 #### 1.2.2.7 Dyad of Cognisable by Some
 
-Phenomena cognisable by some consciousness.
+Phenomena cognisable by some `viññāṇa` (consciousness).
 
-Phenomena not cognisable by some consciousness.
+Phenomena not cognisable by some `viññāṇa`.
 
 The Short Intermediate Dyads.
 
 #### 1.2.3.1 Dyad of Defilements
 
-Phenomena that are `āsavā` (defilements).
+Phenomena that are `āsava`s (defilements).
 
 Phenomena that are not defilements.
 
@@ -1151,41 +1177,41 @@ The Cluster of Defilements.
 
 #### 1.2.4.1 Dyad of Bonds
 
-Phenomena that are `saññojanā` (bonds).
+Phenomena that are `saññojana`s (bonds).
 
-Phenomena that are not bonds.
+Phenomena that are not `saññojana`s.
 
 #### 1.2.4.2 Dyad of Subject to Bonds
 
-Phenomena subject to bonds.
+Phenomena subject to `saññojana`s.
 
-Phenomena not subject to bonds.
+Phenomena not subject to `saññojana`s.
 
 #### 1.2.4.3 Dyad of Associated with Bonds
 
-Phenomena associated with bonds.
+Phenomena associated with `saññojana`s.
 
-Phenomena dissociated from bonds.
+Phenomena dissociated from `saññojana`s.
 
 #### 1.2.4.4 Dyad of Bonds and Subject to Bonds
 
-Phenomena that are both bonds and subject to bonds.
+Phenomena that are both `saññojana`s and subject to `saññojana`s.
 
-Phenomena that are subject to bonds but not bonds.
+Phenomena that are subject to `saññojana`s but not `saññojana`s.
 
 #### 1.2.4.5 Dyad of Bonds and Associated with Bonds
 
-Phenomena that are both bonds and associated with bonds.
+Phenomena that are both `saññojana`s and associated with `saññojana`s.
 
-Phenomena that are associated with bonds but not bonds.
+Phenomena that are associated with `saññojana`s but not `saññojana`s.
 
 #### 1.2.4.6 Dyad of Dissociated from Bonds yet Subject to Bonds
 
-Phenomena that are dissociated from bonds yet are subject to bonds.
+Phenomena that are dissociated from `saññojana`s yet are subject to `saññojana`s.
 
-And those not subject to bonds.
+And those not subject to `saññojana`s.
 
-The Cluster of Bonds. ### 1.2.5.1 Dyad of Knots.
+The Cluster of `saññojana`s. ### 1.2.5.1 Dyad of Knots.
 
 #### 1.2.5.1 Ganthaduka
 
@@ -1223,153 +1249,153 @@ Phenomena that are dissociated from knots yet are subject to knots.
 
 And those not subject to knots.
 
-The Cluster of Knots. ### 1.2.6.1 Dyad of Floods.
+The Cluster of Knots. ### 1.2.6.1 Dyad of `ogha`s (floods).
 
 #### 1.2.6.1 Oghaduka
 
-Phenomena that are floods.
+Phenomena that are `ogha`s.
 
-Phenomena that are not floods. ### 1.2.6.2 Dyad of Subject to Floods.
+Phenomena that are not `ogha`s. ### 1.2.6.2 Dyad of Subject to `ogha`s.
 
 #### 1.2.6.2 Oghaniyaduka
 
-Phenomena subject to floods.
+Phenomena subject to `ogha`s.
 
-Phenomena not subject to floods. ### 1.2.6.3 Dyad of Associated with Floods.
+Phenomena not subject to `ogha`s. ### 1.2.6.3 Dyad of Associated with `ogha`s.
 
 #### 1.2.6.3 Oghasampayuttaduka
 
-Phenomena associated with floods.
+Phenomena associated with `ogha`s.
 
-Phenomena dissociated from floods. ### 1.2.6.4 Dyad of Floods and Subject to Floods.
+Phenomena dissociated from `ogha`s. ### 1.2.6.4 Dyad of `ogha`s and Subject to `ogha`s.
 
 #### 1.2.6.4 Oghaoghaniyaduka
 
-Phenomena that are both floods and subject to floods.
+Phenomena that are both `ogha`s and subject to `ogha`s.
 
-Phenomena that are subject to floods but not floods. ### 1.2.6.5 Dyad of Floods and Associated with Floods.
+Phenomena that are subject to `ogha`s but not `ogha`s. ### 1.2.6.5 Dyad of `ogha`s and Associated with `ogha`s.
 
 #### 1.2.6.5 Oghaoghasampayuttaduka
 
-Phenomena that are both floods and associated with floods.
+Phenomena that are both `ogha`s and associated with `ogha`s.
 
-Phenomena that are associated with floods but not floods. ### 1.2.6.6 Dyad of Dissociated from Floods yet Subject to Floods.
+Phenomena that are associated with `ogha`s but not `ogha`s. ### 1.2.6.6 Dyad of Dissociated from `ogha`s yet Subject to `ogha`s.
 
 #### 1.2.6.6 Oghavippayuttaoghaniyaduka
 
-Phenomena that are dissociated from floods yet are subject to floods.
+Phenomena that are dissociated from `ogha`s yet are subject to `ogha`s.
 
-And those not subject to floods.
+And those not subject to `ogha`s.
 
-The Cluster of Floods. ### 1.2.7.1 Dyad of Yokes.
+The Cluster of `ogha`s. ### 1.2.7.1 Dyad of `yoga`s (yokes).
 
 #### 1.2.7.1 Yogaduka
 
-Phenomena that are yokes.
+Phenomena that are `yoga`s.
 
-Phenomena that are not yokes. ### 1.2.7.2 Dyad of Subject to Yokes.
+Phenomena that are not `yoga`s. ### 1.2.7.2 Dyad of Subject to `yoga`s.
 
 #### 1.2.7.2 Yoganiyaduka
 
-Phenomena subject to yokes.
+Phenomena subject to `yoga`s.
 
-Phenomena not subject to yokes. ### 1.2.7.3 Dyad of Associated with Yokes.
+Phenomena not subject to `yoga`s. ### 1.2.7.3 Dyad of Associated with `yoga`s.
 
 #### 1.2.7.3 Yogasampayuttaduka
 
-Phenomena associated with yokes.
+Phenomena associated with `yoga`s.
 
-Phenomena dissociated from yokes. ### 1.2.7.4 Dyad of Yokes and Subject to Yokes.
+Phenomena dissociated from `yoga`s. ### 1.2.7.4 Dyad of `yoga`s and Subject to `yoga`s.
 
 #### 1.2.7.4 Yogayoganiyaduka
 
-Phenomena that are both yokes and subject to yokes.
+Phenomena that are both `yoga`s and subject to `yoga`s.
 
-Phenomena that are subject to yokes but not yokes. ### 1.2.7.5 Dyad of Yokes and Associated with Yokes.
+Phenomena that are subject to `yoga`s but not `yoga`s. ### 1.2.7.5 Dyad of `yoga`s and Associated with `yoga`s.
 
 #### 1.2.7.5 Yogayogasampayuttaduka
 
-Phenomena that are both yokes and associated with yokes.
+Phenomena that are both `yoga`s and associated with `yoga`s.
 
-Phenomena that are associated with yokes but not yokes. ### 1.2.7.6 Dyad of Dissociated from Yokes yet Subject to Yokes.
+Phenomena that are associated with `yoga`s but not `yoga`s. ### 1.2.7.6 Dyad of Dissociated from `yoga`s yet Subject to `yoga`s.
 
 #### 1.2.7.6 Yogavippayuttayoganiyaduka
 
-Phenomena that are dissociated from yokes yet are subject to yokes.
+Phenomena that are dissociated from `yoga`s yet are subject to `yoga`s.
 
-And those not subject to yokes.
+And those not subject to `yoga`s.
 
-The Cluster of Yokes.
+The Cluster of `yoga`s.
 
 #### 1.2.8.1 Dyad of Hindrances
 
-Phenomena that are `nīvaraṇā` (hindrances).
+Phenomena that are `nīvaraṇa`s (hindrances).
 
-Phenomena that are not hindrances.
+Phenomena that are not `nīvaraṇa`s.
 
 #### 1.2.8.2 Dyad of Subject to Hindrances
 
-Phenomena subject to hindrances.
+Phenomena subject to `nīvaraṇa`s.
 
-Phenomena not subject to hindrances.
+Phenomena not subject to `nīvaraṇa`s.
 
 #### 1.2.8.3 Dyad of Associated with Hindrances
 
-Phenomena associated with hindrances.
+Phenomena associated with `nīvaraṇa`s.
 
-Phenomena dissociated from hindrances.
+Phenomena dissociated from `nīvaraṇa`s.
 
 #### 1.2.8.4 Dyad of Hindrances and Subject to Hindrances
 
-Phenomena that are both hindrances and subject to hindrances.
+Phenomena that are both `nīvaraṇa`s and subject to `nīvaraṇa`s.
 
-Phenomena that are subject to hindrances but not hindrances.
+Phenomena that are subject to `nīvaraṇa`s but not `nīvaraṇa`s.
 
 #### 1.2.8.5 Dyad of Hindrances and Associated with Hindrances
 
-Phenomena that are both hindrances and associated with hindrances.
+Phenomena that are both `nīvaraṇa`s and associated with `nīvaraṇa`s.
 
-Phenomena that are associated with hindrances but not hindrances.
+Phenomena that are associated with `nīvaraṇa`s but not `nīvaraṇa`s.
 
 #### 1.2.8.6 Dyad of Dissociated from Hindrances yet Subject to Hindrances
 
-Phenomena that are dissociated from hindrances yet are subject to hindrances.
+Phenomena that are dissociated from `nīvaraṇa`s yet are subject to `nīvaraṇa`s.
 
-And those not subject to hindrances.
+And those not subject to `nīvaraṇa`s.
 
-The Cluster of Hindrances.
+The Cluster of `nīvaraṇa`s.
 
 #### 1.2.9.1 Dyad of Misapprehension
 
-Phenomena that are misapprehension.
+Phenomena that are `parāmāsa` (misapprehension).
 
-Phenomena that are not misapprehension.
+Phenomena that are not `parāmāsa`.
 
 #### 1.2.9.2 Dyad of Subject to Misapprehension
 
-Phenomena subject to misapprehension.
+Phenomena subject to `parāmāsa`.
 
-Phenomena not subject to misapprehension.
+Phenomena not subject to `parāmāsa`.
 
 #### 1.2.9.3 Dyad of Associated with Misapprehension
 
-Phenomena associated with misapprehension.
+Phenomena associated with `parāmāsa`.
 
-Phenomena dissociated from misapprehension.
+Phenomena dissociated from `parāmāsa`.
 
 #### 1.2.9.4 Dyad of Misapprehension and Subject to Misapprehension
 
-Phenomena that are both misapprehension and subject to misapprehension.
+Phenomena that are both `parāmāsa` and subject to `parāmāsa`.
 
-Phenomena that are subject to misapprehension but not misapprehension.
+Phenomena that are subject to `parāmāsa` but not `parāmāsa`.
 
 #### 1.2.9.5 Dyad of Dissociated from Misapprehension yet Subject to Misapprehension
 
-Phenomena that are dissociated from misapprehension yet are subject to misapprehension.
+Phenomena that are dissociated from `parāmāsa` yet are subject to `parāmāsa`.
 
-And those not subject to misapprehension.
+And those not subject to `parāmāsa`.
 
-The Cluster of Misapprehension.
+The Cluster of `parāmāsa`.
 
 #### 1.2.10.1 Dyad of Having an Object
 
@@ -1379,15 +1405,15 @@ Phenomena without an object. ### 1.2.10.2 Dyad of Mind.
 
 #### 1.2.10.2 Cittaduka
 
-Phenomena that are `cittā` (mind).
+Phenomena that are `citta` (mind).
 
-Phenomena that are not mind. ### 1.2.10.3 Dyad of Mental Factors.
+Phenomena that are not mind. ### 1.2.10.3 Dyad of `cetasika`s (mental factors).
 
 #### 1.2.10.3 Cetasikaduka
 
-Phenomena that are `cetasikā` (mental factors).
+Phenomena that are `cetasika`s.
 
-Phenomena that are not mental factors. ### 1.2.10.4 Dyad of Associated with Mind.
+Phenomena that are not `cetasika`s. ### 1.2.10.4 Dyad of Associated with Mind.
 
 #### 1.2.10.4 Cittasampayuttaduka
 
@@ -1459,91 +1485,91 @@ The Great Intermediate Dyads.
 
 #### 1.2.11.1 Dyad of Fuel
 
-Phenomena that are `upādānā` (fuel).
+Phenomena that are `upādāna`.
 
-Phenomena that are not fuel.
+Phenomena that are not `upādāna`.
 
 #### 1.2.11.2 Dyad of Subject to Fuel
 
-Phenomena subject to fuel.
+Phenomena subject to `upādāna`.
 
-Phenomena not subject to fuel.
+Phenomena not subject to `upādāna`.
 
 #### 1.2.11.3 Dyad of Associated with Fuel
 
-Phenomena associated with fuel.
+Phenomena associated with `upādāna`.
 
-Phenomena dissociated from fuel.
+Phenomena dissociated from `upādāna`.
 
 #### 1.2.11.4 Dyad of Fuel and Subject to Fuel
 
-Phenomena that are both fuel and subject to fuel.
+Phenomena that are both `upādāna` and subject to `upādāna`.
 
-Phenomena that are subject to fuel but not fuel.
+Phenomena that are subject to `upādāna` but not `upādāna`.
 
 #### 1.2.11.5 Dyad of Fuel and Associated with Fuel
 
-Phenomena that are both fuel and associated with fuel.
+Phenomena that are both `upādāna` and associated with `upādāna`.
 
-Phenomena that are associated with fuel but not fuel.
+Phenomena that are associated with `upādāna` but not `upādāna`.
 
 #### 1.2.11.6 Dyad of Dissociated from Fuel yet Subject to Fuel
 
-Phenomena that are dissociated from fuel yet are subject to fuel.
+Phenomena that are dissociated from `upādāna` yet are subject to `upādāna`.
 
-And those not subject to fuel.
+And those not subject to `upādāna`.
 
-The Cluster of Fuel. ### 1.2.12.1 Dyad of Pollutions.
+The Cluster of `upādāna`. ### 1.2.12.1 Dyad of `kilesa`s.
 
 #### 1.2.12.1 Kilesaduka
 
-Phenomena that are pollutions.
+Phenomena that are `kilesa`s.
 
-Phenomena that are not pollutions.
+Phenomena that are not `kilesa`s.
 
 #### 1.2.12.2 Dyad of Subject to Pollution
 
-Phenomena subject to pollution.
+Phenomena subject to `kilesa`.
 
-Phenomena not subject to pollution.
+Phenomena not subject to `kilesa`.
 
 #### 1.2.12.3 Dyad of the Polluted
 
 Polluted phenomena.
 
-Unpolluted phenomena. ### 1.2.12.4 Dyad of Associated with Pollutions.
+Unpolluted phenomena. ### 1.2.12.4 Dyad of Associated with `kilesa`s.
 
 #### 1.2.12.4 Kilesasampayuttaduka
 
-Phenomena associated with pollutions.
+Phenomena associated with `kilesa`s.
 
-Phenomena dissociated from pollutions.
+Phenomena dissociated from `kilesa`s.
 
 #### 1.2.12.5 Dyad of Pollutions and Subject to Pollution
 
-Phenomena that are both pollutions and subject to pollution.
+Phenomena that are both `kilesa`s and subject to `kilesa`.
 
-Phenomena that are subject to pollution but not pollutions.
+Phenomena that are subject to `kilesa` but not `kilesa`s.
 
 #### 1.2.12.6 Dyad of Pollutions and Polluted
 
-Phenomena that are both pollutions and polluted.
+Phenomena that are both `kilesa`s and polluted.
 
-Phenomena that are polluted but not pollutions. ### 1.2.12.7 Dyad of Pollutions and Associated with Pollutions.
+Phenomena that are polluted but not `kilesa`s. ### 1.2.12.7 Dyad of `kilesa`s and Associated with `kilesa`s.
 
 #### 1.2.12.7 Kilesakilesasampayuttaduka
 
-Phenomena that are both pollutions and associated with pollutions.
+Phenomena that are both `kilesa`s and associated with `kilesa`s.
 
-Phenomena that are associated with pollutions but not pollutions.
+Phenomena that are associated with `kilesa`s but not `kilesa`s.
 
 #### 1.2.12.8 Dyad of Dissociated from Pollutions yet Subject to Pollution
 
-Phenomena that are dissociated from pollutions yet are subject to pollution.
+Phenomena that are dissociated from `kilesa`s yet are subject to `kilesa`.
 
-And those not subject to pollution.
+And those not subject to `kilesa`.
 
-The Cluster of Pollutions.
+The Cluster of `kilesa`s.
 
 #### 1.2.13.1 Dyad of Abandonable by Seeing
 
@@ -1601,9 +1627,9 @@ Phenomena not accompanied by pleasure.
 
 #### 1.2.13.10 Dyad of Accompanied by Equanimity
 
-Phenomena accompanied by `upekkhā` (equanimity).
+Phenomena accompanied by `upekkhā`.
 
-Phenomena not accompanied by equanimity.
+Phenomena not accompanied by `upekkhā`.
 
 #### 1.2.13.11 Dyad of the Sensory Sphere
 
@@ -2999,17 +3025,17 @@ Caused phenomena.
 not dependent on | phenomena  
 Uncaused phenomena.
 
-#### 1.2.2.2 Dyad of the Constructed
+#### 1.2.2.2 Dyad of Mental Construction
 
 16.1 Saṅkhatā dhammā.  
 🚹⨂①🔽(ta)(saṅkhata) 🚹⨂①(dhamma)  
 created | phenomena  
-Constructed phenomena.
+`saṅkhata` (mental construction) phenomena.
 
 17.1 Asaṅkhatā dhammā.  
 🚹⨂①🔽(ta)🆎(na+saṅkhata) 🚹⨂①(dhamma)  
-non-contingent | phenomena  
-Unconstructed phenomena. ### 1.2.2.3 Dyad of the Visible.
+unconstructed | phenomena  
+`asaṅkhata` (unconstructed) phenomena. ### 1.2.2.3 Dyad of the Visible.
 
 #### 1.2.2.3 Sanidassanaduka
 
@@ -3023,53 +3049,53 @@ Visible phenomena.
 attribute-less | phenomena  
 Invisible phenomena.
 
-#### 1.2.2.4 Dyad of the Impinging
+#### 1.2.2.4 Dyad of the Resistant
 
 20.1 Sappaṭighā dhammā.  
 🚹⨂①(sappaṭigha) 🚹⨂①(dhamma)  
 resisting, reacting, producing reaction | phenomena  
-Impinging phenomena.
+Resistant phenomena.
 
 21.1 Appaṭighā dhammā.  
 🚹⨂①🆎(na+paṭigha) 🚹⨂①(dhamma)  
 unobstructed | phenomena  
-Non-impinging phenomena.
+Non-resistant phenomena.
 
 #### 1.2.2.5 Dyad of Having Form
 
 22.1 Rūpino dhammā.  
 🚹⨂①(rūpī) 🚹⨂①(dhamma)  
 form | phenomena  
-Phenomena `rūpino` (form).
+Phenomena `rūpin` (form).
 
 23.1 Arūpino dhammā.  
 🚹⨂①🆎(na+rūpī) 🚹⨂①(dhamma)  
 formless | phenomena  
-Phenomena without form. ### 1.2.2.6 Dyad of the Mundane.
+Phenomena without `rūpa` (form). ### 1.2.2.6 Dyad of the `lokiya` (of the world).
 
 #### 1.2.2.6 Lokiyaduka
 
 24.1 Lokiyā dhammā.  
 🚹⨂①(lokiya) 🚹⨂①(dhamma)  
 worldly | phenomena  
-Mundane phenomena.
+`lokiya` (of the world) phenomena.
 
 25.1 Lokuttarā dhammā.  
 🚹⨂①🆎(loka+uttara) 🚹⨂①(dhamma)  
 supra-mundane | phenomena  
-Transcendent phenomena.
+`lokuttara` (beyond the world) phenomena.
 
 #### 1.2.2.7 Dyad of Cognisable by Some
 
 26.1 Kenaci viññeyyā dhammā.  
 *️⃣🤟🚹⨀③(kaci) 🚹⨂①🔽(tabba)(viññeyya) 🚹⨂①(dhamma)  
 by anyone | (of speech) understandable | phenomena  
-Phenomena cognisable by some consciousness.
+Phenomena cognisable by some `viññāṇa` (consciousness).
 
 27.1 Kenaci na viññeyyā dhammā.  
 *️⃣🤟🚹⨀③(kaci) ⏏️(na) 🚹⨂①🔽(tabba)(viññeyya) 🚹⨂①(dhamma)  
 by anyone | not | (of speech) understandable | phenomena  
-Phenomena not cognisable by some consciousness.
+Phenomena not cognisable by some `viññāṇa`.
 
 28.1 Cūḷantaradukaṁ.  
 🚹⨀⓪(cūḷa) 🚻⨀⓪(antara) 🚻⨀①🔽(ka)(duka)  
@@ -3081,7 +3107,7 @@ The Short Intermediate Dyads.
 29.1 Āsavā dhammā.  
 🚹⨂①(āsava) 🚹⨂①(dhamma)  
 defilement | phenomena  
-Phenomena that are `āsavā` (defilements).
+Phenomena that are `āsava`s (defilements).
 
 30.1 No āsavā dhammā.  
 ⏏️(no) 🚹⨂①(āsava) 🚹⨂①(dhamma)  
@@ -3158,77 +3184,77 @@ The Cluster of Defilements.
 42.1 Saññojanā dhammā.  
 🚻⨂①(saññojana) 🚹⨂①(dhamma)  
 bond | phenomena  
-Phenomena that are `saññojanā` (bonds).
+Phenomena that are `saññojana`s (bonds).
 
 43.1 No saññojanā dhammā.  
 ⏏️(no) 🚻⨂①(saññojana) 🚹⨂①(dhamma)  
 no | bond | phenomena  
-Phenomena that are not bonds.
+Phenomena that are not `saññojana`s.
 
 #### 1.2.4.2 Dyad of Subject to Bonds
 
 44.1 Saññojaniyā dhammā.  
 🚹⨂①(saññojaniya) 🚹⨂①(dhamma)  
 bond | phenomena  
-Phenomena subject to bonds.
+Phenomena subject to `saññojana`s.
 
 45.1 Asaññojaniyā dhammā.  
 ⏏️(na) 🚹⨂①(saññojaniya) 🚹⨂①(dhamma)  
 not | bond | phenomena  
-Phenomena not subject to bonds.
+Phenomena not subject to `saññojana`s.
 
 #### 1.2.4.3 Dyad of Associated with Bonds
 
 46.1 Saññojanasampayuttā dhammā.  
 🚻⨀⓪(saññojana) 🚹⨂①🔽(ta)(sampayutta) 🚹⨂①(dhamma)  
 bond | associated | phenomena  
-Phenomena associated with bonds.
+Phenomena associated with `saññojana`s.
 
 47.1 Saññojanavippayuttā dhammā.  
 🚻⨀⓪(saññojana) 🚹⨂①🔽(ta)(vippayutta) 🚹⨂①(dhamma)  
 bond | separated | phenomena  
-Phenomena dissociated from bonds.
+Phenomena dissociated from `saññojana`s.
 
 #### 1.2.4.4 Dyad of Bonds and Subject to Bonds
 
 48.1 Saññojanā ceva dhammā saññojaniyā ca.  
 🚻⨂①(saññojana) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) 🚹⨂①(saññojaniya) ⏏️(ca)  
 bond | and | indeed | phenomena | bond | and  
-Phenomena that are both bonds and subject to bonds.
+Phenomena that are both `saññojana`s and subject to `saññojana`s.
 
 49.1 Saññojaniyā ceva dhammā no ca saññojanā.  
 🚹⨂①(saññojaniya) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) ⏏️(no) ⏏️(ca) 🚻⨂①(saññojana)  
 bond | and | indeed | phenomena | no | and | bond  
-Phenomena that are subject to bonds but not bonds.
+Phenomena that are subject to `saññojana`s but not `saññojana`s.
 
 #### 1.2.4.5 Dyad of Bonds and Associated with Bonds
 
 50.1 Saññojanā ceva dhammā saññojanasampayuttā ca.  
 🚻⨂①(saññojana) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) 🚻⨀⓪(saññojana) 🚹⨂①🔽(ta)(sampayutta) ⏏️(ca)  
 bond | and | indeed | phenomena | bond | associated | and  
-Phenomena that are both bonds and associated with bonds.
+Phenomena that are both `saññojana`s and associated with `saññojana`s.
 
 51.1 Saññojanasampayuttā ceva dhammā no ca saññojanā.  
 🚻⨀⓪(saññojana) 🚹⨂①🔽(ta)(sampayutta) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) ⏏️(no) ⏏️(ca) 🚻⨂①(saññojana)  
 bond | associated | and | indeed | phenomena | no | and | bond  
-Phenomena that are associated with bonds but not bonds.
+Phenomena that are associated with `saññojana`s but not `saññojana`s.
 
 #### 1.2.4.6 Dyad of Dissociated from Bonds yet Subject to Bonds
 
 52.1 Saññojanavippayuttā kho pana dhammā saññojaniyāpi.  
 🚻⨀⓪(saññojana) 🚹⨂①🔽(ta)(vippayutta) ⏏️(kho) ⏏️(pana) 🚹⨂①(dhamma) 🚹⨀⓪(saññojaniya) ⏏️(api)  
 bond | separated | indeed | however | phenomena | fettering | even  
-Phenomena that are dissociated from bonds yet are subject to bonds.
+Phenomena that are dissociated from `saññojana`s yet are subject to `saññojana`s.
 
 53.1 Asaññojaniyāpi.  
 ⏏️(na) 🚹⨀⓪(saññojaniya) ⏏️(api)  
 not | fettering | even  
-And those not subject to bonds.
+And those not subject to `saññojana`s.
 
 54.1 Saññojanagocchakaṁ.  
 🚻⨀⓪(saññojana) 🚹⨀②(gocchaka)  
 bond | cluster or bunch  
-The Cluster of Bonds. ### 1.2.5.1 Dyad of Knots.
+The Cluster of `saññojana`s. ### 1.2.5.1 Dyad of Knots.
 
 #### 1.2.5.1 Ganthaduka
 
@@ -3305,303 +3331,303 @@ And those not subject to knots.
 67.1 Ganthagocchakaṁ.  
 🚹⨀⓪(gantha) 🚹⨀②(gocchaka)  
 (mental) tie | cluster or bunch  
-The Cluster of Knots. ### 1.2.6.1 Dyad of Floods.
+The Cluster of Knots. ### 1.2.6.1 Dyad of `ogha`s (floods).
 
 #### 1.2.6.1 Oghaduka
 
 68.1 Oghā dhammā.  
 🚹⨂①(ogha) 🚹⨂①(dhamma)  
 (of water) flood | phenomena  
-Phenomena that are floods.
+Phenomena that are `ogha`s.
 
 69.1 No oghā dhammā.  
 ⏏️(no) 🚹⨂①(ogha) 🚹⨂①(dhamma)  
 no | (of water) flood | phenomena  
-Phenomena that are not floods. ### 1.2.6.2 Dyad of Subject to Floods.
+Phenomena that are not `ogha`s. ### 1.2.6.2 Dyad of Subject to `ogha`s.
 
 #### 1.2.6.2 Oghaniyaduka
 
 70.1 Oghaniyā dhammā.  
 🚹⨂①(oghaniya) 🚹⨂①(dhamma)  
 able to be flooded | phenomena  
-Phenomena subject to floods.
+Phenomena subject to `ogha`s.
 
 71.1 Anoghaniyā dhammā.  
 ⏏️(na) 🚹⨂①(oghaniya) 🚹⨂①(dhamma)  
 not | able to be flooded | phenomena  
-Phenomena not subject to floods. ### 1.2.6.3 Dyad of Associated with Floods.
+Phenomena not subject to `ogha`s. ### 1.2.6.3 Dyad of Associated with `ogha`s.
 
 #### 1.2.6.3 Oghasampayuttaduka
 
 72.1 Oghasampayuttā dhammā.  
 🚹⨀⓪(ogha) 🚹⨂①🔽(ta)(sampayutta) 🚹⨂①(dhamma)  
 (of water) flood | associated | phenomena  
-Phenomena associated with floods.
+Phenomena associated with `ogha`s.
 
 73.1 Oghavippayuttā dhammā.  
 🚹⨀⓪(ogha) 🚹⨂①🔽(ta)(vippayutta) 🚹⨂①(dhamma)  
 (of water) flood | separated | phenomena  
-Phenomena dissociated from floods. ### 1.2.6.4 Dyad of Floods and Subject to Floods.
+Phenomena dissociated from `ogha`s. ### 1.2.6.4 Dyad of `ogha`s and Subject to `ogha`s.
 
 #### 1.2.6.4 Oghaoghaniyaduka
 
 74.1 Oghā ceva dhammā oghaniyā ca.  
 🚹⨂①(ogha) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) 🚹⨂①(oghaniya) ⏏️(ca)  
 (of water) flood | and | indeed | phenomena | able to be flooded | and  
-Phenomena that are both floods and subject to floods.
+Phenomena that are both `ogha`s and subject to `ogha`s.
 
 75.1 Oghaniyā ceva dhammā no ca oghā.  
 🚹⨂①(oghaniya) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) ⏏️(no) ⏏️(ca) 🚹⨂①(ogha)  
 able to be flooded | and | indeed | phenomena | no | and | (of water) flood  
-Phenomena that are subject to floods but not floods. ### 1.2.6.5 Dyad of Floods and Associated with Floods.
+Phenomena that are subject to `ogha`s but not `ogha`s. ### 1.2.6.5 Dyad of `ogha`s and Associated with `ogha`s.
 
 #### 1.2.6.5 Oghaoghasampayuttaduka
 
 76.1 Oghā ceva dhammā oghasampayuttā ca.  
 🚹⨂①(ogha) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) 🚹⨀⓪(ogha) 🚹⨂①🔽(ta)(sampayutta) ⏏️(ca)  
 (of water) flood | and | indeed | phenomena | (of water) flood | associated | and  
-Phenomena that are both floods and associated with floods.
+Phenomena that are both `ogha`s and associated with `ogha`s.
 
 77.1 Oghasampayuttā ceva dhammā no ca oghā.  
 🚹⨀⓪(ogha) 🚹⨂①🔽(ta)(sampayutta) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) ⏏️(no) ⏏️(ca) 🚹⨂①(ogha)  
 (of water) flood | associated | and | indeed | phenomena | no | and | (of water) flood  
-Phenomena that are associated with floods but not floods. ### 1.2.6.6 Dyad of Dissociated from Floods yet Subject to Floods.
+Phenomena that are associated with `ogha`s but not `ogha`s. ### 1.2.6.6 Dyad of Dissociated from `ogha`s yet Subject to `ogha`s.
 
 #### 1.2.6.6 Oghavippayuttaoghaniyaduka
 
 78.1 Oghavippayuttā kho pana dhammā oghaniyāpi.  
 🚹⨀⓪(ogha) 🚹⨂①🔽(ta)(vippayutta) ⏏️(kho) ⏏️(pana) 🚹⨂①(dhamma) 🚹⨀⓪(oghaniya) ⏏️(api)  
 (of water) flood | separated | indeed | however | phenomena | able to be flooded | even  
-Phenomena that are dissociated from floods yet are subject to floods.
+Phenomena that are dissociated from `ogha`s yet are subject to `ogha`s.
 
 79.1 Anoghaniyāpi.  
 ⏏️(na) 🚹⨀⓪(oghaniya) ⏏️(api)  
 not | able to be flooded | even  
-And those not subject to floods.
+And those not subject to `ogha`s.
 
 80.1 Oghagocchakaṁ.  
 🚹⨀⓪(ogha) 🚹⨀②(gocchaka)  
 (of water) flood | cluster or bunch  
-The Cluster of Floods. ### 1.2.7.1 Dyad of Yokes.
+The Cluster of `ogha`s. ### 1.2.7.1 Dyad of `yoga`s (yokes).
 
 #### 1.2.7.1 Yogaduka
 
 81.1 Yogā dhammā.  
 🚹⨂①(yoga) 🚹⨂①(dhamma)  
 yoke | phenomena  
-Phenomena that are yokes.
+Phenomena that are `yoga`s.
 
 82.1 No yogā dhammā.  
 ⏏️(no) 🚹⨂①(yoga) 🚹⨂①(dhamma)  
 no | yoke | phenomena  
-Phenomena that are not yokes. ### 1.2.7.2 Dyad of Subject to Yokes.
+Phenomena that are not `yoga`s. ### 1.2.7.2 Dyad of Subject to `yoga`s.
 
 #### 1.2.7.2 Yoganiyaduka
 
 83.1 Yoganiyā dhammā.  
 🚹⨀⓪(yoga) 🚹⨂①🔽(ya)(niya) 🚹⨂①(dhamma)  
 association | one's own | phenomena  
-Phenomena subject to yokes.
+Phenomena subject to `yoga`s.
 
 84.1 Ayoganiyā dhammā.  
 🚹⨀⓪🆎(na+yoga) 🚹⨂①🔽(ya)(niya) 🚹⨂①(dhamma)  
 (something) unsuitable | one's own | phenomena  
-Phenomena not subject to yokes. ### 1.2.7.3 Dyad of Associated with Yokes.
+Phenomena not subject to `yoga`s. ### 1.2.7.3 Dyad of Associated with `yoga`s.
 
 #### 1.2.7.3 Yogasampayuttaduka
 
 85.1 Yogasampayuttā dhammā.  
 🚹⨀⓪(yoga) 🚹⨂①🔽(ta)(sampayutta) 🚹⨂①(dhamma)  
 association | associated | phenomena  
-Phenomena associated with yokes.
+Phenomena associated with `yoga`s.
 
 86.1 Yogavippayuttā dhammā.  
 🚹⨀⓪(yoga) 🚹⨂①🔽(ta)(vippayutta) 🚹⨂①(dhamma)  
 association | separated | phenomena  
-Phenomena dissociated from yokes. ### 1.2.7.4 Dyad of Yokes and Subject to Yokes.
+Phenomena dissociated from `yoga`s. ### 1.2.7.4 Dyad of `yoga`s and Subject to `yoga`s.
 
 #### 1.2.7.4 Yogayoganiyaduka
 
 87.1 Yogā ceva dhammā yoganiyā ca.  
 🚹⨂①(yoga) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) 🚹⨀⓪(yoga) 🚹⨂①🔽(ya)(niya) ⏏️(ca)  
 yoke | and | indeed | phenomena | association | one's own | and  
-Phenomena that are both yokes and subject to yokes.
+Phenomena that are both `yoga`s and subject to `yoga`s.
 
 88.1 Yoganiyā ceva dhammā no ca yogā.  
 🚹⨀⓪(yoga) 🚹⨂①🔽(ya)(niya) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) ⏏️(no) ⏏️(ca) 🚹⨂①(yoga)  
 association | one's own | and | indeed | phenomena | no | and | yoke  
-Phenomena that are subject to yokes but not yokes. ### 1.2.7.5 Dyad of Yokes and Associated with Yokes.
+Phenomena that are subject to `yoga`s but not `yoga`s. ### 1.2.7.5 Dyad of `yoga`s and Associated with `yoga`s.
 
 #### 1.2.7.5 Yogayogasampayuttaduka
 
 89.1 Yogā ceva dhammā yogasampayuttā ca.  
 🚹⨂①(yoga) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) 🚹⨀⓪(yoga) 🚹⨂①🔽(ta)(sampayutta) ⏏️(ca)  
 yoke | and | indeed | phenomena | association | associated | and  
-Phenomena that are both yokes and associated with yokes.
+Phenomena that are both `yoga`s and associated with `yoga`s.
 
 90.1 Yogasampayuttā ceva dhammā no ca yogā.  
 🚹⨀⓪(yoga) 🚹⨂①🔽(ta)(sampayutta) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) ⏏️(no) ⏏️(ca) 🚹⨂①(yoga)  
 association | associated | and | indeed | phenomena | no | and | yoke  
-Phenomena that are associated with yokes but not yokes. ### 1.2.7.6 Dyad of Dissociated from Yokes yet Subject to Yokes.
+Phenomena that are associated with `yoga`s but not `yoga`s. ### 1.2.7.6 Dyad of Dissociated from `yoga`s yet Subject to `yoga`s.
 
 #### 1.2.7.6 Yogavippayuttayoganiyaduka
 
 91.1 Yogavippayuttā kho pana dhammā yoganiyāpi.  
 🚹⨀⓪(yoga) 🚹⨂①🔽(ta)(vippayutta) ⏏️(kho) ⏏️(pana) 🚹⨂①(dhamma) 🚹⨀⓪(yoga) 🚹⨀⓪🔽(ya)(niya) ⏏️(api)  
 association | separated | indeed | however | phenomena | association | one's own | even  
-Phenomena that are dissociated from yokes yet are subject to yokes.
+Phenomena that are dissociated from `yoga`s yet are subject to `yoga`s.
 
 92.1 Ayoganiyāpi.  
 🚹⨀⓪🆎(na+yoga) 🚹⨀⓪🔽(ya)(niya) ⏏️(api)  
 (something) unsuitable | one's own | even  
-And those not subject to yokes.
+And those not subject to `yoga`s.
 
 93.1 Yogagocchakaṁ.  
 🚹⨀⓪(yoga) 🚹⨀②(gocchaka)  
 association | cluster or bunch  
-The Cluster of Yokes.
+The Cluster of `yoga`s.
 
 #### 1.2.8.1 Dyad of Hindrances
 
 94.1 Nīvaraṇā dhammā.  
 🚹⨂①(nīvaraṇa) 🚹⨂①(dhamma)  
 hindrance | phenomena  
-Phenomena that are `nīvaraṇā` (hindrances).
+Phenomena that are `nīvaraṇa`s (hindrances).
 
 95.1 No nīvaraṇā dhammā.  
 ⏏️(no) 🚹⨂①(nīvaraṇa) 🚹⨂①(dhamma)  
 no | hindrance | phenomena  
-Phenomena that are not hindrances.
+Phenomena that are not `nīvaraṇa`s.
 
 #### 1.2.8.2 Dyad of Subject to Hindrances
 
 96.1 Nīvaraṇiyā dhammā.  
 🚹⨂①🔽(tabba)(nīvaraṇiya) 🚹⨂①(dhamma)  
 forming a hindrance | phenomena  
-Phenomena subject to hindrances.
+Phenomena subject to `nīvaraṇa`s.
 
 97.1 Anīvaraṇiyā dhammā.  
 🚹⨂①🔽(tabba)(anīvaraṇiya) 🚹⨂①(dhamma)  
 unobstructive | phenomena  
-Phenomena not subject to hindrances.
+Phenomena not subject to `nīvaraṇa`s.
 
 #### 1.2.8.3 Dyad of Associated with Hindrances
 
 98.1 Nīvaraṇasampayuttā dhammā.  
 🚹⨀⓪(nīvaraṇa) 🚹⨂①🔽(ta)(sampayutta) 🚹⨂①(dhamma)  
 obstacle | associated | phenomena  
-Phenomena associated with hindrances.
+Phenomena associated with `nīvaraṇa`s.
 
 99.1 Nīvaraṇavippayuttā dhammā.  
 🚹⨀⓪(nīvaraṇa) 🚹⨂①🔽(ta)(vippayutta) 🚹⨂①(dhamma)  
 obstacle | separated | phenomena  
-Phenomena dissociated from hindrances.
+Phenomena dissociated from `nīvaraṇa`s.
 
 #### 1.2.8.4 Dyad of Hindrances and Subject to Hindrances
 
 100.1 Nīvaraṇā ceva dhammā nīvaraṇiyā ca.  
 🚹⨂①(nīvaraṇa) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) 🚹⨂①🔽(tabba)(nīvaraṇiya) ⏏️(ca)  
 hindrance | and | indeed | phenomena | forming a hindrance | and  
-Phenomena that are both hindrances and subject to hindrances.
+Phenomena that are both `nīvaraṇa`s and subject to `nīvaraṇa`s.
 
 101.1 Nīvaraṇiyā ceva dhammā no ca nīvaraṇā.  
 🚹⨂①🔽(tabba)(nīvaraṇiya) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) ⏏️(no) ⏏️(ca) 🚹⨂①(nīvaraṇa)  
 forming a hindrance | and | indeed | phenomena | no | and | hindrance  
-Phenomena that are subject to hindrances but not hindrances.
+Phenomena that are subject to `nīvaraṇa`s but not `nīvaraṇa`s.
 
 #### 1.2.8.5 Dyad of Hindrances and Associated with Hindrances
 
 102.1 Nīvaraṇā ceva dhammā nīvaraṇasampayuttā ca.  
 🚹⨂①(nīvaraṇa) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) 🚹⨀⓪(nīvaraṇa) 🚹⨂①🔽(ta)(sampayutta) ⏏️(ca)  
 hindrance | and | indeed | phenomena | obstacle | associated | and  
-Phenomena that are both hindrances and associated with hindrances.
+Phenomena that are both `nīvaraṇa`s and associated with `nīvaraṇa`s.
 
 103.1 Nīvaraṇasampayuttā ceva dhammā no ca nīvaraṇā.  
 🚹⨀⓪(nīvaraṇa) 🚹⨂①🔽(ta)(sampayutta) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) ⏏️(no) ⏏️(ca) 🚹⨂①(nīvaraṇa)  
 obstacle | associated | and | indeed | phenomena | no | and | hindrance  
-Phenomena that are associated with hindrances but not hindrances.
+Phenomena that are associated with `nīvaraṇa`s but not `nīvaraṇa`s.
 
 #### 1.2.8.6 Dyad of Dissociated from Hindrances yet Subject to Hindrances
 
 104.1 Nīvaraṇavippayuttā kho pana dhammā nīvaraṇiyāpi.  
 🚹⨀⓪(nīvaraṇa) 🚹⨂①🔽(ta)(vippayutta) ⏏️(kho) ⏏️(pana) 🚹⨂①(dhamma) 🚹⨀⓪🔽(tabba)(nīvaraṇiya) ⏏️(api)  
 obstacle | separated | indeed | however | phenomena | forming a hindrance | even  
-Phenomena that are dissociated from hindrances yet are subject to hindrances.
+Phenomena that are dissociated from `nīvaraṇa`s yet are subject to `nīvaraṇa`s.
 
 105.1 Anīvaraṇiyāpi.  
 🚹⨀⓪🔽(tabba)(anīvaraṇiya) ⏏️(api)  
 unobstructive | even  
-And those not subject to hindrances.
+And those not subject to `nīvaraṇa`s.
 
 106.1 Nīvaraṇagocchakaṁ.  
 🚹⨀⓪(nīvaraṇa) 🚹⨀②(gocchaka)  
 obstacle | cluster or bunch  
-The Cluster of Hindrances.
+The Cluster of `nīvaraṇa`s.
 
 #### 1.2.9.1 Dyad of Misapprehension
 
 107.1 Parāmāsā dhammā.  
 🚹⨂①(parāmāsa) 🚹⨂①(dhamma)  
 seizing | phenomena  
-Phenomena that are misapprehension.
+Phenomena that are `parāmāsa` (misapprehension).
 
 108.1 No parāmāsā dhammā.  
 ⏏️(no) 🚹⨂①(parāmāsa) 🚹⨂①(dhamma)  
 no | seizing | phenomena  
-Phenomena that are not misapprehension.
+Phenomena that are not `parāmāsa`.
 
 #### 1.2.9.2 Dyad of Subject to Misapprehension
 
 109.1 Parāmaṭṭhā dhammā.  
 🚹⨂①🔽(ta)(parāmaṭṭha) 🚹⨂①(dhamma)  
 caressed | phenomena  
-Phenomena subject to misapprehension.
+Phenomena subject to `parāmāsa`.
 
 110.1 Aparāmaṭṭhā dhammā.  
 🚹⨂①🔽(ta)🆎(na+parāmaṭṭha) 🚹⨂①(dhamma)  
 not grasped | phenomena  
-Phenomena not subject to misapprehension.
+Phenomena not subject to `parāmāsa`.
 
 #### 1.2.9.3 Dyad of Associated with Misapprehension
 
 111.1 Parāmāsasampayuttā dhammā.  
 🚹⨀⓪(parāmāsa) 🚹⨂①🔽(ta)(sampayutta) 🚹⨂①(dhamma)  
 seizing | associated | phenomena  
-Phenomena associated with misapprehension.
+Phenomena associated with `parāmāsa`.
 
 112.1 Parāmāsavippayuttā dhammā.  
 🚹⨀⓪(parāmāsa) 🚹⨂①🔽(ta)(vippayutta) 🚹⨂①(dhamma)  
 seizing | separated | phenomena  
-Phenomena dissociated from misapprehension.
+Phenomena dissociated from `parāmāsa`.
 
 #### 1.2.9.4 Dyad of Misapprehension and Subject to Misapprehension
 
 113.1 Parāmāsā ceva dhammā parāmaṭṭhā ca.  
 🚹⨂①(parāmāsa) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) 🚹⨂①🔽(ta)(parāmaṭṭha) ⏏️(ca)  
 seizing | and | indeed | phenomena | caressed | and  
-Phenomena that are both misapprehension and subject to misapprehension.
+Phenomena that are both `parāmāsa` and subject to `parāmāsa`.
 
 114.1 Parāmaṭṭhā ceva dhammā no ca parāmāsā.  
 🚹⨂①🔽(ta)(parāmaṭṭha) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) ⏏️(no) ⏏️(ca) 🚹⨂①(parāmāsa)  
 caressed | and | indeed | phenomena | no | and | seizing  
-Phenomena that are subject to misapprehension but not misapprehension.
+Phenomena that are subject to `parāmāsa` but not `parāmāsa`.
 
 #### 1.2.9.5 Dyad of Dissociated from Misapprehension yet Subject to Misapprehension
 
 115.1 Parāmāsavippayuttā kho pana dhammā parāmaṭṭhāpi.  
 🚹⨀⓪(parāmāsa) 🚹⨂①🔽(ta)(vippayutta) ⏏️(kho) ⏏️(pana) 🚹⨂①(dhamma) 🚹⨀⓪🔽(ta)(parāmaṭṭha) ⏏️(api)  
 seizing | separated | indeed | however | phenomena | caressed | even  
-Phenomena that are dissociated from misapprehension yet are subject to misapprehension.
+Phenomena that are dissociated from `parāmāsa` yet are subject to `parāmāsa`.
 
 116.1 Aparāmaṭṭhāpi.  
 🚹⨀⓪🔽(ta)🆎(na+parāmaṭṭha) ⏏️(api)  
 not grasped | even  
-And those not subject to misapprehension.
+And those not subject to `parāmāsa`.
 
 117.1 Parāmāsagocchakaṁ.  
 🚹⨀⓪(parāmāsa) 🚹⨀②(gocchaka)  
 seizing | cluster or bunch  
-The Cluster of Misapprehension.
+The Cluster of `parāmāsa`.
 
 #### 1.2.10.1 Dyad of Having an Object
 
@@ -3620,24 +3646,24 @@ Phenomena without an object. ### 1.2.10.2 Dyad of Mind.
 120.1 Cittā dhammā.  
 🚹⨂①(citta) 🚹⨂①(dhamma)  
 minds | phenomena  
-Phenomena that are `cittā` (mind).
+Phenomena that are `citta` (mind).
 
 121.1 No cittā dhammā.  
 ⏏️(no) 🚹⨂①(citta) 🚹⨂①(dhamma)  
 no | minds | phenomena  
-Phenomena that are not mind. ### 1.2.10.3 Dyad of Mental Factors.
+Phenomena that are not mind. ### 1.2.10.3 Dyad of `cetasika`s (mental factors).
 
 #### 1.2.10.3 Cetasikaduka
 
 122.1 Cetasikā dhammā.  
 🚹⨂①🔽(ika)(cetasika) 🚹⨂①(dhamma)  
 mental factors | phenomena  
-Phenomena that are `cetasikā` (mental factors).
+Phenomena that are `cetasika`s.
 
 123.1 Acetasikā dhammā.  
 🚹⨂①(acetasika) 🚹⨂①(dhamma)  
 unconscious | phenomena  
-Phenomena that are not mental factors. ### 1.2.10.4 Dyad of Associated with Mind.
+Phenomena that are not `cetasika`s. ### 1.2.10.4 Dyad of Associated with Mind.
 
 #### 1.2.10.4 Cittasampayuttaduka
 
@@ -3781,101 +3807,101 @@ The Great Intermediate Dyads.
 147.1 Upādānā dhammā.  
 🚻⨂①(upādāna) 🚹⨂①(dhamma)  
 fuel (for fire) | phenomena  
-Phenomena that are `upādānā` (fuel).
+Phenomena that are `upādāna`.
 
 148.1 No upādānā dhammā.  
 ⏏️(no) 🚻⨂①(upādāna) 🚹⨂①(dhamma)  
 no | fuel (for fire) | phenomena  
-Phenomena that are not fuel.
+Phenomena that are not `upādāna`.
 
 #### 1.2.11.2 Dyad of Subject to Fuel
 
 149.1 Upādāniyā dhammā.  
 🚹⨂①🔽(tabba)(upādāniya) 🚹⨂①(dhamma)  
 graspable | phenomena  
-Phenomena subject to fuel.
+Phenomena subject to `upādāna`.
 
 150.1 Anupādāniyā dhammā.  
 🚹⨂①🔽(tabba)🆎(na+upādāniya) 🚹⨂①(dhamma)  
 (abhi) ungraspable | phenomena  
-Phenomena not subject to fuel.
+Phenomena not subject to `upādāna`.
 
 #### 1.2.11.3 Dyad of Associated with Fuel
 
 151.1 Upādānasampayuttā dhammā.  
 🚻⨀⓪(upādāna) 🚹⨂①🔽(ta)(sampayutta) 🚹⨂①(dhamma)  
 fuel (for fire) | associated | phenomena  
-Phenomena associated with fuel.
+Phenomena associated with `upādāna`.
 
 152.1 Upādānavippayuttā dhammā.  
 🚻⨀⓪(upādāna) 🚹⨂①🔽(ta)(vippayutta) 🚹⨂①(dhamma)  
 fuel (for fire) | separated | phenomena  
-Phenomena dissociated from fuel.
+Phenomena dissociated from `upādāna`.
 
 #### 1.2.11.4 Dyad of Fuel and Subject to Fuel
 
 153.1 Upādānā ceva dhammā upādāniyā ca.  
 🚻⨂①(upādāna) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) 🚹⨂①🔽(tabba)(upādāniya) ⏏️(ca)  
 fuel (for fire) | and | indeed | phenomena | graspable | and  
-Phenomena that are both fuel and subject to fuel.
+Phenomena that are both `upādāna` and subject to `upādāna`.
 
 154.1 Upādāniyā ceva dhammā no ca upādānā.  
 🚹⨂①🔽(tabba)(upādāniya) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) ⏏️(no) ⏏️(ca) 🚻⨂①(upādāna)  
 graspable | and | indeed | phenomena | no | and | fuel (for fire)  
-Phenomena that are subject to fuel but not fuel.
+Phenomena that are subject to `upādāna` but not `upādāna`.
 
 #### 1.2.11.5 Dyad of Fuel and Associated with Fuel
 
 155.1 Upādānā ceva dhammā upādānasampayuttā ca.  
 🚻⨂①(upādāna) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) 🚻⨀⓪(upādāna) 🚹⨂①🔽(ta)(sampayutta) ⏏️(ca)  
 fuel (for fire) | and | indeed | phenomena | fuel (for fire) | associated | and  
-Phenomena that are both fuel and associated with fuel.
+Phenomena that are both `upādāna` and associated with `upādāna`.
 
 156.1 Upādānasampayuttā ceva dhammā no ca upādānā.  
 🚻⨀⓪(upādāna) 🚹⨂①🔽(ta)(sampayutta) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) ⏏️(no) ⏏️(ca) 🚻⨂①(upādāna)  
 fuel (for fire) | associated | and | indeed | phenomena | no | and | fuel (for fire)  
-Phenomena that are associated with fuel but not fuel.
+Phenomena that are associated with `upādāna` but not `upādāna`.
 
 #### 1.2.11.6 Dyad of Dissociated from Fuel yet Subject to Fuel
 
 157.1 Upādānavippayuttā kho pana dhammā upādāniyāpi.  
 🚻⨀⓪(upādāna) 🚹⨂①🔽(ta)(vippayutta) ⏏️(kho) ⏏️(pana) 🚹⨂①(dhamma) 🚹⨀⓪🔽(tabba)(upādāniya) ⏏️(api)  
 fuel (for fire) | separated | indeed | however | phenomena | graspable | even  
-Phenomena that are dissociated from fuel yet are subject to fuel.
+Phenomena that are dissociated from `upādāna` yet are subject to `upādāna`.
 
 158.1 Anupādāniyāpi.  
 🚹⨀⓪🔽(tabba)🆎(na+upādāniya) ⏏️(api)  
 (abhi) ungraspable | even  
-And those not subject to fuel.
+And those not subject to `upādāna`.
 
 159.1 Upādānagocchakaṁ.  
 🚻⨀⓪(upādāna) 🚹⨀②(gocchaka)  
 fuel (for fire) | cluster or bunch  
-The Cluster of Fuel. ### 1.2.12.1 Dyad of Pollutions.
+The Cluster of `upādāna`. ### 1.2.12.1 Dyad of `kilesa`s.
 
 #### 1.2.12.1 Kilesaduka
 
 160.1 Kilesā dhammā.  
 🚹⨂①(kilesa) 🚹⨂①(dhamma)  
 defilement | phenomena  
-Phenomena that are pollutions.
+Phenomena that are `kilesa`s.
 
 161.1 No kilesā dhammā.  
 ⏏️(no) 🚹⨂①(kilesa) 🚹⨂①(dhamma)  
 no | defilement | phenomena  
-Phenomena that are not pollutions.
+Phenomena that are not `kilesa`s.
 
 #### 1.2.12.2 Dyad of Subject to Pollution
 
 162.1 Saṁkilesikā dhammā.  
 🚹⨂①🔽(ika)(saṁkilesika) 🚹⨂①(dhamma)  
 defiling | phenomena  
-Phenomena subject to pollution.
+Phenomena subject to `kilesa`.
 
 163.1 Asaṁkilesikā dhammā.  
 🚹⨂①🔽(ika)(asaṁkilesika) 🚹⨂①(dhamma)  
 not defiling | phenomena  
-Phenomena not subject to pollution.
+Phenomena not subject to `kilesa`.
 
 #### 1.2.12.3 Dyad of the Polluted
 
@@ -3887,72 +3913,72 @@ Polluted phenomena.
 165.1 Asaṁkiliṭṭhā dhammā.  
 🚹⨂①🔽(ta)🆎(na+saṁkiliṭṭha) 🚹⨂①(dhamma)  
 untarnished | phenomena  
-Unpolluted phenomena. ### 1.2.12.4 Dyad of Associated with Pollutions.
+Unpolluted phenomena. ### 1.2.12.4 Dyad of Associated with `kilesa`s.
 
 #### 1.2.12.4 Kilesasampayuttaduka
 
 166.1 Kilesasampayuttā dhammā.  
 🚹⨀⓪(kilesa) 🚹⨂①🔽(ta)(sampayutta) 🚹⨂①(dhamma)  
 defilement | associated | phenomena  
-Phenomena associated with pollutions.
+Phenomena associated with `kilesa`s.
 
 167.1 Kilesavippayuttā dhammā.  
 🚹⨀⓪(kilesa) 🚹⨂①🔽(ta)(vippayutta) 🚹⨂①(dhamma)  
 defilement | separated | phenomena  
-Phenomena dissociated from pollutions.
+Phenomena dissociated from `kilesa`s.
 
 #### 1.2.12.5 Dyad of Pollutions and Subject to Pollution
 
 168.1 Kilesā ceva dhammā saṁkilesikā ca.  
 🚹⨂①(kilesa) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) 🚹⨂①🔽(ika)(saṁkilesika) ⏏️(ca)  
 defilement | and | indeed | phenomena | defiling | and  
-Phenomena that are both pollutions and subject to pollution.
+Phenomena that are both `kilesa`s and subject to `kilesa`.
 
 169.1 Saṁkilesikā ceva dhammā no ca kilesā.  
 🚹⨂①🔽(ika)(saṁkilesika) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) ⏏️(no) ⏏️(ca) 🚹⨂①(kilesa)  
 defiling | and | indeed | phenomena | no | and | defilement  
-Phenomena that are subject to pollution but not pollutions.
+Phenomena that are subject to `kilesa` but not `kilesa`s.
 
 #### 1.2.12.6 Dyad of Pollutions and Polluted
 
 170.1 Kilesā ceva dhammā saṁkiliṭṭhā ca.  
 🚹⨂①(kilesa) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) 🚹⨂①🔽(ta)(saṁkiliṭṭha) ⏏️(ca)  
 defilement | and | indeed | phenomena | (of an object) dirtied | and  
-Phenomena that are both pollutions and polluted.
+Phenomena that are both `kilesa`s and polluted.
 
 171.1 Saṁkiliṭṭhā ceva dhammā no ca kilesā.  
 🚹⨂①🔽(ta)(saṁkiliṭṭha) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) ⏏️(no) ⏏️(ca) 🚹⨂①(kilesa)  
 (of an object) dirtied | and | indeed | phenomena | no | and | defilement  
-Phenomena that are polluted but not pollutions. ### 1.2.12.7 Dyad of Pollutions and Associated with Pollutions.
+Phenomena that are polluted but not `kilesa`s. ### 1.2.12.7 Dyad of `kilesa`s and Associated with `kilesa`s.
 
 #### 1.2.12.7 Kilesakilesasampayuttaduka
 
 172.1 Kilesā ceva dhammā kilesasampayuttā ca.  
 🚹⨂①(kilesa) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) 🚹⨀⓪(kilesa) 🚹⨂①🔽(ta)(sampayutta) ⏏️(ca)  
 defilement | and | indeed | phenomena | defilement | associated | and  
-Phenomena that are both pollutions and associated with pollutions.
+Phenomena that are both `kilesa`s and associated with `kilesa`s.
 
 173.1 Kilesasampayuttā ceva dhammā no ca kilesā.  
 🚹⨀⓪(kilesa) 🚹⨂①🔽(ta)(sampayutta) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) ⏏️(no) ⏏️(ca) 🚹⨂①(kilesa)  
 defilement | associated | and | indeed | phenomena | no | and | defilement  
-Phenomena that are associated with pollutions but not pollutions.
+Phenomena that are associated with `kilesa`s but not `kilesa`s.
 
 #### 1.2.12.8 Dyad of Dissociated from Pollutions yet Subject to Pollution
 
 174.1 Kilesavippayuttā kho pana dhammā saṁkilesikāpi.  
 🚹⨀⓪(kilesa) 🚹⨂①🔽(ta)(vippayutta) ⏏️(kho) ⏏️(pana) 🚹⨂①(dhamma) 🚹⨀⓪🔽(ika)(saṁkilesika) ⏏️(api)  
 defilement | separated | indeed | however | phenomena | defiling | even  
-Phenomena that are dissociated from pollutions yet are subject to pollution.
+Phenomena that are dissociated from `kilesa`s yet are subject to `kilesa`.
 
 175.1 Asaṁkilesikāpi.  
 🚹⨀⓪🔽(ika)(asaṁkilesika) ⏏️(api)  
 not defiling | even  
-And those not subject to pollution.
+And those not subject to `kilesa`.
 
 176.1 Kilesagocchakaṁ.  
 🚹⨀⓪(kilesa) 🚹⨀②(gocchaka)  
 defilement | cluster or bunch  
-The Cluster of Pollutions.
+The Cluster of `kilesa`s.
 
 #### 1.2.13.1 Dyad of Abandonable by Seeing
 
@@ -4067,12 +4093,12 @@ Phenomena not accompanied by pleasure.
 195.1 Upekkhāsahagatā dhammā.  
 🚹⨂①🆎(upekkhā+sahagata) 🚹⨂①(dhamma)  
 accompanied by equanimity | phenomena  
-Phenomena accompanied by `upekkhā` (equanimity).
+Phenomena accompanied by `upekkhā`.
 
 196.1 Na upekkhāsahagatā dhammā.  
 ⏏️(na) 🚹⨂①🆎(upekkhā+sahagata) 🚹⨂①(dhamma)  
 not | accompanied by equanimity | phenomena  
-Phenomena not accompanied by equanimity.
+Phenomena not accompanied by `upekkhā`.
 
 #### 1.2.13.11 Dyad of the Sensory Sphere
 
@@ -4183,7 +4209,6 @@ The Abhidhamma Matrix of Dyads.
 </Tabs>
 
 ## 1.3 Suttantikadukamātikā (Suttanta Matrix of Dyads)
-
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
 #### 1.3.1 Dyad of Partaking of Knowledge
@@ -4230,45 +4255,45 @@ Phenomena that are pathways of expression.
 
 #### 1.3.8 Dyad of Informational Concepts
 
-Phenomena that are informational concepts.
+Phenomena that are `paññatti`s (informational concepts).
 
-Phenomena that are pathways of informational concepts.
+Phenomena that are pathways of `paññatti`s.
 
 #### 1.3.9 Dyad of Name
 
 Name.
 
-And form.
+And `rūpa`.
 
 #### 1.3.10 Dyad of Ignorance
 
-Ignorance.
+`avijjā`.
 
 And `bhavataṇhā` (craving for existence).
 
 #### 1.3.11 Dyad of View of Existence
 
-View of `bhava` (Existence). View of existence.
+`diṭṭhi` (view) of `bhava` (Existence). `diṭṭhi` of existence.
 
-And view of non-existence.
+And `diṭṭhi` of non-existence.
 
 #### 1.3.12 Dyad of Eternalist View
 
-Eternalist view.
+Eternalist `diṭṭhi`.
 
-And annihilationist view.
+And annihilationist `diṭṭhi`.
 
 #### 1.3.13 Dyad of View of Finitude
 
-View that the world is finite.
+`diṭṭhi` that the world is finite.
 
-And view that the world is infinite.
+And `diṭṭhi` that the world is infinite.
 
 #### 1.3.14 Dyad of Views About the Past
 
-Views About the Past. Views about the past.
+`diṭṭhi`s About the Past. `diṭṭhi`s about the past.
 
-And views about the future. ### 1.3.15 Dyad of Shamelessness.
+And `diṭṭhi`s about the future. ### 1.3.15 Dyad of Shamelessness.
 
 #### 1.3.15 Ahirikaduka
 
@@ -4280,7 +4305,7 @@ And recklessness. ### 1.3.16 Dyad of Shame.
 
 Shame.
 
-And moral dread.
+And fear of wrongdoing.
 
 #### 1.3.17 Dyad of Being Difficult to Admonish
 
@@ -4308,13 +4333,13 @@ And skill in emerging from attainments.
 
 #### 1.3.21 Dyad of Skill in Components
 
-Skill in `dhātu` (Components). Skill in components.
+Skill in `dhātu`s (components). Skill in `dhātu`s.
 
 And skill in attention.
 
 #### 1.3.22 Dyad of Skill in Sense Bases
 
-Skill in `āyatana` (Sense Bases). Skill in sense bases.
+Skill in `āyatana`s (sense bases). Skill in `āyatana`s.
 
 And skill in `paṭiccasamuppāda` (contingent coarising).
 
@@ -4344,19 +4369,19 @@ And hospitality.
 
 #### 1.3.27 Dyad of Not Guarding the Sense Doors
 
-Not guarding the doors of the `indriya` (faculties).
+Not guarding the doors of the `indriya`s (faculties).
 
 And lack of moderation in eating.
 
 #### 1.3.28 Dyad of Guarding the Sense Doors
 
-Guarding the doors of the faculties.
+Guarding the doors of the `indriya`s.
 
 And moderation in eating.
 
 #### 1.3.29 Dyad of Lapsed Awareness
 
-Lapsed awareness.
+Lapsed `sati` (awareness).
 
 And lack of clear comprehension.
 
@@ -4394,25 +4419,25 @@ And non-distraction.
 
 Failure in Ethical Conduct. Failure in ethical conduct.
 
-And failure in view.
+And failure in `diṭṭhi`.
 
 #### 1.3.36 Dyad of Accomplishment in Ethical Conduct
 
 Accomplishment in Ethical Conduct. Accomplishment in ethical conduct.
 
-And accomplishment in view.
+And accomplishment in `diṭṭhi`.
 
 #### 1.3.37 Dyad of Purification of Ethical Conduct
 
 Purification of Ethical Conduct. Purification of ethical conduct.
 
-And purification of view.
+And purification of `diṭṭhi`.
 
 #### 1.3.38 Dyad of Purification of View and Exertion
 
-Purification of view
+Purification of `diṭṭhi`
 
-And exertion in accordance with view.
+And exertion in accordance with `diṭṭhi`.
 
 #### 1.3.39 Dyad of Urgency in Stirring Situations
 
@@ -5046,12 +5071,12 @@ Phenomena that are pathways of expression.
 15.1 Paññatti dhammā.  
 🚺⨀①(paññatti) 🚹⨂①(dhamma)  
 informational concept | phenomena  
-Phenomena that are informational concepts.
+Phenomena that are `paññatti`s (informational concepts).
 
 16.1 Paññattipathā dhammā.  
 🚹⨂①🆎(paññatti+patha) 🚹⨂①(dhamma)  
 pathway of description | phenomena  
-Phenomena that are pathways of informational concepts.
+Phenomena that are pathways of `paññatti`s.
 
 #### 1.3.9 Dyad of Name
 
@@ -5063,14 +5088,14 @@ Name.
 18.1 Rūpañca.  
 🚹⨀①(rū) ⚧⨂①(pañca)  
 the sound rū | five  
-And form.
+And `rūpa`.
 
 #### 1.3.10 Dyad of Ignorance
 
 19.1 Avijjā ca.  
 🚺⨀①🆎(na+vijjā) ⏏️(ca)  
 ignorance | and  
-Ignorance.
+`avijjā`.
 
 20.1 Bhavataṇhā ca.  
 🚺⨀①🆎(bhava+taṇhā) ⏏️(ca)  
@@ -5082,48 +5107,48 @@ And `bhavataṇhā` (craving for existence).
 21.1 Bhavadiṭṭhi ca.  
 🚺⨀①🆎(bhava+diṭṭhi) ⏏️(ca)  
 view of existence | and  
-View of `bhava` (Existence). View of existence.
+`diṭṭhi` (view) of `bhava` (Existence). `diṭṭhi` of existence.
 
 22.1 Vibhavadiṭṭhi ca.  
 🚺⨀①🆎(vibhava+diṭṭhi) ⏏️(ca)  
 view of nonexistence | and  
-And view of non-existence.
+And `diṭṭhi` of non-existence.
 
 #### 1.3.12 Dyad of Eternalist View
 
 23.1 Sassatadiṭṭhi ca.  
 🚺⨀①🆎(sassata+diṭṭhi) ⏏️(ca)  
 eternalism | and  
-Eternalist view.
+Eternalist `diṭṭhi`.
 
 24.1 Ucchedadiṭṭhi ca.  
 🚺⨀①🆎(uccheda+diṭṭhi) ⏏️(ca)  
 doctrine of annihilation at death | and  
-And annihilationist view.
+And annihilationist `diṭṭhi`.
 
 #### 1.3.13 Dyad of View of Finitude
 
 25.1 Antavā diṭṭhi ca.  
 🚹⨀①(antavant) 🚺⨀①(diṭṭhi) ⏏️(ca)  
 finite | wrong view | and  
-View that the world is finite.
+`diṭṭhi` that the world is finite.
 
 26.1 Anantavā diṭṭhi ca.  
 🚹⨀①🆎(ananta+vant) 🚺⨀①(diṭṭhi) ⏏️(ca)  
 endless | wrong view | and  
-And view that the world is infinite.
+And `diṭṭhi` that the world is infinite.
 
 #### 1.3.14 Dyad of Views About the Past
 
 27.1 Pubbantānudiṭṭhi ca.  
 🚺⨀①🆎(pubbanta+anudiṭṭhi) ⏏️(ca)  
 theory about the past | and  
-Views About the Past. Views about the past.
+`diṭṭhi`s About the Past. `diṭṭhi`s about the past.
 
 28.1 Aparantānudiṭṭhi ca.  
 🚺⨀①🆎(aparanta+anudiṭṭhi) ⏏️(ca)  
 theory about the future | and  
-And views about the future. ### 1.3.15 Dyad of Shamelessness.
+And `diṭṭhi`s about the future. ### 1.3.15 Dyad of Shamelessness.
 
 #### 1.3.15 Ahirikaduka
 
@@ -5147,7 +5172,7 @@ Shame.
 32.1 Ottappañca.  
 🚻⨀①(ottappa) ⏏️(ca)  
 fear of wrongdoing | and  
-And moral dread.
+And fear of wrongdoing.
 
 #### 1.3.17 Dyad of Being Difficult to Admonish
 
@@ -5202,7 +5227,7 @@ And skill in emerging from attainments.
 41.1 Dhātukusalatā ca.  
 🚺⨀①🆎(dhātu+kusalatā) ⏏️(ca)  
 skill in the elemental states | and  
-Skill in `dhātu` (Components). Skill in components.
+Skill in `dhātu`s (components). Skill in `dhātu`s.
 
 42.1 Manasikārakusalatā ca.  
 🚺⨀①🆎(manasikāra+kusalatā) ⏏️(ca)  
@@ -5214,7 +5239,7 @@ And skill in attention.
 43.1 Āyatanakusalatā ca.  
 🚺⨀①🆎(āyatana+kusalatā) ⏏️(ca)  
 skill in the fields of sense experience | and  
-Skill in `āyatana` (Sense Bases). Skill in sense bases.
+Skill in `āyatana`s (sense bases). Skill in `āyatana`s.
 
 44.1 Paṭiccasamuppādakusalatā ca.  
 🚺⨀①🆎(paṭiccasamuppāda+kusalatā) ⏏️(ca)  
@@ -5274,7 +5299,7 @@ And hospitality.
 53.1 Indriyesuaguttadvāratā ca.  
 🚻⨂⑦(indriya) 🚺⨀①🆎(agutta+dvāratā) ⏏️(ca)  
 faculty | fact of having unguarded doors (wrt) | and  
-Not guarding the doors of the `indriya` (faculties).
+Not guarding the doors of the `indriya`s (faculties).
 
 54.1 Bhojane amattaññutā ca.  
 🚻⨂②(bhojana) 🚺⨀①🔽(tā)🆎(amattaññu+tā) ⏏️(ca)  
@@ -5286,7 +5311,7 @@ And lack of moderation in eating.
 55.1 Indriyesu guttadvāratā ca.  
 🚻⨂⑦(indriya) 🚺⨀①🔽(tā)🆎(gutta+dvāra) ⏏️(ca)  
 faculty | control of the senses | and  
-Guarding the doors of the faculties.
+Guarding the doors of the `indriya`s.
 
 56.1 Bhojane mattaññutā ca.  
 🚻⨂②(bhojana) 🚺⨀①🔽(tā)🆎(matta+ñū) ⏏️(ca)  
@@ -5298,7 +5323,7 @@ And moderation in eating.
 57.1 Muṭṭhasaccañca.  
 🚻⨀①🆎(muṭṭha+sacca) ⏏️(ca)  
 lack of awareness | and  
-Lapsed awareness.
+Lapsed `sati` (awareness).
 
 58.1 Asampajaññañca.  
 🚻⨀①🔽(ya)🆎(asampajāna+ya) ⏏️(ca)  
@@ -5375,7 +5400,7 @@ Failure in Ethical Conduct. Failure in ethical conduct.
 70.1 Diṭṭhivipatti ca.  
 🚺⨀①🆎(diṭṭhi+vipatti) ⏏️(ca)  
 failure in view | and  
-And failure in view.
+And failure in `diṭṭhi`.
 
 #### 1.3.36 Dyad of Accomplishment in Ethical Conduct
 
@@ -5387,7 +5412,7 @@ Accomplishment in Ethical Conduct. Accomplishment in ethical conduct.
 72.1 Diṭṭhisampadā ca.  
 🚺⨀①🆎(diṭṭhi+sampadā) ⏏️(ca)  
 right view | and  
-And accomplishment in view.
+And accomplishment in `diṭṭhi`.
 
 #### 1.3.37 Dyad of Purification of Ethical Conduct
 
@@ -5399,19 +5424,19 @@ Purification of Ethical Conduct. Purification of ethical conduct.
 74.1 Diṭṭhivisuddhi ca.  
 🚺⨀①🆎(diṭṭhi+visuddhi) ⏏️(ca)  
 purity of view | and  
-And purification of view.
+And purification of `diṭṭhi`.
 
 #### 1.3.38 Dyad of Purification of View and Exertion
 
 75.1 Diṭṭhivisuddhikhopana.  
 🚺⨀①🆎(diṭṭhi+visuddhi) ⏏️(kho) ⏏️(pana)  
 purity of view | indeed | however  
-Purification of view
+Purification of `diṭṭhi`
 
 76.1 Yathādiṭṭhissa ca padhānaṁ.  
 🚹⨀⑥🆎(yathā+diṭṭhi) ⏏️(ca) 🚻⨀①(padhāna)  
 in line with one's view | and | making effort  
-And exertion in accordance with view.
+And exertion in accordance with `diṭṭhi`.
 
 #### 1.3.39 Dyad of Urgency in Stirring Situations
 
