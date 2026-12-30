@@ -1,0 +1,562 @@
+---
+// Interactive 121 Cittas × 52 Cetasikas association matrix (3,426 verified associations)
+const CITTAS: [number, string, string, string, string, number][] = [[1,"Somanassasahagataṁ diṭṭhigatasampayuttaṁ asaṁkhārikam","kāmāvacara","lobhamūla","akusala",19],[2,"Somanassasahagataṁ diṭṭhigatasampayuttaṁ sasaṁkhārikam","kāmāvacara","lobhamūla","akusala",21],[3,"Somanassasahagataṁ diṭṭhigatavippayuttaṁ asaṁkhārikam","kāmāvacara","lobhamūla","akusala",19],[4,"Somanassasahagataṁ diṭṭhigatavippayuttaṁ sasaṁkhārikam","kāmāvacara","lobhamūla","akusala",21],[5,"Upekkhāsahagataṁ diṭṭhigatasampayuttaṁ asaṁkhārikam","kāmāvacara","lobhamūla","akusala",18],[6,"Upekkhāsahagataṁ diṭṭhigatasampayuttaṁ sasaṁkhārikam","kāmāvacara","lobhamūla","akusala",20],[7,"Upekkhāsahagataṁ diṭṭhigatavippayuttaṁ asaṁkhārikam","kāmāvacara","lobhamūla","akusala",18],[8,"Upekkhāsahagataṁ diṭṭhigatavippayuttaṁ sasaṁkhārikam","kāmāvacara","lobhamūla","akusala",20],[9,"Domanassasahagataṁ paṭighasampayuttaṁ asaṁkhārikam","kāmāvacara","dosamūla","akusala",20],[10,"Domanassasahagataṁ paṭighasampayuttaṁ sasaṁkhārikam","kāmāvacara","dosamūla","akusala",22],[11,"Upekkhāsahagataṁ vicikicchāsampayuttam","kāmāvacara","mohamūla","akusala",15],[12,"Upekkhāsahagataṁ uddhaccasampayuttam","kāmāvacara","mohamūla","akusala",15],[13,"Upekkhāsahagataṁ cakkhuviññāṇaṁ akusalavipākacittāṁ","kāmāvacara","ahetuka","akusalavipāka",7],[14,"Upekkhāsahagataṁ sotaviññāṇaṁ akusalavipākacittāṁ","kāmāvacara","ahetuka","akusalavipāka",7],[15,"Upekkhāsahagataṁ ghānaviññāṇaṁ akusalavipākacittāṁ","kāmāvacara","ahetuka","akusalavipāka",7],[16,"Upekkhāsahagataṁ jivhāviññāṇaṁ akusalavipākacittāṁ","kāmāvacara","ahetuka","akusalavipāka",7],[17,"Dukkhasahagataṁ kāyaviññāṇaṁ akusalavipākacittāṁ","kāmāvacara","ahetuka","akusalavipāka",7],[18,"Upekkhāsahagataṁ sampaṭicchanacittaṁ akusalavipākacittāṁ","kāmāvacara","ahetuka","akusalavipāka",10],[19,"Upekkhāsahagataṁ santīraṇacittaṁ akusalavipākacittāṁ","kāmāvacara","ahetuka","akusalavipāka",10],[20,"Upekkhāsahagataṁ cakkhuviññāṇaṁ kusalavipākacittāṁ","kāmāvacara","ahetuka","kusalavipāka",7],[21,"Upekkhāsahagataṁ sotaviññāṇaṁ kusalavipākacittāṁ","kāmāvacara","ahetuka","kusalavipāka",7],[22,"Upekkhāsahagataṁ ghānaviññāṇaṁ kusalavipākacittāṁ","kāmāvacara","ahetuka","kusalavipāka",7],[23,"Upekkhāsahagataṁ jivhāviññāṇaṁ kusalavipākacittāṁ","kāmāvacara","ahetuka","kusalavipāka",7],[24,"Sukhasahagataṁ kāyaviññāṇaṁ kusalavipākacittāṁ","kāmāvacara","ahetuka","kusalavipāka",7],[25,"Upekkhāsahagataṁ sampaṭicchanacittaṁ kusalavipākacittāṁ","kāmāvacara","ahetuka","kusalavipāka",10],[26,"Somanassasahagataṁ santīraṇacittaṁ kusalavipākacittāṁ","kāmāvacara","ahetuka","kusalavipāka",11],[27,"Upekkhāsahagataṁ santīraṇacittaṁ kusalavipākacittāṁ","kāmāvacara","ahetuka","kusalavipāka",10],[28,"Upekkhāsahagataṁ pañcadvārāvajjanacittaṁ","kāmāvacara","ahetuka","kiriya",10],[29,"Upekkhāsahagataṁ manodvārāvajjanacittaṁ","kāmāvacara","ahetuka","kiriya",11],[30,"Somanassasahagataṁ hasituppādacittaṁ","kāmāvacara","ahetuka","kiriya",12],[31,"Somanassasahagataṁ ñāṇasampayuttaṁ asaṁkhārikam kusalacittāṁ","kāmāvacara","sobhana","kusala",38],[32,"Somanassasahagataṁ ñāṇasampayuttaṁ sasaṁkhārikam kusalacittāṁ","kāmāvacara","sobhana","kusala",38],[33,"Somanassasahagataṁ ñāṇavippayuttaṁ asaṁkhārikam kusalacittāṁ","kāmāvacara","sobhana","kusala",37],[34,"Somanassasahagataṁ ñāṇavippayuttaṁ sasaṁkhārikam kusalacittāṁ","kāmāvacara","sobhana","kusala",37],[35,"Upekkhāsahagataṁ ñāṇasampayuttaṁ asaṁkhārikam kusalacittāṁ","kāmāvacara","sobhana","kusala",37],[36,"Upekkhāsahagataṁ ñāṇasampayuttaṁ sasaṁkhārikam kusalacittāṁ","kāmāvacara","sobhana","kusala",37],[37,"Upekkhāsahagataṁ ñāṇavippayuttaṁ asaṁkhārikam kusalacittāṁ","kāmāvacara","sobhana","kusala",36],[38,"Upekkhāsahagataṁ ñāṇavippayuttaṁ sasaṁkhārikam kusalacittāṁ","kāmāvacara","sobhana","kusala",36],[39,"Somanassasahagataṁ ñāṇasampayuttaṁ asaṁkhārikam vipākacittāṁ","kāmāvacara","sobhana","vipāka",33],[40,"Somanassasahagataṁ ñāṇasampayuttaṁ sasaṁkhārikam vipākacittāṁ","kāmāvacara","sobhana","vipāka",33],[41,"Somanassasahagataṁ ñāṇavippayuttaṁ asaṁkhārikam vipākacittāṁ","kāmāvacara","sobhana","vipāka",32],[42,"Somanassasahagataṁ ñāṇavippayuttaṁ sasaṁkhārikam vipākacittāṁ","kāmāvacara","sobhana","vipāka",32],[43,"Upekkhāsahagataṁ ñāṇasampayuttaṁ asaṁkhārikam vipākacittāṁ","kāmāvacara","sobhana","vipāka",32],[44,"Upekkhāsahagataṁ ñāṇasampayuttaṁ sasaṁkhārikam vipākacittāṁ","kāmāvacara","sobhana","vipāka",32],[45,"Upekkhāsahagataṁ ñāṇavippayuttaṁ asaṁkhārikam vipākacittāṁ","kāmāvacara","sobhana","vipāka",31],[46,"Upekkhāsahagataṁ ñāṇavippayuttaṁ sasaṁkhārikam vipākacittāṁ","kāmāvacara","sobhana","vipāka",31],[47,"Somanassasahagataṁ ñāṇasampayuttaṁ asaṁkhārikam kriyācittāṁ","kāmāvacara","sobhana","kiriya",35],[48,"Somanassasahagataṁ ñāṇasampayuttaṁ sasaṁkhārikam kriyācittāṁ","kāmāvacara","sobhana","kiriya",35],[49,"Somanassasahagataṁ ñāṇavippayuttaṁ asaṁkhārikam kriyācittāṁ","kāmāvacara","sobhana","kiriya",34],[50,"Somanassasahagataṁ ñāṇavippayuttaṁ sasaṁkhārikam kriyācittāṁ","kāmāvacara","sobhana","kiriya",34],[51,"Upekkhāsahagataṁ ñāṇasampayuttaṁ asaṁkhārikam kriyācittāṁ","kāmāvacara","sobhana","kiriya",34],[52,"Upekkhāsahagataṁ ñāṇasampayuttaṁ sasaṁkhārikam kriyācittāṁ","kāmāvacara","sobhana","kiriya",34],[53,"Upekkhāsahagataṁ ñāṇavippayuttaṁ asaṁkhārikam kriyācittāṁ","kāmāvacara","sobhana","kiriya",33],[54,"Upekkhāsahagataṁ ñāṇavippayuttaṁ sasaṁkhārikam kriyācittāṁ","kāmāvacara","sobhana","kiriya",33],[55,"Vitakka-vicāra-pīti-sukh’-ekaggatā-sahitaṁ paṭhamajjhāna-kusalacittaṁ","rūpāvacara","sobhana","kusala",35],[56,"Vicāra-pīti-sukh’-ekaggatā-sahitaṁ dutiyajjhāna-kusalacittaṁ","rūpāvacara","sobhana","kusala",34],[57,"Pīti-sukh’-ekaggatā-sahitaṁ tatiyajjhāna-kusalacittaṁ","rūpāvacara","sobhana","kusala",33],[58,"Sukh’-ekaggatā-sahitaṁ catutthajjhāna-kusalacittaṁ","rūpāvacara","sobhana","kusala",32],[59,"Upekkh’-ekaggatā-sahitaṁ pañcamajjhāna-kusalacittaṁ","rūpāvacara","sobhana","kusala",30],[60,"Vitakka-vicāra-pīti-sukh’-ekaggatā-sahitaṁ paṭhamajjhāna-vipākacittaṁ","rūpāvacara","sobhana","vipāka",35],[61,"Vicāra-pīti-sukh’-ekaggatā-sahitaṁ dutiyajjhāna-vipākacittaṁ","rūpāvacara","sobhana","vipāka",34],[62,"Pīti-sukh’-ekaggatā-sahitaṁ tatiyajjhāna-vipākacittaṁ","rūpāvacara","sobhana","vipāka",33],[63,"Sukh’-ekaggatā-sahitaṁ catutthajjhāna-vipākacittaṁ","rūpāvacara","sobhana","vipāka",32],[64,"Upekkh’-ekaggatā-sahitaṁ pañcamajjhāna-vipākacittaṁ","rūpāvacara","sobhana","vipāka",30],[65,"Vitakka-vicāra-pīti-sukh’-ekaggatā-sahitaṁ paṭhamajjhāna-kriyācittaṁ","rūpāvacara","sobhana","kiriya",35],[66,"Vicāra-pīti-sukh’-ekaggatā-sahitaṁ dutiyajjhāna-kriyācittaṁ","rūpāvacara","sobhana","kiriya",34],[67,"Pīti-sukh’-ekaggatā-sahitaṁ tatiyajjhāna-kriyācittaṁ","rūpāvacara","sobhana","kiriya",33],[68,"Sukh’-ekaggatā-sahitaṁ catutthajjhāna-kriyācittaṁ","rūpāvacara","sobhana","kiriya",32],[69,"Upekkh’-ekaggatā-sahitaṁ pañcamajjhāna-kriyācittaṁ","rūpāvacara","sobhana","kiriya",30],[70,"Ākāsānañcāyatana-kusalacittaṁ","arūpāvacara","sobhana","kusala",30],[71,"Viññāṇañcāyatana-kusalacittaṁ","arūpāvacara","sobhana","kusala",30],[72,"Ākiñcaññāyatana-kusalacittaṁ","arūpāvacara","sobhana","kusala",30],[73,"N’evasaññān’āsaññāyatana-kusalacittaṁ","arūpāvacara","sobhana","kusala",30],[74,"Ākāsānañcāyatana-vipākacittaṁ","arūpāvacara","sobhana","vipāka",30],[75,"Viññāṇañcāyatana-vipākacittaṁ","arūpāvacara","sobhana","vipāka",30],[76,"Ākiñcaññāyatana-vipākacittaṁ","arūpāvacara","sobhana","vipāka",30],[77,"N’evasaññān’āsaññāyatana-vipākacittaṁ","arūpāvacara","sobhana","vipāka",30],[78,"Ākāsānañcāyatana-kriyācittaṁ","arūpāvacara","sobhana","kiriya",30],[79,"Viññāṇañcāyatana-kriyācittaṁ","arūpāvacara","sobhana","kiriya",30],[80,"Ākiñcaññāyatana-kriyācittaṁ","arūpāvacara","sobhana","kiriya",30],[81,"N’evasaññān’āsaññāyatana-kriyācittaṁ","arūpāvacara","sobhana","kiriya",30],[82,"Vitakka-vicāra-pīti-sukh’-ekaggatā-sahitaṁ paṭhamajjhāna-sotāpatti-maggacittaṁ","lokuttara","sobhana","kusala",36],[83,"Vicāra-pīti-sukh’-ekaggatā-sahitaṁ dutiyajjhāna-sotāpatti-maggacittaṁ","lokuttara","sobhana","kusala",35],[84,"Pīti-sukh’-ekaggatā-sahitaṁ tatiyajjhāna-sotāpatti-maggacittaṁ","lokuttara","sobhana","kusala",34],[85,"Sukh’-ekaggatā-sahitaṁ catutthajjhāna-sotāpatti-maggacittaṁ","lokuttara","sobhana","kusala",33],[86,"Upekkh’-ekaggatā-sahitaṁ pañcamajjhāna-sotāpatti-maggacittaṁ","lokuttara","sobhana","kusala",33],[87,"Vitakka-vicāra-pīti-sukh’-ekaggatā-sahitaṁ paṭhamajjhāna-sakadāgāmi-maggacittaṁ","lokuttara","sobhana","kusala",36],[88,"Vicāra-pīti-sukh’-ekaggatā-sahitaṁ dutiyajjhāna-sakadāgāmi-maggacittaṁ","lokuttara","sobhana","kusala",35],[89,"Pīti-sukh’-ekaggatā-sahitaṁ tatiyajjhāna-sakadāgāmi-maggacittaṁ","lokuttara","sobhana","kusala",34],[90,"Sukh’-ekaggatā-sahitaṁ catutthajjhāna-sakadāgāmi-maggacittaṁ","lokuttara","sobhana","kusala",33],[91,"Upekkh’-ekaggatā-sahitaṁ pañcamajjhāna-sakadāgāmi-maggacittaṁ","lokuttara","sobhana","kusala",33],[92,"Vitakka-vicāra-pīti-sukh’-ekaggatā-sahitaṁ paṭhamajjhāna-anāgāmi-maggacittaṁ","lokuttara","sobhana","kusala",36],[93,"Vicāra-pīti-sukh’-ekaggatā-sahitaṁ dutiyajjhāna-anāgāmi-maggacittaṁ","lokuttara","sobhana","kusala",35],[94,"Pīti-sukh’-ekaggatā-sahitaṁ tatiyajjhāna-anāgāmi-maggacittaṁ","lokuttara","sobhana","kusala",34],[95,"Sukh’-ekaggatā-sahitaṁ catutthajjhāna-anāgāmi-maggacittaṁ","lokuttara","sobhana","kusala",33],[96,"Upekkh’-ekaggatā-sahitaṁ pañcamajjhāna-anāgāmi-maggacittaṁ","lokuttara","sobhana","kusala",33],[97,"Vitakka-vicāra-pīti-sukh’-ekaggatā-sahitaṁ paṭhamajjhāna-arahatta-maggacittaṁ","lokuttara","sobhana","kusala",36],[98,"Vicāra-pīti-sukh’-ekaggatā-sahitaṁ dutiyajjhāna-arahatta-maggacittaṁ","lokuttara","sobhana","kusala",35],[99,"Pīti-sukh’-ekaggatā-sahitaṁ tatiyajjhāna-arahatta-maggacittaṁ","lokuttara","sobhana","kusala",34],[100,"Sukh’-ekaggatā-sahitaṁ catutthajjhāna-arahatta-maggacittaṁ","lokuttara","sobhana","kusala",33],[101,"Upekkh’-ekaggatā-sahitaṁ pañcamajjhāna-arahatta-maggacittaṁ","lokuttara","sobhana","kusala",33],[102,"Vitakka-vicāra-pīti-sukh’-ekaggatā-sahitaṁ paṭhamajjhāna-sotāpatti-phalacittaṁ","lokuttara","sobhana","vipāka",36],[103,"Vicāra-pīti-sukh’-ekaggatā-sahitaṁ dutiyajjhāna-sotāpatti-phalacittaṁ","lokuttara","sobhana","vipāka",35],[104,"Pīti-sukh’-ekaggatā-sahitaṁ tatiyajjhāna-sotāpatti-phalacittaṁ","lokuttara","sobhana","vipāka",34],[105,"Sukh’-ekaggatā-sahitaṁ catutthajjhāna-sotāpatti-phalacittaṁ","lokuttara","sobhana","vipāka",33],[106,"Upekkh’-ekaggatā-sahitaṁ pañcamajjhāna-sotāpatti-phalacittaṁ","lokuttara","sobhana","vipāka",33],[107,"Vitakka-vicāra-pīti-sukh’-ekaggatā-sahitaṁ paṭhamajjhāna-sakadāgāmi-phalacittaṁ","lokuttara","sobhana","vipāka",36],[108,"Vicāra-pīti-sukh’-ekaggatā-sahitaṁ dutiyajjhāna-sakadāgāmi-phalacittaṁ","lokuttara","sobhana","vipāka",35],[109,"Pīti-sukh’-ekaggatā-sahitaṁ tatiyajjhāna-sakadāgāmi-phalacittaṁ","lokuttara","sobhana","vipāka",34],[110,"Sukh’-ekaggatā-sahitaṁ catutthajjhāna-sakadāgāmi-phalacittaṁ","lokuttara","sobhana","vipāka",33],[111,"Upekkh’-ekaggatā-sahitaṁ pañcamajjhāna-sakadāgāmi-phalacittaṁ","lokuttara","sobhana","vipāka",33],[112,"Vitakka-vicāra-pīti-sukh’-ekaggatā-sahitaṁ paṭhamajjhāna-anāgāmi-phalacittaṁ","lokuttara","sobhana","vipāka",36],[113,"Vicāra-pīti-sukh’-ekaggatā-sahitaṁ dutiyajjhāna-anāgāmi-phalacittaṁ","lokuttara","sobhana","vipāka",35],[114,"Pīti-sukh’-ekaggatā-sahitaṁ tatiyajjhāna-anāgāmi-phalacittaṁ","lokuttara","sobhana","vipāka",34],[115,"Sukh’-ekaggatā-sahitaṁ catutthajjhāna-anāgāmi-phalacittaṁ","lokuttara","sobhana","vipāka",33],[116,"Upekkh’-ekaggatā-sahitaṁ pañcamajjhāna-anāgāmi-phalacittaṁ","lokuttara","sobhana","vipāka",33],[117,"Vitakka-vicāra-pīti-sukh’-ekaggatā-sahitaṁ paṭhamajjhāna-arahatta-phalacittaṁ","lokuttara","sobhana","vipāka",36],[118,"Vicāra-pīti-sukh’-ekaggatā-sahitaṁ dutiyajjhāna-arahatta-phalacittaṁ","lokuttara","sobhana","vipāka",35],[119,"Pīti-sukh’-ekaggatā-sahitaṁ tatiyajjhāna-arahatta-phalacittaṁ","lokuttara","sobhana","vipāka",34],[120,"Sukh’-ekaggatā-sahitaṁ catutthajjhāna-arahatta-phalacittaṁ","lokuttara","sobhana","vipāka",33],[121,"Upekkh’-ekaggatā-sahitaṁ pañcamajjhāna-arahatta-phalacittaṁ","lokuttara","sobhana","vipāka",33]];
+const CETASIKAS: [number, string, string, string, string, number][] = [[1,"phassa","Contact","aññasamāna","sabbacittasādhāraṇa",121],[2,"vedanā","Feeling","aññasamāna","sabbacittasādhāraṇa",121],[3,"saññā","Perception","aññasamāna","sabbacittasādhāraṇa",121],[4,"cetanā","Volition","aññasamāna","sabbacittasādhāraṇa",121],[5,"ekaggatā","One-pointedness","aññasamāna","sabbacittasādhāraṇa",121],[6,"jīvitindriya","Mental life faculty","aññasamāna","sabbacittasādhāraṇa",121],[7,"manasikāra","Attention","aññasamāna","sabbacittasādhāraṇa",121],[8,"vitakka","Initial application","aññasamāna","pakiṇṇaka",55],[9,"vicāra","Sustained application","aññasamāna","pakiṇṇaka",66],[10,"adhimokkha","Decision","aññasamāna","pakiṇṇaka",110],[11,"viriya","Energy","aññasamāna","pakiṇṇaka",105],[12,"pīti","Zest","aññasamāna","pakiṇṇaka",51],[13,"chanda","Desire","aññasamāna","pakiṇṇaka",101],[14,"moha","Delusion","akusala","sabbacittasādhāraṇa",12],[15,"ahirika","Shamelessness","akusala","sabbacittasādhāraṇa",12],[16,"anottappa","fearlessness of wrongdoing","akusala","sabbacittasādhāraṇa",12],[17,"uddhacca","Restlessness","akusala","sabbacittasādhāraṇa",12],[18,"lobha","Greed","akusala","pakiṇṇaka",8],[19,"diṭṭhi","Wrong view","akusala","pakiṇṇaka",4],[20,"māna","Conceit","akusala","pakiṇṇaka",4],[21,"dosa","Hatred","akusala","pakiṇṇaka",2],[22,"issā","Envy","akusala","pakiṇṇaka",2],[23,"macchariya","Avarice","akusala","pakiṇṇaka",2],[24,"kukkucca","Worry","akusala","pakiṇṇaka",2],[25,"thīna","Sloth","akusala","pakiṇṇaka",5],[26,"middha","Torpor","akusala","pakiṇṇaka",5],[27,"vicikicchā","Doubt","akusala","pakiṇṇaka",1],[28,"saddhā","Faith","sobhana","sobhanasādhāraṇa",91],[29,"sati","Mindfulness","sobhana","sobhanasādhāraṇa",91],[30,"hiri","Shame","sobhana","sobhanasādhāraṇa",91],[31,"ottappa","fear of wrongdoing","sobhana","sobhanasādhāraṇa",91],[32,"alobha","Non-greed","sobhana","sobhanasādhāraṇa",91],[33,"adosa","Non-hatred","sobhana","sobhanasādhāraṇa",91],[34,"tatramajjhattatā","Neutrality of mind","sobhana","sobhanasādhāraṇa",91],[35,"kāyapassaddhi","Tranquillity of the (mental) body","sobhana","sobhanasādhāraṇa",91],[36,"cittapassaddhi","Tranquillity of consciousness","sobhana","sobhanasādhāraṇa",91],[37,"kāyalahutā","Lightness of the (mental) body","sobhana","sobhanasādhāraṇa",91],[38,"cittalahutā","Lightness of consciousness","sobhana","sobhanasādhāraṇa",91],[39,"kāyamudutā","Malleability of the (mental) body","sobhana","sobhanasādhāraṇa",91],[40,"cittamudutā","Malleability of consciousness","sobhana","sobhanasādhāraṇa",91],[41,"kāyakammaññatā","Wieldiness of the (mental) body","sobhana","sobhanasādhāraṇa",91],[42,"cittakammaññatā","Wieldiness of consciousness","sobhana","sobhanasādhāraṇa",91],[43,"kāyapāguññatā","Proficiency of the (mental) body","sobhana","sobhanasādhāraṇa",91],[44,"cittapāguññatā","Proficiency of consciousness","sobhana","sobhanasādhāraṇa",91],[45,"kāyujjukatā","Rectitude of the (mental) body","sobhana","sobhanasādhāraṇa",91],[46,"cittujjukatā","Rectitude of consciousness","sobhana","sobhanasādhāraṇa",91],[47,"sammāvācā","Right speech","sobhana","virati",48],[48,"sammākammanta","Right action","sobhana","virati",48],[49,"sammā-ājīva","Right livelihood","sobhana","virati",48],[50,"karuṇā","Compassion","sobhana","appamaññā",28],[51,"muditā","Appreciative joy","sobhana","appamaññā",28],[52,"paññā","wisdom faculty","sobhana","amoha",79]];
+const HITS: string[] = ["1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","1111111111110000011000001111111111111111111111111111111000010000100000000000000001000010000100001000010000100001000010000","1111111111110000011000001111111111111111111111111111111100011000110000000000000001100011000110001100011000110001100011000","1111111111010000011000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","1111111111110000000000000000111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","1111000000000000000000000100011111000011110000111100001110011100111000000000000001110011100111001110011100111001110011100","1111111111000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","1111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000","1111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000","1111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000","1111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000","1111111100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000","1100110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000","0011001100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000","0000000011000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000","0000000011000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000","0000000011000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000","0000000011000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000","0101010101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000","0101010101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000","0000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000","0000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000000000000000000000000000001111111100000000000000000000000000000000000000000001111111111111111111111111111111111111111","0000000000000000000000000000001111111100000000000000000000000000000000000000000001111111111111111111111111111111111111111","0000000000000000000000000000001111111100000000000000000000000000000000000000000001111111111111111111111111111111111111111","0000000000000000000000000000001111111100000000111111111111011110111100000000000000000000000000000000000000000000000000000","0000000000000000000000000000001111111100000000111111111111011110111100000000000000000000000000000000000000000000000000000","0000000000000000000000000000001100110011001100110011001111111111111111111111111111111111111111111111111111111111111111111"];
+
+const ETHIC_META: Record<string, { cls: string; banner: string }> = {
+  'aññasamāna': { cls: 'eth-var', banner: 'Ethically Variable Factors (aññasamāna, 13)' },
+  'akusala': { cls: 'eth-unw', banner: 'Unwholesome Factors (akusala, 14)' },
+  'sobhana': { cls: 'eth-bea', banner: 'Beautiful Factors (sobhana, 25)' },
+};
+
+const rows = CETASIKAS.map((ce, rIdx) => {
+  const prevEthic = rIdx > 0 ? CETASIKAS[rIdx - 1][3] : null;
+  const meta = ETHIC_META[ce[3]];
+  return {
+    rIdx,
+    num: ce[0],
+    pali: ce[1],
+    english: ce[2],
+    ethic: ce[3],
+    cls: meta.cls,
+    banner: ce[3] !== prevEthic ? meta.banner : null,
+    total: ce[5],
+    bits: HITS[rIdx].split(''),
+  };
+});
+
+const payloadJson = JSON.stringify({ cittas: CITTAS, cetasikas: CETASIKAS });
+---
+
+<div class="cc-matrix-container not-content">
+  <div class="cc-inspector" id="cc-inspector" aria-live="polite">
+    <span class="cc-inspector-placeholder">Hover or click any cell or column number (1–121) to inspect the full Pāḷi citta and cetasika details.</span>
+  </div>
+  <div class="cc-matrix-wrap" id="cc-matrix-wrap" tabindex="0" role="region" aria-label="Association Matrix of 121 Cittas and 52 Cetasikas">
+    <table class="cc-matrix" id="cc-matrix">
+      <thead>
+        <tr>
+          <th class="cc-sticky" rowspan="3">Cetasika (Mental Factor)</th>
+          <th colspan="54"><span class="cc-th-label">Sense Sphere (kāmāvacara, 54)</span></th>
+          <th colspan="15"><span class="cc-th-label">Fine-Material (rūpāvacara, 15)</span></th>
+          <th colspan="12"><span class="cc-th-label">Immaterial (arūpāvacara, 12)</span></th>
+          <th colspan="40"><span class="cc-th-label">Supramundane (lokuttara, 40)</span></th>
+          <th class="cc-total-col" rowspan="3">Total</th>
+        </tr>
+        <tr>
+          <th colspan="8"><span class="cc-th-label">Greed (8)</span></th>
+          <th colspan="2"><span class="cc-th-label">Hatred (2)</span></th>
+          <th colspan="2"><span class="cc-th-label">Delusion (2)</span></th>
+          <th colspan="18"><span class="cc-th-label">Rootless (18)</span></th>
+          <th colspan="24"><span class="cc-th-label">Beautiful (24)</span></th>
+          <th colspan="15"><span class="cc-th-label">Beautiful (15)</span></th>
+          <th colspan="12"><span class="cc-th-label">Beautiful (12)</span></th>
+          <th colspan="40"><span class="cc-th-label">Beautiful (40)</span></th>
+        </tr>
+        <tr>
+          {CITTAS.map(([num, name, vacara, hetu, jati]) => (
+            <th data-col={num} title={`#${num}: ${name} (${vacara} / ${hetu} / ${jati})`}>{num}</th>
+          ))}
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map((row) => (
+          <>
+            {row.banner && (
+              <tr class="cc-group-row">
+                <td colspan="123"><span class="cc-row-group-label">{row.banner}</span></td>
+              </tr>
+            )}
+            <tr data-ce={row.rIdx}>
+              <th class="cc-sticky">{row.num}. {row.pali} ({row.english})</th>
+              {row.bits.map((b) => (
+                b === '1' ? <td class={`cc-hit ${row.cls}`}>■</td> : <td></td>
+              ))}
+              <td class="cc-total">{row.total}</td>
+            </tr>
+          </>
+        ))}
+      </tbody>
+      <tfoot>
+        <tr>
+          <th class="cc-sticky">Cetasikas per Citta</th>
+          {CITTAS.map(([num, , , , , total]) => (
+            <td data-col={num}>{total}</td>
+          ))}
+          <td class="cc-total">3,426</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+</div>
+<div class="cc-tooltip" id="cc-tooltip" role="tooltip" hidden></div>
+<script type="application/json" id="cc-matrix-data" set:html={payloadJson} />
+
+<style is:global>
+.cc-matrix-container {
+  margin: 1.25rem 0 1.5rem;
+  font-family: var(--sl-font);
+  color: var(--sl-color-text);
+}
+.cc-inspector {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.9rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 0.5rem;
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 0.5rem;
+  background: var(--sl-color-bg-nav);
+  font-size: 0.8rem;
+  line-height: 1.35;
+}
+.cc-inspector.cc-pinned {
+  border-color: var(--sl-color-accent);
+  box-shadow: 0 0 0 1px var(--sl-color-accent);
+}
+.cc-inspector-placeholder {
+  color: var(--sl-color-gray-3);
+}
+.cc-inspector-item {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3rem;
+}
+.cc-inspector-label {
+  font-weight: 700;
+  color: var(--sl-color-white);
+}
+.cc-inspector-meta {
+  color: var(--sl-color-gray-2);
+  font-size: 0.74rem;
+}
+.cc-badge {
+  display: inline-block;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+.cc-badge.eth-var { color: #2563eb; background: color-mix(in srgb, #2563eb 16%, transparent); }
+.cc-badge.eth-unw { color: #dc2626; background: color-mix(in srgb, #dc2626 16%, transparent); }
+.cc-badge.eth-bea { color: #16a34a; background: color-mix(in srgb, #16a34a 16%, transparent); }
+.cc-badge.cc-none { color: var(--sl-color-gray-2); background: color-mix(in srgb, var(--sl-color-gray-4) 22%, transparent); }
+.cc-pin-hint {
+  margin-left: auto;
+  font-size: 0.7rem;
+  color: var(--sl-color-gray-3);
+}
+.cc-matrix-wrap {
+  overflow: auto;
+  max-block-size: 72vh;
+  max-inline-size: 100%;
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 0.5rem;
+  background: var(--sl-color-bg);
+}
+.cc-matrix-wrap:focus-visible {
+  outline: 2px solid var(--sl-color-accent);
+  outline-offset: 2px;
+}
+.cc-matrix {
+  display: table;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.74rem;
+  line-height: 1.25;
+  width: max-content;
+  margin: 0;
+}
+.cc-matrix th,
+.cc-matrix td {
+  box-sizing: border-box;
+  border-right: 1px solid var(--sl-color-hairline);
+  border-bottom: 1px solid var(--sl-color-hairline);
+  padding: 0.24rem 0.28rem;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.cc-matrix thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 4;
+}
+.cc-matrix thead th {
+  background: var(--sl-color-bg-nav);
+  color: var(--sl-color-white);
+  font-weight: 600;
+}
+.cc-matrix thead tr:nth-child(1) th[colspan],
+.cc-matrix thead tr:nth-child(2) th[colspan] {
+  text-align: left;
+  padding: 0.36rem 0.55rem;
+}
+.cc-matrix thead tr:nth-child(1) th[colspan] {
+  font-size: 0.76rem;
+}
+.cc-matrix thead tr:nth-child(2) th[colspan] {
+  font-size: 0.72rem;
+}
+.cc-matrix .cc-th-label {
+  display: inline-block;
+  position: sticky;
+  inset-inline-start: var(--cc-sticky-offset, 0.55rem);
+}
+.cc-matrix thead tr:nth-child(3) th {
+  font-size: 0.68rem;
+  font-weight: 500;
+  min-width: 1.65rem;
+  padding: 0.28rem 0.22rem;
+  cursor: pointer;
+}
+.cc-matrix thead th.cc-total-col {
+  padding: 0.35rem 0.6rem;
+}
+.cc-matrix .cc-sticky {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 2;
+  text-align: left;
+  background: var(--sl-color-bg);
+  color: var(--sl-color-text);
+  padding: 0.24rem 0.65rem;
+  border-right: 2px solid var(--sl-color-hairline);
+  font-weight: 500;
+}
+.cc-matrix thead th.cc-sticky {
+  z-index: 6;
+  background: var(--sl-color-bg-nav);
+  color: var(--sl-color-white);
+  font-weight: 700;
+  padding: 0.4rem 0.65rem;
+}
+.cc-matrix tr.cc-group-row td {
+  background: var(--sl-color-bg-nav);
+  color: var(--sl-color-white);
+  font-weight: 700;
+  text-align: left;
+  padding: 0.36rem 0.65rem;
+}
+.cc-matrix .cc-row-group-label {
+  display: inline-block;
+  position: sticky;
+  inset-inline-start: 0.65rem;
+}
+.cc-matrix tbody td {
+  cursor: pointer;
+}
+.cc-matrix td.cc-hit {
+  font-weight: 700;
+}
+.cc-matrix td.cc-hit.eth-var { color: #2563eb; background: color-mix(in srgb, #2563eb 14%, transparent); }
+.cc-matrix td.cc-hit.eth-unw { color: #dc2626; background: color-mix(in srgb, #dc2626 14%, transparent); }
+.cc-matrix td.cc-hit.eth-bea { color: #16a34a; background: color-mix(in srgb, #16a34a 14%, transparent); }
+.cc-matrix td.cc-total,
+.cc-matrix tfoot th,
+.cc-matrix tfoot td {
+  font-weight: 600;
+  background: var(--sl-color-bg-nav);
+  color: var(--sl-color-white);
+}
+.cc-matrix td.cc-total {
+  padding-inline: 0.55rem;
+}
+.cc-matrix tfoot {
+  position: sticky;
+  inset-block-end: 0;
+  z-index: 3;
+}
+.cc-matrix tfoot th.cc-sticky {
+  z-index: 5;
+  background: var(--sl-color-bg-nav);
+  color: var(--sl-color-white);
+  font-weight: 700;
+}
+.cc-matrix tbody tr.cc-row-hover th.cc-sticky {
+  background: color-mix(in srgb, var(--sl-color-accent) 18%, var(--sl-color-bg));
+  color: var(--sl-color-white);
+}
+.cc-matrix tbody tr.cc-row-hover td:not(.cc-hit) {
+  background: color-mix(in srgb, var(--sl-color-accent) 9%, transparent);
+}
+.cc-matrix thead th.cc-col-hover,
+.cc-matrix tfoot td.cc-col-hover {
+  background: var(--sl-color-accent);
+  color: #ffffff;
+  font-weight: 700;
+}
+.cc-matrix td.cc-cell-hover {
+  outline: 2px solid var(--sl-color-accent);
+  outline-offset: -2px;
+}
+.cc-tooltip {
+  position: fixed;
+  z-index: 9999;
+  pointer-events: none;
+  max-width: min(26rem, calc(100vw - 1.5rem));
+  padding: 0.5rem 0.65rem;
+  border-radius: 0.45rem;
+  border: 1px solid var(--sl-color-accent);
+  background: var(--sl-color-bg-nav);
+  color: var(--sl-color-text);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+  font-size: 0.76rem;
+  line-height: 1.38;
+}
+.cc-tooltip[hidden] {
+  display: none;
+}
+.cc-tooltip-title {
+  font-weight: 700;
+  color: var(--sl-color-white);
+  margin-bottom: 0.2rem;
+}
+.cc-tooltip-sub {
+  color: var(--sl-color-gray-2);
+  font-size: 0.72rem;
+  margin-bottom: 0.25rem;
+}
+.cc-tooltip-row {
+  margin-top: 0.25rem;
+  padding-top: 0.25rem;
+  border-top: 1px solid var(--sl-color-hairline);
+}
+</style>
+
+<script>
+(() => {
+  const table = document.getElementById('cc-matrix');
+  const wrap = document.getElementById('cc-matrix-wrap');
+  const inspector = document.getElementById('cc-inspector');
+  const tooltip = document.getElementById('cc-tooltip');
+  const dataEl = document.getElementById('cc-matrix-data');
+  if (!table || !wrap || !inspector || !tooltip || !dataEl) return;
+
+  const { cittas: CITTAS, cetasikas: CETASIKAS } = JSON.parse(dataEl.textContent || '{}');
+  const ETH_CLASS: Record<string, string> = {
+    'aññasamāna': 'eth-var',
+    'akusala': 'eth-unw',
+    'sobhana': 'eth-bea',
+  };
+  const colHeaders = Array.from(table.querySelectorAll<HTMLTableCellElement>('thead tr:nth-child(3) th[data-col]'));
+  const footCols = Array.from(table.querySelectorAll<HTMLTableCellElement>('tfoot td[data-col]'));
+
+  for (const th of colHeaders) {
+    if (th.hasAttribute('title')) {
+      th.dataset.title = th.getAttribute('title') || '';
+      th.removeAttribute('title');
+    }
+  }
+
+  const firstCol = table.querySelector<HTMLTableCellElement>('thead th.cc-sticky');
+  const syncStickyOffset = () => {
+    if (firstCol) {
+      wrap.style.setProperty('--cc-sticky-offset', (firstCol.offsetWidth + 10) + 'px');
+    }
+  };
+  syncStickyOffset();
+  if ('ResizeObserver' in window && firstCol) {
+    new ResizeObserver(syncStickyOffset).observe(firstCol);
+  } else {
+    window.addEventListener('resize', syncStickyOffset, { passive: true });
+  }
+
+  type TargetInfo =
+    | { kind: 'citta'; ciIdx: number; cell: HTMLTableCellElement; tr: HTMLTableRowElement }
+    | { kind: 'cetasika'; ceIdx: number; cell: HTMLTableCellElement; tr: HTMLTableRowElement }
+    | { kind: 'pair'; ciIdx: number; ceIdx: number; hit: boolean; cell: HTMLTableCellElement; tr: HTMLTableRowElement };
+
+  let activeRow: HTMLTableRowElement | null = null;
+  let activeCol: number | null = null;
+  let activeCell: HTMLTableCellElement | null = null;
+  let pinnedTarget: TargetInfo | null = null;
+
+  const clearHighlights = () => {
+    if (activeRow) activeRow.classList.remove('cc-row-hover');
+    if (activeCol !== null) {
+      colHeaders[activeCol]?.classList.remove('cc-col-hover');
+      footCols[activeCol]?.classList.remove('cc-col-hover');
+    }
+    if (activeCell) activeCell.classList.remove('cc-cell-hover');
+    activeRow = null;
+    activeCol = null;
+    activeCell = null;
+  };
+
+  const el = (tag: string, cls?: string, text?: string) => {
+    const node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  };
+
+  const parseTarget = (node: EventTarget | null): TargetInfo | null => {
+    const cell = node instanceof Element ? node.closest<HTMLTableCellElement>('th, td') : null;
+    if (!cell || !table.contains(cell)) return null;
+    const tr = cell.parentElement as HTMLTableRowElement | null;
+    if (!tr) return null;
+
+    if (cell.dataset.col) {
+      const ciIdx = Number(cell.dataset.col) - 1;
+      return { kind: 'citta', ciIdx, cell, tr };
+    }
+    if (tr.dataset.ce !== undefined) {
+      const ceIdx = Number(tr.dataset.ce);
+      const idx = cell.cellIndex;
+      if (idx === 0 || idx === 122) return { kind: 'cetasika', ceIdx, cell, tr };
+      if (idx >= 1 && idx <= 121) {
+        return { kind: 'pair', ciIdx: idx - 1, ceIdx, hit: cell.classList.contains('cc-hit'), cell, tr };
+      }
+    }
+    return null;
+  };
+
+  const renderInspector = (info: TargetInfo | null, isPinned: boolean) => {
+    inspector.replaceChildren();
+    inspector.classList.toggle('cc-pinned', isPinned);
+    if (!info) {
+      inspector.append(el('span', 'cc-inspector-placeholder', 'Hover or click any cell or column number (1–121) to inspect the full Pāḷi citta and cetasika details.'));
+      return;
+    }
+    if (info.kind === 'citta' || info.kind === 'pair') {
+      const [num, name, vacara, hetu, jati, total] = CITTAS[info.ciIdx];
+      const item = el('span', 'cc-inspector-item');
+      item.append(
+        el('span', 'cc-inspector-label', `Citta #${num}:`),
+        document.createTextNode(' ' + name + ' '),
+        el('span', 'cc-inspector-meta', `(${vacara} · ${hetu} · ${jati} · ${total} cetasikas)`)
+      );
+      inspector.append(item);
+    }
+    if (info.kind === 'cetasika' || info.kind === 'pair') {
+      const [num, pali, meaning, ethic, type, total] = CETASIKAS[info.ceIdx];
+      const item = el('span', 'cc-inspector-item');
+      item.append(
+        el('span', 'cc-inspector-label', `Cetasika #${num}:`),
+        document.createTextNode(` ${pali} (${meaning}) `),
+        el('span', 'cc-inspector-meta', `(${ethic} · ${type} · ${total}/121 cittas)`)
+      );
+      inspector.append(item);
+      if (info.kind === 'pair') {
+        const badgeCls = info.hit ? ('cc-badge ' + (ETH_CLASS[ethic] || '')) : 'cc-badge cc-none';
+        inspector.append(el('span', badgeCls, info.hit ? '■ Associated' : 'Not associated'));
+      }
+    }
+    if (isPinned) {
+      inspector.append(el('span', 'cc-pin-hint', 'Pinned — click again or press Esc to unpin'));
+    }
+  };
+
+  const showTooltip = (info: TargetInfo, clientX: number, clientY: number) => {
+    tooltip.replaceChildren();
+    if (info.kind === 'citta' || info.kind === 'pair') {
+      const [num, name, vacara, hetu, jati, total] = CITTAS[info.ciIdx];
+      tooltip.append(
+        el('div', 'cc-tooltip-title', `#${num}: ${name}`),
+        el('div', 'cc-tooltip-sub', `${vacara} · ${hetu} · ${jati} (${total} cetasikas)`)
+      );
+    }
+    if (info.kind === 'cetasika' || info.kind === 'pair') {
+      const [num, pali, meaning, ethic, type, total] = CETASIKAS[info.ceIdx];
+      const box = el('div', info.kind === 'pair' ? 'cc-tooltip-row' : '');
+      box.append(
+        el('div', 'cc-tooltip-title', `${num}. ${pali} (${meaning})`),
+        el('div', 'cc-tooltip-sub', `${ethic} · ${type} (${total}/121 cittas)`)
+      );
+      if (info.kind === 'pair') {
+        const badgeCls = info.hit ? ('cc-badge ' + (ETH_CLASS[ethic] || '')) : 'cc-badge cc-none';
+        box.append(el('span', badgeCls, info.hit ? '■ Associated' : 'Not associated'));
+      }
+      tooltip.append(box);
+    }
+    tooltip.hidden = false;
+    const pad = 12;
+    const rect = tooltip.getBoundingClientRect();
+    let x = clientX + 14;
+    let y = clientY + 14;
+    if (x + rect.width + pad > window.innerWidth) x = Math.max(pad, clientX - rect.width - 14);
+    if (y + rect.height + pad > window.innerHeight) y = Math.max(pad, clientY - rect.height - 14);
+    tooltip.style.left = x + 'px';
+    tooltip.style.top = y + 'px';
+  };
+
+  const hideTooltip = () => {
+    tooltip.hidden = true;
+  };
+
+  const applyHighlight = (info: TargetInfo | null) => {
+    clearHighlights();
+    if (!info) return;
+    if (info.kind === 'pair' || info.kind === 'cetasika') {
+      activeRow = info.tr;
+      activeRow.classList.add('cc-row-hover');
+    }
+    if (info.kind === 'pair' || info.kind === 'citta') {
+      activeCol = info.ciIdx;
+      colHeaders[activeCol]?.classList.add('cc-col-hover');
+      footCols[activeCol]?.classList.add('cc-col-hover');
+    }
+    if (info.kind === 'pair') {
+      activeCell = info.cell;
+      activeCell.classList.add('cc-cell-hover');
+    }
+  };
+
+  table.addEventListener('pointermove', (e) => {
+    const info = parseTarget(e.target);
+    if (!info) {
+      hideTooltip();
+      if (!pinnedTarget) {
+        clearHighlights();
+        renderInspector(null, false);
+      }
+      return;
+    }
+    if (!pinnedTarget) {
+      applyHighlight(info);
+      renderInspector(info, false);
+    }
+    showTooltip(info, e.clientX, e.clientY);
+  });
+
+  table.addEventListener('pointerleave', () => {
+    hideTooltip();
+    if (!pinnedTarget) {
+      clearHighlights();
+      renderInspector(null, false);
+    }
+  });
+
+  table.addEventListener('click', (e) => {
+    const info = parseTarget(e.target);
+    if (!info) return;
+    if (pinnedTarget && pinnedTarget.cell === info.cell) {
+      pinnedTarget = null;
+      applyHighlight(info);
+      renderInspector(info, false);
+    } else {
+      pinnedTarget = info;
+      applyHighlight(info);
+      renderInspector(info, true);
+    }
+  });
+
+  wrap.addEventListener('scroll', hideTooltip, { passive: true });
+  window.addEventListener('scroll', hideTooltip, { passive: true });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      hideTooltip();
+      if (pinnedTarget) {
+        pinnedTarget = null;
+        clearHighlights();
+        renderInspector(null, false);
+      }
+    }
+  });
+})();
+</script>
