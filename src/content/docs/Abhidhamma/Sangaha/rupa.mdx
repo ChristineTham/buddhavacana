@@ -7,6 +7,7 @@ sidebar:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import RupaOriginsMatrix from '../../../../components/RupaOriginsMatrix.astro';
 
 Chapter 6 of the *Abhidhammatthasaṅgaha* (*Rūpapariccheda*) and its *Abhidhammatthavibhāvinīṭīkā* sub-commentary, enumerating and classifying the twenty-eight kinds of form, their origins, groups, and modes of occurrence, together with the exposition of extinguishment (*nibbāna*).
 
@@ -32,7 +33,7 @@ flowchart TB
 ```
 
 ```mermaid
-sankey-beta
+sankey
 28 Rupa (Form),18 Nipphanna (Concrete Form),18
 28 Rupa (Form),10 Anipphanna (Non-Concrete Form),10
 
@@ -52,7 +53,7 @@ sankey-beta
 
 ### Summary of the 28 `Rūpa`s & Four Origins (`Samuṭṭhāna`)
 
-| Class (`term` (gloss)) | Sub-Groups | Count | Member Phenomena |
+| Class | Sub-Groups | Count | Member Phenomena |
 | :--- | :--- | :---: | :--- |
 | `Mahābhūta` (Great Components) | Primary elements | 4 | `pathavī` (earth), `āpo` (water), `tejo` (fire), `vāyo` (air) |
 | `Pasādarūpa` (Sensitive Form) | Sense organs | 5 | `cakkhu` (eye), `sota` (ear), `ghāna` (nose), `jivhā` (tongue), `kāya` (body) |
@@ -67,13 +68,150 @@ sankey-beta
 | `Utu` (temperature-born) | 4 | Pure octad, sound nonad, mutability undecad, sound-mutability dodecad |
 | `Āhāra` (nutriment-born) | 2 | Pure octad, mutability undecad |
 
+### 28 `Rūpa`s × Four Origins (`Samuṭṭhāna`) & Binary Classifications Matrix
+
+<RupaOriginsMatrix />
+
+### Complete 21 `Kalāpa`s (Material Groups — `Kalāpayojanā`)
+
+Every `kalāpa` contains the **8 inseparable forms** (`suddhaṭṭhaka`: 4 `mahābhūta` + `rūpa`, `gandha`, `rasa`, `oja`) plus the specific factors listed below (`9 + 6 + 4 + 2 = 21` groups):
+
+| Origin (`Samuṭṭhāna`) | # | `Kalāpa` Name (`Pāḷi` & English) | Factors | Added Constituents (Beyond 8 Inseparables) | Scope |
+| :--- | :---: | :--- | :---: | :--- | :--- |
+| **`Kamma`-Born (9)** | 1–5 | 5 Sense Decads (`cakkhu-`, `sota-`, `ghāna-`, `jivhā-`, `kāya-dasaka`) | **10** | `jīvitindriya` + respective `pasādarūpa` | Internal only |
+| | 6–7 | 2 Sex Decads (`itthibhāva-`, `purisabhāva-dasaka`) | **10** | `jīvitindriya` + `itthatta` / `purisatta` | Internal only |
+| | 8 | Heart-Base Decad (`vatthudasaka`) | **10** | `jīvitindriya` + `hadayavatthu` | Internal only |
+| | 9 | Life Nonad (`jīvitanavaka`) | **9** | `jīvitindriya` (sole group in `Asaññasatta` realm) | Internal only |
+| **`Citta`-Born (6)** | 10 | Pure Octad (`suddhaṭṭhaka`) | **8** | *(8 inseparables only)* | Internal only |
+| | 11 | Bodily-Intimation Nonad (`kāyaviññattinavaka`) | **9** | `kāyaviññatti` | Internal only |
+| | 12 | Vocal-Intimation Decad (`vacīviññattidasaka`) | **10** | `vacīviññatti` + `sadda` (sound) | Internal only |
+| | 13 | Lightness-Triad Undecad (`lahutādekādasaka`) | **11** | `lahutā`, `mudutā`, `kammaññatā` | Internal only |
+| | 14 | Bodily-Intimation Lightness Dodecad | **12** | `kāyaviññatti` + 3 `vikāra` (`lahutā` triad) | Internal only |
+| | 15 | Vocal-Intimation Sound Lightness Tridecad | **13** | `vacīviññatti` + `sadda` + 3 `vikāra` | Internal only |
+| **`Utu`-Born (4)** | 16 | Pure Octad (`suddhaṭṭhaka`) | **8** | *(8 inseparables only)* | Internal & External |
+| | 17 | Sound Nonad (`saddanavaka`) | **9** | `sadda` (sound) | Internal & External |
+| | 18 | Lightness-Triad Undecad (`lahutādekādasaka`) | **11** | `lahutā`, `mudutā`, `kammaññatā` | Internal only |
+| | 19 | Sound Lightness Dodecad (`saddalahutādidvādasaka`) | **12** | `sadda` + `lahutā`, `mudutā`, `kammaññatā` | Internal only |
+| **`Āhāra`-Born (2)** | 20 | Pure Octad (`suddhaṭṭhaka`) | **8** | *(8 inseparables only)* | Internal only |
+| | 21 | Lightness-Triad Undecad (`lahutādekādasaka`) | **11** | `lahutā`, `mudutā`, `kammaññatā` | Internal only |
+
+### Proportional Breakdown of the 28 `Rūpa`s
+
+```mermaid
+treemap-beta
+"28 Rūpas (Material Forms)"
+  "Nipphannarūpa — Concretely Produced (18)"
+    "Mahābhūta — Great Elements (4)"
+      "Pathavī (Earth)": 1
+      "Āpo (Water)": 1
+      "Tejo (Fire)": 1
+      "Vāyo (Wind)": 1
+    "Pasādarūpa — Sense Sensitivities (5)"
+      "Cakkhu (Eye)": 1
+      "Sota (Ear)": 1
+      "Ghāna (Nose)": 1
+      "Jivhā (Tongue)": 1
+      "Kāya (Body)": 1
+    "Gocararūpa — Objective Fields (4)"
+      "Rūpa (Visible Form)": 1
+      "Sadda (Sound)": 1
+      "Gandha (Odour)": 1
+      "Rasa (Taste)": 1
+    "Bhāvarūpa — Sex (2)"
+      "Itthatta (Femininity)": 1
+      "Purisatta (Masculinity)": 1
+    "Hadayarūpa — Heart-Base (1)": 1
+    "Jīvitarūpa — Life Faculty (1)": 1
+    "Āhārarūpa — Nutriment (1)": 1
+  "Anipphannarūpa — Non-Concrete (10)"
+    "Paricchedarūpa — Space Element (1)": 1
+    "Viññattirūpa — Intimation (2)"
+      "Kāyaviññatti (Bodily)": 1
+      "Vacīviññatti (Vocal)": 1
+    "Vikārarūpa — Mutability (3)"
+      "Lahutā (Lightness)": 1
+      "Mudutā (Malleability)": 1
+      "Kammaññatā (Workability)": 1
+    "Lakkhaṇarūpa — Characteristics (4)"
+      "Upacaya (Production)": 1
+      "Santati (Continuity)": 1
+      "Jaratā (Decay)": 1
+      "Aniccatā (Impermanence)": 1
+```
+
+### Four Origins (`Samuṭṭhāna`), 21 Material Groups (`Kalāpa`) & `Nibbāna`
+
+```mermaid
+classDiagram
+namespace samutthana["Rūpasamuṭṭhāna (4 Origins → 21 Kalāpas)"] {
+  class kamma["Kamma-Born (9 Kalāpas)"] {
+    18 rūpas (incl. 5 pasāda, 2 bhāva, hadaya, jīvita)
+    5 Sense Decads + 2 Sex Decads
+    Heart Decad + Life Nonad
+  }
+  class citta["Citta-Born (6 Kalāpas)"] {
+    15 rūpas (from 75 cittas)
+    Pure Octad, Bodily-Intimation Nonad
+    Vocal-Intimation Decad, Lightness Undecad
+    2 Intimation+Lightness Groups
+  }
+  class utu["Temperature-Born / Utu (4 Kalāpas)"] {
+    13 rūpas (internal & external)
+    Pure Octad, Sound Nonad
+    Lightness Undecad, Sound+Lightness Dodecad
+  }
+  class ahara["Nutriment-Born / Āhāra (2 Kalāpas)"] {
+    12 rūpas (from ingested oja)
+    Pure Octad, Lightness Undecad
+  }
+}
+namespace nibbana["Nibbāna (Extinguishment)"] {
+  class nibbana_ult["Nibbāna (Unconstructed)"] {
+    Single ultimate reality (asaṅkhata)
+    Free from craving (vāna)
+  }
+  class saupadisesa["Sa-upādisesa-nibbāna"] {
+    With residue of aggregates remaining
+  }
+  class anupadisesa["Anupādisesa-nibbāna"] {
+    Without residue (at final passing away)
+  }
+}
+
+kamma ..> utu : supports internal heat
+citta ..> kamma : co-arises in 5-aggregate life
+ahara ..> utu : requires digestive heat
+nibbana_ult <|-- saupadisesa
+nibbana_ult <|-- anupadisesa
+```
+
+### Complete 28-`Rūpa` Taxonomy
+
+```mermaid
+treeView
+"28 Rūpas (Material Forms)"
+  "Concretely Produced (Nipphannarūpa — 18)"
+    "Great Elements (Mahābhūta — 4): pathavī (earth), āpo (water), tejo (fire), vāyo (wind)"
+    "Sense Sensitivities (Pasāda — 5): cakkhu (eye), sota (ear), ghāna (nose), jivhā (tongue), kāya (body)"
+    "Objective Fields (Gocara — 4): rūpa (visible form), sadda (sound), gandha (odour), rasa (taste) [+ tangible = 3 elements]"
+    "Sex (Bhāva — 2): itthatta (femininity), purisatta (masculinity)"
+    "Heart-Base (Hadaya — 1): hadayavatthu"
+    "Life Faculty (Jīvita — 1): rūpajīvitindriya"
+    "Nutriment (Āhāra — 1): kabaḷīkāro āhāro (nutritive essence / oja)"
+  "Non-Concrete (Anipphannarūpa — 10)"
+    "Limiting (Pariccheda — 1): ākāsadhātu (space element)"
+    "Intimation (Viññatti — 2): kāyaviññatti (bodily), vacīviññatti (vocal)"
+    "Mutability (Vikāra — 3): lahutā (lightness), mudutā (malleability), kammaññatā (workability)"
+    "Characteristics (Lakkhaṇa — 4): upacaya (production), santati (continuity), jaratā (decay), aniccatā (impermanence)"
+```
+
 ## Root Text (*Abhidhammatthasaṅgaha*)
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-Up to this point, indeed, the phenomena of mind and mental factors, together with their divisions and modes of occurrence, have been analysed.
+Up to this point, indeed, the phenomena of mind and `cetasika`s (mental factors), together with their divisions and modes of occurrence, have been analysed.
 
-Now `rūpaṁ` (form) is explained.
+Now `rūpa` (form) is explained.
 
 By way of enumeration, classification, origination, groups.
 
@@ -81,119 +219,119 @@ And sequence of occurrence—thus there is a fivefold compendium of it.
 
 #### `Rūpasamuddeso` (Enumeration of Form)
 
-This twofold form—the four `mahābhūta` (great components) and form derived from the four great components—comes to be summarised in eleven ways.
+This twofold `rūpa`—the four `mahābhūta`s (great components) and `rūpa` derived from the four `mahābhūta`s—comes to be summarised in eleven ways.
 
-How? The earth `dhātu` (component), the water component, the fire component, and the wind component are called component form.
+How? The earth `dhātu` (component), the water `dhātu`, the fire `dhātu`, and the wind `dhātu` are called `dhātu` `rūpa`.
 
-Eye, ear, nose, tongue, and body are called sensitivity form.
+Eye, ear, nose, tongue, and body are called sensitivity `rūpa`.
 
-Visible form, sound, odour, taste, and tangibility—consisting of the three components excluding the water component—are called domain form.
+Visible `rūpa`, sound, odour, taste, and tangibility—consisting of the three `dhātu`s excluding the water `dhātu`—are called domain `rūpa`.
 
-Femininity and masculinity are called sex form.
+Femininity and masculinity are called sex `rūpa`.
 
-The `hadayavatthu` (heart-base) is called heart form.
+The `hadayavatthu` (heart-base) is called heart `rūpa`.
 
-The life `indriya` (faculty) is called life form.
+The life `indriya` (faculty) is called life `rūpa`.
 
-Edible nutriment is called nutriment form.
+Edible `āhāra` (nutriment) is called `āhāra` `rūpa`.
 
-Thus these eighteen kinds of form are summarised as intrinsic-nature form, characteristic-possessing form, concretely produced form, true form, and form for comprehension.
+Thus these eighteen kinds of `rūpa` are summarised as intrinsic-nature `rūpa`, characteristic-possessing `rūpa`, concretely produced `rūpa`, true `rūpa`, and `rūpa` for comprehension.
 
-The space component is called delimiting form.
+The space `dhātu` is called delimiting `rūpa`.
 
-Bodily intimation and verbal intimation are called intimation form.
+Bodily intimation and verbal intimation are called intimation `rūpa`.
 
-Lightness, malleability, and wieldiness of form, together with the two intimations, are called alteration form.
+Lightness, malleability, and workability of `rūpa`, together with the two intimations, are called alteration `rūpa`.
 
-Production, continuity, ageing, and impermanence of form are called characteristic form.
+Production, continuity, ageing, and impermanence of `rūpa` are called characteristic `rūpa`.
 
-Here `jāti` (birth)-form itself is spoken of under the names of production and continuity; thus these eleven kinds of form become twenty-eight kinds by way of their individual natures.
+Here `jāti` (birth)-form itself is spoken of under the names of production and continuity; thus these eleven kinds of `rūpa` become twenty-eight kinds by way of their individual natures.
 
 How?
 
-With components, sensitivities, domains, sex, heart,  
-life, and nutriment forms, there are eighteen kinds.
+With `dhātu`s, sensitivities, domains, sex, heart,  
+life, and `āhāra` `rūpa`s, there are eighteen kinds.
 
 And delimitation, intimation, alteration, and characteristic  
 ten non-concretely produced kinds; thus there are twenty-eight kinds.
 
-This is the enumeration of form here.
+This is the enumeration of `rūpa` here.
 
 #### `Rūpavibhāgo` (Classification of Form)
 
-Although all this form is of one kind—being `ahetuka` (rootless), with cause, with `sāsavaṁ` (defilements), constructed, mundane, sensory-sphere, without object, and not to be abandoned—it becomes manifold by way of internal, external, and so forth.
+Although all this `rūpa` is of one kind—being `ahetuka` (rootless), with cause, with `sāsava`s (defilements), `saṅkhata` (mental construction), mundane, sensory-sphere, without object, and not to be abandoned—it becomes manifold by way of internal, external, and so forth.
 
-How? The fivefold sensitivity form is called internal form; the rest is external form.
+How? The fivefold sensitivity `rūpa` is called internal `rūpa`; the rest is external `rūpa`.
 
-The sixfold form consisting of the sensitivities and the heart is called base form; the rest is non-base form.
+The sixfold `rūpa` consisting of the sensitivities and the heart is called base `rūpa`; the rest is non-base `rūpa`.
 
-The sevenfold form consisting of the sensitivities and intimations is called door form; the rest is non-door form.
+The sevenfold `rūpa` consisting of the sensitivities and intimations is called door `rūpa`; the rest is non-door `rūpa`.
 
-The eightfold form consisting of the sensitivities, sex, and life is called faculty form; the rest is non-faculty form.
+The eightfold `rūpa` consisting of the sensitivities, sex, and life is called `indriya` `rūpa`; the rest is non-faculty `rūpa`.
 
-The twelvefold form consisting of the sensitivities and domains is gross form, near form, and impinging form; the rest is subtle form, far form, and non-impinging form.
+The twelvefold `rūpa` consisting of the sensitivities and domains is gross `rūpa`, near `rūpa`, and resistant `rūpa`; the rest is subtle `rūpa`, far `rūpa`, and non-resistant `rūpa`.
 
-Action-born form is action-grasped form; the rest is non-action-grasped form.
+Action-born `rūpa` is action-grasped `rūpa`; the rest is non-action-grasped `rūpa`.
 
-The visible-form `āyatana` (sense base) is visible form; the rest is `anidassana` (invisible) form.
+The visible-form `āyatana` (sense base) is visible `rūpa`; the rest is `anidassana` (invisible) `rūpa`.
 
-The pair beginning with the eye without physical contact, and the triad beginning with the nose with physical contact—thus these five kinds are domain-apprehending form; the rest is non-domain-apprehending form.
+The pair beginning with the eye without physical `phassa` (contact), and the triad beginning with the nose with physical `phassa`—thus these five kinds are domain-apprehending `rūpa`; the rest is non-domain-apprehending `rūpa`.
 
-Colour, odour, taste, nutritive essence, and the tetrad of great components—thus these eight kinds are inseparable form; the rest is separable form.
+Colour, odour, taste, nutritive essence, and the tetrad of `mahābhūta`s—thus these eight kinds are inseparable `rūpa`; the rest is separable `rūpa`.
 
 In this very way, the discerning classify these twenty-eight kinds.
 
 Appropriately by divisions beginning with internal and external.
 
-This is the classification of form here.
+This is the classification of `rūpa` here.
 
 #### `Rūpasamuṭṭhānanayo` (Method of Origination of Form)
 
-`Kammaṁ` (Action), `cittaṁ` (mind), temperature, and nutriment—these are the four originators of form.
+`Kammaṁ` (Action), `citta` (mind), temperature, and `āhāra`—these are the four originators of `rūpa`.
 
-Here, the twenty-five kinds of `kusala` (wholesome) and `akusala` (unwholesome) action—sensory-sphere and `rūpāvacara` (form-sphere)—once accumulated, originate action-originated form moment by moment in the internal continuum, starting from reconnection.
+Here, the twenty-five kinds of `kusala` (wholesome) and `akusala` (unwholesome) action—sensory-sphere and `rūpāvacara` (form-sphere)—once accumulated, originate action-originated `rūpa` moment by moment in the internal continuum, starting from reconnection.
 
-The seventy-five kinds of mind, excluding the formless results and the two sets of fivefold sense consciousness, originate mind-originated form right as they arise, starting from the first `bhavaṅga` (life-continuum).
+The seventy-five kinds of mind, excluding the formless results and the two sets of fivefold sense `viññāṇa` (consciousness), originate mind-originated `rūpa` right as they arise, starting from the first `bhavaṅga` (life-continuum).
 
-Among these, absorption `javana` (impulsion) also sustains the postures.
+Among these, absorption `javana` (movement or pulse of perception) also sustains the postures.
 
-Determining, sensory-sphere impulsions, and direct knowledge also originate intimation.
+Determining, sensory-sphere `javana`s, and direct knowledge also originate intimation.
 
-Among these, the thirteen `somanassa` (gladness) impulsions also generate smiling.
+Among these, the thirteen `somanassa` (gladness) `javana`s also generate smiling.
 
-The fire component, designated as cold and hot temperature, upon reaching its presence phase, originates temperature-originated form both internally and externally as appropriate.
+The fire `dhātu`, designated as cold and hot temperature, upon reaching its presence phase, originates temperature-originated `rūpa` both internally and externally as appropriate.
 
-Nutriment, consisting of nutritive essence, originates nutriment-originated form upon reaching its presence phase at the time of assimilation.
+`āhāra`, consisting of nutritive essence, originates nutriment-originated `rūpa` upon reaching its presence phase at the time of assimilation.
 
-Here, the heart and faculty forms are solely action-born.
+Here, the heart and `indriya` `rūpa`s are solely action-born.
 
 The two intimations are solely mind-born.
 
 Sound is mind-born and temperature-born.
 
-The triad beginning with lightness arises from temperature, mind, and nutriment.
+The triad beginning with lightness arises from temperature, mind, and `āhāra`.
 
-The inseparable forms and the space component arise from all four.
+The inseparable `rūpa`s and the space `dhātu` arise from all four.
 
-The characteristic forms are not born from anything.
+The characteristic `rūpa`s are not born from anything.
 
 Eighteen, fifteen, thirteen, and twelve.
 
-Are born respectively from action, mind, temperature, and nutriment.
+Are born respectively from action, mind, temperature, and `āhāra`.
 
-Because characteristics are simply the intrinsic nature of forms being born and so forth.
+Because characteristics are simply the intrinsic nature of `rūpa`s being born and so forth.
 
 It is declared that they are not born from anything.
 
-This is the method of origination of form here.
+This is the method of origination of `rūpa` here.
 
 #### `Kalāpayojanā` (Arrangement of Material Groups)
 
-Having a single arising, a single `nirodhā` (cessation), a single support, and occurring together, there are twenty-one form groups.
+Having a single arising, a single `nirodhā` (cessation), a single support, and occurring together, there are twenty-one `rūpa` groups.
 
-Here, life and the inseparable forms together with the eye are called the eye decad. Likewise, together with the ear and so forth, the ear decad, nose decad, tongue decad, body decad, femininity decad, masculinity decad, and `hadayavatthu` (heart-base) decad should be construed in order. The inseparable forms alone together with life are called the life nonad. These are the nine action-originated groups.
+Here, life and the inseparable `rūpa`s together with the eye are called the eye decad. Likewise, together with the ear and so forth, the ear decad, nose decad, tongue decad, body decad, femininity decad, masculinity decad, and `hadayavatthu` decad should be construed in order. The inseparable `rūpa`s alone together with life are called the life nonad. These are the nine action-originated groups.
 
-The inseparable forms alone are the pure octad; the same together with bodily intimation is the bodily-intimation nonad; together with verbal intimation and sound is the verbal-intimation decad; together with lightness and so forth is the lightness-triad undecad; the bodily-intimation lightness-triad dodecad; and the verbal-intimation sound lightness-triad tridecad—these are the six mind-originated groups.
+The inseparable `rūpa`s alone are the pure octad; the same together with bodily intimation is the bodily-intimation nonad; together with verbal intimation and sound is the verbal-intimation decad; together with lightness and so forth is the lightness-triad undecad; the bodily-intimation lightness-triad dodecad; and the verbal-intimation sound lightness-triad tridecad—these are the six mind-originated groups.
 
 The pure octad, the sound nonad, the lightness-triad undecad, and the sound lightness-triad dodecad—these are the four temperature-originated groups.
 
@@ -201,7 +339,7 @@ The pure octad and the lightness-triad undecad—these are the two nutriment-ori
 
 Among these, two temperature-originated groups—the pure octad and the sound nonad—are also found externally; all the rest, however, are solely internal.
 
-Originated by action, mind, temperature, and nutriment respectively.
+Originated by action, mind, temperature, and `āhāra` respectively.
 
 There are nine, six, four, and two—twenty-one groups.
 
@@ -212,25 +350,25 @@ This is the arrangement of groups here.
 
 #### `Rūpapavattikkamo` (Sequence of Occurrence of Form)
 
-All these forms are obtained without deficiency during ongoing occurrence in the sensory world, as appropriate.
+All these `rūpa`s are obtained without deficiency during ongoing occurrence in the sensory world, as appropriate.
 
-At reconnection, however, for moisture-born and spontaneously born beings, at most seven decads appear—namely the eye, ear, nose, tongue, body, sex, and `hadayavatthu` (heart-base) decads; at minimum, the eye, ear, nose, and sex decads are sometimes not obtained, so the deficiency of groups is to be understood accordingly.
+At reconnection, however, for moisture-born and spontaneously born beings, at most seven decads appear—namely the eye, ear, nose, tongue, body, sex, and `hadayavatthu` decads; at minimum, the eye, ear, nose, and sex decads are sometimes not obtained, so the deficiency of groups is to be understood accordingly.
 
 For womb-born beings, three decads appear—namely the body, sex, and heart-base decads; even there, the sex decad is sometimes not obtained. Thereafter, during ongoing occurrence, the eye decad and the rest appear in sequence.
 
-In this way, starting from reconnection, action-originated groups; starting from the second mind, mind-originated groups; starting from the presence phase, temperature-originated groups; and starting from the suffusion of nutritive essence, nutriment-originated groups—this continuum of form groups from four originators continues uninterruptedly in the sensory world as long as lifespan lasts, like the flame of a lamp or the current of a river.
+In this way, starting from reconnection, action-originated groups; starting from the second mind, mind-originated groups; starting from the presence phase, temperature-originated groups; and starting from the suffusion of nutritive essence, nutriment-originated groups—this continuum of `rūpa` groups from four originators continues uninterruptedly in the sensory world as long as lifespan lasts, like the flame of a lamp or the current of a river.
 
-At the time of death, however, starting from the presence phase of the seventeenth mind prior to the passing-away mind, action-born forms no longer arise; and the action-born forms that arose earlier continue and cease at the very same time as the passing-away mind. Thereafter mind-born and nutriment-born forms cease, and thereafter the succession of temperature-originated forms continues as long as what is called a corpse remains.
+At the time of death, however, starting from the presence phase of the seventeenth mind prior to the passing-away mind, action-born `rūpa`s no longer arise; and the action-born `rūpa`s that arose earlier continue and cease at the very same time as the passing-away mind. Thereafter mind-born and nutriment-born `rūpa`s cease, and thereafter the succession of temperature-originated `rūpa`s continues as long as what is called a corpse remains.
 
-In this very way, for beings who have died, form again occurs in the next existence.
+In this very way, for beings who have died, `rūpa` again occurs in the next existence.
 
 Starting from reconnection.
 
 In the form world, however, the nose, tongue, body, and sex decads, as well as nutriment-born groups, are not obtained; therefore at the time of their reconnection, four action-originated groups are obtained—namely the three decads of eye, ear, and heart-base, and the life nonad—and during ongoing occurrence, mind-originated and temperature-originated groups are also obtained.
 
-For non-apperceptive beings, the eye, ear, heart-base, and sound are not obtained either, nor are any mind-born forms; therefore at the time of their reconnection only the life nonad remains, and during ongoing occurrence temperature-originated form excluding sound remains.
+For non-apperceptive beings, the eye, ear, heart-base, and sound are not obtained either, nor are any mind-born `rūpa`s; therefore at the time of their reconnection only the life nonad remains, and during ongoing occurrence temperature-originated `rūpa` excluding sound remains.
 
-In this way, the twofold occurrence of form—by way of reconnection and ongoing occurrence—is to be understood in the three realms called sensory, form, and non-apperceptive.
+In this way, the twofold occurrence of `rūpa`—by way of reconnection and ongoing occurrence—is to be understood in the three realms called sensory, `rūpa`, and non-apperceptive.
 
 There are twenty-eight in the sensory realms, twenty-three in the form realms.
 
@@ -239,26 +377,26 @@ Only seventeen for non-apperceptive beings, and none at all in the formless real
 Sound, alteration, ageing, and death are not obtained at arising;  
 during ongoing occurrence, however, nothing is not obtained.
 
-This is the sequence of occurrence of form here.
+This is the sequence of occurrence of `rūpa` here.
 
 #### `Nibbānabhedo` (Division of Extinguishment)
 
-`Nibbānaṁ` (Extinguishment), however, which is called transcendent, to be realised by the knowledge of the four `magga` (paths), and serving as the object of the paths and fruits, is called `nibbāna` (extinguishment) because it has departed from `taṇhā` (craving), which is called weaving.
+`Nibbānaṁ` (Extinguishment), however, which is called transcendent, to be realised by the knowledge of the four `magga`s (paths), and serving as the object of the `magga`s and fruits, is called `nibbāna` (extinguishment) because it has departed from `taṇhā` (craving), which is called weaving.
 
-Although this is of one kind by its intrinsic nature, it becomes twofold by way of a causal distinction: the extinguishment component with residue remaining, and the extinguishment component without residue remaining.
+Although this is of one kind by its intrinsic nature, it becomes twofold by way of a causal distinction: the `nibbāna` `dhātu` with residue remaining, and the `nibbāna` `dhātu` without residue remaining.
 
 Likewise, it becomes threefold by division of aspect: empty, signless, and undirected.
 
-Great sages freed from craving speak of extinguishment as the state that is deathless, absolute, `asaṅkhata` (unconstructed), and unsurpassed.
+Great sages freed from `taṇhā` speak of `nibbāna` as the state that is deathless, absolute, `asaṅkhata` (unconstructed), and unsurpassed.
 
-Mahesayo freed from craving speak of extinguishment as the state that is deathless, absolute, unconstructed, and unsurpassed.
+Mahesayo freed from `taṇhā` speak of `nibbāna` as the state that is deathless, absolute, `asaṅkhata`, and unsurpassed.
 
 Thus the Tathāgatas declare ultimate reality in four ways alone:  
-mind, `cetasika` (mental factor), form, and extinguishment.
+mind, `cetasika`, `rūpa`, and `nibbāna`.
 
-Thus ends the sixth chapter in the Abhidhammatthasaṅgaha, entitled the Analysis of the Compendium of Form.
+Thus ends the sixth chapter in the Abhidhammatthasaṅgaha, entitled the Analysis of the Compendium of `rūpa`.
 
-Thus ends the sixth chapter in the Abhidhammatthasaṅgaha, entitled the Analysis of the Compendium of Form.
+Thus ends the sixth chapter in the Abhidhammatthasaṅgaha, entitled the Analysis of the Compendium of `rūpa`.
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 1\. Ettāvatā vibhattā hi, sappabhedappavattikā.
@@ -644,12 +782,12 @@ Paramatthaṃ pakāsenti, catudhāva tathāgatā.
 1.1 Ettāvatā vibhattā hi, sappabhedappavattikā.  
 🚹⨀③(ettāvant) 🚹⨂①🔽(ta)(vibhatta) ⏏️(hi) 🚹⨀⓪(sa) 🚺⨀⓪(pabhā) 🚹⨂①(appavattika)  
 thus far | analysed in detail | for / indeed | seven | light | not occurring  
-Up to this point, indeed, the phenomena of mind and mental factors, together with their divisions and modes of occurrence, have been analysed.
+Up to this point, indeed, the phenomena of mind and `cetasika`s (mental factors), together with their divisions and modes of occurrence, have been analysed.
 
 2.1 Cittacetasikā dhammā, rūpaṁ dāni pavuccati.  
 🚻⨂①🆎(citta+cetasika) 🚹⨂①(dhamma) 🚻⨀①(rūpa) 🚻⨂①(da) 🔴⨀🤟▶️(pavuccati)  
 mind and mind states | phenomena | form | now | is stated  
-Now `rūpaṁ` (form) is explained.
+Now `rūpa` (form) is explained.
 
 3.1 Samuddesā vibhāgā ca, samuṭṭhānā kalāpato.  
 🚹⨀⓪(samudda) *️⃣🤟🚺⨀①(eta) 🚹⨂①(vibhāga) ⏏️(ca) 🚹⨂①(samuṭṭhāna) 🚹⨀⑤(kalāpa)  
@@ -666,7 +804,7 @@ And sequence of occurrence—thus there is a fivefold compendium of it.
 5.1 Cattāri mahābhūtāni, catunnañca mahābhūtānaṁ upādāyarūpanti duvidhampetaṁ rūpaṁ ekādasavidhena saṅgahaṁ gacchati.  
 🚻⨂①(catu) 🚻⨂①🆎(mahā+bhūta) 🚹⨂④(catu) 🚻⨂④🆎(mahā+bhūta) 🚻⨀①🆎(upādāya+rūpa) ⏏️(iti) 🚻⨀①🆎(dvi+vidha) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(rūpa) 🚹⨀③🆎(ekādasa+vidha) 🚹⨀②(saṅgaha) 🟢⨀🤟▶️(gacchati)  
 four (4) | primary states | for four | four great component | derived form (of) | thus | two-fold | even | this | form | eleven-fold | combination | enters into  
-This twofold form—the four `mahābhūta` (great components) and form derived from the four great components—comes to be summarised in eleven ways.
+This twofold `rūpa`—the four `mahābhūta`s (great components) and `rūpa` derived from the four `mahābhūta`s—comes to be summarised in eleven ways.
 
 6.1 Kathaṁ?  
 ⏏️(kathaṁ)  
@@ -676,67 +814,67 @@ How?
 6.2 Pathavīdhātu āpodhātu tejodhātu vāyodhātu bhūtarūpaṁ nāma.  
 🚺⨀①🆎(pathavī+dhātu) 🚺⨀①🆎(āpo+dhātu) 🚺⨀①🆎(tejo+dhātu) 🚺⨀①🆎(vāyo+dhātu) 🚹⨀⓪🔽(ta)(bhūta) 🚻⨀①(rūpa) ⏏️(nāma)  
 solids | liquids | fiery state | gas | existing | form | by name  
-The earth `dhātu` (component), the water component, the fire component, and the wind component are called component form.
+The earth `dhātu` (component), the water `dhātu`, the fire `dhātu`, and the wind `dhātu` are called `dhātu` `rūpa`.
 
 7.1 Cakkhu sotaṁ ghānaṁ jivhā kāyo pasādarūpaṁ nāma.  
 🚻⨀①(cakkhu) 🚻⨀①(sota) 🚻⨀①(ghāna) 🚺⨀①(jivhā) *️⃣🤟🚺⨂①(ka) 🚹⨀⓪(pasāda) 🚻⨀①(rūpa) ⏏️(nāma)  
 eye | stream | nose | tongue | who? | inspiration | form | by name  
-Eye, ear, nose, tongue, and body are called sensitivity form.
+Eye, ear, nose, tongue, and body are called sensitivity `rūpa`.
 
 8.1 Rūpaṁ saddo gandho raso āpodhātuvivajjitaṁ bhūtattayasaṅkhātaṁ phoṭṭhabbaṁ gocararūpaṁ nāma.  
 🚻⨀①(rūpa) 🚹⨀①(sadda) 🚹⨀①(gandha) 🚹⨀①(rasa) 🚺⨀①🆎(āpo+dhātu) 🚻⨀①🔽(ita)(vivajjita) 🚹⨀⓪🔽(ta)(bhūta) 🚻⨀⓪(taya) 🚻⨀①🔽(ta)(saṅkhāta) 🚻⨀①🔽(tabba)(phoṭṭhabba) 🚹⨀⓪🆎(go+cara) 🚻⨀①(rūpa) ⏏️(nāma)  
 form | sound | smell | taste | liquids | free from | existing | triad | reckoned | tangible | food | form | by name  
-Visible form, sound, odour, taste, and tangibility—consisting of the three components excluding the water component—are called domain form.
+Visible `rūpa`, sound, odour, taste, and tangibility—consisting of the three `dhātu`s excluding the water `dhātu`—are called domain `rūpa`.
 
 9.1 Itthattaṁ purisattaṁ bhāvarūpaṁ nāma.  
 🚻⨀①(itthatta) 🚻⨀①(purisatta) 🚹⨀⓪(bhāva) 🚻⨀①(rūpa) ⏏️(nāma)  
 present state | male state | (gram) impersonal voice | form | by name  
-Femininity and masculinity are called sex form.
+Femininity and masculinity are called sex `rūpa`.
 
 10.1 Hadayavatthu hadayarūpaṁ nāma.  
 🚻⨀①🆎(hadaya+vatthu) 🚻⨀⓪🔽(ya)(hadaya) 🚻⨀①(rūpa) ⏏️(nāma)  
 heart base | heart | form | by name  
-The heart-base is called heart form.
+The heart-base is called heart `rūpa`.
 
 11.1 Jīvitindriyaṁ jīvitarūpaṁ nāma.  
 🚻⨀①🆎(jīvita+indriya) 🚻⨀⓪(jīvita) 🚻⨀①(rūpa) ⏏️(nāma)  
 life faculty | life | form | by name  
-The life `indriya` (faculty) is called life form.
+The life `indriya` (faculty) is called life `rūpa`.
 
 12.1 Kabaḷīkāro āhāro āhārarūpaṁ nāma.  
 🚹⨀①🆎(kabaḷ+kāra) 🚹⨀①(āhāra) 🚹⨀⓪(āhāra) 🚻⨀①(rūpa) ⏏️(nāma)  
 (of food) material | food (for) | food (for) | form | by name  
-Edible nutriment is called nutriment form.
+Edible `āhāra` (nutriment) is called `āhāra` `rūpa`.
 
 13.1 Iti ca aṭṭhārasavidhampetaṁ rūpaṁ sabhāvarūpaṁ salakkhaṇarūpaṁ nipphannarūpaṁ rūparūpaṁ sammasanarūpanti ca saṅgahaṁ gacchati.  
 ⏏️(iti) ⏏️(ca) ⚧⨂①🆎(aṭṭha+dasa) 🚻⨀①(vidha) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(rūpa) 🚺⨀①(sabhā) 🚻⨀①🆎(evaṁ+rūpa) 🚹⨀⓪(sa) 🚻⨀①(lakkhaṇarūpa) 🚻⨀⓪(nipphanna) 🚻⨀①(rūpa) 🚻⨀①(rūparūpa) 🚻⨀⓪(sammasana) 🚻⨀①(rūpa) ⏏️(iti) ⏏️(ca) 🚹⨀②(saṅgaha) 🟢⨀🤟▶️(gacchati)  
 thus | and | eighteen | fold | even | this | form | society | such | seven | matter as characteristic | (gram) completion | form | concrete form, physical form | grasping | form | thus | and | combination | enters into  
-Thus these eighteen kinds of form are summarised as intrinsic-nature form, characteristic-possessing form, concretely produced form, true form, and form for comprehension.
+Thus these eighteen kinds of `rūpa` are summarised as intrinsic-nature `rūpa`, characteristic-possessing `rūpa`, concretely produced `rūpa`, true `rūpa`, and `rūpa` for comprehension.
 
 14.1 Ākāsadhātu paricchedarūpaṁ nāma.  
 🚺⨀①🆎(ākāsa+dhātu) 🚻⨀①(paricchedarūpa) ⏏️(nāma)  
 space | delimiting-form | by name  
-The space component is called delimiting form.
+The space `dhātu` is called delimiting `rūpa`.
 
 15.1 Kāyaviññatti vacīviññatti viññattirūpaṁ nāma.  
 🚺⨀①🆎(kāya+viññatti) 🚺⨀①🆎(vacī+viññatti) 🚺⨀①(viññatti) 🚻⨀①(rūpa) ⏏️(nāma)  
 (abhi) bodily intimation | (abhi) verbal intimation | information | form | by name  
-Bodily intimation and verbal intimation are called intimation form.
+Bodily intimation and verbal intimation are called intimation `rūpa`.
 
 16.1 Rūpassa lahutā mudutā kammaññatā viññattidvayaṁ vikārarūpaṁ nāma.  
 🚻⨀④(rūpa) 🚺⨀①🔽(tā)(lahutā) 🚺⨀①🔽(tā)(mudutā) 🚺⨀①🔽(tā)(kammaññatā) 🚺⨀①(viññatti) 🚻⨀①(dvaya) 🚻⨀①(vikārarūpa) ⏏️(nāma)  
 form | lightness | softness | wieldiness | information | pair | changeability of form | by name  
-Lightness, malleability, and wieldiness of form, together with the two intimations, are called alteration form.
+Lightness, malleability, and workability of `rūpa`, together with the two intimations, are called alteration `rūpa`.
 
 17.1 Rūpassa upacayo santati jaratā aniccatā lakkhaṇarūpaṁ nāma.  
 🚻⨀④(rūpa) 🚹⨀①(upacaya) 🚺⨀①(santati) 🚺⨀①🔽(tā)(jaratā) 🚺⨀①🔽(tā)🆎(anicca+tā) 🚻⨀①(lakkhaṇarūpa) ⏏️(nāma)  
 form | heap | continuity | (abhi) decay of materiality | fact of impermanent | matter as characteristic | by name  
-Production, continuity, ageing, and impermanence of form are called characteristic form.
+Production, continuity, ageing, and impermanence of `rūpa` are called characteristic `rūpa`.
 
 18.1 Jātirūpameva panettha upacayasantatināmena pavuccatīti ekādasavidhampetaṁ rūpaṁ aṭṭhavīsatividhaṁ hoti sarūpavasena.  
 🚺⨀①(jāti) 🚻⨀①(rūpa) ⏏️(eva) ⏏️(pana) ⏏️(ettha) 🚹⨀⓪(upacaya) 🚺⨀①(santati) 🚹⨀③(nāma) 🔴⨀🤟▶️(pavuccati) ⏏️(iti) 🚻⨀①🆎(ekādasa+vidha) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(rūpa) ⚧⨂①(aṭṭha) 🚻⨀①🆎(vīsati+vidha) 🟢⨀🤟▶️(hoti) 🚹⨀⓪(sarūpa) 🚹⨀③(vasa)  
 birth | form | indeed | however | here | heap | continuity | called | is stated | thus | eleven-fold | even | this | form | eight | twenty-fold | is | of the sarūpa | by way of  
-Here `jāti` (birth)-form itself is spoken of under the names of production and continuity; thus these eleven kinds of form become twenty-eight kinds by way of their individual natures.
+Here `jāti` (birth)-form itself is spoken of under the names of production and continuity; thus these eleven kinds of `rūpa` become twenty-eight kinds by way of their individual natures.
 
 19.1 Kathaṁ –  
 ⏏️(kathaṁ)  
@@ -768,14 +906,14 @@ ten non-concretely produced kinds; thus there are twenty-eight kinds.
 22.1 Ayamettha rūpasamuddeso.  
 🚻⨀①(aya) ⏏️(ettha) 🚻⨀⓪(rūpa) 🚹⨀⓪(samudda) *️⃣🤟🚹⨀①(eta)  
 this | here | form | sea | this  
-This is the enumeration of form here.
+This is the enumeration of `rūpa` here.
 
 #### Classification of Form
 
 23.1 Sabbañca panetaṁ rūpaṁ ahetukaṁ sappaccayaṁ sāsavaṁ saṅkhataṁ lokiyaṁ kāmāvacaraṁ anārammaṇaṁ appahātabbamevāti ekavidhampi ajjhattikabāhirādivasena bahudhā bhedaṁ gacchati.  
 ⏏️(sabbaṁ) ⏏️(pana) *️⃣🤟🚻⨀①(eta) 🚻⨀①(rūpa) 🚻⨀①🔽(ka)🆎(ahetu+ka) 🚻⨀①(sappaccaya) 🚻⨀①🆎(sa+āsava) 🚻⨀①🔽(ta)(saṅkhata) 🚻⨀①(lokiya) 🚻⨀①🆎(kāma+avacara) 🚻⨀①🆎(na+ārammaṇa) 🚻⨀①🔽(tabba)(appahātabba) ⏏️(eva) ⏏️(iti) 🚻⨀①(ekavidha) ⏏️(api) 🚹⨂①🆎(ajjhattika+bāhira) 🚻⨀③(divasa) ⏏️(bahudhā) 🚻⨀①(bheda) 🟢⨀🤟▶️(gacchati)  
 completely | however | this | form | causeless | cause | defilement | created | worldly | sense-sphere | baseless | unable to be rid of | indeed | thus | of one kind, similar | even | internal and external | day | in many ways | breaking | enters into  
-Although all this form is of one kind—being rootless, with cause, with `sāsavaṁ` (defilements), constructed, mundane, sensory-sphere, without object, and not to be abandoned—it becomes manifold by way of internal, external, and so forth.
+Although all this `rūpa` is of one kind—being rootless, with cause, with `sāsava`s (defilements), `saṅkhata` (mental construction), mundane, sensory-sphere, without object, and not to be abandoned—it becomes manifold by way of internal, external, and so forth.
 
 24.1 Kathaṁ?  
 ⏏️(kathaṁ)  
@@ -785,47 +923,47 @@ How?
 24.2 Pasādasaṅkhātaṁ pañcavidhampi ajjhattikarūpaṁ nāma, itaraṁ bāhirarūpaṁ.  
 🚹⨀⓪(pasāda) 🚻⨀①🔽(ta)(saṅkhāta) 🚻⨀①🆎(pañca+vidha) ⏏️(api) 🚹⨀⓪🔽(ika)(ajjhattika) 🚻⨀①(rūpa) ⏏️(nāma) *️⃣🤟🚻⨀①(itara) 🚹⨀⓪(bāhira) 🚻⨀①(rūpa)  
 inspiration | reckoned | five-fold | even | internal | form | by name | other | outer | form  
-The fivefold sensitivity form is called internal form; the rest is external form.
+The fivefold sensitivity `rūpa` is called internal `rūpa`; the rest is external `rūpa`.
 
 25.1 Pasādahadayasaṅkhātaṁ chabbidhampi vatthurūpaṁ nāma, itaraṁ avatthurūpaṁ.  
 🚹⨀⓪(pasāda) 🚻⨀⓪🔽(ya)(hadaya) 🚻⨀①🔽(ta)(saṅkhāta) 🚻⨀①🆎(chaḷ+vidha) ⏏️(api) 🚻⨀①🆎(vatthu+rūpa) ⏏️(nāma) *️⃣🤟🚻⨀①(itara) ⏏️(na) 🚻⨀①🆎(vatthu+rūpa)  
 inspiration | heart | reckoned | six-fold | even | matter belonging to the heart-base | by name | other | not | matter belonging to the heart-base  
-The sixfold form consisting of the sensitivities and the heart is called base form; the rest is non-base form.
+The sixfold `rūpa` consisting of the sensitivities and the heart is called base `rūpa`; the rest is non-base `rūpa`.
 
 26.1 Pasādaviññattisaṅkhātaṁ sattavidhampi dvārarūpaṁ nāma, itaraṁ advārarūpaṁ.  
 🚹⨀⓪(pasāda) 🚺⨀①(viññatti) 🚻⨀①🔽(ta)(saṅkhāta) 🚻⨀①🆎(satta+vidha) ⏏️(api) 🚻⨀⓪(dvāra) 🚻⨀①(rūpa) ⏏️(nāma) *️⃣🤟🚻⨀①(itara) ⏏️(na) 🚻⨀⓪(dvāra) 🚻⨀①(rūpa)  
 inspiration | information | reckoned | seven kinds | even | door | form | by name | other | not | door | form  
-The sevenfold form consisting of the sensitivities and intimations is called door form; the rest is non-door form.
+The sevenfold `rūpa` consisting of the sensitivities and intimations is called door `rūpa`; the rest is non-door `rūpa`.
 
 27.1 Pasādabhāvajīvitasaṅkhātaṁ aṭṭhavidhampi indriyarūpaṁ nāma, itaraṁ anindriyarūpaṁ.  
 🚹⨀⓪(pasāda) 🚹⨀⓪(bhāva) 🚻⨀⓪(jīvita) 🚻⨀①🔽(ta)(saṅkhāta) 🚻⨀①🆎(aṭṭha+vidha) ⏏️(api) 🚻⨀⓪(indriya) 🚻⨀①(rūpa) ⏏️(nāma) *️⃣🤟🚻⨀①(itara) ⏏️(na) 🚻⨀⓪(indriya) 🚻⨀①(rūpa)  
 inspiration | (gram) impersonal voice | life | reckoned | eightfold | even | sense | form | by name | other | not | sense | form  
-The eightfold form consisting of the sensitivities, sex, and life is called faculty form; the rest is non-faculty form.
+The eightfold `rūpa` consisting of the sensitivities, sex, and life is called `indriya` `rūpa`; the rest is non-faculty `rūpa`.
 
 28.1 Pasādavisayasaṅkhātaṁ dvādasavidhampi oḷārikarūpaṁ santikerūpaṁ, sappaṭigharūpañca, itaraṁ sukhumarūpaṁ dūrerūpaṁ appaṭigharūpañca.  
 🚹⨀⓪(pasāda) 🚹⨀⓪(visaya) 🚻⨀①🔽(ta)(saṅkhāta) 🚻⨀①🆎(dvādasa+vidha) ⏏️(api) 🚹⨀⓪(oḷārika) 🚻⨀①(rūpa) ⏏️(santike) 🚻⨀①(rūpa) 🚹⨀⓪(sappaṭigha) 🚻⨀①(rūpa) ⏏️(ca) *️⃣🤟🚻⨀①(itara) 🚻⨀①🆎(sukhuma+rūpa) ⏏️(dūre) 🚻⨀①(rūpa) 🚹⨀⓪🆎(na+paṭigha) 🚻⨀①(rūpa) ⏏️(ca)  
 inspiration | realm | reckoned | twelve-fold | even | coarse | form | to | form | resisting, reacting, producing reaction | form | and | other | subtle form | away | form | unobstructed | form | and  
-The twelvefold form consisting of the sensitivities and domains is gross form, near form, and impinging form; the rest is subtle form, far form, and non-impinging form.
+The twelvefold `rūpa` consisting of the sensitivities and domains is gross `rūpa`, near `rūpa`, and resistant `rūpa`; the rest is subtle `rūpa`, far `rūpa`, and non-resistant `rūpa`.
 
 29.1 Kammajaṁ upādinnarūpaṁ, itaraṁ anupādinnarūpaṁ.  
 🚻⨀①🆎(kamma+ja) 🚹⨀⓪🔽(na)(upādinna) 🚻⨀①(rūpa) *️⃣🤟🚻⨀①(itara) 🚹⨀⓪🔽(na)🆎(na+upādinna) 🚻⨀①(rūpa)  
 produced by action | grasped | form | other | not grasped | form  
-Action-born form is action-grasped form; the rest is non-action-grasped form.
+Action-born `rūpa` is action-grasped `rūpa`; the rest is non-action-grasped `rūpa`.
 
 30.1 Rūpāyatanaṁ sanidassanarūpaṁ, itaraṁ anidassanarūpaṁ.  
 🚻⨀①🆎(rūpa+āyatana) 🚹⨀⓪(sanidassana) 🚻⨀①(rūpa) *️⃣🤟🚻⨀①(itara) 🚹⨀⓪🆎(na+nidassana) 🚻⨀①(rūpa)  
 field of forms | visible | form | other | attribute-less | form  
-The visible-form `āyatana` (sense base) is visible form; the rest is `anidassana` (invisible) form.
+The visible-form `āyatana` (sense base) is visible `rūpa`; the rest is `anidassana` (invisible) `rūpa`.
 
 31.1 Cakkhādidvayaṁ asampattavasena, ghānādittayaṁ sampattavasenāti pañcavidhampi gocaraggāhikarūpaṁ, itaraṁ agocaraggāhikarūpaṁ.  
 🚻⨀①🆎(cakkhu+ādi) 🚻⨀①(dvaya) 🚹⨀⓪🔽(ta)🆎(na+sampatta) 🚹⨀③(vasa) 🚻⨀⓪(ghāna) 🚹⨀①🔽(ta)(āditta) 🚻⨀①(aya) 🚹⨀⓪🔽(ta)(sampatta) 🚹⨀③(vasa) ⏏️(iti) 🚻⨀①🆎(pañca+vidha) ⏏️(api) 🚹⨀⓪🆎(go+cara) 🚹⨀⓪(gāhika) 🚻⨀①(rūpa) *️⃣🤟🚻⨀①(itara) 🚹⨀⓪🆎(na+gocara) 🚹⨀⓪(gāhika) 🚻⨀①(rūpa)  
 eye, etc. | pair | not reached (by) | by way of | nose | blazing | this | reached | by way of | thus | five-fold | even | food | grabbing | form | other | unsuitable place | grabbing | form  
-The pair beginning with the eye without physical contact, and the triad beginning with the nose with physical contact—thus these five kinds are domain-grasping form; the rest is non-domain-grasping form.
+The pair beginning with the eye without physical `phassa` (contact), and the triad beginning with the nose with physical `phassa`—thus these five kinds are domain-grasping `rūpa`; the rest is non-domain-grasping `rūpa`.
 
 32.1 Vaṇṇo gandho raso ojā bhūtacatukkañceti aṭṭhavidhampi avinibbhogarūpaṁ, itaraṁ vinibbhogarūpaṁ.  
 🚹⨀①(vaṇṇa) 🚹⨀①(gandha) 🚹⨀①(rasa) 🚺⨀①(ojā) 🚹⨀⓪🔽(ta)(bhūta) 🚻⨀①🔽(ka)(catukka) ⏏️(ca) ⏏️(iti) 🚻⨀①🆎(aṭṭha+vidha) ⏏️(api) 🚹⨀⓪(avinibbhoga) 🚻⨀①(rūpa) *️⃣🤟🚻⨀①(itara) 🚹⨀⓪(vinibbhoga) 🚻⨀①(rūpa)  
 having a certain colour | smell | taste | divine food | existing | four-fold | and | thus | eightfold | even | indistinct, that cannot be separated | form | other | separation | form  
-Colour, odour, taste, nutritive essence, and the tetrad of great components—thus these eight kinds are inseparable form; the rest is separable form.
+Colour, odour, taste, nutritive essence, and the tetrad of `mahābhūta`s—thus these eight kinds are inseparable `rūpa`; the rest is separable `rūpa`.
 
 33.1 Iccevamaṭṭhavīsati-vidhampi ca vicakkhaṇā.  
 ⏏️(iti) ⏏️(evaṁ) 🚺⨀①🆎(aṭṭha+vīsati) 🚻⨀①(vidha) ⏏️(api) ⏏️(ca) 🚹⨂①(vicakkhaṇa)  
@@ -840,54 +978,54 @@ Appropriately by divisions beginning with internal and external.
 35.1 Ayamettha rūpavibhāgo.  
 🚻⨀①(aya) ⏏️(ettha) 🚻⨀⓪(rūpa) 🚹⨀①(vibhāga)  
 this | here | form | (gram) classification  
-This is the classification of form here.
+This is the classification of `rūpa` here.
 
 #### Method of Origination of Form
 
 36.1 Kammaṁ cittaṁ utu āhāro ceti cattāri rūpasamuṭṭhānāni nāma.  
 🚻⨀①(kamma) 🚻⨀①(citta) 🚹⨀①(utu) 🚹⨀①(āhāra) 🚹⨀⓪(cetī) 🚻⨂①(catu) 🚻⨀⓪(rūpa) 🚻⨂①(samuṭṭhāna) ⏏️(nāma)  
 action | mind | weather | food (for) | Cetī | four (4) | form | arising (from) | by name  
-`Kammaṁ` (Action), `cittaṁ` (mind), temperature, and nutriment—these are the four originators of form.
+`Kammaṁ` (Action), `citta` (mind), temperature, and `āhāra`—these are the four originators of `rūpa`.
 
 37.1 Tattha kāmāvacaraṁ rūpāvacarañceti pañcavīsatividhampi kusalākusalakammamabhisaṅkhataṁ ajjhattikasantāne kammasamuṭṭhānarūpaṁ paṭisandhimupādāya khaṇe khaṇe samuṭṭhāpeti.  
 ⏏️(tattha) 🚻⨀①🆎(kāma+avacara) 🚻⨀①🆎(rūpa+avacara) ⏏️(ca) ⏏️(iti) ⚧⨂①(pañca) 🚻⨀①🆎(vīsati+vidha) ⏏️(api) 🚻⨀①🆎(kusalākusala+kamma) 🚻⨀①🔽(ta)(abhisaṅkhata) 🚹⨀⓪🔽(ika)(ajjhattika) 🚹⨂②(santāna) 🚹⨀⓪(kammasamuṭṭhāna) 🚻⨀①(rūpa) 🚻⨀①(paṭisandhi) ⏏️(upādāya) 🚹⨂②(khaṇa) 🚹⨂②(khaṇa) 🟠⨀🤟▶️(samuṭṭhahati)  
 therein | sense-sphere | form-sphere | and | thus | five | twenty-fold | even | wholesome and unwholesome action | intentionally generated | internal | continuity | arising from karma, kamma-originated | form | connected (with) | derived (from) | moment | moment | raises up  
-Here, the twenty-five kinds of wholesome and unwholesome action—sensory-sphere and form-sphere—once accumulated, originate action-originated form moment by moment in the internal continuum, starting from reconnection.
+Here, the twenty-five kinds of wholesome and unwholesome action—sensory-sphere and form-sphere—once accumulated, originate action-originated `rūpa` moment by moment in the internal continuum, starting from reconnection.
 
 38.1 Arūpavipākadvipañcaviññāṇavajjitaṁ pañcasattatividhampi cittaṁ cittasamuṭṭhānarūpaṁ paṭhamabhavaṅgamupādāya jāyantameva samuṭṭhāpeti.  
 🚹⨀⓪🆎(na+rūpa) 🚹⨀⓪(vipāka) ?(dvi) ?(pañcaviññāṇa) 🚻⨀①🔽(ita)(vajjita) 🚺⨀①(pañcasattati) 🚻⨀①(vidha) ⏏️(api) 🚻⨀①(citta) 🚹⨀⓪🆎(citta+samuṭṭhāna) 🚻⨀①(rūpa) 🚹⨀⓪(paṭhama) 🚻⨀①🆎(bhava+aṅga) ⏏️(upādāya) 🔵⨂🤟⏹(jāyati) ⏏️(eva) 🟠⨀🤟▶️(samuṭṭhahati)  
 formless | resultant | two | fivefold consciousness | devoid (of) | seventy-five (75) | fold | even | mind | originating from mind | form | first | life-continuum consciousness | derived (from) | is born (in) | indeed | raises up  
-The seventy-five kinds of mind, excluding the formless results and the two sets of fivefold sense consciousness, originate mind-originated form right as they arise, starting from the first life-continuum.
+The seventy-five kinds of mind, excluding the formless results and the two sets of fivefold sense `viññāṇa` (consciousness), originate mind-originated `rūpa` right as they arise, starting from the first life-continuum.
 
 39.1 Tattha appanājavanaṁ iriyāpathampi sannāmeti.  
 ⏏️(tattha) 🚺⨀①(appanā) 🚻⨀①(javana) 🚹⨀②🆎(iriyā+patha) ⏏️(api) 🟠⨀🤟▶️(sannāmeti)  
 therein | absorption | fast | motion | even | brings together  
-Among these, absorption impulsion also sustains the postures.
+Among these, absorption `javana` (movement or pulse of perception) also sustains the postures.
 
 40.1 Voṭṭhabbanakāmāvacarajavanābhiññā pana viññattimpi samuṭṭhāpenti.  
 🚻⨀⓪(voṭṭhabbana) 🚹⨀⓪🆎(kāma+avacara) 🚺⨂③(javana) 🚺⨀①(aññā) ⏏️(pana) 🚺⨀②(viññatti) ⏏️(api) 🟠⨂🤟▶️(samuṭṭhahati)  
 determining | sense-sphere | fast | gnosis | however | information | even | raises up  
-Determining, sensory-sphere impulsions, and direct knowledge also originate intimation.
+Determining, sensory-sphere `javana`s, and direct knowledge also originate intimation.
 
 41.1 Somanassajavanāni panettha terasa hasanampi janenti.  
 🚻⨀⓪🆎(su+manassa) 🚻⨂①(javana) ⏏️(pana) ⏏️(ettha) 🚹⨀⓪🆎(ti+dasama) 🚻⨀①(hasana) ⏏️(api) 🟠⨂🤟▶️(jāyati)  
 (mental) pleasure | fast | however | here | thirteen | laughter | even | generates  
-Among these, the thirteen gladness impulsions also generate smiling.
+Among these, the thirteen gladness `javana`s also generate smiling.
 
 42.1 Sītuṇhotusamaññātā tejodhātu ṭhitippattāva utusamuṭṭhānarūpaṁ ajjhattañca bahiddhā ca yathārahaṁ samuṭṭhāpeti.  
 🚻⨀⓪🆎(sīta+uṇha) 🚹⨀①(utu) 🚹⨂①🔽(ta)(samaññāta) 🚺⨀①🆎(tejo+dhātu) 🚺⨀①(ṭhiti) 🚹⨂①🔽(ta)(patta) ⏏️(eva) 🚹⨀⓪(utusamuṭṭhāna) 🚻⨀①(rūpa) 🚻⨀①(ajjhatta) ⏏️(ca) ⏏️(bahiddhā) ⏏️(ca) ⏏️(yathārahaṁ) 🟠⨀🤟▶️(samuṭṭhahati)  
 cold and heat | weather | known as | fiery state | stability | reached | indeed | temperature-originated (class of components of the form-aggregate) | form | self | and | externally | and | according to fitness | raises up  
-The fire component, designated as cold and hot temperature, upon reaching its presence phase, originates temperature-originated form both internally and externally as appropriate.
+The fire `dhātu`, designated as cold and hot temperature, upon reaching its presence phase, originates temperature-originated `rūpa` both internally and externally as appropriate.
 
 43.1 Ojāsaṅkhāto āhāro āhārasamuṭṭhānarūpaṁ ajjhoharaṇakāle ṭhānappattova samuṭṭhāpeti.  
 🚺⨀①(ojā) 🚺⨀⑤(saṅkhā) 🚹⨀①(āhāra) 🚹⨀⓪(āhārasamuṭṭhāna) 🚻⨀①(rūpa) 🚻⨀⓪(ajjhoharaṇa) 🚹⨂②(kāla) 🚻⨀⓪(ṭhāna) 🚹⨀①🔽(ta)(patta) ⏏️(eva) 🟠⨀🤟▶️(samuṭṭhahati)  
 divine food | measurement | food (for) | having nutriment as origin, nutriment-originated | form | (of a whip) application | time | (physical) place | reached | indeed | raises up  
-Nutriment, consisting of nutritive essence, originates nutriment-originated form upon reaching its presence phase at the time of assimilation.
+`āhāra`, consisting of nutritive essence, originates nutriment-originated `rūpa` upon reaching its presence phase at the time of assimilation.
 
 44.1 Tattha hadayaindriyarūpāni kammajāneva.  
 ⏏️(tattha) 🚻⨀⓪🔽(ya)(hadaya) 🚻⨀⓪(indriya) 🚻⨂①(rūpa) 🚹⨂④🆎(kamma+ja) ⏏️(eva)  
 therein | heart | sense | form | produced by action | indeed  
-Here, the heart and faculty forms are solely action-born.
+Here, the heart and `indriya` `rūpa`s are solely action-born.
 
 45.1 Viññattidvayaṁ cittajameva.  
 🚺⨀①(viññatti) 🚻⨀①(dvaya) 🚻⨀①🆎(citta+ja) ⏏️(eva)  
@@ -902,12 +1040,12 @@ Sound is mind-born and temperature-born.
 47.1 Lahutādittayaṁ utucittāhārehi sambhoti.  
 🚹⨀①(lahu) 🚹⨀①(tādi) 🚻⨀①(taya) 🚹⨀①(utu) 🚹⨀⓪(citta) 🚹⨂③(āhāra) 🟢⨀🤟▶️(sambhoti)  
 quick | such | triad | weather | mind | food (for) | arises  
-The triad beginning with lightness arises from temperature, mind, and nutriment.
+The triad beginning with lightness arises from temperature, mind, and `āhāra`.
 
 48.1 Avinibbhogarūpāni ceva ākāsadhātu ca.  
 🚹⨀⓪(avinibbhoga) 🚻⨂①(rūpa) ⏏️(ca) ⏏️(eva) 🚺⨀①🆎(ākāsa+dhātu) ⏏️(ca)  
 indistinct, that cannot be separated | form | and | indeed | space | and  
-The inseparable forms and the space component
+The inseparable `rūpa`s and the space `dhātu`
 
 48.2 Catūhi sambhūtāni.  
 🚹⨂③(catu) 🚻⨂①🔽(ta)(sambhūta)  
@@ -917,7 +1055,7 @@ arise from all four.
 49.1 Lakkhaṇarūpāni na kutoci jāyanti.  
 🚻⨂①(lakkhaṇarūpa) ⏏️(na) ⏏️(kutoci) 🟢⨂🤟▶️(jāyati)  
 matter as characteristic | not | from somewhere | arise  
-The characteristic forms are not born from anything.
+The characteristic `rūpa`s are not born from anything.
 
 50.1 Aṭṭhārasa pannarasa, terasa dvādasāti ca.  
 ⚧⨂①🆎(aṭṭha+dasa) ⚧⨂①🆎(pañca+dasa) 🚹⨀⓪🆎(ti+dasama) ⚧⨂①🆎(dve+dasa) ⏏️(iti) ⏏️(ca)  
@@ -927,12 +1065,12 @@ Eighteen, fifteen, thirteen, and twelve.
 51.1 Kammacittotukāhāra-jāni honti yathākkamaṁ.  
 🚻⨀①(kamma) 🚹⨀⓪(citta) 🚹⨀⓪🔽(ka)(utuka) 🚹⨀⓪(āhāra) 🚻⨂①(ja) 🟢⨂🤟▶️(hoti) ⏏️(yathākkamaṁ)  
 action | mind | seasonal | food (for) | born (from) | is | in order  
-Are born respectively from action, mind, temperature, and nutriment.
+Are born respectively from action, mind, temperature, and `āhāra`.
 
 52.1 Jāyamānādirūpānaṁ, sabhāvattā hi kevalaṁ.  
 🚹⨀⓪🔽(māna)(jāyamāna) 🚹⨀①(ādi) 🚻⨂④(rūpa) 🚻⨂①🆎(sa+bhāva+tta) ⏏️(hi) 🚻⨀①(kevala)  
 being born | first | form | fact of having a certain nature | for / indeed | all  
-Because characteristics are simply the intrinsic nature of forms being born and so forth.
+Because characteristics are simply the intrinsic nature of `rūpa`s being born and so forth.
 
 53.1 Lakkhaṇāni na jāyanti, kehicīti pakāsitaṁ.  
 🚻⨂①(lakkhaṇa) ⏏️(na) 🟢⨂🤟▶️(jāyati) *️⃣🤟🚹⨂③(kaci) 🚻⨀①🔽(ita)(pakāsita)  
@@ -942,19 +1080,19 @@ It is declared that they are not born from anything.
 54.1 Ayamettha rūpasamuṭṭhānanayo.  
 🚻⨀①(aya) ⏏️(ettha) 🚻⨀⓪(rūpa) 🚹⨀①(samuṭṭhāna) 🚹⨀①🆎(na+aya)  
 this | here | form | arising (from) | method  
-This is the method of origination of form here.
+This is the method of origination of `rūpa` here.
 
 #### Arrangement of Groups
 
 55.1 Ekuppādā ekanirodhā ekanissayā sahavuttino ekavīsati rūpakalāpā nāma.  
 *️⃣🤟🚻⨀⓪(eka) 🚹⨂①(uppāda) *️⃣🤟🚻⨀⓪(eka) 🚹⨂①(nirodha) *️⃣🤟🚻⨀⓪(eka) 🚹⨂①(nissaya) ⏏️(saha) 🚹⨂①(vuttī) 🚺⨀①🆎(eka+vīsati) 🚹⨂①🆎(rūpa+kalāpa) ⏏️(nāma)  
 one | arising | one | cessation | one | dependency | together | with livelihood | twenty-one | collection of material elements | by name  
-Having a single arising, a single `nirodhā` (cessation), a single support, and occurring together, there are twenty-one form groups.
+Having a single arising, a single `nirodhā` (cessation), a single support, and occurring together, there are twenty-one `rūpa` groups.
 
 56.1 Tattha jīvitaṁ avinibbhogarūpañca cakkhunā saha cakkhudasakanti pavuccati.  
 ⏏️(tattha) 🚻⨀①(jīvita) 🚹⨀⓪(avinibbhoga) 🚻⨀①(rūpa) ⏏️(ca) 🚻⨀③(cakkhu) ⏏️(saha) 🚻⨀①(cakkhu) 🚻⨀①🔽(ka)(dasaka) ⏏️(iti) 🔴⨀🤟▶️(pavuccati)  
 therein | life | indistinct, that cannot be separated | form | and | eye | together | eye | decade | thus | is stated  
-Here, life and the inseparable forms together with the eye are called the eye decad.
+Here, life and the inseparable `rūpa`s together with the eye are called the eye decad.
 
 56.2 Tathā sotādīhi saddhiṁ sotadasakaṁ ghānadasakaṁ jivhādasakaṁ kāyadasakaṁ itthibhāvadasakaṁ pumbhāvadasakaṁ vatthudasakañceti yathākkamaṁ yojetabbaṁ.  
 ⏏️(tathā) 🚹⨀⓪(sota) 🚹⨂③(ādi) ⏏️(saddhiṁ) 🚹⨀⓪(sota) 🚻⨀①🔽(ka)(dasaka) 🚻⨀⓪(ghāna) 🚻⨀①🔽(ka)(dasaka) 🚺⨀①(jivhā) 🚻⨀①🔽(ka)(dasaka) 🚹⨀⓪(kāya) 🚻⨀①🔽(ka)(dasaka) 🚹⨀⓪🆎(itthi+bhāva) 🚻⨀①🔽(ka)(dasaka) ⏏️(puṁ) 🔵⨀👆⏹(bhavati) 🚻⨀①🔽(ka)🆎(adasa+ka) 🚻⨀①(vatthudasaka) ⏏️(ca) ⏏️(iti) ⏏️(yathākkamaṁ) 🚻⨀①🔽(tabba)(yojetabba)  
@@ -964,7 +1102,7 @@ Likewise, together with the ear and so forth, the ear decad, nose decad, tongue 
 56.3 Avinibbhogarūpameva jīvitena saha jīvitanavakanti pavuccati.  
 🚹⨀⓪(avinibbhoga) 🚻⨀①(rūpa) ⏏️(eva) 🚻⨀③(jīvita) ⏏️(saha) 🚻⨀⓪(jīvita) 🚻⨀①🔽(ka)(navaka) ⏏️(iti) 🔴⨀🤟▶️(pavuccati)  
 indistinct, that cannot be separated | form | indeed | life | together | life | consisting of nine | thus | is stated  
-The inseparable forms alone together with life are called the life nonad.
+The inseparable `rūpa`s alone together with life are called the life nonad.
 
 56.4 Ime nava kammasamuṭṭhānakalāpā.  
 *️⃣🤟⨂②(ima) 🚹⨀⓪(nava) 🚹⨀⓪(kammasamuṭṭhāna) 🚹⨂①(kalāpa)  
@@ -974,7 +1112,7 @@ These are the nine action-originated groups.
 57.1 Avinibbhogarūpaṁ pana suddhaṭṭhakaṁ, tadeva kāyaviññattiyā saha kāyaviññattinavakaṁ, vacīviññattisaddehi saha vacīviññattidasakaṁ, lahutādīhi saddhiṁ lahutādekādasakaṁ, kāyaviññattilahutādidvādasakaṁ, vacīviññattisaddalahutāditerasakañceti cha cittasamuṭṭhānakalāpā.  
 🚹⨀⓪(avinibbhoga) 🚻⨀①(rūpa) ⏏️(pana) 🚹⨂①🔽(ta)(suddha) 🚻⨀①🔽(ka)(aṭṭhaka) *️⃣🤟🚻⨀①(ta) ⏏️(eva) 🚺⨀③🆎(kāya+viññatti) ⏏️(saha) 🚺⨀①🆎(kāya+viññatti) 🚻⨀①🔽(ka)(navaka) 🚺⨀①🆎(vacī+viññatti) 🚹⨂③(sadda) ⏏️(saha) 🚺⨀①🆎(vacī+viññatti) 🚻⨀①🔽(ka)(dasaka) 🚹⨀⑤(lahu) 🚹⨂③(ādi) ⏏️(saddhiṁ) 🚺⨀①🔽(tā)(lahutā) 🚻⨀①🔽(ka)🆎(ekādasa+ka) 🚺⨀①🆎(kāya+viññatti) 🚹⨀⑤(lahu) 🚹⨀①(ādi) 🚻⨀①🔽(ka)🆎(dvādasa+ka) 🚺⨀①🆎(vacī+viññatti) 🚹⨀⓪(sadda) 🚹⨀①(lahu) 🚹⨀①(tādi) 🚻⨀①(terasaka) ⏏️(ca) ⏏️(iti) ⚧⨂①(cha) 🚹⨀⓪🆎(citta+samuṭṭhāna) 🚹⨂①(kalāpa)  
 indistinct, that cannot be separated | form | however | clean | octad | that | indeed | (abhi) bodily intimation | together | (abhi) bodily intimation | consisting of nine | (abhi) verbal intimation | sound | together | (abhi) verbal intimation | decade | quick | first | together with | lightness | eleventh | (abhi) bodily intimation | quick | first | twelve days | (abhi) verbal intimation | sound | quick | such | group of 13 | and | thus | six | originating from mind | quiver (of arrows)  
-The inseparable forms alone are the pure octad; the same together with bodily intimation is the bodily-intimation nonad; together with verbal intimation and sound is the verbal-intimation decad; together with lightness and so forth is the lightness-triad undecad; the bodily-intimation lightness-triad dodecad; and the verbal-intimation sound lightness-triad tridecad—these are the six mind-originated groups.
+The inseparable `rūpa`s alone are the pure octad; the same together with bodily intimation is the bodily-intimation nonad; together with verbal intimation and sound is the verbal-intimation decad; together with lightness and so forth is the lightness-triad undecad; the bodily-intimation lightness-triad dodecad; and the verbal-intimation sound lightness-triad tridecad—these are the six mind-originated groups.
 
 58.1 Suddhaṭṭhakaṁ saddanavakaṁ lahutādekādasakaṁ saddalahutādidvādasakañceti cattāro utusamuṭṭhānakalāpā.  
 🚹⨂①🔽(ta)(suddha) 🚻⨀①🔽(ka)(aṭṭhaka) 🚻⨀①(saddanavaka) 🚺⨀①🔽(tā)(lahutā) 🚻⨀①🔽(ka)🆎(ekādasa+ka) 🚹⨀⓪(sadda) 🚹⨀①(lahu) 🚹⨀①(tādi) 🚻⨀①🔽(ka)🆎(dvādasa+ka) ⏏️(ca) ⏏️(iti) 🚹⨂①(catu) 🚹⨀⓪(utusamuṭṭhāna) 🚹⨂①(kalāpa)  
@@ -994,7 +1132,7 @@ Among these, two temperature-originated groups—the pure octad and the sound no
 61.1 Kammacittotukāhāra-samuṭṭhānā yathākkamaṁ.  
 🚻⨀①(kamma) 🚹⨀⓪(citta) 🚹⨀⓪🔽(ka)(utuka) 🚹⨀⓪(āhāra) 🚹⨂①(samuṭṭhāna) ⏏️(yathākkamaṁ)  
 action | mind | seasonal | food (for) | arising (from) | in order  
-Originated by action, mind, temperature, and nutriment respectively.
+Originated by action, mind, temperature, and `āhāra` respectively.
 
 62.1 Nava cha caturo dveti, kalāpā ekavīsati.  
 🚹⨀⓪(nava) ⚧⨂①(cha) ⨂②(catu) ?(dveti) 🚹⨂①(kalāpa) 🚺⨀①🆎(eka+vīsati)  
@@ -1022,7 +1160,7 @@ This is the arrangement of groups here.
 65.1 Sabbānipi panetāni rūpāni kāmaloke yathārahaṁ anūnāni pavattiyaṁ upalabbhanti.  
 *️⃣🤟🚻⨂①(sabba) ⏏️(api) ⏏️(pana) *️⃣🤟🚻⨂①(eta) 🚻⨂①(rūpa) 🚹⨂②🆎(kāma+loka) ⏏️(yathārahaṁ) 🚻⨂①🆎(na+ūna) 🚻⨀①🔽(tabba)(pavattiya) 🔴⨂🤟▶️(upalabhati)  
 all | even | however | these | form | world of the pleasures | according to fitness | not lacking | to be tipped over | is found  
-All these forms are obtained without deficiency during ongoing occurrence in the sensory world, as appropriate.
+All these `rūpa`s are obtained without deficiency during ongoing occurrence in the sensory world, as appropriate.
 
 66.1 Paṭisandhiyaṁ pana saṁsedajānañceva opapātikānañca cakkhusotaghānajivhākāyabhāvavatthudasakasaṅkhātāni satta dasakāni pātubhavanti ukkaṭṭhavasena, omakavasena pana cakkhusotaghānabhāvadasakāni kadācipi na labbhanti, tasmā tesaṁ vasena kalāpahāni veditabbā.  
 🚺⨀⑦(paṭisandhi) ⏏️(pana) 🚹⨂④🆎(saṁseda+ja) ⏏️(ca) ⏏️(eva) 🚹⨂④(opapātika) ⏏️(ca) 🚻⨀⓪🆎(cakkhu+sota) 🚻⨀⓪(ghāna) 🚺⨀①(jivhā) 🚹⨀⓪(kāya) 🚹⨀⓪(bhāva) 🚻⨀⓪(vatthudasaka) 🚻⨂①🔽(ta)(saṅkhāta) 🚹⨀⓪🔽(ta)(satta) 🚻⨂①🔽(ka)(dasaka) 🟢⨂🤟▶️(pātubhavati) ⏏️(ukkaṭṭhavasena) 🚹⨀⓪🔽(ka)(omaka) 🚹⨀③(vasa) ⏏️(pana) 🚻⨀⓪🆎(cakkhu+sota) 🚻⨀⓪(ghāna) 🚹⨀⓪(bhāva) 🚻⨂①🔽(ka)(dasaka) ⏏️(kadāci) ⏏️(na) 🔴⨂🤟▶️(labhati) *️⃣🤟🚹⨀⑤(ta) *️⃣🤟🚹⨂④(ta) 🚹⨀③(vasa) 🚹⨀⓪(kalāpa) 🚻⨂①(aha) 🚹⨂①🔽(tabba)(veditabba)  
@@ -1037,17 +1175,17 @@ For womb-born beings, three decads appear—namely the body, sex, and heart-base
 68.1 Iccevaṁ paṭisandhimupādāya kammasamuṭṭhānā, dutiyacittamupādāya cittasamuṭṭhānā, ṭhitikālamupādāya utusamuṭṭhānā, ojāpharaṇamupādāya āhārasamuṭṭhānā ceti catusamuṭṭhānarūpakalāpasantati kāmaloke dīpajālā viya, nadīsoto viya ca yāvatāyukamabbocchinnā pavattati.  
 ⏏️(iti) ⏏️(evaṁ) 🚻⨀①(paṭisandhi) ⏏️(upādāya) 🚹⨂①(kammasamuṭṭhāna) 🚹⨀⓪(dutiya) 🚻⨀①(citta) ⏏️(upādāya) 🚹⨂①🆎(citta+samuṭṭhāna) 🚺⨀①(ṭhiti) 🚹⨀②(kāla) ⏏️(upādāya) 🚹⨂①(utusamuṭṭhāna) 🚺⨀①(ojā) 🚻⨀①(pharaṇa) ⏏️(upādāya) 🚹⨂①(āhārasamuṭṭhāna) 🚹⨀⓪(cetī) 🚹⨀⓪🆎(catu+samuṭṭhāna) 🚹⨀⓪🆎(rūpa+kalāpa) 🚺⨀①(santati) 🚹⨂②🆎(kāma+loka) 🚹⨀⓪(dīpa) 🚺⨀①(jālā) ⏏️(viya) 🚹⨀①🆎(nadī+sota) ⏏️(viya) ⏏️(ca) ⏏️(yāvatāyukaṁ) 🚹⨂①🔽(na)🆎(na+vocchinna) 🟢⨀🤟▶️(pavattati)  
 thus | thus | connected (with) | derived (from) | arising from karma, kamma-originated | second | mind | derived (from) | originating from mind | stability | time | derived (from) | temperature-originated (class of components of the form-aggregate) | divine food | pervading | derived (from) | having nutriment as origin, nutriment-originated | Cetī | having four origins | collection of material elements | continuity | world of the pleasures | lamp | flame | like | stream of a river | like | and | as long as one's life lasts | unbroken | rolls forward  
-In this way, starting from reconnection, action-originated groups; starting from the second mind, mind-originated groups; starting from the presence phase, temperature-originated groups; and starting from the suffusion of nutritive essence, nutriment-originated groups—this continuum of form groups from four originators continues uninterruptedly in the sensory world as long as lifespan lasts, like the flame of a lamp or the current of a river.
+In this way, starting from reconnection, action-originated groups; starting from the second mind, mind-originated groups; starting from the presence phase, temperature-originated groups; and starting from the suffusion of nutritive essence, nutriment-originated groups—this continuum of `rūpa` groups from four originators continues uninterruptedly in the sensory world as long as lifespan lasts, like the flame of a lamp or the current of a river.
 
 69.1 Maraṇakāle pana cuticittoparisattarasamacittassa ṭhitikālamupādāya kammajarūpāni na uppajjanti, puretaramuppannāni ca kammajarūpāni cuticittasamakālameva pavattitvā nirujjhanti, tato paraṁ cittajāhārajarūpañca vocchijjati, tato paraṁ utusamuṭṭhānarūpaparamparā yāva matakaḷevarasaṅkhātā pavattanti.  
 🚹⨂②🆎(maraṇa+kāla) ⏏️(pana) 🚻⨀⓪(cuticitta) ⏏️(upari) 🚹⨀⓪🆎(satta+dasama) 🚹⨀④(citta) 🚺⨀①(ṭhiti) 🚹⨀②(kāla) ⏏️(upādāya) 🚹⨀⓪🆎(kamma+ja) 🚻⨂①(rūpa) ⏏️(na) 🟢⨂🤟▶️(uppajjati) ⏏️(puretaraṁ) 🚻⨂①🔽(na)(uppanna) ⏏️(ca) 🚹⨀⓪🆎(kamma+ja) 🚻⨂①(rūpa) 🚻⨀⓪(cuticitta) ⏏️(sama) 🚹⨀②(kāla) ⏏️(eva) 🔽(tvā)(pavattati) 🔴⨂🤟▶️(nirujjhati) *️⃣🤟⨀⑤(ta) *️⃣🤟🚻⨀①(para) 🚹⨀⓪🆎(citta+ja) 🚹⨀⓪🆎(āhāra+ja) 🚻⨀①(rūpa) ⏏️(ca) 🔴⨀🤟▶️(vocchijjati) *️⃣🤟⨀⑤(ta) *️⃣🤟🚻⨀①(para) 🚹⨀⓪(utusamuṭṭhāna) 🚻⨀⓪(rūpa) 🚺⨀①🆎(paraṁ+parā) ⏏️(yāva) 🚹⨀⓪🔽(ta)(mata) 🚻⨀⓪(kaḷevara) 🚹⨂①🔽(ta)(saṅkhāta) 🟢⨂🤟▶️(pavattati)  
 time when dying | however | death consciousness, last thought moment of life | above | seventeenth (17th) | mind | stability | time | derived (from) | produced by action | form | not | appears | before any one else | arisen | and | produced by action | form | death consciousness, last thought moment of life | in all | time | indeed | having moved on, having proceeded, having existed | dissolves | from that | hereafter | mind-born | produced by nutrition | form | and | is completely cut off | from that | hereafter | temperature-originated (class of components of the form-aggregate) | form | lineage | as long as | dead | body | reckoned | rolls forward  
-At the time of death, however, starting from the presence phase of the seventeenth mind prior to the passing-away mind, action-born forms no longer arise; and the action-born forms that arose earlier continue and cease at the very same time as the passing-away mind. Thereafter mind-born and nutriment-born forms cease, and thereafter the succession of temperature-originated forms continues as long as what is called a corpse remains.
+At the time of death, however, starting from the presence phase of the seventeenth mind prior to the passing-away mind, action-born `rūpa`s no longer arise; and the action-born `rūpa`s that arose earlier continue and cease at the very same time as the passing-away mind. Thereafter mind-born and nutriment-born `rūpa`s cease, and thereafter the succession of temperature-originated `rūpa`s continues as long as what is called a corpse remains.
 
 70.1 Iccevaṁ matasattānaṁ, punadeva bhavantare.  
 ⏏️(iti) ⏏️(evaṁ) 🚹⨀⓪🔽(ta)(mata) 🚹⨂④🔽(ta)(satta) ⏏️(puna) ?(d) ⏏️(eva) 🚻⨂②(bhavantara)  
 thus | thus | dead | clung | again | d | indeed | another existence  
-In this very way, for beings who have died, form again occurs in the next existence.
+In this very way, for beings who have died, `rūpa` again occurs in the next existence.
 
 71.1 Paṭisandhimupādāya, tathā rūpaṁ pavattati.  
 🚻⨀①(paṭisandhi) ⏏️(upādāya) ⏏️(tathā) 🚻⨀①(rūpa) 🟢⨀🤟▶️(pavattati)  
@@ -1062,12 +1200,12 @@ In the form world, however, the nose, tongue, body, and sex decads, as well as n
 73.1 Asaññasattānaṁ pana cakkhusotavatthusaddāpi na labbhanti, tathā sabbānipi cittajarūpāni, tasmā tesaṁ paṭisandhikāle jīvitanavakameva, pavattiyañca saddavajjitaṁ utusamuṭṭhānarūpaṁ atiricchati.  
 🚹⨂④🆎(asañña+satta) ⏏️(pana) 🚻⨀⓪🆎(cakkhu+sota) 🚻⨀①(vatthu) 🚹⨀⓪(sadda) ⏏️(api) ⏏️(na) 🔴⨂🤟▶️(labhati) ⏏️(tathā) *️⃣🤟🚻⨂①(sabba) ⏏️(api) 🚹⨀⓪🆎(citta+ja) 🚻⨂①(rūpa) *️⃣🤟🚹⨀⑤(ta) *️⃣🤟🚹⨂④(ta) 🚺⨀①(paṭisandhi) 🚹⨂②(kāla) 🚻⨀⓪(jīvita) 🚻⨀①🔽(ka)(navaka) ⏏️(eva) 🚻⨀①🔽(tabba)(pavattiya) ⏏️(ca) 🚹⨀⓪(sadda) 🚻⨀①🔽(ita)(vajjita) 🚹⨀⓪(utusamuṭṭhāna) 🚻⨀①(rūpa) 🔼(ati) 🟢⨀🤟▶️(icchati)  
 impercipient being | however | eye and ear | base | sound | even | not | are found | likewise | all | even | mind-born | form | from that | of those | relinking | time | life | consisting of nine | indeed | to be tipped over | and | sound | devoid (of) | temperature-originated (class of components of the form-aggregate) | form | too | wishes  
-For non-apperceptive beings, the eye, ear, heart-base, and sound are not obtained either, nor are any mind-born forms; therefore at the time of their reconnection only the life nonad remains, and during ongoing occurrence temperature-originated form excluding sound remains.
+For non-apperceptive beings, the eye, ear, heart-base, and sound are not obtained either, nor are any mind-born `rūpa`s; therefore at the time of their reconnection only the life nonad remains, and during ongoing occurrence temperature-originated `rūpa` excluding sound remains.
 
 74.1 Iccevaṁ kāmarūpāsaññīsaṅkhātesu tīsu ṭhānesu paṭisandhipavattivasena duvidhā rūpappavatti veditabbā.  
 ⏏️(iti) ⏏️(evaṁ) 🚹⨀⓪(kāma) 🚻⨂①(rūpa) 🚹⨀①(saññī) 🚹⨂⑦🔽(ta)(saṅkhāta) 🚻⨂⑦(ti) 🚻⨂⑦(ṭhāna) 🚺⨀①(paṭisandhi) 🚺⨀①(pavatti) 🚹⨀③(vasa) 🚹⨂①🆎(dvi+vidha) 🚻⨀⓪(rūpa) 🚺⨀①(pavatti) 🚹⨂①🔽(tabba)(veditabba)  
 thus | thus | sense desire | form | having perceptions | reckoned | in three | (physical) place | relinking | story | by way of | two-fold | form | story | to be known  
-In this way, the twofold occurrence of form—by way of reconnection and ongoing occurrence—is to be understood in the three realms called sensory, form, and non-apperceptive.
+In this way, the twofold occurrence of `rūpa`—by way of reconnection and ongoing occurrence—is to be understood in the three realms called sensory, `rūpa`, and non-apperceptive.
 
 75.1 Aṭṭhavīsati kāmesu, honti tevīsa rūpisu.  
 🚺⨀①🆎(aṭṭha+vīsati) 🚹⨂⑦(kāma) 🟢⨂🤟▶️(hoti) 🚺⨀①🆎(ti+vīsā) 🚹⨂⑦(rūpī)  
@@ -1093,19 +1231,19 @@ during ongoing occurrence, however, nothing is not obtained.
 78.1 Ayamettha rūpapavattikkamo.  
 🚻⨀①(aya) ⏏️(ettha) 🚻⨀⓪(rūpa) 🚺⨀①(pavatti) 🚹⨀①(kama)  
 this | here | form | story | order  
-This is the sequence of occurrence of form here.
+This is the sequence of occurrence of `rūpa` here.
 
 #### Division of Extinguishment
 
 79.1 Nibbānaṁ pana lokuttarasaṅkhātaṁ catumaggañāṇena sacchikātabbaṁ maggaphalānamārammaṇabhūtaṁ vānasaṅkhātāya taṇhāya nikkhantattā nibbānanti pavuccati.  
 🚻⨀①(nibbāna) ⏏️(pana) 🚹⨀⓪🆎(loka+uttara) 🚻⨀①🔽(ta)(saṅkhāta) ?(catu) 🚻⨀③🆎(magga+ñāṇa) 🚻⨀①🔽(tabba)🆎(sacchi+kātabba) 🚻⨂⑥🆎(magga+phala) 🚻⨀①🆎(ārammaṇa+bhūta) 🚺⨀③(vānasaṅkhāta) 🚺⨀③(taṇha) 🚻⨂①(nikkhantatta) 🚻⨀①(nibbāna) ⏏️(iti) 🔴⨀🤟▶️(pavuccati)  
 extinguishment | however | supramundane | reckoned | four | understanding the path | should be personally experienced | path and fruition | (of contemplation) become an object | known as desire | with craving | fact of having departed (from) | extinguishment | thus | is stated  
-`Nibbānaṁ` (Extinguishment), however, which is called transcendent, to be realised by the knowledge of the four `magga` (paths), and serving as the object of the paths and fruits, is called extinguishment because it has departed from `taṇhā` (craving), which is called weaving.
+`Nibbānaṁ` (Extinguishment), however, which is called transcendent, to be realised by the knowledge of the four `magga`s (paths), and serving as the object of the `magga`s and fruits, is called `nibbāna` (extinguishment) because it has departed from `taṇhā` (craving), which is called weaving.
 
 80.1 Tadetaṁ sabhāvato ekavidhampi saupādisesanibbānadhātu anupādisesanibbānadhātu ceti duvidhaṁ hoti kāraṇapariyāyena.  
 *️⃣🤟🚻⨀①(ta) *️⃣🤟🚻⨀①(eta) 🚹⨀⑤🆎(sa+bhāva) 🚻⨀①(ekavidha) ⏏️(api) 🚺⨀①(saupādisesanibbānadhātu) 🚹⨀⓪🆎(anupādi+sesa) 🚺⨀①🆎(nibbāna+dhātu) 🚹⨀⓪(cetī) 🚻⨀①🆎(dvi+vidha) 🟢⨀🤟▶️(hoti) 🚻⨀⓪(kāraṇa) 🚹⨀③(pariyāya)  
 that | this | normal behaviour | of one kind, similar | even | nibbāna element with residue remaining | with no grasping | state of being liberated | Cetī | two-fold | is | task | way  
-Although this is of one kind by its intrinsic nature, it becomes twofold by way of a causal distinction: the extinguishment component with residue remaining, and the extinguishment component without residue remaining.
+Although this is of one kind by its intrinsic nature, it becomes twofold by way of a causal distinction: the `nibbāna` `dhātu` with residue remaining, and the `nibbāna` `dhātu` without residue remaining.
 
 81.1 Tathā suññataṁ animittaṁ appaṇihitañceti tividhaṁ hoti ākārabhedena.  
 ⏏️(tathā) 🚻⨀①(suññata) 🚻⨀①🔽(ta)🆎(na+nimitta) 🚻⨀①🔽(ita)🆎(na+paṇihita) ⏏️(ca) ⏏️(iti) 🚻⨀①🆎(ti+vidha) 🟢⨀🤟▶️(hoti) 🚹⨀⓪(ākāra) 🚹⨀③(bheda)  
@@ -1114,13 +1252,13 @@ Likewise, it becomes threefold by division of aspect: empty, signless, and undir
 
 82.1 Padamaccutamaccantaṁ, asaṅkhatamanuttaraṁ.  
 🚻⨀⓪(pada) 🚹⨀⓪🔽(ta)🆎(na+cuta) 🚻⨀①(accanta) 🚹⨀⓪🔽(ta)🆎(na+saṅkhata) 🚻⨀①🔽(tara)🆎(na+uttara)  
-foot | everlasting | final | non-contingent | unsurpassed  
-Great sages freed from craving speak of extinguishment as the state that is deathless, absolute, `asaṅkhata` (unconstructed), and unsurpassed.
+foot | everlasting | final | unconstructed | unsurpassed  
+Great sages freed from `taṇhā` speak of `nibbāna` as the state that is deathless, absolute, `asaṅkhata` (unconstructed), and unsurpassed.
 
 83.1 Nibbānamiti bhāsanti, vānamuttā mahesayo.  
 🚻⨀①(nibbāna) ⏏️(iti) 🟢⨂🤟▶️(bhāsati) 🚻⨀⓪(vāna) 🚺⨀①(muttā) 🚹⨂①🆎(mahā+isi)  
 extinguishment | thus | speaks | craving | pearl | Mahesis  
-Mahesayo freed from craving speak of extinguishment as the state that is deathless, absolute, unconstructed, and unsurpassed.
+Mahesayo freed from `taṇhā` speak of `nibbāna` as the state that is deathless, absolute, `asaṅkhata`, and unsurpassed.
 
 84.1 Iti cittaṁ cetasikaṁ, rūpaṁ nibbānamiccapi;  
 ⏏️(iti) 🚻⨀①(citta) 🚻⨀①🔽(ika)(cetasika) 🚻⨀①(rūpa) 🚻⨀①(nibbāna) ⏏️(iti) ⏏️(api)  
@@ -1136,12 +1274,12 @@ mind, mental factor, form, and extinguishment.
 85.1 Iti abhidhammatthasaṅgahe rūpasaṅgahavibhāgo nāma  
 ⏏️(iti) 🚹⨂①(abhidhamma) 🚹⨀⓪(attha) 🚹⨂②(saṅgaha) 🚹⨀⓪🆎(rūpa+saṅgaha) 🚹⨀①(vibhāga) ⏏️(nāma)  
 thus | details of the Dhamma | meaning | support | classification of form | (gram) classification | by name  
-Thus ends the sixth chapter in the Abhidhammatthasaṅgaha, entitled the Analysis of the Compendium of Form.
+Thus ends the sixth chapter in the Abhidhammatthasaṅgaha, entitled the Analysis of the Compendium of `rūpa`.
 
 86.1 Chaṭṭho paricchedo.  
 🚹⨀①(chaṭṭha) 🚹⨀①(pariccheda)  
 sixth (6th) | boundary  
-Thus ends the sixth chapter in the Abhidhammatthasaṅgaha, entitled the Analysis of the Compendium of Form.
+Thus ends the sixth chapter in the Abhidhammatthasaṅgaha, entitled the Analysis of the Compendium of `rūpa`.
 </TabItem>
 </Tabs>
 
@@ -1149,127 +1287,127 @@ Thus ends the sixth chapter in the Abhidhammatthasaṅgaha, entitled the Analysi
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-1\. Having thus shown the twofold Abhidhamma reality by way of mind and mental factors, now beginning to show form and immediately after that extinguishment, the author says, **"Up to this point..."** and so on. The syntactic construction is: `hi` (**since**) **up to this point**—by the five chapters—the phenomena of **mind and mental factors**, **together with their divisions and modes of occurrence**—possessing divisions stated by three chapters (enumeration, exposition, and further exposition) and modes of occurrence stated by two chapters (ongoing occurrence and reconnection)—have been analysed, now form is explained as it comes next in order.
+1\. Having thus shown the twofold Abhidhamma reality by way of mind and `cetasika`s, now beginning to show `rūpa` and immediately after that `nibbāna`, the author says, **"Up to this point..."** and so on. The syntactic construction is: `hi` (**since**) **up to this point**—by the five chapters—the phenomena of **mind and `cetasika`s**, **together with their divisions and modes of occurrence**—possessing divisions stated by three chapters (enumeration, exposition, and further exposition) and modes of occurrence stated by two chapters (ongoing occurrence and reconnection)—have been analysed, now `rūpa` is explained as it comes next in order.
 
-2\. Now to set out the summary `mātikā` (table) for the analysis of form as promised, **"By way of enumeration..."** and so on is stated. Brief listing is `samuddesa` (**enumeration**). Dividing by way of onefold and so forth is `vibhāga` (**classification**). That from which a fruit originates is `samuṭṭhāna` (**origination**), namely the causes producing form such as action. The eye decad and so forth are `kalāpā` (**groups**). **And by sequence of occurrence**: by the sequence of arising of forms according to divisions of existence, time, and beings.
+2\. Now to set out the summary `mātikā` (table) for the analysis of `rūpa` as promised, **"By way of enumeration..."** and so on is stated. Brief listing is `samuddesa` (**enumeration**). Dividing by way of onefold and so forth is `vibhāga` (**classification**). That from which a fruit originates is `samuṭṭhāna` (**origination**), namely the causes producing `rūpa` such as action. The eye decad and so forth are `kalāpā` (**groups**). **And by sequence of occurrence**: by the sequence of arising of `rūpa`s according to divisions of existence, time, and beings.
 
 #### Commentary on the Enumeration of Form
 
-3\. Because they have come to `bhūtā` (be)—manifested—as `mahantā` (great) by way of composite components in both action-grasped and non-action-grasped continuums, they are **great components** (*mahābhūtā*, Dhs-a 584). Or because great `abbhutāni` (marvels) or unreal `abhūtāni` (appearances) occur in them through displaying many kinds of wonders or many unreal appearances, magicians and the like are called *mahābhūtā*; being like them because, though not themselves blue and so forth by nature, they display derived forms such as blue, they are **great components**. Or like yakkhinīs and the like who deceive beings with pleasing colours, shapes, and so on, because they deceive beings by displaying pleasing female and male forms and the like, great unreal appearances exist in them—thus **great components**. For this has been said:
+3\. Because they have come to `bhūtā` (be)—manifested—as `mahantā` (great) by way of composite `dhātu`s in both action-grasped and non-action-grasped continuums, they are **`mahābhūta`s** (*mahābhūtā*, Dhs-a 584). Or because great `abbhutāni` (marvels) or unreal `abhūtāni` (appearances) occur in them through displaying many kinds of wonders or many unreal appearances, magicians and the like are called *mahābhūtā*; being like them because, though not themselves blue and so forth by nature, they display derived `rūpa`s such as blue, they are **`mahābhūta`s**. Or like yakkhinīs and the like who deceive beings with pleasing colours, shapes, and so on, because they deceive beings by displaying pleasing female and male `rūpa`s and the like, great unreal appearances exist in them—thus **`mahābhūta`s**. For this has been said:
 
-"Because they manifest as great, or are like great magicians, or because they deceive through what is unreal, they are reckoned as 'great components'." (*Abhidhammāvatāra* 626)
+"Because they manifest as great, or are like great magicians, or because they deceive through what is unreal, they are reckoned as '`mahābhūta`s'." (*Abhidhammāvatāra* 626)
 
-Or because they are great through great manifestation, and derived forms exist in them, and they have come to be—thus `mahābhūtāni` (**great components**). Form that occurs depending on the great components is `upādāyarūpa` (**derived form**). If so, from the statement "depending on one great component, the [other] three great components [arise]" (Paṭṭh 1.1.53), since each great component is a support for the remaining great components, would they too not incur the status of derived form? It is not so, because that designation is established exclusively for forms that occur solely by depending. What depends on the great components and is itself depended upon by others is not derived form; what solely depends and is not depended upon by anything—that alone is derived form; thus there is no consequence of applying that term to the great components. Moreover, the characteristic of derived form is "derived form of the four great components"; hence those occurring in dependence on three do not have the status of derived form.
+Or because they are great through great manifestation, and derived `rūpa`s exist in them, and they have come to be—thus `mahābhūta`s. `rūpa` that occurs depending on the `mahābhūta`s is `upādāyarūpa` (**derived form**). If so, from the statement "depending on one `mahābhūta`, the [other] three `mahābhūta`s [arise]" (Paṭṭh 1.1.53), since each `mahābhūta` is a support for the remaining `mahābhūta`s, would they too not incur the status of derived `rūpa`? It is not so, because that designation is established exclusively for `rūpa`s that occur solely by depending. What depends on the `mahābhūta`s and is itself depended upon by others is not derived `rūpa`; what solely depends and is not depended upon by anything—that alone is derived `rūpa`; thus there is no consequence of applying that term to the `mahābhūta`s. Moreover, the characteristic of derived `rūpa` is "derived `rūpa` of the four `mahābhūta`s"; hence those occurring in dependence on three do not have the status of derived `rūpa`.
 
-4\. `pathavī` (Earth) is so called in the sense of spreading `pathana` (out): like ordinary earth for trees, mountains, and so on, it stands out and presents itself as the foundation for conascent forms. Because earth itself is a `dhātu` (component) through bearing its own characteristic and through being like bodily or rocky constituent components in the sense of being non-being and lifeless, it is the `pathavīdhātu` (**earth component**). That which `āpeti` (pervades)—spreads through—conascent forms, or causes them to increase and `āpāyati` (grow), is `āpo` (**water**). That which `tejeti` (ripens)—matures—or sharpens and heats the other three components by its keenness is `tejo` (**fire**). That which `vāyati` (moves)—causes the mass of components to reach another place as the cause of arising in a different location—is `vāyo` (**wind**). And these four should be understood as having respectively the characteristics of hardness, fluidity/cohesion, heat, and distension/support.
+4\. `pathavī` (Earth) is so called in the sense of spreading `pathana` (out): like ordinary earth for trees, mountains, and so on, it stands out and presents itself as the foundation for conascent `rūpa`s. Because earth itself is a `dhātu` through bearing its own characteristic and through being like bodily or rocky constituent `dhātu`s in the sense of being non-being and lifeless, it is the `pathavīdhātu` (**earth component**). That which `āpeti` (pervades)—spreads through—conascent `rūpa`s, or causes them to increase and `āpāyati` (grow), is `āpo` (**water**). That which `tejeti` (ripens)—matures—or sharpens and heats the other three `dhātu`s by its keenness is `tejo` (**fire**). That which `vāyati` (moves)—causes the mass of `dhātu`s to reach another place as the cause of arising in a different location—is `vāyo` (**wind**). And these four should be understood as having respectively the characteristics of hardness, fluidity/cohesion, heat, and distension/support.
 
-5\. The etymologies of eye and the rest have already been told above. `pasādarūpa` (**Sensitivity form**): because it is the cause of the clarity of the four great components. It has respectively the characteristic of sensitivity of the great components originated by action rooted in the desire to see, to hear, to smell, to taste, and to touch. Here, first, the eye pervades the seven ocular membranes like oil pervading seven layers of cotton wool, in a spot the size of a louse's head in the centre of the black disc where the reflections of bodies standing in front appear; assisted by the four components performing the functions of holding, binding, maturing, and moving—like a royal prince attended by four nurses performing the functions of holding, bathing, dressing, and fanning—supported by temperature, mind, and nutriment, protected by life, and surrounded by colour and so forth, it occurs accomplishing the status of base and door for eye-consciousness and the rest as appropriate; the rest is called the "composite eye" (*sasambhāracakkhu*). Likewise, the ear and the rest occur pervading respectively: a spot shaped like a finger-ring grown with fine reddish hairs inside the ear-cavity; a spot shaped like a goat's hoof inside the nostril; a spot shaped like the tip of a blue lotus petal in the middle of the tongue; while the remaining one occurs pervading the entire rest of the body, excluding the seat of action-born fire and the tips of head-hair, body-hair, nails, and dry skin. Even so, it is not confused with the others because they have distinct supports and characteristics; for even visible form, taste, and so forth, which share a single support, are unmixed because of their distinct characteristics—how much more so the sensitivities, which have distinct supports.
+5\. The etymologies of eye and the rest have already been told above. `pasādarūpa` (**Sensitivity form**): because it is the cause of the clarity of the four `mahābhūta`s. It has respectively the characteristic of sensitivity of the `mahābhūta`s originated by action rooted in the desire to see, to hear, to smell, to taste, and to touch. Here, first, the eye pervades the seven ocular membranes like oil pervading seven layers of cotton wool, in a spot the size of a louse's head in the centre of the black disc where the reflections of bodies standing in front appear; assisted by the four `dhātu`s performing the functions of holding, binding, maturing, and moving—like a royal prince attended by four nurses performing the functions of holding, bathing, dressing, and fanning—supported by temperature, mind, and `āhāra`, protected by life, and surrounded by colour and so forth, it occurs accomplishing the status of base and door for eye-consciousness and the rest as appropriate; the rest is called the "composite eye" (*sasambhāracakkhu*). Likewise, the ear and the rest occur pervading respectively: a spot shaped like a finger-ring grown with fine reddish hairs inside the ear-cavity; a spot shaped like a goat's hoof inside the nostril; a spot shaped like the tip of a blue lotus petal in the middle of the tongue; while the remaining one occurs pervading the entire rest of the body, excluding the seat of action-born fire and the tips of head-hair, body-hair, nails, and dry skin. Even so, it is not confused with the others because they have distinct supports and characteristics; for even visible `rūpa`, taste, and so forth, which share a single support, are unmixed because of their distinct characteristics—how much more so the sensitivities, which have distinct supports.
 
-6\. Because the water component is too subtle to be touched, the author says **"consisting of the three components excluding the water component"**. Even though coldness is apprehended by touch, that is simply fire; for when heat is mild, the notion of cold arises, since there is no separate quality called coldness. This is known from the instability of the notion of cold, like near and far shores: for in the hot season, those who stand in the sun and enter the shade have the notion of cold, whereas those who stay there a long time have the notion of heat. And if the water component were coldness, it would be found together with heat in a single group, yet it is not found thus; therefore it is known that the water component is not coldness. Those who say, "Fluidity is the water component, and it is apprehended by touch," should be told: "Saying that fluidity is apprehended by touch is merely a conceit of yours, just as with shape." For this was said by the ancients:
+6\. Because the water `dhātu` is too subtle to be touched, the author says **"consisting of the three `dhātu`s excluding the water `dhātu`"**. Even though coldness is apprehended by touch, that is simply fire; for when heat is mild, the notion of cold arises, since there is no separate quality called coldness. This is known from the instability of the notion of cold, like near and far shores: for in the hot season, those who stand in the sun and enter the shade have the notion of cold, whereas those who stay there a long time have the notion of heat. And if the water `dhātu` were coldness, it would be found together with heat in a single group, yet it is not found thus; therefore it is known that the water `dhātu` is not coldness. Those who say, "Fluidity is the water `dhātu`, and it is apprehended by touch," should be told: "Saying that fluidity is apprehended by touch is merely a `māna` (conceit) of yours, just as with shape." For this was said by the ancients:
 
-"Touching the three components that occur together with fluidity, this world imagines, 'I touch fluidity.' Just as one who touches the components and grasps shape with the mind thinks 'I touch it directly', so should fluidity be understood."
+"Touching the three `dhātu`s that occur together with fluidity, this world imagines, 'I touch fluidity.' Just as one who touches the `dhātu`s and grasps shape with the mind thinks 'I touch it directly', so should fluidity be understood."
 
-`gocararūpa` (**Domain form**): because it is the domain of the five sense consciousnesses. *Gocara* ("pasture/domain") is a name for object, because the `gāvo` (faculties) `caranti` (range) here. These five kinds have respectively the characteristic of being the domain of eye-consciousness and so forth, or the characteristic of impinging on the eye and so forth.
+`gocararūpa` (**Domain form**): because it is the domain of the five sense consciousnesses. *Gocara* ("pasture/domain") is a name for object, because the `gāvo`s (faculties) `caranti` (range) here. These five kinds have respectively the characteristic of being the domain of eye-consciousness and so forth, or the characteristic of resistant on the eye and so forth.
 
-7\. The state of being female is **femininity** (*itthatta*, Dhs-a 632). The state of being male is `purisatta` (**masculinity**). Here, femininity has the characteristic of being the cause of female physical features, signs, deportment, and bearing; masculinity has the characteristic of being the cause of male physical features and so forth. Here, the female bodily form is *itthiliṅga*; voice and disposition are *itthinimitta* (as causes for apperceiving "woman"); indistinct standing, walking, sitting, and so forth are *itthikutta*; female shape is *itthākappa*. Male features and so forth should be understood in the same way. In the commentary, however, female features and so forth are explained differently, summarised thus:
+7\. The state of being female is **femininity** (*itthatta*, Dhs-a 632). The state of being male is `purisatta` (**masculinity**). Here, femininity has the characteristic of being the cause of female physical features, signs, deportment, and bearing; masculinity has the characteristic of being the cause of male physical features and so forth. Here, the female bodily `rūpa` is *itthiliṅga*; voice and disposition are *itthinimitta* (as causes for apperceiving "woman"); indistinct standing, walking, sitting, and so forth are *itthikutta*; female shape is *itthākappa*. Male features and so forth should be understood in the same way. In the commentary, however, female features and so forth are explained differently, summarised thus:
 
 "`liṅga` (Feature) is the shape of hands and so forth; `nimitta` (sign) is smiling and the like; `kutta` (deportment) is playing with winnowing baskets and so on; `ākappa` (bearing) is gait and the like."
 
-`bhāvarūpa` (**Sex form**): because through it the designation and notion of "female" and so forth come to be. Like the body faculty, it stands pervading the entire body.
+`bhāvarūpa` (**Sex form**): because through it the designation and notion of "female" and so forth come to be. Like the body `indriya`, it stands pervading the entire body.
 
-8\. The heart itself, being the support of the mind component and mind-consciousness component, is also a base—thus the `hadayavatthu` (**heart-base**). Indeed, it has the characteristic of being the support for those two components, and it occurs depending on about half a handful of blood inside the cavity of the heart. Even though it is not named in the *Rūpakaṇḍa* (of the *Dhammasaṅgaṇī*), its existence is to be understood from scripture and from reasoning. Scripture is the *Paṭṭhāna* statement handed down thus: "Depending on that form, the mind component and the mind-consciousness component occur—that form is a cause to the mind component, the mind-consciousness component, and the phenomena associated with them by support cause" (Paṭṭh 1.1.8). Reasoning should be understood thus:
+8\. The heart itself, being the support of the mind `dhātu` and mind-consciousness `dhātu`, is also a base—thus the `hadayavatthu`. Indeed, it has the characteristic of being the support for those two `dhātu`s, and it occurs depending on about half a handful of blood inside the cavity of the heart. Even though it is not named in the *Rūpakaṇḍa* (of the *Dhammasaṅgaṇī*), its existence is to be understood from scripture and from reasoning. Scripture is the *Paṭṭhāna* statement handed down thus: "Depending on that `rūpa`, the mind `dhātu` and the mind-consciousness `dhātu` occur—that `rūpa` is a cause to the mind `dhātu`, the mind-consciousness `dhātu`, and the phenomena associated with them by support cause" (Paṭṭh 1.1.8). Reasoning should be understood thus:
 
-"The two components of beings in sensory and form realms have a concretely produced material basis, because they occur bound up with form, like eye-consciousness and the rest. They do not depend on the eye and so forth, because those are bases for other [consciousnesses]; nor on visible form and so forth, because those occur externally as well. Nor is it the life faculty, because that is assigned to another function; nor the pair of sex forms, because those two components occur even when sex forms are absent. Therefore it is to be known as a material base other than those. Because of the different method of teaching in the dyads of base and object, the Great Sage did not name it in the *Dhammasaṅgaṇī* text."
+"The two `dhātu`s of beings in sensory and `rūpa` realms have a concretely produced material basis, because they occur bound up with `rūpa`, like eye-consciousness and the rest. They do not depend on the eye and so forth, because those are bases for other [consciousnesses]; nor on visible `rūpa` and so forth, because those occur externally as well. Nor is it the life `indriya`, because that is assigned to another function; nor the pair of sex `rūpa`s, because those two `dhātu`s occur even when sex `rūpa`s are absent. Therefore it is to be known as a material base other than those. Because of the different method of teaching in the dyads of base and object, the Great Sage did not name it in the *Dhammasaṅgaṇī* text."
 
-9\. That by which they live is `jīvita` (life); that itself is a `indriya` (faculty) through exercising lordship in protecting action-born forms—thus the `jīvitindriya` (**life faculty**). Indeed, it has the characteristic of protecting action-born forms: even though conascent forms endure only for their own single moment, it protects them simply by being the cause of their occurrence. For action alone is not the cause of their persistence—as nutriment and so forth are for nutriment-born forms—because action does not exist at that moment. Together with the digestive fire, it occurs pervading the entire action-grasped body without remainder.
+9\. That by which they live is `jīvita` (life); that itself is a `indriya` through exercising lordship in protecting action-born `rūpa`s—thus the `jīvitindriya` (**life faculty**). Indeed, it has the characteristic of protecting action-born `rūpa`s: even though conascent `rūpa`s endure only for their own single moment, it protects them simply by being the cause of their occurrence. For action alone is not the cause of their persistence—as `āhāra` and so forth are for nutriment-born `rūpa`s—because action does not exist at that moment. Together with the digestive fire, it occurs pervading the entire action-grasped body without remainder.
 
-10\. What is swallowed after making it into a morsel is `kabaḷīkāro āhāro` (**edible nutriment**); this is stated in order to show nutriment together with its physical basis. Here, however, `āhārarūpa` (**nutriment form**) is specifically the nutritive `ojā` (essence)—the sap of swallowed food, called the essence-bearer running through every limb—which is the cause of supporting the body with its faculties. Indeed, it has the characteristic of being the cause of supporting the body with its faculties, or the characteristic of bringing forth form with nutritive essence as the eighth.
+10\. What is swallowed after making it into a morsel is `kabaḷīkāro āhāro` (**edible nutriment**); this is stated in order to show `āhāra` together with its physical basis. Here, however, `āhārarūpa` (**nutriment form**) is specifically the nutritive `ojā` (essence)—the sap of swallowed food, called the essence-bearer running through every limb—which is the cause of supporting the body with its `indriya`s. Indeed, it has the characteristic of being the cause of supporting the body with its `indriya`s, or the characteristic of bringing forth `rūpa` with nutritive essence as the eighth.
 
-11\. Because it is found by its own intrinsic nature such as hardness and so forth, it is called `sabhāvarūpa` (**intrinsic-nature form**). Because it is accompanied by characteristics such as arising or impermanence, it is `salakkhaṇa` (**characteristic-possessing**). Because it is concretely produced in its own intrinsic nature by causes such as action—not merely as a delimitation or the like—it is called `nipphannarūpa` (**concretely produced form**). The nature of being molested/altered is *rūpa*, and what is endowed with it is also *rūpa* (like "piles" or "blue lotus"); since the word *rūpa* is applied by convention even to what does not have that nature, it is specified with a second *rūpa* as `rūparūpa` (**true form**), like "painful suffering" (*dukkhadukkha*). Because, transcending mere delimitation and the like, it is found in its own intrinsic nature and is therefore fit to be comprehended by applying the three characteristics, it is `sammasanarūpa` (**form for comprehension**).
+11\. Because it is found by its own intrinsic nature such as hardness and so forth, it is called `sabhāvarūpa` (**intrinsic-nature form**). Because it is accompanied by characteristics such as arising or impermanence, it is `salakkhaṇa` (**characteristic-possessing**). Because it is concretely produced in its own intrinsic nature by causes such as action—not merely as a delimitation or the like—it is called `nipphannarūpa` (**concretely produced form**). The nature of `ruppana` (deformation) is `rūpa`, and what is endowed with it is also *rūpa* (like "haemorrhoids" or "blue lotus"); since the word *rūpa* is applied by convention even to what does not have that nature, it is specified with a second *rūpa* as `rūparūpa` (**true form**), like "painful `dukkha` (suffering)" (*dukkhadukkha*). Because, transcending mere delimitation and the like, it is found in its own intrinsic nature and is therefore fit to be comprehended by applying the three characteristics, it is `sammasanarūpa` (**form for comprehension**).
 
-12\. What is not ploughed/scratched (*na kassati*) is *akāsa*, which is *ākāsa* ("space"); being a component in the sense of being lifeless, it is the `ākāsadhātu` (**space component**). Form that delimits the forms belonging to each group—such as the eye decad—so that they are unmixed with other groups, or is delimited by them, or is merely their delimitation, is `paricchedarūpa` (**delimiting form**). For it is as though delimiting each form group. Even when the great components of one group are in contact with the great components of another group, the distinctness of each form—the boundary of form—is space. And space itself is untouched by those of which it is the delimitation; otherwise there would be no delimitation, since those forms would become interpenetrating—for non-interpenetration is non-contact. Therefore the Blessed One said, "Untouched by the four great components" (Dhs 637).
+12\. What is not ploughed/scratched (*na kassati*) is *akāsa*, which is *ākāsa* ("space"); being a `dhātu` in the sense of being lifeless, it is the `ākāsadhātu` (**space component**). `rūpa` that delimits the `rūpa`s belonging to each group—such as the eye decad—so that they are unmixed with other groups, or is delimited by them, or is merely their delimitation, is `paricchedarūpa` (**delimiting form**). For it is as though delimiting each `rūpa` group. Even when the `mahābhūta`s of one group are in `phassa` with the `mahābhūta`s of another group, the distinctness of each `rūpa`—the boundary of `rūpa`—is space. And space itself is untouched by those of which it is the delimitation; otherwise there would be no delimitation, since those `rūpa`s would become interpenetrating—for non-interpenetration is non-contact. Therefore the Blessed One said, "Untouched by the four `mahābhūta`s" (Dhs 637).
 
-13\. That which intimates intention through the moving body and is itself known through it is `kāyaviññatti` (**bodily intimation**). That which intimates intention through speech consisting of conscious sound and is itself known through it is `vacīviññatti` (**verbal intimation**). Here, bodily intimation is a distinct alteration—distinct from the moving body, its movement, and the wind component causing it—which serves as a cooperative cause for the mind-originated wind component that produces stepping forward and so forth in stiffening, upholding, and moving conascent forms, perceived as the cause of the physical body's movement, like the exertion-alteration at the time of grasping with full strength when lifting a heavy stone. For it intimates intention through the moving body: in movements lacking the alteration of intimation, such as the swaying of trees, no grasping of intention ("this one is doing this") is seen. And in hand movements and the like, because it is grasped immediately after grasping the moving body by mind-door impulsions whose interval is unnoticed, it is itself known through the body.
+13\. That which intimates intention through the moving body and is itself known through it is `kāyaviññatti` (**bodily intimation**). That which intimates intention through speech consisting of conscious sound and is itself known through it is `vacīviññatti` (**verbal intimation**). Here, bodily intimation is a distinct alteration—distinct from the moving body, its movement, and the wind `dhātu` causing it—which serves as a cooperative cause for the mind-originated wind `dhātu` that produces stepping forward and so forth in stiffening, upholding, and moving conascent `rūpa`s, perceived as the cause of the physical body's movement, like the exertion-alteration at the time of grasping with full strength when lifting a heavy stone. For it intimates intention through the moving body: in movements lacking the alteration of intimation, such as the swaying of trees, no grasping of intention ("this one is doing this") is seen. And in hand movements and the like, because it is grasped immediately after grasping the moving body by mind-door `javana`s whose interval is unnoticed, it is itself known through the body.
 
-How do hand movements and the like occur by way of intimation? It is explained: among the seven impulsions in a single adverting process, the wind component originated by the seventh impulsion—accompanied by the alteration of intimation and supported by the wind components originated by the first and subsequent impulsions—moves the mind-born body by being the cause of arising in another place, while those arising from the earlier impulsions assist it merely by stiffening and upholding. Just as in a cart to be pulled by seven yokes of oxen, only the oxen yoked to the seventh yoke—supported by the oxen yoked to the six yokes below—move the cart, while those yoked to the first yoke and so on assist them merely by supporting and holding it, so this should be understood.
+How do hand movements and the like occur by way of intimation? It is explained: among the seven `javana`s in a single `āvajjana` (turning towards) process, the wind `dhātu` originated by the seventh `javana`—accompanied by the alteration of intimation and supported by the wind `dhātu`s originated by the first and subsequent `javana`s—moves the mind-born body by being the cause of arising in another place, while those arising from the earlier `javana`s assist it merely by stiffening and upholding. Just as in a cart to be pulled by seven `yoga`s (yokes) of oxen, only the oxen yoked to the seventh `yoga`—supported by the oxen yoked to the six `yoga`s below—move the cart, while those yoked to the first `yoga` and so on assist them merely by supporting and holding it, so this should be understood.
 
-And here "movement" is simply arising in a different location, because phenomena do not travel even a hair's breadth from the place where they arose; otherwise they would not be effortless and momentary. "Being the cause of arising in a different location" means simply arising there together with its conascent forms in a place different from the place occupied by the forms originated by the lower impulsions. Here, when the mind-born form moves, the rest moves through connection with it, like a lump of dry cow dung thrown into a river current. Even the wind components originated by the first and earlier impulsions, though unable to move it thus, are accompanied by the alteration of intimation because of the alteration of facing towards the direction in which one wishes to step forward and so forth. With this in mind, the author will also state that mind-door adverting originates intimation. **Verbal intimation** is a distinct alteration serving as the cause for the mind-originated earth component that produces speech articulation to strike against the action-grasped forms at the points of syllable production. Whatever else needs to be said here should be understood in the manner stated for bodily intimation.
+And here "movement" is simply arising in a different location, because phenomena do not travel even a hair's breadth from the place where they arose; otherwise they would not be effortless and momentary. "Being the cause of arising in a different location" means simply arising there together with its conascent `rūpa`s in a place different from the place occupied by the `rūpa`s originated by the lower `javana`s. Here, when the mind-born `rūpa` moves, the rest moves through connection with it, like a lump of dry cow dung thrown into a river current. Even the wind `dhātu`s originated by the first and earlier `javana`s, though unable to move it thus, are accompanied by the alteration of intimation because of the alteration of facing towards the direction in which one wishes to step forward and so forth. With this in mind, the author will also state that mind-door `āvajjana` originates intimation. **Verbal intimation** is a distinct alteration serving as the cause for the mind-originated earth `dhātu` that produces speech articulation to strike against the action-grasped `rūpa`s at the points of syllable production. Whatever else needs to be said here should be understood in the manner stated for bodily intimation.
 
-There is this distinction, however: just as there it was said "immediately after grasping the moving body", so here one should construe "immediately after hearing the sound being heard". And here, because there is no stiffening and the like, the method of "originated by the seventh impulsion" does not apply: sound arises right with the impact, and impact occurs even at the first impulsion and so forth. And here, just as on seeing signs such as an ox's skull or palm leaves hoisted up, immediately afterwards by a mind-door process whose interval is unnoticed one grasps the sign of water associated with the ox's skull and so grasps water, so on grasping the moving body or uttered sound, immediately afterwards by a mind-door process whose interval is unnoticed—having the previously established association as its decisive support—one grasps the intentional alteration; this is the simile common to both.
+There is this distinction, however: just as there it was said "immediately after grasping the moving body", so here one should construe "immediately after hearing the sound being heard". And here, because there is no stiffening and the like, the method of "originated by the seventh `javana`" does not apply: sound arises right with the impact, and impact occurs even at the first `javana` and so forth. And here, just as on seeing signs such as an ox's skull or palm leaves hoisted up, immediately afterwards by a mind-door process whose interval is unnoticed one grasps the sign of water associated with the ox's skull and so grasps water, so on grasping the moving body or uttered sound, immediately afterwards by a mind-door process whose interval is unnoticed—having the previously established association as its decisive support—one grasps the intentional alteration; this is the simile common to both.
 
-14\. The state of being light is `lahutā` (**lightness**). The state of being malleable is `mudutā` (**malleability**). The state of being wieldy is `kammaññatā` (**wieldiness**). These should be understood respectively as the non-heaviness of forms (like a healthy person), their non-rigidity (like well-tanned leather), and their fitness for bodily actions (like well-refined gold). Even though the triad beginning with lightness never abandon one another, their difference is stated by way of forms dominated by each alteration: lightness is the alteration of form originated by causes opposing the disturbance of components that causes sluggishness; malleability is that originated by causes opposing the disturbance of components that causes stiffness; wieldiness is that originated by causes opposing the disturbance of components that causes unfitness for bodily actions.
+14\. The state of being light is `lahutā` (**lightness**). The state of being malleable is `mudutā` (**malleability**). The state of being workable is `kammaññatā` (**workability**). These should be understood respectively as the non-heaviness of `rūpa`s (like a healthy person), their non-rigidity (like well-tanned leather), and their fitness for bodily actions (like well-refined gold). Even though the triad beginning with lightness never abandon one another, their difference is stated by way of `rūpa`s dominated by each alteration: lightness is the alteration of `rūpa` originated by causes opposing the disturbance of `dhātu`s that causes sluggishness; malleability is that originated by causes opposing the disturbance of `dhātu`s that causes stiffness; workability is that originated by causes opposing the disturbance of `dhātu`s that causes unfitness for bodily actions.
 
-15\. Initial accumulation is `upacaya` (**production**), meaning first accumulation, since the prefix *upa-* illuminates the sense of "first" as in *upaññatta*. Continuation is `santati` (**continuity**), meaning uninterrupted succession. Here, the arising of form from reconnection up to the arising of the decads beginning with the eye is called production; thereafter it is called continuity. The maturing of forms—which endure only for their own single moment—by way of facing towards cessation is `jarā` (ageing), that itself is `jaratā` (**ageing**). Not to be approached as permanent and fixed is *anicca*; its state is `aniccatā` (**impermanence**), the breakup of form. `lakkhaṇarūpa` (**Characteristic form**): because it is the cause of characterising phenomena by way of their respective phases.
+15\. Initial accumulation is `upacaya` (**production**), meaning first accumulation, since the prefix *upa-* illuminates the sense of "first" as in *upaññatta*. Continuation is `santati` (**continuity**), meaning uninterrupted succession. Here, the arising of `rūpa` from reconnection up to the arising of the decads beginning with the eye is called production; thereafter it is called continuity. The maturing of `rūpa`s—which endure only for their own single moment—by way of facing towards `nirodha` (cessation) is `jarā` (ageing), that itself is `jaratā` (**ageing**). Not to be approached as permanent and fixed is *anicca*; its state is `aniccatā` (**impermanence**), the breakup of `rūpa`. `lakkhaṇarūpa` (**Characteristic form**): because it is the cause of characterising phenomena by way of their respective phases.
 
-16\. **Birth-form itself**: because form arises moment by moment from reconnection onwards, birth-form—called birth and reckoned as form because it occurs bound up with the four continuums of form as the arising of form—is spoken of as production and continuity, because it was divided and stated as "production, continuity" (Dhs 642) for the sake of those to be guided according to the different modes of occurrence (initial vs. ongoing). With this in mind, to show their identity in meaning, the exposition says: "What is the accumulation of the sense bases is the production of form; what is the production of form is the continuity of form" (Dhs 641–642). **Even though elevenfold**: even though of eleven kinds by way of summarising similar categories.
+16\. **Birth-form itself**: because `rūpa` arises moment by moment from reconnection onwards, birth-form—called birth and reckoned as `rūpa` because it occurs bound up with the four continuums of `rūpa` as the arising of `rūpa`—is spoken of as production and continuity, because it was divided and stated as "production, continuity" (Dhs 642) for the sake of those to be guided according to the different modes of occurrence (initial vs. ongoing). With this in mind, to show their identity in meaning, the exposition says: "What is the accumulation of the `āyatana`s is the production of `rūpa`; what is the production of `rūpa` is the continuity of `rūpa`" (Dhs 641–642). **Even though elevenfold**: even though of eleven kinds by way of summarising similar categories.
 
-17\. Four components, five sensitivities, four domains, twofold sex, and heart form—together with the two forms of life and nutriment—make eighteen kinds; likewise delimitation, twofold intimation, threefold alteration, and fourfold characteristic—these ten are `anipphannā` (**non-concretely produced**) because they are not generated separately by causes apart from being the delimitation, alteration, and so forth of forms—thus there are twenty-eight kinds.
+17\. Four `dhātu`s, five sensitivities, four domains, twofold sex, and heart `rūpa`—together with the two `rūpa`s of life and `āhāra`—make eighteen kinds; likewise delimitation, twofold intimation, threefold alteration, and fourfold characteristic—these ten are `anipphannā` (**non-concretely produced**) because they are not generated separately by causes apart from being the delimitation, alteration, and so forth of `rūpa`s—thus there are twenty-eight kinds.
 
-Here ends the commentary on the enumeration of form.
+Here ends the commentary on the enumeration of `rūpa`.
 
 #### Commentary on the Classification of Form
 
-18\. Now to show the method of onefold and other classifications of the forms just enumerated, **"Although all this..."** and so on is stated. Because it lacks associated roots such as non-greed, it is **rootless**. Because it possesses its respective causes, it is **with cause**. Because it is accompanied by defilements such as the defilement of sensory pleasure occurring with reference to it, it is **with defilements**. Because it is constructed by causes, it is **constructed**. Because it is bound to the world consisting of the fuel collections, it is **mundane**. Because it is ranged over by sensory craving, it is **sensory-sphere**. Because, unlike non-form phenomena, it grasps no object, it has no object—thus **without object**. Because it is not to be abandoned by substitution of opposites and so on, it is **not to be abandoned**. The word **"thus"** (*iti*) has the sense of "of this sort", encompassing the entire onefold method such as "indeterminate" and so forth.
+18\. Now to show the method of onefold and other classifications of the `rūpa`s just enumerated, **"Although all this..."** and so on is stated. Because it lacks associated roots such as non-greed, it is **rootless**. Because it possesses its respective causes, it is **with cause**. Because it is accompanied by defilements such as the defilement of sensory pleasure occurring with reference to it, it is **with defilements**. Because it is `saṅkhata` by causes, it is **`saṅkhata`**. Because it is bound to the world consisting of the `upādāna` (fuel) `khandha`s (collections), it is **mundane**. Because it is ranged over by sensory `taṇhā`, it is **sensory-sphere**. Because, unlike non-form phenomena, it grasps no object, it has no object—thus **without object**. Because it is not to be abandoned by substitution of opposites and so on, it is **not to be abandoned**. The word **"thus"** (*iti*) has the sense of "of this sort", encompassing the entire onefold method such as "indeterminate" and so forth.
 
-19\. `ajjhattikarūpa` (**Internal form**): because it occurs with reference to the "self" consisting of the individual existence. Admittedly other things also arise internally, yet by convention only the eye and so forth are internal. Or because they are extraordinarily helpful to the individual existence, as though saying, "If we did not exist, you would be like a log of wood," the eye and so forth specifically are called internal. Or occurring as a door with reference to the mind called "self", it is internal (*ajjhatta*, i.e. *ajjhattika*). Being outside that, the remaining twenty-three kinds are **external form**.
+19\. `ajjhattikarūpa` (**Internal form**): because it occurs with reference to the "self" consisting of the individual existence. Admittedly other things also arise internally, yet by convention only the eye and so forth are internal. Or because they are extraordinarily helpful to the individual existence, as though saying, "If we did not exist, you would be like a log of wood," the eye and so forth specifically are called internal. Or occurring as a door with reference to the mind called "self", it is internal (*ajjhatta*, i.e. *ajjhattika*). Being outside that, the remaining twenty-three kinds are **external `rūpa`**.
 
-20\. The remaining twenty-two kinds are **non-base form**.
+20\. The remaining twenty-two kinds are **non-base `rūpa`**.
 
-22\. **All eight kinds are faculty form**: through exercising lordship over the five sense consciousnesses, over physical features and so forth, and over protecting conascent forms. For the fivefold sensitivity form exercises lordship over eye-consciousness and so forth by making them keen or dull according to its own keenness or dullness. The pair of sex forms exercises lordship over female features and so forth because, even though they arise from their own causes, they predominantly arise in that manner only in a continuum endowed with sex form—not, however, by being a faculty cause. And life exercises lordship over protecting action-born forms because their persistence for their own moment is bound to the life faculty; and it itself occurs only in connection with the phenomena it sustains, like a boatman.
+22\. **All eight kinds are `indriya` `rūpa`**: through exercising lordship over the five sense consciousnesses, over physical features and so forth, and over protecting conascent `rūpa`s. For the fivefold sensitivity `rūpa` exercises lordship over eye-consciousness and so forth by making them keen or dull according to its own keenness or dullness. The pair of sex `rūpa`s exercises lordship over female features and so forth because, even though they arise from their own causes, they predominantly arise in that manner only in a continuum endowed with sex `rūpa`—not, however, by being a `indriya` cause. And life exercises lordship over protecting action-born `rūpa`s because their persistence for their own moment is bound to the life `indriya`; and it itself occurs only in connection with the phenomena it sustains, like a boatman.
 
-23\. Being coarse through attaining the status of domain and domain-possessor, it is **gross form**. For that very reason, being easy to grasp, it is called **near form** (*santikerūpa*, proximate form). The facing towards one another—striking against one another—of things in contact either by themselves or through their support, or not in contact, is like a blow—thus `paṭigha` (**impingement**). For just as when there is a blow, something weak shakes, so when they face one another, the life-continuum—which is weak because of its non-form nature—shakes. What has impingement is `sappaṭigha` (**impinging**). Here, tangibility has contact by itself; nose, tongue, body, odour, and taste have contact through their support; and eye, ear, visible form, and sound have non-contact in both ways. The remaining sixteen kinds, lacking grossness and so forth, are **subtle form** and the rest.
+23\. Being coarse through attaining the status of domain and domain-possessor, it is **gross `rūpa`**. For that very reason, being easy to grasp, it is called **near `rūpa`** (*santikerūpa*, proximate `rūpa`). The facing towards one another—striking against one another—of things in `phassa` either by themselves or through their support, or not in `phassa`, is like a blow—thus `paṭigha` (**sensory impact**). For just as when there is a blow, something weak shakes, so when they face one another, the life-continuum—which is weak because of its non-form nature—shakes. What has sensory impact is `sappaṭigha` (**resistant**). Here, tangibility has `phassa` by itself; nose, tongue, body, odour, and taste have `phassa` through their support; and eye, ear, visible `rūpa`, and sound have non-contact in both ways. The remaining sixteen kinds, lacking grossness and so forth, are **subtle `rūpa`** and the rest.
 
-24\. Eighteen kinds born from action are `upādinnarūpa` (**action-grasped form**), because they are grasped and taken as its own fruit by action attended by craving and view. The remaining ten kinds, taking what is not grasped, are **non-action-grasped form**.
+24\. Eighteen kinds born from action are `upādinnarūpa` (**action-grasped form**), because they are grasped and taken as its own fruit by action attended by `taṇhā` and `diṭṭhi` (view). The remaining ten kinds, taking what is not grasped, are **non-action-grasped `rūpa`**.
 
-25\. Occurring together with `nidassana` (visibility), namely the state of being seeable, it is `sanidassana` (**visible**). For the state of being the domain of eye-consciousness is called *nidassana*; and even though it is not different from the visible-form sense base, to distinguish it from other phenomena it is fitting to speak of it as if it were different—"together with visibility" (*sanidassana*). For among phenomena unified by the generality of being phenomena, a distinguishing feature that creates difference is appropriately spoken of figuratively as if different; for in that way a specific meaning is understood.
+25\. Occurring together with `nidassana` (visibility), namely the state of being seeable, it is `sanidassana` (**visible**). For the state of being the domain of eye-consciousness is called *nidassana*; and even though it is not different from the visible-form `āyatana`, to distinguish it from other phenomena it is fitting to speak of it as if it were different—"together with visibility" (*sanidassana*). For among phenomena unified by the generality of being phenomena, a distinguishing feature that creates difference is appropriately spoken of figuratively as if different; for in that way a specific meaning is understood.
 
-26\. `asampattavasena` (**Without physical contact**): by way of a domain that has not come into physical contact with it, or by way of itself not reaching the place of the domain. For the eye and ear do not come into physical contact with visible form and sound, or they themselves grasp objects without physical contact. Therefore this is said:
+26\. `asampattavasena` (**Without physical contact**): by way of a domain that has not come into physical `phassa` with it, or by way of itself not reaching the place of the domain. For the eye and ear do not come into physical `phassa` with visible `rūpa` and sound, or they themselves grasp objects without physical `phassa`. Therefore this is said:
 
-"Among these, the eye and ear grasp without contact, because they are causes for the arising of consciousness on domains that are at a distance and larger [than themselves]. Indeed, the eye sees the colour of a great mountain standing far away or behind crystal and the like; and sound in space, or inside a drum-skin, or the great sound of a bell and the like is the domain of the ear. If it went to the place of the domain and grasped it by pervading it, then even an obstructed thing would be its domain. If that [object] came to the proximity of the faculty through a succession of components, then colour born of action, mind, or nutriment and sound born of mind would not be their domains, for they do not arise outside—yet in the texts they are stated without distinction to be their domains. And if these two grasped only what is near themselves, one would see the colour of one's own eyeball and the root of one's eyebrow; there would be no distinguishing of direction and place for sound; and an archer's arrow would fall right at his own ear."
+"Among these, the eye and ear grasp without `phassa`, because they are causes for the arising of `viññāṇa` on domains that are at a distance and larger [than themselves]. Indeed, the eye sees the colour of a great mountain standing far away or behind crystal and the like; and sound in space, or inside a drum-skin, or the great sound of a bell and the like is the domain of the ear. If it went to the place of the domain and grasped it by pervading it, then even an obstructed thing would be its domain. If that [object] came to the proximity of the `indriya` through a succession of `dhātu`s, then colour born of action, mind, or `āhāra` and sound born of mind would not be their domains, for they do not arise outside—yet in the texts they are stated without distinction to be their domains. And if these two grasped only what is near themselves, one would see the colour of one's own eyeball and the root of one's eyebrow; there would be no distinguishing of direction and place for sound; and an archer's arrow would fall right at his own ear."
 
-**Domain-grasping form**: because, presided over by consciousness, it has the nature of grasping its respective domain. The remaining twenty-three kinds, lacking the grasping of a domain, are **non-domain-grasping form**.
+**Domain-grasping `rūpa`**: because, presided over by `viññāṇa`, it has the nature of grasping its respective domain. The remaining twenty-three kinds, lacking the grasping of a domain, are **non-domain-grasping `rūpa`**.
 
-27\. What is to be described and seen is `vaṇṇa` (**colour**). What produces form immediately after its own arising is `ojā` (**nutritive essence**). **Inseparable form**: because nowhere is there any separation or separate occurrence from one another. For the view of those who assert the absence of odour and so forth in the form world has already been refuted by teachers in various places (Vibh-mṭ 227; Vibh-anuṭ 227).
+27\. What is to be described and seen is `vaṇṇa` (**colour**). What produces `rūpa` immediately after its own arising is `ojā`. **Inseparable `rūpa`**: because nowhere is there any separation or separate occurrence from one another. For the `diṭṭhi` of those who assert the absence of odour and so forth in the form world has already been refuted by teachers in various places (Vibh-mṭ 227; Vibh-anuṭ 227).
 
 28\. In **"in this very way"** here too the word **"thus"** (*iti*) has the sense of "of this sort", encompassing all dyads, triads, and other classifications not mentioned here.
 
-Here ends the commentary on the classification of form.
+Here ends the commentary on the classification of `rūpa`.
 
 #### Commentary on the Method of Origination of Form
 
-29\. Which are those actions and so forth, and how, where, and when are they originators of form? Hence the author says **"Here..."** and so on. **Starting from reconnection**: starting from the arising moment of the reconnection mind. **Moment by moment**: at each of the three moments of every mind—meaning uninterruptedly. Others, however, deny the presence moment of mind (Vibh-mṭ 20) and the arising of form at the dissolution moment (Vibh-mṭ 20). Although their argument for the absence of a presence moment and the reply to it have already been told above, here too, for easy grasping, it is summarised together with their argument against the arising of form at the dissolution moment and the reply to it:
+29\. Which are those actions and so forth, and how, where, and when are they originators of `rūpa`? Hence the author says **"Here..."** and so on. **Starting from reconnection**: starting from the arising moment of the reconnection mind. **Moment by moment**: at each of the three moments of every mind—meaning uninterruptedly. Others, however, deny the presence moment of mind (Vibh-mṭ 20) and the arising of `rūpa` at the dissolution moment (Vibh-mṭ 20). Although their argument for the absence of a presence moment and the reply to it have already been told above, here too, for easy grasping, it is summarised together with their argument against the arising of `rūpa` at the dissolution moment and the reply to it:
 
-"In the *Vibhaṅga*, in passages beginning 'arisen and arising', at the dissolution moment it is 'arisen' and not 'arising'; at arising it is 'arising and arisen'—thus only dissolution and arising are declared, not a presence moment of mind. If one holds that presence exists because it is said 'arising, passing away, and alteration of what stands are discerned' (AN 3.47), since alteration is not found in a single phenomenon and because of the word 'discerned', even there it is continuity-presence that is stated; therefore no presence of mind is seen in the Pāli, and in the Abhidhamma its absence is wholly a denial. And from the denial 'no' to the question 'when someone's origin ceases, does suffering arise for him?', form does not arise at dissolution; therefore some say all causes are causes of form only at the arising of mind.
+"In the *Vibhaṅga*, in passages beginning 'arisen and arising', at the dissolution moment it is 'arisen' and not 'arising'; at arising it is 'arising and arisen'—thus only dissolution and arising are declared, not a presence moment of mind. If one holds that presence exists because it is said 'arising, passing away, and alteration of what stands are discerned' (AN 3.47), since alteration is not found in a single phenomenon and because of the word 'discerned', even there it is continuity-presence that is stated; therefore no presence of mind is seen in the Pāli, and in the Abhidhamma its absence is wholly a denial. And from the denial 'no' to the question 'when someone's origin ceases, does `dukkha` arise for him?', `rūpa` does not arise at dissolution; therefore some say all causes are causes of `rūpa` only at the arising of mind.
 
-To this it is said: just as in a single phenomenon the dissolution phase is accepted as distinct from the arising phase, so too the phase facing dissolution must be accepted as presence; it was not taught in the *Vibhaṅga* because of the method of presentation. And because arising and so forth were taught to state the characteristic of the constructed itself, continuity-presence is not what is declared there either; since a prefix operates simply in the sense of the verbal root, the meaning of 'is discerned' (*paññāyati*) is 'is known'. As for the non-arising of form at dissolution, that was spoken either by way of mind-born forms or with reference to the formless realm; for it is the nature of the *Yamaka* to apply things as available. Therefore it is not the case that mind has no presence, nor that form cannot arise at dissolution."
+To this it is said: just as in a single phenomenon the dissolution phase is accepted as distinct from the arising phase, so too the phase facing dissolution must be accepted as presence; it was not taught in the *Vibhaṅga* because of the method of presentation. And because arising and so forth were taught to state the characteristic of the `saṅkhata` itself, continuity-presence is not what is declared there either; since a prefix operates simply in the sense of the verbal root, the meaning of 'is discerned' (*paññāyati*) is 'is known'. As for the non-arising of `rūpa` at dissolution, that was spoken either by way of mind-born `rūpa`s or with reference to the formless realm; for it is the nature of the *Yamaka* to apply things as available. Therefore it is not the case that mind has no presence, nor that `rūpa` cannot arise at dissolution."
 
-31\. Because the formless results are produced by cultivation of dispassion towards form—so their cause is opposed to it—and lack a place, and because the two sets of fivefold sense consciousness lack association with mental-disposition factors which are special causes for generating form, these fourteen minds do not originate form; hence the author says **"excluding the formless results and the two sets of fivefold sense consciousness"**. Because reconnection mind and passing-away mind are included within the nineteen life-continuum minds, they are not separate minds, so they were not excluded from the count. Even though not excluded from the count, the reconnection mind does not originate form because it occurs depending on a weak base lacking postnascence cause and unsupported by nutriment and so forth, and because being a newcomer, action-born forms stand occupying the place of mind-originated forms. As for the passing-away mind, in the commentary (Dhs-a 636; Vibh-a 26) it is stated: "Only the passing-away mind of one whose defilements are destroyed does not originate form, because of the exceedingly peaceful occurrence in a continuum whose root of the round is pacified" (Dhs-mṭ 636). Teacher Ānanda and others, however, say: "The passing-away mind of no one originates form." Their decision should be understood in brief in the *Mūlaṭīkā* and in detail in the *Abhidhammatthavikāsinī*. **Starting from the first life-continuum**: starting from the first life-continuum generated immediately after reconnection. **Originates right as it arises**: not while standing or dissolving, because it possesses productive capacity only at the arising moment through obtaining proximity and other causes.
+31\. Because the formless results are produced by cultivation of dispassion towards `rūpa`—so their cause is opposed to it—and lack a place, and because the two sets of fivefold sense `viññāṇa` lack association with mental-disposition factors which are special causes for generating `rūpa`, these fourteen minds do not originate `rūpa`; hence the author says **"excluding the formless results and the two sets of fivefold sense `viññāṇa`"**. Because reconnection mind and passing-away mind are included within the nineteen life-continuum minds, they are not separate minds, so they were not excluded from the count. Even though not excluded from the count, the reconnection mind does not originate `rūpa` because it occurs depending on a weak base lacking postnascence cause and unsupported by `āhāra` and so forth, and because being a newcomer, action-born `rūpa`s stand occupying the place of mind-originated `rūpa`s. As for the passing-away mind, in the commentary (Dhs-a 636; Vibh-a 26) it is stated: "Only the passing-away mind of one whose defilements are destroyed does not originate `rūpa`, because of the exceedingly peaceful occurrence in a continuum whose root of the round is pacified" (Dhs-mṭ 636). Teacher Ānanda and others, however, say: "The passing-away mind of no one originates `rūpa`." Their decision should be understood in brief in the *Mūlaṭīkā* and in detail in the *Abhidhammatthavikāsinī*. **Starting from the first life-continuum**: starting from the first life-continuum generated immediately after reconnection. **Originates right as it arises**: not while standing or dissolving, because it possesses productive capacity only at the arising moment through obtaining proximity and other causes.
 
-32\. Because it is the pathway of occurrence of bodily `iriyā` (activity), it is `iriyāpatha` (**posture**)—walking and so on; in meaning, it is the occurrence of form in that state. That too it **sustains**, supports as it occurs. For just as when the life-continuum occurs uninterrupted by process minds, the limbs slump, it is not so when these thirty-two minds and the twenty-six waking minds to be mentioned occur; then the limbs are propped up and continue right in the occurring posture.
+32\. Because it is the pathway of occurrence of bodily `iriyā` (activity), it is `iriyāpatha` (**posture**)—walking and so on; in meaning, it is the occurrence of `rūpa` in that state. That too it **sustains**, supports as it occurs. For just as when the life-continuum occurs uninterrupted by process minds, the limbs slump, it is not so when these thirty-two minds and the twenty-six waking minds to be mentioned occur; then the limbs are propped up and continue right in the occurring posture.
 
-33\. **Also originate intimation**: not merely form and posture. Even though stated without qualification here, only determining and impulsions occurring in the mind door originate intimation, and likewise those generating smiling, because those occurring in the five doors are very weak. Admittedly there is no posture or intimation apart from form, yet not every mind that originates form sustains posture or generates the alteration of intimation; whereas a mind that generates intimation certainly sustains posture, since posture is inseparable from intimation, and one that sustains posture generates form—to show this distinction, posture and intimation are mentioned separately from form.
+33\. **Also originate intimation**: not merely `rūpa` and posture. Even though stated without qualification here, only determining and `javana`s occurring in the mind door originate intimation, and likewise those generating smiling, because those occurring in the five doors are very weak. Admittedly there is no posture or intimation apart from `rūpa`, yet not every mind that originates `rūpa` sustains posture or generates the alteration of intimation; whereas a mind that generates intimation certainly sustains posture, since posture is inseparable from intimation, and one that sustains posture generates `rūpa`—to show this distinction, posture and intimation are mentioned separately from `rūpa`.
 
-34\. **Thirteen**: four from wholesome, four from unwholesome, and five from functional—making thirteen. Among these, untrained persons smile with the eight wholesome and unwholesome minds; trainees with those excluding the ones accompanied by view; and arahants with the five functional minds. Even there, Buddhas smile only with the four rooted functional minds, not with the rootless one, because of the statement: "Having attained unobstructed knowledge in the past and so forth, all bodily action of the Blessed Buddha endowed with these three qualities is preceded by knowledge and conforms to knowledge" (MNid 69; CNid 85; Paṭis 3.5); for they say the occurrence of the smile-producing mind, which lacks discerning wisdom, is not fitting for Buddhas. Yet even when their smiling occurs by the smile-producing mind, because it follows upon the knowledges of past lives, future, and omniscience, it indeed conforms to knowledge. With this in mind, it is said in the commentary (Dhs-a 568): "At the end of the exercise of those knowledges, this mind arises causing a smile"; therefore its occurrence in Buddhas cannot be denied.
+34\. **Thirteen**: four from wholesome, four from unwholesome, and five from functional—making thirteen. Among these, untrained persons smile with the eight wholesome and unwholesome minds; trainees with those excluding the ones accompanied by `diṭṭhi`; and arahants with the five functional minds. Even there, Buddhas smile only with the four rooted functional minds, not with the rootless one, because of the statement: "Having attained unobstructed knowledge in the past and so forth, all bodily action of the Blessed Buddha endowed with these three qualities is preceded by knowledge and conforms to knowledge" (MNid 69; CNid 85; Paṭis 3.5); for they say the occurrence of the smile-producing mind, which lacks discerning `paññā` (wisdom), is not fitting for Buddhas. Yet even when their smiling occurs by the smile-producing mind, because it follows upon the knowledges of past lives, future, and omniscience, it indeed conforms to knowledge. With this in mind, it is said in the commentary (Dhs-a 568): "At the end of the exercise of those knowledges, this mind arises causing a smile"; therefore its occurrence in Buddhas cannot be denied.
 
-35\. Because temperature and nutritive essence are strong specifically at the presence moment through obtaining the support of postnascence and other causes, it is said **"the fire component, upon reaching its presence phase..."** and so on.
+35\. Because temperature and nutritive essence are strong specifically at the presence moment through obtaining the support of postnascence and other causes, it is said **"the fire `dhātu`, upon reaching its presence phase..."** and so on.
 
-37\. Here, the nine **heart and faculty forms**, being born solely from action, are **solely action-born**. For whatever was born, is born, and will be born from action is called "action-born", just as milk [is called cow-born].
+37\. Here, the nine **heart and `indriya` `rūpa`s**, being born solely from action, are **solely action-born**. For whatever was born, is born, and will be born from action is called "action-born", just as milk [is called cow-born].
 
-40\. Because it depends on present causes, the triad beginning with lightness is not action-born—otherwise it would have to exist at all times; hence it is said **"the triad beginning with lightness arises from temperature, mind, and nutriment"**.
+40\. Because it depends on present causes, the triad beginning with lightness is not action-born—otherwise it would have to exist at all times; hence it is said **"the triad beginning with lightness arises from temperature, mind, and `āhāra`"**.
 
-43\. Nine exclusively action-born plus nine action-born among the four-originated make eighteen action-born; five alteration forms, sound, inseparable forms, and space make fifteen mind-born; sound, the triad beginning with lightness, and the nine inseparable-and-space forms make thirteen temperature-born; the triad beginning with lightness, inseparable forms, and space make twelve nutriment-born.
+43\. Nine exclusively action-born plus nine action-born among the four-originated make eighteen action-born; five alteration `rūpa`s, sound, inseparable `rūpa`s, and space make fifteen mind-born; sound, the triad beginning with lightness, and the nine inseparable-and-space `rūpa`s make thirteen temperature-born; the triad beginning with lightness, inseparable `rūpa`s, and space make twelve nutriment-born.
 
-44\. Because characteristics are simply the intrinsic nature of forms **being born and so forth**—being born, maturing, and dissolving—and lack their own characteristics of birth and so forth, it is declared that **characteristics are not born from anything**, from any causes. For eyes and the like, which are endowed with arising and so forth, have characteristics of birth and so forth, but not so birth and the rest: if they too had birth and so forth, an infinite regress would result. As for passages such as "the visible-form sense base... edible nutriment—these phenomena are mind-originated" (Dhs 1201) where birth is allowed to be born from something, that too should be understood with reference to its being perceived as an alteration of the phenomenon being born at the moment when the causes producing form enter into causal status with unimpeded activity towards producing form. And as for the statement, "Birth, bhikkhus, is impermanent, constructed, contingently coarisen; ageing and death, bhikkhus, are impermanent, constructed, contingently coarisen" (SN 2.20), there too the intention is because they are characteristics of contingently coarisen things. Hence the ancients said:
+44\. Because characteristics are simply the intrinsic nature of `rūpa`s **being born and so forth**—being born, maturing, and dissolving—and lack their own characteristics of birth and so forth, it is declared that **characteristics are not born from anything**, from any causes. For eyes and the like, which are endowed with arising and so forth, have characteristics of birth and so forth, but not so birth and the rest: if they too had birth and so forth, an infinite regress would result. As for passages such as "the visible-form `āyatana`... edible `āhāra`—these phenomena are mind-originated" (Dhs 1201) where birth is allowed to be born from something, that too should be understood with reference to its being perceived as an alteration of the phenomenon being born at the moment when the causes producing `rūpa` enter into causal status with unimpeded activity towards producing `rūpa`. And as for the statement, "Birth, bhikkhus, is impermanent, `saṅkhata`, `paṭiccasamuppanna` (contingently coarisen); `jarāmaraṇa` (ageing and death), bhikkhus, are impermanent, `saṅkhata`, `paṭiccasamuppanna`" (SN 2.20), there too the intention is because they are characteristics of `paṭiccasamuppanna` things. Hence the ancients said:
 
-"In the text, birth's being born from something is figurative; because they are the intrinsic nature of constructed things, constructedness is stated of the three."
+"In the text, birth's being born from something is figurative; because they are the intrinsic nature of `saṅkhata` things, constructedness is stated of the three."
 
-Here ends the commentary on the method of origination of form.
+Here ends the commentary on the method of origination of `rūpa`.
 
 #### Commentary on the Arrangement of Groups
 
-45\. Because these forms, even when arising from action and so forth, do not originate one by one, but only in masses, to show the numerical delimitation and individual nature of the masses, **"Having a single arising..."** and so on is stated. **Occurring together**: occurring together by way of the forms belonging to each individual group, not by way of all groups arising together with one another.
+45\. Because these `rūpa`s, even when arising from action and so forth, do not originate one by one, but only in masses, to show the numerical delimitation and individual nature of the masses, **"Having a single arising..."** and so on is stated. **Occurring together**: occurring together by way of the `rūpa`s belonging to each individual group, not by way of all groups arising together with one another.
 
-46\. That whose measure is ten is a `dasaka` (**decad**)—a name for a collection; a decad characterised by or dominated by the eye is the **eye decad**. The same applies to the rest.
+46\. That whose measure is ten is a `dasaka` (**decad**)—a name for a `khandha`; a decad characterised by or dominated by the eye is the **eye decad**. The same applies to the rest.
 
 47\. Because sound is also included by mentioning verbal intimation—since verbal intimation is inseparable from it—it is called the **verbal-intimation decad**.
 
@@ -1279,43 +1417,43 @@ Here ends the commentary on the arrangement of groups.
 
 #### Commentary on the Sequence of Occurrence of Form
 
-52\. Now to show their occurrence by way of possibility, by way of ongoing occurrence and reconnection, and by way of mode of birth, **"All these forms..."** and so on is stated. **As appropriate**: in accordance with beings who have sex form and complete sense bases.
+52\. Now to show their occurrence by way of possibility, by way of ongoing occurrence and reconnection, and by way of mode of birth, **"All these `rūpa`s..."** and so on is stated. **As appropriate**: in accordance with beings who have sex `rūpa` and complete `āyatana`s.
 
-53\. Born in moist places such as lotus interiors or womb impurities are `saṃsedajā` (**moisture-born**). Those who have spontaneous `upapāta` (arising) are `opapātikā` (**spontaneously born**); here a superior spontaneous arising is taken by way of the highest grade, as when one says "a maiden should be given to a handsome man". **Seven decads appear**: because they are found with complete sense bases. **Are sometimes not obtained**: by way of the congenitally blind, congenitally deaf, congenitally anosmic, neuter beings, and beings of the first aeon. Here, because spontaneously born beings in good destinations, generated by powerful action, cannot have defective faculties, the non-obtaining of eye, ear, and nose is by way of moisture-born beings, while the non-obtaining of sex form is also by way of spontaneously born beings of the first aeon. In bad destinations, the non-obtaining of eye, ear, and sex form is by way of both, whereas the non-obtaining of nose is solely by way of moisture-born beings, not spontaneously born beings. Indeed, in the *Dhammahadayavibhaṅga*, from the statement "at the moment of arising in the sensory component, for some eleven sense bases appear, for some ten, for some another ten, for some nine, for some seven" (Vibh 1007), for a spontaneously born being with complete faculties eleven sense bases excluding the sound sense base are stated; for a blind one, ten excluding the eye sense base; for a deaf one, ten excluding the ear sense base; for one both blind and deaf, nine excluding both; and for a womb-born being, seven sense bases excluding eye, ear, nose, tongue, and sound. If there were also a noseless spontaneously born being, ten would have to be stated three times (blind, deaf, noseless), nine three times (blind-deaf, blind-noseless, deaf-noseless), and eight for one blind, deaf, and noseless; yet it is not stated thus. Therefore there is no defect of the nose in a spontaneously born being. So too it is said in the *Yamaka* commentary: "There is no noseless spontaneously born being; if there were, it would say 'for some eight sense bases'" (Yam-a 18–21).
+53\. Born in moist places such as lotus interiors or womb impurities are `saṃsedajā` (**moisture-born**). Those who have spontaneous `upapāta` (arising) are `opapātikā` (**spontaneously born**); here a superior spontaneous arising is taken by way of the highest grade, as when one says "a maiden should be given to a handsome man". **Seven decads appear**: because they are found with complete `āyatana`s. **Are sometimes not obtained**: by way of the congenitally blind, congenitally deaf, congenitally anosmic, neuter beings, and beings of the first aeon. Here, because spontaneously born beings in good destinations, generated by powerful action, cannot have defective `indriya`s, the non-obtaining of eye, ear, and nose is by way of moisture-born beings, while the non-obtaining of sex `rūpa` is also by way of spontaneously born beings of the first aeon. In bad destinations, the non-obtaining of eye, ear, and sex `rūpa` is by way of both, whereas the non-obtaining of nose is solely by way of moisture-born beings, not spontaneously born beings. Indeed, in the *Dhammahadayavibhaṅga*, from the statement "at the moment of arising in the sensory `dhātu`, for some eleven `āyatana`s appear, for some ten, for some another ten, for some nine, for some seven" (Vibh 1007), for a spontaneously born being with complete `indriya`s eleven `āyatana`s excluding the sound `āyatana` are stated; for a blind one, ten excluding the eye `āyatana`; for a deaf one, ten excluding the ear `āyatana`; for one both blind and deaf, nine excluding both; and for a womb-born being, seven `āyatana`s excluding eye, ear, nose, tongue, and sound. If there were also a noseless spontaneously born being, ten would have to be stated three times (blind, deaf, noseless), nine three times (blind-deaf, blind-noseless, deaf-noseless), and eight for one blind, deaf, and noseless; yet it is not stated thus. Therefore there is no defect of the nose in a spontaneously born being. So too it is said in the *Yamaka* commentary: "There is no noseless spontaneously born being; if there were, it would say 'for some eight `āyatana`s'" (Yam-a 18–21).
 
-For moisture-born beings, however, the absence of a nose cannot be denied, because the text "at the moment of arising in the sensory component..." (Vibh 1007) was spoken with reference solely to spontaneous birth, and the mention of seven sense bases—impossible for others—was spoken with reference solely to womb-born beings. As for the commentarial statement "moisture-born beings are stated by including them with spontaneously born beings through having complete sense bases", that too was spoken by way of including only moisture-born beings with complete sense bases among the spontaneously born. Others, however, because the *Yamaka* states the co-occurrence of nose and tongue, assert that since a tongueless being is impossible, a noseless being is also impossible; even there, one can indeed say that their co-occurrence was stated by way of their non-occurrence separately in sensory existence—just as eye and ear occur in form existence without nose and tongue, nose and tongue do not occur without each other because neither arises in form existence.
+For moisture-born beings, however, the absence of a nose cannot be denied, because the text "at the moment of arising in the sensory `dhātu`..." (Vibh 1007) was spoken with reference solely to spontaneous birth, and the mention of seven `āyatana`s—impossible for others—was spoken with reference solely to womb-born beings. As for the commentarial statement "moisture-born beings are stated by including them with spontaneously born beings through having complete `āyatana`s", that too was spoken by way of including only moisture-born beings with complete `āyatana`s among the spontaneously born. Others, however, because the *Yamaka* states the co-occurrence of nose and tongue, assert that since a tongueless being is impossible, a noseless being is also impossible; even there, one can indeed say that their co-occurrence was stated by way of their non-occurrence separately in sensory existence—just as eye and ear occur in `rūpa` existence without nose and tongue, nose and tongue do not occur without each other because neither arises in `rūpa` existence.
 
-54\. Those who lie in a womb—in a mother's belly—are womb-dwellers; being `sattā` (attached) to forms and so forth, they are `gabbhaseyyakasattā` (**womb-born beings**), namely egg-born and womb-born. **Three decads appear**: which are called the *kalala* form; massed together, they are clear and translucent like a single drop adhering to the tip of a single strand of fine wool dipped into clear sesame oil and lifted out. **Is sometimes not obtained**: by way of sexless beings. **Thereafter**: after reconnection. **During ongoing occurrence**: in the seventh week, or according to the sub-commentator, in the eleventh week. **In sequence**: a week after the appearance of the eye decad, the ear decad; a week after that, the nose decad; a week after that, the tongue decad—thus in sequence. This meaning is shown in the commentary as well.
+54\. Those who lie in a womb—in a mother's belly—are womb-dwellers; being `sattā` (attached) to `rūpa`s and so forth, they are `gabbhaseyyakasattā` (**womb-born beings**), namely egg-born and womb-born. **Three decads appear**: which are called the *kalala* `rūpa`; massed together, they are clear and translucent like a single drop adhering to the tip of a single strand of fine wool dipped into clear sesame oil and lifted out. **Is sometimes not obtained**: by way of sexless beings. **Thereafter**: after reconnection. **During ongoing occurrence**: in the seventh week, or according to the sub-commentator, in the eleventh week. **In sequence**: a week after the appearance of the eye decad, the ear decad; a week after that, the nose decad; a week after that, the tongue decad—thus in sequence. This meaning is shown in the commentary as well.
 
-55\. **The presence phase**: the presence phase of the reconnection mind. For temperature conascent with the reconnection mind, reaching its presence phase, originates a pure octad at its presence moment; that arisen then does so at the dissolution moment, and so on in sequence temperature produces form. **Starting from the suffusion of nutritive essence**: starting from the time when nutritive essence—from food swallowed by the mother for a womb-born being, or from saliva in the mouth for moisture-born and spontaneously born beings—suffuses the body along the essence-bearing channels.
+55\. **The presence phase**: the presence phase of the reconnection mind. For temperature conascent with the reconnection mind, reaching its presence phase, originates a pure octad at its presence moment; that arisen then does so at the dissolution moment, and so on in sequence temperature produces `rūpa`. **Starting from the suffusion of nutritive essence**: starting from the time when nutritive essence—from food swallowed by the mother for a womb-born being, or from saliva in the mouth for moisture-born and spontaneously born beings—suffuses the body along the essence-bearing channels.
 
-56\. That which has the passing-away mind as its final one is `cuticittopari` (**prior to the passing-away mind**). **Action-born forms no longer arise**: because if they arose there would be no death; for upon the cutting off of action-born forms one is called "dead". As it is said:
+56\. That which has the passing-away mind as its final one is `cuticittopari` (**prior to the passing-away mind**). **Action-born `rūpa`s no longer arise**: because if they arose there would be no death; for upon the cutting off of action-born `rūpa`s one is called "dead". As it is said:
 
-"When life, heat, and consciousness abandon this body, then it lies cast aside, like a useless log." (SN 3.95, slightly varied)
+"When life, heat, and `viññāṇa` abandon this body, then it lies cast aside, like a useless log." (SN 3.95, slightly varied)
 
-**Earlier**: at the arising moment of the seventeenth [prior mind]. **Thereafter mind-born and nutriment-born forms cease**: because they do not arise in a lifeless continuum, the mind-born and nutriment-born forms already generated continue for a short time thereafter and cease. Other teachers, however, explain that mind-born form ceases even prior to the passing-away mind.
+**Earlier**: at the arising moment of the seventeenth [prior mind]. **Thereafter mind-born and nutriment-born `rūpa`s cease**: because they do not arise in a lifeless continuum, the mind-born and nutriment-born `rūpa`s already generated continue for a short time thereafter and cease. Other teachers, however, explain that mind-born `rūpa` ceases even prior to the passing-away mind.
 
-58\. The reason for the absence of nose, tongue, and body in the form world has already been stated. The pair of sex forms do not occur there because they are a decisive support for gross sensory passion and Brahmās lack that. **Nutriment-born groups are not obtained**: because without swallowed food, even the nutritive essence present in the body does not originate form; for temperature and nutriment originate form only upon obtaining external temperature and nutriment as a decisive support. **The life nonad**: in the absence of the body sensitivity, the life nonad takes the place of the body decad.
+58\. The reason for the absence of nose, tongue, and body in the form world has already been stated. The pair of sex `rūpa`s do not occur there because they are a decisive support for gross sensory passion and Brahmās lack that. **Nutriment-born groups are not obtained**: because without swallowed food, even the nutritive essence present in the body does not originate `rūpa`; for temperature and `āhāra` originate `rūpa` only upon obtaining external temperature and `āhāra` as a decisive support. **The life nonad**: in the absence of the body sensitivity, the life nonad takes the place of the body decad.
 
-59\. `atiricchati` (**Remains**): remains over from the forms obtainable at reconnection and during ongoing occurrence for the other Brahmās. At the time of death, however, because Brahmās leave no corpse behind, all triple-originated and double-originated forms cease together.
+59\. `atiricchati` (**Remains**): remains over from the `rūpa`s obtainable at reconnection and during ongoing occurrence for the other Brahmās. At the time of death, however, because Brahmās leave no corpse behind, all triple-originated and double-originated `rūpa`s cease together.
 
-61\. **Twenty-three in the form realms**: through the absence of five—nose, tongue, body, and the two sex forms. Some say, "The triad beginning with lightness is not in them either, because they lack the disturbance of components that causes sluggishness and so forth." That is not a valid reason: the occurrence of opposing states does not depend on something needing to be pacified—otherwise lightness and so forth would be absent in rooted functional minds as well. **"Sound, alteration..."** and so on is stated as common to all.
+61\. **Twenty-three in the form realms**: through the absence of five—nose, tongue, body, and the two sex `rūpa`s. Some say, "The triad beginning with lightness is not in them either, because they lack the disturbance of `dhātu`s that causes sluggishness and so forth." That is not a valid reason: the occurrence of opposing states does not depend on something needing to be pacified—otherwise lightness and so forth would be absent in rooted functional minds as well. **"Sound, alteration..."** and so on is stated as common to all.
 
-Here ends the commentary on the sequence of occurrence of form.
+Here ends the commentary on the sequence of occurrence of `rūpa`.
 
 #### Commentary on the Division of Extinguishment
 
-62\. Having thus expounded mind, mental factors, and form by way of analysis, now expounding extinguishment, the author says **"Extinguishment, however..."** and so on. By **"to be realised by the knowledge of the four paths"**, he shows that extinguishment is established by direct perception for the respective liberated persons. By **"serving as the object of the paths and fruits"**, he shows that it is established by inference for virtuous untrained persons. For knowledge having constructed phenomena or informational concepts as its object is incapable of eradicating and tranquillising defilements, yet eradication and tranquillisation of defilements do exist in the world; therefore it is established that there exists a single phenomenon called extinguishment—opposite to constructed and conventional phenomena—serving as the object of the paths and fruits that accomplish the eradication and tranquillisation of defilements. And by showing its establishment through direct perception and inference, he rejects the doctrine of those who mistakenly hold that extinguishment is mere non-existence—enough of excessive elaboration. Because it has **departed from**—gone beyond by transcending its domain—craving `vāna` (**called weaving**), so called from weaving and stitching together the phenomena of the three planes differentiated as collections and so forth from lower to higher.
+62\. Having thus expounded mind, `cetasika`s, and `rūpa` by way of analysis, now expounding `nibbāna`, the author says **"`nibbāna`, however..."** and so on. By **"to be realised by the knowledge of the four `magga`s"**, he shows that `nibbāna` is established by direct perception for the respective liberated persons. By **"serving as the object of the `magga`s and fruits"**, he shows that it is established by inference for virtuous untrained persons. For knowledge having `saṅkhata` phenomena or `paññatti`s (informational concepts) as its object is incapable of eradicating and tranquillising defilements, yet eradication and tranquillisation of defilements do exist in the world; therefore it is established that there exists a single phenomenon called `nibbāna`—opposite to `saṅkhata` and conventional phenomena—serving as the object of the `magga`s and fruits that accomplish the eradication and tranquillisation of defilements. And by showing its establishment through direct perception and inference, he rejects the doctrine of those who mistakenly hold that `nibbāna` is mere non-existence—enough of excessive elaboration. Because it has **departed from**—gone beyond by transcending its domain—`taṇhā` `vāna` (**called weaving**), so called from weaving and stitching together the phenomena of the three planes differentiated as `khandha`s and so forth from lower to higher.
 
-63\. **By its intrinsic nature**: by its own characteristic of peace. What is taken up by sensory-pleasure fuel and the rest is *upādi*—a synonym for the five collections; that very *upādi* remaining after defilements are gone is *upādisesa*; what occurs together with that is *saupādisesā*; that itself is the extinguishment component—thus the **extinguishment component with residue remaining**. **By way of a causal distinction**: on the basis of the presence or absence of remaining residue, which is the cause for designating it as "with residue remaining" and so forth.
+63\. **By its intrinsic nature**: by its own characteristic of peace. What is taken up by sensory-pleasure `upādāna` and the rest is *upādi*—a synonym for the five `khandha`s; that very *upādi* remaining after defilements are gone is *upādisesa*; what occurs together with that is *saupādisesā*; that itself is the `nibbāna` `dhātu`—thus the **`nibbāna` `dhātu` with residue remaining**. **By way of a causal distinction**: on the basis of the presence or absence of remaining residue, which is the cause for designating it as "with residue remaining" and so forth.
 
-64\. Because it is empty of passion, hatred, and delusion both as object and by association, it is `suñña` (empty), that itself is `suññata` (**empty**); likewise, being free from the signs of passion and so forth, it is `animitta` (**signless**); being free from the aspiration of passion and so forth, it is `appaṇihita` (**undirected**). Or being empty of all constructed phenomena, it is **empty**; lacking the sign of all constructed phenomena, it is **signless**; lacking the aspiration of craving, it is **undirected**.
+64\. Because it is empty of passion, hatred, and `moha` (delusion) both as object and by association, it is `suñña` (empty), that itself is `suññata` (**empty**); likewise, being free from the signs of passion and so forth, it is `animitta` (**signless**); being free from the aspiration of passion and so forth, it is `appaṇihita` (**undirected**). Or being empty of all `saṅkhata` phenomena, it is **empty**; lacking the sign of all `saṅkhata` phenomena, it is **signless**; lacking the aspiration of `taṇhā`, it is **undirected**.
 
-65\. Because it has no passing away, it is `accuta` (**deathless**). Because it has passed beyond end and limit, it is `accanta` (**absolute**). Because it is not constructed by causes, it is `asaṅkhata` (**unconstructed**). Because there is nothing higher than it, or nothing higher that can rightly be spoken of, it is `anuttara` (**unsurpassed**). Freed from weaving—craving—completely departed from it, they are `vānamuttā` (**freed from craving**). Those who `esanti` (seek) great things such as the collection of ethical conduct are `mahesayo` (**great sages**). **"Thus mind..."** and so on is the conclusion of mind and the rest analysed across the six chapters.
+65\. Because it has no passing away, it is `accuta` (**deathless**). Because it has passed beyond end and limit, it is `accanta` (**absolute**). Because it is not `saṅkhata` by causes, it is `asaṅkhata`. Because there is nothing higher than it, or nothing higher that can rightly be spoken of, it is `anuttara` (**unsurpassed**). Freed from weaving—`taṇhā`—completely departed from it, they are `vānamuttā` (**freed from craving**). Those who `esanti` (seek) great things such as the `khandha` of ethical conduct are `mahesayo` (**great sages**). **"Thus mind..."** and so on is the conclusion of mind and the rest analysed across the six chapters.
 
-Here ends the commentary on the division of extinguishment.
+Here ends the commentary on the division of `nibbāna`.
 
-Thus ends the commentary on the Chapter on Form in the *Abhidhammatthavibhāvinī*, the commentary on the *Abhidhammatthasaṅgaha*.
+Thus ends the commentary on the Chapter on `rūpa` in the *Abhidhammatthavibhāvinī*, the commentary on the *Abhidhammatthasaṅgaha*.
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 1\. Evaṃ tāva cittacetasikavasena duvidhaṃ abhidhammatthaṃ dassetvā idāni rūpaṃ, tadanantarañca nibbānaṃ dassetumārabhanto āha **‘‘ettāvatā’’**tyādi. **Sappabhedappavattikā** uddesaniddesapaṭiniddesavasena tīhi paricchedehi vuttappabhedavanto, pavattipaṭisandhivasena dvīhi paricchedehi vuttappavattivanto ca **cittacetasikā dhammā ettāvatā** pañcahi paricchedehi vibhattā **hi** yasmā, idāni yathānuppattaṃ rūpaṃ pavuccatīti yojanā.

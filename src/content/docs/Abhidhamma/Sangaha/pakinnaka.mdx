@@ -21,7 +21,7 @@ flowchart TB
     PK --> H["2. Hetusaṅgaha (6 Roots)"]
     PK --> K["3. Kiccasaṅgaha (14 Functions / 10 Stages)"]
     PK --> D["4. Dvārasaṅgaha (6 Doors)"]
-    PK --> A["5. Ālambaṇasaṅgaha (6 Objects)"]
+    PK --> A["5. Ālambaṇasaṅgaha (6 Objects / 7 Citta Groups)"]
     PK --> B["6. Vatthusaṅgaha (6 Physical Bases)"]
 
     V --> V1["Sukha · Dukkha · Somanassa · Domanassa · Upekkhā"]
@@ -39,7 +39,7 @@ config:
     width: 850
     height: 680
 ---
-sankey-beta
+sankey
 
 Pakinnaka (6 Compendiums),1 Vedana (Feeling),5
 Pakinnaka (6 Compendiums),2 Hetu (Roots),6
@@ -52,9 +52,9 @@ Pakinnaka (6 Compendiums),6 Vatthu (Bases),6
 1 Vedana (Feeling),Equanimity (Upekkha),1
 2 Hetu (Roots),Unwholesome Roots,3
 2 Hetu (Roots),Beautiful Roots,3
-3 Kicca (Functions),Life-Cycle Functions,3
-3 Kicca (Functions),Five-Door Process Functions,7
-3 Kicca (Functions),Mind-Door and Impulsion Functions,4
+3 Kicca (Functions),Life-Cycle Functions (3),3
+3 Kicca (Functions),Five-Door Exclusive Functions (8),8
+3 Kicca (Functions),Shared Process Functions (3),3
 4 Dvara (Doors),Physical Sense Doors,5
 4 Dvara (Doors),Mind Door (Manodvara),1
 5 Alambana (Objects),Physical Sense Objects,5
@@ -65,107 +65,267 @@ Pakinnaka (6 Compendiums),6 Vatthu (Bases),6
 
 ### Summary of the Six `Pakiṇṇaka` Compendiums
 
-| Compendium (`term` (gloss)) | Factor Count | Breakdown & Distribution Across 89 `Citta`s |
+| Compendium | Factor Count | Breakdown & Distribution Across 89 / 121 `Citta`s |
 | :--- | :---: | :--- |
 | `Vedanāsaṅgaha` (Feeling) | 3 / 5 | `somanassa` (62), `upekkhā` (55), `domanassa` (2), `sukha` (1), `dukkha` (1) [across 121 `citta`s] |
 | `Hetusaṅgaha` (Roots) | 6 | 3 `akusala` (`lobha`, `dosa`, `moha`) & 3 `sobhana` (`alobha`, `adosa`, `amoha`); 18 rootless, 2 single-root, 22 two-root, 47 three-root |
-| `Kiccasaṅgaha` (Functions) | 14 (10 stages) | `paṭisandhi` (relinking), `bhavaṅga` (life-continuum), `āvajjana` (adverting), 5 sense-cognitions, `sampaṭicchana` (receiving), `santīraṇa` (investigating), `voṭṭhapana` (determining), `javana` (impulsion), `tadārammaṇa` (registration), `cuti` (passing away) |
-| `Dvārasaṅgaha` (Doors) | 6 | Eye, ear, nose, tongue, body (`pañcadvāra`), and `manodvāra` (mind-door = `bhavaṅga`); 19 `dvāravimutta` (door-free) minds |
-| `Ālambaṇasaṅgaha` (Objects) | 6 | Visible form, sound, odour, taste, tangible, and `dhammārammaṇa` (mental objects: subtle `rūpa`, `citta`, `cetasika`, `nibbāna`, `paññatti`) |
-| `Vatthusaṅgaha` (Bases) | 6 | Five physical sense sensitivities + `hadayavatthu` (heart-base); 43 minds depend strictly on a base, 42 sometimes, 4 formless `vipāka` never |
+| `Kiccasaṅgaha` (Functions) | 14 (10 stages) | `paṭisandhi` (relinking), `bhavaṅga` (life-continuum), `āvajjana` (turning towards), 5 sense-cognitions, `sampaṭicchana` (receiving), `santīraṇa` (investigating), `voṭṭhapana` (determining), `javana` (pulse of perception), `tadārammaṇa` (registration), `cuti` (passing away) |
+| `Dvārasaṅgaha` (Doors) | 6 | Eye, ear, nose, tongue, body (`pañcadvāra`: 46 per door, 54 total), `manodvāra` (67), and `dvāravimutta` (19 door-free) |
+| `Ālambaṇasaṅgaha` (Objects) | 6 (7 groups) | 5 sense objects + `dhammārammaṇa` (6fold); distributed across 7 `citta` groups (`25 · 6 · 21 · 8 · 20 · 5 · 6 = 91` incl. 2 `abhiññā`s) |
+| `Vatthusaṅgaha` (Bases) | 6 | Five physical sense sensitivities + `hadayavatthu` (heart-base); 43 minds depend strictly on a base, 42 optionally, 4 formless `vipāka` never |
 
-### Function Cycle (`Kiccasaṅgaha`)
+### Distributions by Feeling (`Vedanā`) & Root Count (`Hetu`)
 
-The cycle of cognitive functions (`kicca`) across the lifespan — from `paṭisandhi` (relinking) through `bhavaṅga` (life-continuum), five-door cognitive processes (`pañcadvāravīthi`), and `cuti` (passing away):
+```mermaid
+xychart-beta
+    title "Distribution of 121 Cittas by Feeling (Vedana)"
+    x-axis ["Somanassa", "Upekkha", "Domanassa", "Sukha", "Dukkha"]
+    y-axis "Number of Cittas" 0 --> 70
+    bar [62, 55, 2, 1, 1]
+```
+
+```mermaid
+xychart-beta
+    title "Distribution of 89 Cittas by Number of Roots (Hetu)"
+    x-axis ["Rootless (0)", "One-Root (1)", "Two-Root (2)", "Three-Root (3)"]
+    y-axis "Number of Cittas" 0 --> 55
+    bar [18, 2, 22, 47]
+```
+
+### Function Cycle (`Kiccasaṅgaha`) & Multiplicity
+
+The cycle of cognitive functions (`kicca`) across the lifespan — from `paṭisandhi` (relinking) through `bhavaṅga` (life-continuum), five-door (`pañcadvāravīthi`) or mind-door (`manodvāravīthi`) cognitive processes, and `cuti` (passing away). In any five-door process, only **one** of the five sense-consciousnesses arises per cognitive cycle:
 
 ```mermaid
 stateDiagram-v2
-   direction TB
+    direction TB
+    paṭisandhi --> bhavaṅga
+    bhavaṅga --> bhavaṅga
+    bhavaṅga --> pañcadvāravīthi : 5-door impact
+    bhavaṅga --> manodvāravīthi : mind-door object
 
-   classDef notMoving fill:white
-   classDef movement font-style:italic
-   classDef badBadEvent fill:#f00,color:white,font-weight:bold,stroke-width:2px,stroke:yellow
+    state pañcadvāravīthi {
+        bhavaṅgacalana --> bhavaṅgupaccheda
+        bhavaṅgupaccheda --> pañcadvārāvajjana
+        state sense_door <<choice>>
+        pañcadvārāvajjana --> sense_door : 1 of 5 doors
+        sense_door --> cakkhuviññāṇa
+        sense_door --> sotaviññāṇa
+        sense_door --> ghānaviññāṇa
+        sense_door --> jivhāviññāṇa
+        sense_door --> kāyaviññāṇa
+        cakkhuviññāṇa --> sampaṭicchana
+        sotaviññāṇa --> sampaṭicchana
+        ghānaviññāṇa --> sampaṭicchana
+        jivhāviññāṇa --> sampaṭicchana
+        kāyaviññāṇa --> sampaṭicchana
+        sampaṭicchana --> santīraṇa
+        santīraṇa --> voṭṭhapana
+        voṭṭhapana --> javana_5 : javana ×7
+        javana_5 --> tadārammaṇa_5 : tadārammaṇa ×2
+    }
 
+    state manodvāravīthi {
+        m_calana: bhavaṅgacalana
+        m_upaccheda: bhavaṅgupaccheda
+        m_avajjana: manodvārāvajjana
+        m_javana: javana (×7 or appanā)
+        m_tadar: tadārammaṇa (×2, sense-sphere)
+        m_calana --> m_upaccheda
+        m_upaccheda --> m_avajjana
+        m_avajjana --> m_javana
+        m_javana --> m_tadar
+    }
 
-   paṭisandhi --> bhavanga
-   bhavanga --> bhavanga
-   bhavanga --> pañcadvāravīthi
-   State pañcadvāravīthi {
-    bhavangacalana: bhavanga-calana
-    bhavangupaccheda: bhavang’-upaccheda
-    javana: javana x7
-    tadārammaṇa: tadārammaṇa x2
-    bhavangacalana --> bhavangupaccheda
-    bhavangupaccheda --> pañcadvārāvajjana
-    state fork_state <<fork>>
-    pañcadvārāvajjana --> fork_state
-    fork_state --> cakkhuviññāṇaṁ
-    fork_state --> sotaviññāṇaṁ
-    fork_state --> ghānaviññāṇaṁ
-    fork_state --> jivhāviññāṇaṁ
-    fork_state --> kāyaviññāṇaṁ
-    state join_state <<join>>
-    cakkhuviññāṇaṁ --> join_state
-    sotaviññāṇaṁ --> join_state
-    ghānaviññāṇaṁ --> join_state
-    jivhāviññāṇaṁ --> join_state
-    kāyaviññāṇaṁ --> join_state
-    join_state --> sampaṭicchana
-    sampaṭicchana --> santīraṇa
-    santīraṇa --> votthapana
-    votthapana --> javana
-    javana --> tadārammaṇa
-   }
-   pañcadvāravīthi --> bhavanga
-   bhavanga--> cuti
-   cuti --> paṭisandhi
+    pañcadvāravīthi --> bhavaṅga
+    manodvāravīthi --> bhavaṅga
+    bhavaṅga --> cuti
+    cuti --> paṭisandhi : rebirth
+```
+
+#### `Citta`s Grouped by Number of Functions Performed (`68 · 2 · 9 · 8 · 2 = 89`)
+
+| Functions Performed | `Citta` Count | Which `Citta`s | Specific Functions |
+| :---: | :---: | :--- | :--- |
+| **1** | **68** | 55 `javana`s + 10 sense-cognitions + 3 mind-element (`pañcadvārāvajjana`, 2 `sampaṭicchana`) | Each performs its single dedicated function |
+| **2** | **2** | 1 `somanassa-santīraṇa` + 1 `manodvārāvajjana` | Investigating & registration (`santīraṇa`); determining & mind-door adverting (`manodvārāvajjana`) |
+| **3** | **9** | 5 `rūpāvacara vipāka` + 4 `arūpāvacara vipāka` | `paṭisandhi`, `bhavaṅga`, `cuti` |
+| **4** | **8** | 8 `kāmāvacara mahāvipāka` (great resultants) | `paṭisandhi`, `bhavaṅga`, `cuti`, `tadārammaṇa` |
+| **5** | **2** | 2 `upekkhā-santīraṇa` (1 unwh. + 1 wh. resultant) | `paṭisandhi`, `bhavaṅga`, `cuti`, `tadārammaṇa`, `santīraṇa` |
+
+### Quantitative Breakdown of Doors (`Dvāra`), Objects (`Ālambaṇa`) & Bases (`Vatthu`)
+
+#### Five-Fold Classification by Door (`Dvārasaṅgaha`: `36 · 3 · 31 · 10 · 9 = 89`)
+
+| Category | `Citta` Count | Member `Citta`s |
+| :--- | :---: | :--- |
+| **1-Door** (`ekadvārika`) | **36** | 10 fivefold sense-cognitions (each at its own sense door) + 26 exalted & beyond-the-world `javana`s (mind-door only) |
+| **5-Door** (`pañcadvārika`) | **3** | Mind-element triad (`pañcadvārāvajjana` + 2 `sampaṭicchana`) |
+| **6-Door** (`chadvārika`) | **31** | `somanassa-santīraṇa` (1) + `manodvārāvajjana` (1) + 29 sense-sphere `javana`s |
+| **6-Door & Door-Free** | **10** | 2 `upekkhā-santīraṇa` + 8 great resultants (`mahāvipāka`) |
+| **Exclusively Door-Free** (`dvāravimutta`) | **9** | 5 `rūpāvacara vipāka` + 4 `arūpāvacara vipāka` |
+
+#### Seven-Fold Classification by Object (`Ālambaṇasaṅgaha`: `25 · 6 · 21 · 8 · 20 · 5 · 6 = 91` incl. 2 `Abhiññā`s)
+
+| Group | `Citta` Count | Member `Citta`s | Objects Taken |
+| :---: | :---: | :--- | :--- |
+| 1 | **25** | 23 `kāmāvacara vipāka` + `pañcadvārāvajjana` + `hasituppāda` | Sense-sphere (`paritta`) objects only |
+| 2 | **6** | 2nd & 4th `arūpāvacara` (`viññāṇañcāyatana`, `nevasaññānāsaññāyatana` — `kusala`/`vipāka`/`kiriya`) | Exalted (`mahaggata`) objects only |
+| 3 | **21** | 15 `rūpāvacara` + 1st & 3rd `arūpāvacara` (6) | Informational concepts (`paññatti`) only |
+| 4 | **8** | 8 `lokuttara` (`4 magga + 4 phala`) | `Nibbāna` only |
+| 5 | **20** | 12 `akusala` + 4 `kāmāvacara kusala ñāṇavippayutta` + 4 `kāmāvacara kiriya ñāṇavippayutta` | All objects **except `lokuttara`** (`nibbāna` & 8 `lokuttara` minds) |
+| 6 | **5** | 4 `kāmāvacara kusala ñāṇasampayutta` + 1 `kusala abhiññā` (5th `jhāna`) | All objects **except `arahatta magga` & `phala`** |
+| 7 | **6** | 4 `kāmāvacara kiriya ñāṇasampayutta` + 1 `kiriya abhiññā` + 1 `manodvārāvajjana` | **All objects without exception** |
+
+#### Physical Bases (`Vatthusaṅgaha`) Across the Three Worlds
+
+| World (`Bhūmi`) | Physical Bases Present | Consciousness Elements (`Viññāṇadhātu`) | Base Dependency Summary (`43 · 42 · 4 = 89`) |
+| :--- | :---: | :---: | :--- |
+| `Kāmāvacara` (Sense-world) | **6** (5 sense bases + `hadayavatthu`) | **7** (5 sense-cognitions + `manodhātu` + `manoviññāṇadhātu`) | **43** strictly base-dependent (10 sense-cognitions on 5 sense bases + 33 on `hadayavatthu`) |
+| `Rūpāvacara` (Form-world) | **3** (eye, ear, `hadayavatthu`; no nose/tongue/body) | **4** (eye, ear, `manodhātu`, `manoviññāṇadhātu`) | **42** optionally base-dependent (depend on `hadayavatthu` in 5-aggregate realms; base-free in formless realms) |
+| `Arūpāvacara` (Formless-world) | **0** (no physical bases) | **1** (`manoviññāṇadhātu` only) | **4** never base-dependent (4 `arūpāvacara vipāka`) |
+
+### Relationships Across Doors (`Dvāra`), Objects (`Ālambaṇa`) & Bases (`Vatthu`)
+
+```mermaid
+classDiagram
+namespace dvara["Dvāra (6 Doors)"] {
+  class pancadvara["pañcadvāra"] {
+    Eye, Ear, Nose, Tongue, Body
+    46 cittas per door (54 total)
+  }
+  class manodvara["manodvāra"] {
+    Mind-door (= bhavaṅga)
+    67 cittas arise here
+  }
+  class dvaravimutta["dvāravimutta"] {
+    Door-free (paṭisandhi, bhavaṅga, cuti)
+    19 cittas (9 exclusively door-free)
+  }
+}
+namespace alambana["Ālambaṇa (6 Objects)"] {
+  class pancaalambana["pañcārammaṇa"] {
+    Form, Sound, Odour, Taste, Tangible
+    Present only (in 5-door)
+  }
+  class dhammarammana["dhammārammaṇa"] {
+    Subtle rūpa, citta, cetasika
+    nibbāna, paññatti
+  }
+}
+namespace vatthu["Vatthu (6 Physical Bases)"] {
+  class pancavatthu["pañcavatthu"] {
+    5 sense sensitivities
+    Supports 10 sense-cognitions strictly
+  }
+  class hadayavatthu {
+    Heart-base
+    Supports 33 strictly + 42 optionally (75 max)
+  }
+  class avatthuka {
+    Base-free (4 arūpāvacara vipāka)
+    Never depends on a physical base
+  }
+}
+
+pancadvara --> pancaalambana : receives
+manodvara --> pancaalambana : past/present/future
+manodvara --> dhammarammana : all 6 objects
+pancadvara ..> pancavatthu : depends on
+manodvara ..> hadayavatthu : in 5-aggregate realms
+dvaravimutta ..> avatthuka : in formless realms
+```
+
+### Complete Taxonomy of the Six `Pakiṇṇaka` Compendiums
+
+```mermaid
+treeView
+"Pakiṇṇakapariccheda — Six Miscellaneous Compendiums"
+  "1. Vedanāsaṅgaha (Feeling — 5 types across 121 cittas)"
+    "Sukha (bodily pleasure): 1"
+    "Dukkha (bodily pain): 1"
+    "Somanassa (mental joy): 62"
+    "Domanassa (mental displeasure): 2"
+    "Upekkhā (equanimity): 55"
+  "2. Hetusaṅgaha (Roots — 6 roots across 89 cittas)"
+    "Ahetuka (rootless): 18 cittas"
+    "Ekahetuka (1 root — moha only): 2 cittas"
+    "Dvihetuka (2 roots): 22 cittas (10 akusala + 12 ñāṇavippayutta)"
+    "Tihetuka (3 roots): 47 cittas (12 kāmāvacara + 15 rūpāvacara + 12 arūpāvacara + 8 lokuttara)"
+  "3. Kiccasaṅgaha (14 Functions across 10 Stages)"
+    "1. Paṭisandhi (relinking): 19 cittas"
+    "2. Bhavaṅga (life-continuum): 19 cittas"
+    "3. Āvajjana (turning towards): 2 cittas"
+    "4–8. Dassana, Savana, Ghāyana, Sāyana, Phusana (5 sense-cognitions): 10 cittas"
+    "9. Sampaṭicchana (receiving): 2 cittas"
+    "10. Santīraṇa (investigating): 3 cittas"
+    "11. Voṭṭhapana (determining): 1 citta (manodvārāvajjana)"
+    "12. Javana (pulse of perception): 55 cittas"
+    "13. Tadārammaṇa (registration): 11 cittas"
+    "14. Cuti (passing away): 19 cittas"
+  "4. Dvārasaṅgaha (6 Doors)"
+    "5 Physical doors (cakkhu, sota, ghāna, jivhā, kāya): 46 cittas per door (54 total)"
+    "Mind-door (manodvāra): 67 cittas"
+    "Door-free (dvāravimutta): 19 cittas (9 exclusively door-free)"
+  "5. Ālambaṇasaṅgaha (6 Objects — 7 Citta Groups = 91 incl. 2 Abhiññās)"
+    "25 sense-sphere cittas → sense-sphere (paritta) objects only"
+    "6 formless cittas (2nd & 4th arūpa) → exalted (mahaggata) objects only"
+    "21 exalted cittas → informational concepts (paññatti) only"
+    "8 lokuttara cittas → nibbāna only"
+    "20 cittas → all objects except lokuttara (nibbāna & 8 lokuttara minds)"
+    "5 cittas (4 KS kusala ñāṇasampayutta + 1 kusala abhiññā) → all except arahatta magga/phala"
+    "6 cittas (4 KS kiriya ñāṇasampayutta + 1 kiriya abhiññā + manodvārāvajjana) → all objects"
+  "6. Vatthusaṅgaha (6 Physical Bases)"
+    "Strictly base-dependent: 43 cittas (10 sense bases + 33 heart-base)"
+    "Optionally base-dependent: 42 cittas"
+    "Never base-dependent: 4 arūpāvacara vipāka cittas"
 ```
 
 ## Root Text (*Abhidhammatthasaṅgaha*)
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-Fifty-three phenomena of mind and mental factors, associated according to fitness by own-nature—now their compendium is appropriately set out purely by way of mind-arisings, according to feeling, root, function, door, object, and base.
+Fifty-three phenomena of mind and `cetasika`s (mental factors), associated according to fitness by own-nature—now their compendium is appropriately set out purely by way of mind-arisings, according to `vedanā` (feeling), root, function, door, object, and base.
 
-There, in the compendium of `vedanā` (feeling) first, feeling is threefold: pleasure, suffering, and neither-pain-nor-pleasure; by division into bodily pleasure, bodily pain, `somanassa` (gladness), `domanassa` (displeasure), and `upekkhā` (equanimity), however, it is fivefold.
+There, in the compendium of `vedanā` first, `vedanā` is threefold: pleasure, `dukkha` (suffering), and neither-pain-nor-pleasure; by division into bodily pleasure, bodily pain, `somanassa` (gladness), `domanassa` (displeasure), and `upekkhā` (equanimity), however, it is fivefold.
 
 This is the compendium by way of mind-arisings.
 
 #### `Vedanāsaṅgaho` (Compendium of Feeling)
 
-Therein, in the `vedanāsaṅgaha` (compendium of feeling) first, `vedanā` (feeling) is threefold: `sukha` (bodily pleasure), `dukkha` (bodily pain), and `adukkhamasukha` (neither-pain-nor-pleasure). By analysis, however, it is fivefold: `sukha` (bodily pleasure), `dukkha` (bodily pain), `somanassa` (mental gladness), `domanassa` (mental displeasure), and `upekkhā` (equanimity).
+Of these, in the `vedanāsaṅgaha` (compendium of feeling) first, `vedanā` is threefold: `sukha` (bodily pleasure), `dukkha`, and `adukkhamasukha` (neither-pain-nor-pleasure). By analysis, however, it is fivefold: `sukha`, `dukkha`, `somanassa`, `domanassa`, and `upekkhā`.
 
 There, wholesome-resultant body-consciousness accompanied by pleasure is one alone; likewise unwholesome-resultant accompanied by pain.
 
-`Cittāni` (Minds) accompanied by gladness, however, are sixty-two kinds: eighteen `kāmāvacara` (sense-sphere) minds accompanied by gladness—namely four `lobha` (greed)-rooted, twelve sense-sphere mind, and two (pleasure-investigating and smile-producing)—and forty-four exalted and `lokuttara` (supramundane) minds reckoned as the first, second, third, and fourth `jhāna` (mental dispositions).
+`Cittāni` (Minds) accompanied by gladness, however, are sixty-two kinds: eighteen `kāmāvacara` (sense-sphere) minds accompanied by gladness—namely four `lobha` (greed)-rooted, twelve sense-sphere mind, and two (pleasure-investigating and smile-producing)—and forty-four exalted and `lokuttara` (beyond the world) minds reckoned as the first, second, third, and fourth `jhāna`s (mental dispositions).
 
-`citta` (Minds) accompanied by displeasure, however, are solely the two minds associated with aversion.
+`citta` (Minds) accompanied by `domanassa`, however, are solely the two minds associated with aversion.
 
-All the remaining fifty-five are solely minds accompanied by `upekkhā` (equanimity).
+All the remaining fifty-five are solely minds accompanied by `upekkhā`.
 
-Pleasure, pain, and equanimity—there feeling is threefold.
+Pleasure, pain, and `upekkhā`—there `vedanā` is threefold.
 
-By division into gladness and displeasure, it is fivefold.
+By division into gladness and `domanassa`, it is fivefold.
 
-Pleasure stands in one, pain in one, and displeasure in two.
+Pleasure stands in one, pain in one, and `domanassa` in two.
 
 Gladness in sixty-two, and the other in fifty-five.
 
 #### `Hetusaṅgaho` (Compendium of Roots)
 
-In the compendium of roots, roots are sixfold: greed, hatred, delusion, non-greed, non-hatred, and non-delusion.
+In the compendium of roots, roots are sixfold: `lobha`, hatred, `moha` (delusion), non-greed, non-hatred, and non-delusion.
 
-There, by way of five-door adverting, the twofold fivefold consciousness, receiving, investigating, determining, and smile-producing, there are eighteen `ahetuka` (rootless) minds.
+There, by way of five-door `āvajjana` (turning towards), the twofold fivefold `viññāṇa` (consciousness), receiving, investigating, determining, and smile-producing, there are eighteen `ahetuka` (rootless) minds.
 
 All the remaining seventy-one minds are exclusively rooted.
 
-Among those too, the two minds of sheer delusion are one-rooted.
+Among those too, the two minds of sheer `moha` are one-rooted.
 
-The remaining ten `akusala` (unwholesome) minds and the twelve `kāmāvacara` (sense-sphere) minds dissociated from knowledge make twenty-two two-rooted minds.
+The remaining ten `akusala` (unwholesome) minds and the twelve `kāmāvacara` minds dissociated from knowledge make twenty-two two-rooted minds.
 
-The twelve sense-sphere minds associated with knowledge and the thirty-five exalted and `lokuttara` (supramundane) minds make forty-seven three-rooted minds.
+The twelve sense-sphere minds associated with knowledge and the thirty-five exalted and `lokuttara` minds make forty-seven three-rooted minds.
 
-Greed, hatred, and delusion.
+`lobha`, hatred, and `moha`.
 
 Are the three unwholesome roots;  
 non-greed, non-hatred, and non-delusion  
@@ -175,25 +335,25 @@ Eighteen are reckoned as rootless, two as one-rooted, twenty-two as two-rooted, 
 
 #### `Kiccasaṅgaho` (Compendium of Functions)
 
-In the compendium of functions, functions are fourteenfold: `paṭisandhi` (relinking), `bhavaṅga` (life-continuum), adverting, seeing, hearing, smelling, tasting, touching, receiving, investigating, determining, `javana` (impulsion), `tadārammaṇa` (registration), and `cuti` (passing away).
+In the compendium of functions, functions are fourteenfold: `paṭisandhi` (relinking), `bhavaṅga` (life-continuum), `āvajjana`, seeing, hearing, smelling, tasting, touching, receiving, investigating, determining, `javana` (movement or pulse of perception), `tadārammaṇa` (registration), and `cuti` (passing away).
 
-By way of the stages of relinking, life-continuum, adverting, fivefold consciousness, and so on, however, their division of stages should be understood as tenfold.
+By way of the stages of relinking, life-continuum, `āvajjana`, fivefold `viññāṇa`, and so on, however, their division of stages should be understood as tenfold.
 
-There, nineteen minds—the two investigating minds accompanied by `upekkhā` (equanimity), the eight great resultants, and the nine `rūpāvacara` (form-sphere) and `arūpāvacara` (formless-sphere) resultants—perform the functions of relinking, life-continuum, and passing away.
+There, nineteen minds—the two investigating minds accompanied by `upekkhā`, the eight great resultants, and the nine `rūpāvacara` (form-sphere) and `arūpāvacara` (formless-sphere) resultants—perform the functions of relinking, life-continuum, and passing away.
 
-Two perform the function of adverting.
+Two perform the function of `āvajjana`.
 
 Likewise two each perform the functions of seeing, hearing, smelling, tasting, touching, and receiving.
 
 Three perform the function of investigating.
 
-Mind-door adverting itself accomplishes the function of determining at the five doors.
+Mind-door `āvajjana` itself accomplishes the function of determining at the five doors.
 
-Fifty-five `kusala` (wholesome), `akusala` (unwholesome), `phala` (fruit), and `kiriya` (functional) minds excluding the pair of advertings perform the function of impulsion.
+Fifty-five `kusala`, `akusala`, `phala` (fruit), and `kiriya` (functional) minds excluding the pair of advertings perform the function of `javana`.
 
 Eleven—the eight great resultants and the triad of investigating minds—perform the function of registration.
 
-Among these, the two investigating minds accompanied by equanimity perform five functions: relinking, life-continuum, passing away, registration, and investigating.
+Among these, the two investigating minds accompanied by `upekkhā` perform five functions: relinking, life-continuum, passing away, registration, and investigating.
 
 The eight great resultants perform four functions: relinking, life-continuum, passing away, and registration.
 
@@ -201,9 +361,9 @@ The nine exalted resultants perform three functions: relinking, life-continuum, 
 
 Gladness-investigating performs two functions: investigating and registration.
 
-Likewise determining performs two functions: determining and adverting.
+Likewise determining performs two functions: determining and `āvajjana`.
 
-All the remaining—impulsion, the mind-component triad, and the twofold fivefold consciousness—perform one function each as appropriate.
+All the remaining—`javana`, the mind-component triad, and the twofold fivefold `viññāṇa`—perform one function each as appropriate.
 
 Relinking and the rest are fourteen by division of function.
 
@@ -221,21 +381,21 @@ There, the eye itself is the eye-door.
 
 Likewise the ear and the rest are the ear-door and so on.
 
-The mind-door, however, is called the `bhavaṅga` (life-continuum).
+The mind-door, however, is called the `bhavaṅga`.
 
-There, forty-six minds arise appropriately at the eye-door by way of five-door adverting, eye-consciousness, receiving, investigating, determining, `kāmāvacara` (sense-sphere) `javana` (impulsion), and `tadārammaṇa` (registration); likewise at the ear-door and the rest there are forty-six each by way of five-door adverting, ear-consciousness, and so on—thus in all ways fifty-four sense-sphere minds alone occur at the five doors.
+There, forty-six minds arise appropriately at the eye-door by way of five-door `āvajjana`, eye-consciousness, receiving, investigating, determining, `kāmāvacara` `javana`, and `tadārammaṇa`; likewise at the ear-door and the rest there are forty-six each by way of five-door `āvajjana`, ear-consciousness, and so on—thus in all ways fifty-four sense-sphere minds alone occur at the five doors.
 
-At the mind-door, however, there are sixty-seven minds by way of mind-door adverting, fifty-five impulsions, and registration.
+At the mind-door, however, there are sixty-seven minds by way of mind-door `āvajjana`, fifty-five `javana`s, and registration.
 
-Nineteen are door-freed by way of `paṭisandhi` (relinking), life-continuum, and `cuti` (passing away).
+Nineteen are door-freed by way of `paṭisandhi`, life-continuum, and `cuti`.
 
-Among these, thirty-six—the ten fivefold consciousnesses and the twenty-six exalted and `lokuttara` (supramundane) impulsions—are appropriately one-door minds.
+Among these, thirty-six—the ten fivefold consciousnesses and the twenty-six exalted and `lokuttara` `javana`s—are appropriately one-door minds.
 
 The mind-component triad is five-door.
 
-Pleasure-investigating, determining, and sense-sphere impulsions are six-door minds.
+Pleasure-investigating, determining, and sense-sphere `javana`s are six-door minds.
 
-Investigating accompanied by `upekkhā` (equanimity) and the great resultants are both six-door and door-freed.
+Investigating accompanied by `upekkhā` and the great resultants are both six-door and door-freed.
 
 Exalted resultants are exclusively door-freed.
 
@@ -248,39 +408,39 @@ Six-door-and-door-freed minds, and those completely freed from doors.
 
 In the compendium of objects, objects are sixfold: visible-form object, sound object, odour object, taste object, tangible object, and phenomenon object.
 
-There, visible `rūpaṁ` (form) itself is the visible-form object; likewise sound and the rest are the sound object and so on.
+There, visible `rūpa` (form) itself is the visible-form object; likewise sound and the rest are the sound object and so on.
 
-The phenomenon object, however, is included sixfold by way of sensitivity, subtle form, mind, `cetasika` (mental factor), `nibbāna` (extinguishment), and `paññatti` (informational concept).
+The phenomenon object, however, is included sixfold by way of sensitivity, subtle `rūpa`, mind, `cetasika`, `nibbāna` (extinguishment), and `paññatti` (informational concept).
 
-There, for all eye-door minds, visible form alone is the object, and that is present; likewise for ear-door minds and the rest, sound and so on, and those are solely present.
+There, for all eye-door minds, visible `rūpa` alone is the object, and that is present; likewise for ear-door minds and the rest, sound and so on, and those are solely present.
 
 For mind-door minds, however, all six kinds—present, past, future, and timeless—are objects appropriately.
 
-And for the door-freed minds reckoned as `paṭisandhi` (relinking), `bhavaṅga` (life-continuum), and `cuti` (passing away), all six kinds as possible—mostly grasped at the six doors in the previous `bhava` (existence), present, past, or an informational concept—termed `kamma` (action), sign of action, or sign of destiny, are the object.
+And for the door-freed minds reckoned as `paṭisandhi`, `bhavaṅga`, and `cuti`, all six kinds as possible—mostly grasped at the six doors in the previous `bhava` (existence), present, past, or an `paññatti`—termed `kamma` (action), sign of action, or sign of destiny, are the object.
 
-Among these, eye-consciousness and the rest have respectively one object each beginning with visible form.
+Among these, eye-consciousness and the rest have respectively one object each beginning with visible `rūpa`.
 
-The mind-component triad has the five objects beginning with visible form.
+The mind-component triad has the five objects beginning with visible `rūpa`.
 
-The remaining `kāmāvacara` (sense-sphere) resultants and the smile-producing mind have in all ways solely sense-sphere objects.
+The remaining `kāmāvacara` resultants and the smile-producing mind have in all ways solely sense-sphere objects.
 
-The `akusala` (unwholesome) minds and the sense-sphere impulsions dissociated from knowledge have all objects excluding the `lokuttara` (supramundane).
+The `akusala` minds and the sense-sphere `javana`s dissociated from knowledge have all objects excluding the `lokuttara`.
 
-Sense-sphere `kusala` (wholesome) minds associated with knowledge and wholesome `abhiññā` (experiential understanding) reckoned as the fifth `jhāna` (mental disposition) have all objects excluding the liberated-state `magga` (path) and fruit.
+Sense-sphere `kusala` minds associated with knowledge and wholesome `abhiññā` (experiential understanding) reckoned as the fifth `jhāna` have all objects excluding the liberated-state `magga` (path) and fruit.
 
-Sense-sphere `kiriya` (functional) minds associated with knowledge, functional direct-knowledge, and determining have in all ways all objects.
+Sense-sphere `kiriya` minds associated with knowledge, functional direct-knowledge, and determining have in all ways all objects.
 
 Among the formless minds, the second and fourth have exalted objects.
 
-All the remaining exalted minds have informational concepts as objects.
+All the remaining exalted minds have `paññatti`s as objects.
 
-Supramundane minds have extinguishment as object.
+`lokuttara` minds have `nibbāna` as object.
 
 Twenty-five on the limited, six minds on the exalted.
 
-Twenty-one on conventions, eight on the sphere of extinguishment.
+Twenty-one on conventions, eight on the sphere of `nibbāna`.
 
-Twenty on what is free from the unsurpassed, five on what excludes the highest path and fruit, and six on all—there the compendium is sevenfold.  
+Twenty on what is free from the unsurpassed, five on what excludes the highest `magga` and fruit, and six on all—there the compendium is sevenfold.  
 #### `Vatthusaṅgaho` (Compendium of Bases)
 
 In the compendium of bases, bases are sixfold: eye, ear, nose, tongue, body, and `hadayavatthu` (heart-base).
@@ -291,19 +451,19 @@ In the form-world, however, the triad beginning with nose does not exist.
 
 In the formless-world, none of them exist at all.
 
-There, the five `viññāṇa` (consciousness) `dhātu` (components) occur invariably depending solely on the five sensitivity bases respectively.
+There, the five `viññāṇa` `dhātu`s (components) occur invariably depending solely on the five sensitivity bases respectively.
 
-The mind-component reckoned as five-door adverting and receiving occurs solely depending on the heart.
+The mind-component reckoned as five-door `āvajjana` and receiving occurs solely depending on the heart.
 
-Among the remaining reckoned as mind-consciousness component, investigating, great resultants, the pair of `paṭigha` (aversion) minds, the `paṭhamamagga` (first path), smile-producing, and `rūpāvacara` (form-sphere) minds occur solely depending on the heart.
+Among the remaining reckoned as mind-consciousness `dhātu`, investigating, great resultants, the pair of `paṭigha` (aversion) minds, the `paṭhamamagga` (first path), smile-producing, and `rūpāvacara` minds occur solely depending on the heart.
 
-The remaining `kusala` (wholesome), `akusala` (unwholesome), `kiriya` (functional), and unsurpassed minds occur either depending on it or not depending on it.
+The remaining `kusala`, `akusala`, `kiriya`, and unsurpassed minds occur either depending on it or not depending on it.
 
 Formless resultants occur solely without depending on the heart.
 
-Seven components are reckoned as depending on six bases in the `kāmāvacara` (sense-sphere), four depending on three bases in the form-sphere, and one component without base in the `arūpāvacara` (formless-sphere).
+Seven `dhātu`s are reckoned as depending on six bases in the `kāmāvacara`, four depending on three bases in the form-sphere, and one `dhātu` without base in the `arūpāvacara`.
 
-Thus without base dependent (on) in the formless component one dependent (on) reckoned.
+Thus without base dependent (on) in the formless `dhātu` one dependent (on) reckoned.
 
 Forty-three arise depending on a base, forty-two.
 
@@ -711,7 +871,7 @@ Nissāya ca anissāya, pākāruppā anissitā.
 1.1 Sampayuttā yathāyogaṁ, tepaññāsa sabhāvato.  
 🚹⨂①🔽(ta)(sampayutta) ⏏️(yathāyogaṁ) 🚺⨀①(tepaññāsā) 🚹⨀⑤🆎(sa+bhāva)  
 associated | according to fitness | fifty-three (53) | normal behaviour  
-Fifty-three phenomena of mind and mental factors, associated according to fitness by own-nature—now their compendium is appropriately set out purely by way of mind-arisings, according to feeling, root, function, door, object, and base.
+Fifty-three phenomena of mind and `cetasika`s (mental factors), associated according to fitness by own-nature—now their compendium is appropriately set out purely by way of mind-arisings, according to `vedanā` (feeling), root, function, door, object, and base.
 
 2.1 Cittacetasikā dhammā, tesaṁ dāni yathārahaṁ.  
 🚻⨂①🆎(citta+cetasika) 🚹⨂①(dhamma) *️⃣🤟🚹⨂④(ta) 🚻⨂①(da) ⏏️(yathārahaṁ)  
@@ -719,7 +879,7 @@ mind and mind states | phenomena | of those | now | according to fitness
 3.1 Vedanāhetuto kiccadvārālambaṇavatthuto.  
 🚺⨀①(vedanā) 🚹⨀⑤(hetu) 🚻⨀⓪(kicca) 🚻⨀⓪(dvāra) 🚻⨀⓪(ālambaṇa) 🚻⨀⑤(vatthu)  
 feeling | reason (for) | function | door | object | land  
-There, in the compendium of `vedanā` (feeling) first, feeling is threefold: pleasure, suffering, and neither-pain-nor-pleasure; by division into bodily pleasure, bodily pain, gladness, displeasure, and equanimity, however, it is fivefold.
+There, in the compendium of `vedanā` first, `vedanā` is threefold: pleasure, `dukkha` (suffering), and neither-pain-nor-pleasure; by division into bodily pleasure, bodily pain, gladness, `domanassa` (displeasure), and `upekkhā` (equanimity), however, it is fivefold.
 
 4.1 Cittuppādavaseneva, saṅgaho nāma nīyate.  
 🚹⨀⓪🆎(citta+uppāda) 🚹⨀③(vasa) ⏏️(eva) 🚹⨀①(saṅgaha) ⏏️(nāma) 🔵⨀🤟▶️(neti)  
@@ -731,7 +891,7 @@ This is the compendium by way of mind-arisings.
 5.1 Tattha vedanāsaṅgahe tāva tividhā vedanā sukhaṁ dukkhaṁ adukkhamasukhā ceti, sukhaṁ dukkhaṁ somanassaṁ domanassaṁ upekkhāti ca bhedena pana pañcadhā hoti.  
 ⏏️(tattha) 🚺⨀①(vedanā) 🚹⨂②(saṅgaha) ⏏️(tāva) 🚹⨂①🆎(ti+vidha) 🚺⨀①(vedanā) 🚻⨀①(sukha) 🚻⨀①(dukkha) 🚹⨂①🆎(adukkhaṁ+asukha) 🚹⨀⓪(cetī) 🚻⨀①(sukha) 🚻⨀①(dukkha) 🚻⨀①🆎(su+manassa) 🚻⨀①🆎(dur+manassa) 🔵⨀👆⏹(upeti) 🟢⨀🤟▶️(akkhāti) ⏏️(ca) 🚹⨀③(bheda) ⏏️(pana) ⏏️(pañcadhā) 🟢⨀🤟▶️(hoti)  
 therein | feeling | support | first | three kinds of | feeling | easy (on) | suffering | neutral | Cetī | easy (on) | suffering | (mental) pleasure | displeasure | comes | says | and | by division | however | fivefold | is  
-Therein feeling support first three kinds of feeling easy (on) `dukkhaṁ` (suffering) neutral Cetī easy (on) suffering (mental) pleasure `domanassaṁ` (displeasure) comes says and by division however fivefold is.
+Here `vedanā` support first three kinds of `vedanā` easy (on) `dukkha` neutral Cetī easy (on) `dukkha` (mental) pleasure `domanassa` comes says and by division however fivefold is.
 
 6.1 Tattha sukhasahagataṁ kusalavipākaṁ kāyaviññāṇamekameva, tathā dukkhasahagataṁ akusalavipākaṁ.  
 ⏏️(tattha) 🚻⨀①🆎(sukha+sahagata) 🚹⨀②🆎(kusala+vipāka) 🚻⨀①🆎(kāya+viññāṇa) *️⃣🤟🚻⨀①(eka) ⏏️(eva) ⏏️(tathā) 🚹⨀⓪(dukkha) 🚻⨀①🆎(saha+gata) 🚹⨀②🆎(akusala+vipāka)  
@@ -741,32 +901,32 @@ There, wholesome-resultant body-consciousness accompanied by pleasure is one alo
 7.1 Somanassasahagatacittāni pana lobhamūlāni cattāri, dvādasa kāmāvacarasobhanāni, sukhasantīraṇahasanāni ca dveti aṭṭhārasa kāmāvacarasomanassasahagatacittāni ceva paṭhamadutiyatatiyacatutthajjhānasaṅkhātāni catucattālīsa mahaggatalokuttaracittāni ceti dvāsaṭṭhividhāni bhavanti.  
 🚹⨀⓪🆎(somanassa+sahagata) 🚻⨂①(citta) ⏏️(pana) 🚹⨀⓪(lobha) 🚻⨂①(mūla) 🚻⨂①(catu) ⚧⨂①🆎(dve+dasa) 🚹⨀⓪🆎(kāma+avacara) 🚻⨂①(sobhana) 🚹⨀⓪(sukha) 🚻⨀⓪(santīraṇa) 🚻⨂①(hasana) ⏏️(ca) ?(dveti) ⚧⨂①🆎(aṭṭha+dasa) 🚹⨀⓪🆎(kāma+avacara) 🚹⨀⓪🆎(somanassa+sahagata) 🚻⨂①(citta) ⏏️(ca) ⏏️(eva) 🚹⨀⓪(paṭhama) 🚹⨀⓪🆎(dutiya+tatiya) 🚻⨀⓪🆎(catuttha+jhāna) 🚻⨂①🔽(ta)(saṅkhāta) 🚺⨀①🆎(catu+cattālīsā) 🚹⨀⓪🆎(mahā+gata) 🚻⨂①🆎(lokuttara+citta) 🚹⨀⓪(cetī) 🚻⨂①🆎(dvāsaṭṭhi+vidha) 🟢⨂🤟▶️(bhavati)  
 accompanied by mental pleasure | minds | however | greed | rooted | four (4) | twelve | sense-sphere | adorning | pleasure | investigating | laughter | and | two thus | eighteen | sense-sphere | accompanied by mental pleasure | minds | and | indeed | first | second or third | fourth mental disposition | reckoned | forty-four (44) | exalted | supramundane consciousness | Cetī | of sixty-two kinds | is  
-`Cittāni` (Minds) accompanied by gladness, however, are sixty-two kinds: eighteen sense-sphere minds accompanied by gladness—namely four `lobha` (greed)-rooted, twelve sense-sphere mind, and two (pleasure-investigating and smile-producing)—and forty-four exalted and supramundane minds reckoned as the first, second, third, and fourth `jhāna` (mental dispositions).
+`Cittāni` (Minds) accompanied by gladness, however, are sixty-two kinds: eighteen sense-sphere minds accompanied by gladness—namely four `lobha` (greed)-rooted, twelve sense-sphere mind, and two (pleasure-investigating and smile-producing)—and forty-four exalted and `lokuttara` (beyond the world) minds reckoned as the first, second, third, and fourth `jhāna`s (mental dispositions).
 
 8.1 Domanassasahagatacittāni pana dve paṭighasampayuttacittāneva.  
 🚹⨀⓪🆎(domanassa+sahagata) 🚻⨂①(citta) ⏏️(pana) ⚧⨂①(dvi) 🚻⨂⑥🆎(paṭighasampayutta+citta) ⏏️(eva)  
 accompanied by distress | minds | however | two | mind associated with aversion | indeed  
-`citta` (Minds) accompanied by displeasure, however, are solely the two minds associated with aversion.
+`citta` (Minds) accompanied by `domanassa`, however, are solely the two minds associated with aversion.
 
 9.1 Sesāni sabbānipi pañcapaññāsa upekkhāsahagatacittānevāti.  
 🚻⨂①(sesa) *️⃣🤟🚻⨂①(sabba) ⏏️(api) 🚺⨀①🆎(pañca+paññāsā) 🚹⨀⓪🆎(upekkhā+sahagata) 🚹⨂④(citta) ⏏️(eva) ⏏️(iti)  
 remaining | all | even | fifty-five | accompanied by equanimity | mind | indeed | thus  
-All the remaining fifty-five are solely minds accompanied by `upekkhā` (equanimity).
+All the remaining fifty-five are solely minds accompanied by `upekkhā`.
 
 10.1 Sukhaṁ dukkhamupekkhāti, tividhā tattha vedanā.  
 🚻⨀①(sukha) 🔵⨀👆⏹(dukkhamupeti) 🟢⨀🤟▶️(akkhāti) 🚹⨂①🆎(ti+vidha) ⏏️(tattha) 🚺⨀①(vedanā)  
 easy (on) | experiences suffering | says | three kinds of | therein | feeling  
-Pleasure, pain, and equanimity—there feeling is threefold.
+Pleasure, pain, and `upekkhā`—there `vedanā` is threefold.
 
 11.1 Somanassaṁ domanassamitibhedena pañcadhā.  
 🚻⨀①🆎(su+manassa) 🚻⨀⓪🆎(dur+manassa) ⏏️(iti) 🚹⨀③(bheda) ⏏️(pañcadhā)  
 (mental) pleasure | displeasure | thus | by division | fivefold  
-By division into gladness and displeasure, it is fivefold.
+By division into gladness and `domanassa`, it is fivefold.
 
 12.1 Sukhamekattha dukkhañca, domanassaṁ dvaye ṭhitaṁ.  
 🚹⨀⓪(sukha) 🚹⨀⓪🆎(eka+attha) ⏏️(dukkhaṁ) 🚻⨀①🆎(dur+manassa) 🚹⨀⑦(dvaya) 🚻⨀①🔽(ita)(ṭhita)  
 pleasure | having one meaning | suffering | displeasure | in a pair | stands  
-Pleasure stands in one, pain in one, and displeasure in two.
+Pleasure stands in one, pain in one, and `domanassa` in two.
 
 13.1 Dvāsaṭṭhīsu somanassaṁ, pañcapaññāsaketarā.  
 🚺⨂⑦🆎(dvi+saṭṭhi) 🚻⨀①🆎(su+manassa) ⚧⨂①(pañca) 🚹⨀⓪🆎(pañca+dasa) *️⃣🤟🚹⨂①(ka) 🚹⨀⓪🔽(anta)(taranta)  
@@ -778,12 +938,12 @@ Gladness in sixty-two, and the other in fifty-five.
 14.1 Hetusaṅgahe hetū nāma lobho doso moho alobho adoso amoho cāti chabbidhā bhavanti.  
 🚹⨀①(hetu) 🚹⨂②(saṅgaha) 🚹⨂①(hetu) ⏏️(nāma) 🚹⨀①(lobha) 🚹⨀①(dosa) 🚹⨀①(moha) 🚹⨀①🆎(na+lobha) 🚹⨀①🆎(na+dosa) 🚹⨀①🆎(na+moha) ⏏️(ca) 🚹⨂①🆎(chaḷ+vidha) 🟢⨂🤟▶️(bhavati)  
 reason (for) | support | reason (for) | by name | greed | hatred | delusion | non-greed | non-hatred | wisdom | and thus | six-fold | is  
-In the compendium of roots, roots are sixfold: greed, hatred, delusion, non-greed, non-hatred, and non-delusion.
+In the compendium of roots, roots are sixfold: `lobha`, hatred, `moha` (delusion), non-greed, non-hatred, and non-delusion.
 
 15.1 Tattha pañcadvārāvajjanadvipañcaviññāṇasampaṭicchanasantīraṇavoṭṭhabbanahasanavasena ahetukacittāni nāma.  
 ⏏️(tattha) 🚹⨂①🆎(pañca+dvāra) 🚻⨀⓪(vajjana) ?(dvi) ?(pañcaviññāṇa) 🚻⨀⓪(sampaṭicchana) 🚻⨀⓪(santīraṇa) 🚻⨀⓪(voṭṭhabbana) 🚻⨀⓪(hasana) 🚹⨀③(vasa) 🚹⨀⓪🔽(ka)🆎(ahetu+ka) 🚻⨂①(citta) ⏏️(nāma)  
 therein | five-door | adverting | two | fivefold consciousness | receiving | investigating | determining | laughter | by way of | rootless | minds | by name  
-There, by way of five-door adverting, the twofold fivefold consciousness, receiving, investigating, determining, and smile-producing, there are eighteen rootless minds.
+There, by way of five-door `āvajjana` (turning towards), the twofold fivefold `viññāṇa` (consciousness), receiving, investigating, determining, and smile-producing, there are eighteen rootless minds.
 
 16.1 Sesāni sabbānipi ekasattati cittāni sahetukāneva.  
 🚻⨂①(sesa) *️⃣🤟🚻⨂①(sabba) ⏏️(api) 🚺⨀①(ekasattati) 🚻⨂①(citta) 🚹⨂④🔽(ka)(sahetuka) ⏏️(eva)  
@@ -793,7 +953,7 @@ All the remaining seventy-one minds are exclusively rooted.
 17.1 Tatthāpi dve momūhacittāni ekahetukāni.  
 ⏏️(tattha) ⚧⨂①(dvi) 🚹⨀⓪(momūha) 🚻⨂①(citta) *️⃣🤟🚻⨀⓪(eka) 🚻⨂①🔽(ka)(hetuka)  
 there | two | sheer delusion | minds | one | having a cause  
-Among those too, the two minds of sheer delusion are one-rooted.
+Among those too, the two minds of sheer `moha` are one-rooted.
 
 18.1 Sesāni dasa akusalacittāni ceva ñāṇavippayuttāni dvādasa kāmāvacarasobhanāni ceti dvāvīsati dvihetukacittāni.  
 🚻⨂①(sesa) ⚧⨂①(dasa) 🚻⨂①(akusalacitta) ⏏️(ca) ⏏️(eva) 🚻⨂①(ñāṇavippayutta) ⚧⨂①🆎(dve+dasa) 🚹⨀⓪🆎(kāma+avacara) 🚻⨂①(sobhana) 🚹⨀⓪(cetī) 🚺⨀①🆎(dvi+vīsati) 🚹⨀⓪🆎(dvi+hetuka) 🚻⨂①(citta)  
@@ -803,12 +963,12 @@ The remaining ten unwholesome minds and the twelve sense-sphere minds dissociate
 19.1 Dvādasa ñāṇasampayuttakāmāvacarasobhanāni ceva pañcatiṁsa mahaggatalokuttaracittāni ceti sattacattālīsa tihetukacittānīti.  
 ⚧⨂①🆎(dve+dasa) 🚹⨀⓪🆎(ñāṇa+sampayutta) 🚹⨀⓪🆎(kāma+avacara) 🚻⨂①(sobhana) ⏏️(ca) ⏏️(eva) ⚧⨂①(pañca) 🚹⨀⓪🆎(ti+dasa) 🚹⨀⓪🆎(mahā+gata) 🚻⨂①🆎(lokuttara+citta) 🚹⨀⓪(cetī) 🚹⨀⓪🔽(ta)(satta) 🚺⨀①🆎(catu+dasa) 🚹⨀⓪🆎(ti+hetuka) 🚹⨂④(citta) ⏏️(iti)  
 twelve | associated with knowledge | sense-sphere | adorning | and | indeed | five | thirty | exalted | supramundane consciousness | Cetī | seven | forty | having three causes | mind | thus  
-The twelve sense-sphere minds associated with knowledge and the thirty-five exalted and supramundane minds make forty-seven three-rooted minds.
+The twelve sense-sphere minds associated with knowledge and the thirty-five exalted and `lokuttara` minds make forty-seven three-rooted minds.
 
 20.1 Lobho doso ca moho ca,  
 🚹⨀①(lobha) 🚹⨀①(dosa) ⏏️(ca) 🚹⨀①(moha) ⏏️(ca)  
 greed | hatred | and | delusion | and  
-Greed, hatred, and delusion.
+`lobha`, hatred, and `moha`.
 
 21.1 Hetū akusalā tayo;  
 🚹⨂①(hetu) 🚹⨂①🆎(na+kusala) 🚹⨂①(ti)  
@@ -839,22 +999,22 @@ having two causes | reckoned | seven | forty | having three causes
 24.1 Kiccasaṅgahe kiccāni nāma paṭisandhibhavaṅgāvajjanadassanasavanaghāyanasāyanaphusanasampaṭicchanasantīraṇavoṭṭhabbanajavanatadārammaṇacutivasena cuddasavidhāni bhavanti.  
 🚻⨀⓪(kicca) 🚹⨂②(saṅgaha) 🚻⨂①(kicca) ⏏️(nāma) 🚺⨀①(paṭisandhi) 🚻⨂①🆎(bhava+aṅga) 🚻⨀⓪(vajjana) 🚻⨀⓪(dassana) 🚻⨀⓪(savana) 🟢⨀🤘⏹(ghāyati) 🟢⨀🤘▶️(natthi) 🚻⨀⓪(ayana) 🚻⨀⓪(phusana) 🚻⨀⓪(sampaṭicchana) 🚻⨀⓪(santīraṇa) 🚻⨀⓪(voṭṭhabbana) 🚹⨀⓪(javana) 🚹⨀⓪🆎(tad+ārammaṇa) 🚺⨀①(cuti) 🚹⨀③(vasa) 🚹⨀⓪🆎(catu+dasama) 🚻⨂①(vidha) 🟢⨂🤟▶️(bhavati)  
 function | support | functions | by name | relinking | life-continuum consciousness | adverting | sight | hearing ability | smells | is not | going | touching | receiving | investigating | determining | impulsion | registration | passing away | by way of | fourteen | of the kind | is  
-In the compendium of functions, functions are fourteenfold: relinking, life-continuum, adverting, seeing, hearing, smelling, tasting, touching, receiving, investigating, determining, impulsion, registration, and passing away.
+In the compendium of functions, functions are fourteenfold: relinking, life-continuum, `āvajjana`, seeing, hearing, smelling, tasting, touching, receiving, investigating, determining, `javana` (movement or pulse of perception), registration, and passing away.
 
 25.1 Paṭisandhibhavaṅgāvajjanapañcaviññāṇaṭhānādivasena pana tesaṁ dasadhā ṭhānabhedo veditabbo.  
 🚺⨀①(paṭisandhi) 🚻⨂①🆎(bhava+aṅga) 🚻⨀⓪(vajjana) ?(pañcaviññāṇa) 🚻⨂①(ṭhāna) 🚻⨀③(divasa) ⏏️(pana) *️⃣🤟🚹⨂④(ta) ⏏️(dasadhā) 🚻⨀⓪(ṭhāna) 🚹⨀①(bheda) 🚹⨀①🔽(tabba)(veditabba)  
 relinking | life-continuum consciousness | adverting | fivefold consciousness | (physical) place | day | however | of those | tenfold | (physical) place | division | can be known  
-By way of the stages of relinking, life-continuum, adverting, fivefold consciousness, and so on, however, their division of stages should be understood as tenfold.
+By way of the stages of relinking, life-continuum, `āvajjana`, fivefold `viññāṇa`, and so on, however, their division of stages should be understood as tenfold.
 
 26.1 Tattha dve upekkhāsahagatasantīraṇāni ceva aṭṭha mahāvipākāni ca nava rūpārūpavipākāni ceti ekūnavīsati cittāni paṭisandhibhavaṅgacutikiccāni nāma.  
 ⏏️(tattha) ⚧⨂①(dvi) 🚹⨀⓪🆎(upekkhā+sahagata) 🚻⨂①(santīraṇa) ⏏️(ca) ⏏️(eva) ⚧⨂①(aṭṭha) 🚹⨀①(mahanta) 🚻⨂①(vipāka) ⏏️(ca) 🚹⨀⓪(nava) 🚹⨀⓪🆎(rūpa+arūpa) 🚻⨂①(vipāka) 🚹⨀⓪(cetī) 🚺⨀①🆎(ekūna+vīsati) 🚻⨂①(citta) 🚺⨀①(paṭisandhi) 🚻⨀⓪🆎(bhava+aṅga) 🚺⨀①(cuti) 🚻⨂①(kicca) ⏏️(nāma)  
 therein | two | accompanied by equanimity | inspection | and | indeed | eight | great | resultants | and | new | with form and formless | resultants | Cetī | nineteen | minds | relinking | life-continuum | passing away | functions | by name  
-There, nineteen minds—the two investigating minds accompanied by equanimity, the eight great resultants, and the nine form-sphere and formless-sphere resultants—perform the functions of relinking, life-continuum, and passing away.
+There, nineteen minds—the two investigating minds accompanied by `upekkhā`, the eight great resultants, and the nine form-sphere and formless-sphere resultants—perform the functions of relinking, life-continuum, and passing away.
 
 27.1 Āvajjanakiccāni pana dve.  
 🚻⨀⓪(āvajjana) 🚻⨂①(kicca) ⏏️(pana) ⚧⨂①(dvi)  
 adverting | functions | however | two  
-Two perform the function of adverting.
+Two perform the function of `āvajjana`.
 
 28.1 Tathā dassanasavanaghāyanasāyanaphusanasampaṭicchanakiccāni ca.  
 ⏏️(tathā) 🚻⨀⓪(dassana) 🚻⨀⓪(savana) 🟢⨀🤘⏹(ghāyati) 🟢⨀🤘▶️(natthi) 🚻⨀⓪(ayana) 🚻⨀⓪(phusana) 🚻⨀⓪(sampaṭicchana) 🚻⨂①(kicca) ⏏️(ca)  
@@ -869,12 +1029,12 @@ Three perform the function of investigating.
 30.1 Manodvārāvajjanameva pañcadvāre voṭṭhabbanakiccaṁ sādheti.  
 🚻⨂①🆎(mano+dvāra) 🚻⨀①(vajjana) ⏏️(eva) 🚹⨂②🆎(pañca+dvāra) 🚻⨀⓪(voṭṭhabbana) 🚻⨀①(kicca) 🟠⨀🤟▶️(√sādh)  
 mind-door | avoidance, shunning | indeed | with five doors | determining | obligation | acts successfully  
-Mind-door adverting itself accomplishes the function of determining at the five doors.
+Mind-door `āvajjana` itself accomplishes the function of determining at the five doors.
 
 31.1 Āvajjanadvayavajjitāni kusalākusalaphalakiriyacittāni pañcapaññāsa javanakiccāni.  
 🚻⨀⓪(āvajjana) 🚹⨀⓪(dvaya) 🚻⨂①🔽(ita)(vajjita) 🚹⨀⓪🆎(kusala+akusala) 🚻⨀⓪(phala) 🚻⨂①(kiriyacitta) 🚺⨀①🆎(pañca+paññāsā) 🚹⨀⓪(javana) 🚻⨂①(kicca)  
 adverting | twofold | devoid (of) | skilful and unskilful | fruit | functional minds | fifty-five | impulsion | functions  
-Fifty-five wholesome, unwholesome, `phala` (fruit), and functional minds excluding the pair of advertings perform the function of impulsion.
+Fifty-five wholesome, unwholesome, `phala` (fruit), and functional minds excluding the pair of advertings perform the function of `javana`.
 
 32.1 Aṭṭha mahāvipākāni ceva santīraṇattayañceti ekādasa tadārammaṇakiccāni.  
 ⚧⨂①(aṭṭha) 🚹⨀①(mahanta) 🚻⨂①(vipāka) ⏏️(ca) ⏏️(eva) 🚻⨀⓪(santīraṇa) 🚻⨀①(taya) ⏏️(ca) ⏏️(iti) ⚧⨂①🆎(eka+dasa) 🚹⨀⓪🆎(tad+ārammaṇa) 🚻⨂①(kicca)  
@@ -884,7 +1044,7 @@ Eleven—the eight great resultants and the triad of investigating minds—perfo
 33.1 Tesu pana dve upekkhāsahagatasantīraṇacittāni paṭisandhibhavaṅgacutitadārammaṇasantīraṇavasena pañcakiccāni nāma.  
 *️⃣🤟🚹⨂⑦(ta) ⏏️(pana) ⚧⨂①(dvi) 🚹⨀⓪🆎(upekkhā+sahagata) 🚻⨀⓪(santīraṇa) 🚻⨂①(citta) 🚺⨀①(paṭisandhi) 🚻⨀⓪🆎(bhava+aṅga) 🚺⨀①(cuti) 🚹⨀⓪🆎(tad+ārammaṇa) 🚻⨀⓪(santīraṇa) 🚹⨀③(vasa) ⚧⨂①(pañca) 🚻⨂①(kicca) ⏏️(nāma)  
 in those | however | two | accompanied by equanimity | investigating | minds | relinking | life-continuum | passing away | registration | investigating | by way of | five | functions | by name  
-Among these, the two investigating minds accompanied by equanimity perform five functions: relinking, life-continuum, passing away, registration, and investigating.
+Among these, the two investigating minds accompanied by `upekkhā` perform five functions: relinking, life-continuum, passing away, registration, and investigating.
 
 34.1 Mahāvipākāni aṭṭha paṭisandhibhavaṅgacutitadārammaṇavasena catukiccāni nāma.  
 🚹⨀①(mahanta) 🚻⨂①(vipāka) ⚧⨂①(aṭṭha) 🚺⨀①(paṭisandhi) 🚻⨀⓪🆎(bhava+aṅga) 🚺⨀①(cuti) *️⃣🤟🚻⨀①(ta) ⏏️(ārammaṇavasena) ?(catu) 🚻⨂①(kicca) ⏏️(nāma)  
@@ -904,12 +1064,12 @@ Gladness-investigating performs two functions: investigating and registration.
 37.1 Tathā voṭṭhabbanaṁ voṭṭhabbanāvajjanavasena.  
 ⏏️(tathā) 🚻⨀①(voṭṭhabbana) 🚻⨂①(voṭṭhabbana) 🚻⨀⓪(vajjana) 🚹⨀③(vasa)  
 likewise | (abhi) determining | (abhi) determining | adverting | by way of  
-Likewise determining performs two functions: determining and adverting.
+Likewise determining performs two functions: determining and `āvajjana`.
 
 38.1 Sesāni pana sabbānipi javanamanodhātuttikadvipañcaviññāṇāni yathāsambhavamekakiccānīti.  
 🚻⨂①(sesa) ⏏️(pana) *️⃣🤟🚻⨂①(sabba) ⏏️(api) 🚹⨀⓪(javana) 🚺⨀①🆎(mano+dhātu) 🚹⨀⓪🔽(ka)(tika) ?(dvi) 🚻⨂①(pañcaviññāṇāni) 🚻⨀①🆎(yathā+sambhava) *️⃣🤟🚻⨀⓪(eka) 🚻⨂⑥(kicca) ⏏️(iti)  
 remaining | however | all | even | impulsion | mind | three-fold | two | five consciousnesses, eye, ear, nose, tongue, and body consciousness | relevant | one | obligation | thus  
-All the remaining—impulsion, the mind-component triad, and the twofold fivefold consciousness—perform one function each as appropriate.
+All the remaining—`javana`, the mind-component triad, and the twofold fivefold `viññāṇa`—perform one function each as appropriate.
 
 39.1 Paṭisandhādayo nāma, kiccabhedena cuddasa.  
 🚺⨀①(paṭisandhi) 🚹⨂①(ādi) ⏏️(nāma) 🚻⨀⓪(kicca) 🚹⨀③(bheda) 🚹⨀⓪🆎(catu+dasama)  
@@ -956,12 +1116,12 @@ The mind-door, however, is called the life-continuum.
 47.1 Tattha pañcadvārāvajjanacakkhuviññāṇasampaṭicchanasantīraṇavoṭṭhabbanakāmāvacarajavanatadārammaṇavasena chacattālīsa cittāni cakkhudvāre yathārahaṁ uppajjanti, tathā pañcadvārāvajjanasotaviññāṇādivasena sotadvārādīsupi chacattālīseva bhavantīti sabbathāpi pañcadvāre catupaññāsa cittāni kāmāvacarāneva.  
 ⏏️(tattha) 🚹⨂①🆎(pañca+dvāra) 🚻⨀⓪(vajjana) 🚻⨀⓪🆎(cakkhu+viññāṇa) 🚻⨀⓪(sampaṭicchana) 🚻⨀⓪(santīraṇa) 🚻⨀⓪(voṭṭhabbana) 🚹⨀⓪🆎(kāma+avacara) 🚹⨀⓪(javana) *️⃣🤟🚻⨀①(ta) ⏏️(ārammaṇavasena) 🚺⨀①🆎(cha+cattālīsā) 🚻⨂①(citta) 🚻⨂②🆎(cakkhu+dvāra) ⏏️(yathārahaṁ) 🟢⨂🤟▶️(uppajjati) ⏏️(tathā) 🚹⨂①🆎(pañca+dvāra) 🚻⨀⓪(vajjana) 🚻⨂①🆎(sota+viññāṇa) 🚻⨀③(divasa) 🚻⨀⓪🆎(sota+dvāra) 🚹⨂⑦(ādi) ⏏️(api) 🚺⨀①🆎(cha+cattālīsā) ⏏️(eva) 🟢⨂🤟▶️(bhavati) ⏏️(iti) ⏏️(sabbathā) 🚹⨂②🆎(pañca+dvāra) 🚺⨀①🆎(catu+paññāsā) 🚻⨂①(citta) 🚹⨂④🆎(kāma+avacara) ⏏️(eva)  
 therein | five-door | adverting | seeing | receiving | investigating | determining | sense-sphere | impulsion | that | due to the object | forty-six (46) | minds | eye door | according to fitness | appears | likewise | five-door | adverting | hearing | day | ear door | first | even | forty-six (46) | indeed | is | thus | in all ways | with five doors | fifty-four | minds | related to the realm of sense desire | indeed  
-There, forty-six minds arise appropriately at the eye-door by way of five-door adverting, eye-consciousness, receiving, investigating, determining, sense-sphere impulsion, and registration; likewise at the ear-door and the rest there are forty-six each by way of five-door adverting, ear-consciousness, and so on—thus in all ways fifty-four sense-sphere minds alone occur at the five doors.
+There, forty-six minds arise appropriately at the eye-door by way of five-door `āvajjana`, eye-consciousness, receiving, investigating, determining, sense-sphere `javana`, and registration; likewise at the ear-door and the rest there are forty-six each by way of five-door `āvajjana`, ear-consciousness, and so on—thus in all ways fifty-four sense-sphere minds alone occur at the five doors.
 
 48.1 Manodvāre pana manodvārāvajjanapañcapaññāsajavanatadārammaṇavasena sattasaṭṭhi cittāni bhavanti.  
 🚻⨂②🆎(mano+dvāra) ⏏️(pana) 🚻⨂①🆎(mano+dvāra) 🚻⨀⓪(vajjana) 🚺⨀①🆎(pañca+paññāsā) 🚹⨀⓪(javana) *️⃣🤟🚻⨀①(ta) ⏏️(ārammaṇavasena) 🚺⨀①(sattasaṭṭhi) 🚻⨂①(citta) 🟢⨂🤟▶️(bhavati)  
 mind door | however | mind-door | adverting | fifty-five | impulsion | that | due to the object | sixty-seven (67) | minds | is  
-At the mind-door, however, there are sixty-seven minds by way of mind-door adverting, fifty-five impulsions, and registration.
+At the mind-door, however, there are sixty-seven minds by way of mind-door `āvajjana`, fifty-five `javana`s, and registration.
 
 49.1 Ekūnavīsati paṭisandhibhavaṅgacutivasena dvāravimuttāni.  
 🚺⨀①🆎(ekūna+vīsati) 🚺⨀①(paṭisandhi) 🚻⨀⓪🆎(bhava+aṅga) 🚺⨀①(cuti) 🚹⨀③(vasa) 🚻⨀⓪(dvāra) 🚻⨂①🔽(ta)(vimutta)  
@@ -971,7 +1131,7 @@ Nineteen are door-freed by way of relinking, life-continuum, and passing away.
 50.1 Tesu pana pañcaviññāṇāni ceva mahaggatalokuttarajavanāni ceti chattiṁsa yathārahamekadvārikacittāni nāma.  
 *️⃣🤟🚹⨂⑦(ta) ⏏️(pana) 🚻⨂①(pañcaviññāṇāni) ⏏️(ca) ⏏️(eva) 🚹⨀⓪🆎(mahā+gata) 🚹⨀⓪🆎(loka+uttara) 🚻⨂①(javana) 🚹⨀⓪(cetī) 🚺⨀①🆎(chaḷ+tiṁsā) 🟢⨂🤘⏹(yāti) 🚻⨀①(araha) *️⃣🤟🚻⨀⓪(eka) 🚹⨀⓪(dvārika) 🚻⨂①(citta) ⏏️(nāma)  
 in those | however | five consciousnesses, eye, ear, nose, tongue, and body consciousness | and | indeed | exalted | supramundane | fast | Cetī | thirty-six | goes | worthy (of) | one | belonging to a gate | minds | by name  
-Among these, thirty-six—the ten fivefold consciousnesses and the twenty-six exalted and supramundane impulsions—are appropriately one-door minds.
+Among these, thirty-six—the ten fivefold consciousnesses and the twenty-six exalted and `lokuttara` `javana`s—are appropriately one-door minds.
 
 51.1 Manodhātuttikaṁ pana pañcadvārikaṁ.  
 🚺⨀①🆎(mano+dhātu) 🚻⨀①🔽(ka)(tika) ⏏️(pana) ?(pañcadvārikaṁ)  
@@ -981,12 +1141,12 @@ The mind-component triad is five-door.
 52.1 Sukhasantīraṇavoṭṭhabbanakāmāvacarajavanāni chadvārikacittāni.  
 🚹⨀⓪(sukha) 🚻⨀⓪(santīraṇa) 🚻⨀⓪(voṭṭhabbana) 🚹⨀⓪🆎(kāma+avacara) 🚻⨂①(javana) 🚹⨀⓪(chadvārika) 🚻⨂①(citta)  
 pleasure | investigating | determining | sense-sphere | fast | belonging to the six doors of the senses | minds  
-Pleasure-investigating, determining, and sense-sphere impulsions are six-door minds.
+Pleasure-investigating, determining, and sense-sphere `javana`s are six-door minds.
 
 53.1 Upekkhāsahagatasantīraṇamahāvipākāni chadvārikāni ceva dvāravimuttāni ca.  
 🚹⨀⓪🆎(upekkhā+sahagata) 🚻⨀⓪(santīraṇa) 🚹⨀①(mahanta) 🚻⨂①(vipāka) 🚻⨂①(chadvārika) ⏏️(ca) ⏏️(eva) 🚻⨀⓪(dvāra) 🚻⨂①🔽(ta)(vimutta) ⏏️(ca)  
 accompanied by equanimity | investigating | great | resultants | belonging to the six doors of the senses | and | indeed | door | freed | and  
-Investigating accompanied by equanimity and the great resultants are both six-door and door-freed.
+Investigating accompanied by `upekkhā` and the great resultants are both six-door and door-freed.
 
 54.1 Mahaggatavipākāni dvāravimuttānevāti.  
 🚹⨀⓪🆎(mahā+gata) 🚻⨂①(vipāka) 🚻⨀⓪(dvāra) 🚻⨂①🔽(ta)(vimutta) ⏏️(eva) ⏏️(iti)  
@@ -1022,17 +1182,17 @@ In the compendium of objects, objects are sixfold: visible-form object, sound ob
 59.1 Tattha rūpameva rūpārammaṇaṁ, tathā saddādayo saddārammaṇādīni.  
 ⏏️(tattha) 🚻⨀①(rūpa) ⏏️(eva) 🚻⨀①🆎(rūpa+ārammaṇa) ⏏️(tathā) 🚹⨂①(sadda) 🚹⨀①(ayas) 🚻⨀⓪🆎(sadda+ārammaṇa) 🚻⨂①(ādi)  
 therein | form | indeed | based on form | likewise | sound | method | auditory object | first  
-There, visible `rūpaṁ` (form) itself is the visible-form object; likewise sound and the rest are the sound object and so on.
+There, visible `rūpa` (form) itself is the visible-form object; likewise sound and the rest are the sound object and so on.
 
 60.1 Dhammārammaṇaṁ pana pasādasukhumarūpacittacetasikanibbānapaññattivasena chadhā saṅgayhati.  
 🚻⨀①🆎(dhamma+ārammaṇa) ⏏️(pana) 🚹⨀⓪(pasāda) 🚻⨀⓪🆎(sukhuma+rūpa) 🚻⨀⓪🆎(citta+cetasika) 🚻⨀⓪(nibbāna) ⏏️(paññattivasena) ⏏️(chadhā) 🚹⨀⓪🔽(ya)(saṅgayha) ⏏️(iti)  
 based on mental phenomena | however | inspiration | subtle form | mind and mind states | extinguishment | due to teaching | in six ways | should be included | thus  
-The phenomenon object, however, is included sixfold by way of sensitivity, subtle form, mind, `cetasika` (mental factor), `nibbāna` (extinguishment), and informational concept.
+The phenomenon object, however, is included sixfold by way of sensitivity, subtle `rūpa`, mind, `cetasika`, `nibbāna` (extinguishment), and `paññatti` (informational concept).
 
 61.1 Tattha cakkhudvārikacittānaṁ sabbesampi rūpameva ārammaṇaṁ, tañca paccuppannaṁ.  
 ⏏️(tattha) 🚻⨀①(cakkhu) 🚹⨀⓪(dvārika) 🚹⨂④(citta) *️⃣🤟🚹⨂④(sabba) 🚻⨀①(rūpa) ⏏️(eva) 🚻⨀①(ārammaṇa) *️⃣🤟🚻⨀①(ta) ⏏️(ca) 🚻⨀①🔽(na)(paccuppanna)  
 therein | eye | belonging to a gate | mind | for all | form | indeed | base | it | and | present  
-There, for all eye-door minds, visible form alone is the object, and that is present;
+There, for all eye-door minds, visible `rūpa` alone is the object, and that is present;
 
 61.2 Tathā sotadvārikacittādīnampi saddādīni, tāni ca paccuppannāniyeva.  
 ⏏️(tathā) 🚹⨀⓪(sota) 🚹⨀⓪(dvārika) 🚹⨀⓪(citta) 🚻⨀①(ādīna) ⏏️(api) 🚹⨀⓪(sadda) 🚻⨂①(ādi) *️⃣🤟🚻⨂①(ta) ⏏️(ca) 🚻⨂①🔽(na)(paccuppanna) ⏏️(eva)  
@@ -1047,17 +1207,17 @@ For mind-door minds, however, all six kinds—present, past, future, and timeles
 63.1 Dvāravimuttānañca paṭisandhibhavaṅgacutisaṅkhātānaṁ chabbidhampi yathāsambhavaṁ yebhuyyena bhavantare chadvāraggahitaṁ paccuppannamatītaṁ paññattibhūtaṁ vā kammakammanimittagatinimittasammataṁ ārammaṇaṁ hoti.  
 🚻⨀⓪(dvāra) 🚹⨂④🔽(ta)(vimutta) ⏏️(ca) 🚺⨀①(paṭisandhi) 🚻⨀⓪🆎(bhava+aṅga) 🚺⨀①(cuti) 🚹⨂④🔽(ta)(saṅkhāta) 🚻⨀①🆎(chaḷ+vidha) ⏏️(api) 🚻⨀①🆎(yathā+sambhava) 🚹⨀③🆎(ye+bhuyya) 🚻⨂②(bhavantara) 🚹⨀⓪🆎(cha+dvāra) 🚻⨀①🔽(ita)(gahita) 🚹⨀⓪🔽(na)(paccuppanna) 🚻⨀①🔽(ta)(atīta) 🚺⨀①(paññatti) 🚻⨀①🔽(ta)(bhūta) ⏏️(vā) 🚻⨀①(kamma) 🚻⨀①(kamma) 🚻⨀⓪(nimitta) 🚺⨀①(gati) 🚻⨀⓪(nimitta) 🚻⨀①🔽(ta)(sammata) 🚻⨀①(ārammaṇa) 🟢⨀🤟▶️(hoti)  
 door | freed | and | relinking | life-continuum | passing away | reckoned | six-fold | even | relevant | whichever is more | another existence | with six entrances | got | present | past | informational concept | existing | or | action | action | mark | going | mark | considered as | base | is  
-And for the door-freed minds reckoned as relinking, life-continuum, and passing away, all six kinds as possible—mostly grasped at the six doors in the previous `bhava` (existence), present, past, or an informational concept—termed `kamma` (action), sign of action, or sign of destiny, are the object.
+And for the door-freed minds reckoned as relinking, life-continuum, and passing away, all six kinds as possible—mostly grasped at the six doors in the previous `bhava` (existence), present, past, or an `paññatti`—termed `kamma` (action), sign of action, or sign of destiny, are the object.
 
 64.1 Tesu cakkhuviññāṇādīni yathākkamaṁ rūpādiekekārammaṇāneva.  
 *️⃣🤟🚹⨂⑦(ta) 🚻⨀⓪🆎(cakkhu+viññāṇa) 🚻⨂①(ādi) ⏏️(yathākkamaṁ) 🚹⨀①(rū) ⏏️(api) 🚹⨀①(ādi) 🚺⨀①🆎(eka+eka) *️⃣🤟🚺⨀①(ka) 🚹⨀⓪🔽(ya)(ramma) 🚹⨂⑥(ṇa)  
 in those | seeing | first | in order | the sound rū | even | first | one by one | what? | charming | (gram) indicatory letter ṇ  
-Among these, eye-consciousness and the rest have respectively one object each beginning with visible form.
+Among these, eye-consciousness and the rest have respectively one object each beginning with visible `rūpa`.
 
 65.1 Manodhātuttikaṁ pana rūpādipañcārammaṇaṁ.  
 🚺⨀①🆎(mano+dhātu) 🚻⨀①🔽(ka)(tika) ⏏️(pana) ?(rūpādipañcārammaṇaṁ)  
 mind | three-fold | however | rūpādipañcārammaṇaṁ  
-The mind-component triad has the five objects beginning with visible form.
+The mind-component triad has the five objects beginning with visible `rūpa`.
 
 66.1 Sesāni kāmāvacaravipākāni hasanacittañceti sabbathāpi kāmāvacarārammaṇāneva.  
 🚻⨂①(sesa) 🚹⨀⓪🆎(kāma+avacara) 🚻⨂①(vipāka) 🚻⨀⓪(hasana) 🚻⨀①(citta) ⏏️(ca) ⏏️(iti) ⏏️(sabbathā) 🚹⨀⓪🆎(kāma+avacara) 🚻⨂⑥(ārammaṇa) ⏏️(eva)  
@@ -1067,12 +1227,12 @@ The remaining sense-sphere resultants and the smile-producing mind have in all w
 67.1 Akusalāni ceva ñāṇavippayuttakāmāvacarajavanāni ceti lokuttaravajjitasabbārammaṇāni.  
 🚻⨂①🆎(na+kusala) ⏏️(ca) ⏏️(eva) 🚹⨀⓪(ñāṇavippayutta) 🚹⨀⓪🆎(kāma+avacara) 🚻⨂①(javana) 🚹⨀⓪(cetī) 🚹⨀⓪🆎(loka+uttara) 🚹⨀⓪🔽(ita)(vajjita) 🚻⨂①🆎(sabba+ārammaṇa)  
 (of a person or animal) unskilful | and | indeed | devoid of knowledge | sense-sphere | fast | Cetī | supramundane | excluding | all sense fields  
-The unwholesome minds and the sense-sphere impulsions dissociated from knowledge have all objects excluding the supramundane.
+The unwholesome minds and the sense-sphere `javana`s dissociated from knowledge have all objects excluding the `lokuttara`.
 
 68.1 Ñāṇasampayuttakāmāvacarakusalāni ceva pañcamajjhānasaṅkhātaṁ abhiññākusalañceti arahattamaggaphalavajjitasabbārammaṇāni.  
 🚹⨀⓪🆎(ñāṇa+sampayutta) 🚻⨂①🆎(kāmāvacara+kusala) ⏏️(ca) ⏏️(eva) 🚹⨀⓪(pañcama) 🚻⨀⓪(jhāna) 🚻⨀①🔽(ta)(saṅkhāta) 🚺⨀①(abhiññā) 🚻⨀①(kusala) ⏏️(ca) ⏏️(iti) 🚹⨀⓪🆎(arahatta+magga) 🚻⨀⓪(phala) 🚹⨀⓪🔽(ita)(vajjita) 🚻⨂①🆎(sabba+ārammaṇa)  
 associated with knowledge | wholesome action in the realm of sensual desire | and | indeed | fifth | mental disposition | reckoned | experiential understanding | wholesome | and | thus | liberated state path | fruit | excluding | all sense fields  
-Sense-sphere wholesome minds associated with knowledge and wholesome `abhiññā` (experiential understanding) reckoned as the fifth mental disposition have all objects excluding the liberated-state `magga` (path) and fruit.
+Sense-sphere wholesome minds associated with knowledge and wholesome `abhiññā` (experiential understanding) reckoned as the fifth `jhāna` have all objects excluding the liberated-state `magga` (path) and fruit.
 
 69.1 Ñāṇasampayuttakāmāvacarakiriyāni ceva kiriyābhiññāvoṭṭhabbanañceti sabbathāpi sabbārammaṇāni.  
 🚹⨀⓪🆎(ñāṇa+sampayutta) 🚹⨀⓪🆎(kāma+avacara) 🚻⨂①(kiriya) ⏏️(ca) ⏏️(eva) 🚺⨂③(kiriyā) 🚺⨀①(aññā) 🚻⨀①(voṭṭhabbana) ⏏️(ca) ⏏️(iti) ⏏️(sabbathā) 🚻⨂①🆎(sabba+ārammaṇa)  
@@ -1087,12 +1247,12 @@ Among the formless minds, the second and fourth have exalted objects.
 71.1 Sesāni mahaggatacittāni sabbānipi paññattārammaṇāni.  
 🚻⨂①(sesa) 🚹⨀⓪🆎(mahā+gata) 🚻⨂①(citta) *️⃣🤟🚻⨂①(sabba) ⏏️(api) 🚹⨀⓪🔽(ta)(paññatta) 🚻⨂①(ārammaṇa)  
 remaining | exalted | minds | all | even | prepared | base  
-All the remaining exalted minds have informational concepts as objects.
+All the remaining exalted minds have `paññatti`s as objects.
 
 72.1 Lokuttaracittāni nibbānārammaṇānīti.  
 🚻⨂①🆎(lokuttara+citta) 🚹⨂④🆎(nibbāna+ārammaṇa) ⏏️(iti)  
 supramundane consciousness | with extinguishment as a basis | thus  
-Supramundane minds have extinguishment as object.
+`lokuttara` minds have `nibbāna` as object.
 
 73.1 Pañcavīsa parittamhi, cha cittāni mahaggate.  
 🚹⨀⓪🆎(pañca+vīsā) 🚹⨀⑦🔽(ta)(paritta) ⚧⨂①(cha) 🚻⨂①(citta) 🚹⨀⑦🆎(mahā+gata)  
@@ -1102,7 +1262,7 @@ Twenty-five on the limited, six minds on the exalted.
 74.1 Ekavīsati vohāre, aṭṭha nibbānagocare.  
 🚺⨀①🆎(eka+vīsati) 🚹⨂②(vohāra) ⚧⨂①(aṭṭha) 🚻⨀⓪(nibbāna) 🚹⨂②🆎(go+cara)  
 twenty-one | verbal expression | eight | extinguishment | food  
-Twenty-one on conventions, eight on the sphere of extinguishment.
+Twenty-one on conventions, eight on the sphere of `nibbāna`.
 
 75.1 Vīsānuttaramuttamhi, aggamaggaphalujjhite;  
 🚺⨀①🆎(dvi+dasa) 🚹⨀⓪🔽(tara)🆎(na+uttara) 🚹⨀⑦🔽(ta)(mutta) 🚹⨀⓪🆎(agga+agga) 🚻⨀⓪(phala) 🚹⨂②🔽(ita)(ujjhita)  
@@ -1138,17 +1298,17 @@ In the formless-world, none of them exist at all.
 80.1 Tattha pañcaviññāṇadhātuyo yathākkamaṁ ekantena pañca pasādavatthūni nissāyeva pavattanti.  
 ⏏️(tattha) ⚧⨂①(pañca) 🚺⨂①🆎(viññāṇa+dhātu) ⏏️(yathākkamaṁ) 🚹⨀③🆎(eka+anta) ⚧⨂①(pañca) 🚹⨀⓪(pasāda) 🚻⨂①(vatthu) ⏏️(nissāya) 🟢⨂🤟▶️(pavattati)  
 therein | five | consciousness | in order | single | five | inspiration | bases | nearby | rolls forward  
-There, the five `viññāṇa` (consciousness) `dhātu` (components) occur invariably depending solely on the five sensitivity bases respectively.
+There, the five `viññāṇa` `dhātu`s (components) occur invariably depending solely on the five sensitivity bases respectively.
 
 81.1 Pañcadvārāvajjanasampaṭicchanasaṅkhātā pana manodhātu ca hadayaṁ nissitāyeva pavattanti.  
 🚹⨂①🆎(pañca+dvāra) 🚻⨀⓪(vajjana) 🚻⨀⓪(sampaṭicchana) 🚹⨂①🔽(ta)(saṅkhāta) ⏏️(pana) 🚺⨀①🆎(mano+dhātu) ⏏️(ca) 🚻⨀①🔽(ya)(hadaya) 🚺⨀③🔽(ta)(nissita) ⏏️(eva) 🟢⨂🤟▶️(pavattati)  
 five-door | adverting | receiving | reckoned | however | mind | and | heart | dependent (on) | indeed | rolls forward  
-The mind-component reckoned as five-door adverting and receiving occurs solely depending on the heart.
+The mind-component reckoned as five-door `āvajjana` and receiving occurs solely depending on the heart.
 
 82.1 Avasesā pana manoviññāṇadhātusaṅkhātā ca santīraṇamahāvipākapaṭighadvayapaṭhamamaggahasanarūpāvacaravasena hadayaṁ nissāyeva pavattanti.  
 🚹⨂①(avasesa) ⏏️(pana) 🚺⨀①🆎(manoviññāṇa+dhātu) 🚹⨂①🔽(ta)(saṅkhāta) ⏏️(ca) 🚻⨀⓪(santīraṇa) 🚹⨀①(mahanta) 🚹⨀⓪(vipāka) 🚹⨀⓪(paṭigha) 🚹⨀⓪(dvaya) 🚹⨀⓪🆎(paṭhama+magga) 🚻⨀⓪(hasana) 🚹⨀⓪🆎(rūpa+avacara) 🚹⨀③(vasa) 🚻⨀①🔽(ya)(hadaya) ⏏️(nissāya) 🟢⨂🤟▶️(pavattati)  
 remaining | however | knowing | reckoned | and | investigating | great | resultant | aversion | twofold | first path (stream entry) | laughter | form-sphere | by way of | heart | nearby | rolls forward  
-Among the remaining reckoned as mind-consciousness component, investigating, great resultants, the pair of `paṭigha` (aversion) minds, the `paṭhamamagga` (first path), smile-producing, and form-sphere minds occur solely depending on the heart.
+Among the remaining reckoned as mind-consciousness `dhātu`, investigating, great resultants, the pair of `paṭigha` (aversion) minds, the `paṭhamamagga` (first path), smile-producing, and form-sphere minds occur solely depending on the heart.
 
 83.1 Avasesā kusalākusalakiriyānuttaravasena pana nissāya vā anissāya vā.  
 🚹⨂①(avasesa) 🚹⨂①(kusalā) 🚻⨀⓪🆎(kusala+kiriya) 🚹⨀⓪🔽(tara)🆎(na+uttara) 🚹⨀③(vasa) ⏏️(pana) ⏏️(nissāya) ⏏️(vā) 🚺⨀③🆎(na+issā) ⏏️(vā)  
@@ -1163,12 +1323,12 @@ Formless resultants occur solely without depending on the heart.
 85.1 Chavatthuṁ nissitā kāme, satta rūpe catubbidhā.  
 🚻⨀①🆎(cha+vatthu) 🚹⨂①🔽(ta)(nissita) 🚹⨀⑦(kāma) 🚹⨀⓪🔽(ta)(satta) 🚻⨀⑦(rūpa) 🚹⨂①🆎(catu+vidha)  
 six cases | dependent (on) | in the sense-sphere | seven | in the form-sphere | four kinds  
-Seven components are reckoned as depending on six bases in the sense-sphere, four depending on three bases in the form-sphere, and one component without base in the formless-sphere.
+Seven `dhātu`s are reckoned as depending on six bases in the sense-sphere, four depending on three bases in the form-sphere, and one `dhātu` without base in the formless-sphere.
 
 86.1 Tivatthuṁ nissitāruppe, dhātvekā nissitā matā.  
 ⏏️(iti) 🚹⨀②🆎(na+vatthu) 🚹⨀⓪🔽(ta)(nissita) 🚻⨀⑦(āruppa) 🚺⨀①(dhātu) *️⃣🤟🚺⨀①(eka) 🚹⨂①🔽(ta)(nissita) 🚹⨂①🔽(ta)(mata)  
 thus | without base | dependent (on) | in the formless | component | one | dependent (on) | reckoned  
-Thus without base dependent (on) in the formless component one dependent (on) reckoned.
+Thus without base dependent (on) in the formless `dhātu` one dependent (on) reckoned.
 
 87.1 Tecattālīsa nissāya, dvecattālīsa jāyare.  
 🚺⨀①🆎(te+cattālīsā) ⏏️(nissāya) 🚺⨀①🆎(dvi+cattālīsā) 🔵⨂🤟▶️(jāyati)  
@@ -1196,44 +1356,44 @@ Ends the third chapter, entitled the Analysis of the Compendium of the Miscellan
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-1\. Now, to show the compendium of the miscellaneous by way of the division of feeling and so on for the mind and mental factors just stated, and by way of the division of mind-arisings differentiated by those respective divisions of feeling and so on, he begins **"associated according to fitness..."** and so on. The phenomena of mind and mental factors associated according to fitness are **fifty-three by own-nature**—by way of each one's own nature: all eighty-nine minds are one kind by the shared own-nature of cognising an object, contact universal to all minds is one kind by the own-nature of touching, and so on.
+1\. Now, to show the compendium of the miscellaneous by way of the division of `vedanā` and so on for the mind and `cetasika`s just stated, and by way of the division of mind-arisings differentiated by those respective divisions of `vedanā` and so on, he begins **"associated according to fitness..."** and so on. The phenomena of mind and `cetasika`s associated according to fitness are **fifty-three by own-nature**—by way of each one's own nature: all eighty-nine minds are one kind by the shared own-nature of cognising an object, `phassa` (contact) universal to all minds is one kind by the own-nature of touching, and so on.
 
-2\. Now, of those phenomena appropriately, **the compendium** by feeling... and base—the compendium of the miscellaneous called compendium of feeling and so on—**is set out** (*nīyate*, brought forward, adduced) **purely by way of mind-arisings**, purely by way of mind-arisings differentiated by those respective divisions of feeling and so on, never without them.
+2\. Now, of those phenomena appropriately, **the compendium** by `vedanā`... and base—the compendium of the miscellaneous called compendium of `vedanā` and so on—**is set out** (*nīyate*, brought forward, adduced) **purely by way of mind-arisings**, purely by way of mind-arisings differentiated by those respective divisions of `vedanā` and so on, never without them.
 
 #### Explanation of the Compendium of Feeling
 
-3\. **There**: among those six compendiums. The compendium by way of the division of feelings beginning with pleasure and the mind-arisings accompanied by them is the **compendium of feeling**. Other than suffering and pleasure is `adukkhamasukhā` (**neither-pain-nor-pleasure**), with insertion of the consonant *m*. Surely from the statement "Bhikkhus, there are these two feelings: pleasant and painful" (S. 4.267), there are only two feelings? True, yet that was stated by including blameless neither-pain-nor-pleasure in pleasant feeling and blameworthy neither-pain-nor-pleasure in painful feeling. And the statement in some suttas "whatever is felt here belongs to suffering" (S. 4.259) was stated because all feelings have the nature of suffering through the suffering of mental constructions; as it is said: "Ānanda, referring to the impermanence of mental constructions and the changeability of mental constructions, I said 'whatever is felt here belongs to suffering'" (S. 4.259; It. Aṭṭha. 52). Therefore feelings should be seen as threefold alone; hence the Bhagavā said: "Bhikkhus, there are these three feelings: pleasant, painful, and neither-painful-nor-pleasant" (It. 52–53; S. 4.249–251). Although threefold thus, in the **teaching of the faculties** they are taught fivefold as "pleasure faculty, pain faculty, gladness faculty, displeasure faculty, and equanimity faculty" (Vibh. 219), so to show the division by that way too he said **"pleasure, pain..."** and so on. For dividing pleasure and pain each twofold by bodily and mental pleasantness and unpleasantness, they are taught as pleasure faculty, gladness faculty, pain faculty, and displeasure faculty (Vibh. 219), whereas equanimity, having no such division, is onefold alone as the equanimity faculty. For just as pleasure and pain help and harm the body in one way and the mind in another, equanimity does not; hence it is taught onefold alone. Therefore the ancients said:
+3\. **There**: among those six compendiums. The compendium by way of the division of `vedanā`s beginning with pleasure and the mind-arisings accompanied by them is the **compendium of `vedanā`**. Other than `dukkha` and pleasure is `adukkhamasukhā` (**neither-pain-nor-pleasure**), with insertion of the consonant *m*. Surely from the statement "Bhikkhus, there are these two `vedanā`s: pleasant and painful" (S. 4.267), there are only two `vedanā`s? True, yet that was stated by including blameless neither-pain-nor-pleasure in pleasant `vedanā` and blameworthy neither-pain-nor-pleasure in painful `vedanā`. And the statement in some suttas "whatever is felt here belongs to `dukkha`" (S. 4.259) was stated because all `vedanā`s have the nature of `dukkha` through the `dukkha` of `saṅkhāra`s (mental constructions); as it is said: "Ānanda, referring to the impermanence of `saṅkhāra`s and the changeability of `saṅkhāra`s, I said 'whatever is felt here belongs to `dukkha`'" (S. 4.259; It. Aṭṭha. 52). Therefore `vedanā`s should be seen as threefold alone; hence the Bhagavā said: "Bhikkhus, there are these three `vedanā`s: pleasant, painful, and neither-painful-nor-pleasant" (It. 52–53; S. 4.249–251). Although threefold thus, in the **teaching of the `indriya`s (faculties)** they are taught fivefold as "pleasure `indriya`, pain `indriya`, gladness `indriya`, `domanassa` `indriya`, and `upekkhā` `indriya`" (Vibh. 219), so to show the division by that way too he said **"pleasure, pain..."** and so on. For dividing pleasure and pain each twofold by bodily and mental pleasantness and unpleasantness, they are taught as pleasure `indriya`, gladness `indriya`, pain `indriya`, and `domanassa` `indriya` (Vibh. 219), whereas `upekkhā`, having no such division, is onefold alone as the `upekkhā` `indriya`. For just as pleasure and pain help and harm the body in one way and the mind in another, `upekkhā` does not; hence it is taught onefold alone. Therefore the ancients said:
 
-> "Bodily and mental pain, pleasure, and equanimous feeling—
-> one purely mental: fivefold by division of faculties." (Sa. Sa. 74)
+> "Bodily and mental pain, pleasure, and equanimous `vedanā`—
+> one purely mental: fivefold by division of `indriya`s." (Sa. Sa. 74)
 
-There, **pleasure** has the characteristic of experiencing a desirable tangible; **pain** has the characteristic of experiencing an undesirable tangible; **gladness** has the characteristic of experiencing the desirable by nature or supposition; likewise **displeasure** has the characteristic of experiencing the undesirable; **equanimity** has the characteristic of neutral experiencing.
+There, **pleasure** has the characteristic of experiencing a desirable tangible; **pain** has the characteristic of experiencing an undesirable tangible; **gladness** has the characteristic of experiencing the desirable by nature or supposition; likewise **`domanassa`** has the characteristic of experiencing the undesirable; **`upekkhā`** has the characteristic of neutral experiencing.
 
-5\. **Forty-four**: because each is elevenfold by division into mundane and supramundane.
+5\. **Forty-four**: because each is elevenfold by division into mundane and `lokuttara`.
 
-7\. **The remaining**: those other than the ones accompanied by pleasure, pain, gladness, and displeasure—six from the unwholesome, fourteen from the rootless, twelve from the sense-sphere beautiful, and twenty-three of the fifth mental disposition—all **fifty-five**.
+7\. **The remaining**: those other than the ones accompanied by pleasure, pain, gladness, and `domanassa`—six from the unwholesome, fourteen from the rootless, twelve from the sense-sphere beautiful, and twenty-three of the fifth `jhāna`—all **fifty-five**.
 
-*The explanation of the compendium of feeling is concluded.*
+*The explanation of the compendium of `vedanā` is concluded.*
 
 #### Explanation of the Compendium of Roots
 
-10\. The compendium by way of the division of roots beginning with greed and by way of association with them is the **compendium of roots**. "Roots are sixfold" is the connection. Their root-status is their root-nature reckoned as establishing firmness of associated phenomena. For phenomena that have gained a root-cause are firm like trees with well-established roots, unlike rootless ones which resemble moss on the surface of water; and thus, resembling roots, they are also called "roots" (*mūlāni*). Others say "root-status is establishing the wholesome or other status of the wholesome and so on"; if so, another root would have to be sought to establish the wholesome or other status of the roots themselves. If their wholesome or other status depended on the remaining associated roots, then the unwholesome status of the root associated with a mind of sheer delusion would not depend on another. If that had unwholesome status by own-nature, then the remaining roots too would have wholesome or other status by own-nature, and like them the associated phenomena too would not depend on roots for it. And if wholesome or other status depended on roots, rootless minds would not have indeterminate status—enough of pressing this too far. Rather, the wholesome or unwholesome status of wholesome and unwholesome minds depends on wise and unwise attention, as it is said: "For one attending wisely, bhikkhus, unarisen wholesome phenomena arise and arisen wholesome phenomena increase" (A. 1.67); while the indeterminate status of indeterminate minds should be seen as depending on a continuum free from latent tendencies, on action, and on non-resultant nature.
+10\. The compendium by way of the division of roots beginning with `lobha` and by way of association with them is the **compendium of roots**. "Roots are sixfold" is the connection. Their root-status is their root-nature reckoned as establishing firmness of associated phenomena. For phenomena that have gained a root-cause are firm like trees with well-established roots, unlike rootless ones which resemble moss on the surface of water; and thus, resembling roots, they are also called "roots" (*mūlāni*). Others say "root-status is establishing the wholesome or other status of the wholesome and so on"; if so, another root would have to be sought to establish the wholesome or other status of the roots themselves. If their wholesome or other status depended on the remaining associated roots, then the unwholesome status of the root associated with a mind of sheer `moha` would not depend on another. If that had unwholesome status by own-nature, then the remaining roots too would have wholesome or other status by own-nature, and like them the associated phenomena too would not depend on roots for it. And if wholesome or other status depended on roots, rootless minds would not have indeterminate status—enough of pressing this too far. Rather, the wholesome or unwholesome status of wholesome and unwholesome minds depends on wise and unwise attention, as it is said: "For one attending wisely, bhikkhus, unarisen wholesome phenomena arise and arisen wholesome phenomena increase" (A. 1.67); while the indeterminate status of indeterminate minds should be seen as depending on a continuum free from latent tendencies, on action, and on non-resultant nature.
 
-16\. Now, to show the class-division of roots, he said **"greed, hatred..."** and so on.
+16\. Now, to show the class-division of roots, he said **"`lobha`, hatred..."** and so on.
 
 *The explanation of the compendium of roots is concluded.*
 
 #### Explanation of the Compendium of Functions
 
-18\. The compendium by way of the division of functions beginning with relinking and by way of delimiting those possessing those functions is the **compendium of functions**. Linking existence to existence is the **function of relinking**. Being a factor of existence by serving as cause of uninterrupted occurrence is the **function of life-continuum**. The **functions of adverting and the rest** should be applied appropriately according to the etymologies stated above. Occurring on the object as if running many times or once by accomplishing its respective function is the **function of impulsion**. Taking as object the object grasped by the respective impulsion is the **function of registration**. Falling away from the existence that has been produced is the **function of passing away**.
+18\. The compendium by way of the division of functions beginning with relinking and by way of delimiting those possessing those functions is the **compendium of functions**. Linking existence to existence is the **function of relinking**. Being a factor of existence by serving as cause of uninterrupted occurrence is the **function of life-continuum**. The **functions of `āvajjana` and the rest** should be applied appropriately according to the etymologies stated above. Occurring on the object as if running many times or once by accomplishing its respective function is the **function of `javana`**. Taking as object the object grasped by the respective `javana` is the **function of registration**. Falling away from the existence that has been produced is the **function of passing away**.
 
 19\. Because these functions become manifest by way of stages, to show that now by division he said **"relinking..."** and so on. There, the stage of relinking is the **relinking stage**. Strictly there is no stage apart from relinking, yet for ease of understanding a distinction is posited where there is none, as in "the body of the stone statue"; likewise for the rest. The stage of the five consciousnesses beginning with seeing is the **fivefold-consciousness stage**. By **"and so on"**, the receiving stage and the rest are included.
 
-There, between passing away and life-continuum is the **relinking stage**. Between relinking and adverting, impulsion and adverting, registration and adverting, determining and adverting, and sometimes impulsion and passing away or registration and passing away, is the **life-continuum stage**. Between life-continuum and fivefold consciousness, or life-continuum and impulsion, is the **adverting stage**. Between five-door adverting and receiving is the **fivefold-consciousness stage**. Between fivefold consciousness and investigating is the **receiving stage**. Between receiving and determining is the **investigating stage**. Between investigating and impulsion, or investigating and life-continuum, is the **determining stage**. Between determining and registration, determining and life-continuum, determining and passing away, mind-door adverting and registration, mind-door adverting and life-continuum, or mind-door adverting and passing away, is the **impulsion stage**. Between impulsion and life-continuum, or impulsion and passing away, is the **registration stage**. Between impulsion and relinking, registration and relinking, or life-continuum and relinking is the **passing-away stage**.
+There, between passing away and life-continuum is the **relinking stage**. Between relinking and `āvajjana`, `javana` and `āvajjana`, registration and `āvajjana`, determining and `āvajjana`, and sometimes `javana` and passing away or registration and passing away, is the **life-continuum stage**. Between life-continuum and fivefold `viññāṇa`, or life-continuum and `javana`, is the **`āvajjana` stage**. Between five-door `āvajjana` and receiving is the **fivefold-consciousness stage**. Between fivefold `viññāṇa` and investigating is the **receiving stage**. Between receiving and determining is the **investigating stage**. Between investigating and `javana`, or investigating and life-continuum, is the **determining stage**. Between determining and registration, determining and life-continuum, determining and passing away, mind-door `āvajjana` and registration, mind-door `āvajjana` and life-continuum, or mind-door `āvajjana` and passing away, is the **`javana` stage**. Between `javana` and life-continuum, or `javana` and passing away, is the **registration stage**. Between `javana` and relinking, registration and relinking, or life-continuum and relinking is the **passing-away stage**.
 
-20\. **Two investigating minds accompanied by equanimity**: the intention is that pleasure-investigating does not occur as relinking. And thus in the **Paṭṭhāna**, in the analysis of the phrase "accompanied by equanimity" occurring in "dependent on a phenomenon accompanied by equanimity, a phenomenon accompanied by equanimity arises not from root-cause" (Paṭṭh. 4.13.179), the dependent method is adduced for both ongoing existence and relinking ("dependent on one rootless collection accompanied by equanimity, two collections... at the moment of rootless relinking, dependent on one collection accompanied by equanimity, two collections..."), whereas in the analysis of "accompanied by joy" and "accompanied by pleasure" (Paṭṭh. 4.13.144, 167) it is adduced solely for ongoing existence and not for relinking; therefore, in a teaching according to phenomena, non-mention itself shows non-existence, so it has no occurrence as relinking. Where something obtainable is not mentioned, the reason will become clear below.
+20\. **Two investigating minds accompanied by `upekkhā`**: the intention is that pleasure-investigating does not occur as relinking. And thus in the **Paṭṭhāna**, in the analysis of the phrase "accompanied by `upekkhā`" occurring in "dependent on a phenomenon accompanied by `upekkhā`, a phenomenon accompanied by `upekkhā` arises not from root-cause" (Paṭṭh. 4.13.179), the dependent method is adduced for both ongoing existence and relinking ("dependent on one rootless `khandha` (collection) accompanied by `upekkhā`, two `khandha`s... at the moment of rootless relinking, dependent on one `khandha` accompanied by `upekkhā`, two `khandha`s..."), whereas in the analysis of "accompanied by joy" and "accompanied by pleasure" (Paṭṭh. 4.13.144, 167) it is adduced solely for ongoing existence and not for relinking; therefore, in a teaching according to phenomena, non-mention itself shows non-existence, so it has no occurrence as relinking. Where something obtainable is not mentioned, the reason will become clear below.
 
-25\. Although mind-door adverting occurs two or three times on a slight object, it has no impulsion function because it does not experience the flavour of the object; hence he said **"excluding the pair of advertings"**. And thus it is stated in the **Commentary**: "standing in the impulsion stage" (Dha. Sa. Aṭṭha. 498); otherwise it would have to say "being impulsion". **Wholesome, unwholesome, fruit, and functional minds**: twenty-one mundane and supramundane wholesome, twelve unwholesome, four supramundane fruit minds, and eighteen functional minds of the three planes. For even a single-mind-moment supramundane path and the like has the impulsion function through possessing that nature, just as omniscient knowledge, though taking one object at a time, never loses that name through possessing the capacity to understand all objects.
+25\. Although mind-door `āvajjana` occurs two or three times on a slight object, it has no `javana` function because it does not experience the flavour of the object; hence he said **"excluding the pair of advertings"**. And thus it is stated in the **Commentary**: "standing in the `javana` stage" (Dha. Sa. Aṭṭha. 498); otherwise it would have to say "being `javana`". **Wholesome, unwholesome, fruit, and functional minds**: twenty-one mundane and `lokuttara` wholesome, twelve unwholesome, four `lokuttara` fruit minds, and eighteen functional minds of the three planes. For even a single-mind-moment `lokuttara` `magga` and the like has the `javana` function through possessing that nature, just as omniscient knowledge, though taking one object at a time, never loses that name through possessing the capacity to understand all objects.
 
 27\. Now, to collect together and show those just stated by division of function according to the number of functions obtainable by each, he said **"among these..."** and so on.
 
@@ -1243,19 +1403,19 @@ There, between passing away and life-continuum is the **relinking stage**. Betwe
 
 #### Explanation of the Compendium of Doors
 
-35\. The compendium by way of delimiting doors and door-occurring minds is the **compendium of doors**. Because they are entrances for the occurrence of immaterial phenomena beginning with adverting, they are like doors, hence **doors**.
+35\. The compendium by way of delimiting doors and door-occurring minds is the **compendium of doors**. Because they are entrances for the occurrence of immaterial phenomena beginning with `āvajjana`, they are like doors, hence **doors**.
 
 36\. **The eye itself**: the eye-sensitivity itself.
 
-37\. The door for minds beginning with adverting, or the mind itself as door, is the **mind-door**. **Life-continuum**: the life-continuum immediately preceding adverting. Therefore the ancients said:
+37\. The door for minds beginning with `āvajjana`, or the mind itself as door, is the **mind-door**. **Life-continuum**: the life-continuum immediately preceding `āvajjana`. Therefore the ancients said:
 
-> "Life-continuum together with adverting is called the mind-door."
+> "Life-continuum together with `āvajjana` is called the mind-door."
 
-39\. **There**: among those doors beginning with the eye, forty-six minds arise appropriately at the eye-door: one five-door adverting, seven beginning with eye-consciousness (both resultants), one determining, twenty-nine sense-sphere impulsions (wholesome, unwholesome, and non-adverting functional), and eight registrations taking those not already counted—making **forty-six**. **Appropriately**: in accordance with wise or unwise attention, a continuum free from latent tendencies, and so on regarding desirable or other objects. **In all ways**: in every mode from adverting ending with registration, solely sense-sphere; or, counting those not already counted, adding the four pairs beginning with ear-consciousness to the forty-six eye-door minds makes fifty-four in all.
+39\. **There**: among those doors beginning with the eye, forty-six minds arise appropriately at the eye-door: one five-door `āvajjana`, seven beginning with eye-consciousness (both resultants), one determining, twenty-nine sense-sphere `javana`s (wholesome, unwholesome, and non-turning towards functional), and eight registrations taking those not already counted—making **forty-six**. **Appropriately**: in accordance with wise or unwise attention, a continuum free from latent tendencies, and so on regarding desirable or other objects. **In all ways**: in every mode from `āvajjana` ending with registration, solely sense-sphere; or, counting those not already counted, adding the four pairs beginning with ear-consciousness to the forty-six eye-door minds makes fifty-four in all.
 
 41\. Because they do not occur at the doors beginning with the eye, and do not occur by grasping a new object from the life-continuum reckoned as mind-door, the **nineteen** occurring as relinking and the rest are **door-freed**.
 
-42\. Because the twofold fivefold consciousnesses arise each at its own door and the twenty-six exalted and supramundane impulsions arise solely at the mind-door, thirty-six minds are appropriately **one-door minds**.
+42\. Because the twofold fivefold consciousnesses arise each at its own door and the twenty-six exalted and `lokuttara` `javana`s arise solely at the mind-door, thirty-six minds are appropriately **one-door minds**.
 
 45\. Occurring as investigating and registration at the five doors and as registration at the mind-door, they are **six-door**, and occurring as relinking and the rest, **door-freed**.
 
@@ -1265,65 +1425,65 @@ There, between passing away and life-continuum is the **relinking stage**. Betwe
 
 #### Explanation of the Compendium of Objects
 
-48\. The compendium by own-nature, division, and minds having them as sphere is the **compendium of objects**. Undergoing alteration of colour, it `rūpayati` (signals)—makes manifest—what is in the heart, hence visible `rūpaṃ` (form); that itself is leaned `ālambīyati` (upon) by mind and mental factors like a staff by a weak man, or they come and `ramanti` (delight) in it, hence **visible-form object**. It is `saddīyati` (sounded), hence sound; that itself as object is **sound object**. It `gandhayati` (signals) its own base as if telling tales ("this is here"), hence odour; that itself is **odour object**. Beings `rasanti` (relish) it, hence taste; that itself is **taste object**. It is `phusīyati` (touched), hence tangible; that itself is **tangible object**. Phenomenon itself as object is **phenomenon object**.
+48\. The compendium by own-nature, division, and minds having them as sphere is the **compendium of objects**. Undergoing alteration of colour, it `rūpayati` (signals)—makes manifest—what is in the heart, hence visible `rūpa`; that itself is leaned `ālambīyati` (upon) by mind and `cetasika`s like a staff by a weak man, or they come and `ramanti` (delight) in it, hence **visible-form object**. It is `saddīyati` (sounded), hence sound; that itself as object is **sound object**. It `gandhayati` (signals) its own base as if telling tales ("this is here"), hence odour; that itself is **odour object**. Beings `rasanti` (relish) it, hence taste; that itself is **taste object**. It is `phusīyati` (touched), hence tangible; that itself is **tangible object**. Phenomenon itself as object is **phenomenon object**.
 
-49\. **There**: among those objects beginning with visible form. **Visible form itself**: visible form reckoned as the colour-base. **Sound and the rest**: sound and the rest reckoned as the sound-base and so on, and the tangible-base reckoned as the triad of great primaries excluding the water component.
+49\. **There**: among those objects beginning with visible `rūpa`. **Visible `rūpa` itself**: visible `rūpa` reckoned as the colour-base. **Sound and the rest**: sound and the rest reckoned as the sound-base and so on, and the tangible-base reckoned as the triad of great primaries excluding the water `dhātu`.
 
-50\. Setting aside the five objects and five sensitivities, the remaining sixteen are **subtle forms**.
+50\. Setting aside the five objects and five sensitivities, the remaining sixteen are **subtle `rūpa`s**.
 
 51\. **Present**: currently occurring.
 
-52\. **All six kinds**: sixfold beginning with visible form. Because, lacking destruction, they cannot be spoken of by past and other times, extinguishment and informational concept are called **timeless**. **Appropriately**: in accordance with sense-sphere impulsions, direct-knowledge, and the remaining exalted impulsions. For sense-sphere impulsions excluding smile-producing have all six kinds—of the three times and timeless—as object; smile-producing has solely those of the three times (as he will state its exclusively limited objects); direct-knowledge impulsion occurring as divine eye and the like has appropriately all six kinds of the three times and timeless (its division will become clear in the ninth chapter); the rest have timeless and past appropriately.
+52\. **All six kinds**: sixfold beginning with visible `rūpa`. Because, lacking destruction, they cannot be spoken of by past and other times, `nibbāna` and `paññatti` are called **timeless**. **Appropriately**: in accordance with sense-sphere `javana`s, direct-knowledge, and the remaining exalted `javana`s. For sense-sphere `javana`s excluding smile-producing have all six kinds—of the three times and timeless—as object; smile-producing has solely those of the three times (as he will state its exclusively limited objects); direct-knowledge `javana` occurring as divine eye and the like has appropriately all six kinds of the three times and timeless (its division will become clear in the ninth chapter); the rest have timeless and past appropriately.
 
-53\. For the door-freed minds, all six kinds are objects; yet that object does not become their sphere without being previously grasped like adverting's, nor is it exclusively present like five-door impulsions', nor simply of the three times or unqualifiedly timeless like mind-door impulsions', nor devoid of the scriptural designations of action, sign of action, and so on like impulsions prior to death-proximity—hence he said **"as possible... termed..."**. There, **as possible**: according to what is possible by way of being grasped at the respective doors for relinking, life-continuum, and passing away of each plane. For sense-sphere relinking and life-continuum, the five objects beginning with visible form grasped at the six doors are appropriately present or past objects termed sign of action, and for passing-away mind solely past; phenomenon object for all three is solely grasped at the mind-door and past, termed action or sign of action; and visible-form object alone grasped at the mind-door is exclusively present, termed sign of destiny.
+53\. For the door-freed minds, all six kinds are objects; yet that object does not become their sphere without being previously grasped like `āvajjana`'s, nor is it exclusively present like five-door `javana`s', nor simply of the three times or unqualifiedly timeless like mind-door `javana`s', nor devoid of the scriptural designations of action, sign of action, and so on like `javana`s prior to death-proximity—hence he said **"as possible... termed..."**. There, **as possible**: according to what is possible by way of being grasped at the respective doors for relinking, life-continuum, and passing away of each plane. For sense-sphere relinking and life-continuum, the five objects beginning with visible `rūpa` grasped at the six doors are appropriately present or past objects termed sign of action, and for passing-away mind solely past; phenomenon object for all three is solely grasped at the mind-door and past, termed action or sign of action; and visible-form object alone grasped at the mind-door is exclusively present, termed sign of destiny.
 
-Among exalted relinkings and the rest, for form-sphere and the first and third formless, solely phenomenon object grasped at the mind-door, being an informational concept termed sign of action; for the second and fourth formless, solely past.
+Among exalted relinkings and the rest, for form-sphere and the first and third formless, solely phenomenon object grasped at the mind-door, being an `paññatti` termed sign of action; for the second and fourth formless, solely past.
 
-**Mostly grasped at the six doors in the previous existence**: for the most part grasped by six-door impulsions occurring near death in the immediately preceding existence. For those passing away from non-apperceptive existence, the object of relinking was not grasped through any door in the immediately preceding existence—that is the exception marked by "mostly"; solely by force of action does a sign of action or the like present itself to their relinking, as stated in the **Saccasaṅkhepa** (171). By **"present..."** he rules out the future as a relinking object, for it is neither experienced like past action and sign of action nor come into focus like present sign of action and sign of destiny; their own-nature he himself will state.
+**Mostly grasped at the six doors in the previous existence**: for the most part grasped by six-door `javana`s occurring near death in the immediately preceding existence. For those passing away from non-apperceptive existence, the object of relinking was not grasped through any door in the immediately preceding existence—that is the exception marked by "mostly"; solely by force of action does a sign of action or the like present itself to their relinking, as stated in the **Saccasaṅkhepa** (171). By **"present..."** he rules out the future as a relinking object, for it is neither experienced like past action and sign of action nor come into `samādhi` (focus) like present sign of action and sign of destiny; their own-nature he himself will state.
 
-54\. **Among these**: among consciousnesses having visible form, present, action, and so on as objects. Having one object each beginning with visible form are *rūpādiekekārammaṇāni*.
+54\. **Among these**: among consciousnesses having visible `rūpa`, present, action, and so on as objects. Having one object each beginning with visible `rūpa` are *rūpādiekekārammaṇāni*.
 
-55\. Having the fivefold object beginning with visible form is *rūpādipañcārammaṇaṃ*.
+55\. Having the fivefold object beginning with visible `rūpa` is *rūpādipañcārammaṇaṃ*.
 
-56\. **The remaining**: the eleven sense-sphere resultants other than the twofold fivefold consciousness and receiving. **In all ways solely sense-sphere objects**: even though produced in every mode of six-door, door-freed, and six-object occurrence, they have solely the six objects of sense-sphere nature as their sphere. Smile-producing mind too occurs on all six objects included in limited phenomena: on visible form when pleased upon seeing a place suitable for striving; on sound when pleased upon hearing loud noise at the distribution hall thinking "such greedy craving is abandoned in me"; on odour when pleased while offering scents at a shrine; on taste when pleased while sharing tasty almsfood with companions in the holy life; on tangible when pleased while fulfilling duties of good conduct; and on phenomenon object when pleased regarding a sense-sphere phenomenon grasped by knowledge of past lives and the like.
+56\. **The remaining**: the eleven sense-sphere resultants other than the twofold fivefold `viññāṇa` and receiving. **In all ways solely sense-sphere objects**: even though produced in every mode of six-door, door-freed, and six-object occurrence, they have solely the six objects of sense-sphere nature as their sphere. Smile-producing mind too occurs on all six objects included in limited phenomena: on visible `rūpa` when pleased upon seeing a place suitable for striving; on sound when pleased upon hearing loud noise at the distribution hall thinking "such greedy `taṇhā` (craving) is abandoned in me"; on odour when pleased while offering scents at a shrine; on taste when pleased while sharing tasty almsfood with companions in the holy life; on tangible when pleased while fulfilling duties of good conduct; and on phenomenon object when pleased regarding a sense-sphere phenomenon grasped by knowledge of past lives and the like.
 
-57\. Because the twenty minds (twelve unwholesome and eight impulsions dissociated from knowledge), through their dullness, cannot occur regarding supramundane phenomena, excluding the ninefold supramundane phenomena they occur regarding the three planes and informational concepts.
+57\. Because the twenty minds (twelve unwholesome and eight `javana`s dissociated from knowledge), through their dullness, cannot occur regarding `lokuttara` phenomena, excluding the ninefold `lokuttara` phenomena they occur regarding the three planes and `paññatti`s.
 
-58\. **All objects excluding the liberated-state path and fruit**: because they occur solely in the continua of trainees and untrained persons. Even trainees, setting aside mundane mind, cannot know the unique path and fruit of a liberated one since they have not attained it, nor can untrained persons know those of stream-enterers and the rest; trainees, however, in reviewing their own paths and fruits, in preliminary work for direct-knowledge taking another's path and fruit as object, and in defining paths and fruits by direct-knowledge mind, do have wholesome impulsions occurring regarding paths and fruits equal to or lower than their own; hence only the liberated-state path and fruit are excluded.
+58\. **All objects excluding the liberated-state `magga` and fruit**: because they occur solely in the continua of trainees and untrained persons. Even trainees, setting aside mundane mind, cannot know the unique `magga` and fruit of a `arahant` (liberated one) since they have not attained it, nor can untrained persons know those of stream-enterers and the rest; trainees, however, in reviewing their own `magga`s and fruits, in preliminary work for direct-knowledge taking another's `magga` and fruit as object, and in defining `magga`s and fruits by direct-knowledge mind, do have wholesome `javana`s occurring regarding `magga`s and fruits equal to or lower than their own; hence only the liberated-state `magga` and fruit are excluded.
 
-59\. **In all ways all objects**: all objects whatsoever—sense-sphere, exalted, all supramundane, and informational concepts—not partial "all objects" like the unwholesome and the rest. For nothing is outside the sphere of functional impulsions occurring as omniscient knowledge and the like, or of determining occurring as their forerunner.
+59\. **In all ways all objects**: all objects whatsoever—sense-sphere, exalted, all `lokuttara`, and `paññatti`s—not partial "all objects" like the unwholesome and the rest. For nothing is outside the sphere of functional `javana`s occurring as omniscient knowledge and the like, or of determining occurring as their forerunner.
 
 60\. Because they have the first and third formless minds as object, **the second and fourth among the formless have exalted objects**.
 
-61\. **All the remaining exalted minds have informational concepts as objects**: fifteen form-sphere and the first and third formless, making twenty-one, occurring on *kasiṇa* and other informational concepts.
+61\. **All the remaining exalted minds have `paññatti`s as objects**: fifteen form-sphere and the first and third formless, making twenty-one, occurring on *kasiṇa* and other `paññatti`s.
 
-63\. Twenty-five minds (twenty-three sense-sphere resultants, five-door adverting, and smile-producing) occur solely **on the limited** (sense-sphere object)—termed *paritta* ("limited") because, compared to the exalted and so on, it is as if cut short on all sides through weak power. Restrictive construction ("solely") should be applied throughout.
+63\. Twenty-five minds (twenty-three sense-sphere resultants, five-door `āvajjana`, and smile-producing) occur solely **on the limited** (sense-sphere object)—termed *paritta* ("limited") because, compared to the exalted and so on, it is as if cut short on all sides through weak power. Restrictive construction ("solely") should be applied throughout.
 
 *The explanation of the compendium of objects is concluded.*
 
 #### Explanation of the Compendium of Bases
 
-64\. The compendium by division of bases and delimiting minds having those bases is the **compendium of bases**. Mind and mental factors `vasanti` (dwell) in them as their support, hence `vatthūni` (**bases**).
+64\. The compendium by division of bases and delimiting minds having those bases is the **compendium of bases**. Mind and `cetasika`s `vasanti` (dwell) in them as their support, hence `vatthūni` (**bases**).
 
-65\. **All of these are found in the sense-world**: because one with complete faculties is found there; by **pi**, he indicates the absence of some in the blind, deaf, and the like.
+65\. **All of these are found in the sense-world**: because one with complete `indriya`s is found there; by **pi**, he indicates the absence of some in the blind, deaf, and the like.
 
 66\. **The triad beginning with nose does not exist**: because Brahmās, through cultivating dispassion for sense-desires, are dispassionate towards odours, tastes, and tangibles and hence also towards the sensitivities for those spheres; because they are not dispassionate towards eye and ear for the sake of seeing Buddhas, hearing the Dhamma, and so on, the pair beginning with eye is found there.
 
-67\. **In the formless-world none of them exist**: because through the power of cultivating dispassion for form by formless beings, there is complete absence of form's occurrence there.
+67\. **In the formless-world none of them exist**: because through the power of cultivating dispassion for `rūpa` by formless beings, there is complete absence of `rūpa`'s occurrence there.
 
-68\. The five consciousnesses themselves are components in the sense of being non-being and non-life, hence **five consciousness components**.
+68\. The five consciousnesses themselves are `dhātu`s in the sense of being non-being and non-life, hence **five `viññāṇa` `dhātu`s**.
 
-69\. The component that is mere cognising is **mind-component**.
+69\. The `dhātu` that is mere cognising is **mind-component**.
 
-70\. Mind itself, through connection with the distinguished function of cognising, is consciousness, and a component in the sense of non-being and non-life, hence **mind-consciousness component**. The thirty phenomena remaining from mind-component and the five consciousness components—occurring as the triad of investigating, eight great resultants, pair of aversion minds, first path, smile-producing, and fifteen form-sphere minds—occur solely depending on the heart, not just the mind-component.
+70\. Mind itself, through connection with the distinguished function of cognising, is `viññāṇa`, and a `dhātu` in the sense of non-being and non-life, hence **mind-consciousness `dhātu`**. The thirty phenomena remaining from mind-component and the five `viññāṇa` `dhātu`s—occurring as the triad of investigating, eight great resultants, pair of aversion minds, first `magga`, smile-producing, and fifteen form-sphere minds—occur solely depending on the heart, not just the mind-component.
 
-For the eleven investigating and great resultants do not arise in the formless through lack of doors and functions; the pair of minds accompanied by aversion do not exist even in the form-world (let alone the formless) through absence of the hindrance-state of aversion; the first path does not arise there because disciples do not attain it without the cause of another's voice and Buddhas and Paccekabuddhas do not arise outside the human world; smile-producing through lack of body; and form-sphere minds through formless beings' dispassion for form-based mental dispositions—hence all thirty-three of these minds occur solely depending on the heart.
+For the eleven investigating and great resultants do not arise in the formless through lack of doors and functions; the pair of minds accompanied by aversion do not exist even in the form-world (let alone the formless) through absence of the hindrance-state of aversion; the first `magga` does not arise there because disciples do not attain it without the cause of another's voice and Buddhas and Paccekabuddhas do not arise outside the human world; smile-producing through lack of body; and form-sphere minds through formless beings' dispassion for form-based `jhāna`s—hence all thirty-three of these minds occur solely depending on the heart.
 
-71\. The forty-twofold mind-consciousness component—twelve mundane wholesome (excluding five form-sphere), ten unwholesome (excluding the pair of aversion), thirteen functional (excluding five-door adverting, smile-producing, and form-sphere functional), and seven unsurpassed (excluding the first path)—occur **depending on the heart** in five-constituent existence or **not depending on it** in four-constituent existence.
+71\. The forty-twofold mind-consciousness `dhātu`—twelve mundane wholesome (excluding five form-sphere), ten unwholesome (excluding the pair of aversion), thirteen functional (excluding five-door `āvajjana`, smile-producing, and form-sphere functional), and seven unsurpassed (excluding the first `magga`)—occur **depending on the heart** in five-constituent existence or **not depending on it** in four-constituent existence.
 
-73\. In **sense-existence**, seven consciousness components depend on six bases; in **form-existence**, four (excluding the triad beginning with nose-consciousness) depend on three bases; in **formless-existence**, one mind-consciousness component is reckoned without base.
+73\. In **sense-existence**, seven `viññāṇa` `dhātu`s depend on six bases; in **form-existence**, four (excluding the triad beginning with nose-consciousness) depend on three bases; in **formless-existence**, one mind-consciousness `dhātu` is reckoned without base.
 
-74\. **Forty-three** (twenty-seven sense-sphere—resultants, five-door adverting, aversion pair, smile-producing—fifteen form-sphere, and first path) arise solely depending; the remaining **forty-two** (excluding formless resultants) depending and not depending; and the four **formless resultants** solely not depending.
+74\. **Forty-three** (twenty-seven sense-sphere—resultants, five-door `āvajjana`, aversion pair, smile-producing—fifteen form-sphere, and first `magga`) arise solely depending; the remaining **forty-two** (excluding formless resultants) depending and not depending; and the four **formless resultants** solely not depending.
 
 *The explanation of the compendium of bases is concluded.*
 

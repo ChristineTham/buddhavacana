@@ -29,7 +29,7 @@ flowchart TB
 ```
 
 ```mermaid
-sankey-beta
+sankey
 Samuccaya (28 Doctrinal Groups),1 Akusala Compendium,9
 Samuccaya (28 Doctrinal Groups),2 Missaka (Mixed) Compendium,7
 Samuccaya (28 Doctrinal Groups),3 Bodhipakkhiya Compendium,7
@@ -50,12 +50,204 @@ Samuccaya (28 Doctrinal Groups),4 Sabba (Whole) Compendium,5
 
 ### Summary of the Four `Samuccaya` Compendiums
 
-| Compendium (`term` (gloss)) | Groups | Member Sets (`term` (gloss)) |
+| Compendium | Groups | Member Sets |
 | :--- | :---: | :--- |
 | `Akusalasaṅgaha` (Unwholesome) | 9 | 4 `āsava` (defilements), 4 `ogha` (floods), 4 `yoga` (yokes), 4 `gantha` (knots), 4 `upādāna` (fuels), 6 `nīvaraṇa` (hindrances), 7 `anusaya` (latent tendencies), 10 `saññojana` (bonds — Sutta & Abhidhamma sets), 10 `kilesa` (pollutions) |
 | `Missakasaṅgaha` (Mixed) | 7 | 6 `hetu` (roots), 7 `jhānaṅga` (mental-disposition factors), 12 `maggaṅga` (path factors), 22 `indriya` (faculties), 9 `bala` (powers), 4 `adhipati` (predominants), 4 `āhāra` (nutriments) |
 | `Bodhipakkhiyasaṅgaha` (Wings to Awakening) | 7 (37 factors → 14 distinct realities) | 4 `satipaṭṭhāna` (foundations of awareness), 4 `sammappadhāna` (right efforts), 4 `iddhipāda` (bases of power), 5 `indriya` (faculties), 5 `bala` (powers), 7 `bojjhaṅga` (awakening factors), 8 `ariyamaggaṅga` (noble path factors) |
-| `Sabbasaṅgaha` (The Whole) | 5 | 5 `khandha` (collections), 5 `upādānakkhandha` (collections of fuel), 12 `āyatana` (sense bases), 18 `dhātu` (components), 4 `ariyasacca` (noble truths) |
+| `Sabbasaṅgaha` (The Whole) | 5 | 5 `khandha`s (collections), 5 `upādānakkhandha`s (collections of fuel), 12 `āyatana`s (sense bases), 18 `dhātu`s (components), 4 `ariyasacca`s (noble realisations) |
+
+### `Akusalasaṅgaha` — Nominal vs Ultimate (`Paramattha`) Factor Counts
+
+Across the 9 unwholesome groups, several nominally distinct terms reduce to the same ultimate mental factor (e.g., `kāma` and `bhava` reduce to `lobha`; `sīlabbataparāmāsa`, `idaṁsaccābhinivesa`, and `attavāda` reduce to `diṭṭhi`):
+
+| Unwholesome Group | Nominal Count | Ultimate (`Paramattha`) Count | Underlying Ultimate `Cetasika`s |
+| :--- | :---: | :---: | :--- |
+| 1. `Āsava` (Defilements / Outflows) | 4 | **3** | `lobha` (×2), `diṭṭhi`, `moha` |
+| 2. `Ogha` (Floods) | 4 | **3** | `lobha` (×2), `diṭṭhi`, `moha` |
+| 3. `Yoga` (Yokes) | 4 | **3** | `lobha` (×2), `diṭṭhi`, `moha` |
+| 4. `Gantha` (Knots) | 4 | **3** | `lobha`, `dosa`, `diṭṭhi` (×2) |
+| 5. `Upādāna` (Fuels / Clinging) | 4 | **2** | `lobha`, `diṭṭhi` (×3) |
+| 6. `Nīvaraṇa` (Hindrances) | 6 | **8** | `lobha`, `dosa`, `thīna` + `middha`, `uddhacca` + `kukkucca`, `vicikicchā`, `moha` |
+| 7. `Anusaya` (Latent Tendencies) | 7 | **6** | `lobha` (×2), `dosa`, `māna`, `diṭṭhi`, `vicikicchā`, `moha` |
+| 8. `Saṁyojana` (Bonds / Fetters) | 10 (Sutta) / 10 (Abh.) | **9** *(combined)* | `lobha`, `dosa`, `māna`, `diṭṭhi`, `vicikicchā`, `moha` + `uddhacca` (Sutta) + `issā`, `macchariya` (Abh.) |
+| 9. `Kilesa` (Pollutions) | 10 | **10** | `lobha`, `dosa`, `moha`, `māna`, `diṭṭhi`, `vicikicchā`, `thīna`, `uddhacca`, `ahirika`, `anottappa` |
+
+#### Sutta vs Abhidhamma Ten `Saṁyojana`s (Bonds / Fetters)
+
+| # | Sutta List (`Suttantanaya`) | Abhidhamma List (`Abhidhammanaya`) | Ultimate Factor |
+| :---: | :--- | :--- | :--- |
+| 1 | `Kāmarāga` (Sensory passion) | `Kāmarāga` (Sensory passion) | `lobha` |
+| 2 | `Rūparāga` (Passion for form) | `Bhavarāga` (Passion for existence) | `lobha` |
+| 3 | `Arūparāga` (Passion for the formless) | `Paṭigha` (Aversion) | `lobha` / `dosa` |
+| 4 | `Paṭigha` (Aversion) | `Māna` (Conceit) | `dosa` / `māna` |
+| 5 | `Māna` (Conceit) | `Diṭṭhi` (Wrong view) | `māna` / `diṭṭhi` |
+| 6 | `Diṭṭhi` (Wrong view) | `Sīlabbataparāmāsa` (Rules & observances) | `diṭṭhi` |
+| 7 | `Sīlabbataparāmāsa` (Rules & observances) | `Vicikicchā` (Doubt) | `diṭṭhi` / `vicikicchā` |
+| 8 | `Vicikicchā` (Doubt) | `Issā` (Envy) | `vicikicchā` / `issā` |
+| 9 | `Uddhacca` (Restlessness) | `Macchariya` (Stinginess) | `uddhacca` / `macchariya` |
+| 10 | `Avijjā` (Ignorance) | `Avijjā` (Ignorance) | `moha` |
+
+### The 37 Wings to Awakening (`Bodhipakkhiyasaṅgaha`)
+
+The 37 factors across seven groups reduce to **14 distinct ultimate `dhammas`** (`viriya` appears 9 times, `sati` 8, `paññā` 5, `samādhi` 4, `saddhā` 2, `chanda` 1, `citta` 1, `pīti` 1, `passaddhi` 1, `upekkhā` 1, `vitakka` 1, and the 3 `virati`s 1 each):
+
+```mermaid
+treemap-beta
+"37 Bodhipakkhiyadhammas (Wings to Awakening)"
+  "Satipaṭṭhāna — 4 Foundations of Awareness"
+    "Kāya (Body)": 1
+    "Vedanā (Feeling)": 1
+    "Citta (Mind)": 1
+    "Dhamma (Phenomena)": 1
+  "Sammappadhāna — 4 Right Strivings"
+    "Prevent unarisen unwholesome": 1
+    "Abandon arisen unwholesome": 1
+    "Arouse unarisen wholesome": 1
+    "Develop arisen wholesome": 1
+  "Iddhipāda — 4 Bases of Success"
+    "Chanda (Desire to act)": 1
+    "Viriya (Energy)": 1
+    "Citta (Mind)": 1
+    "Vīmaṁsā (Investigation)": 1
+  "Indriya — 5 Faculties"
+    "Saddhā (Confidence)": 1
+    "Viriya (Energy)": 1
+    "Sati (Awareness)": 1
+    "Samādhi (Focus)": 1
+    "Paññā (Wisdom)": 1
+  "Bala — 5 Powers"
+    "Saddhā (Confidence)": 1
+    "Viriya (Energy)": 1
+    "Sati (Awareness)": 1
+    "Samādhi (Focus)": 1
+    "Paññā (Wisdom)": 1
+  "Bojjhaṅga — 7 Awakening Factors"
+    "Sati (Awareness)": 1
+    "Dhammavicaya (Investigation)": 1
+    "Viriya (Energy)": 1
+    "Pīti (Rapture)": 1
+    "Passaddhi (Tranquillity)": 1
+    "Samādhi (Focus)": 1
+    "Upekkhā (Equanimity)": 1
+  "Maggaṅga — 8 Noble Path Factors"
+    "Sammādiṭṭhi (Right View)": 1
+    "Sammāsaṅkappa (Right Intention)": 1
+    "Sammāvācā (Right Speech)": 1
+    "Sammākammanta (Right Action)": 1
+    "Sammā-ājīva (Right Livelihood)": 1
+    "Sammāvāyāma (Right Effort)": 1
+    "Sammāsati (Right Awareness)": 1
+    "Sammāsamādhi (Right Focus)": 1
+```
+
+#### How the 37 Factors Reduce to 14 Distinct Ultimate `Dhamma`s
+
+| Ultimate `Dhamma` | `Satipaṭṭhāna` (4) | `Sammappadhāna` (4) | `Iddhipāda` (4) | `Indriya` (5) | `Bala` (5) | `Bojjhaṅga` (7) | `Maggaṅga` (8) | Total |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `Viriya` (Energy) | — | 4 | 1 | 1 | 1 | 1 | 1 | **9** |
+| `Sati` (Awareness) | 4 | — | — | 1 | 1 | 1 | 1 | **8** |
+| `Paññā` (Wisdom) | — | — | 1 | 1 | 1 | 1 | 1 | **5** |
+| `Ekaggatā` / `Samādhi` (Focus) | — | — | — | 1 | 1 | 1 | 1 | **4** |
+| `Saddhā` (Confidence) | — | — | — | 1 | 1 | — | — | **2** |
+| `Chanda` (Desire to act) | — | — | 1 | — | — | — | — | **1** |
+| `Citta` (Mind) | — | — | 1 | — | — | — | — | **1** |
+| `Pīti` (Zest) | — | — | — | — | — | 1 | — | **1** |
+| `Passaddhi` (Tranquillity) | — | — | — | — | — | 1 | — | **1** |
+| `Tatramajjhattatā` (`Upekkhā`) | — | — | — | — | — | 1 | — | **1** |
+| `Vitakka` (`Sammāsaṅkappa`) | — | — | — | — | — | — | 1 | **1** |
+| 3 `Virati`s (Speech, Action, Livelihood) | — | — | — | — | — | — | 3 | **3** |
+| **Total (14 Ultimate `Dhamma`s)** | **4** | **4** | **4** | **5** | **5** | **7** | **8** | **37** |
+
+```mermaid
+xychart-beta
+    title "Frequency of Ultimate Dhammas Across the 37 Wings to Awakening"
+    x-axis ["Viriya", "Sati", "Panna", "Samadhi", "Saddha", "3 Viratis", "6 Singletons"]
+    y-axis "Occurrences (Total = 37)" 0 --> 10
+    bar [9, 8, 5, 4, 2, 3, 6]
+```
+
+### Mapping Ultimate Realities Across `Khandha`, `Āyatana`, `Dhātu` & `Ariyasacca`
+
+```mermaid
+classDiagram
+namespace paramattha["4 Ultimate Realities"] {
+  class rupa["28 Rūpas"]
+  class cetasika["52 Cetasikas"]
+  class citta["89 Cittas"]
+  class nibbana["Nibbāna"]
+}
+namespace sabba["Sabbasangaha Frameworks"] {
+  class khandha["5 Khandhas (Aggregates)"] {
+    1. Rūpa (28 rūpas)
+    2. Vedanā (1 cetasika)
+    3. Saññā (1 cetasika)
+    4. Saṅkhāra (50 cetasikas)
+    5. Viññāṇa (89 cittas)
+    [Nibbāna is khandhavimutta]
+  }
+  class ayatana["12 Āyatanas (Sense Bases)"] {
+    10 Gross Rūpa Bases (12 gross rūpas: 5 sense + 4 fields + 3 elements)
+    Manāyatana (89 cittas)
+    Dhammāyatana (52 cetasikas + 16 subtle rūpas + nibbāna)
+  }
+  class dhatu["18 Dhātus (Elements)"] {
+    10 Gross Rūpa Elements
+    7 Viññāṇadhātus (89 cittas split by door)
+    Dhammadhātu (52 cetasikas + 16 subtle rūpas + nibbāna)
+  }
+  class ariyasacca["4 Ariyasaccas (Noble Truths)"] {
+    1. Dukkha (81 mundane cittas + 51 cetasikas + 28 rūpas)
+    2. Samudaya (lobha / craving)
+    3. Nirodha (nibbāna)
+    4. Magga (8 path factors in lokuttara path)
+  }
+}
+
+rupa --> khandha
+cetasika --> khandha
+citta --> khandha
+rupa --> ayatana
+cetasika --> ayatana
+citta --> ayatana
+nibbana --> ayatana
+ayatana --> dhatu : splits manāyatana into 7
+rupa --> ariyasacca
+cetasika --> ariyasacca
+citta --> ariyasacca
+nibbana --> ariyasacca
+```
+
+### Complete Taxonomy of the Four `Samuccaya` Compendiums
+
+```mermaid
+treeView
+"Samuccayapariccheda — Four Compendiums of Categories"
+  "1. Akusalasaṅgaha (9 Unwholesome Groups)"
+    "4 Āsava (taints): kāma, bhava, diṭṭhi, avijjā"
+    "4 Ogha (floods) & 4 Yoga (yokes): same 4"
+    "4 Gantha (knots): abhijjhā, byāpāda, sīlabbataparāmāsa, idaṁsaccābhinivesa"
+    "4 Upādāna (fuels): kāma, diṭṭhi, sīlabbata, attavāda"
+    "6 Nīvaraṇa (hindrances): kāmacchanda, byāpāda, thīnamiddha, uddhaccakukkucca, vicikicchā, avijjā"
+    "7 Anusaya (latent tendencies): kāmarāga, bhavarāga, paṭigha, māna, diṭṭhi, vicikicchā, avijjā"
+    "10 Saṁyojana (fetters — Suttanta & Abhidhamma lists)"
+    "10 Kilesa (defilements): lobha, dosa, moha, māna, diṭṭhi, vicikicchā, thīna, uddhacca, ahirika, anottappa"
+  "2. Missakasaṅgaha (7 Mixed Groups)"
+    "6 Hetu (roots)"
+    "7 Jhānaṅga (jhāna factors)"
+    "12 Maggaṅga (8 right + 4 wrong path factors)"
+    "22 Indriya (faculties)"
+    "9 Bala (powers)"
+    "4 Adhipati (predominances): chanda, viriya, citta, vīmaṁsā"
+    "4 Āhāra (nutriments): kabaḷīkāra, phassa, manosañcetanā, viññāṇa"
+  "3. Bodhipakkhiyasaṅgaha (7 Groups = 37 Factors → 14 Dhammas)"
+    "4 Satipaṭṭhāna · 4 Sammappadhāna · 4 Iddhipāda · 5 Indriya · 5 Bala · 7 Bojjhaṅga · 8 Maggaṅga"
+  "4. Sabbasaṅgaha (5 Frameworks of the Whole)"
+    "5 Khandha (aggregates) & 5 Upādānakkhandha (aggregates of fuel)"
+    "12 Āyatana (sense bases)"
+    "18 Dhātu (elements)"
+    "4 Ariyasacca (noble truths)"
+```
 
 ## Root Text (*Abhidhammatthasaṅgaha*)
 
@@ -69,107 +261,107 @@ The compendium of categories is to be understood as fourfold: the compendium of 
 
 #### `Akusalasaṅgaho` (Compendium of the Unwholesome)
 
-How? In the compendium of the `akusala` (unwholesome), first there are four `āsavā` (defilements): the defilement of sensory pleasure, the defilement of `bhava` (existence), the defilement of view, and the defilement of `avijjā` (ignorance).
+How? In the compendium of the `akusala`, first there are four `āsava`s (defilements): the defilement of sensory pleasure, the defilement of `bhava` (existence), the defilement of `diṭṭhi` (view), and the defilement of `avijjā` (ignorance).
 
-Four floods: the flood of sensory pleasure, the flood of existence, the flood of view, and the flood of ignorance.
+Four `ogha`s (floods): the `ogha` of sensory pleasure, the `ogha` of existence, the `ogha` of `diṭṭhi`, and the `ogha` of `avijjā`.
 
-Four yokes: the yoke of sensory pleasure, the yoke of existence, the yoke of view, and the yoke of ignorance.
+Four `yoga`s (yokes): the `yoga` of sensory pleasure, the `yoga` of existence, the `yoga` of `diṭṭhi`, and the `yoga` of `avijjā`.
 
-Four knots: the bodily knot of covetousness, the bodily knot of ill will, the bodily knot of adherence to rules and observances, and the bodily knot of dogmatic insistence that "this alone is `sacca` (truth)".
+Four knots: the `gantha` (bodily knot) of longing, the `gantha` of ill will, the `gantha` of adherence to rules and observances, and the `gantha` of dogmatic insistence that "this alone is `sacca` (truth)".
 
-Four `upādānā` (fuels): sensory-pleasure fuel, view fuel, rules-and-observances fuel, and self-doctrine fuel.
+Four `upādāna` (fuels): sensory-pleasure `upādāna`, `diṭṭhi` `upādāna`, rules-and-observances `upādāna`, and self-doctrine `upādāna`.
 
-Six `nīvaraṇāni` (hindrances): the `nīvaraṇa` (hindrance) of sensory desire, the hindrance of ill will, the hindrance of sloth and torpor, the hindrance of `uddhaccakukkucca` (restlessness and remorse), the hindrance of doubt, and the hindrance of ignorance.
+Six `nīvaraṇa`s (hindrances): the `nīvaraṇa` of sensory desire, the `nīvaraṇa` of ill will, the `nīvaraṇa` of dullness and drowsiness, the `nīvaraṇa` of `uddhaccakukkucca` (restlessness and remorse), the `nīvaraṇa` of doubt, and the `nīvaraṇa` of `avijjā`.
 
-Seven underlying tendencies: the underlying tendency to sensory passion, the underlying tendency to passion for existence, the underlying tendency to aversion, the underlying tendency to conceit, the underlying tendency to view, the underlying tendency to doubt, and the underlying tendency to ignorance.
+Seven underlying tendencies: the underlying tendency to sensory passion, the underlying tendency to passion for existence, the underlying tendency to aversion, the underlying tendency to `māna` (conceit), the underlying tendency to `diṭṭhi`, the underlying tendency to doubt, and the underlying tendency to `avijjā`.
 
-Ten `saṁyojanāni` (bonds) in the suttas: the bond of sensory passion, the bond of passion for `rūpa` (form), the bond of passion for the formless, the bond of aversion, the bond of conceit, the bond of view, the bond of adherence to rules and observances, the bond of doubt, the bond of `uddhacca` (restlessness), and the bond of ignorance.
+Ten `saṁyojanāni`s (bonds) in the suttas: the `saññojana` (bond) of sensory passion, the `saññojana` of passion for `rūpa` (form), the `saññojana` of passion for the formless, the `saññojana` of aversion, the `saññojana` of `māna`, the `saññojana` of `diṭṭhi`, the `saññojana` of adherence to rules and observances, the `saññojana` of doubt, the `saññojana` of `uddhacca` (restlessness), and the `saññojana` of `avijjā`.
 
-Another ten bonds in the Abhidhamma: the bond of sensory passion, the bond of passion for existence, the bond of aversion, the bond of conceit, the bond of view, the bond of adherence to rules and observances, the bond of doubt, the bond of envy, the bond of stinginess, and the bond of ignorance.
+Another ten `saññojana`s in the Abhidhamma: the `saññojana` of sensory passion, the `saññojana` of passion for existence, the `saññojana` of aversion, the `saññojana` of `māna`, the `saññojana` of `diṭṭhi`, the `saññojana` of adherence to rules and observances, the `saññojana` of doubt, the `saññojana` of envy, the `saññojana` of stinginess, and the `saññojana` of `avijjā`.
 
-Ten pollutions: greed, hatred, delusion, conceit, view, doubt, sloth, restlessness, shamelessness, and recklessness.
+Ten `kilesa`s (pollutions): `lobha` (greed), hatred, `moha` (delusion), `māna`, `diṭṭhi`, doubt, dullness, restlessness, shamelessness, and recklessness.
 
-Here, among the defilements and so forth, by the names "sensory pleasure" and "existence", `taṇhā` (craving) based on them is intended; and adherence to rules and observances, dogmatic insistence that "this alone is truth", and self-doctrine fuel are simply `diṭṭhi` (wrong view) occurring in those ways.
+Here, among the defilements and so forth, by the names "sensory pleasure" and "existence", `taṇhā` (craving) based on them is intended; and adherence to rules and observances, dogmatic insistence that "this alone is truth", and self-doctrine `upādāna` are simply `diṭṭhi` occurring in those ways.
 
-In reality there are three defilements, floods, yokes, and knots.
+In reality there are three defilements, `ogha`s, `yoga`s, and knots.
 
-In reality there are three defilements, floods, yokes, and knots;  
+In reality there are three defilements, `ogha`s, `yoga`s, and knots;  
 two fuels are stated;  
-and there are eight hindrances.
+and there are eight `nīvaraṇa`s.
 
-There are just six underlying tendencies, nine `saṃyojana` (bonds) are considered,  
-and ten pollutions; thus this ninefold compendium of the `pāpa` (bad) has been stated.
+There are just six underlying tendencies, nine `saññojana`s are considered,  
+and ten `kilesa`s; thus this ninefold compendium of the `pāpa` (bad) has been stated.
 
 #### `Missakasaṅgaho` (Compendium of Mixed Categories)
 
-In the compendium of mixed categories, there are six roots: greed, hatred, delusion, non-greed, non-hatred, and non-delusion.
+In the compendium of mixed categories, there are six roots: `lobha`, hatred, `moha`, non-greed, non-hatred, and non-delusion.
 
-Seven mental-disposition factors: initial application, sustained application, joy, one-pointedness, `somanassa` (gladness), `domanassaṁ` (displeasure), and `upekkhā` (equanimity).
+Seven mental-disposition factors: initial application, sustained application, joy, one-pointedness, `somanassa` (gladness), `domanassa` (displeasure), and `upekkhā` (equanimity).
 
-Twelve `magga` (path) factors: `sammādiṭṭhi` (right view), `sammāsaṅkappo` (right resolve), `sammāvācā` (right speech), `sammākammanto` (right action), `sammāājīvo` (right livelihood), `sammāvāyāmo` (right effort), `sammāsati` (right awareness), `sammāsamādhi` (right focus), `diṭṭhi` (wrong view), wrong intention, wrong effort, and wrong `samādhi` (focus).
+Twelve `magga` (path) factors: `sammādiṭṭhi` (right view), `sammāsaṅkappa` (right resolve), `sammāvācā` (right speech), `sammākammanta` (right action), `sammāājīva` (right livelihood), `sammāvāyāma` (right effort), `sammāsati` (right awareness), `sammāsamādhi` (right focus), `diṭṭhi`, wrong intention, wrong effort, and wrong `samādhi` (focus).
 
-Twenty-two `indriyāni` (faculties): the eye `indriya` (faculty), ear faculty, nose faculty, tongue faculty, body faculty, femininity faculty, masculinity faculty, life faculty, mind faculty, pleasure faculty, pain faculty, gladness faculty, `domanassa` (displeasure) faculty, equanimity faculty, `saddhā` (confidence) faculty, energy faculty, `sati` (awareness) faculty, focus faculty, `paññā` (wisdom) faculty, the faculty of "I will know the unknown", the faculty of final knowledge, and the faculty of one who has final knowledge.
+Twenty-two `indriya`s (faculties): the eye `indriya`, ear `indriya`, nose `indriya`, tongue `indriya`, body `indriya`, femininity `indriya`, masculinity `indriya`, life `indriya`, mind `indriya`, pleasure `indriya`, pain `indriya`, gladness `indriya`, `domanassa` `indriya`, `upekkhā` `indriya`, `saddhā` (confidence) `indriya`, `viriya` (energy) `indriya`, `sati` (awareness) `indriya`, `samādhi` `indriya`, `paññā` (wisdom) `indriya`, the `indriya` of "I will know the unknown", the `indriya` of final knowledge, and the `indriya` of one who has final knowledge.
 
-Nine powers: the power of confidence, the power of energy, the power of awareness, the power of focus, the power of wisdom, the power of shame, the power of moral dread, the power of shamelessness, and the power of recklessness.
+Nine powers: the power of `saddhā`, the power of `viriya`, the power of `sati`, the power of `samādhi`, the power of `paññā`, the power of shame, the power of fear of wrongdoing, the power of shamelessness, and the power of recklessness.
 
-Four predominances: predominance of desire, predominance of energy, predominance of `citta` (mind), and predominance of investigation.
+Four predominances: predominance of desire, predominance of `viriya`, predominance of `citta` (mind), and predominance of investigation.
 
-Four nutriments: edible nutriment, `phasso` (contact) as the second, mental volition as the third, and `viññāṇaṁ` (consciousness) as the fourth.
+Four `āhāra`s (nutriments): edible `āhāra`, `phassa` (contact) as the second, mental `cetanā` (volition) as the third, and `viññāṇa` (consciousness) as the fourth.
 
-Here, among the faculties, the knowledge of the `sotāpattimagga` (path of stream-entry) is the faculty of "I will know the unknown".
+Here, among the `indriya`s, the knowledge of the `sotāpattimagga` (path of stream-entry) is the `indriya` of "I will know the unknown".
 
-The knowledge of the fruit of the `arahatta` (liberated state) is the faculty of one who has final knowledge.
+The knowledge of the fruit of the `arahatta` (liberated state) is the `indriya` of one who has final knowledge.
 
-The six knowledges in between are called the faculties of final knowledge.
+The six knowledges in between are called the `indriya`s of final knowledge.
 
-And the life faculty is twofold by way of form and non-form.
+And the life `indriya` is twofold by way of `rūpa` and non-form.
 
-Mental-disposition factors are not found in the fivefold sense consciousnesses, powers are not found in energyless minds, and path factors are not found in `ahetuka` (rootless) minds.
+Mental-disposition factors are not found in the fivefold sense consciousnesses, powers are not found in energyless minds, and `maggaṅga`s (path factors) are not found in `ahetuka` (rootless) minds.
 
-Likewise, in the `citta` (mind) accompanied by doubt, one-pointedness does not attain the status of a path factor, faculty, or faculty.
+Likewise, in the `citta` accompanied by doubt, one-pointedness does not attain the status of a `maggaṅga`, `indriya`, or `indriya`.
 
-Only in two-rooted and three-rooted impulsions is a single predominance found, as possible.
+Only in two-rooted and three-rooted `javana`s (pulses of perception) is a single predominance found, as possible.
 
-In reality, six roots, five mental-disposition factors, and nine path factors.
+In reality, six roots, five mental-disposition factors, and nine `maggaṅga`s.
 
-Sixteen faculty phenomena and nine faculty phenomena are declared.
+Sixteen `indriya` phenomena and nine `indriya` phenomena are declared.
 
-Four predominances and likewise nutriments are stated;  
+Four predominances and likewise `āhāra`s are stated;  
 thus in seven ways the compendium of mixed categories, mingling `kusala` (wholesome) and other states, has been stated.
 
 #### `Bodhipakkhiyasaṅgaho` (Compendium of Wings to Awakening)
 
-In the compendium of aids to awakening, there are four foundations of awareness: the foundation of awareness contemplating the body, the foundation of awareness contemplating `vedanā` (feelings), the foundation of awareness contemplating mind, and the foundation of awareness contemplating phenomena.
+In the compendium of aids to awakening, there are four foundations of `sati`: the foundation of `sati` contemplating the body, the foundation of `sati` contemplating `vedanā`s (feelings), the foundation of `sati` contemplating mind, and the foundation of `sati` contemplating phenomena.
 
-Four right exertions: the effort for the abandoning of arisen bad states, the effort for the non-arising of unarisen bad states, the effort for the arising of unarisen `kusala` (wholesome) states, and the effort for the increase of arisen wholesome states.
+Four `sammappadhāna`s (right exertions): the effort for the abandoning of arisen bad states, the effort for the non-arising of unarisen bad states, the effort for the arising of unarisen `kusala` states, and the effort for the increase of arisen wholesome states.
 
-Four bases of accomplishment: the base of accomplishment of desire, the base of accomplishment of `vīriya` (energy), the base of accomplishment of mind, and the base of accomplishment of investigation.
+Four `iddhipāda`s (bases of accomplishment): the `iddhipāda` of desire, the `iddhipāda` of `viriya`, the `iddhipāda` of mind, and the `iddhipāda` of investigation.
 
-Five faculties: the confidence faculty, energy faculty, awareness faculty, focus faculty, and wisdom faculty.
+Five `indriya`s: the `saddhā` `indriya`, `viriya` `indriya`, `sati` `indriya`, `samādhi` `indriya`, and `paññā` `indriya`.
 
-Five powers: the power of confidence, the power of energy, the power of awareness, the power of focus, and the power of wisdom.
+Five powers: the power of `saddhā`, the power of `viriya`, the power of `sati`, the power of `samādhi`, and the power of `paññā`.
 
-Seven factors of awakening: the awareness awakening factor, the investigation-of-phenomena awakening factor, the energy awakening factor, the joy awakening factor, the `samatha` (tranquillity) awakening factor, the focus awakening factor, and the `upekkhā` (equanimity) awakening factor.
+Seven `bojjhaṅga`s (factors of awakening): the `sati` `bojjhaṅga`, the investigation-of-phenomena `bojjhaṅga`, the `viriya` `bojjhaṅga`, the joy `bojjhaṅga`, the `samatha` (tranquillity) `bojjhaṅga`, the `samādhi` `bojjhaṅga`, and the `upekkhā` `bojjhaṅga`.
 
-Eight path factors: right view, right resolve, right speech, right action, right livelihood, right effort, right awareness, and right focus.
+Eight `maggaṅga`s: `sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvācā`, `sammākammanta`, `sammāājīva`, `sammāvāyāma`, `sammāsati`, and `sammāsamādhi`.
 
-Here, however, by "the four foundations of awareness", right awareness alone is spoken of.
+Here, however, by "the four foundations of `sati`", `sammāsati` alone is spoken of.
 
-Likewise, by "the four right exertions", right effort is spoken of.
+Likewise, by "the four `sammappadhāna`s", `sammāvāyāma` is spoken of.
 
-Desire, mind, equanimity, confidence, tranquillity, joy.
+Desire, mind, `upekkhā`, `saddhā`, tranquillity, joy.
 
-Right view, intention, effort, the triad of abstinences.
+`sammādiṭṭhi`, intention, effort, the triad of abstinences.
 
-Right awareness, and focus—these fourteen by intrinsic nature.  
+`sammāsati`, and `samādhi`—these fourteen by intrinsic nature.  
 With a division into thirty-seven, their compendium is sevenfold.
 
-Intention, tranquillity, joy, equanimity.
+Intention, tranquillity, joy, `upekkhā`.
 
 Desire, mind, and the triad of abstinences—.  
-Nine occur in one place; energy in nine.  
-Awareness in eight; focus in four; wisdom in five.  
-Confidence in two places  
+Nine occur in one place; `viriya` in nine.  
+`sati` in eight; `samādhi` in four; `paññā` in five.  
+`saddhā` in two places  
 this is the excellent analysis of the supreme thirty-seven phenomena.
 
 All occur in transcendent minds, or without intention and joy.
@@ -178,37 +370,37 @@ In mundane minds too, as appropriate, during the occurrence of the six purificat
 
 #### `Sabbasaṅgaho` (Compendium of the Whole)
 
-In the compendium of the whole, there are five `khandha` (collections): the form collection, the feeling collection, the `saññā` (apperception) collection, the mental-construction collection, and the consciousness collection.
+In the compendium of the whole, there are five `khandha`s (collections): the `rūpa` `khandha`, the `vedanā` `khandha`, the `saññā` (apperception) `khandha`, the mental-construction `khandha`, and the `viññāṇa` `khandha`.
 
-Five fuel collections: the form fuel collection, the feeling fuel collection, the apperception fuel collection, the mental-construction fuel collection, and the consciousness fuel collection.
+Five `upādāna` `khandha`s: the `rūpa` `upādāna` `khandha`, the `vedanā` `upādāna` `khandha`, the `saññā` `upādāna` `khandha`, the mental-construction `upādāna` `khandha`, and the `viññāṇa` `upādāna` `khandha`.
 
-Twelve `āyatanāni` (sense bases): the eye `āyatana` (sense base), ear sense base, nose sense base, tongue sense base, body sense base, mind sense base, visible-form sense base, sound sense base, odour sense base, taste sense base, tangible sense base, and mental-phenomenon sense base.
+Twelve `āyatana`s (sense bases): the eye `āyatana`, ear `āyatana`, nose `āyatana`, tongue `āyatana`, body `āyatana`, mind `āyatana`, visible-form `āyatana`, sound `āyatana`, odour `āyatana`, taste `āyatana`, tangible `āyatana`, and mental-phenomenon `āyatana`.
 
-Eighteen `dhātuyo` (components): the eye `dhātu` (component), ear component, nose component, tongue component, body component, visible-form component, sound component, odour component, taste component, tangible component, eye-consciousness component, ear-consciousness component, nose-consciousness component, tongue-consciousness component, body-consciousness component, mind component, mental-phenomenon component, and mind-consciousness component.
+Eighteen `dhātu`s (components): the eye `dhātu`, ear `dhātu`, nose `dhātu`, tongue `dhātu`, body `dhātu`, visible-form `dhātu`, sound `dhātu`, odour `dhātu`, taste `dhātu`, tangible `dhātu`, eye-consciousness `dhātu`, ear-consciousness `dhātu`, nose-consciousness `dhātu`, tongue-consciousness `dhātu`, body-consciousness `dhātu`, mind `dhātu`, mental-phenomenon `dhātu`, and mind-consciousness `dhātu`.
 
-Four truths of the liberated: the truth of the liberated concerning `dukkhaṁ` (suffering), the truth of the liberated concerning the `samudaya` (origin) of suffering, the truth of the liberated concerning the `nirodha` (cessation) of suffering, and the truth of the liberated concerning the practice leading to the cessation of suffering.
+Four truths of the liberated: the truth of the liberated concerning `dukkha` (suffering), the truth of the liberated concerning the `samudaya` (origin) of `dukkha`, the truth of the liberated concerning the `nirodha` (cessation) of `dukkha`, and the truth of the liberated concerning the practice leading to the `nirodha` of `dukkha`.
 
-Here, sixty-nine phenomena—by way of `cetasika` (mental factors), subtle forms, and `nibbāna` (extinguishment)—are reckoned as the mental-phenomenon sense base and the mental-phenomenon component.
+Here, sixty-nine phenomena—by way of `cetasika`s (mental factors), subtle `rūpa`s, and `nibbāna` (extinguishment)—are reckoned as the mental-phenomenon `āyatana` and the mental-phenomenon `dhātu`.
 
-The mind sense base alone is divided by way of the seven consciousness components.
+The mind `āyatana` alone is divided by way of the seven `viññāṇa` `dhātu`s.
 
-Form, feeling, apperception, the remaining mental factors.
+`rūpa`, `vedanā`, `saññā`, the remaining `cetasika`s.
 
-And consciousness—these five are spoken of as the five collections.
+And `viññāṇa`—these five are spoken of as the five `khandha`s.
 
-Likewise, those of the three planes are considered the five fuel collections.
+Likewise, those of the three planes are considered the five `upādāna` `khandha`s.
 
-Because it lacks division, extinguishment is excluded from the compendium of collections.
+Because it lacks division, `nibbāna` is excluded from the compendium of `khandha`s.
 
-The sense bases come to be by the division of doors and objects.
+The `āyatana`s come to be by the division of doors and objects.
 
-The components by way of doors, objects, and what arises from them.
+The `dhātu`s by way of doors, objects, and what arises from them.
 
-Suffering is the round of the three planes; craving is the origin.
+`dukkha` is the round of the three planes; `taṇhā` is the origin.
 
-Cessation is extinguishment; the path is considered transcendent.
+`nirodha` is `nibbāna`; the `magga` is considered transcendent.
 
-The fruits associated with the path are excluded from the four truths.
+The fruits associated with the `magga` are excluded from the four truths.
 
 Thus in five divisions the compendium of the whole has been declared.
 
@@ -554,62 +746,62 @@ How?
 4.2 Akusalasaṅgahe tāva cattāro āsavā – kāmāsavo bhavāsavo diṭṭhāsavo avijjāsavo.  
 🚹⨂②(akusalasaṅgaha) ⏏️(tāva) 🚹⨂①(catu) 🚹⨂①(āsava) 🚹⨀①🆎(kāma+āsava) 🚹⨀①🆎(bhava+āsava) 🚹⨀①🆎(diṭṭhi+āsava) 🚹⨀①🆎(avijjā+āsava)  
 (abhi) collection of unwholesome categories | first | four | defilement | defilement of sensual pleasure | defilement of existence | defilement of views | defilement of ignorance  
-In the compendium of the unwholesome, first there are four `āsavā` (defilements): the defilement of sensory pleasure, the defilement of `bhava` (existence), the defilement of view, and the defilement of `avijjā` (ignorance).
+In the compendium of the unwholesome, first there are four `āsava`s (defilements): the defilement of sensory pleasure, the defilement of `bhava` (existence), the defilement of `diṭṭhi` (view), and the defilement of `avijjā` (ignorance).
 
 5.1 Cattāro oghā – kāmogho bhavogho diṭṭhogho avijjogho.  
 🚹⨂①(catu) 🚹⨂①(ogha) 🚹⨀①🆎(kāma+ogha) 🚹⨀①🆎(bhava+ogha) 🚹⨀①🆎(diṭṭhi+ogha) 🚹⨀①🆎(avijjā+ogha)  
 four | (of water) flood | flood of sensuality | flood of existence | flood of views | flood of ignorance  
-Four floods: the flood of sensory pleasure, the flood of existence, the flood of view, and the flood of ignorance.
+Four `ogha`s (floods): the `ogha` of sensory pleasure, the `ogha` of existence, the `ogha` of `diṭṭhi`, and the `ogha` of `avijjā`.
 
 6.1 Cattāro yogā – kāmayogo bhavayogo diṭṭhiyogo avijjāyogo.  
 🚹⨂①(catu) 🚹⨂①(yoga) 🚹⨀①🆎(kāma+yoga) 🚹⨀①🆎(bhava+yoga) 🚹⨀①🆎(diṭṭhi+yoga) 🚹⨀①🆎(avijjā+yoga)  
 four | yoke | yoke of sensual pleasures | yoke of existence | yoke of beliefs | yoke of ignorance  
-Four yokes: the yoke of sensory pleasure, the yoke of existence, the yoke of view, and the yoke of ignorance.
+Four `yoga`s (yokes): the `yoga` of sensory pleasure, the `yoga` of existence, the `yoga` of `diṭṭhi`, and the `yoga` of `avijjā`.
 
 7.1 Cattāro ganthā – abhijjhākāyagantho, byāpādo kāyagantho, sīlabbataparāmāso kāyagantho, idaṁsaccābhiniveso kāyagantho.  
 🚹⨂①(catu) 🚹⨂①(gantha) 🚹⨀①🆎(abhijjhā+kāyagantha) 🚹⨀①(byāpāda) 🚹⨀①🆎(kāy+gantho) 🚹⨀①🆎(sīlabbata+parāmāsa) 🚹⨀①🆎(kāy+gantho) 🚹⨀①🆎(idaṁ+sacca+abhinivesa) 🚹⨀①🆎(kāy+gantho)  
 four | (mental) tie | physical tie of greed | dislike | physical tie | clinging to precepts and practices | physical tie | clinging to the idea that 'this is the truth' | physical tie  
-Four knots: the bodily knot of covetousness, the bodily knot of ill will, the bodily knot of adherence to rules and observances, and the bodily knot of dogmatic insistence that "this alone is `sacca` (truth)".
+Four knots: the `gantha` (bodily knot) of longing, the `gantha` of ill will, the `gantha` of adherence to rules and observances, and the `gantha` of dogmatic insistence that "this alone is `sacca` (truth)".
 
 8.1 Cattāro upādānā – kāmupādānaṁ diṭṭhupādānaṁ sīlabbatupādānaṁ attavādupādānaṁ.  
 🚹⨂①(catu) 🚻⨂①(upādāna) 🚻⨀①🆎(kāma+upādāna) 🚻⨀①🆎(diṭṭhi+upādāna) 🚻⨀①🆎(sīlabbata+upādāna) 🚻⨀①🆎(attavāda+upādāna)  
 four | fuel (for fire) | fuel sensual pleasures | fuel views | fuel precepts and practices | fuel a theory of self  
-Four `upādānā` (fuels): sensory-pleasure fuel, view fuel, rules-and-observances fuel, and self-doctrine fuel.
+Four `upādāna` (fuels): sensory-pleasure `upādāna`, `diṭṭhi` `upādāna`, rules-and-observances `upādāna`, and self-doctrine `upādāna`.
 
 9.1 Cha nīvaraṇāni – kāmacchandanīvaraṇaṁ byāpādanīvaraṇaṁ thinamiddhanīvaraṇaṁ uddhaccakukkuccanīvaraṇaṁ vicikicchānīvaraṇaṁ avijjānīvaraṇaṁ.  
 ⚧⨂①(cha) 🚻⨂①(nīvaraṇa) 🚻⨀①🆎(kāmacchanda+nīvaraṇa) 🚻⨀①🆎(byāpāda+nīvaraṇa) 🚻⨀①🆎(thinamiddha+nīvaraṇa) 🚻⨀①🆎(uddhaccakukkucca+nīvaraṇa) 🚻⨀①🆎(vicikicchā+nīvaraṇa) 🚻⨀①🆎(avijjā+nīvaraṇa)  
 six | hindrance | obstacle that is interest in sensual pleasure | obstacle that is ill-will | obstacle that is dullness and drowsiness | obstacle of restlessness and fidgetiness | obstacle that is doubt | impeded by ignorance  
-Six `nīvaraṇāni` (hindrances): the `nīvaraṇa` (hindrance) of sensory desire, the hindrance of ill will, the hindrance of sloth and torpor, the hindrance of `uddhaccakukkucca` (restlessness and remorse), the hindrance of doubt, and the hindrance of ignorance.
+Six `nīvaraṇa`s (hindrances): the `nīvaraṇa` of sensory desire, the `nīvaraṇa` of ill will, the `nīvaraṇa` of dullness and drowsiness, the `nīvaraṇa` of `uddhaccakukkucca` (restlessness and remorse), the `nīvaraṇa` of doubt, and the `nīvaraṇa` of `avijjā`.
 
 10.1 Satta anusayā – kāmarāgānusayo bhavarāgānusayo paṭighānusayo mānānusayo diṭṭhānusayo vicikicchānusayo avijjānusayo.  
 🚹⨀⓪🔽(ta)(satta) 🚹⨂①(anusaya) 🚹⨀①🆎(kāma+rāga+anusaya) 🚹⨀①🆎(bhava+rāga+anusaya) 🚹⨀①🆎(paṭigha+anusaya) 🚹⨀①🆎(māna+anusaya) 🚹⨀①🆎(diṭṭhi+anusaya) 🚹⨀①🆎(vicikicchā+anusaya) 🚹⨀①🆎(avijjā+anusaya)  
 Satta | underlying tendency (to) | underlying tendency to sensual pleasure | underlying tendency towards passion for existence | underlying tendency to aversion | underlying tendency towards conceit | underlying tendency towards views | underlying tendency to doubt | underlying tendency towards ignorance  
-Seven underlying tendencies: the underlying tendency to sensory passion, the underlying tendency to passion for existence, the underlying tendency to aversion, the underlying tendency to conceit, the underlying tendency to view, the underlying tendency to doubt, and the underlying tendency to ignorance.
+Seven underlying tendencies: the underlying tendency to sensory passion, the underlying tendency to passion for existence, the underlying tendency to aversion, the underlying tendency to `māna` (conceit), the underlying tendency to `diṭṭhi`, the underlying tendency to doubt, and the underlying tendency to `avijjā`.
 
 11.1 Dasa saṁyojanāni – kāmarāgasaṁyojanaṁ rūparāgasaṁyojanaṁ arūparāgasaṁyojanaṁ paṭighasaṁyojanaṁ mānasaṁyojanaṁ diṭṭhisaṁyojanaṁ sīlabbataparāmāsasaṁyojanaṁ vicikicchāsaṁyojanaṁ uddhaccasaṁyojanaṁ avijjāsaṁyojanaṁ suttante.  
 ⚧⨂①(dasa) 🚻⨂①(saṁyojana) 🚹⨀⓪🆎(kāma+rāga) 🚻⨀①(saṁyojana) 🚹⨀⓪🆎(rūpa+rāga) 🚻⨀①(saṁyojana) 🚹⨀⓪🆎(arūpa+rāga) 🚻⨀①(saṁyojana) 🚻⨀①🆎(paṭigha+saṁyojana) 🚻⨀①🆎(māna+saṁyojana) 🚻⨀①🆎(diṭṭhi+saṁyojana) 🚹⨀⓪🆎(sīlabbata+parāmāsa) 🚻⨀①(saṁyojana) 🚻⨀①🆎(vicikicchā+saṁyojana) 🚻⨀⓪🔽(ya)(uddhacca) 🚻⨀①(saṁyojana) 🚻⨀①🆎(avijjā+saṁyojana) 🚹⨂②🆎(sutta+anta)  
 ten (10) | with a bond | passion for sensual pleasure | with a bond | passion for material existence | with a bond | passion for immaterial existence | with a bond | bond of repulsion | bond of conceit | bond of belief | clinging to precepts and practices | with a bond | bond of doubt | agitation | with a bond | bond of ignorance | discourse  
-Ten `saṁyojanāni` (bonds) in the suttas: the bond of sensory passion, the bond of passion for `rūpa` (form), the bond of passion for the formless, the bond of aversion, the bond of conceit, the bond of view, the bond of adherence to rules and observances, the bond of doubt, the bond of `uddhacca` (restlessness), and the bond of ignorance.
+Ten `saṁyojanāni`s (bonds) in the suttas: the `saññojana` (bond) of sensory passion, the `saññojana` of passion for `rūpa` (form), the `saññojana` of passion for the formless, the `saññojana` of aversion, the `saññojana` of `māna`, the `saññojana` of `diṭṭhi`, the `saññojana` of adherence to rules and observances, the `saññojana` of doubt, the `saññojana` of `uddhacca` (restlessness), and the `saññojana` of `avijjā`.
 
 12.1 Aparānipi dasa saṁyojanāni – kāmarāgasaṁyojanaṁ bhavarāgasaṁyojanaṁ paṭighasaṁyojanaṁ mānasaṁyojanaṁ diṭṭhisaṁyojanaṁ sīlabbataparāmāsasaṁyojanaṁ vicikicchāsaṁyojanaṁ issāsaṁyojanaṁ macchariyasaṁyojanaṁ avijjāsaṁyojanaṁ abhidhamme (vibha. 969).  
 *️⃣🤟🚻⨂①(apara) ⏏️(api) ⚧⨂①(dasa) 🚻⨂①(saṁyojana) 🚹⨀⓪🆎(kāma+rāga) 🚻⨀①(saṁyojana) 🚻⨀①🆎(bhavarāga+saṁyojana) 🚻⨀①🆎(paṭigha+saṁyojana) 🚻⨀①🆎(māna+saṁyojana) 🚻⨀①🆎(diṭṭhi+saṁyojana) 🚹⨀⓪🆎(sīlabbata+parāmāsa) 🚻⨀①(saṁyojana) 🚻⨀①🆎(vicikicchā+saṁyojana) 🚻⨀①🆎(issā+saṁyojana) 🚻⨀①🆎(macchariya+saṁyojana) 🚻⨀①🆎(avijjā+saṁyojana) 🚹⨂②(abhidhamma)  
 another | even | ten (10) | with a bond | passion for sensual pleasure | with a bond | bond of passion for existence | bond of repulsion | bond of conceit | bond of belief | clinging to precepts and practices | with a bond | bond of doubt | bond of jeaousy | bond of selfishness | bond of ignorance | details of the Dhamma  
-Another ten bonds in the Abhidhamma: the bond of sensory passion, the bond of passion for existence, the bond of aversion, the bond of conceit, the bond of view, the bond of adherence to rules and observances, the bond of doubt, the bond of envy, the bond of stinginess, and the bond of ignorance.
+Another ten `saññojana`s in the Abhidhamma: the `saññojana` of sensory passion, the `saññojana` of passion for existence, the `saññojana` of aversion, the `saññojana` of `māna`, the `saññojana` of `diṭṭhi`, the `saññojana` of adherence to rules and observances, the `saññojana` of doubt, the `saññojana` of envy, the `saññojana` of stinginess, and the `saññojana` of `avijjā`.
 
 13.1 Dasa kilesā – lobho doso moho māno diṭṭhi vicikicchā thinaṁ uddhaccaṁ ahirikaṁ anottappaṁ.  
 ⚧⨂①(dasa) 🚹⨂①(kilesa) 🚹⨀①(lobha) 🚹⨀①(dosa) 🚹⨀①(moha) 🚹⨀①(māna) 🚺⨀①(diṭṭhi) 🚺⨀①(vicikicchā) 🚻⨀①(thina) 🚻⨀①🔽(ya)(uddhacca) 🚻⨀①🔽(ka)🆎(ahirī+ka) 🚻⨀①🆎(na+ottappa)  
 ten (10) | defilement | greed | hatred | delusion | conceit | wrong view | doubt | sloth | restlessness | shamelessness | fearlessness of wrongdoing  
-Ten pollutions: greed, hatred, delusion, conceit, view, doubt, sloth, restlessness, shamelessness, and recklessness.
+Ten `kilesa`s (pollutions): `lobha` (greed), hatred, `moha` (delusion), `māna`, `diṭṭhi`, doubt, dullness, restlessness, shamelessness, and recklessness.
 
 14.1 Āsavādīsu panettha kāmabhavanāmena tabbatthukā taṇhā adhippetā, sīlabbataparāmāso idaṁsaccābhiniveso attavādupādo ca tathāpavattaṁ diṭṭhigatameva pavuccati.  
 🚹⨀⓪(āsava) 🚹⨂⑦(ādi) ⏏️(pana) ⏏️(ettha) 🚹⨀⓪🆎(kāma+bhava) 🚹⨀③(nāma) *️⃣🤟🚻⨀①(ta) 🚹⨂①🔽(ka)🆎(vastu+ka) 🚺⨀①(taṇhā) 🚹⨂①🔽(ta)(adhippeta) 🚹⨀①🆎(sīlabbata+parāmāsa) 🚹⨀①🆎(idaṁ+sacca+abhinivesa) 🚹⨀①(attavant) 🔼(du) 🚹⨀①(pāda) ⏏️(ca) ⏏️(tathā) 🚻⨀①🔽(anta)(pavattanta) 🚻⨀①🆎(diṭṭhi+gata) ⏏️(eva) 🔴⨀🤟▶️(pavuccati)  
 discharge from a sore | first | however | here | existence in the realm of sense desire | called | that | having base | craving | meant | clinging to precepts and practices | clinging to the idea that 'this is the truth' | possessed of a self, having an individual self | (gram) bad | with a foot | and | likewise | happening | (wrong or false) belief | indeed | is stated  
-Here, among the defilements and so forth, by the names "sensory pleasure" and "existence", `taṇhā` (craving) based on them is intended; and adherence to rules and observances, dogmatic insistence that "this alone is truth", and self-doctrine fuel are simply wrong view occurring in those ways.
+Here, among the defilements and so forth, by the names "sensory pleasure" and "existence", `taṇhā` (craving) based on them is intended; and adherence to rules and observances, dogmatic insistence that "this alone is truth", and self-doctrine `upādāna` are simply wrong `diṭṭhi` occurring in those ways.
 
 15.1 Āsavoghā ca yogā ca,  
 🚹⨀⓪(āsava) 🚹⨂①(ogha) ⏏️(ca) 🚹⨂①(yoga) ⏏️(ca)  
 discharge from a sore | (of water) flood | and | yoke | and  
-In reality there are three defilements, floods, yokes, and knots.
+In reality there are three defilements, `ogha`s, `yoga`s, and knots.
 
 16.1 Tayo ganthā ca vatthuto;  
 🚹⨂①(ti) 🚹⨂①(gantha) ⏏️(ca) 🚻⨀⑤(vatthu)  
@@ -643,82 +835,82 @@ and ten pollutions; thus this ninefold compendium of the `pāpa` (bad) has been 
 18.1 Missakasaṅgahe cha hetū – lobho doso moho alobho adoso amoho.  
 🚹⨀⓪🔽(ka)(missaka) 🚹⨂②(saṅgaha) ⚧⨂①(cha) 🚹⨂①(hetu) 🚹⨀①(lobha) 🚹⨀①(dosa) 🚹⨀①(moha) 🚹⨀①🆎(na+lobha) 🚹⨀①🆎(na+dosa) 🚹⨀①🆎(na+moha)  
 combined | support | six | reason (for) | greed | hatred | delusion | non-greed | non-hatred | wisdom  
-In the compendium of mixed categories, there are six roots: greed, hatred, delusion, non-greed, non-hatred, and non-delusion.
+In the compendium of mixed categories, there are six roots: `lobha`, hatred, `moha`, non-greed, non-hatred, and non-delusion.
 
 19.1 Satta jhānaṅgāni – vitakko vicāro pīti ekaggatā somanassaṁ domanassaṁ upekkhā.  
 🚹⨀⓪🔽(ta)(satta) 🚻⨂①🆎(jhāna+aṅga) 🚹⨀①(vitakka) 🚹⨀①(vicāra) 🚺⨀①(pīti) 🚺⨀①🔽(tā)🆎(eka+agga) 🚻⨀①🆎(su+manassa) 🚻⨀①🆎(dur+manassa) 🚺⨀①(upekkhā)  
 Satta | component of mental disposition | initial application | sustained application | rapture | one-pointedness | (mental) pleasure | displeasure | equanimity  
-Seven mental-disposition factors: initial application, sustained application, joy, one-pointedness, gladness, `domanassaṁ` (displeasure), and `upekkhā` (equanimity).
+Seven mental-disposition factors: initial application, sustained application, joy, one-pointedness, gladness, `domanassa` (displeasure), and `upekkhā` (equanimity).
 
 20.1 Dvādasa maggaṅgāni – sammādiṭṭhi sammāsaṅkappo sammāvācā sammākammanto sammāājīvo sammāvāyāmo sammāsati sammāsamādhi micchādiṭṭhi micchāsaṅkappo micchāvāyāmo micchāsamādhi.  
 ⚧⨂①🆎(dve+dasa) 🚻⨂①🆎(magga+aṅga) 🚹⨀①🆎(sammā+diṭṭhi) 🚹⨀①🆎(sammā+saṅkappa) 🚺⨀①🆎(sammā+vācā) 🚹⨀①🆎(sammā+kammanta) 🚹⨀①🆎(sammā+ājīva) 🚹⨀①🆎(sammā+vāyāma) 🚹⨀①🆎(sammā+sati) 🚹⨀①🆎(sammā+samādhi) 🚹⨀①🆎(micchā+diṭṭhi) 🚹⨀①🆎(micchā+saṅkappa) 🚹⨀①🆎(micchā+vāyāma) 🚹⨀①🆎(micchā+samādhi)  
 twelve | part of the path | having right view | right resolve | right speech | right action | right livelihood | right effort | with right awareness | right focus | having wrong view | wrong intention | with wrong effort | having imperfect stability of mind  
-Twelve `magga` (path) factors: `sammādiṭṭhi` (right view), `sammāsaṅkappo` (right resolve), `sammāvācā` (right speech), `sammākammanto` (right action), `sammāājīvo` (right livelihood), `sammāvāyāmo` (right effort), `sammāsati` (right awareness), `sammāsamādhi` (right focus), wrong view, wrong intention, wrong effort, and wrong `samādhi` (focus).
+Twelve `magga` (path) factors: `sammādiṭṭhi` (right view), `sammāsaṅkappa` (right resolve), `sammāvācā` (right speech), `sammākammanta` (right action), `sammāājīva` (right livelihood), `sammāvāyāma` (right effort), `sammāsati` (right awareness), `sammāsamādhi` (right focus), wrong `diṭṭhi`, wrong intention, wrong effort, and wrong `samādhi` (focus).
 
 21.1 Bāvīsatindriyāni – cakkhundriyaṁ sotindriyaṁ ghānindriyaṁ jivhindriyaṁ kāyindriyaṁ itthindriyaṁ purisindriyaṁ jīvitindriyaṁ manindriyaṁ sukhindriyaṁ dukkhindriyaṁ somanassindriyaṁ domanassindriyaṁ upekkhindriyaṁ saddhindriyaṁ vīriyindriyaṁ satindriyaṁ samādhindriyaṁ paññindriyaṁ anaññātaññassāmītindriyaṁ aññindriyaṁ aññātāvindriyaṁ.  
 🚺⨀①🆎(dvi+vīsati) 🚻⨂①(indriya) 🚻⨀①🆎(cakkhu+indriya) 🚻⨀①🆎(sota+indriya) 🚻⨀①🆎(ghāna+indriya) 🚻⨀①🆎(jivhā+indriya) 🚻⨀①🆎(kāya+indriya) 🚻⨀①🆎(itthi+indriya) 🚻⨀①🆎(purisa+indriya) 🚻⨀①🆎(jīvita+indriya) 🚻⨀①🆎(mano+indriya) 🚻⨀①🆎(sukha+indriya) 🚻⨀①🆎(dukkha+indriya) 🚻⨀①🆎(somanassa+indriya) 🚻⨀①🆎(domanassa+indriya) 🚻⨀①🆎(upekkhā+indriya) 🚻⨀①🆎(saddhā+indriya) 🚻⨀①🆎(vīriya+indriya) 🚻⨀①🆎(sati+indriya) 🚻⨀①🆎(samādhi+indriya) 🚻⨀①🆎(paññā+indriya) 🚻⨀①🆎(anaññātaññassāmīti+indriya) 🚻⨀①🆎(aññā+indriya) 🚻⨀①🆎(aññātāvī+indriya)  
 twenty-two (22) | faculty | sense of sight | sense of hearing | sense of smell | sense of taste | sense of touch | (abhi) femininity | (abhi) masculinity | life faculty | power of mind | physical comfort | suffering | power of mental pleasure | mental suffering | power of equipoise | power of confidence | power of effort | faculty of awareness | power of a collected mind | power of wisdom | faculty that senses 'I will know the unknown' | faculty of awakening | faculty of one who is awakened  
-Twenty-two `indriyāni` (faculties): the eye `indriya` (faculty), ear faculty, nose faculty, tongue faculty, body faculty, femininity faculty, masculinity faculty, life faculty, mind faculty, pleasure faculty, pain faculty, gladness faculty, displeasure faculty, equanimity faculty, `saddhā` (confidence) faculty, energy faculty, `sati` (awareness) faculty, focus faculty, `paññā` (wisdom) faculty, the faculty of "I will know the unknown", the faculty of final knowledge, and the faculty of one who has final knowledge.
+Twenty-two `indriya`s (faculties): the eye `indriya`, ear `indriya`, nose `indriya`, tongue `indriya`, body `indriya`, femininity `indriya`, masculinity `indriya`, life `indriya`, mind `indriya`, pleasure `indriya`, pain `indriya`, gladness `indriya`, `domanassa` `indriya`, `upekkhā` `indriya`, `saddhā` (confidence) `indriya`, `viriya` (energy) `indriya`, `sati` (awareness) `indriya`, `samādhi` `indriya`, `paññā` (wisdom) `indriya`, the `indriya` of "I will know the unknown", the `indriya` of final knowledge, and the `indriya` of one who has final knowledge.
 
 22.1 Nava balāni – saddhābalaṁ vīriyabalaṁ satibalaṁ samādhibalaṁ paññābalaṁ hiribalaṁ ottappabalaṁ ahirikabalaṁ anottappabalaṁ.  
 🚹⨀⓪(nava) 🚻⨂①(bala) 🚻⨀①🆎(saddhā+bala) 🚻⨀①🆎(vīriya+bala) 🚻⨀①🆎(sati+bala) 🚻⨀①🆎(samādhi+bala) 🚻⨀①🆎(paññā+bala) 🚻⨀①🆎(hiri+bala) 🚻⨀①🆎(ottappa+bala) 🚹⨀⓪🔽(ka)🆎(ahirī+ka) 🚻⨀①(bala) ⏏️(na) 🚻⨀①🆎(ottappa+bala)  
 Nava | strength | power that is confidence | power that is effort | power that is awareness | power that is composure | power that is insight | power that is conscience | power that is a sense of remorse | shameless | strength | not | power that is a sense of remorse  
-Nine powers: the power of confidence, the power of energy, the power of awareness, the power of focus, the power of wisdom, the power of shame, the power of moral dread, the power of shamelessness, and the power of recklessness.
+Nine powers: the power of `saddhā`, the power of `viriya`, the power of `sati`, the power of `samādhi`, the power of `paññā`, the power of shame, the power of fear of wrongdoing, the power of shamelessness, and the power of recklessness.
 
 23.1 Cattāro adhipatī – chandādhipati vīriyādhipati cittādhipati vīmaṁsādhipati.  
 🚹⨂①(catu) 🚹⨂①(adhipati) 🚹⨂①(chanda) 🚹⨀①(adhipati) 🚻⨀③(vīriya) 🚹⨀①(adhipati) 🚹⨀⓪(citta) 🚹⨀①(adhipati) 🟢⨀🤘⏹(maññati) 🚹⨀①(adhipati)  
 four | lord | interest (in) | lord | by effort | lord | mind | lord | investigates | lord  
-Four predominances: predominance of desire, predominance of energy, predominance of `citta` (mind), and predominance of investigation.
+Four predominances: predominance of desire, predominance of `viriya`, predominance of `citta` (mind), and predominance of investigation.
 
 24.1 Cattāro āhārā – kabaḷīkāro āhāro, phasso dutiyo, manosañcetanā tatiyā, viññāṇaṁ catutthaṁ.  
 🚹⨂①(catu) 🚹⨂①(āhāra) 🚹⨀①🆎(kabaḷ+kāra) 🚹⨀①(āhāra) 🚹⨀①(phassa) 🚹⨀①(dutiya) 🚺⨀①🆎(mano+sañcetanā) 🚺⨀①(tatiyā) 🚻⨀①(viññāṇa) 🚻⨀①(catuttha)  
 four | food (for) | (of food) material | food (for) | contact | second (2nd) | mental intention | (gram) instrumental case | consciousness | fourth (4th)  
-Four nutriments: edible nutriment, `phasso` (contact) as the second, mental volition as the third, and `viññāṇaṁ` (consciousness) as the fourth.
+Four `āhāra`s (nutriments): edible `āhāra`, `phassa` (contact) as the second, mental `cetanā` (volition) as the third, and `viññāṇa` (consciousness) as the fourth.
 
 25.1 Indriyesu panettha sotāpattimaggañāṇaṁ anaññātaññassāmītindriyaṁ.  
 🚻⨂⑦(indriya) ⏏️(pana) ⏏️(ettha) 🚹⨀⓪🆎(sotāpatti+magga) 🚻⨀①(ñāṇa) 🚻⨀①🆎(anaññātaññassāmīti+indriya)  
 faculty | however | here | stream-entry path | knowing (of) | faculty that senses 'I will know the unknown'  
-Here, among the faculties, the knowledge of the `sotāpattimagga` (path of stream-entry) is the faculty of "I will know the unknown".
+Here, among the `indriya`s, the knowledge of the `sotāpattimagga` (path of stream-entry) is the `indriya` of "I will know the unknown".
 
 26.1 Arahattaphalañāṇaṁ aññātāvindriyaṁ.  
 🚻⨀⓪🆎(arahatta+phala) 🚻⨀①(ñāṇa) 🚻⨀①🆎(aññātāvī+indriya)  
 liberated state fruit | knowing (of) | faculty of one who is awakened  
-The knowledge of the fruit of the `arahatta` (liberated state) is the faculty of one who has final knowledge.
+The knowledge of the fruit of the `arahatta` (liberated state) is the `indriya` of one who has final knowledge.
 
 27.1 Majjhe cha ñāṇāni aññindriyānīti pavuccanti.  
 🚹⨂②(majjha) ⚧⨂①(cha) 🚻⨂①(ñāṇa) 🚻⨂⑥🆎(aññā+indriya) ⏏️(iti) 🔴⨂🤟▶️(pavuccati)  
 middle of | six | knowing (of) | faculty of awakening | thus | is called  
-The six knowledges in between are called the faculties of final knowledge.
+The six knowledges in between are called the `indriya`s of final knowledge.
 
 28.1 Jīvitindriyañca rūpārūpavasena duvidhaṁ hoti.  
 🚻⨀①🆎(jīvita+indriya) ⏏️(ca) 🚹⨀⓪🆎(rūpa+arūpa) 🚹⨀③(vasa) 🚻⨀①🆎(dvi+vidha) 🟢⨀🤟▶️(hoti)  
 life faculty | and | with form and formless | by way of | two-fold | is  
-And the life faculty is twofold by way of form and non-form.
+And the life `indriya` is twofold by way of `rūpa` and non-form.
 
 29.1 Pañcaviññāṇesu jhānaṅgāni, avīriyesu balāni, ahetukesu maggaṅgāni na labbhanti.  
 🚻⨂⑦(pañcaviññāṇāni) 🚻⨂①🆎(jhāna+aṅga) 🚹⨂⑦🆎(na+vīriya) 🚻⨂①(bala) 🚹⨂⑦🔽(ka)🆎(ahetu+ka) 🚻⨂①🆎(magga+aṅga) ⏏️(na) 🔴⨂🤟▶️(labhati)  
 five consciousnesses, eye, ear, nose, tongue, and body consciousness | component of mental disposition | powerless | strength | causeless | part of the path | not | are found  
-Mental-disposition factors are not found in the fivefold sense consciousnesses, powers are not found in energyless minds, and path factors are not found in rootless minds.
+Mental-disposition factors are not found in the fivefold sense consciousnesses, powers are not found in energyless minds, and `maggaṅga`s (path factors) are not found in rootless minds.
 
 30.1 Tathā vicikicchācitte ekaggatā maggindriyabalabhāvaṁ na gacchati.  
 ⏏️(tathā) 🚺⨀①(vicikicchā) 🚹⨀⑦(citta) 🚺⨀①🔽(tā)🆎(eka+agga) 🚻⨀①(magga) 🚻⨀⓪(indriya) 🚻⨀⓪(bala) 🚹⨀②(bhāva) ⏏️(na) 🟢⨀🤟▶️(gacchati)  
 likewise | doubt | in the mind | one-pointedness | path | sense | strength | (gram) impersonal voice | not | enters into  
-Likewise, in the `citta` (mind) accompanied by doubt, one-pointedness does not attain the status of a path factor, faculty, or faculty.
+Likewise, in the `citta` accompanied by doubt, one-pointedness does not attain the status of a `maggaṅga`, `indriya`, or `indriya`.
 
 31.1 Dvihetukatihetukajavanesveva yathāsambhavaṁ adhipati ekova labbhatīti.  
 🚹⨀⓪🆎(dvi+hetuka) 🚹⨀⓪🆎(ti+hetuka) 🚹⨂⑦(javana) ⏏️(eva) 🚻⨀①🆎(yathā+sambhava) 🚹⨀①(adhipati) *️⃣🤟🚹⨀①(eka) ⏏️(eva) 🔴⨀🤟▶️(labhati) ⏏️(iti)  
 having two causes | having three causes | fast | indeed | relevant | lord | a | indeed | is found | thus  
-Only in two-rooted and three-rooted impulsions is a single predominance found, as possible.
+Only in two-rooted and three-rooted `javana`s (pulses of perception) is a single predominance found, as possible.
 
 32.1 Cha hetū pañca jhānaṅgā, maggaṅgā nava vatthuto.  
 ⚧⨂①(cha) 🚹⨂①(hetu) ⚧⨂①(pañca) 🚻⨂①🆎(jhāna+aṅga) 🚹⨂①🆎(magga+aṅga) 🚹⨀⓪(nava) 🚻⨀⑤(vatthu)  
 six | reason (for) | five | component of mental disposition | part of the path | new | land  
-In reality, six roots, five mental-disposition factors, and nine path factors.
+In reality, six roots, five mental-disposition factors, and nine `maggaṅga`s.
 
 33.1 Soḷasindriyadhammā ca, baladhammā naveritā.  
 ⚧⨂①🆎(cha+dasa) 🚻⨀⓪(indriya) 🚹⨂①(dhamma) ⏏️(ca) 🚻⨀⓪(bala) 🚹⨂①(dhamma) 🚹⨀⓪(nava) 🚹⨂①🔽(ita)(erita)  
 sixteen | sense | phenomena | and | strength | phenomena | new | moved  
-Sixteen faculty phenomena and nine faculty phenomena are declared.
+Sixteen `indriya` phenomena and nine `indriya` phenomena are declared.
 
 34.1 Cattārodhipati vuttā, tathāhārāti sattadhā;  
 🚹⨂①(catu) 🚹⨀①(adhipati) 🚹⨂①🔽(ta)(vutta) 🚹⨀⓪(tatha) 🚹⨀⓪(āhāra) ⏏️(iti) ⏏️(sattadhā)  
@@ -736,57 +928,57 @@ thus in seven ways the compendium of mixed categories, mingling `kusala` (wholes
 35.1 Bodhipakkhiyasaṅgahe cattāro satipaṭṭhānā kāyānupassanāsatipaṭṭhānaṁ vedanānupassanāsatipaṭṭhānaṁ cittānupassanāsatipaṭṭhānaṁ dhammānupassanāsatipaṭṭhānaṁ.  
 🚹⨀⓪🆎(bodhi+pakkha+iya) 🚹⨂②(saṅgaha) 🚹⨂①(catu) 🚹⨂①🆎(sati+upaṭṭhāna) 🚹⨀②🆎(kāyānupassanā+satipaṭṭhāna) 🚺⨀①🆎(vedanā+anupassanā) 🚻⨀①🆎(sati+upaṭṭhāna) 🚺⨀①🆎(citta+anupassanā) 🚻⨀①🆎(sati+upaṭṭhāna) 🚺⨀①🆎(dhamma+anupassanā) 🚻⨀①🆎(sati+upaṭṭhāna)  
 related to awakening | support | four | attending mindfully | attending mindfully with following the body | following felt experience | attending mindfully | following the mind | attending mindfully | following mental phenomena | attending mindfully  
-In the compendium of aids to awakening, there are four foundations of awareness: the foundation of awareness contemplating the body, the foundation of awareness contemplating `vedanā` (feelings), the foundation of awareness contemplating mind, and the foundation of awareness contemplating phenomena.
+In the compendium of aids to awakening, there are four foundations of `sati`: the foundation of `sati` contemplating the body, the foundation of `sati` contemplating `vedanā`s (feelings), the foundation of `sati` contemplating mind, and the foundation of `sati` contemplating phenomena.
 
 36.1 Cattāro sammappadhānā uppannānaṁ pāpakānaṁ pahānāya vāyāmo, anuppannānaṁ pāpakānaṁ anuppādāya vāyāmo, anuppannānaṁ kusalānaṁ uppādāya vāyāmo, uppannānaṁ kusalānaṁ bhiyyobhāvāya vāyāmo.  
 🚹⨂①(catu) 🚻⨂①🆎(sammā+padhāna) 🚹⨂④🔽(na)(uppanna) 🚹⨂④🔽(ka)(pāpaka) 🚻⨀④(pahāna) 🚹⨀①(vāyāma) 🚹⨂④🔽(na)🆎(na+uppanna) 🚹⨂④🔽(ka)(pāpaka) 🚹⨀④🆎(na+uppāda) 🚹⨀①(vāyāma) 🚹⨂④🔽(na)🆎(na+uppanna) 🚹⨂④(kusala) 🚹⨀④(uppāda) 🚹⨀①(vāyāma) 🚹⨂④🔽(na)(uppanna) 🚹⨂④(kusala) 🚹⨀④🆎(bhiyyo+bhāva) 🚹⨀①(vāyāma)  
 four | correct application of effort | arisen | bad | giving up | effort | unborn | bad | non-arising | effort | unborn | healthy | arising | effort | arisen | healthy | growth | effort  
-Four right exertions: the effort for the abandoning of arisen bad states, the effort for the non-arising of unarisen bad states, the effort for the arising of unarisen wholesome states, and the effort for the increase of arisen wholesome states.
+Four `sammappadhāna`s (right exertions): the effort for the abandoning of arisen bad states, the effort for the non-arising of unarisen bad states, the effort for the arising of unarisen wholesome states, and the effort for the increase of arisen wholesome states.
 
 37.1 Cattāro iddhipādā – chandiddhipādo vīriyiddhipādo cittiddhipādo vīmaṁsiddhipādo.  
 🚹⨂①(catu) 🚹⨂①🆎(iddhi+pāda) 🚹⨀⓪(chanda) 🚹⨀①🆎(iddhi+pāda) 🚻⨀⓪(vīriya) 🚹⨀①🆎(iddhi+pāda) 🚹⨀⓪(citta) 🚹⨀①🆎(iddhi+pāda) 🟢⨀🤘⏹(maññati) 🚹⨀①🆎(iddhi+pāda)  
 four | basis for success | interest (in) | basis for success | effort | basis for success | mind | basis for success | investigates | basis for success  
-Four bases of accomplishment: the base of accomplishment of desire, the base of accomplishment of `vīriya` (energy), the base of accomplishment of mind, and the base of accomplishment of investigation.
+Four `iddhipāda`s (bases of accomplishment): the `iddhipāda` of desire, the `iddhipāda` of `viriya`, the `iddhipāda` of mind, and the `iddhipāda` of investigation.
 
 38.1 Pañcindriyāni – saddhindriyaṁ vīriyindriyaṁ satindriyaṁ samādhindriyaṁ paññindriyaṁ.  
 🚻⨂①🆎(pañca+indriya) 🚻⨀①🆎(saddhā+indriya) 🚻⨀①🆎(vīriya+indriya) 🚻⨀①🆎(sati+indriya) 🚻⨀①🆎(samādhi+indriya) 🚻⨀①🆎(paññā+indriya)  
 five faculties (confidence, effort, mindfulness, composure and understanding) | power of confidence | power of effort | faculty of awareness | power of a collected mind | power of wisdom  
-Five faculties: the confidence faculty, energy faculty, awareness faculty, focus faculty, and wisdom faculty.
+Five `indriya`s: the `saddhā` `indriya`, `viriya` `indriya`, `sati` `indriya`, `samādhi` `indriya`, and `paññā` `indriya`.
 
 39.1 Pañca balāni – saddhābalaṁ vīriyabalaṁ satibalaṁ samādhibalaṁ paññābalaṁ.  
 ⚧⨂①(pañca) 🚻⨂①(bala) 🚻⨀①🆎(saddhā+bala) 🚻⨀①🆎(vīriya+bala) 🚻⨀①🆎(sati+bala) 🚻⨀①🆎(samādhi+bala) 🚻⨀①🆎(paññā+bala)  
 five | strength | power that is confidence | power that is effort | power that is awareness | power that is composure | power that is insight  
-Five powers: the power of confidence, the power of energy, the power of awareness, the power of focus, and the power of wisdom.
+Five powers: the power of `saddhā`, the power of `viriya`, the power of `sati`, the power of `samādhi`, and the power of `paññā`.
 
 40.1 Satta bojjhaṅgā – satisambojjhaṅgo dhammavicayasambojjhaṅgo vīriyasambojjhaṅgo pītisambojjhaṅgo passaddhisambojjhaṅgo samādhisambojjhaṅgo upekkhāsambojjhaṅgo.  
 🚹⨀⓪🔽(ta)(satta) 🚹⨂①🆎(bodhi+aṅga) 🚹⨀①🆎(sati+sambojjhaṅga) 🚹⨀①🆎(dhammavicaya+sambojjhaṅga) 🚹⨀①🆎(vīriya+sambojjhaṅga) 🚹⨀①🆎(pīti+sambojjhaṅga) 🚹⨀①🆎(passaddhi+sambojjhaṅga) 🚹⨀①🆎(samādhi+sambojjhaṅga) 🚹⨀①🆎(upekkhā+sambojjhaṅga)  
 Satta | factor of awakening | awareness as an element of awakening | investigation of reality as an element of awakening | effort as an element of awakening | delight as an element of awakening | tranquillity as an element of awakening | stability of mind as an element of awakening | equanimity as an element of awakening  
-Seven factors of awakening: the awareness awakening factor, the investigation-of-phenomena awakening factor, the energy awakening factor, the joy awakening factor, the tranquillity awakening factor, the focus awakening factor, and the equanimity awakening factor.
+Seven `bojjhaṅga`s (factors of awakening): the `sati` `bojjhaṅga`, the investigation-of-phenomena `bojjhaṅga`, the `viriya` `bojjhaṅga`, the joy `bojjhaṅga`, the tranquillity `bojjhaṅga`, the `samādhi` `bojjhaṅga`, and the `upekkhā` `bojjhaṅga`.
 
 41.1 Aṭṭha maggaṅgāni – sammādiṭṭhi sammāsaṅkappo sammāvācā sammākammanto sammāājīvo sammāvāyāmo sammāsati sammāsamādhi.  
 ⚧⨂①(aṭṭha) 🚻⨂①🆎(magga+aṅga) 🚹⨀①🆎(sammā+diṭṭhi) 🚹⨀①🆎(sammā+saṅkappa) 🚺⨀①🆎(sammā+vācā) 🚹⨀①🆎(sammā+kammanta) 🚹⨀①🆎(sammā+ājīva) 🚹⨀①🆎(sammā+vāyāma) 🚹⨀①🆎(sammā+sati) 🚹⨀①🆎(sammā+samādhi)  
 eight | part of the path | having right view | right resolve | right speech | right action | right livelihood | right effort | with right awareness | right focus  
-Eight path factors: right view, right resolve, right speech, right action, right livelihood, right effort, right awareness, and right focus.
+Eight `maggaṅga`s: `sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvācā`, `sammākammanta`, `sammāājīva`, `sammāvāyāma`, `sammāsati`, and `sammāsamādhi`.
 
 42.1 Ettha pana cattāro satipaṭṭhānāti sammāsati ekāva pavuccati.  
 ⏏️(ettha) ⏏️(pana) 🚹⨂①(catu) 🚹⨀⓪🆎(sati+upaṭṭhāna) ⏏️(iti) 🚹⨀①🆎(sammā+sati) *️⃣🤟🚺⨀①(eka) 🔴⨀🤟▶️(pavuccati)  
 here | however | four | attending mindfully | thus | with right awareness | one | is stated  
-Here, however, by "the four foundations of awareness", right awareness alone is spoken of.
+Here, however, by "the four foundations of `sati`", `sammāsati` alone is spoken of.
 
 43.1 Tathā cattāro sammappadhānāti ca sammāvāyāmo.  
 ⏏️(tathā) 🚹⨂①(catu) 🚻⨀⓪🆎(sammā+padhāna) ⏏️(iti) ⏏️(ca) 🚹⨀①🆎(sammā+vāyāma)  
 likewise | four | correct application of effort | thus | and | right effort  
-Likewise, by "the four right exertions", right effort is spoken of.
+Likewise, by "the four `sammappadhāna`s", `sammāvāyāma` is spoken of.
 
 44.1 Chando cittamupekkhā ca, saddhāpassaddhipītiyo.  
 🚹⨀①(chanda) 🚻⨀①(citta) 🚺⨀①(upekkhā) ⏏️(ca) 🚺⨀①(saddhā) 🚺⨀①(passaddhi) 🚺⨂①(pīti)  
 desire | mind | equanimity | and | confidence | calm | delight  
-Desire, mind, equanimity, confidence, tranquillity, joy.
+Desire, mind, `upekkhā`, `saddhā`, tranquillity, joy.
 
 45.1 Sammādiṭṭhi ca saṅkappo, vāyāmo viratittayaṁ.  
 🚹⨀①🆎(sammā+diṭṭhi) ⏏️(ca) 🚹⨀①(saṅkappa) 🚹⨀①(vāyāma) 🚺⨀①(virati) 🚻⨀①(taya)  
 having right view | and | intention | effort | abstinence | triad  
-Right view, intention, effort, the triad of abstinences.
+`sammādiṭṭhi`, intention, effort, the triad of abstinences.
 
 46.1 Sammāsati samādhīti, cuddasete sabhāvato;  
 🚹⨀①🆎(sammā+sati) 🚹⨀①(samādhi) ⏏️(iti) 🚹⨀⓪🆎(catu+dasama) *️⃣🤟🚹⨂①(eta) 🚹⨀⑤🆎(sa+bhāva)  
@@ -802,7 +994,7 @@ With a division into thirty-seven, their compendium is sevenfold.
 47.1 Saṅkappapassaddhi ca pītupekkhā,  
 🚹⨀⓪(saṅkappa) 🚺⨀①(passaddhi) ⏏️(ca) 🚺⨀①(pīti) 🚺⨀①(upekkhā)  
 intention | calm | and | rapture | equanimity  
-Intention, tranquillity, joy, equanimity.
+Intention, tranquillity, joy, `upekkhā`.
 
 48.1 Chando ca cittaṁ viratittayañca;  
 🚹⨀①(chanda) ⏏️(ca) 🚻⨀①(citta) 🚺⨀①(virati) 🚻⨀①(taya) ⏏️(ca)  
@@ -845,82 +1037,82 @@ In mundane minds too, as appropriate, during the occurrence of the six purificat
 51.1 Sabbasaṅgahe pañcakkhandhā – rūpakkhandho vedanākkhandho saññākkhandho saṅkhārakkhandho viññāṇakkhandho.  
 ?(sabba) 🚹⨂②(saṅgaha) 🚹⨂①🆎(pañca+khandha) 🚹⨀①🆎(rūpa+khandha) 🚹⨀①🆎(vedanā+khandha) 🚹⨀①🆎(saññā+khandha) 🚹⨀①🆎(saṅkhāra+khandha) 🚹⨀①🆎(viññāṇa+khandha)  
 all | support | five collection | material collection | collection of felt experience | collection of apperception | collection of mental activity | collection of consciousness  
-In the compendium of the whole, there are five `khandha` (collections): the form collection, the feeling collection, the `saññā` (apperception) collection, the mental-construction collection, and the consciousness collection.
+In the compendium of the whole, there are five `khandha`s (collections): the `rūpa` `khandha`, the `vedanā` `khandha`, the `saññā` (apperception) `khandha`, the mental-construction `khandha`, and the `viññāṇa` `khandha`.
 
 52.1 Pañcupādānakkhandhā – rūpupādānakkhandho vedanupādānakkhandho saññupādānakkhandho saṅkhārupādānakkhandho viññāṇupādānakkhandho.  
 🚹⨂①🆎(pañca+upādāna+khandha) 🚹⨀①🆎(rūpa+upādāna+khandha) 🚹⨀①🆎(vedanā+upādāna+khandha) 🚹⨀①🆎(saññā+upādāna+khandha) 🚹⨀①🆎(saṅkhāra+upādāna+khandha) 🚹⨀①🆎(viññāṇa+upādāna+khandha)  
 five collection that are clung to | accumulation of matter that is clung to | accumulation of feeling that is clung to | accumulation of apperception that is clung to | accumulation of mental activity that is clung to | accumulation of consciousness that is clung to  
-Five fuel collections: the form fuel collection, the feeling fuel collection, the apperception fuel collection, the mental-construction fuel collection, and the consciousness fuel collection.
+Five `upādāna` `khandha`s: the `rūpa` `upādāna` `khandha`, the `vedanā` `upādāna` `khandha`, the `saññā` `upādāna` `khandha`, the mental-construction `upādāna` `khandha`, and the `viññāṇa` `upādāna` `khandha`.
 
 53.1 Dvādasāyatanāni – cakkhāyatanaṁ sotāyatanaṁ ghānāyatanaṁ jivhāyatanaṁ kāyāyatanaṁ manāyatanaṁ rūpāyatanaṁ saddāyatanaṁ gandhāyatanaṁ rasāyatanaṁ phoṭṭhabbāyatanaṁ dhammāyatanaṁ.  
 ⚧⨂①🆎(dve+dasa) 🚻⨂①(āyatana) 🚻⨀①🆎(cakkhu+āyatana) 🚻⨀①🆎(sota+āyatana) 🚻⨀①🆎(ghāna+āyatana) 🚻⨀①🆎(jivhā+āyatana) 🚻⨀①🆎(kāya+āyatana) 🚻⨀①🆎(manas+āyatana) 🚻⨀①🆎(rūpa+āyatana) 🚻⨀①🆎(sadda+āyatana) 🚻⨀①🆎(gandha+āyatana) 🚻⨀①🆎(rasa+āyatana) 🚻⨀①🆎(phoṭṭhabba+āyatana) 🚻⨀①🆎(dhamma+āyatana)  
 twelve | sense base | field of the eye | field of the ear | field of the nose | field of the tongue | field of the body organ | field of the mind | field of forms | field of sounds | field of smells | field of tastes | field of touch | field of mental phenomena  
-Twelve `āyatanāni` (sense bases): the eye `āyatana` (sense base), ear sense base, nose sense base, tongue sense base, body sense base, mind sense base, visible-form sense base, sound sense base, odour sense base, taste sense base, tangible sense base, and mental-phenomenon sense base.
+Twelve `āyatana`s (sense bases): the eye `āyatana`, ear `āyatana`, nose `āyatana`, tongue `āyatana`, body `āyatana`, mind `āyatana`, visible-form `āyatana`, sound `āyatana`, odour `āyatana`, taste `āyatana`, tangible `āyatana`, and mental-phenomenon `āyatana`.
 
 54.1 Aṭṭhārasa dhātuyo – cakkhudhātu sotadhātu ghānadhātu jivhādhātu kāyadhātu rūpadhātu saddadhātu gandhadhātu rasadhātu phoṭṭhabbadhātu cakkhuviññāṇadhātu sotaviññāṇadhātu ghānaviññāṇadhātu jivhāviññāṇadhātu kāyaviññāṇadhātu manodhātu dhammadhātu manoviññāṇadhātu.  
 ⚧⨂①🆎(aṭṭha+dasa) 🚺⨂①(dhātu) 🚺⨀①🆎(cakkhu+dhātu) 🚺⨀①🆎(sota+dhātu) 🚺⨀①🆎(ghāna+dhātu) 🚺⨀①🆎(jivhā+dhātu) 🚺⨀①🆎(kāya+dhātu) 🚺⨀①🆎(rūpa+dhātu) 🚺⨀①🆎(sadda+dhātu) 🚺⨀①🆎(gandha+dhātu) 🚺⨀①🆎(rasa+dhātu) 🚺⨀①🆎(phoṭṭhabba+dhātu) 🚺⨀①🆎(cakkhuviññāṇa+dhātu) 🚺⨀①🆎(sotaviññāṇa+dhātu) 🚺⨀①🆎(ghānaviññāṇa+dhātu) 🚺⨀①🆎(jivhāviññāṇa+dhātu) 🚺⨀①🆎(kāyaviññāṇa+dhātu) 🚺⨀①🆎(mano+dhātu) 🚺⨀①🆎(dhamma+dhātu) 🚺⨀①🆎(manoviññāṇa+dhātu)  
 eighteen | components | vision | clairaudience | nose | tongue | body | realm of form | sounds | smells | tastes | physical sensations | eye consciousness component | awareness of sounds | awareness of smells | awareness of taste | awareness of physical sensations | mind | nature of reality | knowing  
-Eighteen `dhātuyo` (components): the eye `dhātu` (component), ear component, nose component, tongue component, body component, visible-form component, sound component, odour component, taste component, tangible component, eye-consciousness component, ear-consciousness component, nose-consciousness component, tongue-consciousness component, body-consciousness component, mind component, mental-phenomenon component, and mind-consciousness component.
+Eighteen `dhātu`s (components): the eye `dhātu`, ear `dhātu`, nose `dhātu`, tongue `dhātu`, body `dhātu`, visible-form `dhātu`, sound `dhātu`, odour `dhātu`, taste `dhātu`, tangible `dhātu`, eye-consciousness `dhātu`, ear-consciousness `dhātu`, nose-consciousness `dhātu`, tongue-consciousness `dhātu`, body-consciousness `dhātu`, mind `dhātu`, mental-phenomenon `dhātu`, and mind-consciousness `dhātu`.
 
 55.1 Cattāri ariyasaccāni – dukkhaṁ ariyasaccaṁ, dukkhasamudayo ariyasaccaṁ, dukkhanirodho ariyasaccaṁ, dukkhanirodhagāminī paṭipadā ariyasaccaṁ.  
 🚻⨂①(catu) 🚻⨂①🆎(ariya+sacca) 🚻⨀①(dukkha) 🚻⨀①🆎(ariya+sacca) 🚹⨀①🆎(dukkha+samudaya) 🚻⨀①🆎(ariya+sacca) 🚹⨀①🆎(dukkha+nirodha) 🚻⨀①🆎(ariya+sacca) 🚺⨀①🆎(dukkhanirodha+gāmī) 🚺⨀①(paṭipadā) 🚻⨀①🆎(ariya+sacca)  
 four (4) | realisation | suffering | realisation | source of stress | realisation | end of suffering | realisation | leading to the cessation of suffering | way | realisation  
-Four truths of the liberated: the truth of the liberated concerning `dukkhaṁ` (suffering), the truth of the liberated concerning the `samudaya` (origin) of suffering, the truth of the liberated concerning the `nirodha` (cessation) of suffering, and the truth of the liberated concerning the practice leading to the cessation of suffering.
+Four truths of the liberated: the truth of the liberated concerning `dukkha` (suffering), the truth of the liberated concerning the `samudaya` (origin) of `dukkha`, the truth of the liberated concerning the `nirodha` (cessation) of `dukkha`, and the truth of the liberated concerning the practice leading to the `nirodha` of `dukkha`.
 
 56.1 Ettha pana cetasikasukhumarūpanibbānavasena ekūnasattati dhammā dhammāyatanadhammadhātūti saṅkhaṁ gacchanti.  
 ⏏️(ettha) ⏏️(pana) 🚹⨀⓪🔽(ika)(cetasika) 🚻⨀⓪🆎(sukhuma+rūpa) ⏏️(nibbānavasena) 🚺⨀①(ekūnasattati) 🚹⨂①(dhamma) 🚻⨀⓪🆎(dhamma+āyatana) 🚺⨀①🆎(dhamma+dhātu) ⏏️(iti) 🚹⨀②(saṅkha) 🟢⨂🤟▶️(gacchati)  
 here | however | mental factor | subtle form | due to extinguishment | sixty-nine | phenomena | field of mental phenomena | nature of reality | thus | conch shell | enter into  
-Here, sixty-nine phenomena—by way of `cetasika` (mental factors), subtle forms, and `nibbāna` (extinguishment)—are reckoned as the mental-phenomenon sense base and the mental-phenomenon component.
+Here, sixty-nine phenomena—by way of `cetasika`s (mental factors), subtle `rūpa`s, and `nibbāna` (extinguishment)—are reckoned as the mental-phenomenon `āyatana` and the mental-phenomenon `dhātu`.
 
 57.1 Manāyatanameva sattaviññāṇadhātuvasena bhijjati.  
 🚻⨀①🆎(manas+āyatana) ⏏️(eva) 🚹⨀⓪🔽(ta)(satta) 🚺⨀①🆎(viññāṇa+dhātu) 🚹⨀③(vasa) 🔴⨀🤟▶️(bhindati)  
 field of the mind | indeed | seven | consciousness | by way of | is broken  
-The mind sense base alone is divided by way of the seven consciousness components.
+The mind `āyatana` alone is divided by way of the seven `viññāṇa` `dhātu`s.
 
 58.1 Rūpañca vedanā saññā, sesacetasikā tathā.  
 🚹⨀①(rū) ⚧⨂①(pañca) 🚺⨀①(vedanā) 🚺⨀①(saññā) *️⃣🤟🚹⨂⑦(sa) 🚹⨂①(acetasika) ⏏️(tathā)  
 the sound rū | five | feeling | apperception | own | unconscious | likewise  
-Form, feeling, apperception, the remaining mental factors.
+`rūpa`, `vedanā`, `saññā`, the remaining `cetasika`s.
 
 59.1 Viññāṇamiti pañcete, pañcakkhandhāti bhāsitā.  
 🚻⨀①(viññāṇa) ⏏️(iti) ⚧⨂①(pañca) *️⃣🤟🚹⨂①(eta) 🚹⨀⓪🆎(pañca+khandha) ⏏️(iti) 🚹⨂①🔽(ita)(bhāsita)  
 consciousness | thus | five | these | five collection | thus | said  
-And consciousness—these five are spoken of as the five collections.
+And `viññāṇa`—these five are spoken of as the five `khandha`s.
 
 60.1 Pañcupādānakkhandhāti, tathā tebhūmakā matā.  
 ?(pañcupādānakkhandha) ⏏️(iti) ⏏️(tathā) 🚹⨂①🆎(ti+bhūmaka) 🚹⨂①🔽(ta)(mata)  
 pañcupādānakkhandha | thus | likewise | three-tiered | reckoned  
-Likewise, those of the three planes are considered the five fuel collections.
+Likewise, those of the three planes are considered the five `upādāna` `khandha`s.
 
 61.1 Bhedābhāvena nibbānaṁ, khandhasaṅgahanissaṭaṁ.  
 🚹⨂①(bheda) 🚹⨀③(bhāva) 🚻⨀①(nibbāna) 🚹⨀⓪(khandha) 🚹⨀⓪(saṅgaha) 🚻⨀①🔽(ta)(nissaṭa)  
 from division | (gram) impersonal voice | extinguishment | mass | support | escaped  
-Because it lacks division, extinguishment is excluded from the compendium of collections.
+Because it lacks division, `nibbāna` is excluded from the compendium of `khandha`s.
 
 62.1 Dvārārammaṇabhedena, bhavantāyatanāni ca.  
 🚻⨀⓪(dvāra) 🚻⨀⓪(ārammaṇa) 🚹⨀③(bheda) ?(bhavant) 🚻⨂①(āyatana) ⏏️(ca)  
 door | base | by division | bhavant | sense base | and  
-The sense bases come to be by the division of doors and objects.
+The `āyatana`s come to be by the division of doors and objects.
 
 63.1 Dvārālambataduppanna-pariyāyena dhātuyo.  
 🚻⨂①(dvāra) 🚹⨀⓪(lamba) *️⃣🤟🚻⨀①(ta) 🚹⨀⓪🔽(na)(uppanna) 🚹⨀③(pariyāya) 🚺⨂①(dhātu)  
 door | hanging down | that | arisen | way | components  
-The components by way of doors, objects, and what arises from them.
+The `dhātu`s by way of doors, objects, and what arises from them.
 
 64.1 Dukkhaṁ tebhūmakaṁ vaṭṭaṁ, taṇhā samudayo bhave.  
 🚻⨀①(dukkha) 🚻⨀①🆎(ti+bhūmaka) 🚻⨀①(vaṭṭa) 🚺⨀①(taṇhā) 🚹⨀①(samudaya) 🟢⨀🤟⏯(bhavati)  
 suffering | three-tiered | round | craving | origin | becomes  
-Suffering is the round of the three planes; craving is the origin.
+`dukkha` is the round of the three planes; `taṇhā` is the origin.
 
 65.1 Nirodho nāma nibbānaṁ, maggo lokuttaro mato.  
 🚹⨀①(nirodha) ⏏️(nāma) 🚻⨀①(nibbāna) 🚹⨀①(magga) 🚹⨀①🆎(loka+uttara) 🚹⨀①🔽(ta)(mata)  
 cessation | by name | extinguishment | path | supra-mundane | dead  
-Cessation is extinguishment; the path is considered transcendent.
+`nirodha` is `nibbāna`; the `magga` is considered transcendent.
 
 66.1 Maggayuttā phalā ceva, catusaccavinissaṭā.  
 🚹⨀⓪(magga) 🚹⨂①🔽(ta)(yutta) 🚻⨂①(phala) ⏏️(ca) ⏏️(eva) 🚻⨂②🆎(catu+sacca) 🚹⨀②(avi) 🚹⨂①🔽(ta)🆎(na+nissaṭa)  
 path | associated with | fruit | and | indeed | four truths | goat or sheep | not escaped  
-The fruits associated with the path are excluded from the four truths.
+The fruits associated with the `magga` are excluded from the four truths.
 
 67.1 Iti pañcappabhedena, pavutto sabbasaṅgaho.  
 ⏏️(iti) ⚧⨂①(pañca) 🚹⨀③(pabheda) 🚹⨀①🔽(ta)(pavutta) ?(sabba) 🚹⨀①(saṅgaha)  
@@ -943,37 +1135,37 @@ Thus ends the seventh chapter in the Abhidhammatthasaṅgaha, entitled the Analy
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-1\. The syntactic construction is: `vatthudhammā` (**seventy-two real phenomena**)—phenomena with intrinsic nature, by way of mind, mental factors, concretely produced form, and extinguishment—`salakkhaṇā` (**with their own characteristics**) such as cognising and so forth have been stated; now I will declare their `samuccaya` (**compilation**)—grouping—into categories beginning with the compendium of the unwholesome, **as appropriate**, in accordance with the fittingness of intrinsic-nature phenomena for each compilation.
+1\. The syntactic construction is: `vatthudhammā` (**seventy-two real phenomena**)—phenomena with intrinsic nature, by way of mind, `cetasika`s, concretely produced `rūpa`, and `nibbāna`—`salakkhaṇā` (**with their own characteristics**) such as cognising and so forth have been stated; now I will declare their `samuccaya` (**compilation**)—grouping—into categories beginning with the compendium of the unwholesome, **as appropriate**, in accordance with the fittingness of intrinsic-nature phenomena for each compilation.
 
-2\. The compendium of solely unwholesome phenomena by way of similar categories is the **compendium of the unwholesome**. The compendium of mixed phenomena by way of wholesome and so forth is the **compendium of mixed categories**. The compendium, by way of similar real categories, of phenomena belonging to the side of awakening—the liberated path consisting of full awakening to the truths—differentiated as foundations of awareness and so forth is the **compendium of aids to awakening**. The compendium of everything by way of collections and so forth is the **compendium of the whole**.
+2\. The compendium of solely unwholesome phenomena by way of similar categories is the **compendium of the unwholesome**. The compendium of mixed phenomena by way of wholesome and so forth is the **compendium of mixed categories**. The compendium, by way of similar real categories, of phenomena belonging to the side of awakening—the liberated `magga` consisting of full awakening to the truths—differentiated as foundations of `sati` and so forth is the **compendium of aids to awakening**. The compendium of everything by way of `khandha`s and so forth is the **compendium of the whole**.
 
 #### Commentary on the Compendium of the Unwholesome
 
-3\. Because of being long-fermented in the sense that their earliest point is not discerned, or because they ooze out towards domains from the eye and so forth like pus oozing from a wound, they are `āsavā` (**defilements**). Or because they `savanti` (flow)—continue—up to the Peak of Existence in terms of planes and up to change-of-lineage in terms of phenomena, they are **defilements**. Here the prefix *ā-* has the sense of limit, and a limit is twofold: `mariyādā` (exclusive) and `abhividhi` (inclusive). Exclusive excludes the action, as in "it rained up to Pāṭaliputta"; inclusive pervades the action, as in "the report rose up to the Peak of Existence". Here it is to be understood as inclusive, for these occur both in the Peak of Existence as a place of birth and on change-of-lineage as an object. Even though other states such as conceit also flow up to the Peak of Existence and change-of-lineage, only these are conventionally fixed as *āsavas* because they pervade by way of grasping self and what belongs to self and because they resemble intoxicating liquor in the sense of causing intoxication. Sensory pleasure itself as a defilement is the **defilement of sensory pleasure**—sensory passion. Desire and passion for form and formless existences is the **defilement of existence**; passion accompanied by attachment to mental disposition and eternalist view is also included here—thus the first is passion for rebirth-existence, the second for action-existence, and the third accompanied by view of existence. The sixty-two kinds of view are the **defilement of view**. Ignorance regarding eight matters—the four truths beginning with suffering, the past, the future, both past and future, and contingent coarising—is the **defilement of ignorance**.
+3\. Because of being long-fermented in the sense that their earliest point is not discerned, or because they ooze out towards domains from the eye and so forth like pus oozing from a wound, they are `āsava`s. Or because they `savanti` (flow)—continue—up to the Peak of Existence in terms of planes and up to change-of-lineage in terms of phenomena, they are **defilements**. Here the prefix *ā-* has the sense of limit, and a limit is twofold: `mariyādā` (exclusive) and `abhividhi` (inclusive). Exclusive excludes the action, as in "it rained up to Pāṭaliputta"; inclusive pervades the action, as in "the report rose up to the Peak of Existence". Here it is to be understood as inclusive, for these occur both in the Peak of Existence as a place of birth and on change-of-lineage as an object. Even though other states such as `māna` also flow up to the Peak of Existence and change-of-lineage, only these are conventionally fixed as *āsavas* because they pervade by way of grasping self and what belongs to self and because they resemble intoxicating liquor in the sense of causing intoxication. Sensory pleasure itself as a defilement is the **defilement of sensory pleasure**—sensory passion. Desire and passion for `rūpa` and formless existences is the **defilement of existence**; passion accompanied by attachment to `jhāna` (mental disposition) and eternalist `diṭṭhi` is also included here—thus the first is passion for rebirth-existence, the second for action-existence, and the third accompanied by `diṭṭhi` of existence. The sixty-two kinds of `diṭṭhi` are the **defilement of `diṭṭhi`**. `avijjā` regarding eight matters—the four truths beginning with `dukkha`, the past, the future, both past and future, and `paṭiccasamuppāda` (contingent coarising)—is the **defilement of `avijjā`**.
 
-4\. A torrent of water is called a "flood" (*ogha*) because it sweeps away by submerging, or strikes down and sinks; and these, striking beings down by submerging them, act as though sinking beings in the round—thus from their resemblance to a flood they are `oghā` (**floods**). Here the very same defilements are also called "floods" in the sense just stated.
+4\. A torrent of water is called a "`ogha`" (*ogha*) because it sweeps away by submerging, or strikes down and sinks; and these, striking beings down by submerging them, act as though sinking beings in the round—thus from their resemblance to a `ogha` they are `ogha`s. Here the very same defilements are also called "`ogha`s" in the sense just stated.
 
-5\. Because they `yojenti` (yoke) beings in the round—or in the machine of existence—to subsequent existences and so forth by action and result, or to suffering, they are `yogā` (**yokes**), being the very same phenomena stated above.
+5\. Because they `yojenti` (yoke) beings in the round—or in the machine of existence—to subsequent existences and so forth by action and result, or to `dukkha`, they are `yoga`s, being the very same phenomena stated above.
 
-6\. Because they `ganthenti` (knot)—tie hard to untie—the form-body with the mind-body, or the present body with the future body, they are `kāyaganthā` (**bodily knots**). `parāmāsa` (**Adherence**) is misapprehending from outside, contrary to intrinsic nature, thinking "purity comes through rules such as the bovine rule, through observances, or through both". Insisting and holding fast—"This alone is truth, anything else is worthless"—is **dogmatic insistence that "this alone is truth"** (*idaṃsaccābhinivesa*).
+6\. Because they `ganthenti` (knot)—tie hard to untie—the form-body with the mind-body, or the present body with the future body, they are `kāyaganthā`s (**bodily knots**). `parāmāsa` (**Adherence**) is misapprehending from outside, contrary to intrinsic nature, thinking "purity comes through rules such as the bovine rule, through observances, or through both". Insisting and holding fast—"This alone is truth, anything else is worthless"—is **dogmatic insistence that "this alone is truth"** (*idaṃsaccābhinivesa*).
 
-7\. Because they `ādiyanti` (seize) an object strongly and firmly like a snake seizing a frog, they are `upādānāni` (**fuels**). Sensory pleasure itself as fuel, or taking up sensory pleasures, is **sensory-pleasure fuel**. Taking up rules, observances, and the like—"Through these rules and observances of mine comes purity in the round"—is **rules-and-observances fuel**. That by which one speaks is a `vāda` (doctrine); the doctrine of a self conceived in twenty ways as identical with or distinct from the collections is `attavāda` (self-doctrine); that itself as fuel is **self-doctrine fuel**.
+7\. Because they `ādiyanti` (seize) an object strongly and firmly like a snake seizing a frog, they are `upādāna`. Sensory pleasure itself as `upādāna`, or taking up sensory pleasures, is **sensory-pleasure `upādāna`**. Taking up rules, observances, and the like—"Through these rules and observances of mine comes purity in the round"—is **rules-and-observances `upādāna`**. That by which one speaks is a `vāda` (doctrine); the doctrine of a self conceived in twenty ways as identical with or distinct from the `khandha`s is `attavāda` (self-doctrine); that itself as `upādāna` is **self-doctrine `upādāna`**.
 
-8\. Because they `nisedhenti` (obstruct) wholesome minds that would arise by way of mental disposition and so forth and do not allow them to arise thus, or in the sense of `āvaraṇa` (covering) the eye of wisdom, they are `nīvaraṇāni` (**hindrances**). Sensory pleasure consisting of excessive passion for the five strands of sensory pleasure is also `chanda` (desire) in the sense of desiring—thus sensory desire; that itself as a hindrance is the **hindrance of sensory desire**. That by which the mind is ruined and destroyed is ill `byāpāda` (will)—hatred, ninefold by having as its proximate cause the nine grounds for resentment ("he has done me harm", etc.), or tenfold together with groundless anger; that itself as a hindrance is the **hindrance of ill will**. Sloth and torpor themselves as a hindrance are the **hindrance of sloth and torpor**. Likewise the **hindrance of restlessness and remorse**. Why are these distinct phenomena stated in pairs as single hindrances? Because their function, nutriment, and opposite are the same. For sloth and torpor share the function of bringing sluggishness to a mind-arising, while restlessness and remorse share the function of causing non-tranquillity; likewise, for the first pair boredom and yawning are the nutriment (cause), and for the second pair thoughts of misfortune to relatives and so on; and for the first pair energy is the opposite, while for the second pair tranquillity is the opposite. Hence the ancients said:
+8\. Because they `nisedhenti` (obstruct) wholesome minds that would arise by way of `jhāna` and so forth and do not allow them to arise thus, or in the sense of `āvaraṇa` (covering) the eye of `paññā`, they are `nīvaraṇa`s. Sensory pleasure consisting of excessive passion for the five strands of sensory pleasure is also `chanda` (desire) in the sense of desiring—thus sensory desire; that itself as a `nīvaraṇa` is the **`nīvaraṇa` of sensory desire**. That by which the mind is ruined and destroyed is ill `byāpāda` (will)—hatred, ninefold by having as its proximate cause the nine grounds for resentment ("he has done me harm", etc.), or tenfold together with groundless anger; that itself as a `nīvaraṇa` is the **`nīvaraṇa` of ill will**. Dullness and drowsiness themselves as a `nīvaraṇa` are the **`nīvaraṇa` of dullness and drowsiness**. Likewise the **`nīvaraṇa` of restlessness and remorse**. Why are these distinct phenomena stated in pairs as single `nīvaraṇa`s? Because their function, `āhāra`, and opposite are the same. For dullness and drowsiness share the function of bringing sluggishness to a mind-arising, while restlessness and remorse share the function of causing non-tranquillity; likewise, for the first pair boredom and yawning are the `āhāra` (cause), and for the second pair thoughts of misfortune to relatives and so on; and for the first pair `viriya` is the opposite, while for the second pair tranquillity is the opposite. Hence the ancients said:
 
-"Because of the oneness of function, nutriment, and opposite, restlessness-and-remorse and sloth-and-torpor were each made one by the Such-One: sluggishness and restlessness are the functions, boredom and thoughts of relatives the causes, and energy and tranquillity are their opposites."
+"Because of the oneness of function, `āhāra`, and opposite, restlessness-and-remorse and dullness-and-drowsiness were each made one by the Such-One: sluggishness and restlessness are the functions, boredom and thoughts of relatives the causes, and `viriya` and tranquillity are their opposites."
 
-9\. Because they lie `senti` (latent) repeatedly (*anu anu*) in the continuum in the sense of being unabandoned—meaning they arise upon obtaining a suitable cause—they are `anusayā` (**underlying tendencies**). For unabandoned pollutions, being fit to arise whenever a cause is obtained, are as though lying latent again and again in the continuum, and in that state are called "underlying tendencies". Strictly speaking, they are future pollutions, though past and present ones are also called so because they share that nature; for phenomena do not differ in intrinsic nature through difference of time. If they are underlying tendencies in the sense of being unabandoned, wouldn't all unabandoned pollutions be underlying tendencies? We do not call them "underlying tendencies" merely from being unabandoned, but rather pollutions that have reached `thāmagatā` (strength) in the sense of being unabandoned are underlying tendencies; and reaching strength is the unique intrinsic nature belonging exclusively to sensory passion and the rest—enough of dispute. Sensory passion itself as an underlying tendency is the **underlying tendency to sensory passion**.
+9\. Because they lie `senti` (latent) repeatedly (*anu anu*) in the continuum in the sense of being unabandoned—meaning they arise upon obtaining a suitable cause—they are `anusayā` (**underlying tendencies**). For unabandoned `kilesa`s, being fit to arise whenever a cause is obtained, are as though lying latent again and again in the continuum, and in that state are called "underlying tendencies". Strictly speaking, they are future `kilesa`s, though past and present ones are also called so because they share that nature; for phenomena do not differ in intrinsic nature through difference of time. If they are underlying tendencies in the sense of being unabandoned, wouldn't all unabandoned `kilesa`s be underlying tendencies? We do not call them "underlying tendencies" merely from being unabandoned, but rather `kilesa`s that have reached `thāmagatā` (strength) in the sense of being unabandoned are underlying tendencies; and reaching strength is the unique intrinsic nature belonging exclusively to sensory passion and the rest—enough of dispute. Sensory passion itself as an underlying tendency is the **underlying tendency to sensory passion**.
 
-10\. Because they `saṃyojenti` (bind), they are `saṃyojanāni` (**bonds**).
+10\. Because they `saṃyojenti` (bind), they are `saṃyojanāni`s (**bonds**).
 
-12\. Because by them the mind is polluted, tormented, or afflicted, they are `kilesā` (**pollutions**).
+12\. Because by them the mind is polluted, tormented, or afflicted, they are `kilesa`s.
 
 13\. **By the names "sensory pleasure" and "existence"**: by the names of the objects consisting of sensory pleasure and existence. **Occurring in those ways**: occurring by way of misapprehending rules and observances from outside and so forth.
 
-14\. Defilements, floods, yokes, and knots are **in reality**—as real phenomena—three in the manner stated. **Likewise fuels** are stated as two, by way of craving and view. **Hindrances are eight**, through taking sloth, torpor, restlessness, and remorse separately. **Underlying tendencies are just six**, because the underlying tendencies to sensory passion and passion for existence are taken together by their nature of craving. **Nine bonds are considered**, because those of the nature of craving and those of the nature of view stated in both lists are each counted once. Pollutions are ten both in the suttas and in the Abhidhamma. **Thus** this **compendium of the bad**—the unwholesome—has been stated in nine ways. And here:
+14\. Defilements, `ogha`s, `yoga`s, and knots are **in reality**—as real phenomena—three in the manner stated. **Likewise fuels** are stated as two, by way of `taṇhā` and `diṭṭhi`. **`nīvaraṇa`s are eight**, through taking dullness, drowsiness, restlessness, and remorse separately. **Underlying tendencies are just six**, because the underlying tendencies to sensory passion and passion for existence are taken together by their nature of `taṇhā`. **Nine `saññojana`s are considered**, because those of the nature of `taṇhā` and those of the nature of `diṭṭhi` stated in both lists are each counted once. `kilesa`s are ten both in the suttas and in the Abhidhamma. **Thus** this **compendium of the bad**—the unwholesome—has been stated in nine ways. And here:
 
-Greed is included in nine, view in eight, ignorance in seven, aversion in five, doubt in four, conceit and restlessness in three, sloth in two; remorse, torpor, shamelessness, recklessness, envy, and stinginess are bad states included in one—thus the nine compendiums.
+`lobha` is included in nine, `diṭṭhi` in eight, `avijjā` in seven, aversion in five, doubt in four, `māna` and restlessness in three, dullness in two; remorse, drowsiness, shamelessness, recklessness, envy, and stinginess are bad states included in one—thus the nine compendiums.
 
 Here ends the commentary on the compendium of the unwholesome.
 
@@ -981,85 +1173,85 @@ Here ends the commentary on the compendium of the unwholesome.
 
 15\. What needs to be said on the roots has already been stated above.
 
-16\. In the sense of closely `upanijjhāyana` (examining)—thinking after approaching the object—and in the sense of burning `jhāpana` (up) opposing phenomena as appropriate, they are *jhānas*; and being parts of a combined whole, they are known as `aṅgāni` (factors)—thus `jhānaṅgāni` (**mental-disposition factors**). Even though there is no whole apart from its parts, like parts of an army or parts of a chariot, they are spoken of individually as factors because together they constitute a mental disposition. Here displeasure is an unwholesome mental-disposition factor; the rest are wholesome, unwholesome, and indeterminate mental-disposition factors.
+16\. In the sense of closely `upanijjhāyana` (examining)—thinking after approaching the object—and in the sense of burning `jhāpana` (up) opposing phenomena as appropriate, they are *jhānas*; and being parts of a combined whole, they are known as `aṅgāni` (factors)—thus `jhānaṅgāni` (**mental-disposition factors**). Even though there is no whole apart from its parts, like parts of an army or parts of a chariot, they are spoken of individually as factors because together they constitute a `jhāna`. Here `domanassa` is an unwholesome mental-disposition factor; the rest are wholesome, unwholesome, and indeterminate mental-disposition factors.
 
-17\. Because they lead directly to good destinations, bad destinations, and extinguishment, they are `maggā` (paths), and their constituent factors serving as pathways—or the factors of the eightfold path—are `maggaṅgāni` (**path factors**). Seeing rightly, without distortion, is **right view**; it is tenfold by way of "there is what is given..." and so forth, or fourfold by way of the functions of full understanding and so on. That by which one intends rightly is **right intention**; it is threefold by way of intention of renunciation, non-ill will, and non-harming. Right speech and the next two have already been explained above. That by which one strives rightly is **right effort**. That by which one recollects rightly is **right awareness**; their divisions will be stated below. That by which the mind is placed rightly and evenly is **right concentration**, namely fivefold one-pointedness by way of the first mental disposition and so forth. Wrong view and the rest are path factors because they are paths to bad destinations.
+17\. Because they lead directly to good destinations, bad destinations, and `nibbāna`, they are `magga`s, and their constituent factors serving as pathways—or the factors of the eightfold `magga`—are `maggaṅga`s. Seeing rightly, without distortion, is **`sammādiṭṭhi`**; it is tenfold by way of "there is what is given..." and so forth, or fourfold by way of the functions of full understanding and so on. That by which one intends rightly is **`sammāsaṅkappa`**; it is threefold by way of intention of renunciation, non-ill will, and non-harming. `sammāvācā` and the next two have already been explained above. That by which one strives rightly is **`sammāvāyāma`**. That by which one recollects rightly is **`sammāsati`**; their divisions will be stated below. That by which the mind is placed rightly and evenly is **`sammāsamādhi`**, namely fivefold one-pointedness by way of the first `jhāna` and so forth. Wrong `diṭṭhi` and the rest are `maggaṅga`s because they are `magga`s to bad destinations.
 
-18\. Phenomena that cause others to conform to themselves in the sense of lordship—causing eye-consciousness and so forth to conform in seeing and so on; physical features and so forth in the occurrence of a continuum endowed with them; action-born forms and associated phenomena in living; associated phenomena in thinking/knowing; conascent states in being pleasant and so on; conascent states in having confidence and so on; conascent states occurring with "I will know the unknown"; and conascent states in knowing and having final knowledge—are called `indriyāni` (faculties); hence the author says **"the eye faculty..."** and so on. In the commentary (Vibh-a 219; Visuddhimagga 2.525), other meanings of *indriya* such as "mark of Indra" are also stated. **Life faculty**: the twofold life faculty by way of form and non-form. The faculty of one who has entered the practice with the intention "I will know the deathless state—or the four-truth Dhamma—unknown in this round without discoverable beginning" is the **faculty of "I will know the unknown"** (*anaññātaññassāmītindriya*). That which `ājānāti` (knows) without overstepping the boundary seen by the first path and is a faculty is the `aññindriya` (**faculty of final knowledge**). The faculty of an arahant who has final knowledge, standing having penetrated the four truths, is the `aññātāvindriya` (**faculty of one who has final knowledge**). Here the inclusion of the wisdom faculty is to explain the individual nature of the phenomenon, while the inclusion of the faculty of "I will know the unknown" and the rest is to explain the specific intention and function of the person.
+18\. Phenomena that cause others to conform to themselves in the sense of lordship—causing eye-consciousness and so forth to conform in seeing and so on; physical features and so forth in the occurrence of a continuum endowed with them; action-born `rūpa`s and associated phenomena in living; associated phenomena in thinking/knowing; conascent states in being pleasant and so on; conascent states in having `saddhā` and so on; conascent states occurring with "I will know the unknown"; and conascent states in knowing and having final knowledge—are called `indriya`s; hence the author says **"the eye `indriya`..."** and so on. In the commentary (Vibh-a 219; Visuddhimagga 2.525), other meanings of *indriya* such as "mark of Indra" are also stated. **Life `indriya`**: the twofold life `indriya` by way of `rūpa` and non-form. The `indriya` of one who has entered the practice with the intention "I will know the deathless state—or the four-truth Dhamma—unknown in this round without discoverable beginning" is the **`indriya` of "I will know the unknown"** (*anaññātaññassāmītindriya*). That which `ājānāti` (knows) without overstepping the boundary seen by the first `magga` and is a `indriya` is the `aññindriya` (**faculty of final knowledge**). The `indriya` of an arahant who has final knowledge, standing having penetrated the four truths, is the `aññātāvindriya` (**faculty of one who has final knowledge**). Here the inclusion of the `paññā` `indriya` is to explain the individual nature of the phenomenon, while the inclusion of the `indriya` of "I will know the unknown" and the rest is to explain the specific intention and function of the person.
 
-And here, the internal sense bases are stated first because they are the special support for the informational concept of a being; although the mind faculty could be stated right there as an internal sense base in general, it is stated after the life faculty in order to show it together with the non-form faculties; immediately after the five sensitivities, the pair of sex forms is stated to show that this informational concept is divided into "woman" and "man" by them; next the life faculty is stated to show that these action-grasped phenomena endure by it; next the pentad of feelings is stated to show that the mass of phenomena apperceived as a "being" occurring in continuity is defiled by these feelings; next the pentad beginning with confidence is stated to show the requisites of purification for those desiring purity from them; and at the end the three are stated to show that those who have assembled the requisites of purification become purified by them, attain purification, and accomplish their task. Since the intended purpose is accomplished thus, no others are included—this is the reason for their sequence of teaching; enough of excessive elaboration.
+And here, the internal `āyatana`s are stated first because they are the special support for the `paññatti` (informational concept) of a being; although the mind `indriya` could be stated right there as an internal `āyatana` in general, it is stated after the life `indriya` in order to show it together with the non-form `indriya`s; immediately after the five sensitivities, the pair of sex `rūpa`s is stated to show that this `paññatti` is divided into "woman" and "man" by them; next the life `indriya` is stated to show that these action-grasped phenomena endure by it; next the pentad of `vedanā`s is stated to show that the mass of phenomena apperceived as a "being" occurring in continuity is defiled by these `vedanā`s; next the pentad beginning with `saddhā` is stated to show the requisites of purification for those desiring purity from them; and at the end the three are stated to show that those who have assembled the requisites of purification become purified by them, attain purification, and accomplish their task. Since the intended purpose is accomplished thus, no others are included—this is the reason for their sequence of teaching; enough of excessive elaboration.
 
-19\. Because they are unshakeable by opposing phenomena consisting of lack of confidence, laziness, negligence, restlessness, ignorance, shamelessness, and recklessness, and because of their firmness in associated phenomena, the seven beginning with confidence are `balāni` (**powers**); the pair of shamelessness and recklessness are powers solely through firmness in associated phenomena.
+19\. Because they are unshakeable by opposing phenomena consisting of lack of `saddhā`, laziness, negligence, restlessness, `avijjā`, shamelessness, and recklessness, and because of their firmness in associated phenomena, the seven beginning with `saddhā` are `balāni` (**powers**); the pair of shamelessness and recklessness are powers solely through firmness in associated phenomena.
 
-20\. Phenomena that are `patibhūtā` (masters) of states whose occurrence depends on themselves are `adhipatī` (**predominances**). For in a mind arising after obtaining the decisive support of prior mental construction—"What indeed does not succeed for one with desire?" and so on—desire and the rest stand foremost, accomplishing associated phenomena by themselves, while those occur under their sway; thus they occur as masters of states dependent on themselves. Predominance is lordship by way of excluding the predominance of other predominant phenomena; whereas faculty status is merely causing eye-consciousness and so forth to conform in seeing and so on even when other faculties exist—this is the difference between predominance and faculty.
+20\. Phenomena that are `patibhūtā` (masters) of states whose occurrence depends on themselves are `adhipatī` (**predominances**). For in a mind arising after obtaining the decisive support of prior `saṅkhāra` (mental construction)—"What indeed does not succeed for one with desire?" and so on—desire and the rest stand foremost, accomplishing associated phenomena by themselves, while those occur under their sway; thus they occur as masters of states dependent on themselves. Predominance is lordship by way of excluding the predominance of other predominant phenomena; whereas `indriya` status is merely causing eye-consciousness and so forth to conform in seeing and so on even when other `indriya`s exist—this is the difference between predominance and `indriya`.
 
-21\. Because they bring `āharanti` (forth) form with nutritive essence as the eighth and so forth, they are `āhārā` (**nutriments**). For edible nutriment brings forth form with nutritive essence as the eighth; contact nutriment brings forth the three feelings; mental-volition nutriment consisting of wholesome and unwholesome action brings forth reconnection in the three existences; consciousness nutriment consisting of reconnection consciousness brings forth conascent mind-and-form. Although there are other things too that bring forth their respective causally arisen effects, only these four are called "nutriments" because they are special causes for the internal continuum.
+21\. Because they bring `āharanti` (forth) `rūpa` with nutritive essence as the eighth and so forth, they are `āhāra`s. For edible `āhāra` brings forth `rūpa` with nutritive essence as the eighth; `phassa` `āhāra` brings forth the three `vedanā`s; mental-volition `āhāra` consisting of wholesome and unwholesome action brings forth reconnection in the three existences; `viññāṇa` `āhāra` consisting of reconnection `viññāṇa` brings forth conascent mind-and-form. Although there are other things too that bring forth their respective causally arisen effects, only these four are called "`āhāra`s" because they are special causes for the internal continuum.
 
-For **edible nutriment** is a special cause for the physical body of beings who eat edible food, since even when generated by action and so forth, it can continue for ten years and more only through the supporting force of edible nutriment; indeed, it is called "like a nurse for a child, like a supporting prop for a house". **Contact** too, simply by touching an object that is the ground for pleasure and so forth, is a cause for the persistence of beings through the occurrence of pleasant and other feelings. **Mental volition**, simply by accumulating wholesome and unwholesome action, is a cause for the persistence of beings through producing the root of existence. **Consciousness**, simply by cognising, is a cause for the persistence of beings through the occurrence of mind-and-form. Thus only these are called "nutriments" because they are special causes for the internal continuum; the status of contact and so forth as second and so on is by sequence of teaching, not by sequence of arising.
+For **edible `āhāra`** is a special cause for the physical body of beings who eat edible food, since even when generated by action and so forth, it can continue for ten years and more only through the supporting force of edible `āhāra`; indeed, it is called "like a nurse for a child, like a supporting prop for a house". **`phassa`** too, simply by touching an object that is the ground for pleasure and so forth, is a cause for the persistence of beings through the occurrence of pleasant and other `vedanā`s. **Mental `cetanā`**, simply by accumulating wholesome and unwholesome action, is a cause for the persistence of beings through producing the root of existence. **`viññāṇa`**, simply by cognising, is a cause for the persistence of beings through the occurrence of mind-and-form. Thus only these are called "`āhāra`s" because they are special causes for the internal continuum; the status of `phassa` and so forth as second and so on is by sequence of teaching, not by sequence of arising.
 
-26\. Because the fivefold sense consciousnesses lack initial application and merely impinge on their objects, even though equanimity, pleasure, and pain exist in them, they are not cited as mental-disposition factors because they lack the mode of close examination; for it is said, "Mental-disposition factor has initial application as its minimum." Because energy is absent in sixteen minds—the two sets of fivefold sense consciousness, the mind-component triad, and the investigating triad—even the concentration present there does not attain the status of a power; for it is said, "Power has energy as its minimum." Likewise, in the eighteen rootless minds, path factors are not found because they lack roots; for it is said, "Path factor has root as its minimum" (Dhs-a 438). Bearing this meaning in mind, the author says **"In the fivefold sense consciousnesses..."** and so on. The connection is: mental-disposition factors are not found.
+26\. Because the fivefold sense consciousnesses lack initial application and merely impinge on their objects, even though `upekkhā`, pleasure, and pain exist in them, they are not cited as mental-disposition factors because they lack the mode of close examination; for it is said, "Mental-disposition factor has initial application as its minimum." Because `viriya` is absent in sixteen minds—the two sets of fivefold sense `viññāṇa`, the mind-component triad, and the investigating triad—even the `samādhi` present there does not attain the status of a power; for it is said, "Power has `viriya` as its minimum." Likewise, in the eighteen rootless minds, `maggaṅga`s are not found because they lack roots; for it is said, "`maggaṅga` has root as its minimum" (Dhs-a 438). Bearing this meaning in mind, the author says **"In the fivefold sense consciousnesses..."** and so on. The connection is: mental-disposition factors are not found.
 
-27\. Because it lacks resolve, one-pointedness in the mind accompanied by doubt is merely steadiness of mind and does not attain the designation of wrong concentration, concentration faculty, or concentration power; hence the author says **"Likewise, in the mind accompanied by doubt..."** and so on.
+27\. Because it lacks resolve, one-pointedness in the mind accompanied by doubt is merely steadiness of mind and does not attain the designation of wrong `samādhi`, `samādhi` `indriya`, or `samādhi` power; hence the author says **"Likewise, in the mind accompanied by doubt..."** and so on.
 
-28\. By mentioning **two-rooted and three-rooted**, the author shows the absence of predominances in single-rooted minds. The restriction **only in impulsions** is to show the impossibility of predominances in mundane results, for they do not occur placing desire and so forth in the forefront. Because investigation predominance is impossible in two-rooted impulsions, and because they are obtained in accordance with the possibility of decisive support from mental construction, he says **"as possible"**. **Only a single one is found**: otherwise predominance would not fit; for that very reason the Blessed One, in the exposition of predominance cause, did not say "predominances are a cause to predominance-associated phenomena" as in the exposition of root cause ("roots are a cause to root-associated phenomena by root cause", Paṭṭh 1.1.1), but cited predominance cause solely by way of one predominance at a time: "desire predominance is a cause to desire-associated phenomena..." (Paṭṭh 1.1.3).
+28\. By mentioning **two-rooted and three-rooted**, the author shows the absence of predominances in single-rooted minds. The restriction **only in `javana`s** is to show the impossibility of predominances in mundane results, for they do not occur placing desire and so forth in the forefront. Because investigation predominance is impossible in two-rooted `javana`s, and because they are obtained in accordance with the possibility of decisive support from `saṅkhāra`, he says **"as possible"**. **Only a single one is found**: otherwise predominance would not fit; for that very reason the Blessed One, in the exposition of predominance cause, did not say "predominances are a cause to predominance-associated phenomena" as in the exposition of root cause ("roots are a cause to root-associated phenomena by root cause", Paṭṭh 1.1.1), but cited predominance cause solely by way of one predominance at a time: "desire predominance is a cause to desire-associated phenomena..." (Paṭṭh 1.1.3).
 
-29\. **In reality**—by way of real phenomena—there are six root phenomena; **five** mental-disposition factors, because gladness, displeasure, and equanimity are taken together as feeling; **nine path factors**, because wrong intention, effort, and concentration are taken together with right intention and so forth by their intrinsic nature of initial application, energy, and one-pointedness of mind; **sixteen faculty phenomena**, because the five feeling faculties are taken together as feeling in general, the three transcendent faculties and the wisdom faculty are taken together as knowledge in general, and the form and non-form life faculties are taken separately; nine power phenomena are declared just as stated; four predominance phenomena are stated; and four nutriments likewise—thus the compendium called the **compendium of mixed categories**, because it mingles the three beginning with wholesome, has been stated in seven ways. And here:
+29\. **In reality**—by way of real phenomena—there are six root phenomena; **five** mental-disposition factors, because gladness, `domanassa`, and `upekkhā` are taken together as `vedanā`; **nine `maggaṅga`s**, because wrong intention, effort, and `samādhi` are taken together with `sammāsaṅkappa` and so forth by their intrinsic nature of initial application, `viriya`, and one-pointedness of mind; **sixteen `indriya` phenomena**, because the five `vedanā` `indriya`s are taken together as `vedanā` in general, the three transcendent `indriya`s and the `paññā` `indriya` are taken together as knowledge in general, and the `rūpa` and non-form life `indriya`s are taken separately; nine power phenomena are declared just as stated; four predominance phenomena are stated; and four `āhāra`s likewise—thus the compendium called the **compendium of mixed categories**, because it mingles the three beginning with wholesome, has been stated in seven ways. And here:
 
-Wisdom is included in five, effort and one-pointedness in four, mind and awareness in three; intention, feeling, and confidence are considered included in two; the remaining twenty-eight are spoken of as included in one each.
+`paññā` is included in five, effort and one-pointedness in four, mind and `sati` in three; intention, `vedanā`, and `saddhā` are considered included in two; the remaining twenty-eight are spoken of as included in one each.
 
 Here ends the commentary on the compendium of mixed categories.
 
 #### Commentary on the Compendium of Aids to Awakening
 
-30\. That which establishes `paṭṭhāti` (itself)—enters into and occurs on objects such as the body by way of apprehending foulness and so forth—is a `paṭṭhāna` (foundation); awareness itself as a foundation is a `satipaṭṭhāna` (**foundation of awareness**). It is fourfold by way of apprehending the modes of foulness, suffering, impermanence, and non-self in body, feelings, mind, and phenomena, and by way of abandoning the distortions of apperception of beauty, pleasure, permanence, and self; hence it is said **"four foundations of awareness"**. The `āya` (receptacle) of foul `kucchitānaṃ` (things) such as head-hair is the `kāya` (body), the physical body, or the collection of in-breaths and out-breaths; contemplating it—recollecting by way of preliminary work and insight—is **contemplation of the body**. Contemplation by way of feelings consisting of painful suffering, suffering of change, and suffering of constructed phenomena is **contemplation of feelings**. Likewise, contemplation of mind itself differentiated by association and plane such as "with passion", "exalted", and so forth is **contemplation of mind**. Contemplation of the phenomena of apperception and mental constructions with their distinct characteristics is **contemplation of phenomena**.
+30\. That which establishes `paṭṭhāti` (itself)—enters into and occurs on objects such as the body by way of apprehending `asubha` (unattractiveness) and so forth—is a `paṭṭhāna` (foundation); `sati` itself as a foundation is a `satipaṭṭhāna` (**foundation of awareness**). It is fourfold by way of apprehending the modes of `asubha`, `dukkha`, impermanence, and non-self in body, `vedanā`s, mind, and phenomena, and by way of abandoning the distortions of `saññā` of beauty, pleasure, permanence, and self; hence it is said **"four foundations of `sati`"**. The `āya` (receptacle) of foul `kucchitānaṃ` (things) such as head-hair is the `kāya` (body), the physical body, or the `khandha` of in-breaths and out-breaths; contemplating it—recollecting by way of preliminary work and insight—is **contemplation of the body**. Contemplation by way of `vedanā`s consisting of painful `dukkha`, `dukkha` of change, and `dukkha` of `saṅkhata` (mental construction) phenomena is **contemplation of `vedanā`s**. Likewise, contemplation of mind itself differentiated by association and plane such as "with passion", "exalted", and so forth is **contemplation of mind**. Contemplation of the phenomena of `saññā` and `saṅkhāra`s with their distinct characteristics is **contemplation of phenomena**.
 
-31\. That by which one strives rightly is `sammappadhāna` (**right exertion**)—effort. It is fourfold by division of function; hence the author says **"four right exertions..."** and so on. Striving by way of attending to foulness, applying oneself to contemplation subjects, and so forth is **effort**. **For the increase**: for the growth.
+31\. That by which one strives rightly is `sammappadhāna`—effort. It is fourfold by division of function; hence the author says **"four `sammappadhāna`s..."** and so on. Striving by way of attending to `asubha`, applying oneself to contemplation subjects, and so forth is **effort**. **For the increase**: for the growth.
 
-32\. That by which resolving and so forth `ijjhati` (succeeds) is `iddhi` (accomplishment), the knowledge of varieties of extraordinary power; a `pāda` (base) for accomplishment is a base of `iddhipāda` (accomplishment); desire itself as a base of accomplishment is the **base of accomplishment of desire**.
+32\. That by which resolving and so forth `ijjhati` (succeeds) is `iddhi` (accomplishment), the knowledge of varieties of extraordinary power; a `pāda` (base) for accomplishment is a base of `iddhipāda`; desire itself as a `iddhipāda` is the **`iddhipāda` of desire**.
 
-35\. One who `bujjhati` (awakens)—the practitioner from the time of undertaking insight onwards—is *bodhi*; or the assembly of phenomena beginning with awareness by which one awakens—penetrates the truths, rises from the sleep of pollutions, or blossoms with the attainment of path and fruit through the absence of contraction by pollutions—is `bodhi` (awakening); the constituent factors and causes of that awakener or that awakening are `bojjhaṅgā` (**factors of awakening**). By way of phenomena they are sevenfold; hence **"the awareness awakening factor..."** and so on. Awareness itself as a fine awakening factor, or a factor of fine awakening, is the **awareness awakening factor**. That which investigates and examines phenomena is `dhammavicaya` (**investigation of phenomena**)—insight wisdom. **Equanimity**: here neutrality of `tatramajjhattupekkhā` (mind).
+35\. One who `bujjhati` (awakens)—the practitioner from the time of undertaking insight onwards—is *bodhi*; or the assembly of phenomena beginning with `sati` by which one awakens—penetrates the truths, rises from the sleep of `kilesa`s, or blossoms with the attainment of `magga` and fruit through the absence of contraction by `kilesa`s—is `bodhi`; the constituent factors and causes of that awakener or that awakening are `bojjhaṅga`s. By way of phenomena they are sevenfold; hence **"the `sati` `bojjhaṅga`..."** and so on. `sati` itself as a fine `bojjhaṅga`, or a factor of fine awakening, is the **`sati` `bojjhaṅga`**. That which investigates and examines phenomena is `dhammavicaya` (**investigation of phenomena**)—insight `paññā`. **`upekkhā`**: here neutrality of `tatramajjhattupekkhā` (mind).
 
-40\. Having said "their compendium is sevenfold", to show it again **"Intention, tranquillity..."** and so on is stated. Here **energy is in nine places**, having nine functions: the tetrad of right exertions, energy base of accomplishment, energy faculty, energy power, awakening factor, and right effort; **awareness is in eight places**, having eight functions: the tetrad of foundations of awareness, awareness faculty, awareness power, awareness awakening factor, and right awareness; **concentration is in four places**, having four functions: concentration faculty, concentration power, concentration awakening factor, and right concentration; **wisdom is in five places**, having five functions: investigation base of accomplishment, wisdom faculty, wisdom power, investigation-of-phenomena awakening factor, and right view; **confidence is in two places**, having two functions: confidence faculty and confidence power. This is the **excellent**—supreme—analysis of the supreme thirty-seven phenomena distinguished as aids to awakening.
+40\. Having said "their compendium is sevenfold", to show it again **"Intention, tranquillity..."** and so on is stated. Here **`viriya` is in nine places**, having nine functions: the tetrad of `sammappadhāna`s, `viriya` `iddhipāda`, `viriya` `indriya`, `viriya` power, `bojjhaṅga`, and `sammāvāyāma`; **`sati` is in eight places**, having eight functions: the tetrad of foundations of `sati`, `sati` `indriya`, `sati` power, `sati` `bojjhaṅga`, and `sammāsati`; **`samādhi` is in four places**, having four functions: `samādhi` `indriya`, `samādhi` power, `samādhi` `bojjhaṅga`, and `sammāsamādhi`; **`paññā` is in five places**, having five functions: investigation `iddhipāda`, `paññā` `indriya`, `paññā` power, investigation-of-phenomena `bojjhaṅga`, and `sammādiṭṭhi`; **`saddhā` is in two places**, having two functions: `saddhā` `indriya` and `saddhā` power. This is the **excellent**—supreme—analysis of the supreme thirty-seven phenomena distinguished as aids to awakening.
 
-41\. In all eight kinds of transcendent mind, all thirty-seven phenomena occur—or intention and joy do not occur, because intention is impossible in the second mental disposition and joy in the fourth and fifth mental dispositions. In mundane minds too, **during the occurrence of the six purifications** beginning with purification of ethical conduct, **as appropriate**—in accordance with the respective function—some occur separately in some places, and in some places they do not.
+41\. In all eight kinds of transcendent mind, all thirty-seven phenomena occur—or intention and joy do not occur, because intention is impossible in the second `jhāna` and joy in the fourth and fifth `jhāna`s. In mundane minds too, **during the occurrence of the six purifications** beginning with purification of ethical conduct, **as appropriate**—in accordance with the respective function—some occur separately in some places, and in some places they do not.
 
 Here ends the commentary on the compendium of aids to awakening.
 
 #### Commentary on the Compendium of the Whole
 
-42\. Those various similar phenomena, differentiated by past, future, present, and so forth, taken together in the sense of a `rāsaṭṭhena` (mass), are `khandhā` (**collections**). Hence the Blessed One said: "Gathering and summarising all that together into one, this is called the form collection..." (Vibh 2). These collections are stated as just five by analogy with dish, food, curry, cook, and eater; hence the author says **"the form collection..."** and so on. For form is like the dish because it is the support of feeling; feeling is like the food because it is to be enjoyed; apperception is like the curry because it is the cause of obtaining the flavour of feeling; mental constructions are like the cook because they construct; consciousness is like the eater because it experiences. Since the intended purpose is accomplished thus, only five are stated. This is also the reason for their sequence of teaching: wishing to show in order where one eats, what one eats, with what one eats, who cooks, and who eats.
+42\. Those various similar phenomena, differentiated by past, future, present, and so forth, taken together in the sense of a `rāsaṭṭhena` (mass), are `khandha`s. Hence the Blessed One said: "Gathering and summarising all that together into one, this is called the `rūpa` `khandha`..." (Vibh 2). These `khandha`s are stated as just five by analogy with dish, food, curry, cook, and eater; hence the author says **"the `rūpa` `khandha`..."** and so on. For `rūpa` is like the dish because it is the support of `vedanā`; `vedanā` is like the food because it is to be enjoyed; `saññā` is like the curry because it is the cause of obtaining the flavour of `vedanā`; `saṅkhāra`s are like the cook because they construct; `viññāṇa` is like the eater because it experiences. Since the intended purpose is accomplished thus, only five are stated. This is also the reason for their sequence of teaching: wishing to show in order where one eats, what one eats, with what one eats, who cooks, and who eats.
 
-43\. Collections that are the domains of the fuels are `upādānakkhandhā` (**fuel collections**); these are just the five beginning with form taken as domains of fuel—hence **"the form fuel collection..."** and so on. For in order to summarise all similar phenomena, both phenomena with defilements and those without defilements are taught without distinction as "the five collections"; whereas to show the ground of insight, only those with defilements are taught as "the fuel collections". Here, unlike feeling and the rest, which can be with or without defilements, form is exclusively sensory-sphere; yet it is taught among the collections by way of a mass of similar phenomena, and among the fuel collections by way of being fuel-liable and a mass.
+43\. `khandha`s that are the domains of the fuels are `upādānakkhandhā` (**fuel collections**); these are just the five beginning with `rūpa` taken as domains of `upādāna`—hence **"the `rūpa` `upādāna` `khandha`..."** and so on. For in order to summarise all similar phenomena, both phenomena with defilements and those without defilements are taught without distinction as "the five `khandha`s"; whereas to show the ground of insight, only those with defilements are taught as "the `upādāna` `khandha`s". Here, unlike `vedanā` and the rest, which can be with or without defilements, `rūpa` is exclusively sensory-sphere; yet it is taught among the `khandha`s by way of a mass of similar phenomena, and among the `upādāna` `khandha`s by way of being fuel-liable and a mass.
 
-44\. Because minds and mental factors belonging to their respective doors and objects exert `āyatanti` (themselves)—strive with their respective functions—here; or because they stretch `tanonti` (out)—expand—those arriving phenomena; or because they lead `nayanti` (on)—continue—the long suffering of the round; or because they are causes for eye-consciousness and so forth, they are `āyatanāni` (**sense bases**). Moreover, in the world a dwelling place, mine, meeting place, and birthplace are called an *āyatana*; hence these too are sense bases as the dwelling place of eye-consciousness and so forth belonging to their respective doors and objects, as the mine where they occur in abundance, as the meeting place where they converge from door and object, and as the birthplace where they arise right there. They are twelvefold: six internal sense bases serving as doors and six external sense bases serving as objects; hence **"the eye sense base..."** and so on. The eye which is also a sense base is the **eye sense base**; so too for the rest.
+44\. Because minds and `cetasika`s belonging to their respective doors and objects exert `āyatanti` (themselves)—strive with their respective functions—here; or because they stretch `tanonti` (out)—expand—those arriving phenomena; or because they lead `nayanti` (on)—continue—the long `dukkha` of the round; or because they are causes for eye-consciousness and so forth, they are `āyatana`s. Moreover, in the world a dwelling place, mine, meeting place, and birthplace are called an *āyatana*; hence these too are `āyatana`s as the dwelling place of eye-consciousness and so forth belonging to their respective doors and objects, as the mine where they occur in abundance, as the meeting place where they converge from door and object, and as the birthplace where they arise right there. They are twelvefold: six internal `āyatana`s serving as doors and six external `āyatana`s serving as objects; hence **"the eye `āyatana`..."** and so on. The eye which is also a `āyatana` is the **eye `āyatana`**; so too for the rest.
 
-Here, among the internal sense bases, the eye sense base is prominent because its object is visible and impinging, so it is stated first; immediately after it are the others whose objects are invisible and impinging; even there, the ear sense base is stated immediately after the eye sense base through the commonality of grasping without contact; among the rest, the nose sense base is stated first because it is capable of grasping an object more quickly—for the odour of food merely placed in front strikes the nose along with the air; immediately after that, the tongue sense base is stated through the commonality of occurring in a single spot; then the body sense base, which occurs everywhere; then the mind sense base, which is capable of grasping the domains of all five; and in the sequence of those just stated, their respective objects—visible-form sense base and so forth—are stated.
+Here, among the internal `āyatana`s, the eye `āyatana` is prominent because its object is visible and resistant, so it is stated first; immediately after it are the others whose objects are invisible and resistant; even there, the ear `āyatana` is stated immediately after the eye `āyatana` through the commonality of grasping without `phassa`; among the rest, the nose `āyatana` is stated first because it is capable of grasping an object more quickly—for the odour of food merely placed in front strikes the nose along with the air; immediately after that, the tongue `āyatana` is stated through the commonality of occurring in a single spot; then the body `āyatana`, which occurs everywhere; then the mind `āyatana`, which is capable of grasping the domains of all five; and in the sequence of those just stated, their respective objects—visible-form `āyatana` and so forth—are stated.
 
-45\. Because they `dhārenti` (bear) their own intrinsic nature, they are `dhātuyo` (**components**). Or because they `vidahanti` (arrange) manifold suffering of the round as possible; are `dhīyanti` (borne) by beings like a burden by burden-bearers; are merely an arrangement of suffering through not coming under one's control; suffering of the round is `anuvidhīyati` (arranged) by beings through them; and thus arranged it is `mīyati` (placed) right in them; and because they are constituent parts of what is to be known, like bodily constituent components (chyle, blood, etc.) and rocky constituent components (orpiment, realgar, etc.)—thus they are **components**. As it is said:
+45\. Because they `dhārenti` (bear) their own intrinsic nature, they are `dhātu`s. Or because they `vidahanti` (arrange) manifold `dukkha` of the round as possible; are `dhīyanti` (borne) by beings like a burden by burden-bearers; are merely an arrangement of `dukkha` through not coming under one's control; `dukkha` of the round is `anuvidhīyati` (arranged) by beings through them; and thus arranged it is `mīyati` (placed) right in them; and because they are constituent parts of what is to be known, like bodily constituent `dhātu`s (nutritive essence, blood, etc.) and rocky constituent `dhātu`s (orpiment, realgar, etc.)—thus they are **`dhātu`s**. As it is said:
 
-"It arranges, is an arrangement, is borne, is arranged by, and is placed in—thus they are reckoned as components, like bodily and rocky components."
+"It arranges, is an arrangement, is borne, is arranged by, and is placed in—thus they are reckoned as `dhātu`s, like bodily and rocky `dhātu`s."
 
-Dividing the mind sense base sevenfold by way of the seven consciousness components, together with the remaining eleven sense bases, eighteen components are stated; hence **"the eye component..."** and so on. The reason for their sequence should be understood in the manner already stated.
+Dividing the mind `āyatana` sevenfold by way of the seven `viññāṇa` `dhātu`s, together with the remaining eleven `āyatana`s, eighteen `dhātu`s are stated; hence **"the eye `dhātu`..."** and so on. The reason for their sequence should be understood in the manner already stated.
 
-46\. Because they make one `ariyakarattā` (liberated), they are of the `ariyāni` (liberated), and because they are `tacchabhāvato` (actual), they are `saccāni` (truths)—thus `ariyasaccāni` (**truths of the liberated**). For these accomplish the eight liberated persons—four on the path and four in the fruit—since without penetration of the truths they do not attain the liberated state, and with it they inevitably attain that state. And afflictiveness, origination, escape, and leading out belong exclusively to suffering, origin, cessation, and path respectively, not to others; and suffering and the rest have solely the nature of afflictiveness and so forth, not non-afflictiveness; therefore they are actual by the characteristic of non-occurrence elsewhere and invariable pervasion there. Hence the ancients said:
+46\. Because they make one `ariyakarattā` (liberated), they are of the `ariyāni` (liberated), and because they are `tacchabhāvato` (actual), they are `saccāni` (truths)—thus `ariyasaccāni` (**truths of the liberated**). For these accomplish the eight liberated persons—four on the `magga` and four in the fruit—since without penetration of the truths they do not attain the liberated state, and with it they inevitably attain that state. And afflictiveness, origination, escape, and leading out belong exclusively to `dukkha`, origin, `nirodha`, and `magga` respectively, not to others; and `dukkha` and the rest have solely the nature of afflictiveness and so forth, not non-afflictiveness; therefore they are actual by the characteristic of non-occurrence elsewhere and invariable pervasion there. Hence the ancients said:
 
-"Cutting the four stains in accordance with awakening, they accomplish the four [on the path] and the four whose faults are destroyed—the liberated persons. Afflictiveness and the rest are not found elsewhere than in these, nor do these lack afflictiveness; therefore they are indeed actual."
+"Cutting the four stains in accordance with awakening, they accomplish the four [on the `magga`] and the four whose faults are destroyed—the liberated persons. Afflictiveness and the rest are not found elsewhere than in these, nor do these lack afflictiveness; therefore they are indeed actual."
 
-Or they are truths of the liberated because they are to be penetrated by the liberated, or truths of the Liberated One, the Perfectly Awakened One, because taught by him—thus **truths of the liberated**. They are fourfold by way of defiled and undefiled fruit and cause; hence **"four truths of the liberated..."** and so on. Here, because it is vile and hollow, it is `dukkha` (**suffering**). Because it is the contingent cause of the arising of suffering when causes such as action come together—suffering originates from it—it is the `samudaya` (origin); the origin of suffering is the **origin of suffering**. That in which, or by which, there is cessation of suffering through non-arising is the **cessation of suffering**. That which goes to the cessation of suffering, and by which one practises towards it, is the **practice leading to the cessation of suffering**.
+Or they are truths of the liberated because they are to be penetrated by the liberated, or truths of the `arahant` (liberated one), the Perfectly Awakened One, because taught by him—thus **truths of the liberated**. They are fourfold by way of defiled and undefiled fruit and cause; hence **"four truths of the liberated..."** and so on. Here, because it is vile and hollow, it is `dukkha`. Because it is the contingent cause of the arising of `dukkha` when causes such as action come together—`dukkha` originates from it—it is the `samudaya`; the origin of `dukkha` is the **origin of `dukkha`**. That in which, or by which, there is `nirodha` of `dukkha` through non-arising is the **`nirodha` of `dukkha`**. That which goes to the `nirodha` of `dukkha`, and by which one practises towards it, is the **practice leading to the `nirodha` of `dukkha`**.
 
-47\. Sixty-nine phenomena—by way of the [fifty-two] mental factors, sixteen subtle forms, and extinguishment—are reckoned as the mental-phenomenon sense base among the sense bases and as the mental-phenomenon component among the components.
+47\. Sixty-nine phenomena—by way of the [fifty-two] `cetasika`s, sixteen subtle `rūpa`s, and `nibbāna`—are reckoned as the mental-phenomenon `āyatana` among the `āyatana`s and as the mental-phenomenon `dhātu` among the `dhātu`s.
 
-49\. **The remaining mental factors**: the fifty mental factors remaining after feeling and apperception. Why are feeling and apperception set apart separately? Because they are the gratification in phenomena of the round and its instrument. For feeling occurs by way of gratification in phenomena of the three planes, and its occurrence in that manner is through distortions of apperception such as apperceiving beauty in the foul—so apperception is its instrument; therefore, being the principal causes of the round, they were separated out and taught. For this has been said by the teacher:
+49\. **The remaining `cetasika`s**: the fifty `cetasika`s remaining after `vedanā` and `saññā`. Why are `vedanā` and `saññā` set apart separately? Because they are the gratification in phenomena of the round and its instrument. For `vedanā` occurs by way of gratification in phenomena of the three planes, and its occurrence in that manner is through distortions of `saññā` such as apperceiving beauty in the foul—so `saññā` is its instrument; therefore, being the principal causes of the round, they were separated out and taught. For this has been said by the teacher:
 
-"To separate out and illustrate the gratification in phenomena of the round and the cultivation of that gratification, the pair of collections was cited." (*Nāmarūpapariccheda* 649)
+"To separate out and illustrate the gratification in phenomena of the round and the cultivation of that gratification, the pair of `khandha`s was cited." (*Nāmarūpapariccheda* 649)
 
-50\. Surely extinguishment is included among the sense bases and components—why is it not included among the collections? Hence the author says **"Because it lacks division..."** and so on. Because the designation "collection" is in the sense of a mass of things differentiated as past and so forth, extinguishment, lacking such division, is **excluded**—free—from the compendium of collections.
+50\. Surely `nibbāna` is included among the `āyatana`s and `dhātu`s—why is it not included among the `khandha`s? Hence the author says **"Because it lacks division..."** and so on. Because the designation "`khandha`" is in the sense of a mass of things differentiated as past and so forth, `nibbāna`, lacking such division, is **excluded**—free—from the compendium of `khandha`s.
 
-51\. By the division of the six doors and six objects, the sense bases become twelve; by the **sequence** of the six doors, six objects, and just as many consciousnesses arisen depending on both, the components become eighteen.
+51\. By the division of the six doors and six objects, the `āyatana`s become twelve; by the **sequence** of the six doors, six objects, and just as many consciousnesses arisen depending on both, the `dhātu`s become eighteen.
 
-52\. Having three planes is *tibhūma*, which is *tebhūmaka* (**of the three planes**). That in which action and its result `vattati` (revolve) is the `vaṭṭa` (**round**). **Craving**: threefold by way of sensory craving and so forth, again eighteenfold by way of the six objects, fifty-fourfold by way of past, future, and present, and one hundred and eightfold by way of internal and external. Why, when other causes of suffering also exist, is craving alone stated as the origin? Because it is the principal cause: by being the cause of the variety of actions and by becoming the companion of action, craving is the cause of the variety of suffering and thus the special cause of suffering. "The path—the path stated under the name of the practice leading to the cessation of suffering—is considered transcendent": the word "path" should be construed twice.
+52\. Having three planes is *tibhūma*, which is *tebhūmaka* (**of the three planes**). That in which action and its result `vattati` (revolve) is the `vaṭṭa` (**round**). **`taṇhā`**: threefold by way of sensory `taṇhā` and so forth, again eighteenfold by way of the six objects, fifty-fourfold by way of past, future, and present, and one hundred and eightfold by way of internal and external. Why, when other causes of `dukkha` also exist, is `taṇhā` alone stated as the origin? Because it is the principal cause: by being the cause of the variety of actions and by becoming the companion of action, `taṇhā` is the cause of the variety of `dukkha` and thus the special cause of `dukkha`. "The `magga`—the `magga` stated under the name of the practice leading to the `nirodha` of `dukkha`—is considered transcendent": the word "`magga`" should be construed twice.
 
-53\. **Those associated with the path**—the remaining path-associated states such as contact excluding the eightfold path—**and the fruit** together with its associates are strictly speaking excluded, left out, from the four truths; figuratively, however, because even in the exposition of the faculty of one who has final knowledge it is said "a path factor, included in the path" (Dhs 555), right view and so forth among fruit phenomena can be included in the truth of the path, and the rest associated with path and fruit can be included in the truth of suffering by the generality of the suffering of constructed phenomena. Understood thus, the teaching of the truths too is fittingly all-inclusive. Why are these many phenomena beginning with the collections stated? Because the Blessed One taught them in that very way. And why did the Blessed One teach them thus? Because he intended to assist three kinds of beings: beings are threefold by way of confusion over mind-phenomena, over form, or over both; by way of keen, medium, or dull faculties; and by way of liking brief, medium, or detailed teachings. Among these, the presentation of collections is for those confused over mind-phenomena, because mind-phenomena are analysed fourfold there; the presentation of sense bases is for those confused over form, because form is analysed ten-and-a-half-fold there; the presentation of components is for those confused over both, because both are analysed in detail there; likewise, the presentation of collections is for those of keen faculties and liking brief teachings, and so on. And all three of these bring benefit only when seen by way of occurrence, cessation, and the causes of both—not otherwise; hence the presentation of the truths.
+53\. **Those associated with the `magga`**—the remaining path-associated states such as `phassa` excluding the eightfold `magga`—**and the fruit** together with its associates are strictly speaking excluded, left out, from the four truths; figuratively, however, because even in the exposition of the `indriya` of one who has final knowledge it is said "a `maggaṅga`, included in the path" (Dhs 555), `sammādiṭṭhi` and so forth among fruit phenomena can be included in the truth of the `magga`, and the rest associated with `magga` and fruit can be included in the truth of `dukkha` by the generality of the `dukkha` of `saṅkhata` phenomena. Understood thus, the teaching of the truths too is fittingly all-inclusive. Why are these many phenomena beginning with the `khandha`s stated? Because the Blessed One taught them in that very way. And why did the Blessed One teach them thus? Because he intended to assist three kinds of beings: beings are threefold by way of confusion over mind-phenomena, over `rūpa`, or over both; by way of keen, medium, or dull `indriya`s; and by way of liking brief, medium, or detailed teachings. Among these, the presentation of `khandha`s is for those confused over mind-phenomena, because mind-phenomena are analysed fourfold there; the presentation of `āyatana`s is for those confused over `rūpa`, because `rūpa` is analysed ten-and-a-half-fold there; the presentation of `dhātu`s is for those confused over both, because both are analysed in detail there; likewise, the presentation of `khandha`s is for those of keen `indriya`s and liking brief teachings, and so on. And all three of these bring benefit only when seen by way of occurrence, `nirodha`, and the causes of both—not otherwise; hence the presentation of the truths.
 
 Here ends the commentary on the compendium of the whole.
 

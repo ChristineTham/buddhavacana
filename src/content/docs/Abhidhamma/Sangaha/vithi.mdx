@@ -7,6 +7,7 @@ sidebar:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import VithiTimelineMatrix from '../../../../components/VithiTimelineMatrix.astro';
 
 Chapter 4 of the *Abhidhammatthasaṅgaha* (*Vīthipariccheda*) and its *Abhidhammatthavibhāvinīṭīkā* sub-commentary, explaining how minds arise in ordered sequences through the five sense doors and the mind door.
 
@@ -15,48 +16,106 @@ Chapter 4 of the *Abhidhammatthasaṅgaha* (*Vīthipariccheda*) and its *Abhidha
 Chapter 4 traces the real-time dynamics of consciousness (`cittavīthi`) when an object impinges on a physical sense door or the mind-door, unfolding across at most **17 mind-moments** (the lifespan of one unit of `rūpa` [form]).
 
 ```mermaid
-flowchart LR
-    B1["1. Atītabhavaṅga (Past Life-Continuum)"] --> B2["2. Bhavaṅgacalana (Vibrating)"]
-    B2 --> B3["3. Bhavaṅgupaccheda (Arrest)"]
-    B3 --> A["4. Pañcadvārāvajjana (5-Door Adverting)"]
-    A --> S["5. Pañcaviññāṇa (Sense Consciousness)"]
-    S --> R["6. Sampaṭicchana (Receiving)"]
-    R --> I["7. Santīraṇa (Investigating)"]
-    I --> D["8. Voṭṭhapana (Determining)"]
-    D --> J["9–15. Javana (7 Impulsion Moments)"]
-    J --> T["16–17. Tadārammaṇa (2 Registration Moments)"]
+flowchart TB
+    subgraph P1["1. Bhavaṅga Phase (Moments 1–3)"]
+        B1["1. Atītabhavaṅga (Past)"] --> B2["2. Bhavaṅgacalana (Vibrating)"] --> B3["3. Bhavaṅgupaccheda (Arrest)"]
+    end
+    subgraph P2["2. Sense-Door Reception & Determining (Moments 4–8)"]
+        A["4. Pañcadvārāvajjana (Adverting)"] --> S["5. Pañcaviññāṇa (Sense Cognition)"] --> R["6. Sampaṭicchana (Receiving)"] --> I["7. Santīraṇa (Investigating)"] --> D["8. Voṭṭhapana (Determining)"]
+    end
+    subgraph P3["3. Active Impulsion & Registration (Moments 9–17)"]
+        J["9–15. Javana (7 Pulse-of-Perception Moments)"] --> T["16–17. Tadārammaṇa (2 Registration Moments)"]
+    end
+    B3 --> A
+    D --> J
 ```
 
-```mermaid
-sankey-beta
-17-Moment Five-Door Process,Bhavanga Phase,3
-17-Moment Five-Door Process,Sense-Door Reception Phase,4
-17-Moment Five-Door Process,Determining Phase,1
-17-Moment Five-Door Process,Javana (Impulsion) Phase,7
-17-Moment Five-Door Process,Tadarammana (Registration) Phase,2
+### 17 Mind-Moment (`Cittakkhaṇa`) Comparative Timeline — Four Five-Door Process Grades
 
-Bhavanga Phase,Past Bhavanga,1
-Bhavanga Phase,Vibrating Bhavanga,1
-Bhavanga Phase,Arrest Bhavanga,1
+<VithiTimelineMatrix />
 
-Sense-Door Reception Phase,Five-Door Adverting,1
-Sense-Door Reception Phase,Fivefold Sense Consciousness,1
-Sense-Door Reception Phase,Receiving (Sampaticchana),1
-Sense-Door Reception Phase,Investigating (Santirana),1
+### Summary of the Four Five-Door Process Grades
 
-Determining Phase,Votthapana (Determining),1
-Javana (Impulsion) Phase,7 Active Karmic Impulsions,7
-Tadarammana (Registration) Phase,2 Registration Moments,2
-```
-
-### The Sixfold Framework & Four Five-Door Process Grades
-
-| Process Grade (`term` (gloss)) | Object Intensity | Terminal Stage Reached | `Javana` Moments | `Tadārammaṇa` Moments |
+| Process Grade | Object Intensity | Terminal Stage Reached | `Javana` Moments | `Tadārammaṇa` Moments |
 | :--- | :--- | :--- | :---: | :---: |
 | `Atimahanta` (Very Great) | Maximum (1 past `bhavaṅga`) | `tadārammaṇa` (registration) | 7 | 2 |
-| `Mahanta` (Great) | Strong (2–3 past `bhavaṅga`s) | `javana` (impulsion) | 7 | 0 |
+| `Mahanta` (Great) | Strong (2–3 past `bhavaṅga`s) | `javana` (pulse of perception) | 7 | 0 |
 | `Paritta` (Slight) | Weak (4–9 past `bhavaṅga`s) | `voṭṭhapana` (determining, 2–3×) | 0 | 0 |
-| `Atiparitta` (Very Slight) | Minimal (10–15 past `bhavaṅga`s) | `bhavaṅgacalana` (vibration only) | 0 | 0 |
+| `Atiparitta` (Very Slight) | Minimal (10–15 past `bhavaṅga`s) | `bhavaṅgacalana` (vibration only — futile) | 0 | 0 |
+
+### Five-Door, Mind-Door & Absorption (`Appanā`) Process Dynamics
+
+```mermaid
+sequenceDiagram
+    participant B as Bhavaṅga (Life-Continuum)
+    participant D as Door & Turning Towards
+    participant R as Reception & Determining
+    participant J as Javana (Pulse of Perception)
+    participant T as Tadārammaṇa (Registration)
+
+    Note over B,T: Five-Door Process (Atimahanta — 17 Moments)
+    B->>B: 1. Atītabhavaṅga → 2. Calana → 3. Upaccheda
+    B->>D: 4. Pañcadvārāvajjana (Turning towards)
+    D->>R: 5. Pañcaviññāṇa → 6. Sampaṭicchana → 7. Santīraṇa → 8. Voṭṭhapana
+    R->>J: 9–15. Javana ×7 (Karmically active)
+    J->>T: 16–17. Tadārammaṇa ×2
+    T-->>B: Subsides into Bhavaṅga
+
+    Note over B,J: Mind-Door Absorption Process (Appanājavanavīthi)
+    B->>D: Calana → Upaccheda → Manodvārāvajjana
+    D->>J: Parikamma → Upacāra → Anuloma → Gotrabhū / Vodāna
+    J->>J: Appanā (Jhāna, Path, or Fruit attainment)
+    J-->>B: Subsides into Bhavaṅga (No Tadārammaṇa)
+```
+
+### Process Minds by Individual (`Puggalabheda`) & Plane (`Bhūmivibhāga`)
+
+#### `Puggalabheda` — Process Minds Available to Individuals (`44 · 56 · 54`)
+
+| Individual Class (`Puggala`) | Max Process `Citta`s | `Javana`s Excluded | Key Process Rules |
+| :--- | :---: | :--- | :--- |
+| **Non-Trainees (`Asekha` — Arahants)** | **44** | All `kusala` & `akusala` `javana`s | Only `kiriya` `javana`s + `arahatta-phala` + resultants |
+| **Trainees (`Sekha` — Stream-Enterer to Non-Returner)** | **56** | All `kiriya` `javana`s; `diṭṭhi` (4) & `vicikicchā` (1); non-returners also drop `paṭigha` (2) | Attain their respective `magga`/`phala` & higher `jhāna`s |
+| **Worldlings (`Puthujjana` — 4 types)** | **54** | All `kiriya` & `lokuttara` `javana`s | Only 3-rooted (`tihetuka`) worldlings attain `jhāna` absorption; 2-rooted & rootless lack absorption & `ñāṇasampayutta` resultants (in woeful planes, all great resultants are absent) |
+
+#### `Bhūmivibhāga` — Process Minds Across Planes (`80 · 64 · 42 · 0`)
+
+| Plane (`Bhūmi`) | Process `Citta`s Available | Minds Excluded in This Plane |
+| :--- | :---: | :--- |
+| `Kāmāvacara` (Sense-Sphere — 11 realms) | **80** | None of the 80 process-capable minds (excludes only the 9 purely door-free exalted `vipāka`s) |
+| `Rūpāvacara` (Form-Sphere — 15 conscious realms) | **64** | 2 `paṭigha` (aversion) `javana`s, 11 `tadārammaṇa`s (`8 mahāvipāka` + 3 `santīraṇa` — no registration), plus nose/tongue/body consciousnesses (6) where those bases are absent |
+| `Arūpāvacara` (Formless-Sphere — 4 realms) | **42** | All 5-door minds (18), 15 `rūpāvacara`, `hasituppāda`, `paṭhamamagga`, and lower formless minds |
+| `Asaññasatta` (Non-Appercipient Realm — 1 realm) | **0** | All `citta`s (form-only existence) |
+
+### Complete Taxonomy of Cognitive Processes (`Vīthipariccheda`)
+
+```mermaid
+treeView
+"Vīthipariccheda — Cognitive Processes"
+  "Sixfold Framework (Chakka)"
+    "6 Physical Bases (vatthu)"
+    "6 Doors (dvāra)"
+    "6 Objects (ārammaṇa)"
+    "6 Consciousnesses (viññāṇa)"
+    "6 Cognitive Processes (vīthi)"
+    "6 Object-Presentations (visayappavatti)"
+  "Five-Door Process Grades (Pañcadvāravīthi)"
+    "Atimahanta (Very Great): 1 past bhavaṅga → ends at tadārammaṇa (2)"
+    "Mahanta (Great): 2–3 past bhavaṅgas → ends at javana (7)"
+    "Paritta (Slight): 4–9 past bhavaṅgas → ends at voṭṭhapana (2–3×)"
+    "Atiparitta (Very Slight): 10–15 past bhavaṅgas → bhavaṅgacalana only"
+  "Mind-Door Process Grades (Manodvāravīthi)"
+    "Limited (Parittajavana): Vibhūta (clear → tadārammaṇa) / Avibhūta (obscure → javana)"
+    "Absorption (Appanājavana): Parikamma → Upacāra → Anuloma → Gotrabhū → Appanā"
+  "Javana Regulations (Javananiyama)"
+    "Ordinary sense-sphere: 7 moments (6 if weak)"
+    "Near death / fainting: 5 moments"
+    "Path (magga): 1 moment, followed by 2–3 fruit (phala) moments"
+    "Jhāna / Phalasamāpatti: sustained stream of moments"
+  "Individuals (12 Puggala)"
+    "4 Worldlings: Duggati-ahetuka, Sugati-ahetuka, Dvihetuka, Tihetuka (up to 54 process minds)"
+    "8 Noble Individuals: 4 Path + 4 Fruit (56 for trainees; 44 for arahants)"
+```
 
 ## Root Text (*Abhidhammatthasaṅgaha*)
 
@@ -75,11 +134,11 @@ There, the bases, doors, and objects are by the method stated earlier.
 
 #### `Viññāṇachakkaṃ` (The Sixfold Consciousness)
 
-Eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, and `viññāṇāni` (consciousness)-consciousness—these are the six `viññāṇa` (consciousnesses).
+Eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, and `viññāṇāni` (consciousness)-consciousness—these are the six `viññāṇa`s (consciousnesses).
 
 #### `Vīthichakkaṃ` (The Sixfold Cognitive Process)
 
-The six cognitive processes, however—the occurrences of consciousness proceeding at the doors—should be applied either by way of door as eye-door process, ear-door process, nose-door process, tongue-door process, body-door process, and consciousness-door process, or by way of consciousness as eye-consciousness process, ear-consciousness process, nose-consciousness process, tongue-consciousness process, body-consciousness process, and consciousness-consciousness process.
+The six cognitive processes, however—the occurrences of `viññāṇa` proceeding at the doors—should be applied either by way of door as eye-door process, ear-door process, nose-door process, tongue-door process, body-door process, and consciousness-door process, or by way of `viññāṇa` as eye-consciousness process, ear-consciousness process, nose-consciousness process, tongue-consciousness process, body-consciousness process, and consciousness-consciousness process.
 
 #### `Vīthibhedo` (Division of Cognitive Processes)
 
@@ -91,17 +150,17 @@ How? The triad of moments—arising, presence, and dissolution—is called one m
 
 Seventeen such `citto` (mind)-moments are the lifespan of form-phenomena.
 
-The five objects come into focus at the five doors only when they have reached presence, after one mind-moment has elapsed or after many mind-moments have elapsed. Therefore, if a visible-form object that has elapsed one mind-moment comes into focus at the eye, then after the `bhavaṅga` (life-continuum) has vibrated twice, cutting off the stream of life-continuum, the five-door adverting mind adverting to that very visible-form object arises and ceases; immediately after that, eye-consciousness seeing that very `rūpaṁ` (form), the receiving mind receiving it, the investigating mind investigating it, and the determining mind determining it arise and cease in order; thereafter, whichever of the twenty-nine `kāmāvacara` (sense-sphere) impulsions has gained its `paccaya` (causes) runs as `javana` (impulsion), mostly seven times, and two `tadārammaṇa` (registration) resultants following impulsion occur appropriately; thereafter there is subsidence into life-continuum.
+The five objects come into `samādhi` (focus) at the five doors only when they have reached presence, after one mind-moment has elapsed or after many mind-moments have elapsed. Therefore, if a visible-form object that has elapsed one mind-moment comes into `samādhi` at the eye, then after the `bhavaṅga` (life-continuum) has vibrated twice, cutting off the stream of life-continuum, the five-door `āvajjana` (turning towards) mind turning towards that very visible-form object arises and ceases; immediately after that, eye-consciousness seeing that very `rūpa` (form), the receiving mind receiving it, the investigating mind investigating it, and the determining mind determining it arise and cease in order; thereafter, whichever of the twenty-nine `kāmāvacara` (sense-sphere) `javana`s (pulses of perception) has gained its `paccaya` (causes) runs as `javana` (movement or pulse of perception), mostly seven times, and two `tadārammaṇa` (registration) resultants following `javana` occur appropriately; thereafter there is subsidence into life-continuum.
 
 With this much—fourteen process mind-arisings, two vibrations of life-continuum, and the one mind-moment previously elapsed—seventeen mind-moments are completed, and thereafter it ceases; this object is called a very great sphere.
 
-An object that comes into focus after elapsing so much time that it cannot last until the arising of registration is called great; there, at the end of impulsion, there is solely subsidence into life-continuum, with no arising of registration.
+An object that comes into `samādhi` after elapsing so much time that it cannot last until the arising of registration is called great; there, at the end of `javana`, there is solely subsidence into life-continuum, with no arising of registration.
 
-An object that comes into focus after elapsing so much time that it cannot last even until the arising of impulsion is called slight; there, without even impulsion arising, determining alone occurs two or three times, and thereafter there is solely subsidence into life-continuum.
+An object that comes into `samādhi` after elapsing so much time that it cannot last even until the arising of `javana` is called slight; there, without even `javana` arising, determining alone occurs two or three times, and thereafter there is solely subsidence into life-continuum.
 
-An object near `nirodha` (cessation) that comes into focus after elapsing so much time that it cannot last even until the arising of determining is called very slight; there, there is solely vibration of life-continuum, with no arising of a process mind.
+An object near `nirodha` (cessation) that comes into `samādhi` after elapsing so much time that it cannot last even until the arising of determining is called very slight; there, there is solely vibration of life-continuum, with no arising of a process mind.
 
-Thus at the eye-door, and likewise at the ear-door and the rest—in all ways at the five doors, the occurrence of objects that serve respectively as objects of the four courses reckoned as the registration course, the impulsion course, the determining course, and the futile course should be understood as fourfold.
+Thus at the eye-door, and likewise at the ear-door and the rest—in all ways at the five doors, the occurrence of objects that serve respectively as objects of the four courses reckoned as the registration course, the `javana` course, the determining course, and the futile course should be understood as fourfold.
 
 Process minds are seven alone, mind-arisings fourteen.
 
@@ -109,29 +168,29 @@ And in detail fifty-four appropriately at the five doors.
 
 This here is the method of occurrence of process minds at the five doors.
 
-#### `Manodvāravīthi parittajavanavāro` (Mind-Door Process: The Limited Impulsion Course)
+#### `Manodvāravīthi parittajavanavāro` (Mind-Door Process: The Limited Pulse-of-Perception Course)
 
-At the mind-door, however, if a clear object comes into focus, thereafter following vibration of `bhavaṅga` (life-continuum), mind-door adverting, and the end of `javana` (impulsion), `tadārammaṇa` (registration) resultants occur, and thereafter subsidence into life-continuum.
+At the mind-door, however, if a clear object comes into `samādhi`, thereafter following vibration of `bhavaṅga`, mind-door `āvajjana`, and the end of `javana`, `tadārammaṇa` resultants occur, and thereafter subsidence into life-continuum.
 
-On an obscure object, however, at the end of impulsion there is solely subsidence into life-continuum, with no arising of registration.
+On an obscure object, however, at the end of `javana` there is solely subsidence into life-continuum, with no arising of registration.
 
 Process minds are declared as three alone, mind-arisings as ten.
 
 In detail, however, one should elucidate forty-one here.
 
-This here is the limited impulsion course.
+This here is the limited `javana` course.
 
-#### `Appanājavanavāro` (The Absorption Impulsion Course)
+#### `Appanājavanavāro` (The Absorption Pulse-of-Perception Course)
 
-In the absorption `javana` (impulsion) course, however, there is no division into clear and obscure, nor arising of `tadārammaṇa` (registration).
+In the absorption `javana` course, however, there is no division into clear and obscure, nor arising of `tadārammaṇa`.
 
-For there, immediately after any one of the eight `kāmāvacara` (sense-sphere) impulsions associated with knowledge has arisen and ceased four times or three times in order under the names preliminary work, access, conformity, and change-of-lineage, appropriately as the fourth or fifth, whichever impulsion among the twenty-six exalted and `lokuttara` (supramundane) impulsions corresponds to the aspiration enters the absorption process; thereafter at the end of absorption there is solely subsidence into `bhavaṅga` (life-continuum).
+For there, immediately after any one of the eight `kāmāvacara` `javana`s associated with knowledge has arisen and ceased four times or three times in order under the names preliminary work, access, conformity, and change-of-lineage, appropriately as the fourth or fifth, whichever `javana` among the twenty-six exalted and `lokuttara` (beyond the world) `javana`s corresponds to the aspiration enters the absorption process; thereafter at the end of absorption there is solely subsidence into `bhavaṅga`.
 
-There, immediately after an impulsion accompanied by `somanassa` (gladness), absorption too is to be expected solely accompanied by gladness; immediately after an impulsion accompanied by `upekkhā` (equanimity), solely accompanied by equanimity; and there too, immediately after a `kusala` (wholesome) impulsion, wholesome impulsion and the three lower `phala` (fruits) enter absorption; immediately after a `kiriya` (functional) impulsion, functional impulsion and the fruit of the `arahatta` (liberated state).
+There, immediately after an `javana` accompanied by `somanassa` (gladness), absorption too is to be expected solely accompanied by gladness; immediately after an `javana` accompanied by `upekkhā` (equanimity), solely accompanied by `upekkhā`; and there too, immediately after a `kusala` (wholesome) `javana`, wholesome `javana` and the three lower `phala` (fruits) enter absorption; immediately after a `kiriya` (functional) `javana`, functional `javana` and the fruit of the `arahatta` (liberated state).
 
 Thirty-two arise after pleasant meritorious, twelve after `upekkhakā` (equanimity).
 
-Eight after glad functional, and six equanimity.
+Eight after glad functional, and six `upekkhā`.
 
 For untrained persons and trainees, absorption comes from three-rooted sense-sphere `puñña` (merit); for those free from lust, from three-rooted sense-sphere functional.
 
@@ -141,63 +200,63 @@ This here is the method of occurrence of process minds at the mind-door.
 
 #### `Tadārammaṇaniyamo` (Regulation of Registration)
 
-Everywhere here, on an undesirable object, the fivefold consciousness, receiving, investigating, and `tadārammaṇa` (registration) are solely `akusala` (unwholesome) resultants.
+Everywhere here, on an undesirable object, the fivefold `viññāṇa`, receiving, investigating, and `tadārammaṇa` are solely `akusala` (unwholesome) resultants.
 
-On a desirable object, `kusala` (wholesome) resultants.
+On a desirable object, `kusala` resultants.
 
-On an exceedingly desirable object, however, investigating and registration are solely accompanied by `somanassa` (gladness); there too, at the end of `kiriya` (functional) impulsions accompanied by gladness, registrations are solely accompanied by gladness, and at the end of functional impulsions accompanied by `upekkhā` (equanimity), they are solely accompanied by equanimity.
+On an exceedingly desirable object, however, investigating and registration are solely accompanied by `somanassa`; there too, at the end of `kiriya` `javana`s accompanied by gladness, registrations are solely accompanied by gladness, and at the end of functional `javana`s accompanied by `upekkhā`, they are solely accompanied by `upekkhā`.
 
-At the end of impulsions accompanied by `domanassa` (displeasure), however, both registrations and life-continua are solely accompanied by equanimity; therefore, if for one with a gladness-relinking there is no possibility of registration at the end of an `javana` (impulsion) accompanied by displeasure, then investigating accompanied by equanimity arises regarding some previously familiar limited object, and immediately after it there is solely subsidence into `bhavaṅga` (life-continuum)—so the ācariyā say.
+At the end of `javana`s accompanied by `domanassa` (displeasure), however, both registrations and life-continua are solely accompanied by `upekkhā`; therefore, if for one with a gladness-relinking there is no possibility of registration at the end of an `javana` accompanied by `domanassa`, then investigating accompanied by `upekkhā` arises regarding some previously familiar limited object, and immediately after it there is solely subsidence into `bhavaṅga`—so the ācariyā say.
 
-Likewise, at the end of `kāmāvacara` (sense-sphere) impulsions, for sense-sphere beings, they accept registration solely when sense-sphere phenomena are the objects.
+Likewise, at the end of `kāmāvacara` `javana`s, for sense-sphere beings, they accept registration solely when sense-sphere phenomena are the objects.
 
-When there is the regulation of sense-sphere impulsions, beings, and objects.
+When there is the regulation of sense-sphere `javana`s, beings, and objects.
 
 Registration is declared on clear and very great objects.
 
-This here is the regulation of registration. ### Regulation of Impulsion.
+This here is the regulation of registration. ### Regulation of `javana`.
 
-#### `Javananiyamo` (Regulation of Impulsion)
+#### `Javananiyamo` (Regulation of the Pulse of Perception)
 
-Among impulsions, in a limited `javana` (impulsion) process, `kāmāvacara` (sense-sphere) impulsions run seven times or six times.
+Among `javana`s, in a limited `javana` process, `kāmāvacara` `javana`s run seven times or six times.
 
 In sluggish occurrence, however, at the time of death and the like, five times alone.
 
 For the Bhagavā, however, in swift occurrence at the time of the twin marvel and the like, some say there are four or five reviewing minds.
 
-For a beginner, however, in the first attainment, exalted impulsions and `abhiññā` (experiential understanding) impulsions always run once alone, followed by subsidence into `bhavaṅga` (life-continuum).
+For a beginner, however, in the first attainment, exalted `javana`s and `abhiññā` (experiential understanding) `javana`s always run once alone, followed by subsidence into `bhavaṅga`.
 
 The four `magga` (path)-arisings last a single mind-moment; thereafter two or three fruit minds arise appropriately, followed by subsidence into life-continuum.
 
-At the time of the attainment of cessation, the fourth formless impulsion runs twice, and thereafter one touches cessation.
+At the time of the attainment of `nirodha`, the fourth formless `javana` runs twice, and thereafter one touches `nirodha`.
 
 At the time of emergence, non-returner fruit or liberated-state fruit arises once appropriately, and upon its ceasing there is solely subsidence into life-continuum.
 
 Everywhere in an attainment process, like the stream of life-continuum, there is no process-limit, so even many are obtained.
 
-Limited ones are reckoned as seven times, paths and direct knowledges once.
+Limited ones are reckoned as seven times, `magga`s and direct knowledges once.
 
-The remaining impulsions are obtained even many times.
+The remaining `javana`s are obtained even many times.
 
-This here is the regulation of impulsion. ### Division of Persons.
+This here is the regulation of `javana`. ### Division of Persons.
 
 #### `Puggalabhedo` (Division of Individuals)
 
-For two-rooted and `ahetuka` (rootless) persons here, `kiriya` (functional) impulsions and absorption impulsions are not obtained.
+For two-rooted and `ahetuka` (rootless) persons here, `kiriya` `javana`s and absorption `javana`s are not obtained.
 
 Likewise resultants associated with knowledge in a happy destiny.
 
 In an unhappy destiny, however, even great resultants dissociated from knowledge are not obtained.
 
-Among three-rooted persons, for those whose defilements are destroyed, `kusala` (wholesome) and `akusala` (unwholesome) impulsions are not obtained.
+Among three-rooted persons, for those whose defilements are destroyed, `kusala` and `akusala` `javana`s are not obtained.
 
-Likewise functional impulsions for trainees and untrained persons.
+Likewise functional `javana`s for trainees and untrained persons.
 
-And impulsions associated with `diṭṭhi` (wrong view) and doubt for trainees.
+And `javana`s associated with `diṭṭhi` (wrong view) and doubt for trainees.
 
-For non-returner persons, `paṭigha` (aversion) impulsions too are not obtained.
+For non-returner persons, `paṭigha` (aversion) `javana`s too are not obtained.
 
-And `lokuttara` (supramundane) impulsions arise appropriately for `ariya` (liberated) persons alone.
+And `lokuttara` `javana`s arise appropriately for `ariya` (liberated) persons alone.
 
 Forty-four should be specified for non-trainees, fifty-six for trainees, and fifty-four are possible for the remaining.
 
@@ -207,9 +266,9 @@ This here is the division of persons.
 
 #### `Bhūmivibhāgo` (Division of Planes)
 
-In the `kāmāvacara` (sense-sphere) plane, all these process minds are found appropriately.
+In the `kāmāvacara` plane, all these process minds are found appropriately.
 
-In the `rūpāvacara` (form-sphere) plane, those excluding aversion impulsions and `tadārammaṇa` (registration).
+In the `rūpāvacara` (form-sphere) plane, those excluding aversion `javana`s and `tadārammaṇa`.
 
 In the `arūpāvacara` (formless-sphere) plane, those excluding the `paṭhamamagga` (first path), form-sphere minds, smile-producing, and lower formless minds are found.
 
@@ -223,7 +282,7 @@ Sixty four (64) such forty-two (42) is obtained (among).
 
 This here is the division of planes.
 
-Thus the occurrence of six-door minds proceeds uninterruptedly for as long as life lasts, interspersed with `bhavaṅga` (life-continuum) according to possibility.
+Thus the occurrence of six-door minds proceeds uninterruptedly for as long as life lasts, interspersed with `bhavaṅga` according to possibility.
 
 Thus in the Abhidhammatthasaṅgaha.
 
@@ -602,14 +661,14 @@ There, the bases, doors, and objects are by the method stated earlier.
 6.1 Cakkhuviññāṇaṁ sotaviññāṇaṁ ghānaviññāṇaṁ jivhāviññāṇaṁ kāyaviññāṇaṁ manoviññāṇañceti cha viññāṇāni.  
 🚻⨀①🆎(cakkhu+viññāṇa) 🚻⨀①🆎(sota+viññāṇa) 🚻⨀①🆎(ghāna+viññāṇa) 🚻⨀①🆎(jivhā+viññāṇa) 🚻⨀①🆎(kāya+viññāṇa) 🚻⨀①🆎(mano+viññāṇa) ⏏️(ca) ⏏️(iti) ⚧⨂①(cha) 🚻⨂①(viññāṇa)  
 eye-consciousness | ear-consciousness | nose-consciousness | tongue-consciousness | body-consciousness | thinking and knowing | and | thus | six | consciousness  
-Eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, and `viññāṇāni` (consciousness)-consciousness—these are the six `viññāṇa` (consciousnesses).
+Eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, and `viññāṇāni` (consciousness)-consciousness—these are the six `viññāṇa`s (consciousnesses).
 
 #### The Sixfold Cognitive Process
 
 7.1 Cha vīthiyo pana cakkhudvāravīthi sotadvāravīthi ghānadvāravīthi jivhādvāravīthi kāyadvāravīthi manodvāravīthi ceti dvāravasena vā, cakkhuviññāṇavīthi sotaviññāṇavīthi ghānaviññāṇavīthi jivhāviññāṇavīthi kāyaviññāṇavīthi manoviññāṇavīthi ceti viññāṇavasena vā dvārappavattā cittappavattiyo yojetabbā.  
 ⚧⨂①(cha) 🚺⨂①(vīthi) ⏏️(pana) 🚻⨀⓪🆎(cakkhu+dvāra) 🚺⨀①(vīthi) 🚻⨀⓪🆎(sota+dvāra) 🚺⨀①(vīthi) 🚻⨀⓪🆎(ghāna+dvāra) 🚺⨀①(vīthi) 🚻⨀⓪🆎(jivhā+dvāra) 🚺⨀①(vīthi) 🚻⨀⓪🆎(kāya+dvāra) 🚺⨀①(vīthi) 🚻⨀⓪🆎(mano+dvāra) 🚺⨀①(vīthi) 🚹⨀⓪(cetī) 🚻⨀⓪(dvāra) 🚹⨀③(vasa) ⏏️(vā) 🚻⨀⓪🆎(cakkhu+viññāṇa) 🚺⨀①(vīthi) 🚻⨀⓪🆎(sota+viññāṇa) 🚺⨀①(vīthi) 🚻⨀⓪🆎(ghāna+viññāṇa) 🚺⨀①(vīthi) 🚻⨀⓪🆎(jivhā+viññāṇa) 🚺⨀①(vīthi) 🚹⨀⓪(kāya) 🚺⨀①🆎(viññāṇa+vīthi) 🚻⨀⓪🆎(mano+viññāṇa) 🚺⨀①(vīthi) 🚹⨀⓪(cetī) 🚻⨀⓪(viññāṇa) 🚹⨀③(vasa) ⏏️(vā) 🚻⨀⓪(dvāra) 🚹⨀①(pavattar) 🚹⨀⓪(citta) 🚺⨂①(pavatti) 🚹⨂①🔽(tabba)(yojetabba)  
 six | street | however | eye door | cognitive process | ear door | cognitive process | nose door | cognitive process | tongue door | cognitive process | body door | cognitive process | mind door | cognitive process | Cetī | door | by way of | or | seeing | cognitive process | hearing | cognitive process | smelling | cognitive process | tasting | cognitive process | mental body | (abhi) sequence of conscious events | thinking and knowing | cognitive process | Cetī | consciousness | by way of | or | door | proclaimer | mind | story | to be combined  
-The six cognitive processes, however—the occurrences of consciousness proceeding at the doors—should be applied either by way of door as eye-door process, ear-door process, nose-door process, tongue-door process, body-door process, and consciousness-door process, or by way of consciousness as eye-consciousness process, ear-consciousness process, nose-consciousness process, tongue-consciousness process, body-consciousness process, and consciousness-consciousness process.
+The six cognitive processes, however—the occurrences of `viññāṇa` proceeding at the doors—should be applied either by way of door as eye-door process, ear-door process, nose-door process, tongue-door process, body-door process, and consciousness-door process, or by way of `viññāṇa` as eye-consciousness process, ear-consciousness process, nose-consciousness process, tongue-consciousness process, body-consciousness process, and consciousness-consciousness process.
 
 #### Division of Cognitive Processes
 
@@ -638,12 +697,12 @@ Seventeen such `citto` (mind)-moments are the lifespan of form-phenomena.
 11.1 Ekacittakkhaṇātītāni vā bahucittakkhaṇātītāni vā ṭhitippattāneva pañcārammaṇāni pañcadvāre āpāthamāgacchanti.  
 🚻⨀⓪🆎(eka+citta) 🚹⨂②(khaṇa) 🚻⨂①🔽(ta)(atīta) ⏏️(vā) 🚹⨀①(bahu) 🚹⨀①(citta) 🚹⨂②(akkhaṇa) 🚻⨂①🔽(ta)(atīta) ⏏️(vā) 🚺⨀①(ṭhiti) 🚹⨂⑥(patta) ⏏️(eva) ⚧⨂①(pañca) 🚻⨂①(ārammaṇa) 🚹⨂②🆎(pañca+dvāra) 🟢⨂🤟▶️(āpāthamāgacchati)  
 single thought | moment | past | or | many | mind | target | past | or | stability | bowl | indeed | five | base | with five doors | comes within range  
-The five objects come into focus at the five doors only when they have reached presence, after one mind-moment has elapsed or after many mind-moments have elapsed.
+The five objects come into `samādhi` (focus) at the five doors only when they have reached presence, after one mind-moment has elapsed or after many mind-moments have elapsed.
 
 11.2 Tasmā yadi ekacittakkhaṇātītakaṁ rūpārammaṇaṁ cakkhussa āpāthamāgacchati, tato dvikkhattuṁ bhavaṅge calite bhavaṅgasotaṁ vocchinditvā tameva rūpārammaṇaṁ āvajjantaṁ pañcadvārāvajjanacittaṁ uppajjitvā nirujjhati, tato tassānantaraṁ tameva rūpaṁ passantaṁ cakkhuviññāṇaṁ, sampaṭicchantaṁ sampaṭicchanacittaṁ, santīrayamānaṁ santīraṇacittaṁ, vavatthapentaṁ voṭṭhabbanacittañceti yathākkamaṁ uppajjitvā nirujjhanti, tato paraṁ ekūnatiṁsa kāmāvacarajavanesu yaṁkiñci laddhapaccayaṁ yebhuyyena sattakkhattuṁ javati, javanānubandhāni ca dve tadārammaṇapākāni yathārahaṁ pavattanti, tato paraṁ bhavaṅgapāto.  
 *️⃣🤟🚹⨀⑤(ta) ⏏️(yadi) 🚻⨀⓪🆎(eka+citta) 🚹⨀⓪🆎(khaṇa+atīta) *️⃣🤟🚻⨀①(ka) 🚻⨀①🆎(rūpa+ārammaṇa) 🚹⨀⓪🔽(ya)(cakkhussa) 🟢⨀🤟▶️(āpāthamāgacchati) *️⃣🤟⨀⑤(ta) ⏏️(dvikkhattuṁ) 🚻⨂②🆎(bhava+aṅga) 🚹⨂②🔽(ita)(calita) 🚻⨀⓪🆎(bhava+aṅga) 🚻⨀①(sota) ⏏️(iva) 🔽(tvā)(ucchindati) *️⃣🤟🚻⨀①(ta) ⏏️(eva) 🚻⨀①🆎(rūpa+ārammaṇa) 🔵⨂🤟⏹(āvajjati) 🚹⨂①🆎(pañca+dvāra) 🚻⨀⓪(vajjana) 🚻⨀①(citta) 🔽(tvā)(uppajjati) 🔴⨀🤟▶️(nirujjhati) *️⃣🤟⨀⑤(ta) *️⃣🤟🚺⨀④(ta) 🚻⨀①🆎(na+antara) *️⃣🤟🚻⨀①(ta) ⏏️(eva) 🚻⨀①(rūpa) 🔵⨂🤟⏹(passati) 🚻⨀①🆎(cakkhu+viññāṇa) 🔵⨂🤟⏹(sampaṭicchati) 🚻⨀⓪(sampaṭicchana) 🚻⨀①(citta) 🚺⨀①🔽(anta)(santa) 🚹⨀①(ayas) 🚻⨀①(amāna) 🚻⨀⓪(santīraṇa) 🚻⨀①(citta) 🚻⨀①🔽(anta)(vavatthapenta) 🚻⨀⓪(voṭṭhabbana) 🚻⨀①(citta) ⏏️(ca) ⏏️(iti) ⏏️(yathākkamaṁ) 🔽(tvā)(uppajjati) 🔴⨂🤟▶️(nirujjhati) *️⃣🤟⨀⑤(ta) *️⃣🤟🚻⨀①(para) 🚹⨀⓪🆎(ekūna+tiṁsā) 🚹⨀⓪🆎(kāma+avacara) 🚹⨂⑦(javana) *️⃣🤟🚻⨀①🆎(yaṁ+kiṁci) 🚹⨀②🆎(laddha+paccaya) 🚹⨀③🆎(ye+bhuyya) ⏏️(sattakkhattuṁ) 🟢⨀🤟▶️(javati) 🚹⨂①(javana) 🚻⨂①(anubandha) ⏏️(ca) ⚧⨂①(dvi) 🚹⨀⓪🆎(tad+ārammaṇa) 🚻⨂①(pāka) ⏏️(yathārahaṁ) 🟢⨂🤟▶️(pavattati) *️⃣🤟⨀⑤(ta) *️⃣🤟🚻⨀①(para) 🚻⨀⓪🆎(bhava+aṅga) ⏏️(pāto)  
 from that | if | single thought | who has missed the chance | who? | based on form | good looking | comes within range | from that | twice | life-continuum consciousness | shaken | life-continuum | stream | like | having cut up | it | indeed | based on form | tilts | five-door | adverting | mind | having appeared | dissolves | from that | to her | (gram) contiguous | it | indeed | form | sees | eye-consciousness | agrees | receiving | mind | being | method | humility | investigating | mind | determining | determining | mind | and | thus | in order | having appeared | dissolves | from that | hereafter | twenty-ninth (29th) | sense-sphere | fast | whatever | received cause | whichever is more | seven times | runs (on) | fast | following after | and | two | registration | resultants | according to fitness | rolls forward | from that | hereafter | life-continuum | early  
-Therefore, if a visible-form object that has elapsed one mind-moment comes into focus at the eye, then after the life-continuum has vibrated twice, cutting off the stream of life-continuum, the five-door adverting mind adverting to that very visible-form object arises and ceases; immediately after that, eye-consciousness seeing that very `rūpaṁ` (form), the receiving mind receiving it, the investigating mind investigating it, and the determining mind determining it arise and cease in order; thereafter, whichever of the twenty-nine sense-sphere impulsions has gained its `paccaya` (causes) runs as impulsion, mostly seven times, and two registration resultants following impulsion occur appropriately; thereafter there is subsidence into life-continuum.
+Therefore, if a visible-form object that has elapsed one mind-moment comes into `samādhi` at the eye, then after the life-continuum has vibrated twice, cutting off the stream of life-continuum, the five-door `āvajjana` (turning towards) mind turning towards that very visible-form object arises and ceases; immediately after that, eye-consciousness seeing that very `rūpa` (form), the receiving mind receiving it, the investigating mind investigating it, and the determining mind determining it arise and cease in order; thereafter, whichever of the twenty-nine sense-sphere `javana`s (pulses of perception) has gained its `paccaya` (causes) runs as `javana`, mostly seven times, and two registration resultants following `javana` occur appropriately; thereafter there is subsidence into life-continuum.
 
 12.1 Ettāvatā cuddasa vīthicittuppādā, dve bhavaṅgacalanāni, pubbevātītakamekacittakkhaṇanti katvā sattarasa cittakkhaṇāni paripūrenti, tato paraṁ nirujjhati, ārammaṇametaṁ atimahantaṁ nāma gocaraṁ.  
 🚹⨀③(ettāvant) 🚹⨀⓪🆎(catu+dasama) 🚺⨀①(vīthi) 🚹⨂①🆎(citta+uppāda) ⚧⨂①(dvi) 🚻⨀⓪🆎(bhava+aṅga) 🚻⨂①(calana) ?(pubbevātītakamekacittakkhaṇanti) 🔽(tvā)(karoti) 🚹⨀⓪🆎(satta+dasa) 🚹⨀①(citta) 🚻⨀⓪(akkha) 🚻⨂①(iṇa) 🟠⨂🤟▶️(paripūrati) *️⃣🤟⨀⑤(ta) *️⃣🤟🚻⨀①(para) 🔴⨀🤟▶️(nirujjhati) 🚻⨀⓪(ārammaṇa) *️⃣🤟🚻⨀①(eta) 🚻⨀①🆎(ati+mahanta) ⏏️(nāma) 🚹⨀②🆎(go+cara)  
@@ -653,22 +712,22 @@ With this much—fourteen process mind-arisings, two vibrations of life-continuu
 13.1 Yāva tadārammaṇuppādā pana appahontātītakamāpāthamāgataṁ ārammaṇaṁ mahantaṁ nāma, tattha javanāvasāne bhavaṅgapātova hoti, natthi tadārammaṇuppādo.  
 ⏏️(yāva) 🚹⨀⓪🆎(tad+ārammaṇa) 🚹⨂①(uppāda) ⏏️(pana) 🚹⨀⓪🔽(anta)🆎(na+pahonta) 🚹⨀⓪🔽(ta)(atīta) 🚹⨂①(kama) 🟢⨂🤘▶️(pāti) 🚻⨀①🔽(ta)(āgata) 🚻⨀①(ārammaṇa) 🚻⨀①(mahanta) ⏏️(nāma) ⏏️(tattha) 🚹⨂①(javana) 🚻⨂②(avasāna) 🚻⨀⓪🆎(bhava+aṅga) ⏏️(pāto) ⏏️(eva) 🟢⨀🤟▶️(hoti) 🟢⨀🤟▶️(natthi) 🚹⨀⓪🆎(tad+ārammaṇa) 🚹⨀①(uppāda)  
 as long as | registration | arising | however | not being able (to) | past | order | watches, protects | come | base | big | by name | therein | fast | ending | life-continuum | early | indeed | is | is not | registration | arising  
-An object that comes into focus after elapsing so much time that it cannot last until the arising of registration is called great; there, at the end of impulsion, there is solely subsidence into life-continuum, with no arising of registration.
+An object that comes into `samādhi` after elapsing so much time that it cannot last until the arising of registration is called great; there, at the end of `javana`, there is solely subsidence into life-continuum, with no arising of registration.
 
 14.1 Yāva javanuppādāpi appahontātītakamāpāthamāgataṁ ārammaṇaṁ parittaṁ nāma, tattha javanampi anuppajjitvā dvattikkhattuṁ voṭṭhabbanameva pavattati, tato paraṁ bhavaṅgapātova hoti.  
 ⏏️(yāva) 🚹⨀⓪(java) 🚹⨀⓪🆎(na+uppāda) ⏏️(api) 🚹⨀⓪🔽(anta)🆎(na+pahonta) 🚹⨀⓪🔽(ta)(atīta) 🚹⨂①(kama) 🟢⨂🤘▶️(pāti) 🚻⨀①🔽(ta)(āgata) 🚻⨀①(ārammaṇa) 🚻⨀①🔽(ta)(paritta) ⏏️(nāma) ⏏️(tattha) 🚻⨀①(javana) ⏏️(api) ⏏️(na) 🔽(tvā)(uppajjati) ⏏️(dvattikkhattuṁ) 🚻⨀①(voṭṭhabbana) ⏏️(eva) 🟢⨀🤟▶️(pavattati) *️⃣🤟⨀⑤(ta) *️⃣🤟🚻⨀①(para) 🚻⨀⓪🆎(bhava+aṅga) ⏏️(pāto) ⏏️(eva) 🟢⨀🤟▶️(hoti)  
 as long as | speed | non-arising | even | not being able (to) | past | order | watches, protects | come | base | little | by name | therein | fast | even | not | having appeared | twice or thrice | (abhi) determining | indeed | rolls forward | from that | hereafter | life-continuum | early | indeed | is  
-An object that comes into focus after elapsing so much time that it cannot last even until the arising of impulsion is called slight; there, without even impulsion arising, determining alone occurs two or three times, and thereafter there is solely subsidence into life-continuum.
+An object that comes into `samādhi` after elapsing so much time that it cannot last even until the arising of `javana` is called slight; there, without even `javana` arising, determining alone occurs two or three times, and thereafter there is solely subsidence into life-continuum.
 
 15.1 Yāva voṭṭhabbanuppādā ca pana appahontātītakamāpāthamāgataṁ nirodhāsannamārammaṇaṁ atiparittaṁ nāma, tattha bhavaṅgacalanameva hoti, natthi vīthicittuppādo.  
 ⏏️(yāva) 🚻⨀⓪(voṭṭhabbana) 🚹⨂①(uppāda) ⏏️(ca) ⏏️(pana) 🚹⨀⓪🔽(anta)🆎(na+pahonta) 🚹⨀⓪🔽(ta)(atīta) 🚹⨂①(kama) 🟢⨂🤘▶️(pāti) 🚻⨀①🔽(ta)(āgata) 🚹⨀⓪(nirodha) 🚹⨀⓪🔽(na)(āsanna) 🚻⨀①(ārammaṇa) 🔼(ati) 🚻⨀①🔽(ta)(paritta) ⏏️(nāma) ⏏️(tattha) 🚻⨀⓪🆎(bhava+aṅga) 🚻⨀①(calana) ⏏️(eva) 🟢⨀🤟▶️(hoti) 🟢⨀🤟▶️(natthi) 🚺⨀①(vīthi) 🚹⨀①🆎(citta+uppāda)  
 as long as | determining | arising | and | however | not being able (to) | past | order | watches, protects | come | ending | near | base | too | little | by name | therein | life-continuum | movement, trembling, agitation | indeed | is | is not | cognitive process | arising of a thought  
-An object near `nirodha` (cessation) that comes into focus after elapsing so much time that it cannot last even until the arising of determining is called very slight; there, there is solely vibration of life-continuum, with no arising of a process mind.
+An object near `nirodha` (cessation) that comes into `samādhi` after elapsing so much time that it cannot last even until the arising of determining is called very slight; there, there is solely vibration of life-continuum, with no arising of a process mind.
 
 16.1 Iccevaṁ cakkhudvāre, tathā sotadvārādīsu ceti sabbathāpi pañcadvāre tadārammaṇajavanavoṭṭhabbanamoghavārasaṅkhātānaṁ catunnaṁ vārānaṁ yathākkamaṁ ārammaṇabhūtā visayappavatti catudhā veditabbā.  
 ⏏️(iti) ⏏️(evaṁ) 🚻⨂②🆎(cakkhu+dvāra) ⏏️(tathā) 🚻⨀⓪🆎(sota+dvāra) 🚹⨂⑦(ādi) 🚹⨀⓪(cetī) ⏏️(sabbathā) 🚹⨂②🆎(pañca+dvāra) 🚹⨀⓪🆎(tad+ārammaṇa) 🚹⨀⓪(javana) 🚻⨀①(voṭṭhabbana) 🚹⨀⓪(ogha) 🚹⨀⓪(vāra) 🚹⨂④🔽(ta)(saṅkhāta) 🚹⨂④(catu) 🚹⨂④(vāra) ⏏️(yathākkamaṁ) 🚹⨂①🆎(ārammaṇa+bhūta) 🚹⨀⓪(visaya) 🚺⨀①(pavatti) ⏏️(catudhā) 🚹⨂①🔽(tabba)(veditabba)  
 thus | thus | eye door | likewise | ear door | first | Cetī | in all ways | with five doors | registration | impulsion | (abhi) determining | (of water) flood | occasion | reckoned | for four | occasion | in order | (of contemplation) become an object | realm | story | fourfold | to be known  
-Thus at the eye-door, and likewise at the ear-door and the rest—in all ways at the five doors, the occurrence of objects that serve respectively as objects of the four courses reckoned as the registration course, the impulsion course, the determining course, and the futile course should be understood as fourfold.
+Thus at the eye-door, and likewise at the ear-door and the rest—in all ways at the five doors, the occurrence of objects that serve respectively as objects of the four courses reckoned as the registration course, the `javana` course, the determining course, and the futile course should be understood as fourfold.
 
 17.1 Vīthicittāni satteva, cittuppādā catuddasa.  
 🚻⨂①🆎(vīthi+citta) 🚹⨀⓪🔽(ta)(satta) ⏏️(eva) 🚹⨂①🆎(citta+uppāda) ⚧⨂①🆎(catu+dasa)  
@@ -685,17 +744,17 @@ And in detail fifty-four appropriately at the five doors.
 this | here | with five doors | process of cognition | story | method  
 This here is the method of occurrence of process minds at the five doors.
 
-#### Mind-Door Process: The Limited Impulsion Course
+#### Mind-Door Process: The Limited Pulse-of-Perception Course
 
 20.1 Manodvāre pana yadi vibhūtamārammaṇaṁ āpāthamāgacchati, tato paraṁ bhavaṅgacalanamanodvārāvajjanajavanāvasāne tadārammaṇapākāni pavattanti, tato paraṁ bhavaṅgapāto.  
 🚻⨂②🆎(mano+dvāra) ⏏️(pana) ⏏️(yadi) 🚹⨀⓪🔽(ta)(vibhūta) 🚻⨀①(ārammaṇa) 🟢⨀🤟▶️(āpāthamāgacchati) *️⃣🤟⨀⑤(ta) *️⃣🤟🚻⨀①(para) 🚻⨀⓪🆎(bhava+aṅga) 🚻⨀⓪(calana) 🚻⨂①🆎(mano+dvāra) 🚻⨀⓪(vajjana) 🚹⨀⓪(javana) 🚻⨂②(avasāna) 🚹⨀⓪🆎(tad+ārammaṇa) 🚻⨂①(pāka) 🟢⨂🤟▶️(pavattati) *️⃣🤟⨀⑤(ta) *️⃣🤟🚻⨀①(para) 🚻⨀⓪🆎(bhava+aṅga) ⏏️(pāto)  
 mind door | however | if | vanished | base | comes within range | from that | hereafter | life-continuum | movement, trembling, agitation | mind-door | adverting | impulsion | ending | registration | resultants | rolls forward | from that | hereafter | life-continuum | early  
-At the mind-door, however, if a clear object comes into focus, thereafter following vibration of life-continuum, mind-door adverting, and the end of impulsion, registration resultants occur, and thereafter subsidence into life-continuum.
+At the mind-door, however, if a clear object comes into `samādhi`, thereafter following vibration of life-continuum, mind-door `āvajjana`, and the end of `javana`, registration resultants occur, and thereafter subsidence into life-continuum.
 
 21.1 Avibhūte panārammaṇe javanāvasāne bhavaṅgapātova hoti, natthi tadārammaṇuppādoti.  
 🚹⨂②🔽(ta)🆎(na+vibhūta) ⏏️(pana) 🚻⨂②(ārammaṇa) 🚹⨂①(javana) 🚻⨂②(avasāna) 🚻⨀⓪🆎(bhava+aṅga) ⏏️(pāto) ⏏️(eva) 🟢⨀🤟▶️(hoti) 🟢⨀🤟▶️(natthi) 🚹⨀⓪🆎(tad+ārammaṇa) 🚹⨀①(uppāda) ⏏️(iti)  
 not clear | however | base | fast | ending | life-continuum | early | indeed | is | is not | registration | arising | thus  
-On an obscure object, however, at the end of impulsion there is solely subsidence into life-continuum, with no arising of registration.
+On an obscure object, however, at the end of `javana` there is solely subsidence into life-continuum, with no arising of registration.
 
 22.1 Vīthicittāni tīṇeva, cittuppādā daseritā.  
 🚻⨂①🆎(vīthi+citta) ⨂②(ti) 🚹⨂①🆎(citta+uppāda) ⚧⨂①(dasa) 🚹⨂①🔽(ita)(erita)  
@@ -710,24 +769,24 @@ In detail, however, one should elucidate forty-one here.
 24.1 Ayamettha parittajavanavāro.  
 🚻⨀①(aya) ⏏️(ettha) 🚹⨀⓪🔽(ta)(paritta) 🚹⨀⓪(javana) 🚹⨀①(vāra)  
 this | here | little | impulsion | occasion  
-This here is the limited impulsion course.
+This here is the limited `javana` course.
 
-#### The Absorption Impulsion Course
+#### The Absorption Pulse-of-Perception Course
 
 25.1 Appanājavanavāre pana vibhūtāvibhūtabhedo natthi, tathā tadārammaṇuppādo ca.  
 🚺⨀①(appanā) 🚹⨀⓪(javana) 🚹⨂②(vāra) ⏏️(pana) 🚹⨂①🔽(ta)(vibhūta) 🚹⨀⓪🔽(ta)(vibhūta) 🚹⨀①(bheda) 🟢⨀🤟▶️(natthi) ⏏️(tathā) 🚹⨀⓪🆎(tad+ārammaṇa) 🚹⨀①(uppāda) ⏏️(ca)  
 absorption | impulsion | occasion | however | vanished | vanished | division | is not | likewise | registration | arising | and  
-In the absorption impulsion course, however, there is no division into clear and obscure, nor arising of registration.
+In the absorption `javana` course, however, there is no division into clear and obscure, nor arising of registration.
 
 26.1 Tattha hi ñāṇasampayuttakāmāvacarajavanānamaṭṭhannaṁ aññatarasmiṁ parikammopacārānulomagotrabhunāmena catukkhattuṁ tikkhattumeva vā yathākkamaṁ uppajjitvā niruddhānantarameva yathārahaṁ catutthaṁ, pañcamaṁ vā chabbīsatimahaggatalokuttarajavanesu yathābhinīhāravasena yaṁ kiñci javanaṁ appanāvīthimotarati, tato paraṁ appanāvasāne bhavaṅgapātova hoti.  
 ⏏️(tattha) ⏏️(hi) 🚹⨀⓪🆎(ñāṇa+sampayutta) 🚹⨀⓪🆎(kāma+avacara) 🚹⨂④(javana) ⚧⨂⑥(aṭṭha) *️⃣🤟🚹⨀⑦(aññatara) 🚻⨀⓪(parikamma) 🚹⨀⓪(upacāra) 🚹⨀⓪(anuloma) ?(gotrabhu) 🚹⨀③(nāma) ⏏️(catukkhattuṁ) ⏏️(tikkhattuṁ) ⏏️(vā) ⏏️(yathākkamaṁ) 🔽(tvā)(uppajjati) 🚹⨀⓪🔽(ta)(niruddha) 🚻⨀①🆎(na+antara) ⏏️(eva) ⏏️(yathārahaṁ) 🚻⨀①(catuttha) 🚻⨀①(pañcama) ⏏️(vā) 🚺⨀①🆎(cha+vīsati) 🚹⨀⓪🆎(mahā+gata) 🚹⨀⓪🆎(loka+uttara) 🚹⨂⑦(javana) 🟢⨂🤘⏹(yāti) 🚹⨀⓪(abhinīhāra) 🚹⨀③(vasa) *️⃣🤟🚻⨀①(ya) ⏏️(kiñci) 🚻⨀①(javana) 🚺⨀①(appanā) 🚺⨀②(vīthi) 🟢⨀🤟▶️(otarati) *️⃣🤟⨀⑤(ta) *️⃣🤟🚻⨀①(para) 🚺⨀①(appanā) 🚻⨂②(avasāna) 🚻⨀⓪🆎(bhava+aṅga) ⏏️(pāto) ⏏️(eva) 🟢⨀🤟▶️(hoti)  
 therein | for / indeed | associated with knowledge | sense-sphere | fast | of eight | a certain | arrangement | vicinity | in conformity (with) | gotrabhu | called | four times | three times | or | in order | having appeared | finished | (gram) contiguous | indeed | according to fitness | fourth (4th) | fifth (5th) | or | twenty-six (26) | exalted | supramundane | fast | goes | aspiration (for) | by way of | which | something | fast | absorption | street | descends | from that | hereafter | absorption | ending | life-continuum | early | indeed | is  
-For there, immediately after any one of the eight sense-sphere impulsions associated with knowledge has arisen and ceased four times or three times in order under the names preliminary work, access, conformity, and change-of-lineage, appropriately as the fourth or fifth, whichever impulsion among the twenty-six exalted and supramundane impulsions corresponds to the aspiration enters the absorption process; thereafter at the end of absorption there is solely subsidence into life-continuum.
+For there, immediately after any one of the eight sense-sphere `javana`s associated with knowledge has arisen and ceased four times or three times in order under the names preliminary work, access, conformity, and change-of-lineage, appropriately as the fourth or fifth, whichever `javana` among the twenty-six exalted and `lokuttara` (beyond the world) `javana`s corresponds to the aspiration enters the absorption process; thereafter at the end of absorption there is solely subsidence into life-continuum.
 
 27.1 Tattha somanassasahagatajavanānantaraṁ appanāpi somanassasahagatāva pāṭikaṅkhitabbā, upekkhāsahagatajavanānantaraṁ upekkhāsahagatāva, tatthāpi kusalajavanānantaraṁ kusalajavanañceva heṭṭhimañca phalattayamappeti, kiriyajavanānantaraṁ kiriyajavanaṁ arahattaphalañcāti.  
 ⏏️(tattha) 🚹⨀⓪🆎(somanassa+sahagata) 🚹⨀⓪(javana) 🚻⨀①🆎(na+antara) 🚺⨀⓪(appanā) ⏏️(api) 🚹⨀⓪🆎(somanassa+sahagata) ⏏️(iva) 🚹⨂①🔽(tabba)(pāṭikaṅkhitabba) 🚹⨀⓪🆎(upekkhā+sahagata) 🚹⨀⓪(javana) 🚻⨀①🆎(na+antara) 🚹⨀⓪🆎(upekkhā+sahagata) ⏏️(iva) ⏏️(tattha) 🚹⨀⓪(kusala) 🚹⨀⓪(javana) 🚻⨀①🆎(na+antara) 🚹⨀⓪(kusala) 🚻⨀①(javana) ⏏️(ca) ⏏️(eva) 🚻⨀①🆎(heṭṭhā+ima) ⏏️(ca) 🚻⨀⓪(phala) 🚻⨀⓪(taya) 🟠⨀🤟▶️(√ar) 🚻⨀⓪(kiriya) 🚹⨀⓪(javana) 🚻⨀①🆎(na+antara) 🚻⨀⓪(kiriya) 🚻⨀①(javana) 🚻⨀①🆎(arahatta+phala) ⏏️(ca) ⏏️(iti)  
 therein | accompanied by mental pleasure | impulsion | (gram) contiguous | mental fixing | even | accompanied by mental pleasure | like | predictable | accompanied by equanimity | impulsion | (gram) contiguous | accompanied by equanimity | like | there | wholesome | impulsion | (gram) contiguous | wholesome | fast | and | indeed | lower | and | fruit | triad | leads | functional | impulsion | (gram) contiguous | functional | fast | fruit of the liberated state | and | thus  
-There, immediately after an impulsion accompanied by gladness, absorption too is to be expected solely accompanied by gladness; immediately after an impulsion accompanied by `upekkhā` (equanimity), solely accompanied by equanimity; and there too, immediately after a `kusala` (wholesome) impulsion, wholesome impulsion and the three lower `phala` (fruits) enter absorption; immediately after a functional impulsion, functional impulsion and the fruit of the `arahatta` (liberated state).
+There, immediately after an `javana` accompanied by gladness, absorption too is to be expected solely accompanied by gladness; immediately after an `javana` accompanied by `upekkhā` (equanimity), solely accompanied by `upekkhā`; and there too, immediately after a `kusala` (wholesome) `javana`, wholesome `javana` and the three lower `phala` (fruits) enter absorption; immediately after a functional `javana`, functional `javana` and the fruit of the `arahatta` (liberated state).
 
 28.1 Dvattiṁsa sukhapuññamhā, dvādasopekkhakā paraṁ,  
 🚺⨀①🆎(dva+tiṁsā) 🚹⨀⓪(sukha) 🚻⨀⑤🔽(ya)(puñña) ⚧⨂①🆎(dve+dasa) 🚹⨂①🔽(ka)(upekkhaka) *️⃣🤟🚻⨀①(para)  
@@ -737,7 +796,7 @@ Thirty-two arise after pleasant meritorious, twelve after `upekkhakā` (equanimi
 29.1 Sukhitakriyato aṭṭha, cha sambhonti upekkhakā.  
 🚻⨀⑤(sukhī) 🚺⨀⑤(akriyā) ⚧⨂①(aṭṭha) ⚧⨂①(cha) 🟢⨂🤟▶️(sambhoti) 🚹⨂①🔽(ka)(upekkhaka)  
 at ease | non-activity | eight | six | arises | equanimity  
-Eight after glad functional, and six equanimity.
+Eight after glad functional, and six `upekkhā`.
 
 30.1 Puthujjanāna sekkhānaṁ, kāmapuññatihetuto.  
 🚹⨂⑥🆎(puthu+jana) 🚹⨂④(sekkha) 🚹⨀⓪(kāma) 🚻⨀⓪🔽(ya)(puñña) ⏏️(iti) 🚹⨀⑤🆎(na+hetu)  
@@ -759,7 +818,7 @@ This here is the method of occurrence of process minds at the mind-door.
 33.1 Sabbatthāpi panettha aniṭṭhe ārammaṇe akusalavipākāneva pañcaviññāṇasampaṭicchanasantīraṇatadārammaṇāni.  
 ⏏️(sabbattha) ⏏️(pana) ⏏️(ettha) 🚹⨂②🔽(ta)🆎(na+iṭṭha) 🚻⨂②(ārammaṇa) 🚹⨂⑥🆎(akusala+vipāka) ⏏️(eva) ?(pañcaviññāṇa) 🚻⨀⓪(sampaṭicchana) 🚻⨀⓪(santīraṇa) 🚻⨂①🆎(tad+ārammaṇa)  
 everywhere | however | here | unpleasant | base | result of bad actions | indeed | fivefold consciousness | receiving | investigating | with that as its object  
-Everywhere here, on an undesirable object, the fivefold consciousness, receiving, investigating, and registration are solely unwholesome resultants.
+Everywhere here, on an undesirable object, the fivefold `viññāṇa`, receiving, investigating, and registration are solely unwholesome resultants.
 
 34.1 Iṭṭhe kusalavipākāni.  
 🚹⨂②🔽(ta)(iṭṭha) 🚹⨀⓪(kusala) 🚻⨂①(vipāka)  
@@ -769,22 +828,22 @@ On a desirable object, wholesome resultants.
 35.1 Atiiṭṭhe pana somanassasahagatāneva santīraṇatadārammaṇāni, tatthāpi somanassasahagatakiriyajavanāvasāne somanassasahagatāneva tadārammaṇāni bhavanti, upekkhāsahagatakiriyajavanāvasāne ca upekkhāsahagatāneva honti.  
 🔼(ati) 🚹⨂②🔽(ta)(iṭṭha) ⏏️(pana) 🚹⨂④🆎(somanassa+sahagata) ⏏️(eva) 🚻⨀⓪(santīraṇa) 🚻⨂①🆎(tad+ārammaṇa) ⏏️(tattha) 🚹⨀⓪🆎(somanassa+sahagata) 🚻⨀⓪(kiriya) 🚹⨀⓪(javana) 🚻⨂②(avasāna) 🚹⨂④🆎(somanassa+sahagata) ⏏️(eva) 🚻⨂①🆎(tad+ārammaṇa) 🟢⨂🤟▶️(bhavati) 🚹⨀⓪🆎(upekkhā+sahagata) 🚻⨀⓪(kiriya) 🚹⨀⓪(javana) 🚻⨂②(avasāna) ⏏️(ca) 🚹⨂④🆎(upekkhā+sahagata) ⏏️(eva) 🟢⨂🤟▶️(hoti)  
 too | pleasing | however | accompanied by mental pleasure | indeed | investigating | with that as its object | there | accompanied by mental pleasure | functional | impulsion | ending | accompanied by mental pleasure | indeed | with that as its object | is | accompanied by equanimity | functional | impulsion | ending | and | accompanied by equanimity | indeed | is  
-On an exceedingly desirable object, however, investigating and registration are solely accompanied by gladness; there too, at the end of functional impulsions accompanied by gladness, registrations are solely accompanied by gladness, and at the end of functional impulsions accompanied by equanimity, they are solely accompanied by equanimity.
+On an exceedingly desirable object, however, investigating and registration are solely accompanied by gladness; there too, at the end of functional `javana`s accompanied by gladness, registrations are solely accompanied by gladness, and at the end of functional `javana`s accompanied by `upekkhā`, they are solely accompanied by `upekkhā`.
 
 36.1 Domanassasahagatajavanāvasāne ca pana tadārammaṇāniceva bhavaṅgāni ca upekkhāsahagatāneva bhavanti, tasmā yadi somanassapaṭisandhikassa domanassasahagatajavanāvasāne tadārammaṇasambhavo natthi, tadā yaṁ kiñci paricitapubbaṁ parittārammaṇamārabbha upekkhāsahagatasantīraṇaṁ uppajjati, tamanantaritvā bhavaṅgapātova hotīti vadanti ācariyā.  
 🚹⨀⓪🆎(domanassa+sahagata) 🚹⨂①(javana) 🚻⨂②(avasāna) ⏏️(ca) ⏏️(pana) 🚻⨂①🆎(tad+ārammaṇa) ⏏️(ca) ⏏️(eva) 🚻⨂①🆎(bhava+aṅga) ⏏️(ca) 🚹⨂④🆎(upekkhā+sahagata) ⏏️(eva) 🟢⨂🤟▶️(bhavati) *️⃣🤟🚹⨀⑤(ta) ⏏️(yadi) 🚻⨀⓪🆎(su+manassa) 🚹⨀④🔽(ka)(paṭisandhika) 🚹⨀⓪🆎(domanassa+sahagata) 🚹⨂①(javana) 🚻⨂②(avasāna) 🚹⨀⓪🆎(tad+ārammaṇa) 🚹⨀①(sambhava) 🟢⨀🤟▶️(natthi) ⏏️(tadā) *️⃣🤟🚻⨀①(ya) ⏏️(kiñci) 🚹⨀⓪🔽(ta)(paricita) *️⃣🤟🚻⨀①(pubba) 🚹⨀⓪🔽(ta)(paritta) 🚻⨀⓪(ārammaṇa) ⏏️(ārabbha) 🚹⨀⓪🆎(upekkhā+sahagata) 🚻⨀①(santīraṇa) 🟢⨀🤟▶️(uppajjati) *️⃣🤟🚻⨀①(ta) 🚹⨀⓪🆎(na+anta) ⏏️(itvā) 🚻⨀⓪🆎(bhava+aṅga) ⏏️(pāto) ⏏️(eva) 🟢⨀🤟▶️(hoti) ⏏️(iti) 🟢⨂🤟▶️(vadati) 🚹⨂①(ācariya)  
 accompanied by distress | fast | ending | and | however | with that as its object | and | indeed | life-continuum consciousness | and | accompanied by equanimity | indeed | is | from that | if | (mental) pleasure | regarding rebirth-linking | accompanied by distress | fast | ending | registration | birth | is not | then | which | something | practised | previous | little | base | concerning | accompanied by equanimity | inspection | arises | it | infinite | absolutive suffix denoting a concurrent or completed action | life-continuum | early | indeed | is | thus | say | ācariyas  
-At the end of impulsions accompanied by `domanassa` (displeasure), however, both registrations and life-continua are solely accompanied by equanimity; therefore, if for one with a gladness-relinking there is no possibility of registration at the end of an impulsion accompanied by displeasure, then investigating accompanied by equanimity arises regarding some previously familiar limited object, and immediately after it there is solely subsidence into life-continuum—so the ācariyā say.
+At the end of `javana`s accompanied by `domanassa` (displeasure), however, both registrations and life-continua are solely accompanied by `upekkhā`; therefore, if for one with a gladness-relinking there is no possibility of registration at the end of an `javana` accompanied by `domanassa`, then investigating accompanied by `upekkhā` arises regarding some previously familiar limited object, and immediately after it there is solely subsidence into life-continuum—so the ācariyā say.
 
 37.1 Tathā kāmāvacarajavanāvasāne kāmāvacarasattānaṁ kāmāvacaradhammesveva ārammaṇabhūtesu tadārammaṇaṁ icchantīti.  
 ⏏️(tathā) 🚹⨀⓪🆎(kāma+avacara) 🚹⨂①(javana) 🚻⨂②(avasāna) 🚹⨀⓪🆎(kāma+avacara) 🚹⨂④🔽(ta)(satta) 🚹⨀⓪🆎(kāma+avacara) 🚹⨂⑦(dhamma) ⏏️(eva) 🚹⨂⑦🆎(ārammaṇa+bhūta) 🚻⨀①🆎(tad+ārammaṇa) 🟢⨂🤟▶️(icchati) ⏏️(iti)  
 likewise | sense-sphere | fast | ending | sense-sphere | clung | sense-sphere | of such nature | indeed | (of contemplation) become an object | with that as its object | wishes | thus  
-Likewise, at the end of sense-sphere impulsions, for sense-sphere beings, they accept registration solely when sense-sphere phenomena are the objects.
+Likewise, at the end of sense-sphere `javana`s, for sense-sphere beings, they accept registration solely when sense-sphere phenomena are the objects.
 
 38.1 Kāme javanasattālambaṇānaṁ niyame sati.  
 🚹⨀⑦(kāma) 🚹⨀⓪(javana) 🚹⨀⓪🔽(ta)(satta) 🚻⨂④(ālambaṇa) 🚹⨂②(niyama) 🚺⨀①(sati)  
 in the sense-sphere | impulsion | seven | something to hold on to or lean on, support | limit | awareness  
-When there is the regulation of sense-sphere impulsions, beings, and objects.
+When there is the regulation of sense-sphere `javana`s, beings, and objects.
 
 39.1 Vibhūtetimahante ca, tadārammaṇamīritaṁ.  
 🚹⨂②🔽(ta)(vibhūta) 🚹⨂②🆎(ati+mahanta) ⏏️(ca) 🚻⨀①🆎(tad+ārammaṇa) 🚻⨀①🔽(ta)(īrita)  
@@ -794,14 +853,14 @@ Registration is declared on clear and very great objects.
 40.1 Ayamettha tadārammaṇaniyamo.  
 🚻⨀①(aya) ⏏️(ettha) 🚹⨀⓪🆎(tad+ārammaṇa) 🚹⨀①(niyama)  
 this | here | registration | limit  
-This here is the regulation of registration. ### Regulation of Impulsion.
+This here is the regulation of registration. ### Regulation of `javana`.
 
 #### Javananiyamo
 
 41.1 Javanesu ca parittajavanavīthiyaṁ kāmāvacarajavanāni sattakkhattuṁ chakkhattumeva vā javanti.  
 🚹⨂⑦(javana) ⏏️(ca) 🚹⨀⓪🔽(ta)(paritta) 🚹⨀⓪(javana) 🚺⨀⑦(vīthi) 🚹⨀⓪🆎(kāma+avacara) 🚻⨂①(javana) ⏏️(sattakkhattuṁ) ⏏️(chakkhattuṁ) ⏏️(vā) 🟢⨂🤟▶️(javati)  
 fast | and | little | impulsion | street | sense-sphere | fast | seven times | six times | or | runs (on)  
-Among impulsions, in a limited impulsion process, sense-sphere impulsions run seven times or six times.
+Among `javana`s, in a limited `javana` process, sense-sphere `javana`s run seven times or six times.
 
 42.1 Mandappavattiyaṁ pana maraṇakālādīsu pañcavārameva.  
 🚹⨀⓪(manda) 🚻⨀①🔽(tabba)(pavattiya) ⏏️(pana) 🚹⨀⓪🆎(maraṇa+kāla) 🚹⨂⑦(ādi) ⚧⨂①(pañca) 🚹⨀②(vāra) ⏏️(eva)  
@@ -816,7 +875,7 @@ For the Bhagavā, however, in swift occurrence at the time of the twin marvel an
 44.1 Ādikammikassa pana paṭhamakappanāyaṁ mahaggatajavanāniabhiññājavanāni ca sabbadāpi ekavārameva javanti, tato paraṁ bhavaṅgapāto.  
 🚹⨀④🆎(ādi+kammika) ⏏️(pana) 🚹⨀⓪(paṭhama) 🚺⨀⑦(kappanā) 🚹⨀⓪🆎(mahā+gata) 🚻⨂①(javana) 🚺⨀①(abhiññā) 🚻⨂①(javana) ⏏️(ca) ⏏️(sabbadā) ⏏️(ekavāraṁ) 🟢⨂🤟▶️(javati) *️⃣🤟⨀⑤(ta) *️⃣🤟🚻⨀①(para) 🚻⨀⓪🆎(bhava+aṅga) ⏏️(pāto)  
 (vinaya) initial offender | however | first | fixing | exalted | fast | experiential understanding | fast | and | always | once | runs (on) | from that | hereafter | life-continuum | early  
-For a beginner, however, in the first attainment, exalted impulsions and `abhiññā` (experiential understanding) impulsions always run once alone, followed by subsidence into life-continuum.
+For a beginner, however, in the first attainment, exalted `javana`s and `abhiññā` (experiential understanding) `javana`s always run once alone, followed by subsidence into life-continuum.
 
 45.1 Cattāro pana magguppādā ekacittakkhaṇikā, tato paraṁ dve tīṇi phalacittāni yathārahaṁ uppajjanti, tato paraṁ bhavaṅgapāto.  
 🚹⨂①(catu) ⏏️(pana) 🚹⨀⓪(magga) 🚹⨂①(uppāda) 🚹⨂①🆎(eka+citta+khaṇika) *️⃣🤟⨀⑤(ta) *️⃣🤟🚻⨀①(para) ⚧⨂①(dvi) ⨂②(ti) 🚻⨂①🆎(phala+citta) ⏏️(yathārahaṁ) 🟢⨂🤟▶️(uppajjati) *️⃣🤟⨀⑤(ta) *️⃣🤟🚻⨀①(para) 🚻⨀⓪🆎(bhava+aṅga) ⏏️(pāto)  
@@ -826,7 +885,7 @@ The four `magga` (path)-arisings last a single mind-moment; thereafter two or th
 46.1 Nirodhasamāpattikāle dvikkhattuṁ catutthāruppajavanaṁ javati, tato paraṁ nirodhaṁ phusati.  
 🚺⨀①🆎(nirodha+samāpatti) 🚹⨂②(kāla) ⏏️(dvikkhattuṁ) 🚹⨀⓪(catuttha) 🚻⨀⓪(āruppa) 🚻⨀①(javana) 🟢⨀🤟▶️(javati) *️⃣🤟⨀⑤(ta) *️⃣🤟🚻⨀①(para) 🚹⨀②(nirodha) 🟢⨀🤟▶️(phusati)  
 attainment of cessation | time | twice | fourth | formless | fast | runs (on) | from that | hereafter | cessation | touches  
-At the time of the attainment of cessation, the fourth formless impulsion runs twice, and thereafter one touches cessation.
+At the time of the attainment of `nirodha`, the fourth formless `javana` runs twice, and thereafter one touches `nirodha`.
 
 47.1 Vuṭṭhānakāle ca anāgāmiphalaṁ vā arahattaphalaṁ vā yathārahamekavāraṁ uppajjitvā niruddhe bhavaṅgapātova hoti.  
 🚻⨀⓪(vuṭṭhāna) 🚹⨂②(kāla) ⏏️(ca) 🚻⨀①🆎(anāgāmi+phala) ⏏️(vā) 🚻⨀①🆎(arahatta+phala) ⏏️(vā) ⏏️(yathārahaṁ) ⏏️(ekavāraṁ) 🔽(tvā)(uppajjati) 🚹⨂②🔽(ta)(niruddha) 🚻⨀⓪🆎(bhava+aṅga) ⏏️(pāto) ⏏️(eva) 🟢⨀🤟▶️(hoti)  
@@ -841,24 +900,24 @@ Everywhere in an attainment process, like the stream of life-continuum, there is
 49.1 Sattakkhattuṁ parittāni, maggābhiññā sakiṁ matā.  
 ⏏️(sattakkhattuṁ) 🚻⨂①🔽(ta)(paritta) 🚺⨂③(magga) 🚺⨀①(aññā) ⏏️(sakiṁ) 🚹⨂①🔽(ta)(mata)  
 seven times | little | with a path | gnosis | once | reckoned  
-Limited ones are reckoned as seven times, paths and direct knowledges once.
+Limited ones are reckoned as seven times, `magga`s and direct knowledges once.
 
 50.1 Avasesāni labbhanti, javanāni bahūnipi.  
 🚻⨂①(avasesa) 🔴⨂🤟▶️(labhati) 🚻⨂①(javana) 🚻⨂①(bahu) ⏏️(api)  
 remaining | are found | fast | many | even  
-The remaining impulsions are obtained even many times.
+The remaining `javana`s are obtained even many times.
 
 51.1 Ayamettha javananiyamo.  
 🚻⨀①(aya) ⏏️(ettha) 🚹⨀⓪(javana) 🚹⨀①(niyama)  
 this | here | impulsion | limit  
-This here is the regulation of impulsion. ### Division of Persons.
+This here is the regulation of `javana`. ### Division of Persons.
 
 #### Puggalabhedo
 
 52.1 Duhetukānamahetukānañca panettha kiriyajavanāni ceva appanājavanāni ca labbhanti.  
 🚹⨂④(duhetuka) 🚹⨂④🔽(ka)🆎(ahetu+ka) ⏏️(ca) ⏏️(pana) ⏏️(ettha) 🚻⨀⓪(kiriya) 🚻⨂①(javana) ⏏️(ca) ⏏️(eva) 🚺⨀①(appanā) 🚻⨂①(javana) ⏏️(ca) 🔴⨂🤟▶️(labhati)  
 having two causes | causeless | and | however | here | functional | fast | and | indeed | absorption | fast | and | are found  
-For two-rooted and rootless persons here, functional impulsions and absorption impulsions are not obtained.
+For two-rooted and rootless persons here, functional `javana`s and absorption `javana`s are not obtained.
 
 53.1 Tathā ñāṇasampayuttavipākāni ca sugatiyaṁ.  
 ⏏️(tathā) 🚹⨀⓪🆎(ñāṇa+sampayutta) 🚻⨂①(vipāka) ⏏️(ca) 🚺⨀⑦🆎(su+gati)  
@@ -873,27 +932,27 @@ In an unhappy destiny, however, even great resultants dissociated from knowledge
 55.1 Tihetukesu ca khīṇāsavānaṁ kusalākusalajavanāni na labbhanti.  
 🚹⨂⑦🆎(ti+hetuka) ⏏️(ca) 🚹⨂④🆎(khīṇa+āsava) 🚹⨀⓪🆎(kusala+akusala) 🚻⨂①(javana) ⏏️(na) 🔴⨂🤟▶️(labhati)  
 having three causes | and | khīṇāsava | skilful and unskilful | fast | not | are found  
-Among three-rooted persons, for those whose defilements are destroyed, wholesome and unwholesome impulsions are not obtained.
+Among three-rooted persons, for those whose defilements are destroyed, wholesome and unwholesome `javana`s are not obtained.
 
 56.1 Tathā sekkhaputhujjanānaṁ kiriyajavanāni.  
 ⏏️(tathā) 🚹⨀⓪(sekkha) 🚹⨂④🆎(puthu+jana) 🚻⨀⓪(kiriya) 🚻⨂①(javana)  
 likewise | trainee | an ordinary person | functional | fast  
-Likewise functional impulsions for trainees and untrained persons.
+Likewise functional `javana`s for trainees and untrained persons.
 
 57.1 Diṭṭhigatasampayuttavicikicchājavanāni ca sekkhānaṁ.  
 🚻⨀⓪🆎(diṭṭhi+gata) 🚹⨀⓪🔽(ta)(sampayutta) 🚺⨀①(vicikicchā) 🚻⨂①(javana) ⏏️(ca) 🚹⨂④(sekkha)  
 wrong view | associated with | doubt | fast | and | trainee  
-And impulsions associated with wrong view and doubt for trainees.
+And `javana`s associated with wrong `diṭṭhi` (view) and doubt for trainees.
 
 58.1 Anāgāmipuggalānaṁ pana paṭighajavanāni ca na labbhanti.  
 🚻⨀①🆎(na+āgāmī) 🚹⨂④(puggala) ⏏️(pana) 🚹⨀⓪(paṭigha) 🚻⨂①(javana) ⏏️(ca) ⏏️(na) 🔴⨂🤟▶️(labhati)  
 who does not return | person | however | aversion | fast | and | not | are found  
-For non-returner persons, `paṭigha` (aversion) impulsions too are not obtained.
+For non-returner persons, `paṭigha` (aversion) `javana`s too are not obtained.
 
 59.1 Lokuttarajavanāni ca yathārahaṁ ariyānameva samuppajjantīti.  
 🚹⨀⓪🆎(loka+uttara) 🚻⨂①(javana) ⏏️(ca) ⏏️(yathārahaṁ) 🚹⨂⑥(ariya) 🟢⨂🤟▶️(samuppajjati) ⏏️(iti)  
 supramundane | fast | and | according to fitness | of the liberated ones | arises | thus  
-And supramundane impulsions arise appropriately for `ariya` (liberated) persons alone.
+And `lokuttara` `javana`s arise appropriately for `ariya` (liberated) persons alone.
 
 60.1 Asekkhānaṁ catucattālīsa sekkhānamuddise.  
 🚹⨂④🆎(na+sekkha) 🚺⨀①🆎(catu+cattālīsā) 🚹⨂④(sekkha) 🔵⨀👆▶️(uddisati)  
@@ -920,7 +979,7 @@ In the sense-sphere plane, all these process minds are found appropriately.
 64.1 Rūpāvacarabhūmiyaṁ paṭighajavanatadārammaṇavajjitāni.  
 🚹⨀⓪🆎(rūpa+avacara) 🚺⨀⑦(bhūmi) 🚹⨀⓪(paṭigha) 🚹⨀⓪(javana) 🚹⨀⓪🆎(tad+ārammaṇa) 🚻⨂①🔽(ita)(vajjita)  
 form-sphere | earth | aversion | impulsion | registration | devoid (of)  
-In the form-sphere plane, those excluding aversion impulsions and registration.
+In the form-sphere plane, those excluding aversion `javana`s and registration.
 
 65.1 Arūpāvacarabhūmiyaṁ paṭhamamaggarūpāvacarahasanaheṭṭhimāruppavajjitāni ca labbhanti.  
 🚹⨀⓪🆎(arūpa+avacara) 🚺⨀⑦(bhūmi) 🚹⨀⓪🆎(paṭhama+magga) 🚹⨀⓪🆎(rūpa+avacara) 🚻⨀⓪(hasana) 🚹⨀⓪🆎(heṭṭhā+ima) 🚻⨀⓪(āruppa) 🚻⨂①🔽(ita)(vajjita) ⏏️(ca) 🔴⨂🤟▶️(labhati)  
@@ -973,7 +1032,7 @@ Ends the fourth chapter, entitled the Analysis of the Compendium of the Cognitiv
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-1\. Having thus made the **further**—superior—compendium of divisions of **mind-arisings** (the four collections) by way of the compendium of feeling and so on, I shall now briefly declare as possible the **compendium of occurrence** of mind-arisings in relinking and ongoing existence, characterised by division of the three planes beginning with the sense-sphere and persons beginning with the two-rooted, and regulated by preceding and succeeding minds ("this comes after so many; immediately after this come so many minds"): this is the syntactic construction.
+1\. Having thus made the **further**—superior—compendium of divisions of **mind-arisings** (the four `khandha`s (collections)) by way of the compendium of `vedanā` (feeling) and so on, I shall now briefly declare as possible the **compendium of occurrence** of mind-arisings in relinking and ongoing existence, characterised by division of the three planes beginning with the sense-sphere and persons beginning with the two-rooted, and regulated by preceding and succeeding minds ("this comes after so many; immediately after this come so many minds"): this is the syntactic construction.
 
 2\. Although the compendiums of bases, doors, and objects were stated above, they are set down again to show the compendium of occurrence completely.
 
@@ -983,105 +1042,105 @@ Ends the fourth chapter, entitled the Analysis of the Compendium of the Cognitiv
 
 #### Explanation of the Sixfold Cognitive Process
 
-6\. To show that the naming of cognitive processes should be applied either by way of door ("the process—series of minds—occurring at the eye-door is the eye-door process" and so on) or by way of consciousness ("the process connected with eye-consciousness through co-occurring with it on the same object at the same door is the eye-consciousness process" and so on), he said **"eye-door process..."** and so on.
+6\. To show that the naming of cognitive processes should be applied either by way of door ("the process—series of minds—occurring at the eye-door is the eye-door process" and so on) or by way of `viññāṇa` ("the process connected with eye-consciousness through co-occurring with it on the same object at the same door is the eye-consciousness process" and so on), he said **"eye-door process..."** and so on.
 
 *The explanation of the sixfold cognitive process is concluded.*
 
 #### Explanation of the Division of Cognitive Processes
 
-7\. Among **"very great..."** and so on: one that comes into focus after one mind-moment has elapsed and has a remaining lifespan of sixteen mind-moments is called **very great**; after two or three mind-moments have elapsed with fifteen or fourteen remaining is called **great**; from four to nine mind-moments elapsed with thirteen to eight remaining is called **slight**; from ten to fifteen mind-moments elapsed with seven to two remaining is called **very slight**. Thus he will say "after one mind-moment has elapsed" and so on. **Clear**: manifest. **Obscure**: unmanifest.
+7\. Among **"very great..."** and so on: one that comes into `samādhi` after one mind-moment has elapsed and has a remaining lifespan of sixteen mind-moments is called **very great**; after two or three mind-moments have elapsed with fifteen or fourteen remaining is called **great**; from four to nine mind-moments elapsed with thirteen to eight remaining is called **slight**; from ten to fifteen mind-moments elapsed with seven to two remaining is called **very slight**. Thus he will say "after one mind-moment has elapsed" and so on. **Clear**: manifest. **Obscure**: unmanifest.
 
 *The explanation of the division of cognitive processes is concluded.*
 
 #### Explanation of the Five-Door Cognitive Process
 
-8\. Asking **"How?"**—in what way is the determination of objects into very great and so on made?—to illustrate it by way of mind-moments he begins **"arising, presence..."** and so on. Arising is **uppādo**, gaining existence; breaking up is **bhaṅgo**, destruction of own-nature; in between the two, the phase facing dissolution is called `ṭhiti` (**presence**). Some deny a presence-moment of mind, arguing that in the *Cittayamaka* (Yam. 2.81, 102) only arising and dissolution are mentioned, and that the sutta statement "arising is discerned, passing away is discerned, alteration of what stands is discerned" (A. 3.47) refers to continuity-presence rather than moment-presence. To this it is stated: just as, though supported by a single phenomenon, a dissolution-phase distinct from the arising-phase is accepted (otherwise one phenomenon would arise and a different one would cease), so too a phase facing dissolution distinct from arising and dissolution must be accepted, and that is called presence. In the *Yamaka*, it was omitted by way of pedagogical method according to the learners' inclination; and in the sutta, because arising and the rest are stated specifically as characteristics of a constructed `saṅkhatassa` (phenomenon), it cannot refer to continuity, which is an unconstructed informational concept. Thus the Commentary too states: "for each there are three moments by way of arising, presence, and dissolution" (Vibh. Aṭṭha. 26).
+8\. Asking **"How?"**—in what way is the determination of objects into very great and so on made?—to illustrate it by way of mind-moments he begins **"arising, presence..."** and so on. Arising is **uppādo**, gaining existence; breaking up is **bhaṅgo**, destruction of own-nature; in between the two, the phase facing dissolution is called `ṭhiti` (**presence**). Some deny a presence-moment of mind, arguing that in the *Cittayamaka* (Yam. 2.81, 102) only arising and dissolution are mentioned, and that the sutta statement "arising is discerned, passing away is discerned, alteration of what stands is discerned" (A. 3.47) refers to continuity-presence rather than moment-presence. To this it is stated: just as, though supported by a single phenomenon, a dissolution-phase distinct from the arising-phase is accepted (otherwise one phenomenon would arise and a different one would cease), so too a phase facing dissolution distinct from arising and dissolution must be accepted, and that is called presence. In the *Yamaka*, it was omitted by way of pedagogical method according to the learners' inclination; and in the sutta, because arising and the rest are stated specifically as characteristics of a `saṅkhata` (mental construction) `saṅkhatassa` (phenomenon), it cannot refer to continuity, which is an `asaṅkhata` (unconstructed) `paññatti` (informational concept). Thus the Commentary too states: "for each there are three moments by way of arising, presence, and dissolution" (Vibh. Aṭṭha. 26).
 
-9\. Immaterial phenomena change swiftly, while form changes slowly, because the relation of grasper and grasped arises by way of those respective moments; hence he said **"those..."** and so on. **Seventeen mind-moments**—moments equal to seventeen minds (individually fifty-one sub-moments)—are the lifespan of **form-phenomena** excluding intimation and characteristic forms. For the pair of intimations lasts one mind-moment (stated among mind-conforming phenomena), and among characteristic forms birth and impermanence last as long as mind's arising and dissolution moments, while ageing lasts forty-nine sub-moments. Thus they say: "its lifespan is seventeen minds, excluding intimation and characteristics" (Sa. Sa. 60). Some cite *Visuddhimagga* 2.623 to argue for sixteen mind-moments, but that is without substance because the Commentary itself states seventeen (Vibh. Aṭṭha. 26); where sixteen appear, the method is taken from the moment capable of serving as cause for mental occurrence, since form can come into focus only after at least one mind-moment has elapsed.
+9\. Immaterial phenomena change swiftly, while `rūpa` changes slowly, because the relation of grasper and grasped arises by way of those respective moments; hence he said **"those..."** and so on. **Seventeen mind-moments**—moments equal to seventeen minds (individually fifty-one sub-moments)—are the lifespan of **form-phenomena** excluding intimation and characteristic `rūpa`s. For the pair of intimations lasts one mind-moment (stated among mind-conforming phenomena), and among characteristic `rūpa`s birth and impermanence last as long as mind's arising and dissolution moments, while ageing lasts forty-nine sub-moments. Thus they say: "its lifespan is seventeen minds, excluding intimation and characteristics" (Sa. Sa. 60). Some cite *Visuddhimagga* 2.623 to argue for sixteen mind-moments, but that is without substance because the Commentary itself states seventeen (Vibh. Aṭṭha. 26); where sixteen appear, the method is taken from the moment capable of serving as cause for mental occurrence, since `rūpa` can come into `samādhi` only after at least one mind-moment has elapsed.
 
-10\. **Come into focus**: visible-form and sound objects become spheres while remaining in their own locations, coming into focus in many groups according to attention; the rest (odour, taste, tangible) are causes of consciousness-arising only when adhering to the nose and other supports, even in single groups. The sensitivities that serve as supports for consciousness arose together with the life-continuum that is the immediate-contiguity cause of the vibrating life-continuum (others say together with adverting).
+10\. **Come into `samādhi`**: visible-form and sound objects become spheres while remaining in their own locations, coming into `samādhi` in many groups according to attention; the rest (odour, taste, tangible) are causes of consciousness-arising only when adhering to the nose and other supports, even in single groups. The sensitivities that serve as supports for `viññāṇa` arose together with the life-continuum that is the immediate-contiguity cause of the vibrating life-continuum (others say together with `āvajjana`).
 
-**After the life-continuum has vibrated twice**: when the life-continuum has occurred twice on its previously grasped object by way of life-continuum vibration reckoned as the cause of arising of dissimilar consciousness. For when an object strikes one of the five sensitivities, the life-continuum stream being cut off does not stop abruptly, just as a man running swiftly who wishes to stop still takes one or two steps before stopping; so it arises twice before cutting off. The first mind, as if shaking the life-continuum stream, is termed `bhavaṅgacalanaṃ` (**life-continuum vibration**), and the second, arising in the mode of cutting it off, `bhavaṅgupacchedo` (**arrest of life-continuum**); here both are stated together as "vibrated twice".
+**After the life-continuum has vibrated twice**: when the life-continuum has occurred twice on its previously grasped object by way of life-continuum vibration reckoned as the cause of arising of dissimilar `viññāṇa`. For when an object strikes one of the five sensitivities, the life-continuum stream being cut off does not stop abruptly, just as a man running swiftly who wishes to stop still takes one or two steps before stopping; so it arises twice before cutting off. The first mind, as if shaking the life-continuum stream, is termed `bhavaṅgacalanaṃ` (**life-continuum vibration**), and the second, arising in the mode of cutting it off, `bhavaṅgupacchedo` (**arrest of life-continuum**); here both are stated together as "vibrated twice".
 
-Surely when visible form strikes a sensitivity, only what depends on that sensitivity should vibrate—how does the life-continuum depending on the heart-base vibrate? Because they are bound together in a continuum: just as when a fly sits on a pebble placed on one head of a drum and the other head is struck with a stick, the vibration travels through the drum-skin and straps to move the pebble and make the fly fly up, so when visible form strikes the sensitivity, the great primaries supporting it vibrate, sequentially vibrating the remaining connected forms and the heart-base, causing the life-continuum depending on it to occur in the mode of vibration (Sa. Sa. 176).
+Surely when visible `rūpa` strikes a sensitivity, only what depends on that sensitivity should vibrate—how does the life-continuum depending on the heart-base vibrate? Because they are bound together in a continuum: just as when a fly sits on a pebble placed on one head of a drum and the other head is struck with a stick, the vibration travels through the drum-skin and straps to move the pebble and make the fly fly up, so when visible `rūpa` strikes the sensitivity, the great primaries supporting it vibrate, sequentially vibrating the remaining connected `rūpa`s and the heart-base, causing the life-continuum depending on it to occur in the mode of vibration (Sa. Sa. 176).
 
-**Stream of life-continuum**: the flow of life-continuum. **Adverting**: attending as if asking "what is this?". **Seeing**: directly perceiving. Surely from "having seen a form with the eye" (D. 1.213), the eye-faculty itself sees rather than consciousness? Not so, because form is blind and incapable of seeing form; and if it did see, one endowed with another consciousness would still see form. And if consciousness sees, why not obstructed forms? It does see forms behind crystal where light is unobstructed, but where a wall blocks light, consciousness does not arise for lack of causes. "With the eye" means "with that door as instrument", or attributes the action of the supported to the support, as in "the benches shout".
+**Stream of life-continuum**: the flow of life-continuum. **`āvajjana`**: attending as if asking "what is this?". **Seeing**: directly perceiving. Surely from "having seen a `rūpa` with the eye" (D. 1.213), the eye-faculty itself sees rather than `viññāṇa`? Not so, because `rūpa` is blind and incapable of seeing `rūpa`; and if it did see, one endowed with another `viññāṇa` would still see `rūpa`. And if `viññāṇa` sees, why not obstructed `rūpa`s? It does see `rūpa`s behind crystal where light is unobstructed, but where a wall blocks light, `viññāṇa` does not arise for lack of causes. "With the eye" means "with that door as instrument", or attributes the action of the supported to the support, as in "the benches shout".
 
-**Receiving**: as if accepting that very form. **Investigating**: as if examining it. **Determining**: as if carefully noting it. **Having gained its causes**: by wise attention and the like. **Mostly**: because at times of fainting or near death, six or five impulsions occur. **Following impulsion**: following impulsion for a short while like river-current following a boat going upstream. `tadārammaṇapākāni` (**Registration resultants**): resultants taking the object of that impulsion. **Subsidence into life-continuum**: arising as life-continuum. Here the mango simile (Dha. Sa. Aṭṭha. 498) is adduced for ease of understanding: a man sleeping with his head covered under a fruiting mango tree wakes at the sound of a falling mango, removes the cloth, opens his eyes and sees it, picks it up, squeezes it, smells it, knows it is ripe, eats it, swallows the remnants with saliva, and sleeps again. Sleeping is life-continuum; the fruit falling is the object striking the sensitivity; waking at the sound is adverting; opening the eyes and looking is eye-consciousness; picking it up is receiving; squeezing is investigating; smelling is determining; eating is impulsion; swallowing the remnants is registration; sleeping again is returning to life-continuum. This simile illustrates the non-confusion of functions among phenomena—and although there is no agent directing mind ("you be adverting, you be seeing"), mind proceeds solely by the fixed order of `cittaniyāma` (mind), like the fixed orders of weather and seeds.
+**Receiving**: as if accepting that very `rūpa`. **Investigating**: as if examining it. **Determining**: as if carefully noting it. **Having gained its causes**: by wise attention and the like. **Mostly**: because at times of fainting or near death, six or five `javana`s occur. **Following `javana`**: following `javana` for a short while like river-current following a boat going upstream. `tadārammaṇapākāni` (**Registration resultants**): resultants taking the object of that `javana`. **Subsidence into life-continuum**: arising as life-continuum. Here the mango simile (Dha. Sa. Aṭṭha. 498) is adduced for ease of understanding: a man sleeping with his head covered under a fruiting mango tree wakes at the sound of a falling mango, removes the cloth, opens his eyes and sees it, picks it up, squeezes it, smells it, knows it is ripe, eats it, swallows the remnants with saliva, and sleeps again. Sleeping is life-continuum; the fruit falling is the object striking the sensitivity; waking at the sound is `āvajjana`; opening the eyes and looking is eye-consciousness; picking it up is receiving; squeezing is investigating; smelling is determining; eating is `javana`; swallowing the remnants is registration; sleeping again is returning to life-continuum. This simile illustrates the non-confusion of functions among phenomena—and although there is no agent directing mind ("you be `āvajjana`, you be seeing"), mind proceeds solely by the fixed order of `cittaniyāma` (mind), like the fixed orders of weather and seeds.
 
-12\. **No arising of registration**: for a fourteen-mind-moment object, registration cannot arise because the object has already ceased; and for a fifteen-mind-moment object, only one mind-moment remains after impulsion, insufficient for the two registrations fixed in the Canon (Vibh. Aṭṭha. 227), so even the first does not arise. The *Paramatthavinicchaya* mention of "one or two registrations" follows the *Majjhimabhāṇaka* view, which was rejected in the *Sammohavinodanī*.
+12\. **No arising of registration**: for a fourteen-mind-moment object, registration cannot arise because the object has already ceased; and for a fifteen-mind-moment object, only one mind-moment remains after `javana`, insufficient for the two registrations fixed in the Canon (Vibh. Aṭṭha. 227), so even the first does not arise. The *Paramatthavinicchaya* mention of "one or two registrations" follows the *Majjhimabhāṇaka* `diṭṭhi`, which was rejected in the *Sammohavinodanī*.
 
-13\. Even an object with six mind-moments left after determining is too weak to cause impulsion, which requires seven mind-moments; hence **determining alone occurs two or three times** (*dvattikkhattuṃ*). Ācariya Ānanda's objection (that determining must always be an immediate-contiguity cause for impulsion) is answered by noting that just as three-rooted resultants when occurring as passing away of one whose outflows are destroyed do not serve as immediate-contiguity cause for anything due to lack of causes, so determining here does not cause impulsion due to deficiency of causes.
+13\. Even an object with six mind-moments left after determining is too weak to cause `javana`, which requires seven mind-moments; hence **determining alone occurs two or three times** (*dvattikkhattuṃ*). Ācariya Ānanda's objection (that determining must always be an immediate-contiguity cause for `javana`) is answered by noting that just as three-rooted resultants when occurring as passing away of one whose outflows are destroyed do not serve as immediate-contiguity cause for anything due to lack of causes, so determining here does not cause `javana` due to deficiency of causes.
 
 14\. **No arising of a process mind**: even an object with at most seven mind-moments remaining cannot sustain two or three determinings, so there is solely vibration of life-continuum and subsidence into life-continuum.
 
-15\. Because there is no process mind at all, the last course is called the `moghavāra` (**futile course**); elsewhere the second and third are also called futile through lacking registration or impulsion. The very slight object is the "object" (*ārammaṇa*) of the futile course in the sense of being its cause (as in "Māra gains no foothold, no *ārammaṇa*", D. 3.80).
+15\. Because there is no process mind at all, the last course is called the `moghavāra` (**futile course**); elsewhere the second and third are also called futile through lacking registration or `javana`. The very slight object is the "object" (*ārammaṇa*) of the futile course in the sense of being its cause (as in "Māra gains no foothold, no *ārammaṇa*", D. 3.80).
 
-16\. At the five doors, **process minds are seven alone** in general (adverting, seeing etc., receiving, investigating, determining, impulsion, registration); **mind-arisings are fourteen** (five from adverting to determining, seven impulsions, two registrations); **in detail fifty-four**, since all sense-sphere minds arise there as possible.
+16\. At the five doors, **process minds are seven alone** in general (`āvajjana`, seeing etc., receiving, investigating, determining, `javana`, registration); **mind-arisings are fourteen** (five from `āvajjana` to determining, seven `javana`s, two registrations); **in detail fifty-four**, since all sense-sphere minds arise there as possible.
 
 *The explanation of the five-door cognitive process is concluded.*
 
-#### Explanation of the Limited Impulsion Course (Mind-Door Process)
+#### Explanation of the Limited Pulse of Perception Course (Mind-Door Process)
 
 17\. Because mind-door minds can take past and future objects as well, their objects cannot be determined as very great and so on, so he regulates them solely as clear and obscure.
 
 19\. **Forty-one**: excluding the thirteen minds exclusive to the five doors (ten fivefold consciousnesses and three mind-component minds).
 
-*The explanation of the limited impulsion course is concluded.*
+*The explanation of the limited `javana` course is concluded.*
 
-#### Explanation of the Absorption Impulsion Course
+#### Explanation of the Absorption Pulse of Perception Course
 
 20\. **No division into clear and obscure**: because absorption is possible only when the object is clear.
 
-21\. The first mind is `parikammaṃ` (**preliminary work**), preparing for absorption; the second is `upacāraṃ` (**access**), moving near absorption; the third is `anulomaṃ` (**conformity**), conforming to prior preliminary work and subsequent absorption; the fourth is `gotrabhu` (**change-of-lineage**), overcoming the limited or untrained lineage and cultivating the exalted or supramundane lineage. All four names are obtained when four occur (for one of slow comprehension, absorption on the fifth); when three occur (for one of swift comprehension, absorption on the fourth), they are access, conformity, and change-of-lineage. Because conformity without repetition cannot produce change-of-lineage, and the sixth or seventh moment is too close to life-continuum—like a man near a precipice—to establish absorption, absorption never occurs before the fourth or after the fifth. **At the end of absorption there is solely subsidence into life-continuum**: rejecting the view of other schools that sense-sphere impulsions fill out the remaining moments up to seven after mundane absorption.
+21\. The first mind is `parikammaṃ` (**preliminary work**), preparing for absorption; the second is `upacāraṃ` (**access**), moving near absorption; the third is `anulomaṃ` (**conformity**), conforming to prior preliminary work and subsequent absorption; the fourth is `gotrabhu` (**change-of-lineage**), overcoming the limited or untrained lineage and cultivating the exalted or `lokuttara` lineage. All four names are obtained when four occur (for one of slow comprehension, absorption on the fifth); when three occur (for one of swift comprehension, absorption on the fourth), they are access, conformity, and change-of-lineage. Because conformity without repetition cannot produce change-of-lineage, and the sixth or seventh moment is too close to life-continuum—like a man near a precipice—to establish absorption, absorption never occurs before the fourth or after the fifth. **At the end of absorption there is solely subsidence into life-continuum**: rejecting the `diṭṭhi` of other schools that sense-sphere `javana`s fill out the remaining moments up to seven after mundane absorption.
 
-22\. **Immediately after an impulsion accompanied by gladness, absorption too is solely accompanied by gladness**: because different feelings are not adduced as repetition-causes for one another. **Wholesome impulsion and the three lower fruits**: the fruits in an attainment process.
+22\. **Immediately after an `javana` accompanied by gladness, absorption too is solely accompanied by gladness**: because different `vedanā`s are not adduced as repetition-causes for one another. **Wholesome `javana` and the three lower fruits**: the fruits in an attainment process.
 
-23\. After the pair of three-rooted sense-sphere wholesome minds with gladness, **thirty-two** (four-mental-disposition mundane and supramundane impulsions excluding highest fruit, resultants, and functionals); after the equanimous pair, **twelve** (fifth mental dispositions); after the glad three-rooted functional pair, **eight** (four functional mental dispositions and four highest fruits); after the equanimous functional pair, **six** (five form/formless functionals and fifth-mental-disposition highest fruit).
+23\. After the pair of three-rooted sense-sphere wholesome minds with gladness, **thirty-two** (four-mental-disposition mundane and `lokuttara` `javana`s excluding highest fruit, resultants, and functionals); after the equanimous pair, **twelve** (fifth `jhāna`s (mental dispositions)); after the glad three-rooted functional pair, **eight** (four functional `jhāna`s and four highest fruits); after the equanimous functional pair, **six** (five `rūpa`/formless functionals and fifth-mental-disposition highest fruit).
 
-*The explanation of the absorption impulsion course is concluded.*
+*The explanation of the absorption `javana` course is concluded.*
 
 *The explanation of the mind-door cognitive process is concluded.*
 
 #### Explanation of the Regulation of Registration
 
-26\. **On a desirable object**: moderately desirable, since exceedingly desirable is stated separately. Because a resultant, occurring through force of action without conceptualising—like a reflection in a mirror—takes feeling strictly according to the object, whereas wholesome and unwholesome impulsions in continua with unabandoned distortions can react with equanimity or displeasure even to exceedingly desirable objects (like non-confident people or outsiders toward the Buddha) or with gladness to repulsive objects (like dogs seeing filth), the resultants before and after still match the actual object.
+26\. **On a desirable object**: moderately desirable, since exceedingly desirable is stated separately. Because a resultant, occurring through force of action without conceptualising—like a reflection in a mirror—takes `vedanā` strictly according to the object, whereas wholesome and unwholesome `javana`s in continua with unabandoned distortions can react with `upekkhā` or `domanassa` even to exceedingly desirable objects (like non-confident people or outsiders toward the Buddha) or with gladness to repulsive objects (like dogs seeing filth), the resultants before and after still match the actual object.
 
-27\. **At the end of functional impulsions**: because those whose outflows are destroyed have no mental distortions, their functional impulsions too strictly match the object. Some teachers cite *Paṭṭhāna* 3.1.98 to deny registration after functional impulsions, but it was omitted there only so people would not suppose registration arises after determining (also indeterminate) on a slight object—just as the heart-base is omitted in the *Dhammasaṅgaṇī* to avoid breaking the teaching method, not because it does not exist.
+27\. **At the end of functional `javana`s**: because those whose outflows are destroyed have no mental distortions, their functional `javana`s too strictly match the object. Some teachers cite *Paṭṭhāna* 3.1.98 to deny registration after functional `javana`s, but it was omitted there only so people would not suppose registration arises after determining (also indeterminate) on a slight object—just as the heart-base is omitted in the *Dhammasaṅgaṇī* to avoid breaking the teaching method, not because it does not exist.
 
-28\. **At the end of impulsions accompanied by displeasure, registrations and life-continua are solely accompanied by equanimity**: because displeasure and gladness are mutually opposed in nature, as shown in the *Paṭṭhāna* feeling-triad (Paṭṭh. 1.2.45), which lists only seven immediate-contiguity sequences rather than nine. The rule linking feeling of impulsion to feeling of registration is invariable, whereas linking knowledge-association is not (Paṭṭh. 3.1.98). When a gladness-relinked person experiences displeasure on an exceedingly desirable or non-sense-sphere object where registration cannot arise, **investigating accompanied by equanimity arises** even without adverting (just as fruit mind arises upon emerging from cessation without adverting), performing the function of life-continuum as Ācariya Dhammapāla Thera also explained, and immediately after it there is subsidence into the regular life-continuum.
+28\. **At the end of `javana`s accompanied by `domanassa`, registrations and life-continua are solely accompanied by `upekkhā`**: because `domanassa` and gladness are mutually opposed in nature, as shown in the *Paṭṭhāna* feeling-triad (Paṭṭh. 1.2.45), which lists only seven immediate-contiguity sequences rather than nine. The rule linking `vedanā` of `javana` to `vedanā` of registration is invariable, whereas linking knowledge-association is not (Paṭṭh. 3.1.98). When a gladness-relinked person experiences `domanassa` on an exceedingly desirable or non-sense-sphere object where registration cannot arise, **investigating accompanied by `upekkhā` arises** even without `āvajjana` (just as fruit mind arises upon emerging from `nirodha` without `āvajjana`), performing the function of life-continuum as Ācariya Dhammapāla Thera also explained, and immediately after it there is subsidence into the regular life-continuum.
 
-29\. **Registration is accepted solely at the end of sense-sphere impulsions, for sense-sphere beings, on sense-sphere objects**: because it is produced by action rooted in sense-craving. Like a young child wishing to leave the house who holds the finger only of its parent or someone like its parent (not a stranger), registration follows only its producer (sense-sphere wholesome/unwholesome) or what resembles it (sense-sphere functional), not exalted or supramundane impulsions; Brahmās lack the seed of sense-sphere relinking; and like the child who follows only into familiar courtyards and not into the forest, registration follows only on familiar sense-sphere objects.
+29\. **Registration is accepted solely at the end of sense-sphere `javana`s, for sense-sphere beings, on sense-sphere objects**: because it is produced by action rooted in sense-craving. Like a young child wishing to leave the house who holds the finger only of its parent or someone like its parent (not a stranger), registration follows only its producer (sense-sphere wholesome/unwholesome) or what resembles it (sense-sphere functional), not exalted or `lokuttara` `javana`s; Brahmās lack the seed of sense-sphere relinking; and like the child who follows only into familiar courtyards and not into the forest, registration follows only on familiar sense-sphere objects.
 
 *The explanation of the regulation of registration is concluded.*
 
-#### Explanation of the Regulation of Impulsion
+#### Explanation of the Regulation of the Pulse of Perception
 
 32\. **In sluggish occurrence**: near death or in fainting, when speed slows due to weakness of the base.
 
-33\. **At the time of the twin marvel**: when the Bhagavā (or others such as the general of the Dhamma on urgent occasions) rapidly enters and emerges from foundation mental dispositions for fire and water, with mastery of adverting at its peak, four or five reviewing impulsions occur (Vism. 1.78)—four for keen faculties (the Bhagavā) and five for softer faculties according to Ācariya Dhammapāla Thera.
+33\. **At the time of the twin marvel**: when the Bhagavā (or others such as the general of the Dhamma on urgent occasions) rapidly enters and emerges from foundation `jhāna`s for fire and water, with mastery of `āvajjana` at its peak, four or five reviewing `javana`s occur (Vism. 1.78)—four for keen `indriya`s (faculties) (the Bhagavā) and five for softer `indriya`s according to Ācariya Dhammapāla Thera.
 
-34\. **Always once alone**: the five direct-knowledge impulsions run once alone both at first arising and after mastery.
+34\. **Always once alone**: the five direct-knowledge `javana`s run once alone both at first arising and after mastery.
 
-35\. **Two or three fruit minds**: since a single adverting process has at most seven impulsions, three fruit minds follow a fourth-moment path and two follow a fifth-moment path.
+35\. **Two or three fruit minds**: since a single `āvajjana` process has at most seven `javana`s, three fruit minds follow a fourth-moment `magga` and two follow a fifth-moment `magga`.
 
-36\. **At the time of the attainment of cessation**: only non-returners and those whose outflows are destroyed attain cessation, so upon emerging either non-returner fruit or liberated-state fruit arises once appropriately.
+36\. **At the time of the attainment of `nirodha`**: only non-returners and those whose outflows are destroyed attain `nirodha`, so upon emerging either non-returner fruit or liberated-state fruit arises once appropriately.
 
-38\. **In an attainment process**: in both mental-disposition attainment and fruit attainment, impulsions can continue even for a day and night.
+38\. **In an attainment process**: in both mental-disposition attainment and fruit attainment, `javana`s can continue even for a day and night.
 
-*The explanation of the regulation of impulsion is concluded.*
+*The explanation of the regulation of `javana` is concluded.*
 
 #### Explanation of the Division of Persons
 
-40\. To show the process minds arising in the twelve persons (four untrained: two-rooted, happy-destiny rootless, misery rootless, three-rooted; and eight liberated: four path-standers and four fruit-standers), he first states the excluded minds. Two-rooted and rootless persons have `vipākāvaraṇa` (**resultant-obstruction**), so they cannot attain absorption or the liberated state (hence no functional impulsions).
+40\. To show the process minds arising in the twelve persons (four untrained: two-rooted, happy-destiny rootless, misery rootless, three-rooted; and eight liberated: four path-standers and four fruit-standers), he first states the excluded minds. Two-rooted and rootless persons have `vipākāvaraṇa` (**resultant-obstruction**), so they cannot attain absorption or the liberated state (hence no functional `javana`s).
 
 41\. Though rootless persons in a happy destiny can have two-rooted registration through different action (Paṭṭh. 3.1.102), neither they nor two-rooted persons have three-rooted registration because of the dullness of their root-relinking (*Paramatthavinicchaya* 271).
 
-45\. **Trainees** (stream-enterers and once-returners) have abandoned self-view and doubt by the first path, so they lack wrong-view and doubt impulsions as well as functional impulsions.
+45\. **Trainees** (stream-enterers and once-returners) have abandoned self-view and doubt by the first `magga`, so they lack wrong-view and doubt `javana`s as well as functional `javana`s.
 
-46\. **Non-returners** lack aversion impulsions as well.
+46\. **Non-returners** lack aversion `javana`s as well.
 
-47\. **Supramundane impulsions**: each arises solely for its own respective liberated person.
+47\. **`lokuttara` `javana`s**: each arises solely for its own respective liberated person.
 
 48\. **Non-trainees** (those whose outflows are destroyed) in the sense-sphere have **forty-four** process minds (twenty-three sense-sphere resultants, twenty functionals, liberated-state fruit). **Trainees** in general have **fifty-six** (specifically fifty-one for stream-enterers and once-returners, forty-nine for non-returners). **The remaining** (four untrained persons) in general have **fifty-four** (specifically fifty-four for three-rooted, forty-one for two-rooted and happy-destiny rootless, thirty-seven for misery rootless).
 
@@ -1091,11 +1150,11 @@ Surely when visible form strikes a sensitivity, only what depends on that sensit
 
 49\. **In the sense-sphere plane**, all eighty process minds (excluding the nine process-freed exalted resultants) are found appropriately.
 
-54\. **In the form-sphere plane**, **sixty-four** (excluding twenty-five: two aversion, eight great-resultant registrations, six nose/tongue/body consciousnesses, and nine process-freed). **In the formless-sphere plane**, **forty-two** (twenty-six limited impulsions, eight formless impulsions, seven supramundane impulsions, and mind-door adverting). Some argue for sixty in the form-sphere by excluding unwholesome resultants, but since Brahmās can still see or hear undesirable sense-sphere objects when looking at this `Dhammānusāraṇī` (world), sixty-four is stated here.
+54\. **In the form-sphere plane**, **sixty-four** (excluding twenty-five: two aversion, eight great-resultant registrations, six nose/tongue/body consciousnesses, and nine process-freed). **In the formless-sphere plane**, **forty-two** (twenty-six limited `javana`s, eight formless `javana`s, seven `lokuttara` `javana`s, and mind-door `āvajjana`). Some argue for sixty in the form-sphere by excluding unwholesome resultants, but since Brahmās can still see or hear undesirable sense-sphere objects when looking at this `Dhammānusāraṇī` (world), sixty-four is stated here.
 
 *The explanation of the division of planes is concluded.*
 
-55\. **For as long as life lasts**: uninterruptedly from the mind-door process of delight in existence after relinking until passing away, provided there is no attainment of cessation.
+55\. **For as long as life lasts**: uninterruptedly from the mind-door process of delight in existence after relinking until passing away, provided there is no attainment of `nirodha`.
 
 *Thus in the Abhidhammatthavibhāvinī, the explanation of the Abhidhammatthasaṅgaha,*
 *the explanation of the Chapter on the Cognitive Process is concluded.*

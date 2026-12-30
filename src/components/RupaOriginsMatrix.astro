@@ -1,0 +1,198 @@
+---
+// Complete 28 Rūpas × 4 Origins (Samuṭṭhāna) & Binary Classifications Matrix
+// Verified totals: Kamma=18, Citta=15, Utu=13, Āhāra=12; Concrete=18, Gross=12, Internal=5, Faculty=8, Inseparable=8
+interface RupaRow {
+  n: number;
+  group: string;
+  pali: string;
+  gloss: string;
+  k: boolean;
+  c: boolean;
+  u: boolean;
+  a: boolean;
+  concrete: boolean;
+  gross: boolean;
+  internal: boolean;
+  faculty: boolean;
+  insep: boolean;
+}
+
+const RUPAS: RupaRow[] = [
+  // 4 Mahābhūta
+  { n: 1, group: 'Mahābhūta (4)', pali: 'pathavī', gloss: 'Earth (solidity)', k: true, c: true, u: true, a: true, concrete: true, gross: true, internal: false, faculty: false, insep: true },
+  { n: 2, group: 'Mahābhūta (4)', pali: 'āpo', gloss: 'Water (cohesion)', k: true, c: true, u: true, a: true, concrete: true, gross: false, internal: false, faculty: false, insep: true },
+  { n: 3, group: 'Mahābhūta (4)', pali: 'tejo', gloss: 'Fire (heat)', k: true, c: true, u: true, a: true, concrete: true, gross: true, internal: false, faculty: false, insep: true },
+  { n: 4, group: 'Mahābhūta (4)', pali: 'vāyo', gloss: 'Wind (motion)', k: true, c: true, u: true, a: true, concrete: true, gross: true, internal: false, faculty: false, insep: true },
+  // 5 Pasāda
+  { n: 5, group: 'Pasāda (5)', pali: 'cakkhu', gloss: 'Eye sensitivity', k: true, c: false, u: false, a: false, concrete: true, gross: true, internal: true, faculty: true, insep: false },
+  { n: 6, group: 'Pasāda (5)', pali: 'sota', gloss: 'Ear sensitivity', k: true, c: false, u: false, a: false, concrete: true, gross: true, internal: true, faculty: true, insep: false },
+  { n: 7, group: 'Pasāda (5)', pali: 'ghāna', gloss: 'Nose sensitivity', k: true, c: false, u: false, a: false, concrete: true, gross: true, internal: true, faculty: true, insep: false },
+  { n: 8, group: 'Pasāda (5)', pali: 'jivhā', gloss: 'Tongue sensitivity', k: true, c: false, u: false, a: false, concrete: true, gross: true, internal: true, faculty: true, insep: false },
+  { n: 9, group: 'Pasāda (5)', pali: 'kāya', gloss: 'Body sensitivity', k: true, c: false, u: false, a: false, concrete: true, gross: true, internal: true, faculty: true, insep: false },
+  // 4 Gocara
+  { n: 10, group: 'Gocara (4)', pali: 'rūpa', gloss: 'Visible form', k: true, c: true, u: true, a: true, concrete: true, gross: true, internal: false, faculty: false, insep: true },
+  { n: 11, group: 'Gocara (4)', pali: 'sadda', gloss: 'Sound', k: false, c: true, u: true, a: false, concrete: true, gross: true, internal: false, faculty: false, insep: false },
+  { n: 12, group: 'Gocara (4)', pali: 'gandha', gloss: 'Odour', k: true, c: true, u: true, a: true, concrete: true, gross: true, internal: false, faculty: false, insep: true },
+  { n: 13, group: 'Gocara (4)', pali: 'rasa', gloss: 'Taste', k: true, c: true, u: true, a: true, concrete: true, gross: true, internal: false, faculty: false, insep: true },
+  // 2 Bhāva, Hadaya, Jīvita, Āhāra
+  { n: 14, group: 'Bhāva (2)', pali: 'itthatta', gloss: 'Femininity', k: true, c: false, u: false, a: false, concrete: true, gross: false, internal: false, faculty: true, insep: false },
+  { n: 15, group: 'Bhāva (2)', pali: 'purisatta', gloss: 'Masculinity', k: true, c: false, u: false, a: false, concrete: true, gross: false, internal: false, faculty: true, insep: false },
+  { n: 16, group: 'Hadaya (1)', pali: 'hadayavatthu', gloss: 'Heart-base', k: true, c: false, u: false, a: false, concrete: true, gross: false, internal: false, faculty: false, insep: false },
+  { n: 17, group: 'Jīvita (1)', pali: 'jīvitindriya', gloss: 'Material life faculty', k: true, c: false, u: false, a: false, concrete: true, gross: false, internal: false, faculty: true, insep: false },
+  { n: 18, group: 'Āhāra (1)', pali: 'kabaḷīkārāhāra', gloss: 'Nutritive essence (oja)', k: true, c: true, u: true, a: true, concrete: true, gross: false, internal: false, faculty: false, insep: true },
+  // 10 Anipphanna
+  { n: 19, group: 'Pariccheda (1)', pali: 'ākāsadhātu', gloss: 'Space element*', k: true, c: true, u: true, a: true, concrete: false, gross: false, internal: false, faculty: false, insep: false },
+  { n: 20, group: 'Viññatti (2)', pali: 'kāyaviññatti', gloss: 'Bodily intimation', k: false, c: true, u: false, a: false, concrete: false, gross: false, internal: false, faculty: false, insep: false },
+  { n: 21, group: 'Viññatti (2)', pali: 'vacīviññatti', gloss: 'Vocal intimation', k: false, c: true, u: false, a: false, concrete: false, gross: false, internal: false, faculty: false, insep: false },
+  { n: 22, group: 'Vikāra (3)', pali: 'lahutā', gloss: 'Lightness', k: false, c: true, u: true, a: true, concrete: false, gross: false, internal: false, faculty: false, insep: false },
+  { n: 23, group: 'Vikāra (3)', pali: 'mudutā', gloss: 'Malleability', k: false, c: true, u: true, a: true, concrete: false, gross: false, internal: false, faculty: false, insep: false },
+  { n: 24, group: 'Vikāra (3)', pali: 'kammaññatā', gloss: 'Workability', k: false, c: true, u: true, a: true, concrete: false, gross: false, internal: false, faculty: false, insep: false },
+  { n: 25, group: 'Lakkhaṇa (4)', pali: 'upacaya', gloss: 'Production', k: false, c: false, u: false, a: false, concrete: false, gross: false, internal: false, faculty: false, insep: false },
+  { n: 26, group: 'Lakkhaṇa (4)', pali: 'santati', gloss: 'Continuity', k: false, c: false, u: false, a: false, concrete: false, gross: false, internal: false, faculty: false, insep: false },
+  { n: 27, group: 'Lakkhaṇa (4)', pali: 'jaratā', gloss: 'Decay', k: false, c: false, u: false, a: false, concrete: false, gross: false, internal: false, faculty: false, insep: false },
+  { n: 28, group: 'Lakkhaṇa (4)', pali: 'aniccatā', gloss: 'Impermanence', k: false, c: false, u: false, a: false, concrete: false, gross: false, internal: false, faculty: false, insep: false },
+];
+
+const count = (fn: (r: RupaRow) => boolean) => RUPAS.filter(fn).length;
+---
+
+<div class="rupa-matrix-wrap not-content" tabindex="0" role="region" aria-label="28 Material Forms by Four Origins and Classifications">
+  <table class="rupa-matrix">
+    <thead>
+      <tr>
+        <th rowspan="2" class="rm-left"># &amp; Rūpa (Form)</th>
+        <th rowspan="2" class="rm-left">Group</th>
+        <th colspan="4">Four Origins (Samuṭṭhāna)</th>
+        <th colspan="5">Abhidhamma Classifications (Rūpavibhāga)</th>
+      </tr>
+      <tr>
+        <th title="Kamma-born (18)">Kamma</th>
+        <th title="Citta-born (15)">Citta</th>
+        <th title="Utu / Temperature-born (13)">Utu</th>
+        <th title="Āhāra / Nutriment-born (12)">Āhāra</th>
+        <th title="Nipphanna (18 concrete)">Concrete</th>
+        <th title="Oḷārika / Sappaṭigha (12 gross)">Gross</th>
+        <th title="Ajjhattika (5 internal)">Internal</th>
+        <th title="Indriya (8 faculties)">Faculty</th>
+        <th title="Avinibbhoga (8 inseparables)">Insep.</th>
+      </tr>
+    </thead>
+    <tbody>
+      {RUPAS.map((r) => (
+        <tr class={r.concrete ? '' : 'rm-nonconcrete'}>
+          <th class="rm-left">{r.n}. <code>{r.pali}</code> ({r.gloss})</th>
+          <td class="rm-group">{r.group}</td>
+          <td class={r.k ? 'rm-hit rm-k' : ''}>{r.k ? '■' : ''}</td>
+          <td class={r.c ? 'rm-hit rm-c' : ''}>{r.c ? '■' : ''}</td>
+          <td class={r.u ? 'rm-hit rm-u' : ''}>{r.u ? '■' : ''}</td>
+          <td class={r.a ? 'rm-hit rm-a' : ''}>{r.a ? '■' : ''}</td>
+          <td class={r.concrete ? 'rm-yes' : ''}>{r.concrete ? '✓' : ''}</td>
+          <td class={r.gross ? 'rm-yes' : ''}>{r.gross ? '✓' : ''}</td>
+          <td class={r.internal ? 'rm-yes' : ''}>{r.internal ? '✓' : ''}</td>
+          <td class={r.faculty ? 'rm-yes' : ''}>{r.faculty ? '✓' : ''}</td>
+          <td class={r.insep ? 'rm-yes' : ''}>{r.insep ? '✓' : ''}</td>
+        </tr>
+      ))}
+    </tbody>
+    <tfoot>
+      <tr>
+        <th colspan="2" class="rm-left">Total (out of 28 Rūpas)</th>
+        <td>{count((r) => r.k)}</td>
+        <td>{count((r) => r.c)}</td>
+        <td>{count((r) => r.u)}</td>
+        <td>{count((r) => r.a)}</td>
+        <td>{count((r) => r.concrete)}</td>
+        <td>{count((r) => r.gross)}</td>
+        <td>{count((r) => r.internal)}</td>
+        <td>{count((r) => r.faculty)}</td>
+        <td>{count((r) => r.insep)}</td>
+      </tr>
+    </tfoot>
+  </table>
+  <p class="rm-note">*<strong>Space (<code>ākāsadhātu</code>)</strong> is counted among the 4 origin totals (18 / 15 / 13 / 12) as the delimitation between groups, but neither space nor the 4 characteristics (<code>lakkhaṇarūpa</code>, which have 0 origins) enter as constituents of the 21 <code>kalāpa</code>s. Tangible object (<code>phoṭṭhabba</code>) consists of the 3 gross elements (<code>pathavī</code>, <code>tejo</code>, <code>vāyo</code>).</p>
+</div>
+
+<style is:global>
+.rupa-matrix-wrap {
+  overflow: auto;
+  max-block-size: 72vh;
+  margin: 1.25rem 0 1.5rem;
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 0.5rem;
+  background: var(--sl-color-bg);
+  font-family: var(--sl-font);
+  color: var(--sl-color-text);
+}
+.rupa-matrix {
+  display: table;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.76rem;
+  line-height: 1.28;
+  margin: 0;
+}
+.rupa-matrix th,
+.rupa-matrix td {
+  border-right: 1px solid var(--sl-color-hairline);
+  border-bottom: 1px solid var(--sl-color-hairline);
+  padding: 0.28rem 0.45rem;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.rupa-matrix thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 3;
+}
+.rupa-matrix thead th,
+.rupa-matrix tfoot th,
+.rupa-matrix tfoot td {
+  background: var(--sl-color-bg-nav);
+  color: var(--sl-color-white);
+  font-weight: 600;
+}
+.rupa-matrix tfoot {
+  position: sticky;
+  inset-block-end: 0;
+  z-index: 2;
+}
+.rupa-matrix .rm-left {
+  text-align: left;
+  font-weight: 500;
+}
+.rupa-matrix thead .rm-left,
+.rupa-matrix tfoot .rm-left {
+  font-weight: 700;
+}
+.rupa-matrix .rm-group {
+  text-align: left;
+  color: var(--sl-color-gray-2);
+  font-size: 0.72rem;
+}
+.rupa-matrix tr.rm-nonconcrete th,
+.rupa-matrix tr.rm-nonconcrete td {
+  background: color-mix(in srgb, var(--sl-color-bg-nav) 45%, var(--sl-color-bg));
+}
+.rupa-matrix td.rm-hit { font-weight: 700; }
+.rupa-matrix td.rm-hit.rm-k { color: #dc2626; background: color-mix(in srgb, #dc2626 14%, transparent); }
+.rupa-matrix td.rm-hit.rm-c { color: #2563eb; background: color-mix(in srgb, #2563eb 14%, transparent); }
+.rupa-matrix td.rm-hit.rm-u { color: #d97706; background: color-mix(in srgb, #d97706 14%, transparent); }
+.rupa-matrix td.rm-hit.rm-a { color: #16a34a; background: color-mix(in srgb, #16a34a 14%, transparent); }
+.rupa-matrix td.rm-yes { font-weight: 700; color: var(--sl-color-accent-high); }
+.rupa-matrix code {
+  font-size: 0.74rem;
+  background: transparent;
+  padding: 0;
+}
+.rm-note {
+  margin: 0;
+  padding: 0.55rem 0.75rem;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: var(--sl-color-gray-2);
+  background: var(--sl-color-bg-nav);
+  border-top: 1px solid var(--sl-color-hairline);
+}
+</style>
