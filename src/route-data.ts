@@ -102,20 +102,39 @@ const ABHIDHAMMA_ORDER = [
 	"Patthana",
 ];
 
-function reorderAbhidhammaSidebar(sidebar: StarlightRouteData["sidebar"]) {
-	const abhidhamma = sidebar.find((entry) => entry.type === "group" && entry.label === "Abhidhamma");
+type SidebarEntry = StarlightRouteData["sidebar"][number];
+type SidebarLink = Extract<SidebarEntry, { type: "link" }>;
+
+function flattenSidebarLinks(entries: SidebarEntry[]): SidebarLink[] {
+	return entries.flatMap((entry) => (entry.type === "group" ? flattenSidebarLinks(entry.entries) : [entry]));
+}
+
+function reorderAbhidhammaSidebar(route: StarlightRouteData) {
+	const abhidhamma = route.sidebar.find((entry) => entry.type === "group" && entry.label === "Abhidhamma");
 	if (!abhidhamma || abhidhamma.type !== "group") return;
-	const rank = (entry: StarlightRouteData["sidebar"][number]) => {
+	const rank = (entry: SidebarEntry) => {
 		if (entry.type !== "group") return -1;
 		const idx = ABHIDHAMMA_ORDER.indexOf(entry.label);
 		return idx === -1 ? ABHIDHAMMA_ORDER.length : idx;
 	};
 	abhidhamma.entries.sort((a, b) => rank(a) - rank(b) || a.label.localeCompare(b.label));
+
+	// Recompute prev/next pagination from the reordered sidebar, preserving any explicit frontmatter overrides.
+	const links = flattenSidebarLinks(route.sidebar);
+	const currentIndex = links.findIndex((link) => link.isCurrent);
+	if (currentIndex === -1) return;
+	const { prev, next } = route.entry.data;
+	if (prev === undefined || prev === true) {
+		route.pagination.prev = links[currentIndex - 1];
+	}
+	if (next === undefined || next === true) {
+		route.pagination.next = links[currentIndex + 1];
+	}
 }
 
 export const onRequest = defineRouteMiddleware(async (context) => {
 	const route = context.locals.starlightRoute;
-	reorderAbhidhammaSidebar(route.sidebar);
+	reorderAbhidhammaSidebar(route);
 	const site = context.site;
 	if (!site || route.id === "404") return;
 	const home = new URL(import.meta.env.BASE_URL, site);
