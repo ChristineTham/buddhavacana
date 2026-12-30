@@ -25,7 +25,7 @@
   "dependencies": {
     "@astrojs/starlight": "0.43.4",
     "@floating-ui/dom": "^1.8.1",
-    "astro": "7.5.3",
+    "astro": "7.5.5",
     "d3-drag": "^3.0.1",
     "d3-force": "^3.0.1",
     "d3-selection": "^3.0.1",

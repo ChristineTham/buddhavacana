@@ -1,0 +1,1582 @@
+---
+title: "Pakiṇṇaka — Miscellaneous Compendium"
+description: "Chapter 3 of the *Abhidhammatthasaṅgaha* (*Pakiṇṇakapariccheda*) and its *Abhidhammatthavibhāvinīṭīkā* sub-commentary, classifying minds and mental factors by six miscellaneous categories: feeling, root, function, door, object, and physical base."
+sidebar:
+  label: "3 Pakiṇṇaka"
+  order: 422
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+
+Chapter 3 of the *Abhidhammatthasaṅgaha* (*Pakiṇṇakapariccheda*) and its *Abhidhammatthavibhāvinīṭīkā* sub-commentary, classifying minds and mental factors by six miscellaneous categories: feeling, root, function, door, object, and physical base.
+
+## Structural Overview (`Pakiṇṇaka` — 6 Miscellaneous Compendiums)
+
+Chapter 3 cross-cuts all 89 `citta`s and 52 `cetasika`s along six operational axes: `vedanā` (feeling), `hetu` (roots), `kicca` (functions), `dvāra` (doors), `ālambaṇa` (objects), and `vatthu` (physical bases).
+
+```mermaid
+flowchart TB
+    PK["Pakiṇṇakapariccheda (6 Compendiums)"]
+    PK --> V["1. Vedanāsaṅgaha (5 Feelings)"]
+    PK --> H["2. Hetusaṅgaha (6 Roots)"]
+    PK --> K["3. Kiccasaṅgaha (14 Functions / 10 Stages)"]
+    PK --> D["4. Dvārasaṅgaha (6 Doors)"]
+    PK --> A["5. Ālambaṇasaṅgaha (6 Objects)"]
+    PK --> B["6. Vatthusaṅgaha (6 Physical Bases)"]
+
+    V --> V1["Sukha · Dukkha · Somanassa · Domanassa · Upekkhā"]
+    H --> H1["3 Unwholesome · 3 Beautiful"]
+    K --> K1["Paṭisandhi → Bhavaṅga → Process → Cuti"]
+    D --> D1["5 Physical Doors + Mind-Door"]
+    A --> A1["5 Sense Objects + Dhammārammaṇa"]
+    B --> B1["5 Sense Sensitivities + Hadayavatthu"]
+```
+
+```mermaid
+---
+config:
+  sankey:
+    width: 850
+    height: 680
+---
+sankey-beta
+
+Pakinnaka (6 Compendiums),1 Vedana (Feeling),5
+Pakinnaka (6 Compendiums),2 Hetu (Roots),6
+Pakinnaka (6 Compendiums),3 Kicca (Functions),14
+Pakinnaka (6 Compendiums),4 Dvara (Doors),6
+Pakinnaka (6 Compendiums),5 Alambana (Objects),6
+Pakinnaka (6 Compendiums),6 Vatthu (Bases),6
+1 Vedana (Feeling),Bodily Pleasure and Pain,2
+1 Vedana (Feeling),Mental Gladness and Displeasure,2
+1 Vedana (Feeling),Equanimity (Upekkha),1
+2 Hetu (Roots),Unwholesome Roots,3
+2 Hetu (Roots),Beautiful Roots,3
+3 Kicca (Functions),Life-Cycle Functions,3
+3 Kicca (Functions),Five-Door Process Functions,7
+3 Kicca (Functions),Mind-Door and Impulsion Functions,4
+4 Dvara (Doors),Physical Sense Doors,5
+4 Dvara (Doors),Mind Door (Manodvara),1
+5 Alambana (Objects),Physical Sense Objects,5
+5 Alambana (Objects),Mental Object (Dhammarammana),1
+6 Vatthu (Bases),Physical Sense Bases,5
+6 Vatthu (Bases),Heart-Base (Hadayavatthu),1
+```
+
+### Summary of the Six `Pakiṇṇaka` Compendiums
+
+| Compendium (`term` (gloss)) | Factor Count | Breakdown & Distribution Across 89 `Citta`s |
+| :--- | :---: | :--- |
+| `Vedanāsaṅgaha` (Feeling) | 3 / 5 | `somanassa` (62), `upekkhā` (55), `domanassa` (2), `sukha` (1), `dukkha` (1) [across 121 `citta`s] |
+| `Hetusaṅgaha` (Roots) | 6 | 3 `akusala` (`lobha`, `dosa`, `moha`) & 3 `sobhana` (`alobha`, `adosa`, `amoha`); 18 rootless, 2 single-root, 22 two-root, 47 three-root |
+| `Kiccasaṅgaha` (Functions) | 14 (10 stages) | `paṭisandhi` (relinking), `bhavaṅga` (life-continuum), `āvajjana` (adverting), 5 sense-cognitions, `sampaṭicchana` (receiving), `santīraṇa` (investigating), `voṭṭhapana` (determining), `javana` (impulsion), `tadārammaṇa` (registration), `cuti` (passing away) |
+| `Dvārasaṅgaha` (Doors) | 6 | Eye, ear, nose, tongue, body (`pañcadvāra`), and `manodvāra` (mind-door = `bhavaṅga`); 19 `dvāravimutta` (door-free) minds |
+| `Ālambaṇasaṅgaha` (Objects) | 6 | Visible form, sound, odour, taste, tangible, and `dhammārammaṇa` (mental objects: subtle `rūpa`, `citta`, `cetasika`, `nibbāna`, `paññatti`) |
+| `Vatthusaṅgaha` (Bases) | 6 | Five physical sense sensitivities + `hadayavatthu` (heart-base); 43 minds depend strictly on a base, 42 sometimes, 4 formless `vipāka` never |
+
+## Root Text (*Abhidhammatthasaṅgaha*)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+Fifty-three phenomena of mind and mental factors, associated according to fitness by own-nature—now their compendium is appropriately set out purely by way of mind-arisings, according to feeling, root, function, door, object, and base.
+
+There, in the compendium of `vedanā` (feeling) first, feeling is threefold: pleasure, suffering, and neither-pain-nor-pleasure; by division into bodily pleasure, bodily pain, `somanassa` (gladness), `domanassa` (displeasure), and `upekkhā` (equanimity), however, it is fivefold.
+
+This is the compendium by way of mind-arisings.
+
+#### `Vedanāsaṅgaho` (Compendium of Feeling)
+
+Therein, in the `vedanāsaṅgaha` (compendium of feeling) first, `vedanā` (feeling) is threefold: `sukha` (bodily pleasure), `dukkha` (bodily pain), and `adukkhamasukha` (neither-pain-nor-pleasure). By analysis, however, it is fivefold: `sukha` (bodily pleasure), `dukkha` (bodily pain), `somanassa` (mental gladness), `domanassa` (mental displeasure), and `upekkhā` (equanimity).
+
+There, wholesome-resultant body-consciousness accompanied by pleasure is one alone; likewise unwholesome-resultant accompanied by pain.
+
+`Cittāni` (Minds) accompanied by gladness, however, are sixty-two kinds: eighteen `kāmāvacara` (sense-sphere) minds accompanied by gladness—namely four `lobha` (greed)-rooted, twelve sense-sphere mind, and two (pleasure-investigating and smile-producing)—and forty-four exalted and `lokuttara` (supramundane) minds reckoned as the first, second, third, and fourth `jhāna` (mental dispositions).
+
+`citta` (Minds) accompanied by displeasure, however, are solely the two minds associated with aversion.
+
+All the remaining fifty-five are solely minds accompanied by `upekkhā` (equanimity).
+
+Pleasure, pain, and equanimity—there feeling is threefold.
+
+By division into gladness and displeasure, it is fivefold.
+
+Pleasure stands in one, pain in one, and displeasure in two.
+
+Gladness in sixty-two, and the other in fifty-five.
+
+#### `Hetusaṅgaho` (Compendium of Roots)
+
+In the compendium of roots, roots are sixfold: greed, hatred, delusion, non-greed, non-hatred, and non-delusion.
+
+There, by way of five-door adverting, the twofold fivefold consciousness, receiving, investigating, determining, and smile-producing, there are eighteen `ahetuka` (rootless) minds.
+
+All the remaining seventy-one minds are exclusively rooted.
+
+Among those too, the two minds of sheer delusion are one-rooted.
+
+The remaining ten `akusala` (unwholesome) minds and the twelve `kāmāvacara` (sense-sphere) minds dissociated from knowledge make twenty-two two-rooted minds.
+
+The twelve sense-sphere minds associated with knowledge and the thirty-five exalted and `lokuttara` (supramundane) minds make forty-seven three-rooted minds.
+
+Greed, hatred, and delusion.
+
+Are the three unwholesome roots;  
+non-greed, non-hatred, and non-delusion  
+are likewise `kusala` (wholesome) and indeterminate.
+
+Eighteen are reckoned as rootless, two as one-rooted, twenty-two as two-rooted, and forty-seven as three-rooted.
+
+#### `Kiccasaṅgaho` (Compendium of Functions)
+
+In the compendium of functions, functions are fourteenfold: `paṭisandhi` (relinking), `bhavaṅga` (life-continuum), adverting, seeing, hearing, smelling, tasting, touching, receiving, investigating, determining, `javana` (impulsion), `tadārammaṇa` (registration), and `cuti` (passing away).
+
+By way of the stages of relinking, life-continuum, adverting, fivefold consciousness, and so on, however, their division of stages should be understood as tenfold.
+
+There, nineteen minds—the two investigating minds accompanied by `upekkhā` (equanimity), the eight great resultants, and the nine `rūpāvacara` (form-sphere) and `arūpāvacara` (formless-sphere) resultants—perform the functions of relinking, life-continuum, and passing away.
+
+Two perform the function of adverting.
+
+Likewise two each perform the functions of seeing, hearing, smelling, tasting, touching, and receiving.
+
+Three perform the function of investigating.
+
+Mind-door adverting itself accomplishes the function of determining at the five doors.
+
+Fifty-five `kusala` (wholesome), `akusala` (unwholesome), `phala` (fruit), and `kiriya` (functional) minds excluding the pair of advertings perform the function of impulsion.
+
+Eleven—the eight great resultants and the triad of investigating minds—perform the function of registration.
+
+Among these, the two investigating minds accompanied by equanimity perform five functions: relinking, life-continuum, passing away, registration, and investigating.
+
+The eight great resultants perform four functions: relinking, life-continuum, passing away, and registration.
+
+The nine exalted resultants perform three functions: relinking, life-continuum, and passing away.
+
+Gladness-investigating performs two functions: investigating and registration.
+
+Likewise determining performs two functions: determining and adverting.
+
+All the remaining—impulsion, the mind-component triad, and the twofold fivefold consciousness—perform one function each as appropriate.
+
+Relinking and the rest are fourteen by division of function.
+
+Mind-arisings are illustrated as tenfold by division of stage.
+
+Sixty-eight, two, nine, eight, and two in order.
+
+Should be specified as having the stages of one, two, three, four, and five functions.
+
+#### `Dvārasaṅgaho` (Compendium of Doors)
+
+In the compendium of doors, doors are sixfold: eye-door, ear-door, nose-door, tongue-door, body-door, and mind-door.
+
+There, the eye itself is the eye-door.
+
+Likewise the ear and the rest are the ear-door and so on.
+
+The mind-door, however, is called the `bhavaṅga` (life-continuum).
+
+There, forty-six minds arise appropriately at the eye-door by way of five-door adverting, eye-consciousness, receiving, investigating, determining, `kāmāvacara` (sense-sphere) `javana` (impulsion), and `tadārammaṇa` (registration); likewise at the ear-door and the rest there are forty-six each by way of five-door adverting, ear-consciousness, and so on—thus in all ways fifty-four sense-sphere minds alone occur at the five doors.
+
+At the mind-door, however, there are sixty-seven minds by way of mind-door adverting, fifty-five impulsions, and registration.
+
+Nineteen are door-freed by way of `paṭisandhi` (relinking), life-continuum, and `cuti` (passing away).
+
+Among these, thirty-six—the ten fivefold consciousnesses and the twenty-six exalted and `lokuttara` (supramundane) impulsions—are appropriately one-door minds.
+
+The mind-component triad is five-door.
+
+Pleasure-investigating, determining, and sense-sphere impulsions are six-door minds.
+
+Investigating accompanied by `upekkhā` (equanimity) and the great resultants are both six-door and door-freed.
+
+Exalted resultants are exclusively door-freed.
+
+One-door minds, five- and six-door minds.
+
+Six-door-and-door-freed minds, and those completely freed from doors.
+
+—thirty-six, three, thirty-one, ten, and nine in order—one should illustrate fivefold.  
+#### `Ālambaṇasaṅgaho` (Compendium of Objects)
+
+In the compendium of objects, objects are sixfold: visible-form object, sound object, odour object, taste object, tangible object, and phenomenon object.
+
+There, visible `rūpaṁ` (form) itself is the visible-form object; likewise sound and the rest are the sound object and so on.
+
+The phenomenon object, however, is included sixfold by way of sensitivity, subtle form, mind, `cetasika` (mental factor), `nibbāna` (extinguishment), and `paññatti` (informational concept).
+
+There, for all eye-door minds, visible form alone is the object, and that is present; likewise for ear-door minds and the rest, sound and so on, and those are solely present.
+
+For mind-door minds, however, all six kinds—present, past, future, and timeless—are objects appropriately.
+
+And for the door-freed minds reckoned as `paṭisandhi` (relinking), `bhavaṅga` (life-continuum), and `cuti` (passing away), all six kinds as possible—mostly grasped at the six doors in the previous `bhava` (existence), present, past, or an informational concept—termed `kamma` (action), sign of action, or sign of destiny, are the object.
+
+Among these, eye-consciousness and the rest have respectively one object each beginning with visible form.
+
+The mind-component triad has the five objects beginning with visible form.
+
+The remaining `kāmāvacara` (sense-sphere) resultants and the smile-producing mind have in all ways solely sense-sphere objects.
+
+The `akusala` (unwholesome) minds and the sense-sphere impulsions dissociated from knowledge have all objects excluding the `lokuttara` (supramundane).
+
+Sense-sphere `kusala` (wholesome) minds associated with knowledge and wholesome `abhiññā` (experiential understanding) reckoned as the fifth `jhāna` (mental disposition) have all objects excluding the liberated-state `magga` (path) and fruit.
+
+Sense-sphere `kiriya` (functional) minds associated with knowledge, functional direct-knowledge, and determining have in all ways all objects.
+
+Among the formless minds, the second and fourth have exalted objects.
+
+All the remaining exalted minds have informational concepts as objects.
+
+Supramundane minds have extinguishment as object.
+
+Twenty-five on the limited, six minds on the exalted.
+
+Twenty-one on conventions, eight on the sphere of extinguishment.
+
+Twenty on what is free from the unsurpassed, five on what excludes the highest path and fruit, and six on all—there the compendium is sevenfold.  
+#### `Vatthusaṅgaho` (Compendium of Bases)
+
+In the compendium of bases, bases are sixfold: eye, ear, nose, tongue, body, and `hadayavatthu` (heart-base).
+
+All of these are found in the sense-world.
+
+In the form-world, however, the triad beginning with nose does not exist.
+
+In the formless-world, none of them exist at all.
+
+There, the five `viññāṇa` (consciousness) `dhātu` (components) occur invariably depending solely on the five sensitivity bases respectively.
+
+The mind-component reckoned as five-door adverting and receiving occurs solely depending on the heart.
+
+Among the remaining reckoned as mind-consciousness component, investigating, great resultants, the pair of `paṭigha` (aversion) minds, the `paṭhamamagga` (first path), smile-producing, and `rūpāvacara` (form-sphere) minds occur solely depending on the heart.
+
+The remaining `kusala` (wholesome), `akusala` (unwholesome), `kiriya` (functional), and unsurpassed minds occur either depending on it or not depending on it.
+
+Formless resultants occur solely without depending on the heart.
+
+Seven components are reckoned as depending on six bases in the `kāmāvacara` (sense-sphere), four depending on three bases in the form-sphere, and one component without base in the `arūpāvacara` (formless-sphere).
+
+Thus without base dependent (on) in the formless component one dependent (on) reckoned.
+
+Forty-three arise depending on a base, forty-two.
+
+Depending and not depending, and the formless resultants not depending.
+
+Thus in the Abhidhammatthasaṅgaha.
+
+Ends the third chapter, entitled the Analysis of the Compendium of the Miscellaneous.
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+1\. Sampayuttā yathāyogaṃ, tepaññāsa sabhāvato.
+
+Cittacetasikā dhammā, tesaṃ dāni yathārahaṃ.
+
+2\. Vedanāhetuto kiccadvārālambaṇavatthuto.
+
+Cittuppādavaseneva, saṅgaho nāma nīyate.
+
+#### Vedanāsaṅgaho
+
+3\. Tattha **vedanāsaṅgahe** tāva tividhā vedanā sukhaṃ dukkhaṃ adukkhamasukhā ceti, sukhaṃ dukkhaṃ somanassaṃ domanassaṃ upekkhāti ca bhedena pana pañcadhā hoti.
+
+4\. Tattha sukhasahagataṃ kusalavipākaṃ kāyaviññāṇamekameva, tathā dukkhasahagataṃ akusalavipākaṃ.
+
+5\. Somanassasahagatacittāni pana lobhamūlāni cattāri, dvādasa kāmāvacarasobhanāni, sukhasantīraṇahasanāni ca dveti aṭṭhārasa kāmāvacarasomanassasahagatacittāni ceva paṭhamadutiyatatiyacatutthajjhānasaṅkhātāni catucattālīsa mahaggatalokuttaracittāni ceti dvāsaṭṭhividhāni bhavanti.
+
+6\. Domanassasahagatacittāni pana dve paṭighasampayuttacittāneva.
+
+7\. Sesāni sabbānipi pañcapaññāsa upekkhāsahagatacittānevāti.
+
+8\. Sukhaṃ dukkhamupekkhāti, tividhā tattha vedanā.
+
+Somanassaṃ domanassamitibhedena pañcadhā.
+
+9\. Sukhamekattha dukkhañca, domanassaṃ dvaye ṭhitaṃ.
+
+Dvāsaṭṭhīsu somanassaṃ, pañcapaññāsaketarā.
+
+#### Hetusaṅgaho
+
+10\. **Hetusaṅgahe** hetū nāma lobho doso moho alobho adoso amoho cāti chabbidhā bhavanti.
+
+11\. Tattha pañcadvārāvajjanadvipañcaviññāṇasampaṭicchanasantīraṇavoṭṭhabbanahasanavasena ahetukacittāni nāma.
+
+12\. Sesāni sabbānipi ekasattati cittāni sahetukāneva.
+
+13\. Tatthāpi dve momūhacittāni ekahetukāni.
+
+14\. Sesāni dasa akusalacittāni ceva ñāṇavippayuttāni dvādasa kāmāvacarasobhanāni ceti dvāvīsati dvihetukacittāni.
+
+15\. Dvādasa ñāṇasampayuttakāmāvacarasobhanāni ceva pañcatiṃsa mahaggatalokuttaracittāni ceti sattacattālīsa tihetukacittānīti.
+
+16\. Lobho doso ca moho ca,
+
+Hetū akusalā tayo; 
+Alobhādosāmoho ca, 
+Kusalābyākatā tathā.
+
+17\. Ahetukāṭṭhārasekahetukā dve dvāvīsati.
+
+Dvihetukā matā sattacattālīsatihetukā.
+
+#### Kiccasaṅgaho
+
+18\. **Kiccasaṅgahe** kiccāni nāma paṭisandhibhavaṅgāvajjanadassanasavanaghāyanasāyanaphusanasampaṭicchanasantīraṇavoṭṭhabbanajavanatadārammaṇacutivasena cuddasavidhāni bhavanti.
+
+19\. Paṭisandhibhavaṅgāvajjanapañcaviññāṇaṭhānādivasena pana tesaṃ dasadhā ṭhānabhedo veditabbo.
+
+20\. Tattha dve upekkhāsahagatasantīraṇāni ceva aṭṭha mahāvipākāni ca nava rūpārūpavipākāni ceti ekūnavīsati cittāni paṭisandhibhavaṅgacutikiccāni nāma.
+
+21\. Āvajjanakiccāni pana dve.
+
+22\. Tathā dassanasavanaghāyanasāyanaphusanasampaṭicchanakiccāni ca.
+
+23\. Tīṇi santīraṇakiccāni.
+
+24\. Manodvārāvajjanameva pañcadvāre voṭṭhabbanakiccaṃ sādheti.
+
+25\. Āvajjanadvayavajjitāni kusalākusalaphalakiriyacittāni pañcapaññāsa javanakiccāni.
+
+26\. Aṭṭha mahāvipākāni ceva santīraṇattayañceti ekādasa tadārammaṇakiccāni.
+
+27\. Tesu pana dve upekkhāsahagatasantīraṇacittāni paṭisandhibhavaṅgacutitadārammaṇasantīraṇavasena pañcakiccāni nāma.
+
+28\. Mahāvipākāni aṭṭha paṭisandhibhavaṅgacutitadārammaṇavasena catukiccāni nāma.
+
+29\. Mahaggatavipākāni nava paṭisandhibhavaṅgacutivasena tikiccāni nāma.
+
+30\. Somanassasantīraṇaṃ santīraṇatadārammaṇavasena dukiccaṃ.
+
+31\. Tathā voṭṭhabbanaṃ voṭṭhabbanāvajjanavasena.
+
+32\. Sesāni pana sabbānipi javanamanodhātuttikadvipañcaviññāṇāni yathāsambhavamekakiccānīti.
+
+33\. Paṭisandhādayo nāma, kiccabhedena cuddasa.
+
+Dasadhā ṭhānabhedena, cittuppādā pakāsitā.
+
+34\. Aṭṭhasaṭṭhi tathā dve ca, navāṭṭha dve yathākkamaṃ.
+
+Ekadviticatupañcakiccaṭhānāni niddise.
+
+#### Dvārasaṅgaho
+
+35\. **Dvārasaṅgahe** dvārāni nāma cakkhudvāraṃ sotadvāraṃ ghānadvāraṃ jivhādvāraṃ kāyadvāraṃ manodvārañceti chabbidhāni bhavanti.
+
+36\. Tattha cakkhumeva cakkhudvāraṃ.
+
+37\. Tathā sotādayo sotadvārādīni.
+
+38\. Manodvāraṃ pana bhavaṅganti pavuccati.
+
+39\. Tattha pañcadvārāvajjanacakkhuviññāṇasampaṭicchanasantīraṇavoṭṭhabbanakāmāvacarajavanatadārammaṇavasena chacattālīsa cittāni cakkhudvāre yathārahaṃ uppajjanti, tathā pañcadvārāvajjanasotaviññāṇādivasena sotadvārādīsupi chacattālīseva bhavantīti sabbathāpi pañcadvāre catupaññāsa cittāni kāmāvacarāneva.
+
+40\. Manodvāre pana manodvārāvajjanapañcapaññāsajavanatadārammaṇavasena sattasaṭṭhi cittāni bhavanti.
+
+41\. Ekūnavīsati paṭisandhibhavaṅgacutivasena dvāravimuttāni.
+
+42\. Tesu pana pañcaviññāṇāni ceva mahaggatalokuttarajavanāni ceti chattiṃsa yathārahamekadvārikacittāni nāma.
+
+43\. Manodhātuttikaṃ pana pañcadvārikaṃ.
+
+44\. Sukhasantīraṇavoṭṭhabbanakāmāvacarajavanāni chadvārikacittāni.
+
+45\. Upekkhāsahagatasantīraṇamahāvipākāni chadvārikāni ceva dvāravimuttāni ca.
+
+46\. Mahaggatavipākāni dvāravimuttānevāti.
+
+47\. Ekadvārikacittāni, pañcachadvārikāni ca.
+
+Chadvārikavimuttāni, vimuttāni ca sabbathā.
+
+Chattiṃsati tathā tīṇi, ekatiṃsa yathākkamaṃ; 
+Dasadhā navadhā ceti, pañcadhā paridīpaye.
+
+#### Ālambaṇasaṅgaho
+
+48\. **Ālambaṇasaṅgahe** ārammaṇāni nāma rūpārammaṇaṃ saddārammaṇaṃ gandhārammaṇaṃ rasārammaṇaṃ phoṭṭhabbārammaṇaṃ dhammārammaṇañceti chabbidhāni bhavanti.
+
+49\. Tattha rūpameva rūpārammaṇaṃ, tathā saddādayo saddārammaṇādīni.
+
+50\. Dhammārammaṇaṃ pana pasādasukhumarūpacittacetasikanibbānapaññattivasena chadhā saṅgayhati.
+
+51\. Tattha cakkhudvārikacittānaṃ sabbesampi rūpameva ārammaṇaṃ, tañca paccuppannaṃ. Tathā sotadvārikacittādīnampi saddādīni, tāni ca paccuppannāniyeva.
+
+52\. Manodvārikacittānaṃ pana chabbidhampi paccuppannamatītaṃ anāgataṃ kālavimuttañca yathārahamārammaṇaṃ hoti.
+
+53\. Dvāravimuttānañca paṭisandhibhavaṅgacutisaṅkhātānaṃ chabbidhampi yathāsambhavaṃ yebhuyyena bhavantare chadvāraggahitaṃ paccuppannamatītaṃ paññattibhūtaṃ vā kammakammanimittagatinimittasammataṃ ārammaṇaṃ hoti.
+
+54\. Tesu cakkhuviññāṇādīni yathākkamaṃ rūpādiekekārammaṇāneva.
+
+55\. Manodhātuttikaṃ pana rūpādipañcārammaṇaṃ.
+
+56\. Sesāni kāmāvacaravipākāni hasanacittañceti sabbathāpi kāmāvacarārammaṇāneva.
+
+57\. Akusalāni ceva ñāṇavippayuttakāmāvacarajavanāni ceti lokuttaravajjitasabbārammaṇāni.
+
+58\. Ñāṇasampayuttakāmāvacarakusalāni ceva pañcamajjhānasaṅkhātaṃ abhiññākusalañceti arahattamaggaphalavajjitasabbārammaṇāni.
+
+59\. Ñāṇasampayuttakāmāvacarakiriyāni ceva kiriyābhiññāvoṭṭhabbanañceti sabbathāpi sabbārammaṇāni.
+
+60\. Āruppesu dutiyacatutthāni mahaggatārammaṇāni.
+
+61\. Sesāni mahaggatacittāni sabbānipi paññattārammaṇāni.
+
+62\. Lokuttaracittāni nibbānārammaṇānīti.
+
+63\. Pañcavīsa parittamhi, cha cittāni mahaggate.
+
+Ekavīsati vohāre, aṭṭha nibbānagocare.
+
+Vīsānuttaramuttamhi, aggamaggaphalujjhite; 
+Pañca sabbattha chacceti, sattadhā tattha saṅgaho.
+
+#### Vatthusaṅgaho
+
+64\. **Vatthusaṅgahe** vatthūni nāma cakkhusotaghānajivhākāyahadayavatthu ceti chabbidhāni bhavanti.
+
+65\. Tāni kāmaloke sabbānipi labbhanti.
+
+66\. Rūpaloke pana ghānādittayaṃ natthi.
+
+67\. Arūpaloke pana sabbānipi na saṃvijjanti.
+
+68\. Tattha pañcaviññāṇadhātuyo yathākkamaṃ ekantena pañca pasādavatthūni nissāyeva pavattanti.
+
+69\. Pañcadvārāvajjanasampaṭicchanasaṅkhātā pana manodhātu ca hadayaṃ nissitāyeva pavattanti.
+
+70\. Avasesā pana manoviññāṇadhātusaṅkhātā ca santīraṇamahāvipākapaṭighadvayapaṭhamamaggahasanarūpāvacaravasena hadayaṃ nissāyeva pavattanti.
+
+71\. Avasesā kusalākusalakiriyānuttaravasena pana nissāya vā anissāya vā.
+
+72\. Āruppavipākavasena hadayaṃ anissāyevāti.
+
+73\. Chavatthuṃ nissitā kāme, satta rūpe catubbidhā.
+
+Tivatthuṃ nissitāruppe, dhātvekā nissitā matā.
+
+74\. Tecattālīsa nissāya, dvecattālīsa jāyare.
+
+Nissāya ca anissāya, pākāruppā anissitā.
+
+*Iti abhidhammatthasaṅgahe pakiṇṇakasaṅgahavibhāgo nāma*
+
+*Tatiyo paricchedo.*
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+1\. 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀬𑀣𑀸𑀬𑁄𑀕𑀁, 𑀢𑁂𑀧𑀜𑁆𑀜𑀸𑀲 𑀲𑀪𑀸𑀯𑀢𑁄.
+
+𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸, 𑀢𑁂𑀲𑀁 𑀤𑀸𑀦𑀺 𑀬𑀣𑀸𑀭𑀳𑀁.
+
+2\. 𑀯𑁂𑀤𑀦𑀸𑀳𑁂𑀢𑀼𑀢𑁄 𑀓𑀺𑀘𑁆𑀘𑀤𑁆𑀯𑀸𑀭𑀸𑀮𑀫𑁆𑀩𑀡𑀯𑀢𑁆𑀣𑀼𑀢𑁄.
+
+𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀯𑀲𑁂𑀦𑁂𑀯, 𑀲𑀗𑁆𑀕𑀳𑁄 𑀦𑀸𑀫 𑀦𑀻𑀬𑀢𑁂.
+
+#### 𑀯𑁂𑀤𑀦𑀸𑀲𑀗𑁆𑀕𑀳𑁄
+
+3\. 𑀢𑀢𑁆𑀣 **𑀯𑁂𑀤𑀦𑀸𑀲𑀗𑁆𑀕𑀳𑁂** 𑀢𑀸𑀯 𑀢𑀺𑀯𑀺𑀥𑀸 𑀯𑁂𑀤𑀦𑀸 𑀲𑀼𑀔𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀸 𑀘𑁂𑀢𑀺, 𑀲𑀼𑀔𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀁 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀢𑀺 𑀘 𑀪𑁂𑀤𑁂𑀦 𑀧𑀦 𑀧𑀜𑁆𑀘𑀥𑀸 𑀳𑁄𑀢𑀺.
+
+4\. 𑀢𑀢𑁆𑀣 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀁 𑀓𑀼𑀲𑀮𑀯𑀺𑀧𑀸𑀓𑀁 𑀓𑀸𑀬𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀫𑁂𑀓𑀫𑁂𑀯, 𑀢𑀣𑀸 𑀤𑀼𑀓𑁆𑀔𑀲𑀳𑀕𑀢𑀁 𑀅𑀓𑀼𑀲𑀮𑀯𑀺𑀧𑀸𑀓𑀁.
+
+5\. 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀧𑀦 𑀮𑁄𑀪𑀫𑀽𑀮𑀸𑀦𑀺 𑀘𑀢𑁆𑀢𑀸𑀭𑀺, 𑀤𑁆𑀯𑀸𑀤𑀲 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀲𑁄𑀪𑀦𑀸𑀦𑀺, 𑀲𑀼𑀔𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀳𑀲𑀦𑀸𑀦𑀺 𑀘 𑀤𑁆𑀯𑁂𑀢𑀺 𑀅𑀝𑁆𑀞𑀸𑀭𑀲 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀘𑁂𑀯 𑀧𑀞𑀫𑀤𑀼𑀢𑀺𑀬𑀢𑀢𑀺𑀬𑀘𑀢𑀼𑀢𑁆𑀣𑀚𑁆𑀛𑀸𑀦𑀲𑀗𑁆𑀔𑀸𑀢𑀸𑀦𑀺 𑀘𑀢𑀼𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲 𑀫𑀳𑀕𑁆𑀕𑀢𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀘𑁂𑀢𑀺 𑀤𑁆𑀯𑀸𑀲𑀝𑁆𑀞𑀺𑀯𑀺𑀥𑀸𑀦𑀺 𑀪𑀯𑀦𑁆𑀢𑀺.
+
+6\. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀧𑀦 𑀤𑁆𑀯𑁂 𑀧𑀝𑀺𑀖𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑁂𑀯.
+
+7\. 𑀲𑁂𑀲𑀸𑀦𑀺 𑀲𑀩𑁆𑀩𑀸𑀦𑀺𑀧𑀺 𑀧𑀜𑁆𑀘𑀧𑀜𑁆𑀜𑀸𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑁂𑀯𑀸𑀢𑀺.
+
+8\. 𑀲𑀼𑀔𑀁 𑀤𑀼𑀓𑁆𑀔𑀫𑀼𑀧𑁂𑀓𑁆𑀔𑀸𑀢𑀺, 𑀢𑀺𑀯𑀺𑀥𑀸 𑀢𑀢𑁆𑀣 𑀯𑁂𑀤𑀦𑀸.
+
+𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀁 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀫𑀺𑀢𑀺𑀪𑁂𑀤𑁂𑀦 𑀧𑀜𑁆𑀘𑀥𑀸.
+
+9\. 𑀲𑀼𑀔𑀫𑁂𑀓𑀢𑁆𑀣 𑀤𑀼𑀓𑁆𑀔𑀜𑁆𑀘, 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁 𑀤𑁆𑀯𑀬𑁂 𑀞𑀺𑀢𑀁.
+
+𑀤𑁆𑀯𑀸𑀲𑀝𑁆𑀞𑀻𑀲𑀼 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀁, 𑀧𑀜𑁆𑀘𑀧𑀜𑁆𑀜𑀸𑀲𑀓𑁂𑀢𑀭𑀸.
+
+#### 𑀳𑁂𑀢𑀼𑀲𑀗𑁆𑀕𑀳𑁄
+
+10\. **𑀳𑁂𑀢𑀼𑀲𑀗𑁆𑀕𑀳𑁂** 𑀳𑁂𑀢𑀽 𑀦𑀸𑀫 𑀮𑁄𑀪𑁄 𑀤𑁄𑀲𑁄 𑀫𑁄𑀳𑁄 𑀅𑀮𑁄𑀪𑁄 𑀅𑀤𑁄𑀲𑁄 𑀅𑀫𑁄𑀳𑁄 𑀘𑀸𑀢𑀺 𑀙𑀩𑁆𑀩𑀺𑀥𑀸 𑀪𑀯𑀦𑁆𑀢𑀺.
+
+11\. 𑀢𑀢𑁆𑀣 𑀧𑀜𑁆𑀘𑀤𑁆𑀯𑀸𑀭𑀸𑀯𑀚𑁆𑀚𑀦𑀤𑁆𑀯𑀺𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀝𑀺𑀘𑁆𑀙𑀦𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀯𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀦𑀳𑀲𑀦𑀯𑀲𑁂𑀦 𑀅𑀳𑁂𑀢𑀼𑀓𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀦𑀸𑀫.
+
+12\. 𑀲𑁂𑀲𑀸𑀦𑀺 𑀲𑀩𑁆𑀩𑀸𑀦𑀺𑀧𑀺 𑀏𑀓𑀲𑀢𑁆𑀢𑀢𑀺 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀲𑀳𑁂𑀢𑀼𑀓𑀸𑀦𑁂𑀯.
+
+13\. 𑀢𑀢𑁆𑀣𑀸𑀧𑀺 𑀤𑁆𑀯𑁂 𑀫𑁄𑀫𑀽𑀳𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀏𑀓𑀳𑁂𑀢𑀼𑀓𑀸𑀦𑀺.
+
+14\. 𑀲𑁂𑀲𑀸𑀦𑀺 𑀤𑀲 𑀅𑀓𑀼𑀲𑀮𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀘𑁂𑀯 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸𑀦𑀺 𑀤𑁆𑀯𑀸𑀤𑀲 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀲𑁄𑀪𑀦𑀸𑀦𑀺 𑀘𑁂𑀢𑀺 𑀤𑁆𑀯𑀸𑀯𑀻𑀲𑀢𑀺 𑀤𑁆𑀯𑀺𑀳𑁂𑀢𑀼𑀓𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺.
+
+15\. 𑀤𑁆𑀯𑀸𑀤𑀲 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀲𑁄𑀪𑀦𑀸𑀦𑀺 𑀘𑁂𑀯 𑀧𑀜𑁆𑀘𑀢𑀺𑀁𑀲 𑀫𑀳𑀕𑁆𑀕𑀢𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀘𑁂𑀢𑀺 𑀲𑀢𑁆𑀢𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲 𑀢𑀺𑀳𑁂𑀢𑀼𑀓𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀻𑀢𑀺.
+
+16\. 𑀮𑁄𑀪𑁄 𑀤𑁄𑀲𑁄 𑀘 𑀫𑁄𑀳𑁄 𑀘,
+
+𑀳𑁂𑀢𑀽 𑀅𑀓𑀼𑀲𑀮𑀸 𑀢𑀬𑁄; 
+𑀅𑀮𑁄𑀪𑀸𑀤𑁄𑀲𑀸𑀫𑁄𑀳𑁄 𑀘, 
+𑀓𑀼𑀲𑀮𑀸𑀩𑁆𑀬𑀸𑀓𑀢𑀸 𑀢𑀣𑀸.
+
+17\. 𑀅𑀳𑁂𑀢𑀼𑀓𑀸𑀝𑁆𑀞𑀸𑀭𑀲𑁂𑀓𑀳𑁂𑀢𑀼𑀓𑀸 𑀤𑁆𑀯𑁂 𑀤𑁆𑀯𑀸𑀯𑀻𑀲𑀢𑀺.
+
+𑀤𑁆𑀯𑀺𑀳𑁂𑀢𑀼𑀓𑀸 𑀫𑀢𑀸 𑀲𑀢𑁆𑀢𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲𑀢𑀺𑀳𑁂𑀢𑀼𑀓𑀸.
+
+#### 𑀓𑀺𑀘𑁆𑀘𑀲𑀗𑁆𑀕𑀳𑁄
+
+18\. **𑀓𑀺𑀘𑁆𑀘𑀲𑀗𑁆𑀕𑀳𑁂** 𑀓𑀺𑀘𑁆𑀘𑀸𑀦𑀺 𑀦𑀸𑀫 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀸𑀯𑀚𑁆𑀚𑀦𑀤𑀲𑁆𑀲𑀦𑀲𑀯𑀦𑀖𑀸𑀬𑀦𑀲𑀸𑀬𑀦𑀨𑀼𑀲𑀦𑀲𑀫𑁆𑀧𑀝𑀺𑀘𑁆𑀙𑀦𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀯𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀦𑀚𑀯𑀦𑀢𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀘𑀼𑀢𑀺𑀯𑀲𑁂𑀦 𑀘𑀼𑀤𑁆𑀤𑀲𑀯𑀺𑀥𑀸𑀦𑀺 𑀪𑀯𑀦𑁆𑀢𑀺.
+
+19\. 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀸𑀯𑀚𑁆𑀚𑀦𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀞𑀸𑀦𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀧𑀦 𑀢𑁂𑀲𑀁 𑀤𑀲𑀥𑀸 𑀞𑀸𑀦𑀪𑁂𑀤𑁄 𑀯𑁂𑀤𑀺𑀢𑀩𑁆𑀩𑁄.
+
+20\. 𑀢𑀢𑁆𑀣 𑀤𑁆𑀯𑁂 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀸𑀦𑀺 𑀘𑁂𑀯 𑀅𑀝𑁆𑀞 𑀫𑀳𑀸𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀘 𑀦𑀯 𑀭𑀽𑀧𑀸𑀭𑀽𑀧𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀘𑁂𑀢𑀺 𑀏𑀓𑀽𑀦𑀯𑀻𑀲𑀢𑀺 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀘𑀼𑀢𑀺𑀓𑀺𑀘𑁆𑀘𑀸𑀦𑀺 𑀦𑀸𑀫.
+
+21\. 𑀆𑀯𑀚𑁆𑀚𑀦𑀓𑀺𑀘𑁆𑀘𑀸𑀦𑀺 𑀧𑀦 𑀤𑁆𑀯𑁂.
+
+22\. 𑀢𑀣𑀸 𑀤𑀲𑁆𑀲𑀦𑀲𑀯𑀦𑀖𑀸𑀬𑀦𑀲𑀸𑀬𑀦𑀨𑀼𑀲𑀦𑀲𑀫𑁆𑀧𑀝𑀺𑀘𑁆𑀙𑀦𑀓𑀺𑀘𑁆𑀘𑀸𑀦𑀺 𑀘.
+
+23\. 𑀢𑀻𑀡𑀺 𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀓𑀺𑀘𑁆𑀘𑀸𑀦𑀺.
+
+24\. 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀸𑀯𑀚𑁆𑀚𑀦𑀫𑁂𑀯 𑀧𑀜𑁆𑀘𑀤𑁆𑀯𑀸𑀭𑁂 𑀯𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀦𑀓𑀺𑀘𑁆𑀘𑀁 𑀲𑀸𑀥𑁂𑀢𑀺.
+
+25\. 𑀆𑀯𑀚𑁆𑀚𑀦𑀤𑁆𑀯𑀬𑀯𑀚𑁆𑀚𑀺𑀢𑀸𑀦𑀺 𑀓𑀼𑀲𑀮𑀸𑀓𑀼𑀲𑀮𑀨𑀮𑀓𑀺𑀭𑀺𑀬𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀧𑀜𑁆𑀘𑀧𑀜𑁆𑀜𑀸𑀲 𑀚𑀯𑀦𑀓𑀺𑀘𑁆𑀘𑀸𑀦𑀺.
+
+26\. 𑀅𑀝𑁆𑀞 𑀫𑀳𑀸𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀘𑁂𑀯 𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀢𑁆𑀢𑀬𑀜𑁆𑀘𑁂𑀢𑀺 𑀏𑀓𑀸𑀤𑀲 𑀢𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀓𑀺𑀘𑁆𑀘𑀸𑀦𑀺.
+
+27\. 𑀢𑁂𑀲𑀼 𑀧𑀦 𑀤𑁆𑀯𑁂 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀘𑀼𑀢𑀺𑀢𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀯𑀲𑁂𑀦 𑀧𑀜𑁆𑀘𑀓𑀺𑀘𑁆𑀘𑀸𑀦𑀺 𑀦𑀸𑀫.
+
+28\. 𑀫𑀳𑀸𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀅𑀝𑁆𑀞 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀘𑀼𑀢𑀺𑀢𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀯𑀲𑁂𑀦 𑀘𑀢𑀼𑀓𑀺𑀘𑁆𑀘𑀸𑀦𑀺 𑀦𑀸𑀫.
+
+29\. 𑀫𑀳𑀕𑁆𑀕𑀢𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀦𑀯 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀘𑀼𑀢𑀺𑀯𑀲𑁂𑀦 𑀢𑀺𑀓𑀺𑀘𑁆𑀘𑀸𑀦𑀺 𑀦𑀸𑀫.
+
+30\. 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀁 𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀢𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀯𑀲𑁂𑀦 𑀤𑀼𑀓𑀺𑀘𑁆𑀘𑀁.
+
+31\. 𑀢𑀣𑀸 𑀯𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀦𑀁 𑀯𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀦𑀸𑀯𑀚𑁆𑀚𑀦𑀯𑀲𑁂𑀦.
+
+32\. 𑀲𑁂𑀲𑀸𑀦𑀺 𑀧𑀦 𑀲𑀩𑁆𑀩𑀸𑀦𑀺𑀧𑀺 𑀚𑀯𑀦𑀫𑀦𑁄𑀥𑀸𑀢𑀼𑀢𑁆𑀢𑀺𑀓𑀤𑁆𑀯𑀺𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀦𑀺 𑀬𑀣𑀸𑀲𑀫𑁆𑀪𑀯𑀫𑁂𑀓𑀓𑀺𑀘𑁆𑀘𑀸𑀦𑀻𑀢𑀺.
+
+33\. 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀸𑀤𑀬𑁄 𑀦𑀸𑀫, 𑀓𑀺𑀘𑁆𑀘𑀪𑁂𑀤𑁂𑀦 𑀘𑀼𑀤𑁆𑀤𑀲.
+
+𑀤𑀲𑀥𑀸 𑀞𑀸𑀦𑀪𑁂𑀤𑁂𑀦, 𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀸 𑀧𑀓𑀸𑀲𑀺𑀢𑀸.
+
+34\. 𑀅𑀝𑁆𑀞𑀲𑀝𑁆𑀞𑀺 𑀢𑀣𑀸 𑀤𑁆𑀯𑁂 𑀘, 𑀦𑀯𑀸𑀝𑁆𑀞 𑀤𑁆𑀯𑁂 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁.
+
+𑀏𑀓𑀤𑁆𑀯𑀺𑀢𑀺𑀘𑀢𑀼𑀧𑀜𑁆𑀘𑀓𑀺𑀘𑁆𑀘𑀞𑀸𑀦𑀸𑀦𑀺 𑀦𑀺𑀤𑁆𑀤𑀺𑀲𑁂.
+
+#### 𑀤𑁆𑀯𑀸𑀭𑀲𑀗𑁆𑀕𑀳𑁄
+
+35\. **𑀤𑁆𑀯𑀸𑀭𑀲𑀗𑁆𑀕𑀳𑁂** 𑀤𑁆𑀯𑀸𑀭𑀸𑀦𑀺 𑀦𑀸𑀫 𑀘𑀓𑁆𑀔𑀼𑀤𑁆𑀯𑀸𑀭𑀁 𑀲𑁄𑀢𑀤𑁆𑀯𑀸𑀭𑀁 𑀖𑀸𑀦𑀤𑁆𑀯𑀸𑀭𑀁 𑀚𑀺𑀯𑁆𑀳𑀸𑀤𑁆𑀯𑀸𑀭𑀁 𑀓𑀸𑀬𑀤𑁆𑀯𑀸𑀭𑀁 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀜𑁆𑀘𑁂𑀢𑀺 𑀙𑀩𑁆𑀩𑀺𑀥𑀸𑀦𑀺 𑀪𑀯𑀦𑁆𑀢𑀺.
+
+36\. 𑀢𑀢𑁆𑀣 𑀘𑀓𑁆𑀔𑀼𑀫𑁂𑀯 𑀘𑀓𑁆𑀔𑀼𑀤𑁆𑀯𑀸𑀭𑀁.
+
+37\. 𑀢𑀣𑀸 𑀲𑁄𑀢𑀸𑀤𑀬𑁄 𑀲𑁄𑀢𑀤𑁆𑀯𑀸𑀭𑀸𑀤𑀻𑀦𑀺.
+
+38\. 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀁 𑀧𑀦 𑀪𑀯𑀗𑁆𑀕𑀦𑁆𑀢𑀺 𑀧𑀯𑀼𑀘𑁆𑀘𑀢𑀺.
+
+39\. 𑀢𑀢𑁆𑀣 𑀧𑀜𑁆𑀘𑀤𑁆𑀯𑀸𑀭𑀸𑀯𑀚𑁆𑀚𑀦𑀘𑀓𑁆𑀔𑀼𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀝𑀺𑀘𑁆𑀙𑀦𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀯𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀦𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀚𑀯𑀦𑀢𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀯𑀲𑁂𑀦 𑀙𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀘𑀓𑁆𑀔𑀼𑀤𑁆𑀯𑀸𑀭𑁂 𑀬𑀣𑀸𑀭𑀳𑀁 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑁆𑀢𑀺, 𑀢𑀣𑀸 𑀧𑀜𑁆𑀘𑀤𑁆𑀯𑀸𑀭𑀸𑀯𑀚𑁆𑀚𑀦𑀲𑁄𑀢𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀲𑁄𑀢𑀤𑁆𑀯𑀸𑀭𑀸𑀤𑀻𑀲𑀼𑀧𑀺 𑀙𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲𑁂𑀯 𑀪𑀯𑀦𑁆𑀢𑀻𑀢𑀺 𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀺 𑀧𑀜𑁆𑀘𑀤𑁆𑀯𑀸𑀭𑁂 𑀘𑀢𑀼𑀧𑀜𑁆𑀜𑀸𑀲 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸𑀦𑁂𑀯.
+
+40\. 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑁂 𑀧𑀦 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀸𑀯𑀚𑁆𑀚𑀦𑀧𑀜𑁆𑀘𑀧𑀜𑁆𑀜𑀸𑀲𑀚𑀯𑀦𑀢𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀯𑀲𑁂𑀦 𑀲𑀢𑁆𑀢𑀲𑀝𑁆𑀞𑀺 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀪𑀯𑀦𑁆𑀢𑀺.
+
+41\. 𑀏𑀓𑀽𑀦𑀯𑀻𑀲𑀢𑀺 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀘𑀼𑀢𑀺𑀯𑀲𑁂𑀦 𑀤𑁆𑀯𑀸𑀭𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀸𑀦𑀺.
+
+42\. 𑀢𑁂𑀲𑀼 𑀧𑀦 𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀦𑀺 𑀘𑁂𑀯 𑀫𑀳𑀕𑁆𑀕𑀢𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀚𑀯𑀦𑀸𑀦𑀺 𑀘𑁂𑀢𑀺 𑀙𑀢𑁆𑀢𑀺𑀁𑀲 𑀬𑀣𑀸𑀭𑀳𑀫𑁂𑀓𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀦𑀸𑀫.
+
+43\. 𑀫𑀦𑁄𑀥𑀸𑀢𑀼𑀢𑁆𑀢𑀺𑀓𑀁 𑀧𑀦 𑀧𑀜𑁆𑀘𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀁.
+
+44\. 𑀲𑀼𑀔𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀯𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀦𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀚𑀯𑀦𑀸𑀦𑀺 𑀙𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺.
+
+45\. 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀫𑀳𑀸𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀙𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀸𑀦𑀺 𑀘𑁂𑀯 𑀤𑁆𑀯𑀸𑀭𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀸𑀦𑀺 𑀘.
+
+46\. 𑀫𑀳𑀕𑁆𑀕𑀢𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀤𑁆𑀯𑀸𑀭𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀸𑀦𑁂𑀯𑀸𑀢𑀺.
+
+47\. 𑀏𑀓𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺, 𑀧𑀜𑁆𑀘𑀙𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀸𑀦𑀺 𑀘.
+
+𑀙𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀸𑀦𑀺, 𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀸𑀦𑀺 𑀘 𑀲𑀩𑁆𑀩𑀣𑀸.
+
+𑀙𑀢𑁆𑀢𑀺𑀁𑀲𑀢𑀺 𑀢𑀣𑀸 𑀢𑀻𑀡𑀺, 𑀏𑀓𑀢𑀺𑀁𑀲 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁; 
+𑀤𑀲𑀥𑀸 𑀦𑀯𑀥𑀸 𑀘𑁂𑀢𑀺, 𑀧𑀜𑁆𑀘𑀥𑀸 𑀧𑀭𑀺𑀤𑀻𑀧𑀬𑁂.
+
+#### 𑀆𑀮𑀫𑁆𑀩𑀡𑀲𑀗𑁆𑀕𑀳𑁄
+
+48\. **𑀆𑀮𑀫𑁆𑀩𑀡𑀲𑀗𑁆𑀕𑀳𑁂** 𑀆𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀺 𑀦𑀸𑀫 𑀭𑀽𑀧𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀲𑀤𑁆𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀕𑀦𑁆𑀥𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀭𑀲𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀨𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀥𑀫𑁆𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀜𑁆𑀘𑁂𑀢𑀺 𑀙𑀩𑁆𑀩𑀺𑀥𑀸𑀦𑀺 𑀪𑀯𑀦𑁆𑀢𑀺.
+
+49\. 𑀢𑀢𑁆𑀣 𑀭𑀽𑀧𑀫𑁂𑀯 𑀭𑀽𑀧𑀸𑀭𑀫𑁆𑀫𑀡𑀁, 𑀢𑀣𑀸 𑀲𑀤𑁆𑀤𑀸𑀤𑀬𑁄 𑀲𑀤𑁆𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀤𑀻𑀦𑀺.
+
+50\. 𑀥𑀫𑁆𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀧𑀦 𑀧𑀲𑀸𑀤𑀲𑀼𑀔𑀼𑀫𑀭𑀽𑀧𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀯𑀲𑁂𑀦 𑀙𑀥𑀸 𑀲𑀗𑁆𑀕𑀬𑁆𑀳𑀢𑀺.
+
+51\. 𑀢𑀢𑁆𑀣 𑀘𑀓𑁆𑀔𑀼𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀁 𑀲𑀩𑁆𑀩𑁂𑀲𑀫𑁆𑀧𑀺 𑀭𑀽𑀧𑀫𑁂𑀯 𑀆𑀭𑀫𑁆𑀫𑀡𑀁, 𑀢𑀜𑁆𑀘 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀁. 𑀢𑀣𑀸 𑀲𑁄𑀢𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑀸𑀤𑀻𑀦𑀫𑁆𑀧𑀺 𑀲𑀤𑁆𑀤𑀸𑀤𑀻𑀦𑀺, 𑀢𑀸𑀦𑀺 𑀘 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀦𑀺𑀬𑁂𑀯.
+
+52\. 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀁 𑀧𑀦 𑀙𑀩𑁆𑀩𑀺𑀥𑀫𑁆𑀧𑀺 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀫𑀢𑀻𑀢𑀁 𑀅𑀦𑀸𑀕𑀢𑀁 𑀓𑀸𑀮𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀜𑁆𑀘 𑀬𑀣𑀸𑀭𑀳𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀳𑁄𑀢𑀺.
+
+53\. 𑀤𑁆𑀯𑀸𑀭𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀸𑀦𑀜𑁆𑀘 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀘𑀼𑀢𑀺𑀲𑀗𑁆𑀔𑀸𑀢𑀸𑀦𑀁 𑀙𑀩𑁆𑀩𑀺𑀥𑀫𑁆𑀧𑀺 𑀬𑀣𑀸𑀲𑀫𑁆𑀪𑀯𑀁 𑀬𑁂𑀪𑀼𑀬𑁆𑀬𑁂𑀦 𑀪𑀯𑀦𑁆𑀢𑀭𑁂 𑀙𑀤𑁆𑀯𑀸𑀭𑀕𑁆𑀕𑀳𑀺𑀢𑀁 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀫𑀢𑀻𑀢𑀁 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀪𑀽𑀢𑀁 𑀯𑀸 𑀓𑀫𑁆𑀫𑀓𑀫𑁆𑀫𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀕𑀢𑀺𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀫𑀢𑀁 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 𑀳𑁄𑀢𑀺.
+
+54\. 𑀢𑁂𑀲𑀼 𑀘𑀓𑁆𑀔𑀼𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀤𑀻𑀦𑀺 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁 𑀭𑀽𑀧𑀸𑀤𑀺𑀏𑀓𑁂𑀓𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑁂𑀯.
+
+55\. 𑀫𑀦𑁄𑀥𑀸𑀢𑀼𑀢𑁆𑀢𑀺𑀓𑀁 𑀧𑀦 𑀭𑀽𑀧𑀸𑀤𑀺𑀧𑀜𑁆𑀘𑀸𑀭𑀫𑁆𑀫𑀡𑀁.
+
+56\. 𑀲𑁂𑀲𑀸𑀦𑀺 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀳𑀲𑀦𑀘𑀺𑀢𑁆𑀢𑀜𑁆𑀘𑁂𑀢𑀺 𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀺 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑁂𑀯.
+
+57\. 𑀅𑀓𑀼𑀲𑀮𑀸𑀦𑀺 𑀘𑁂𑀯 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀚𑀯𑀦𑀸𑀦𑀺 𑀘𑁂𑀢𑀺 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀯𑀚𑁆𑀚𑀺𑀢𑀲𑀩𑁆𑀩𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀺.
+
+58\. 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀸𑀦𑀺 𑀘𑁂𑀯 𑀧𑀜𑁆𑀘𑀫𑀚𑁆𑀛𑀸𑀦𑀲𑀗𑁆𑀔𑀸𑀢𑀁 𑀅𑀪𑀺𑀜𑁆𑀜𑀸𑀓𑀼𑀲𑀮𑀜𑁆𑀘𑁂𑀢𑀺 𑀅𑀭𑀳𑀢𑁆𑀢𑀫𑀕𑁆𑀕𑀨𑀮𑀯𑀚𑁆𑀚𑀺𑀢𑀲𑀩𑁆𑀩𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀺.
+
+59\. 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀓𑀺𑀭𑀺𑀬𑀸𑀦𑀺 𑀘𑁂𑀯 𑀓𑀺𑀭𑀺𑀬𑀸𑀪𑀺𑀜𑁆𑀜𑀸𑀯𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀦𑀜𑁆𑀘𑁂𑀢𑀺 𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀺 𑀲𑀩𑁆𑀩𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀺.
+
+60\. 𑀆𑀭𑀼𑀧𑁆𑀧𑁂𑀲𑀼 𑀤𑀼𑀢𑀺𑀬𑀘𑀢𑀼𑀢𑁆𑀣𑀸𑀦𑀺 𑀫𑀳𑀕𑁆𑀕𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀺.
+
+61\. 𑀲𑁂𑀲𑀸𑀦𑀺 𑀫𑀳𑀕𑁆𑀕𑀢𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀲𑀩𑁆𑀩𑀸𑀦𑀺𑀧𑀺 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀺.
+
+62\. 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀻𑀢𑀺.
+
+63\. 𑀧𑀜𑁆𑀘𑀯𑀻𑀲 𑀧𑀭𑀺𑀢𑁆𑀢𑀫𑁆𑀳𑀺, 𑀙 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀫𑀳𑀕𑁆𑀕𑀢𑁂.
+
+𑀏𑀓𑀯𑀻𑀲𑀢𑀺 𑀯𑁄𑀳𑀸𑀭𑁂, 𑀅𑀝𑁆𑀞 𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀕𑁄𑀘𑀭𑁂.
+
+𑀯𑀻𑀲𑀸𑀦𑀼𑀢𑁆𑀢𑀭𑀫𑀼𑀢𑁆𑀢𑀫𑁆𑀳𑀺, 𑀅𑀕𑁆𑀕𑀫𑀕𑁆𑀕𑀨𑀮𑀼𑀚𑁆𑀛𑀺𑀢𑁂; 
+𑀧𑀜𑁆𑀘 𑀲𑀩𑁆𑀩𑀢𑁆𑀣 𑀙𑀘𑁆𑀘𑁂𑀢𑀺, 𑀲𑀢𑁆𑀢𑀥𑀸 𑀢𑀢𑁆𑀣 𑀲𑀗𑁆𑀕𑀳𑁄.
+
+#### 𑀯𑀢𑁆𑀣𑀼𑀲𑀗𑁆𑀕𑀳𑁄
+
+64\. **𑀯𑀢𑁆𑀣𑀼𑀲𑀗𑁆𑀕𑀳𑁂** 𑀯𑀢𑁆𑀣𑀽𑀦𑀺 𑀦𑀸𑀫 𑀘𑀓𑁆𑀔𑀼𑀲𑁄𑀢𑀖𑀸𑀦𑀚𑀺𑀯𑁆𑀳𑀸𑀓𑀸𑀬𑀳𑀤𑀬𑀯𑀢𑁆𑀣𑀼 𑀘𑁂𑀢𑀺 𑀙𑀩𑁆𑀩𑀺𑀥𑀸𑀦𑀺 𑀪𑀯𑀦𑁆𑀢𑀺.
+
+65\. 𑀢𑀸𑀦𑀺 𑀓𑀸𑀫𑀮𑁄𑀓𑁂 𑀲𑀩𑁆𑀩𑀸𑀦𑀺𑀧𑀺 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀺.
+
+66\. 𑀭𑀽𑀧𑀮𑁄𑀓𑁂 𑀧𑀦 𑀖𑀸𑀦𑀸𑀤𑀺𑀢𑁆𑀢𑀬𑀁 𑀦𑀢𑁆𑀣𑀺.
+
+67\. 𑀅𑀭𑀽𑀧𑀮𑁄𑀓𑁂 𑀧𑀦 𑀲𑀩𑁆𑀩𑀸𑀦𑀺𑀧𑀺 𑀦 𑀲𑀁𑀯𑀺𑀚𑁆𑀚𑀦𑁆𑀢𑀺.
+
+68\. 𑀢𑀢𑁆𑀣 𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼𑀬𑁄 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁 𑀏𑀓𑀦𑁆𑀢𑁂𑀦 𑀧𑀜𑁆𑀘 𑀧𑀲𑀸𑀤𑀯𑀢𑁆𑀣𑀽𑀦𑀺 𑀦𑀺𑀲𑁆𑀲𑀸𑀬𑁂𑀯 𑀧𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺.
+
+69\. 𑀧𑀜𑁆𑀘𑀤𑁆𑀯𑀸𑀭𑀸𑀯𑀚𑁆𑀚𑀦𑀲𑀫𑁆𑀧𑀝𑀺𑀘𑁆𑀙𑀦𑀲𑀗𑁆𑀔𑀸𑀢𑀸 𑀧𑀦 𑀫𑀦𑁄𑀥𑀸𑀢𑀼 𑀘 𑀳𑀤𑀬𑀁 𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀸𑀬𑁂𑀯 𑀧𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺.
+
+70\. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀧𑀦 𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼𑀲𑀗𑁆𑀔𑀸𑀢𑀸 𑀘 𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀫𑀳𑀸𑀯𑀺𑀧𑀸𑀓𑀧𑀝𑀺𑀖𑀤𑁆𑀯𑀬𑀧𑀞𑀫𑀫𑀕𑁆𑀕𑀳𑀲𑀦𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀯𑀲𑁂𑀦 𑀳𑀤𑀬𑀁 𑀦𑀺𑀲𑁆𑀲𑀸𑀬𑁂𑀯 𑀧𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺.
+
+71\. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀓𑀼𑀲𑀮𑀸𑀓𑀼𑀲𑀮𑀓𑀺𑀭𑀺𑀬𑀸𑀦𑀼𑀢𑁆𑀢𑀭𑀯𑀲𑁂𑀦 𑀧𑀦 𑀦𑀺𑀲𑁆𑀲𑀸𑀬 𑀯𑀸 𑀅𑀦𑀺𑀲𑁆𑀲𑀸𑀬 𑀯𑀸.
+
+72\. 𑀆𑀭𑀼𑀧𑁆𑀧𑀯𑀺𑀧𑀸𑀓𑀯𑀲𑁂𑀦 𑀳𑀤𑀬𑀁 𑀅𑀦𑀺𑀲𑁆𑀲𑀸𑀬𑁂𑀯𑀸𑀢𑀺.
+
+73\. 𑀙𑀯𑀢𑁆𑀣𑀼𑀁 𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀸 𑀓𑀸𑀫𑁂, 𑀲𑀢𑁆𑀢 𑀭𑀽𑀧𑁂 𑀘𑀢𑀼𑀩𑁆𑀩𑀺𑀥𑀸.
+
+𑀢𑀺𑀯𑀢𑁆𑀣𑀼𑀁 𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀸𑀭𑀼𑀧𑁆𑀧𑁂, 𑀥𑀸𑀢𑁆𑀯𑁂𑀓𑀸 𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀸 𑀫𑀢𑀸.
+
+74\. 𑀢𑁂𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲 𑀦𑀺𑀲𑁆𑀲𑀸𑀬, 𑀤𑁆𑀯𑁂𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲 𑀚𑀸𑀬𑀭𑁂.
+
+𑀦𑀺𑀲𑁆𑀲𑀸𑀬 𑀘 𑀅𑀦𑀺𑀲𑁆𑀲𑀸𑀬, 𑀧𑀸𑀓𑀸𑀭𑀼𑀧𑁆𑀧𑀸 𑀅𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀸.
+
+*𑀇𑀢𑀺 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀢𑁆𑀣𑀲𑀗𑁆𑀕𑀳𑁂 𑀧𑀓𑀺𑀡𑁆𑀡𑀓𑀲𑀗𑁆𑀕𑀳𑀯𑀺𑀪𑀸𑀕𑁄 𑀦𑀸𑀫*
+
+*𑀢𑀢𑀺𑀬𑁄 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁄.*
+</TabItem>
+<TabItem label="Interlinear">
+1.1 Sampayuttā yathāyogaṁ, tepaññāsa sabhāvato.  
+🚹⨂①🔽(ta)(sampayutta) ⏏️(yathāyogaṁ) 🚺⨀①(tepaññāsā) 🚹⨀⑤🆎(sa+bhāva)  
+associated | according to fitness | fifty-three (53) | normal behaviour  
+Fifty-three phenomena of mind and mental factors, associated according to fitness by own-nature—now their compendium is appropriately set out purely by way of mind-arisings, according to feeling, root, function, door, object, and base.
+
+2.1 Cittacetasikā dhammā, tesaṁ dāni yathārahaṁ.  
+🚻⨂①🆎(citta+cetasika) 🚹⨂①(dhamma) *️⃣🤟🚹⨂④(ta) 🚻⨂①(da) ⏏️(yathārahaṁ)  
+mind and mind states | phenomena | of those | now | according to fitness  
+3.1 Vedanāhetuto kiccadvārālambaṇavatthuto.  
+🚺⨀①(vedanā) 🚹⨀⑤(hetu) 🚻⨀⓪(kicca) 🚻⨀⓪(dvāra) 🚻⨀⓪(ālambaṇa) 🚻⨀⑤(vatthu)  
+feeling | reason (for) | function | door | object | land  
+There, in the compendium of `vedanā` (feeling) first, feeling is threefold: pleasure, suffering, and neither-pain-nor-pleasure; by division into bodily pleasure, bodily pain, gladness, displeasure, and equanimity, however, it is fivefold.
+
+4.1 Cittuppādavaseneva, saṅgaho nāma nīyate.  
+🚹⨀⓪🆎(citta+uppāda) 🚹⨀③(vasa) ⏏️(eva) 🚹⨀①(saṅgaha) ⏏️(nāma) 🔵⨀🤟▶️(neti)  
+arising of a thought | by way of | indeed | compendium | by name | is led  
+This is the compendium by way of mind-arisings.
+
+#### Compendium of Feeling
+
+5.1 Tattha vedanāsaṅgahe tāva tividhā vedanā sukhaṁ dukkhaṁ adukkhamasukhā ceti, sukhaṁ dukkhaṁ somanassaṁ domanassaṁ upekkhāti ca bhedena pana pañcadhā hoti.  
+⏏️(tattha) 🚺⨀①(vedanā) 🚹⨂②(saṅgaha) ⏏️(tāva) 🚹⨂①🆎(ti+vidha) 🚺⨀①(vedanā) 🚻⨀①(sukha) 🚻⨀①(dukkha) 🚹⨂①🆎(adukkhaṁ+asukha) 🚹⨀⓪(cetī) 🚻⨀①(sukha) 🚻⨀①(dukkha) 🚻⨀①🆎(su+manassa) 🚻⨀①🆎(dur+manassa) 🔵⨀👆⏹(upeti) 🟢⨀🤟▶️(akkhāti) ⏏️(ca) 🚹⨀③(bheda) ⏏️(pana) ⏏️(pañcadhā) 🟢⨀🤟▶️(hoti)  
+therein | feeling | support | first | three kinds of | feeling | easy (on) | suffering | neutral | Cetī | easy (on) | suffering | (mental) pleasure | displeasure | comes | says | and | by division | however | fivefold | is  
+Therein feeling support first three kinds of feeling easy (on) `dukkhaṁ` (suffering) neutral Cetī easy (on) suffering (mental) pleasure `domanassaṁ` (displeasure) comes says and by division however fivefold is.
+
+6.1 Tattha sukhasahagataṁ kusalavipākaṁ kāyaviññāṇamekameva, tathā dukkhasahagataṁ akusalavipākaṁ.  
+⏏️(tattha) 🚻⨀①🆎(sukha+sahagata) 🚹⨀②🆎(kusala+vipāka) 🚻⨀①🆎(kāya+viññāṇa) *️⃣🤟🚻⨀①(eka) ⏏️(eva) ⏏️(tathā) 🚹⨀⓪(dukkha) 🚻⨀①🆎(saha+gata) 🚹⨀②🆎(akusala+vipāka)  
+therein | accompanied by pleasure | wholesome resultant | body-consciousness | one | indeed | likewise | suffering | accompanied by | result of bad actions  
+There, wholesome-resultant body-consciousness accompanied by pleasure is one alone; likewise unwholesome-resultant accompanied by pain.
+
+7.1 Somanassasahagatacittāni pana lobhamūlāni cattāri, dvādasa kāmāvacarasobhanāni, sukhasantīraṇahasanāni ca dveti aṭṭhārasa kāmāvacarasomanassasahagatacittāni ceva paṭhamadutiyatatiyacatutthajjhānasaṅkhātāni catucattālīsa mahaggatalokuttaracittāni ceti dvāsaṭṭhividhāni bhavanti.  
+🚹⨀⓪🆎(somanassa+sahagata) 🚻⨂①(citta) ⏏️(pana) 🚹⨀⓪(lobha) 🚻⨂①(mūla) 🚻⨂①(catu) ⚧⨂①🆎(dve+dasa) 🚹⨀⓪🆎(kāma+avacara) 🚻⨂①(sobhana) 🚹⨀⓪(sukha) 🚻⨀⓪(santīraṇa) 🚻⨂①(hasana) ⏏️(ca) ?(dveti) ⚧⨂①🆎(aṭṭha+dasa) 🚹⨀⓪🆎(kāma+avacara) 🚹⨀⓪🆎(somanassa+sahagata) 🚻⨂①(citta) ⏏️(ca) ⏏️(eva) 🚹⨀⓪(paṭhama) 🚹⨀⓪🆎(dutiya+tatiya) 🚻⨀⓪🆎(catuttha+jhāna) 🚻⨂①🔽(ta)(saṅkhāta) 🚺⨀①🆎(catu+cattālīsā) 🚹⨀⓪🆎(mahā+gata) 🚻⨂①🆎(lokuttara+citta) 🚹⨀⓪(cetī) 🚻⨂①🆎(dvāsaṭṭhi+vidha) 🟢⨂🤟▶️(bhavati)  
+accompanied by mental pleasure | minds | however | greed | rooted | four (4) | twelve | sense-sphere | adorning | pleasure | investigating | laughter | and | two thus | eighteen | sense-sphere | accompanied by mental pleasure | minds | and | indeed | first | second or third | fourth mental disposition | reckoned | forty-four (44) | exalted | supramundane consciousness | Cetī | of sixty-two kinds | is  
+`Cittāni` (Minds) accompanied by gladness, however, are sixty-two kinds: eighteen sense-sphere minds accompanied by gladness—namely four `lobha` (greed)-rooted, twelve sense-sphere mind, and two (pleasure-investigating and smile-producing)—and forty-four exalted and supramundane minds reckoned as the first, second, third, and fourth `jhāna` (mental dispositions).
+
+8.1 Domanassasahagatacittāni pana dve paṭighasampayuttacittāneva.  
+🚹⨀⓪🆎(domanassa+sahagata) 🚻⨂①(citta) ⏏️(pana) ⚧⨂①(dvi) 🚻⨂⑥🆎(paṭighasampayutta+citta) ⏏️(eva)  
+accompanied by distress | minds | however | two | mind associated with aversion | indeed  
+`citta` (Minds) accompanied by displeasure, however, are solely the two minds associated with aversion.
+
+9.1 Sesāni sabbānipi pañcapaññāsa upekkhāsahagatacittānevāti.  
+🚻⨂①(sesa) *️⃣🤟🚻⨂①(sabba) ⏏️(api) 🚺⨀①🆎(pañca+paññāsā) 🚹⨀⓪🆎(upekkhā+sahagata) 🚹⨂④(citta) ⏏️(eva) ⏏️(iti)  
+remaining | all | even | fifty-five | accompanied by equanimity | mind | indeed | thus  
+All the remaining fifty-five are solely minds accompanied by `upekkhā` (equanimity).
+
+10.1 Sukhaṁ dukkhamupekkhāti, tividhā tattha vedanā.  
+🚻⨀①(sukha) 🔵⨀👆⏹(dukkhamupeti) 🟢⨀🤟▶️(akkhāti) 🚹⨂①🆎(ti+vidha) ⏏️(tattha) 🚺⨀①(vedanā)  
+easy (on) | experiences suffering | says | three kinds of | therein | feeling  
+Pleasure, pain, and equanimity—there feeling is threefold.
+
+11.1 Somanassaṁ domanassamitibhedena pañcadhā.  
+🚻⨀①🆎(su+manassa) 🚻⨀⓪🆎(dur+manassa) ⏏️(iti) 🚹⨀③(bheda) ⏏️(pañcadhā)  
+(mental) pleasure | displeasure | thus | by division | fivefold  
+By division into gladness and displeasure, it is fivefold.
+
+12.1 Sukhamekattha dukkhañca, domanassaṁ dvaye ṭhitaṁ.  
+🚹⨀⓪(sukha) 🚹⨀⓪🆎(eka+attha) ⏏️(dukkhaṁ) 🚻⨀①🆎(dur+manassa) 🚹⨀⑦(dvaya) 🚻⨀①🔽(ita)(ṭhita)  
+pleasure | having one meaning | suffering | displeasure | in a pair | stands  
+Pleasure stands in one, pain in one, and displeasure in two.
+
+13.1 Dvāsaṭṭhīsu somanassaṁ, pañcapaññāsaketarā.  
+🚺⨂⑦🆎(dvi+saṭṭhi) 🚻⨀①🆎(su+manassa) ⚧⨂①(pañca) 🚹⨀⓪🆎(pañca+dasa) *️⃣🤟🚹⨂①(ka) 🚹⨀⓪🔽(anta)(taranta)  
+sixty-two (62) | (mental) pleasure | five | fifty | who? | crossing  
+Gladness in sixty-two, and the other in fifty-five.
+
+#### Compendium of Roots
+
+14.1 Hetusaṅgahe hetū nāma lobho doso moho alobho adoso amoho cāti chabbidhā bhavanti.  
+🚹⨀①(hetu) 🚹⨂②(saṅgaha) 🚹⨂①(hetu) ⏏️(nāma) 🚹⨀①(lobha) 🚹⨀①(dosa) 🚹⨀①(moha) 🚹⨀①🆎(na+lobha) 🚹⨀①🆎(na+dosa) 🚹⨀①🆎(na+moha) ⏏️(ca) 🚹⨂①🆎(chaḷ+vidha) 🟢⨂🤟▶️(bhavati)  
+reason (for) | support | reason (for) | by name | greed | hatred | delusion | non-greed | non-hatred | wisdom | and thus | six-fold | is  
+In the compendium of roots, roots are sixfold: greed, hatred, delusion, non-greed, non-hatred, and non-delusion.
+
+15.1 Tattha pañcadvārāvajjanadvipañcaviññāṇasampaṭicchanasantīraṇavoṭṭhabbanahasanavasena ahetukacittāni nāma.  
+⏏️(tattha) 🚹⨂①🆎(pañca+dvāra) 🚻⨀⓪(vajjana) ?(dvi) ?(pañcaviññāṇa) 🚻⨀⓪(sampaṭicchana) 🚻⨀⓪(santīraṇa) 🚻⨀⓪(voṭṭhabbana) 🚻⨀⓪(hasana) 🚹⨀③(vasa) 🚹⨀⓪🔽(ka)🆎(ahetu+ka) 🚻⨂①(citta) ⏏️(nāma)  
+therein | five-door | adverting | two | fivefold consciousness | receiving | investigating | determining | laughter | by way of | rootless | minds | by name  
+There, by way of five-door adverting, the twofold fivefold consciousness, receiving, investigating, determining, and smile-producing, there are eighteen rootless minds.
+
+16.1 Sesāni sabbānipi ekasattati cittāni sahetukāneva.  
+🚻⨂①(sesa) *️⃣🤟🚻⨂①(sabba) ⏏️(api) 🚺⨀①(ekasattati) 🚻⨂①(citta) 🚹⨂④🔽(ka)(sahetuka) ⏏️(eva)  
+remaining | all | even | seventy-one (71) | minds | having a cause | indeed  
+All the remaining seventy-one minds are exclusively rooted.
+
+17.1 Tatthāpi dve momūhacittāni ekahetukāni.  
+⏏️(tattha) ⚧⨂①(dvi) 🚹⨀⓪(momūha) 🚻⨂①(citta) *️⃣🤟🚻⨀⓪(eka) 🚻⨂①🔽(ka)(hetuka)  
+there | two | sheer delusion | minds | one | having a cause  
+Among those too, the two minds of sheer delusion are one-rooted.
+
+18.1 Sesāni dasa akusalacittāni ceva ñāṇavippayuttāni dvādasa kāmāvacarasobhanāni ceti dvāvīsati dvihetukacittāni.  
+🚻⨂①(sesa) ⚧⨂①(dasa) 🚻⨂①(akusalacitta) ⏏️(ca) ⏏️(eva) 🚻⨂①(ñāṇavippayutta) ⚧⨂①🆎(dve+dasa) 🚹⨀⓪🆎(kāma+avacara) 🚻⨂①(sobhana) 🚹⨀⓪(cetī) 🚺⨀①🆎(dvi+vīsati) 🚹⨀⓪🆎(dvi+hetuka) 🚻⨂①(citta)  
+remaining | ten (10) | evil thought | and | indeed | devoid of knowledge | twelve | sense-sphere | adorning | Cetī | twenty-two | having two causes | minds  
+The remaining ten unwholesome minds and the twelve sense-sphere minds dissociated from knowledge make twenty-two two-rooted minds.
+
+19.1 Dvādasa ñāṇasampayuttakāmāvacarasobhanāni ceva pañcatiṁsa mahaggatalokuttaracittāni ceti sattacattālīsa tihetukacittānīti.  
+⚧⨂①🆎(dve+dasa) 🚹⨀⓪🆎(ñāṇa+sampayutta) 🚹⨀⓪🆎(kāma+avacara) 🚻⨂①(sobhana) ⏏️(ca) ⏏️(eva) ⚧⨂①(pañca) 🚹⨀⓪🆎(ti+dasa) 🚹⨀⓪🆎(mahā+gata) 🚻⨂①🆎(lokuttara+citta) 🚹⨀⓪(cetī) 🚹⨀⓪🔽(ta)(satta) 🚺⨀①🆎(catu+dasa) 🚹⨀⓪🆎(ti+hetuka) 🚹⨂④(citta) ⏏️(iti)  
+twelve | associated with knowledge | sense-sphere | adorning | and | indeed | five | thirty | exalted | supramundane consciousness | Cetī | seven | forty | having three causes | mind | thus  
+The twelve sense-sphere minds associated with knowledge and the thirty-five exalted and supramundane minds make forty-seven three-rooted minds.
+
+20.1 Lobho doso ca moho ca,  
+🚹⨀①(lobha) 🚹⨀①(dosa) ⏏️(ca) 🚹⨀①(moha) ⏏️(ca)  
+greed | hatred | and | delusion | and  
+Greed, hatred, and delusion.
+
+21.1 Hetū akusalā tayo;  
+🚹⨂①(hetu) 🚹⨂①🆎(na+kusala) 🚹⨂①(ti)  
+reason (for) | unwholesome | three
+
+21.2 Alobhādosāmoho ca,  
+🚹⨂①🆎(na+lobha) 🚹⨂①(dosa) 🚹⨀①(moha) ⏏️(ca)  
+non-greed | aversion | delusion | and
+
+21.3 Kusalābyākatā tathā.  
+🚹⨂①(kusalā) 🚹⨂①🔽(ta)(byākata) ⏏️(tathā)  
+wholesome | answered | likewise
+
+Are the three unwholesome roots;  
+non-greed, non-hatred, and non-delusion  
+are likewise wholesome and indeterminate.
+
+22.1 Ahetukāṭṭhārasekahetukā dve dvāvīsati.  
+🚹⨀⓪🔽(ka)🆎(ahetu+ka) ⚧⨂①🆎(aṭṭha+dasa) *️⃣🤟🚻⨀⓪(eka) 🚹⨂①🔽(ka)(hetuka) ⚧⨂①(dvi) 🚺⨀①🆎(dvi+vīsati)  
+rootless | eighteen | one | having a cause | two | twenty-two  
+Eighteen are reckoned as rootless, two as one-rooted, twenty-two as two-rooted, and forty-seven as three-rooted.
+
+23.1 Dvihetukā matā sattacattālīsatihetukā.  
+🚹⨂①🆎(dvi+hetuka) 🚹⨂①🔽(ta)(mata) 🚹⨀⓪🔽(ta)(satta) 🚺⨀①🆎(catu+dasa) 🚹⨂①🆎(ti+hetuka)  
+having two causes | reckoned | seven | forty | having three causes  
+#### Compendium of Functions
+
+24.1 Kiccasaṅgahe kiccāni nāma paṭisandhibhavaṅgāvajjanadassanasavanaghāyanasāyanaphusanasampaṭicchanasantīraṇavoṭṭhabbanajavanatadārammaṇacutivasena cuddasavidhāni bhavanti.  
+🚻⨀⓪(kicca) 🚹⨂②(saṅgaha) 🚻⨂①(kicca) ⏏️(nāma) 🚺⨀①(paṭisandhi) 🚻⨂①🆎(bhava+aṅga) 🚻⨀⓪(vajjana) 🚻⨀⓪(dassana) 🚻⨀⓪(savana) 🟢⨀🤘⏹(ghāyati) 🟢⨀🤘▶️(natthi) 🚻⨀⓪(ayana) 🚻⨀⓪(phusana) 🚻⨀⓪(sampaṭicchana) 🚻⨀⓪(santīraṇa) 🚻⨀⓪(voṭṭhabbana) 🚹⨀⓪(javana) 🚹⨀⓪🆎(tad+ārammaṇa) 🚺⨀①(cuti) 🚹⨀③(vasa) 🚹⨀⓪🆎(catu+dasama) 🚻⨂①(vidha) 🟢⨂🤟▶️(bhavati)  
+function | support | functions | by name | relinking | life-continuum consciousness | adverting | sight | hearing ability | smells | is not | going | touching | receiving | investigating | determining | impulsion | registration | passing away | by way of | fourteen | of the kind | is  
+In the compendium of functions, functions are fourteenfold: relinking, life-continuum, adverting, seeing, hearing, smelling, tasting, touching, receiving, investigating, determining, impulsion, registration, and passing away.
+
+25.1 Paṭisandhibhavaṅgāvajjanapañcaviññāṇaṭhānādivasena pana tesaṁ dasadhā ṭhānabhedo veditabbo.  
+🚺⨀①(paṭisandhi) 🚻⨂①🆎(bhava+aṅga) 🚻⨀⓪(vajjana) ?(pañcaviññāṇa) 🚻⨂①(ṭhāna) 🚻⨀③(divasa) ⏏️(pana) *️⃣🤟🚹⨂④(ta) ⏏️(dasadhā) 🚻⨀⓪(ṭhāna) 🚹⨀①(bheda) 🚹⨀①🔽(tabba)(veditabba)  
+relinking | life-continuum consciousness | adverting | fivefold consciousness | (physical) place | day | however | of those | tenfold | (physical) place | division | can be known  
+By way of the stages of relinking, life-continuum, adverting, fivefold consciousness, and so on, however, their division of stages should be understood as tenfold.
+
+26.1 Tattha dve upekkhāsahagatasantīraṇāni ceva aṭṭha mahāvipākāni ca nava rūpārūpavipākāni ceti ekūnavīsati cittāni paṭisandhibhavaṅgacutikiccāni nāma.  
+⏏️(tattha) ⚧⨂①(dvi) 🚹⨀⓪🆎(upekkhā+sahagata) 🚻⨂①(santīraṇa) ⏏️(ca) ⏏️(eva) ⚧⨂①(aṭṭha) 🚹⨀①(mahanta) 🚻⨂①(vipāka) ⏏️(ca) 🚹⨀⓪(nava) 🚹⨀⓪🆎(rūpa+arūpa) 🚻⨂①(vipāka) 🚹⨀⓪(cetī) 🚺⨀①🆎(ekūna+vīsati) 🚻⨂①(citta) 🚺⨀①(paṭisandhi) 🚻⨀⓪🆎(bhava+aṅga) 🚺⨀①(cuti) 🚻⨂①(kicca) ⏏️(nāma)  
+therein | two | accompanied by equanimity | inspection | and | indeed | eight | great | resultants | and | new | with form and formless | resultants | Cetī | nineteen | minds | relinking | life-continuum | passing away | functions | by name  
+There, nineteen minds—the two investigating minds accompanied by equanimity, the eight great resultants, and the nine form-sphere and formless-sphere resultants—perform the functions of relinking, life-continuum, and passing away.
+
+27.1 Āvajjanakiccāni pana dve.  
+🚻⨀⓪(āvajjana) 🚻⨂①(kicca) ⏏️(pana) ⚧⨂①(dvi)  
+adverting | functions | however | two  
+Two perform the function of adverting.
+
+28.1 Tathā dassanasavanaghāyanasāyanaphusanasampaṭicchanakiccāni ca.  
+⏏️(tathā) 🚻⨀⓪(dassana) 🚻⨀⓪(savana) 🟢⨀🤘⏹(ghāyati) 🟢⨀🤘▶️(natthi) 🚻⨀⓪(ayana) 🚻⨀⓪(phusana) 🚻⨀⓪(sampaṭicchana) 🚻⨂①(kicca) ⏏️(ca)  
+likewise | sight | hearing ability | smells | is not | going | touching | receiving | functions | and  
+Likewise two each perform the functions of seeing, hearing, smelling, tasting, touching, and receiving.
+
+29.1 Tīṇi santīraṇakiccāni.  
+⨂②(ti) 🚻⨀⓪(santīraṇa) 🚻⨂①(kicca)  
+three (3) | investigating | functions  
+Three perform the function of investigating.
+
+30.1 Manodvārāvajjanameva pañcadvāre voṭṭhabbanakiccaṁ sādheti.  
+🚻⨂①🆎(mano+dvāra) 🚻⨀①(vajjana) ⏏️(eva) 🚹⨂②🆎(pañca+dvāra) 🚻⨀⓪(voṭṭhabbana) 🚻⨀①(kicca) 🟠⨀🤟▶️(√sādh)  
+mind-door | avoidance, shunning | indeed | with five doors | determining | obligation | acts successfully  
+Mind-door adverting itself accomplishes the function of determining at the five doors.
+
+31.1 Āvajjanadvayavajjitāni kusalākusalaphalakiriyacittāni pañcapaññāsa javanakiccāni.  
+🚻⨀⓪(āvajjana) 🚹⨀⓪(dvaya) 🚻⨂①🔽(ita)(vajjita) 🚹⨀⓪🆎(kusala+akusala) 🚻⨀⓪(phala) 🚻⨂①(kiriyacitta) 🚺⨀①🆎(pañca+paññāsā) 🚹⨀⓪(javana) 🚻⨂①(kicca)  
+adverting | twofold | devoid (of) | skilful and unskilful | fruit | functional minds | fifty-five | impulsion | functions  
+Fifty-five wholesome, unwholesome, `phala` (fruit), and functional minds excluding the pair of advertings perform the function of impulsion.
+
+32.1 Aṭṭha mahāvipākāni ceva santīraṇattayañceti ekādasa tadārammaṇakiccāni.  
+⚧⨂①(aṭṭha) 🚹⨀①(mahanta) 🚻⨂①(vipāka) ⏏️(ca) ⏏️(eva) 🚻⨀⓪(santīraṇa) 🚻⨀①(taya) ⏏️(ca) ⏏️(iti) ⚧⨂①🆎(eka+dasa) 🚹⨀⓪🆎(tad+ārammaṇa) 🚻⨂①(kicca)  
+eight | great | resultants | and | indeed | investigating | triad | and | thus | eleven | registration | functions  
+Eleven—the eight great resultants and the triad of investigating minds—perform the function of registration.
+
+33.1 Tesu pana dve upekkhāsahagatasantīraṇacittāni paṭisandhibhavaṅgacutitadārammaṇasantīraṇavasena pañcakiccāni nāma.  
+*️⃣🤟🚹⨂⑦(ta) ⏏️(pana) ⚧⨂①(dvi) 🚹⨀⓪🆎(upekkhā+sahagata) 🚻⨀⓪(santīraṇa) 🚻⨂①(citta) 🚺⨀①(paṭisandhi) 🚻⨀⓪🆎(bhava+aṅga) 🚺⨀①(cuti) 🚹⨀⓪🆎(tad+ārammaṇa) 🚻⨀⓪(santīraṇa) 🚹⨀③(vasa) ⚧⨂①(pañca) 🚻⨂①(kicca) ⏏️(nāma)  
+in those | however | two | accompanied by equanimity | investigating | minds | relinking | life-continuum | passing away | registration | investigating | by way of | five | functions | by name  
+Among these, the two investigating minds accompanied by equanimity perform five functions: relinking, life-continuum, passing away, registration, and investigating.
+
+34.1 Mahāvipākāni aṭṭha paṭisandhibhavaṅgacutitadārammaṇavasena catukiccāni nāma.  
+🚹⨀①(mahanta) 🚻⨂①(vipāka) ⚧⨂①(aṭṭha) 🚺⨀①(paṭisandhi) 🚻⨀⓪🆎(bhava+aṅga) 🚺⨀①(cuti) *️⃣🤟🚻⨀①(ta) ⏏️(ārammaṇavasena) ?(catu) 🚻⨂①(kicca) ⏏️(nāma)  
+great | resultants | eight | relinking | life-continuum | passing away | that | due to the object | four | functions | by name  
+The eight great resultants perform four functions: relinking, life-continuum, passing away, and registration.
+
+35.1 Mahaggatavipākāni nava paṭisandhibhavaṅgacutivasena tikiccāni nāma.  
+🚹⨀⓪🆎(mahā+gata) 🚻⨂①(vipāka) 🚹⨀⓪(nava) 🚺⨀①(paṭisandhi) 🚻⨀⓪🆎(bhava+aṅga) 🚺⨀①(cuti) 🚹⨀③(vasa) ⏏️(iti) 🚻⨂①🆎(na+kicca) ⏏️(nāma)  
+exalted | resultants | new | relinking | life-continuum | passing away | by way of | thus | (something which) should not be done | by name  
+The nine exalted resultants perform three functions: relinking, life-continuum, and passing away.
+
+36.1 Somanassasantīraṇaṁ santīraṇatadārammaṇavasena dukiccaṁ.  
+🚻⨀⓪🆎(su+manassa) 🚻⨀①(santīraṇa) 🚻⨀⓪(santīraṇa) *️⃣🤟🚻⨀①(ta) ⏏️(ārammaṇavasena) 🔼(du) 🚻⨀①(kicca)  
+(mental) pleasure | inspection | investigating | that | due to the object | (gram) bad | obligation  
+Gladness-investigating performs two functions: investigating and registration.
+
+37.1 Tathā voṭṭhabbanaṁ voṭṭhabbanāvajjanavasena.  
+⏏️(tathā) 🚻⨀①(voṭṭhabbana) 🚻⨂①(voṭṭhabbana) 🚻⨀⓪(vajjana) 🚹⨀③(vasa)  
+likewise | (abhi) determining | (abhi) determining | adverting | by way of  
+Likewise determining performs two functions: determining and adverting.
+
+38.1 Sesāni pana sabbānipi javanamanodhātuttikadvipañcaviññāṇāni yathāsambhavamekakiccānīti.  
+🚻⨂①(sesa) ⏏️(pana) *️⃣🤟🚻⨂①(sabba) ⏏️(api) 🚹⨀⓪(javana) 🚺⨀①🆎(mano+dhātu) 🚹⨀⓪🔽(ka)(tika) ?(dvi) 🚻⨂①(pañcaviññāṇāni) 🚻⨀①🆎(yathā+sambhava) *️⃣🤟🚻⨀⓪(eka) 🚻⨂⑥(kicca) ⏏️(iti)  
+remaining | however | all | even | impulsion | mind | three-fold | two | five consciousnesses, eye, ear, nose, tongue, and body consciousness | relevant | one | obligation | thus  
+All the remaining—impulsion, the mind-component triad, and the twofold fivefold consciousness—perform one function each as appropriate.
+
+39.1 Paṭisandhādayo nāma, kiccabhedena cuddasa.  
+🚺⨀①(paṭisandhi) 🚹⨂①(ādi) ⏏️(nāma) 🚻⨀⓪(kicca) 🚹⨀③(bheda) 🚹⨀⓪🆎(catu+dasama)  
+relinking | first | by name | function | by division | fourteen  
+Relinking and the rest are fourteen by division of function.
+
+40.1 Dasadhā ṭhānabhedena, cittuppādā pakāsitā.  
+⏏️(dasadhā) 🚻⨀⓪(ṭhāna) 🚹⨀③(bheda) 🚹⨂①🆎(citta+uppāda) 🚹⨂①🔽(ita)(pakāsita)  
+tenfold | (physical) place | by division | arisings of mind | shown  
+Mind-arisings are illustrated as tenfold by division of stage.
+
+41.1 Aṭṭhasaṭṭhi tathā dve ca, navāṭṭha dve yathākkamaṁ.  
+🚺⨀①🆎(aṭṭha+saṭṭhi) ⏏️(tathā) ⚧⨂①(dvi) ⏏️(ca) ⏏️(navā) ⚧⨂①(aṭṭha) ⚧⨂①(dvi) ⏏️(yathākkamaṁ)  
+sixty-eight (68) | likewise | two | and | (gram) sometimes | eight | two | in order  
+Sixty-eight, two, nine, eight, and two in order.
+
+42.1 Ekadviticatupañcakiccaṭhānāni niddise.  
+*️⃣🤟🚻⨀⓪(eka) ?(dvi) ?(ticatu) ⚧⨂①(pañca) 🚻⨀⓪(kicca) 🚻⨂①(ṭhāna) 🔵⨀👆▶️(niddisati)  
+one | two | ticatu | five | function | (physical) place | indicates  
+Should be specified as having the stages of one, two, three, four, and five functions.
+
+#### Compendium of Doors
+
+43.1 Dvārasaṅgahe dvārāni nāma cakkhudvāraṁ sotadvāraṁ ghānadvāraṁ jivhādvāraṁ kāyadvāraṁ manodvārañceti chabbidhāni bhavanti.  
+🚻⨀⓪(dvāra) 🚹⨂②(saṅgaha) 🚻⨂①(dvāra) ⏏️(nāma) 🚻⨀①🆎(cakkhu+dvāra) 🚻⨀①🆎(sota+dvāra) 🚻⨀①🆎(ghāna+dvāra) 🚻⨀①🆎(jivhā+dvāra) 🚻⨀①🆎(kāya+dvāra) 🚻⨀①🆎(mano+dvāra) ⏏️(ca) ⏏️(iti) 🚻⨂①🆎(chaḷ+vidha) 🟢⨂🤟▶️(bhavati)  
+door | support | doors | by name | eye door | ear door | nose door | tongue door | body door | mind door | and | thus | six-fold | is  
+In the compendium of doors, doors are sixfold: eye-door, ear-door, nose-door, tongue-door, body-door, and mind-door.
+
+44.1 Tattha cakkhumeva cakkhudvāraṁ.  
+⏏️(tattha) 🚻⨀①(cakkhu) ⏏️(eva) 🚻⨀①🆎(cakkhu+dvāra)  
+therein | eye | indeed | eye door  
+There, the eye itself is the eye-door.
+
+45.1 Tathā sotādayo sotadvārādīni.  
+⏏️(tathā) 🚹⨂①(sota) 🚹⨀①(ayas) 🚻⨀⓪🆎(sota+dvāra) 🚻⨂①(ādi)  
+likewise | stream | method | ear door | first  
+Likewise the ear and the rest are the ear-door and so on.
+
+46.1 Manodvāraṁ pana bhavaṅganti pavuccati.  
+🚻⨀①🆎(mano+dvāra) ⏏️(pana) 🚻⨀①🆎(bhava+aṅga) ⏏️(iti) 🔴⨀🤟▶️(pavuccati)  
+mind door | however | life-continuum consciousness | thus | is stated  
+The mind-door, however, is called the life-continuum.
+
+47.1 Tattha pañcadvārāvajjanacakkhuviññāṇasampaṭicchanasantīraṇavoṭṭhabbanakāmāvacarajavanatadārammaṇavasena chacattālīsa cittāni cakkhudvāre yathārahaṁ uppajjanti, tathā pañcadvārāvajjanasotaviññāṇādivasena sotadvārādīsupi chacattālīseva bhavantīti sabbathāpi pañcadvāre catupaññāsa cittāni kāmāvacarāneva.  
+⏏️(tattha) 🚹⨂①🆎(pañca+dvāra) 🚻⨀⓪(vajjana) 🚻⨀⓪🆎(cakkhu+viññāṇa) 🚻⨀⓪(sampaṭicchana) 🚻⨀⓪(santīraṇa) 🚻⨀⓪(voṭṭhabbana) 🚹⨀⓪🆎(kāma+avacara) 🚹⨀⓪(javana) *️⃣🤟🚻⨀①(ta) ⏏️(ārammaṇavasena) 🚺⨀①🆎(cha+cattālīsā) 🚻⨂①(citta) 🚻⨂②🆎(cakkhu+dvāra) ⏏️(yathārahaṁ) 🟢⨂🤟▶️(uppajjati) ⏏️(tathā) 🚹⨂①🆎(pañca+dvāra) 🚻⨀⓪(vajjana) 🚻⨂①🆎(sota+viññāṇa) 🚻⨀③(divasa) 🚻⨀⓪🆎(sota+dvāra) 🚹⨂⑦(ādi) ⏏️(api) 🚺⨀①🆎(cha+cattālīsā) ⏏️(eva) 🟢⨂🤟▶️(bhavati) ⏏️(iti) ⏏️(sabbathā) 🚹⨂②🆎(pañca+dvāra) 🚺⨀①🆎(catu+paññāsā) 🚻⨂①(citta) 🚹⨂④🆎(kāma+avacara) ⏏️(eva)  
+therein | five-door | adverting | seeing | receiving | investigating | determining | sense-sphere | impulsion | that | due to the object | forty-six (46) | minds | eye door | according to fitness | appears | likewise | five-door | adverting | hearing | day | ear door | first | even | forty-six (46) | indeed | is | thus | in all ways | with five doors | fifty-four | minds | related to the realm of sense desire | indeed  
+There, forty-six minds arise appropriately at the eye-door by way of five-door adverting, eye-consciousness, receiving, investigating, determining, sense-sphere impulsion, and registration; likewise at the ear-door and the rest there are forty-six each by way of five-door adverting, ear-consciousness, and so on—thus in all ways fifty-four sense-sphere minds alone occur at the five doors.
+
+48.1 Manodvāre pana manodvārāvajjanapañcapaññāsajavanatadārammaṇavasena sattasaṭṭhi cittāni bhavanti.  
+🚻⨂②🆎(mano+dvāra) ⏏️(pana) 🚻⨂①🆎(mano+dvāra) 🚻⨀⓪(vajjana) 🚺⨀①🆎(pañca+paññāsā) 🚹⨀⓪(javana) *️⃣🤟🚻⨀①(ta) ⏏️(ārammaṇavasena) 🚺⨀①(sattasaṭṭhi) 🚻⨂①(citta) 🟢⨂🤟▶️(bhavati)  
+mind door | however | mind-door | adverting | fifty-five | impulsion | that | due to the object | sixty-seven (67) | minds | is  
+At the mind-door, however, there are sixty-seven minds by way of mind-door adverting, fifty-five impulsions, and registration.
+
+49.1 Ekūnavīsati paṭisandhibhavaṅgacutivasena dvāravimuttāni.  
+🚺⨀①🆎(ekūna+vīsati) 🚺⨀①(paṭisandhi) 🚻⨀⓪🆎(bhava+aṅga) 🚺⨀①(cuti) 🚹⨀③(vasa) 🚻⨀⓪(dvāra) 🚻⨂①🔽(ta)(vimutta)  
+nineteen | relinking | life-continuum | passing away | by way of | door | freed  
+Nineteen are door-freed by way of relinking, life-continuum, and passing away.
+
+50.1 Tesu pana pañcaviññāṇāni ceva mahaggatalokuttarajavanāni ceti chattiṁsa yathārahamekadvārikacittāni nāma.  
+*️⃣🤟🚹⨂⑦(ta) ⏏️(pana) 🚻⨂①(pañcaviññāṇāni) ⏏️(ca) ⏏️(eva) 🚹⨀⓪🆎(mahā+gata) 🚹⨀⓪🆎(loka+uttara) 🚻⨂①(javana) 🚹⨀⓪(cetī) 🚺⨀①🆎(chaḷ+tiṁsā) 🟢⨂🤘⏹(yāti) 🚻⨀①(araha) *️⃣🤟🚻⨀⓪(eka) 🚹⨀⓪(dvārika) 🚻⨂①(citta) ⏏️(nāma)  
+in those | however | five consciousnesses, eye, ear, nose, tongue, and body consciousness | and | indeed | exalted | supramundane | fast | Cetī | thirty-six | goes | worthy (of) | one | belonging to a gate | minds | by name  
+Among these, thirty-six—the ten fivefold consciousnesses and the twenty-six exalted and supramundane impulsions—are appropriately one-door minds.
+
+51.1 Manodhātuttikaṁ pana pañcadvārikaṁ.  
+🚺⨀①🆎(mano+dhātu) 🚻⨀①🔽(ka)(tika) ⏏️(pana) ?(pañcadvārikaṁ)  
+mind | three-fold | however | pañcadvārikaṁ  
+The mind-component triad is five-door.
+
+52.1 Sukhasantīraṇavoṭṭhabbanakāmāvacarajavanāni chadvārikacittāni.  
+🚹⨀⓪(sukha) 🚻⨀⓪(santīraṇa) 🚻⨀⓪(voṭṭhabbana) 🚹⨀⓪🆎(kāma+avacara) 🚻⨂①(javana) 🚹⨀⓪(chadvārika) 🚻⨂①(citta)  
+pleasure | investigating | determining | sense-sphere | fast | belonging to the six doors of the senses | minds  
+Pleasure-investigating, determining, and sense-sphere impulsions are six-door minds.
+
+53.1 Upekkhāsahagatasantīraṇamahāvipākāni chadvārikāni ceva dvāravimuttāni ca.  
+🚹⨀⓪🆎(upekkhā+sahagata) 🚻⨀⓪(santīraṇa) 🚹⨀①(mahanta) 🚻⨂①(vipāka) 🚻⨂①(chadvārika) ⏏️(ca) ⏏️(eva) 🚻⨀⓪(dvāra) 🚻⨂①🔽(ta)(vimutta) ⏏️(ca)  
+accompanied by equanimity | investigating | great | resultants | belonging to the six doors of the senses | and | indeed | door | freed | and  
+Investigating accompanied by equanimity and the great resultants are both six-door and door-freed.
+
+54.1 Mahaggatavipākāni dvāravimuttānevāti.  
+🚹⨀⓪🆎(mahā+gata) 🚻⨂①(vipāka) 🚻⨀⓪(dvāra) 🚻⨂①🔽(ta)(vimutta) ⏏️(eva) ⏏️(iti)  
+exalted | resultants | door | freed | indeed | thus  
+Exalted resultants are exclusively door-freed.
+
+55.1 Ekadvārikacittāni, pañcachadvārikāni ca.  
+*️⃣🤟🚻⨀⓪(eka) 🚹⨀⓪(dvārika) 🚻⨂①(citta) ⚧⨂①(pañca) 🚻⨂①(chadvārika) ⏏️(ca)  
+one | belonging to a gate | minds | five | belonging to the six doors of the senses | and  
+One-door minds, five- and six-door minds.
+
+56.1 Chadvārikavimuttāni, vimuttāni ca sabbathā.  
+🚹⨀⓪(chadvārika) 🚻⨂①🔽(ta)(vimutta) 🚻⨂①🔽(ta)(vimutta) ⏏️(ca) ⏏️(sabbathā)  
+belonging to the six doors of the senses | freed | freed | and | in all ways  
+Six-door-and-door-freed minds, and those completely freed from doors.
+
+57.1 Chattiṁsati tathā tīṇi, ekatiṁsa yathākkamaṁ;  
+🚺⨀①🆎(chaḷ+tiṁsati) ⏏️(tathā) ⨂②(ti) 🚹⨀⓪🆎(eka+tiṁsa) ⏏️(yathākkamaṁ)  
+thirty-six (36) | likewise | three (3) | thirty-first (31st) | in order
+
+57.2 Dasadhā navadhā ceti, pañcadhā paridīpaye.  
+⏏️(dasadhā) ⏏️(na) 🚹⨂①(vadha) 🚹⨀⓪(cetī) ⏏️(pañcadhā) 🔵⨀👆▶️(paridīpayati)  
+tenfold | not | beating | Cetī | fivefold | explains
+
+—thirty-six, three, thirty-one, ten, and nine in order—one should illustrate fivefold.  
+#### Compendium of Objects
+
+58.1 Ālambaṇasaṅgahe ārammaṇāni nāma rūpārammaṇaṁ saddārammaṇaṁ gandhārammaṇaṁ rasārammaṇaṁ phoṭṭhabbārammaṇaṁ dhammārammaṇañceti chabbidhāni bhavanti.  
+🚻⨀⓪(ālambaṇa) 🚹⨂②(saṅgaha) 🚻⨂①(ārammaṇa) ⏏️(nāma) 🚻⨀①🆎(rūpa+ārammaṇa) 🚻⨀①🆎(sadda+ārammaṇa) 🚻⨀①🆎(gandha+ārammaṇa) 🚻⨀①🆎(rasa+ārammaṇa) 🚻⨀①🆎(phoṭṭhabba+ārammaṇa) 🚻⨀①🆎(dhamma+ārammaṇa) ⏏️(ca) ⏏️(iti) 🚻⨂①🆎(chaḷ+vidha) 🟢⨂🤟▶️(bhavati)  
+object | support | base | by name | based on form | auditory object | olfactory object | gustatory object | tactile object | based on mental phenomena | and | thus | six-fold | is  
+In the compendium of objects, objects are sixfold: visible-form object, sound object, odour object, taste object, tangible object, and phenomenon object.
+
+59.1 Tattha rūpameva rūpārammaṇaṁ, tathā saddādayo saddārammaṇādīni.  
+⏏️(tattha) 🚻⨀①(rūpa) ⏏️(eva) 🚻⨀①🆎(rūpa+ārammaṇa) ⏏️(tathā) 🚹⨂①(sadda) 🚹⨀①(ayas) 🚻⨀⓪🆎(sadda+ārammaṇa) 🚻⨂①(ādi)  
+therein | form | indeed | based on form | likewise | sound | method | auditory object | first  
+There, visible `rūpaṁ` (form) itself is the visible-form object; likewise sound and the rest are the sound object and so on.
+
+60.1 Dhammārammaṇaṁ pana pasādasukhumarūpacittacetasikanibbānapaññattivasena chadhā saṅgayhati.  
+🚻⨀①🆎(dhamma+ārammaṇa) ⏏️(pana) 🚹⨀⓪(pasāda) 🚻⨀⓪🆎(sukhuma+rūpa) 🚻⨀⓪🆎(citta+cetasika) 🚻⨀⓪(nibbāna) ⏏️(paññattivasena) ⏏️(chadhā) 🚹⨀⓪🔽(ya)(saṅgayha) ⏏️(iti)  
+based on mental phenomena | however | inspiration | subtle form | mind and mind states | extinguishment | due to teaching | in six ways | should be included | thus  
+The phenomenon object, however, is included sixfold by way of sensitivity, subtle form, mind, `cetasika` (mental factor), `nibbāna` (extinguishment), and informational concept.
+
+61.1 Tattha cakkhudvārikacittānaṁ sabbesampi rūpameva ārammaṇaṁ, tañca paccuppannaṁ.  
+⏏️(tattha) 🚻⨀①(cakkhu) 🚹⨀⓪(dvārika) 🚹⨂④(citta) *️⃣🤟🚹⨂④(sabba) 🚻⨀①(rūpa) ⏏️(eva) 🚻⨀①(ārammaṇa) *️⃣🤟🚻⨀①(ta) ⏏️(ca) 🚻⨀①🔽(na)(paccuppanna)  
+therein | eye | belonging to a gate | mind | for all | form | indeed | base | it | and | present  
+There, for all eye-door minds, visible form alone is the object, and that is present;
+
+61.2 Tathā sotadvārikacittādīnampi saddādīni, tāni ca paccuppannāniyeva.  
+⏏️(tathā) 🚹⨀⓪(sota) 🚹⨀⓪(dvārika) 🚹⨀⓪(citta) 🚻⨀①(ādīna) ⏏️(api) 🚹⨀⓪(sadda) 🚻⨂①(ādi) *️⃣🤟🚻⨂①(ta) ⏏️(ca) 🚻⨂①🔽(na)(paccuppanna) ⏏️(eva)  
+likewise | stream | belonging to a gate | mind | misery | even | sound | first | they | and | present | indeed  
+likewise for ear-door minds and the rest, sound and so on, and those are solely present.
+
+62.1 Manodvārikacittānaṁ pana chabbidhampi paccuppannamatītaṁ anāgataṁ kālavimuttañca yathārahamārammaṇaṁ hoti.  
+🚹⨀⓪🔽(ika)🆎(mano+dvāra) 🚹⨂④(citta) ⏏️(pana) 🚻⨀①🆎(chaḷ+vidha) ⏏️(api) 🚹⨀⓪🔽(na)(paccuppanna) 🚻⨀①🔽(ta)(atīta) 🚻⨀①🔽(ta)🆎(na+āgata) 🚹⨀⓪(kāla) 🚻⨀①🔽(ta)(vimutta) ⏏️(ca) ⏏️(yathārahaṁ) 🚻⨀①(ārammaṇa) 🟢⨀🤟▶️(hoti)  
+related to the mind door | mind | however | six-fold | even | present | past | not come | time | freed | and | according to fitness | base | is  
+For mind-door minds, however, all six kinds—present, past, future, and timeless—are objects appropriately.
+
+63.1 Dvāravimuttānañca paṭisandhibhavaṅgacutisaṅkhātānaṁ chabbidhampi yathāsambhavaṁ yebhuyyena bhavantare chadvāraggahitaṁ paccuppannamatītaṁ paññattibhūtaṁ vā kammakammanimittagatinimittasammataṁ ārammaṇaṁ hoti.  
+🚻⨀⓪(dvāra) 🚹⨂④🔽(ta)(vimutta) ⏏️(ca) 🚺⨀①(paṭisandhi) 🚻⨀⓪🆎(bhava+aṅga) 🚺⨀①(cuti) 🚹⨂④🔽(ta)(saṅkhāta) 🚻⨀①🆎(chaḷ+vidha) ⏏️(api) 🚻⨀①🆎(yathā+sambhava) 🚹⨀③🆎(ye+bhuyya) 🚻⨂②(bhavantara) 🚹⨀⓪🆎(cha+dvāra) 🚻⨀①🔽(ita)(gahita) 🚹⨀⓪🔽(na)(paccuppanna) 🚻⨀①🔽(ta)(atīta) 🚺⨀①(paññatti) 🚻⨀①🔽(ta)(bhūta) ⏏️(vā) 🚻⨀①(kamma) 🚻⨀①(kamma) 🚻⨀⓪(nimitta) 🚺⨀①(gati) 🚻⨀⓪(nimitta) 🚻⨀①🔽(ta)(sammata) 🚻⨀①(ārammaṇa) 🟢⨀🤟▶️(hoti)  
+door | freed | and | relinking | life-continuum | passing away | reckoned | six-fold | even | relevant | whichever is more | another existence | with six entrances | got | present | past | informational concept | existing | or | action | action | mark | going | mark | considered as | base | is  
+And for the door-freed minds reckoned as relinking, life-continuum, and passing away, all six kinds as possible—mostly grasped at the six doors in the previous `bhava` (existence), present, past, or an informational concept—termed `kamma` (action), sign of action, or sign of destiny, are the object.
+
+64.1 Tesu cakkhuviññāṇādīni yathākkamaṁ rūpādiekekārammaṇāneva.  
+*️⃣🤟🚹⨂⑦(ta) 🚻⨀⓪🆎(cakkhu+viññāṇa) 🚻⨂①(ādi) ⏏️(yathākkamaṁ) 🚹⨀①(rū) ⏏️(api) 🚹⨀①(ādi) 🚺⨀①🆎(eka+eka) *️⃣🤟🚺⨀①(ka) 🚹⨀⓪🔽(ya)(ramma) 🚹⨂⑥(ṇa)  
+in those | seeing | first | in order | the sound rū | even | first | one by one | what? | charming | (gram) indicatory letter ṇ  
+Among these, eye-consciousness and the rest have respectively one object each beginning with visible form.
+
+65.1 Manodhātuttikaṁ pana rūpādipañcārammaṇaṁ.  
+🚺⨀①🆎(mano+dhātu) 🚻⨀①🔽(ka)(tika) ⏏️(pana) ?(rūpādipañcārammaṇaṁ)  
+mind | three-fold | however | rūpādipañcārammaṇaṁ  
+The mind-component triad has the five objects beginning with visible form.
+
+66.1 Sesāni kāmāvacaravipākāni hasanacittañceti sabbathāpi kāmāvacarārammaṇāneva.  
+🚻⨂①(sesa) 🚹⨀⓪🆎(kāma+avacara) 🚻⨂①(vipāka) 🚻⨀⓪(hasana) 🚻⨀①(citta) ⏏️(ca) ⏏️(iti) ⏏️(sabbathā) 🚹⨀⓪🆎(kāma+avacara) 🚻⨂⑥(ārammaṇa) ⏏️(eva)  
+remaining | sense-sphere | resultants | laughter | mind | and | thus | in all ways | sense-sphere | base | indeed  
+The remaining sense-sphere resultants and the smile-producing mind have in all ways solely sense-sphere objects.
+
+67.1 Akusalāni ceva ñāṇavippayuttakāmāvacarajavanāni ceti lokuttaravajjitasabbārammaṇāni.  
+🚻⨂①🆎(na+kusala) ⏏️(ca) ⏏️(eva) 🚹⨀⓪(ñāṇavippayutta) 🚹⨀⓪🆎(kāma+avacara) 🚻⨂①(javana) 🚹⨀⓪(cetī) 🚹⨀⓪🆎(loka+uttara) 🚹⨀⓪🔽(ita)(vajjita) 🚻⨂①🆎(sabba+ārammaṇa)  
+(of a person or animal) unskilful | and | indeed | devoid of knowledge | sense-sphere | fast | Cetī | supramundane | excluding | all sense fields  
+The unwholesome minds and the sense-sphere impulsions dissociated from knowledge have all objects excluding the supramundane.
+
+68.1 Ñāṇasampayuttakāmāvacarakusalāni ceva pañcamajjhānasaṅkhātaṁ abhiññākusalañceti arahattamaggaphalavajjitasabbārammaṇāni.  
+🚹⨀⓪🆎(ñāṇa+sampayutta) 🚻⨂①🆎(kāmāvacara+kusala) ⏏️(ca) ⏏️(eva) 🚹⨀⓪(pañcama) 🚻⨀⓪(jhāna) 🚻⨀①🔽(ta)(saṅkhāta) 🚺⨀①(abhiññā) 🚻⨀①(kusala) ⏏️(ca) ⏏️(iti) 🚹⨀⓪🆎(arahatta+magga) 🚻⨀⓪(phala) 🚹⨀⓪🔽(ita)(vajjita) 🚻⨂①🆎(sabba+ārammaṇa)  
+associated with knowledge | wholesome action in the realm of sensual desire | and | indeed | fifth | mental disposition | reckoned | experiential understanding | wholesome | and | thus | liberated state path | fruit | excluding | all sense fields  
+Sense-sphere wholesome minds associated with knowledge and wholesome `abhiññā` (experiential understanding) reckoned as the fifth mental disposition have all objects excluding the liberated-state `magga` (path) and fruit.
+
+69.1 Ñāṇasampayuttakāmāvacarakiriyāni ceva kiriyābhiññāvoṭṭhabbanañceti sabbathāpi sabbārammaṇāni.  
+🚹⨀⓪🆎(ñāṇa+sampayutta) 🚹⨀⓪🆎(kāma+avacara) 🚻⨂①(kiriya) ⏏️(ca) ⏏️(eva) 🚺⨂③(kiriyā) 🚺⨀①(aññā) 🚻⨀①(voṭṭhabbana) ⏏️(ca) ⏏️(iti) ⏏️(sabbathā) 🚻⨂①🆎(sabba+ārammaṇa)  
+associated with knowledge | sense-sphere | (gram) verb, predicate | and | indeed | act | gnosis | (abhi) determining | and | thus | in all ways | all sense fields  
+Sense-sphere functional minds associated with knowledge, functional direct-knowledge, and determining have in all ways all objects.
+
+70.1 Āruppesu dutiyacatutthāni mahaggatārammaṇāni.  
+🚻⨂⑦(āruppa) 🚹⨀⓪(dutiya) 🚻⨂①(catuttha) 🚹⨀⓪🆎(mahā+gata) 🚻⨂①(ārammaṇa)  
+formless existence | second | fourth (4th) | exalted | base  
+Among the formless minds, the second and fourth have exalted objects.
+
+71.1 Sesāni mahaggatacittāni sabbānipi paññattārammaṇāni.  
+🚻⨂①(sesa) 🚹⨀⓪🆎(mahā+gata) 🚻⨂①(citta) *️⃣🤟🚻⨂①(sabba) ⏏️(api) 🚹⨀⓪🔽(ta)(paññatta) 🚻⨂①(ārammaṇa)  
+remaining | exalted | minds | all | even | prepared | base  
+All the remaining exalted minds have informational concepts as objects.
+
+72.1 Lokuttaracittāni nibbānārammaṇānīti.  
+🚻⨂①🆎(lokuttara+citta) 🚹⨂④🆎(nibbāna+ārammaṇa) ⏏️(iti)  
+supramundane consciousness | with extinguishment as a basis | thus  
+Supramundane minds have extinguishment as object.
+
+73.1 Pañcavīsa parittamhi, cha cittāni mahaggate.  
+🚹⨀⓪🆎(pañca+vīsā) 🚹⨀⑦🔽(ta)(paritta) ⚧⨂①(cha) 🚻⨂①(citta) 🚹⨀⑦🆎(mahā+gata)  
+Pañcavīsa | little | six | minds | in the exalted  
+Twenty-five on the limited, six minds on the exalted.
+
+74.1 Ekavīsati vohāre, aṭṭha nibbānagocare.  
+🚺⨀①🆎(eka+vīsati) 🚹⨂②(vohāra) ⚧⨂①(aṭṭha) 🚻⨀⓪(nibbāna) 🚹⨂②🆎(go+cara)  
+twenty-one | verbal expression | eight | extinguishment | food  
+Twenty-one on conventions, eight on the sphere of extinguishment.
+
+75.1 Vīsānuttaramuttamhi, aggamaggaphalujjhite;  
+🚺⨀①🆎(dvi+dasa) 🚹⨀⓪🔽(tara)🆎(na+uttara) 🚹⨀⑦🔽(ta)(mutta) 🚹⨀⓪🆎(agga+agga) 🚻⨀⓪(phala) 🚹⨂②🔽(ita)(ujjhita)  
+twenty (20) | highest (of) | released | the very best | fruit | discarded
+
+75.2 Pañca sabbattha chacceti, sattadhā tattha saṅgaho.  
+⚧⨂①(pañca) ⏏️(sabbattha) ⚧⨂①(cha) 🟢⨀🤟▶️(acceti) ⏏️(sattadhā) ⏏️(tattha) 🚹⨀①(saṅgaha)  
+five | everywhere | six | passes by | in seven ways | therein | compendium
+
+Twenty on what is free from the unsurpassed, five on what excludes the highest path and fruit, and six on all—there the compendium is sevenfold.  
+#### Compendium of Bases
+
+76.1 Vatthusaṅgahe vatthūni nāma cakkhusotaghānajivhākāyahadayavatthu ceti chabbidhāni bhavanti.  
+🚻⨀①(vatthu) 🚹⨂②(saṅgaha) 🚻⨂①(vatthu) ⏏️(nāma) 🚻⨀⓪🆎(cakkhu+sota) 🚻⨀⓪(ghāna) 🚺⨀①(jivhā) 🚹⨀⓪(kāya) 🚻⨀①🆎(hadaya+vatthu) 🚹⨀⓪(cetī) 🚻⨂①🆎(chaḷ+vidha) 🟢⨂🤟▶️(bhavati)  
+base | support | bases | by name | eye and ear | nose | tongue | mental body | heart base | Cetī | six-fold | is  
+In the compendium of bases, bases are sixfold: eye, ear, nose, tongue, body, and heart-base.
+
+77.1 Tāni kāmaloke sabbānipi labbhanti.  
+*️⃣🤟🚻⨂①(ta) 🚹⨂②🆎(kāma+loka) *️⃣🤟🚻⨂①(sabba) ⏏️(api) 🔴⨂🤟▶️(labhati)  
+they | world of the pleasures | all | even | are found  
+All of these are found in the sense-world.
+
+78.1 Rūpaloke pana ghānādittayaṁ natthi.  
+🚻⨀⓪(rūpa) 🚹⨂②(loka) ⏏️(pana) 🚻⨀⓪(ghāna) 🚹⨀①🔽(ta)(āditta) 🚻⨀①(aya) 🟢⨀🤟▶️(natthi)  
+form | world | however | nose | blazing | this | is not  
+In the form-world, however, the triad beginning with nose does not exist.
+
+79.1 Arūpaloke pana sabbānipi na saṁvijjanti.  
+🚹⨂②(arūpaloka) ⏏️(pana) *️⃣🤟🚻⨂①(sabba) ⏏️(api) ⏏️(na) 🟢⨂🤟▶️(saṁvijjati)  
+world of the formless, immaterial realm | however | all | even | not | are present  
+In the formless-world, none of them exist at all.
+
+80.1 Tattha pañcaviññāṇadhātuyo yathākkamaṁ ekantena pañca pasādavatthūni nissāyeva pavattanti.  
+⏏️(tattha) ⚧⨂①(pañca) 🚺⨂①🆎(viññāṇa+dhātu) ⏏️(yathākkamaṁ) 🚹⨀③🆎(eka+anta) ⚧⨂①(pañca) 🚹⨀⓪(pasāda) 🚻⨂①(vatthu) ⏏️(nissāya) 🟢⨂🤟▶️(pavattati)  
+therein | five | consciousness | in order | single | five | inspiration | bases | nearby | rolls forward  
+There, the five `viññāṇa` (consciousness) `dhātu` (components) occur invariably depending solely on the five sensitivity bases respectively.
+
+81.1 Pañcadvārāvajjanasampaṭicchanasaṅkhātā pana manodhātu ca hadayaṁ nissitāyeva pavattanti.  
+🚹⨂①🆎(pañca+dvāra) 🚻⨀⓪(vajjana) 🚻⨀⓪(sampaṭicchana) 🚹⨂①🔽(ta)(saṅkhāta) ⏏️(pana) 🚺⨀①🆎(mano+dhātu) ⏏️(ca) 🚻⨀①🔽(ya)(hadaya) 🚺⨀③🔽(ta)(nissita) ⏏️(eva) 🟢⨂🤟▶️(pavattati)  
+five-door | adverting | receiving | reckoned | however | mind | and | heart | dependent (on) | indeed | rolls forward  
+The mind-component reckoned as five-door adverting and receiving occurs solely depending on the heart.
+
+82.1 Avasesā pana manoviññāṇadhātusaṅkhātā ca santīraṇamahāvipākapaṭighadvayapaṭhamamaggahasanarūpāvacaravasena hadayaṁ nissāyeva pavattanti.  
+🚹⨂①(avasesa) ⏏️(pana) 🚺⨀①🆎(manoviññāṇa+dhātu) 🚹⨂①🔽(ta)(saṅkhāta) ⏏️(ca) 🚻⨀⓪(santīraṇa) 🚹⨀①(mahanta) 🚹⨀⓪(vipāka) 🚹⨀⓪(paṭigha) 🚹⨀⓪(dvaya) 🚹⨀⓪🆎(paṭhama+magga) 🚻⨀⓪(hasana) 🚹⨀⓪🆎(rūpa+avacara) 🚹⨀③(vasa) 🚻⨀①🔽(ya)(hadaya) ⏏️(nissāya) 🟢⨂🤟▶️(pavattati)  
+remaining | however | knowing | reckoned | and | investigating | great | resultant | aversion | twofold | first path (stream entry) | laughter | form-sphere | by way of | heart | nearby | rolls forward  
+Among the remaining reckoned as mind-consciousness component, investigating, great resultants, the pair of `paṭigha` (aversion) minds, the `paṭhamamagga` (first path), smile-producing, and form-sphere minds occur solely depending on the heart.
+
+83.1 Avasesā kusalākusalakiriyānuttaravasena pana nissāya vā anissāya vā.  
+🚹⨂①(avasesa) 🚹⨂①(kusalā) 🚻⨀⓪🆎(kusala+kiriya) 🚹⨀⓪🔽(tara)🆎(na+uttara) 🚹⨀③(vasa) ⏏️(pana) ⏏️(nissāya) ⏏️(vā) 🚺⨀③🆎(na+issā) ⏏️(vā)  
+remaining | wholesome | performance of good deeds | highest (of) | by way of | however | nearby | or | freedom from jealousy | or  
+The remaining wholesome, unwholesome, functional, and unsurpassed minds occur either depending on it or not depending on it.
+
+84.1 Āruppavipākavasena hadayaṁ anissāyevāti.  
+🚻⨀⓪(āruppa) 🚹⨀⓪(vipāka) 🚹⨀③(vasa) 🚻⨀①🔽(ya)(hadaya) 🚺⨀③🆎(na+issā) ⏏️(eva) ⏏️(iti)  
+formless | resultant | by way of | heart | freedom from jealousy | indeed | thus  
+Formless resultants occur solely without depending on the heart.
+
+85.1 Chavatthuṁ nissitā kāme, satta rūpe catubbidhā.  
+🚻⨀①🆎(cha+vatthu) 🚹⨂①🔽(ta)(nissita) 🚹⨀⑦(kāma) 🚹⨀⓪🔽(ta)(satta) 🚻⨀⑦(rūpa) 🚹⨂①🆎(catu+vidha)  
+six cases | dependent (on) | in the sense-sphere | seven | in the form-sphere | four kinds  
+Seven components are reckoned as depending on six bases in the sense-sphere, four depending on three bases in the form-sphere, and one component without base in the formless-sphere.
+
+86.1 Tivatthuṁ nissitāruppe, dhātvekā nissitā matā.  
+⏏️(iti) 🚹⨀②🆎(na+vatthu) 🚹⨀⓪🔽(ta)(nissita) 🚻⨀⑦(āruppa) 🚺⨀①(dhātu) *️⃣🤟🚺⨀①(eka) 🚹⨂①🔽(ta)(nissita) 🚹⨂①🔽(ta)(mata)  
+thus | without base | dependent (on) | in the formless | component | one | dependent (on) | reckoned  
+Thus without base dependent (on) in the formless component one dependent (on) reckoned.
+
+87.1 Tecattālīsa nissāya, dvecattālīsa jāyare.  
+🚺⨀①🆎(te+cattālīsā) ⏏️(nissāya) 🚺⨀①🆎(dvi+cattālīsā) 🔵⨂🤟▶️(jāyati)  
+forty three (43) | nearby | forty-two (42) | is born (in)  
+Forty-three arise depending on a base, forty-two.
+
+88.1 Nissāya ca anissāya, pākāruppā anissitā.  
+⏏️(nissāya) ⏏️(ca) 🚺⨀③🆎(na+issā) 🚹⨀⓪(pāka) 🚻⨂①(āruppa) 🚹⨂①🔽(ta)🆎(na+nissita)  
+nearby | and | freedom from jealousy | resultant | formless existence | detached (from)  
+Depending and not depending, and the formless resultants not depending.
+
+89.1 Iti abhidhammatthasaṅgahe pakiṇṇakasaṅgahavibhāgo nāma  
+⏏️(iti) 🚹⨂①(abhidhamma) 🚹⨀⓪(attha) 🚹⨂②(saṅgaha) 🚹⨀⓪🔽(ka)(pakiṇṇaka) 🚹⨀⓪(saṅgaha) 🚹⨀①(vibhāga) ⏏️(nāma)  
+thus | details of the Dhamma | meaning | support | occasional | support | (gram) classification | by name  
+Thus in the Abhidhammatthasaṅgaha.
+
+90.1 Tatiyo paricchedo.  
+🚹⨀①(tatiya) 🚹⨀①(pariccheda)  
+third (3rd) | boundary  
+Ends the third chapter, entitled the Analysis of the Compendium of the Miscellaneous.
+</TabItem>
+</Tabs>
+
+## Sub-Commentary (*Abhidhammatthavibhāvinīṭīkā*)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+1\. Now, to show the compendium of the miscellaneous by way of the division of feeling and so on for the mind and mental factors just stated, and by way of the division of mind-arisings differentiated by those respective divisions of feeling and so on, he begins **"associated according to fitness..."** and so on. The phenomena of mind and mental factors associated according to fitness are **fifty-three by own-nature**—by way of each one's own nature: all eighty-nine minds are one kind by the shared own-nature of cognising an object, contact universal to all minds is one kind by the own-nature of touching, and so on.
+
+2\. Now, of those phenomena appropriately, **the compendium** by feeling... and base—the compendium of the miscellaneous called compendium of feeling and so on—**is set out** (*nīyate*, brought forward, adduced) **purely by way of mind-arisings**, purely by way of mind-arisings differentiated by those respective divisions of feeling and so on, never without them.
+
+#### Explanation of the Compendium of Feeling
+
+3\. **There**: among those six compendiums. The compendium by way of the division of feelings beginning with pleasure and the mind-arisings accompanied by them is the **compendium of feeling**. Other than suffering and pleasure is `adukkhamasukhā` (**neither-pain-nor-pleasure**), with insertion of the consonant *m*. Surely from the statement "Bhikkhus, there are these two feelings: pleasant and painful" (S. 4.267), there are only two feelings? True, yet that was stated by including blameless neither-pain-nor-pleasure in pleasant feeling and blameworthy neither-pain-nor-pleasure in painful feeling. And the statement in some suttas "whatever is felt here belongs to suffering" (S. 4.259) was stated because all feelings have the nature of suffering through the suffering of mental constructions; as it is said: "Ānanda, referring to the impermanence of mental constructions and the changeability of mental constructions, I said 'whatever is felt here belongs to suffering'" (S. 4.259; It. Aṭṭha. 52). Therefore feelings should be seen as threefold alone; hence the Bhagavā said: "Bhikkhus, there are these three feelings: pleasant, painful, and neither-painful-nor-pleasant" (It. 52–53; S. 4.249–251). Although threefold thus, in the **teaching of the faculties** they are taught fivefold as "pleasure faculty, pain faculty, gladness faculty, displeasure faculty, and equanimity faculty" (Vibh. 219), so to show the division by that way too he said **"pleasure, pain..."** and so on. For dividing pleasure and pain each twofold by bodily and mental pleasantness and unpleasantness, they are taught as pleasure faculty, gladness faculty, pain faculty, and displeasure faculty (Vibh. 219), whereas equanimity, having no such division, is onefold alone as the equanimity faculty. For just as pleasure and pain help and harm the body in one way and the mind in another, equanimity does not; hence it is taught onefold alone. Therefore the ancients said:
+
+> "Bodily and mental pain, pleasure, and equanimous feeling—
+> one purely mental: fivefold by division of faculties." (Sa. Sa. 74)
+
+There, **pleasure** has the characteristic of experiencing a desirable tangible; **pain** has the characteristic of experiencing an undesirable tangible; **gladness** has the characteristic of experiencing the desirable by nature or supposition; likewise **displeasure** has the characteristic of experiencing the undesirable; **equanimity** has the characteristic of neutral experiencing.
+
+5\. **Forty-four**: because each is elevenfold by division into mundane and supramundane.
+
+7\. **The remaining**: those other than the ones accompanied by pleasure, pain, gladness, and displeasure—six from the unwholesome, fourteen from the rootless, twelve from the sense-sphere beautiful, and twenty-three of the fifth mental disposition—all **fifty-five**.
+
+*The explanation of the compendium of feeling is concluded.*
+
+#### Explanation of the Compendium of Roots
+
+10\. The compendium by way of the division of roots beginning with greed and by way of association with them is the **compendium of roots**. "Roots are sixfold" is the connection. Their root-status is their root-nature reckoned as establishing firmness of associated phenomena. For phenomena that have gained a root-cause are firm like trees with well-established roots, unlike rootless ones which resemble moss on the surface of water; and thus, resembling roots, they are also called "roots" (*mūlāni*). Others say "root-status is establishing the wholesome or other status of the wholesome and so on"; if so, another root would have to be sought to establish the wholesome or other status of the roots themselves. If their wholesome or other status depended on the remaining associated roots, then the unwholesome status of the root associated with a mind of sheer delusion would not depend on another. If that had unwholesome status by own-nature, then the remaining roots too would have wholesome or other status by own-nature, and like them the associated phenomena too would not depend on roots for it. And if wholesome or other status depended on roots, rootless minds would not have indeterminate status—enough of pressing this too far. Rather, the wholesome or unwholesome status of wholesome and unwholesome minds depends on wise and unwise attention, as it is said: "For one attending wisely, bhikkhus, unarisen wholesome phenomena arise and arisen wholesome phenomena increase" (A. 1.67); while the indeterminate status of indeterminate minds should be seen as depending on a continuum free from latent tendencies, on action, and on non-resultant nature.
+
+16\. Now, to show the class-division of roots, he said **"greed, hatred..."** and so on.
+
+*The explanation of the compendium of roots is concluded.*
+
+#### Explanation of the Compendium of Functions
+
+18\. The compendium by way of the division of functions beginning with relinking and by way of delimiting those possessing those functions is the **compendium of functions**. Linking existence to existence is the **function of relinking**. Being a factor of existence by serving as cause of uninterrupted occurrence is the **function of life-continuum**. The **functions of adverting and the rest** should be applied appropriately according to the etymologies stated above. Occurring on the object as if running many times or once by accomplishing its respective function is the **function of impulsion**. Taking as object the object grasped by the respective impulsion is the **function of registration**. Falling away from the existence that has been produced is the **function of passing away**.
+
+19\. Because these functions become manifest by way of stages, to show that now by division he said **"relinking..."** and so on. There, the stage of relinking is the **relinking stage**. Strictly there is no stage apart from relinking, yet for ease of understanding a distinction is posited where there is none, as in "the body of the stone statue"; likewise for the rest. The stage of the five consciousnesses beginning with seeing is the **fivefold-consciousness stage**. By **"and so on"**, the receiving stage and the rest are included.
+
+There, between passing away and life-continuum is the **relinking stage**. Between relinking and adverting, impulsion and adverting, registration and adverting, determining and adverting, and sometimes impulsion and passing away or registration and passing away, is the **life-continuum stage**. Between life-continuum and fivefold consciousness, or life-continuum and impulsion, is the **adverting stage**. Between five-door adverting and receiving is the **fivefold-consciousness stage**. Between fivefold consciousness and investigating is the **receiving stage**. Between receiving and determining is the **investigating stage**. Between investigating and impulsion, or investigating and life-continuum, is the **determining stage**. Between determining and registration, determining and life-continuum, determining and passing away, mind-door adverting and registration, mind-door adverting and life-continuum, or mind-door adverting and passing away, is the **impulsion stage**. Between impulsion and life-continuum, or impulsion and passing away, is the **registration stage**. Between impulsion and relinking, registration and relinking, or life-continuum and relinking is the **passing-away stage**.
+
+20\. **Two investigating minds accompanied by equanimity**: the intention is that pleasure-investigating does not occur as relinking. And thus in the **Paṭṭhāna**, in the analysis of the phrase "accompanied by equanimity" occurring in "dependent on a phenomenon accompanied by equanimity, a phenomenon accompanied by equanimity arises not from root-cause" (Paṭṭh. 4.13.179), the dependent method is adduced for both ongoing existence and relinking ("dependent on one rootless collection accompanied by equanimity, two collections... at the moment of rootless relinking, dependent on one collection accompanied by equanimity, two collections..."), whereas in the analysis of "accompanied by joy" and "accompanied by pleasure" (Paṭṭh. 4.13.144, 167) it is adduced solely for ongoing existence and not for relinking; therefore, in a teaching according to phenomena, non-mention itself shows non-existence, so it has no occurrence as relinking. Where something obtainable is not mentioned, the reason will become clear below.
+
+25\. Although mind-door adverting occurs two or three times on a slight object, it has no impulsion function because it does not experience the flavour of the object; hence he said **"excluding the pair of advertings"**. And thus it is stated in the **Commentary**: "standing in the impulsion stage" (Dha. Sa. Aṭṭha. 498); otherwise it would have to say "being impulsion". **Wholesome, unwholesome, fruit, and functional minds**: twenty-one mundane and supramundane wholesome, twelve unwholesome, four supramundane fruit minds, and eighteen functional minds of the three planes. For even a single-mind-moment supramundane path and the like has the impulsion function through possessing that nature, just as omniscient knowledge, though taking one object at a time, never loses that name through possessing the capacity to understand all objects.
+
+27\. Now, to collect together and show those just stated by division of function according to the number of functions obtainable by each, he said **"among these..."** and so on.
+
+33\. Mind-arisings beginning with relinking are illustrated as fourteen **by division of name and function** (or: mind-arisings named relinking and the rest are fourteen by division of function) and tenfold by division of stage: this is the construction. One should specify minds having the stages of one, two, three, four, and five functions as sixty-eight, two, nine, eight, and two in order: this is the connection.
+
+*The explanation of the compendium of functions is concluded.*
+
+#### Explanation of the Compendium of Doors
+
+35\. The compendium by way of delimiting doors and door-occurring minds is the **compendium of doors**. Because they are entrances for the occurrence of immaterial phenomena beginning with adverting, they are like doors, hence **doors**.
+
+36\. **The eye itself**: the eye-sensitivity itself.
+
+37\. The door for minds beginning with adverting, or the mind itself as door, is the **mind-door**. **Life-continuum**: the life-continuum immediately preceding adverting. Therefore the ancients said:
+
+> "Life-continuum together with adverting is called the mind-door."
+
+39\. **There**: among those doors beginning with the eye, forty-six minds arise appropriately at the eye-door: one five-door adverting, seven beginning with eye-consciousness (both resultants), one determining, twenty-nine sense-sphere impulsions (wholesome, unwholesome, and non-adverting functional), and eight registrations taking those not already counted—making **forty-six**. **Appropriately**: in accordance with wise or unwise attention, a continuum free from latent tendencies, and so on regarding desirable or other objects. **In all ways**: in every mode from adverting ending with registration, solely sense-sphere; or, counting those not already counted, adding the four pairs beginning with ear-consciousness to the forty-six eye-door minds makes fifty-four in all.
+
+41\. Because they do not occur at the doors beginning with the eye, and do not occur by grasping a new object from the life-continuum reckoned as mind-door, the **nineteen** occurring as relinking and the rest are **door-freed**.
+
+42\. Because the twofold fivefold consciousnesses arise each at its own door and the twenty-six exalted and supramundane impulsions arise solely at the mind-door, thirty-six minds are appropriately **one-door minds**.
+
+45\. Occurring as investigating and registration at the five doors and as registration at the mind-door, they are **six-door**, and occurring as relinking and the rest, **door-freed**.
+
+47\. Five-door and six-door are *pañcachadvārikāni*; six-door and sometimes door-freed are *chadvārikavimuttāni*.
+
+*The explanation of the compendium of doors is concluded.*
+
+#### Explanation of the Compendium of Objects
+
+48\. The compendium by own-nature, division, and minds having them as sphere is the **compendium of objects**. Undergoing alteration of colour, it `rūpayati` (signals)—makes manifest—what is in the heart, hence visible `rūpaṃ` (form); that itself is leaned `ālambīyati` (upon) by mind and mental factors like a staff by a weak man, or they come and `ramanti` (delight) in it, hence **visible-form object**. It is `saddīyati` (sounded), hence sound; that itself as object is **sound object**. It `gandhayati` (signals) its own base as if telling tales ("this is here"), hence odour; that itself is **odour object**. Beings `rasanti` (relish) it, hence taste; that itself is **taste object**. It is `phusīyati` (touched), hence tangible; that itself is **tangible object**. Phenomenon itself as object is **phenomenon object**.
+
+49\. **There**: among those objects beginning with visible form. **Visible form itself**: visible form reckoned as the colour-base. **Sound and the rest**: sound and the rest reckoned as the sound-base and so on, and the tangible-base reckoned as the triad of great primaries excluding the water component.
+
+50\. Setting aside the five objects and five sensitivities, the remaining sixteen are **subtle forms**.
+
+51\. **Present**: currently occurring.
+
+52\. **All six kinds**: sixfold beginning with visible form. Because, lacking destruction, they cannot be spoken of by past and other times, extinguishment and informational concept are called **timeless**. **Appropriately**: in accordance with sense-sphere impulsions, direct-knowledge, and the remaining exalted impulsions. For sense-sphere impulsions excluding smile-producing have all six kinds—of the three times and timeless—as object; smile-producing has solely those of the three times (as he will state its exclusively limited objects); direct-knowledge impulsion occurring as divine eye and the like has appropriately all six kinds of the three times and timeless (its division will become clear in the ninth chapter); the rest have timeless and past appropriately.
+
+53\. For the door-freed minds, all six kinds are objects; yet that object does not become their sphere without being previously grasped like adverting's, nor is it exclusively present like five-door impulsions', nor simply of the three times or unqualifiedly timeless like mind-door impulsions', nor devoid of the scriptural designations of action, sign of action, and so on like impulsions prior to death-proximity—hence he said **"as possible... termed..."**. There, **as possible**: according to what is possible by way of being grasped at the respective doors for relinking, life-continuum, and passing away of each plane. For sense-sphere relinking and life-continuum, the five objects beginning with visible form grasped at the six doors are appropriately present or past objects termed sign of action, and for passing-away mind solely past; phenomenon object for all three is solely grasped at the mind-door and past, termed action or sign of action; and visible-form object alone grasped at the mind-door is exclusively present, termed sign of destiny.
+
+Among exalted relinkings and the rest, for form-sphere and the first and third formless, solely phenomenon object grasped at the mind-door, being an informational concept termed sign of action; for the second and fourth formless, solely past.
+
+**Mostly grasped at the six doors in the previous existence**: for the most part grasped by six-door impulsions occurring near death in the immediately preceding existence. For those passing away from non-apperceptive existence, the object of relinking was not grasped through any door in the immediately preceding existence—that is the exception marked by "mostly"; solely by force of action does a sign of action or the like present itself to their relinking, as stated in the **Saccasaṅkhepa** (171). By **"present..."** he rules out the future as a relinking object, for it is neither experienced like past action and sign of action nor come into focus like present sign of action and sign of destiny; their own-nature he himself will state.
+
+54\. **Among these**: among consciousnesses having visible form, present, action, and so on as objects. Having one object each beginning with visible form are *rūpādiekekārammaṇāni*.
+
+55\. Having the fivefold object beginning with visible form is *rūpādipañcārammaṇaṃ*.
+
+56\. **The remaining**: the eleven sense-sphere resultants other than the twofold fivefold consciousness and receiving. **In all ways solely sense-sphere objects**: even though produced in every mode of six-door, door-freed, and six-object occurrence, they have solely the six objects of sense-sphere nature as their sphere. Smile-producing mind too occurs on all six objects included in limited phenomena: on visible form when pleased upon seeing a place suitable for striving; on sound when pleased upon hearing loud noise at the distribution hall thinking "such greedy craving is abandoned in me"; on odour when pleased while offering scents at a shrine; on taste when pleased while sharing tasty almsfood with companions in the holy life; on tangible when pleased while fulfilling duties of good conduct; and on phenomenon object when pleased regarding a sense-sphere phenomenon grasped by knowledge of past lives and the like.
+
+57\. Because the twenty minds (twelve unwholesome and eight impulsions dissociated from knowledge), through their dullness, cannot occur regarding supramundane phenomena, excluding the ninefold supramundane phenomena they occur regarding the three planes and informational concepts.
+
+58\. **All objects excluding the liberated-state path and fruit**: because they occur solely in the continua of trainees and untrained persons. Even trainees, setting aside mundane mind, cannot know the unique path and fruit of a liberated one since they have not attained it, nor can untrained persons know those of stream-enterers and the rest; trainees, however, in reviewing their own paths and fruits, in preliminary work for direct-knowledge taking another's path and fruit as object, and in defining paths and fruits by direct-knowledge mind, do have wholesome impulsions occurring regarding paths and fruits equal to or lower than their own; hence only the liberated-state path and fruit are excluded.
+
+59\. **In all ways all objects**: all objects whatsoever—sense-sphere, exalted, all supramundane, and informational concepts—not partial "all objects" like the unwholesome and the rest. For nothing is outside the sphere of functional impulsions occurring as omniscient knowledge and the like, or of determining occurring as their forerunner.
+
+60\. Because they have the first and third formless minds as object, **the second and fourth among the formless have exalted objects**.
+
+61\. **All the remaining exalted minds have informational concepts as objects**: fifteen form-sphere and the first and third formless, making twenty-one, occurring on *kasiṇa* and other informational concepts.
+
+63\. Twenty-five minds (twenty-three sense-sphere resultants, five-door adverting, and smile-producing) occur solely **on the limited** (sense-sphere object)—termed *paritta* ("limited") because, compared to the exalted and so on, it is as if cut short on all sides through weak power. Restrictive construction ("solely") should be applied throughout.
+
+*The explanation of the compendium of objects is concluded.*
+
+#### Explanation of the Compendium of Bases
+
+64\. The compendium by division of bases and delimiting minds having those bases is the **compendium of bases**. Mind and mental factors `vasanti` (dwell) in them as their support, hence `vatthūni` (**bases**).
+
+65\. **All of these are found in the sense-world**: because one with complete faculties is found there; by **pi**, he indicates the absence of some in the blind, deaf, and the like.
+
+66\. **The triad beginning with nose does not exist**: because Brahmās, through cultivating dispassion for sense-desires, are dispassionate towards odours, tastes, and tangibles and hence also towards the sensitivities for those spheres; because they are not dispassionate towards eye and ear for the sake of seeing Buddhas, hearing the Dhamma, and so on, the pair beginning with eye is found there.
+
+67\. **In the formless-world none of them exist**: because through the power of cultivating dispassion for form by formless beings, there is complete absence of form's occurrence there.
+
+68\. The five consciousnesses themselves are components in the sense of being non-being and non-life, hence **five consciousness components**.
+
+69\. The component that is mere cognising is **mind-component**.
+
+70\. Mind itself, through connection with the distinguished function of cognising, is consciousness, and a component in the sense of non-being and non-life, hence **mind-consciousness component**. The thirty phenomena remaining from mind-component and the five consciousness components—occurring as the triad of investigating, eight great resultants, pair of aversion minds, first path, smile-producing, and fifteen form-sphere minds—occur solely depending on the heart, not just the mind-component.
+
+For the eleven investigating and great resultants do not arise in the formless through lack of doors and functions; the pair of minds accompanied by aversion do not exist even in the form-world (let alone the formless) through absence of the hindrance-state of aversion; the first path does not arise there because disciples do not attain it without the cause of another's voice and Buddhas and Paccekabuddhas do not arise outside the human world; smile-producing through lack of body; and form-sphere minds through formless beings' dispassion for form-based mental dispositions—hence all thirty-three of these minds occur solely depending on the heart.
+
+71\. The forty-twofold mind-consciousness component—twelve mundane wholesome (excluding five form-sphere), ten unwholesome (excluding the pair of aversion), thirteen functional (excluding five-door adverting, smile-producing, and form-sphere functional), and seven unsurpassed (excluding the first path)—occur **depending on the heart** in five-constituent existence or **not depending on it** in four-constituent existence.
+
+73\. In **sense-existence**, seven consciousness components depend on six bases; in **form-existence**, four (excluding the triad beginning with nose-consciousness) depend on three bases; in **formless-existence**, one mind-consciousness component is reckoned without base.
+
+74\. **Forty-three** (twenty-seven sense-sphere—resultants, five-door adverting, aversion pair, smile-producing—fifteen form-sphere, and first path) arise solely depending; the remaining **forty-two** (excluding formless resultants) depending and not depending; and the four **formless resultants** solely not depending.
+
+*The explanation of the compendium of bases is concluded.*
+
+*Thus in the Abhidhammatthavibhāvinī, the explanation of the Abhidhammatthasaṅgaha,*
+*the explanation of the Chapter on the Miscellaneous is concluded.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+1\. Idāni yathāvuttānaṃ cittacetasikānaṃ vedanādivibhāgato, taṃtaṃvedanādibhedabhinnacittuppādavibhāgato ca pakiṇṇakasaṅgahaṃ dassetuṃ **‘‘sampayuttā yathāyoga’’**ntyādi āraddhaṃ. Yathāyogaṃ sampayuttā cittacetasikā dhammā **sabhāvato** attano attano sabhāvavasena ekūnanavutividhampi cittaṃ ārammaṇavijānanasabhāvasāmaññena ekavidhaṃ, sabbacittasādhāraṇo phasso phusanasabhāvena ekavidhotyādinā **tepaññāsa** honti.
+
+2\. Idāni tesaṃ dhammānaṃ yathārahaṃ vedanā…pe… vatthuto **saṅgaho nāma** vedanāsaṅgahādināmako pakiṇṇakasaṅgaho **cittuppādavaseneva** taṃtaṃvedanādibhedabhinnacittuppādānaṃ vaseneva na katthaci taṃvirahena **nīyate** upanīyate, āharīyatītyattho.
+
+#### Vedanāsaṅgahavaṇṇanā
+
+3\. **Tatthā**ti tesu chasu saṅgahesu. Sukhādivedanānaṃ, taṃsahagatacittuppādānañca vibhāgavasena saṅgaho **vedanāsaṅgaho**. Dukkhato, sukhato ca aññā **adukkhamasukhā** **ma**-kārāgamavasena. Nanu ca ‘‘dvemā, bhikkhave, vedanā sukhā dukkhā’’ti (saṃ. ni. 4.267) vacanato dve eva vedanāti? Saccaṃ, taṃ pana anavajjapakkhikaṃ adukkhamasukhaṃ sukhavedanāyaṃ, sāvajjapakkhikañca dukkhavedanāyaṃ saṅgahetvā vuttaṃ. Yampi katthaci sutte ‘‘yaṃ kiñci vedayitamidamettha dukkhassā’’ti (saṃ. ni. 4.259) vacanaṃ, taṃ saṅkhāradukkhatāya sabbavedanānaṃ dukkhasabhāvattā vuttaṃ. Yathāha – ‘‘saṅkhārāniccataṃ, ānanda, mayā sandhāya bhāsitaṃ saṅkhāravipariṇāmatañca yaṃ kiñcivedayitamidamettha dukkhassā’’ti (saṃ. ni. 4.259; itivu. aṭṭha. 52). Tasmā tissoyeva vedanāti daṭṭhabbā. Tenāha bhagavā – ‘‘tisso imā, bhikkhave, vedanā sukhā dukkhā adukkhamasukhā cā’’ti (itivu. 52-53; saṃ. ni. 4.249-251). Evaṃ tividhāpi panetā **indriyadesanāyaṃ** ‘‘sukhindriyaṃ dukkhindriyaṃ somanassindriyaṃ domanassindriyaṃ upekkhindriya’’nti (vibha. 219) pañcadhā desitāti taṃvasenapettha vibhāgaṃ dassetuṃ **‘‘sukhaṃ dukkha’’**ntyādi vuttaṃ. Kāyikamānasikasātāsātabhedato hi sukhaṃ dukkhañca paccekaṃ dvidhā vibhajitvā ‘‘sukhindriyaṃ somanassindriyaṃ dukkhindriyaṃ domanassindriya’’nti (vibha. 219) desitā, upekkhā pana bhedābhāvato upekkhindriyanti ekadhāva. Yathā hi sukhadukkhāni aññathā kāyassa anuggahamupaghātañca karonti, aññathā manaso, nevaṃ upekkhā, tasmā sā ekadhāva desitā, tenāhu porāṇā –
+
+‘‘Kāyikaṃ mānasaṃ dukkhaṃ, sukhañcopekkhavedanā; 
+Ekaṃ mānasameveti, pañcadhindriyabhedato’’ti. (sa. sa. 74);
+
+Tattha iṭṭhaphoṭṭhabbānubhavanalakkhaṇaṃ **sukhaṃ**. Aniṭṭhaphoṭṭhabbānubhavanalakkhaṇaṃ **dukkhaṃ**. Sabhāvato, parikappato vā iṭṭhānubhavanalakkhaṇaṃ **somanassaṃ**. Tathā aniṭṭhānubhavanalakkhaṇaṃ **domanassaṃ**. Majjhattānubhavanalakkhaṇā **upekkhā**.
+
+5\. **Catucattālīsa** paccekaṃ lokiyalokuttarabhedena ekādasavidhattā.
+
+7\. **Sesānī**ti sukhadukkhasomanassadomanassasahagatehi avasesāni akusalato cha, ahetukato cuddasa, kāmāvacarasobhanato dvādasa, pañcamajjhānikāni tevīsāti sabbānipi **pañcapaññāsa**.
+
+*Vedanāsaṅgahavaṇṇanā niṭṭhitā.*
+
+#### Hetusaṅgahavaṇṇanā
+
+10\. Lobhādihetūnaṃ vibhāgavasena, taṃsampayuttavasena ca saṅgaho **hetusaṅgaho**. Hetavo nāma chabbidhā bhavantīti sambandho. Hetubhāvo pana nesaṃ sampayuttānaṃ suppatiṭṭhitabhāvasādhanasaṅkhāto mūlabhāvo. Laddhahetupaccayā hi dhammā viruḷhamūlā viya pādapā thirā honti, na ahetukā viya jalatale sevālasadisā. Evañca katvā ete mūlasadisatāya ‘‘mūlānī’’ti ca vuccanti. Apare pana ‘‘kusalādīnaṃ kusalādibhāvasādhanaṃ hetubhāvo’’ti vadanti, evaṃ sati hetūnaṃ attano kusalādibhāvasādhano añño hetu maggitabbo siyā. Atha sesasampayuttahetupaṭibaddho tesaṃ kusalādibhāvo, evampi momūhacittasampayuttassa hetuno akusalabhāvo appaṭibaddho siyā. Atha tassa sabhāvato akusalabhāvopi siyā, evaṃ sati sesahetūnampi sabhāvatova kusalādibhāvoti tesaṃ viya sampayuttadhammānampi so hetupaṭibaddho na siyā. Yadi ca hetupaṭibaddho kusalādibhāvo, tadā ahetukānaṃ abyākatabhāvo na siyāti alamatinippīḷanena. Kusalādibhāvo pana kusalākusalānaṃ yonisoayonisomanasikārappaṭibaddho. Yathāha – ‘‘yoniso, bhikkhave, manasikaroto anuppannā ceva kusalā dhammā uppajjanti, uppannā ca kusalā dhammā abhivaḍḍhantī’’tyādi (a. ni. 1.67), abyākatānaṃ pana abyākatabhāvo niranusayasantānappaṭibaddho kammappaṭibaddho avipākabhāvappaṭibaddho cāti daṭṭhabbaṃ.
+
+16\. Idāni hetūnaṃ jātibhedaṃ dassetuṃ **‘‘lobho doso cā’’**tyādi vuttaṃ.
+
+*Hetusaṅgahavaṇṇanā niṭṭhitā.*
+
+#### Kiccasaṅgahavaṇṇanā
+
+18\. Paṭisandhādīnaṃ kiccānaṃ vibhāgavasena, taṃkiccavantānañca paricchedavasena saṅgaho **kiccasaṅgaho**. Bhavato bhavassa paṭisandhānaṃ **paṭisandhikiccaṃ**. Avicchedappavattihetubhāvena bhavassa aṅgabhāvo **bhavaṅgakiccaṃ. Āvajjanakiccādīni** heṭṭhā vuttavacanatthānusārena yathārahaṃ yojetabbāni. Ārammaṇe taṃtaṃkiccasādhanavasena anekakkhattuṃ, ekakkhattuṃ vā javamānassa viya pavatti **javanakiccaṃ**. Taṃtaṃjavanaggahitārammaṇassa ārammaṇakaraṇaṃ **tadārammaṇakiccaṃ**. Nibbattabhavato parigaḷhanaṃ **cutikiccaṃ**.
+
+19\. Imāni pana kiccāni ṭhānavasena pākaṭāni hontīti taṃ dāni pabhedato dassetuṃ **‘‘paṭisandhī’’**tyādi vuttaṃ, tattha paṭisandhiyā ṭhānaṃ **paṭisandhiṭhānaṃ**. Kāmaṃ paṭisandhivinimuttaṃ ṭhānaṃ nāma natthi, sukhaggahaṇatthaṃ pana ‘‘silāputtakassa sarīra’’ntyādīsu viya abhedepi bhedaparikappanāti daṭṭhabbaṃ. Evaṃ sesesupi. Dassanādīnaṃ pañcannaṃ viññāṇānaṃ ṭhānaṃ **pañcaviññāṇaṭhānaṃ. Ādi**-saddena sampaṭicchanaṭhānādīnaṃ saṅgaho.
+
+Tattha cutibhavaṅgānaṃ antarā **paṭisandhiṭhānaṃ**. Paṭisandhiāvajjanānaṃ, javanāvajjanānaṃ, tadārammaṇāvajjanānaṃ, voṭṭhabbanāvajjanānaṃ, kadāci javanacutīnaṃ, tadārammaṇacutīnañca antarā **bhavaṅgaṭhānaṃ**. Bhavaṅgapañcaviññāṇānaṃ, bhavaṅgajavanānañca antarā **āvajjanaṭhānaṃ**. Pañcadvārāvajjanasampaṭicchanānamantarā **pañcaviññāṇaṭhānaṃ**. Pañcaviññāṇasantīraṇānamantarā **sampaṭicchanaṭhānaṃ**. Sampaṭicchanavoṭṭhabbanānamantarā **santīraṇaṭhānaṃ**. Santīraṇajavanānaṃ, santīraṇabhavaṅgānañca antarā **voṭṭhabbanaṭhānaṃ**. Voṭṭhabbanatadārammaṇānaṃ, voṭṭhabbanabhavaṅgānaṃ, voṭṭhabbanacutīnaṃ, manodvārāvajjanatadārammaṇānaṃ, manodvārāvajjanabhavaṅgānaṃ, manodvārāvajjanacutīnañca antarā **javanaṭhānaṃ**. Javanabhavaṅgānaṃ, javanacutīnañca antarā **tadārammaṇaṭhānaṃ**. Javanapaṭisandhīnaṃ, tadārammaṇapaṭisandhīnaṃ, bhavaṅgapaṭisandhīnaṃ vā antarā **cutiṭhānaṃ** nāma.
+
+20\. **Dve upekkhāsahagatasantīraṇāni** sukhasantīraṇassa paṭisandhivasappavattibhāvābhāvatotiadhippāyo. Evañca katvā **paṭṭhāne** ‘‘upekkhāsahagataṃ dhammaṃ paṭicca upekkhāsahagato dhammo uppajjati na hetupaccayā’’ti (paṭṭhā. 4.13.179) evamāgatassa upekkhāsahagatapadassa vibhaṅge ‘‘ahetukaṃ upekkhāsahagataṃ ekaṃ khandhaṃ paṭicca dve khandhā, dve khandhe paṭicca eko khandho, ahetukapaṭisandhikkhaṇe upekkhāsahagataṃ ekaṃ khandhaṃ paṭicca dve khandhā, dve khandhe paṭicca eko khandho’’ti (paṭṭhā. 4.13.179) evaṃ pavattipaṭisandhivasena paṭiccanayo uddhaṭo, pītisahagatasukhasahagatapadavibhaṅge pana ‘‘ahetukaṃ pītisahagataṃ ekaṃ khandhaṃ paṭiccatayo khandhā…pe… dve khandhā. Ahetukaṃ sukhasahagataṃ ekaṃ khandhaṃ paṭicca dve khandhā …pe… eko khandho’’ti (paṭṭhā. 4.13.144, 167) pavattivaseneva uddhaṭo, na pana ‘‘ahetukapaṭisandhikkhaṇe’’tyādinā paṭisandhivasena, tasmā yathādhammasāsane avacanampi abhāvameva dīpetīti na tassa paṭisandhivasena pavatti atthi. Yattha pana labbhamānassapi kassaci avacanaṃ, tattha kāraṇaṃ upari āvi bhavissati.
+
+25\. Manodvārāvajjanassa parittārammaṇe dvattikkhattuṃ pavattamānassapi natthi javanakiccaṃ tassa ārammaṇarasānubhavanābhāvatoti vuttaṃ **‘‘āvajjanadvayavajjitānī’’**ti. Evañca katvā vuttaṃ **aṭṭhakathāyaṃ** ‘‘javanaṭṭhāne ṭhatvā’’ti (dha. sa. aṭṭha. 498 vipākuddhārakathā). Itarathā ‘‘javanaṃ hutvā’’ti vattabbaṃ siyāti. **Kusalākusalaphalakiriyacittānī**ti ekavīsati lokiyalokuttarakusalāni, dvādasa akusalāni, cattāri lokuttaraphalacittāni, aṭṭhārasa tebhūmakakiriyacittāni. Ekacittakkhaṇikampi hi lokuttaramaggādikaṃ taṃsabhāvavantatāya javanakiccaṃ nāma, yathā ekekagocaravisayampi sabbaññutaññāṇaṃ sakalavisayāvabodhanasāmatthiyayogato na kadāci taṃnāmaṃ vijahatīti.
+
+27\. Evaṃ kiccabhedena vuttāneva yathāsakaṃ labbhamānakiccagaṇanavasena sampiṇḍetvā dassetuṃ **‘‘tesu panā’’**tyādi vuttaṃ.
+
+33\. Paṭisandhādayo cittuppādā **nāmakiccabhedena** paṭisandhādīnaṃ nāmānaṃ, kiccānañca bhedena, atha vā **paṭisandhādayo nāma** tannāmakā cittuppādā paṭisandhādīnaṃ kiccānaṃ bhedena cuddasa, ṭhānabhedena paṭisandhādīnaṃyeva ṭhānānaṃ bhedena dasadhā pakāsitāti yojanā. Ekakiccaṭhānadvikiccaṭhānatikiccaṭhānacatukiccaṭhānapañcakiccaṭhānāni cittāni yathākkamaṃ aṭṭhasaṭṭhi, tathā dve ca nava ca aṭṭha ca dve cāti niddiseti sambandho.
+
+*Kiccasaṅgahavaṇṇanā niṭṭhitā.*
+
+#### Dvārasaṅgahavaṇṇanā
+
+35\. Dvārānaṃ, dvārappavattacittānañca paricchedavasena saṅgaho **dvārasaṅgaho**. Āvajjanādīnaṃ arūpadhammānaṃ pavattimukhabhāvato dvārāni viyāti **dvārāni**.
+
+36\. **Cakkhumevā**ti pasādacakkhumeva.
+
+37\. Āvajjanādīnaṃ manānaṃ, manoyeva vā dvāranti **manodvāraṃ. Bhavaṅga**nti āvajjanānantaraṃ bhavaṅgaṃ. Tenāhu porāṇā –
+
+‘‘Sāvajjanaṃ bhavaṅgantu, manodvāranti vuccatī’’ti;
+
+39\. **Tatthā**ti tesu cakkhādidvāresu cakkhudvāre chacattālīsa cittāni yathārahamuppajjantīti sambandho. Pañcadvārāvajjanamekaṃ, cakkhuviññāṇādīni ubhayavipākavasena satta, voṭṭhabbanamekaṃ, kāmāvacarajavanāni ca kusalākusalanirāvajjanakiriyavasena ekūnatiṃsa, tadārammaṇāni ca aggahitaggahaṇena aṭṭhevāti **chacattālīsa. Yathāraha**nti iṭṭhādiārammaṇe yonisoayonisomanasikāraniranusayasantānādīnaṃ anurūpavasena. **Sabbathāpī**ti āvajjanāditadārammaṇapariyosānena sabbenapi pakārena kāmāvacarānevāti yojanā. Sabbathāpi catupaññāsa cittānīti vā sambandho. Sabbathāpi taṃtaṃdvārikavasena ṭhitāni aggahitaggahaṇena cakkhudvārikesu chacattālīsacittesu sotaviññāṇādīnaṃ catunnaṃ yugaḷānaṃ pakkhepena catupaññāsapītyattho.
+
+41\. Cakkhādidvāresu appavattanato, manodvārasaṅkhātabhavaṅgato ārammaṇantaraggahaṇavasena appavattito ca paṭisandhādivasena pavattāni **ekūnavīsati dvāravimuttāni**.
+
+42\. Dvipañcaviññāṇāni sakasakadvāre, chabbīsati mahaggatalokuttarajavanāni manodvāreyeva uppajjanato chattiṃsa cittāni yathārahaṃ sakasakadvārānurūpaṃ **ekadvārikacittāni**.
+
+45\. Pañcadvāresu santīraṇatadārammaṇavasena, manodvāre ca tadārammaṇavasena pavattanato **chadvārikāni ceva** paṭisandhādivasappavattiyā **dvāravimuttāni ca**.
+
+47\. Pañcadvārikāni ca chadvārikāni ca **pañcachadvārikāni**. Chadvārikāni ca tāni kadāci dvāravimuttāni cāti **chadvārikavimuttāni**. Atha vā chadvārikāni ca chadvārikavimuttāni cāti **chadvārikavimuttānī**ti ekadesasarūpekaseso daṭṭhabbo.
+
+*Dvārasaṅgahavaṇṇanā niṭṭhitā.*
+
+#### Ālambaṇasaṅgahavaṇṇanā
+
+48\. Ārammaṇānaṃ sarūpato, vibhāgato, taṃvisayacittato ca saṅgaho **ālambaṇasaṅgaho**. Vaṇṇavikāraṃ āpajjamānaṃ rūpayati hadayaṅgatabhāvaṃ pakāsetīti rūpaṃ, tadeva dubbalapurisena daṇḍādi viya cittacetasikehi ālambīyati, tāni vā āgantvā ettha ramantīti ārammaṇanti **rūpārammaṇaṃ**. Saddīyatīti saddo, soyeva ārammaṇanti **saddārammaṇaṃ**. Gandhayati attano vatthuṃ sūceti ‘‘idamettha atthī’’ti pesuññaṃ karontaṃ viya hotīti gandho, soyeva ārammaṇaṃ **gandhārammaṇaṃ**. Rasanti taṃ sattā assādentīti raso, soyeva ārammaṇaṃ **rasārammaṇaṃ**. Phusīyatīti phoṭṭhabbaṃ, tadeva ārammaṇaṃ **phoṭṭhabbārammaṇaṃ**. Dhammoyeva ārammaṇaṃ **dhammārammaṇaṃ**.
+
+49\. **Tatthā**ti tesu rūpādiārammaṇesu, **rūpamevā**ti vaṇṇāyatanasaṅkhātaṃ rūpameva. **Saddādayo**ti saddāyatanādisaṅkhātā saddādayo, āpodhātuvajjitabhūtattayasaṅkhātaṃ phoṭṭhabbāyatanañca.
+
+50\. Pañcārammaṇapasādāni ṭhapetvā sesāni soḷasa **sukhumarūpāni**.
+
+51\. **Paccuppanna**nti vattamānaṃ.
+
+52\. **Chabbidhampī**ti rūpādivasena chabbidhampi. Vināsābhāvato atītādikālavasena navattabbattā nibbānaṃ, paññatti ca **kālavimuttaṃ** nāma. **Yathāraha**nti kāmāvacarajavanaabhiññāsesamahaggatādijavanānaṃ anurūpato. Kāmāvacarajavanānañhi hasituppādavajjānaṃ chabbidhampi tikālikaṃ, kālavimuttañca ārammaṇaṃ hoti. Hasituppādassa tikālikameva. Tathā hissa ekantaparittārammaṇataṃ vakkhati. Dibbacakkhādivasappavattassa pana abhiññājavanassa yathārahaṃ chabbidhampi tikālikaṃ, kālavimuttañca ārammaṇaṃ hoti. Vibhāgo panettha navamaparicchede āvi bhavissati. Sesānaṃ pana kālavimuttaṃ, atītañca yathārahamārammaṇaṃ hoti.
+
+53\. Dvāra…pe… saṅkhātānaṃ chabbidhampi ārammaṇaṃ hotīti sambandho, taṃ pana nesaṃ ārammaṇaṃ na āvajjanassa viya kenaci aggahitameva gocarabhāvaṃ gacchati, na ca pañcadvārikajavanānaṃ viya ekantapaccuppannaṃ, nāpi manodvārikajavanānaṃ viya tikālikameva, avisesena kālavimuttaṃ vā, nāpi maraṇāsannato purimabhāgajavanānaṃ viya kammakammanimittādivasena āgamasiddhivohāravinimuttanti āha **‘‘yathāsambhavaṃ…pe… sammata’’**nti. Tattha **yathāsambhava**nti taṃtaṃbhūmikapaṭisandhibhavaṅgacutīnaṃ taṃtaṃdvāraggahitādivasena sambhavānurūpato. Kāmāvacarānañhi paṭisandhibhavaṅgānaṃ tāva rūpādipañcārammaṇaṃ chadvāraggahitaṃ yathārahaṃ paccuppannamatītañca kammanimittasammatamārammaṇaṃ hoti, tathā cuticittassa atītameva. Dhammārammaṇaṃ pana tesaṃ tiṇṇannampi manodvāraggahitameva atītaṃ kammakammanimittasammataṃ, tathā rūpārammaṇaṃ ekameva manodvāraggahitaṃ ekantapaccuppannaṃ gatinimittasammatanti evaṃ kāmāvacarapaṭisandhādīnaṃ yathāsambhavaṃ chadvāraggahitaṃ paccuppannamatītañca kammakammanimittagatinimittasammatamārammaṇaṃ hoti.
+
+Mahaggatapaṭisandhādīsu pana rūpāvacarānaṃ, paṭhamatatiyāruppānañca dhammārammaṇameva manodvāraggahitaṃ paññattibhūtaṃ kammanimittasammataṃ, tathā dutiyacatutthāruppānaṃ atītamevāti evaṃ mahaggatapaṭisandhibhavaṅgacutīnaṃ manodvāraggahitaṃ paññattibhūtaṃ, atītaṃ vā kammanimittasammatameva ārammaṇaṃ hoti.
+
+**Yebhuyyena bhavantare chadvāraggahita**nti bāhullena atītānantarabhave maraṇāsannappavattachadvārikajavanehi gahitaṃ. Asaññībhavato cutānañhi paṭisandhivisayassa anantarātītabhave na kenaci dvārena gahaṇaṃ atthīti tadevettha yebhuyyaggahaṇena byabhicāritaṃ. Kevalañhi kammabaleneva tesaṃ paṭisandhiyā kammanimittādikamārammaṇaṃ upaṭṭhāti. Tathā hi **saccasaṅkhepe** asaññībhavato cutassa paṭisandhinimittaṃ pucchitvā –
+
+‘‘Bhavantarakataṃ kammaṃ, yamokāsaṃ labhe tato; 
+Hoti sā sandhi teneva, upaṭṭhāpitagocare’’ti. (sa. sa. 171) –
+
+Kevalaṃ kammabaleneva paṭisandhigocarassa upaṭṭhānaṃ vuttaṃ. Itarathā hi javanaggahitassapi ārammaṇassa kammabaleneva upaṭṭhāpiyamānattā **‘‘tenevā’’**ti sāvadhāraṇavacanassa adhippāyasuññatā āpajjeyyāti. Nanu ca tesampi paṭisandhigocaro kammabhave kenaci dvārena javanaggahito sambhavatīti? Saccaṃ sambhavati kammakammanimittasammato, gatinimittasammato pana sabbesampi maraṇakāleyeva upaṭṭhātīti kuto tassa kammabhave gahaṇasambhavo. Apicettha maraṇāsannapavattajavanehi gahitameva sandhāya ‘‘chadvāraggahita’’nti vuttaṃ, evañca katvā ācariyena imasmiṃyeva adhikāre **paramatthavinicchaye** vuttaṃ –
+
+‘‘Maraṇāsannasattassa, yathopaṭṭhitagocaraṃ; 
+Chadvāresu tamārabbha, paṭisandhi bhavantare’’ti. (parama. vi. 89);
+
+**‘‘Paccuppanna’’**ntyādinā anāgatassa paṭisandhigocarabhāvaṃ nivāreti. Na hi taṃ atītakammakammanimittāni viya anubhūtaṃ, nāpi paccuppannakammanimittagatinimittāni viya āpāthagatañca hotīti, kammakammanimittādīnañca sarūpaṃ sayameva vakkhati.
+
+54\. **Tesū**ti rūpādipaccuppannādikammādiārammaṇesu viññāṇesu. Rūpādīsu ekekaṃ ārammaṇaṃ etesanti **rūpādiekekārammaṇāni**.
+
+55\. Rūpādikaṃ pañcavidhampi ārammaṇametassāti **rūpādipañcārammaṇaṃ**.
+
+56\. **Sesānī**ti dvipañcaviññāṇasampaṭicchanehi avasesāni ekādasa kāmāvacaravipākāni. **Sabbathāpi kāmāvacarārammaṇānī**ti sabbenapi chadvārikadvāravimuttachaḷārammaṇavasappavattākārena nibbattānipi ekantakāmāvacarasabhāvachaḷārammaṇagocarāni. Ettha hi vipākāni tāva santīraṇādivasena rūpādipañcārammaṇe, paṭisandhādivasena chaḷārammaṇasaṅkhāte kāmāvacarārammaṇeyeva pavattanti.
+
+Hasanacittampi padhānasāruppaṭṭhānaṃ disvā tussantassa rūpārammaṇe, bhaṇḍabhājanaṭṭhāne mahāsaddaṃ sutvā ‘‘evarūpā loluppataṇhā me pahīnā’’ti tussantassa saddārammaṇe, gandhādīhi cetiyapūjanakāle tussantassa gandhārammaṇe, rasasampannaṃ piṇḍapātaṃ sabrahmacārīhi bhājetvā paribhuñjanakāle tussantassa rasārammaṇe, ābhisamācārikavattaparipūraṇakāle tussantassa phoṭṭhabbārammaṇe, pubbenivāsañāṇādīhi gahitakāmāvacaradhammaṃ ārabbha tussantassa dhammārammaṇeti evaṃ parittadhammapariyāpannesveva chasu ārammaṇesu pavattati.
+
+57\. Dvādasākusalaaṭṭhañāṇavippayuttajavanavasena vīsati cittāni attano jaḷabhāvato lokuttaradhamme ārabbha pavattituṃ na sakkontīti navavidhalokuttaradhamme vajjetvā tebhūmakāni, paññattiñca ārabbha pavattantīti āha **‘‘akusalāni cevā’’**tyādi. Imesu hi akusalato cattāro diṭṭhigatasampayuttacittuppādā parittadhamme ārabbha parāmasanaassādanābhinandanakāle kāmāvacarārammaṇā, tenevākārena sattavīsati mahaggatadhamme ārabbha pavattiyaṃ mahaggatārammaṇā, sammutidhamme ārabbha pavattiyaṃ paññattārammaṇā. Diṭṭhivippayuttacittuppādāpi teyeva dhamme ārabbha kevalaṃ assādanābhinandanavasena pavattiyaṃ, paṭighasampayuttā ca dussanavippaṭisāravasena, vicikicchāsahagato aniṭṭhaṅgamanavasena, uddhaccasahagato vikkhipanavasena, avūpasamavasena ca pavattiyaṃ parittamahaggatapaññattārammaṇo, kusalato cattāro, kiriyato cattāroti aṭṭha ñāṇavippayuttacittuppādā sekkhaputhujjanakhīṇāsavānaṃ asakkaccadānapaccavekkhaṇadhammassavanādīsu parittadhamme ārabbha pavattikāle kāmāvacarārammaṇā, atipaguṇajjhānapaccavekkhaṇakāle mahaggatārammaṇā, kasiṇanimittādīsu parikammādikāle paññattārammaṇāti daṭṭhabbaṃ.
+
+58\. **Arahattamaggaphalavajjitasabbārammaṇāni** sekkhaputhujjanasantānesveva pavattanato. Sekkhāpi hi ṭhapetvā lokiyacittaṃ arahato maggaphalasaṅkhātaṃ pāṭipuggalikacittaṃ jānituṃ na sakkonti anadhigatattā, tathā puthujjanādayopi sotāpannādīnaṃ, sekkhānaṃ pana attano attano maggaphalapaccavekkhaṇesu parasantānagatamaggaphalārammaṇāya abhiññāya parikammakāle, abhiññācitteneva maggaphalānaṃ paricchindanakāle ca attano attano samānānaṃ, heṭṭhimānañca maggaphaladhamme ārabbha kusalajavanānaṃ pavatti atthīti arahattamaggaphalasseva paṭikkhepo kato. Kāmāvacaramahaggatapaññattinibbānāni pana sekkhaputhujjanānaṃ sakkaccadānapaccavekkhaṇadhammassavanasaṅkhārasammasanakasiṇaparikammādīsu taṃtadārammaṇikābhiññānaṃ parikammakāle, gotrabhuvodānakāle, dibbacakkhādīhi rūpavijānanādikāle ca kusalajavanānaṃ gocarabhāvaṃ gacchanti.
+
+59\. **Sabbathāpi sabbārammaṇānī**ti kāmāvacaramahaggatasabbalokuttarapaññattivasena sabbathāpi sabbārammaṇāni, na pana akusalādayo viya sappadesasabbārammaṇānītyattho. Kiriyajavanānañhi sabbaññutaññāṇādivasappavattiyaṃ, voṭṭhabbanassa ca taṃtaṃpurecārikavasappavattiyaṃ na ca kiñci agocaraṃ nāma atthi.
+
+60\. Paṭhamatatiyāruppārammaṇattā **āruppesu dutiyacatutthāni mahaggatārammaṇāni**.
+
+61\. **Sesāni…pe… paññattārammaṇānī**ti pannarasa rūpāvacarāni, paṭhamatatiyāruppāni cāti ekavīsati kasiṇādipaññattīsu pavattanato paññattārammaṇāni.
+
+63\. Tevīsatikāmāvacaravipākapañcadvārāvajjanahasanavasena pañcavīsati cittāni **paritthamhi** kāmāvacarārammaṇe yeva bhavanti. Kāmāvacarañhi mahaggatādayo upādāya mandānubhāvatāya parisamantato attaṃ khaṇḍitaṃ viyāti **parittaṃ**. ‘‘Cha cittāni mahaggateyevā’’tyādinā sabbattha sāvadhāraṇayojanā daṭṭhabbā.
+
+*Ālambaṇasaṅgahavaṇṇanā niṭṭhitā.*
+
+#### Vatthusaṅgahavaṇṇanā
+
+64\. Vatthuvibhāgato, tabbatthukacittaparicchedavasena ca saṅgaho **vatthusaṅgaho**. Vasanti etesu cittacetasikā tannissayattāti **vatthūni**.
+
+65\. **Tāni kāmaloke sabbānipi labbhanti** paripuṇṇindriyassa tattheva upalabbhanato. **Pi**-saddena pana andhabadhirādivasena kesañci asambhavaṃ dīpeti.
+
+66\. **Ghānādittayaṃ natthi** brahmānaṃ kāmavirāgabhāvanāvasena gandharasaphoṭṭhabbesu virattatāya tabbisayappasādesupi virāgasabhāvato. Buddhadassanadhammassavanādiatthaṃ pana cakkhusotesu avirattabhāvato cakkhādidvayaṃ tattha upalabbhati.
+
+67\. **Arūpaloke sabbānipi** cha vatthūni na **saṃvijjanti** arūpīnaṃ rūpavirāgabhāvanābalena tattha sabbena sabbaṃ rūpappavattiyā abhāvato.
+
+68\. Pañcaviññāṇāneva nissattanijjīvaṭṭhena dhātuyoti **pañcaviññāṇadhātuyo**.
+
+69\. Mananamattā dhātu **manodhātu**.
+
+70\. Manoyeva visiṭṭhavijānanakiccayogato viññāṇaṃ nissattanijjīvaṭṭhena dhātu cāti **manoviññāṇadhātu**. Manaso viññāṇadhātūti vā **manoviññāṇadhātu**. Sā hi manatoyeva anantarapaccayato sambhūyamanasoyeva anantarapaccayabhūtāti manaso sambandhinī hoti. Santīraṇattayassa, aṭṭhamahāvipākānaṃ, paṭighadvayassa, paṭhamamaggassa, hasituppādassa, pannarasarūpāvacarānañca vasena pavattā yathāvuttamanodhātupañcaviññāṇadhātūhi avasesā manoviññāṇadhātu saṅkhātā ca tiṃsa dhammā na kevalaṃ manodhātuyeva, tathā hadayaṃ nissāyeva pavattantīti sambandho.
+
+Santīraṇamahāvipākāni hi ekādasa dvārābhāvato, kiccābhāvato ca āruppe na uppajjanti. Paṭighassa anīvaraṇāvatthassa abhāvato taṃsahagataṃ cittadvayaṃ rūpalokepi natthi, pageva āruppe. Paṭhamamaggopi paratoghosapaccayābhāve sāvakānaṃ anuppajjanato, buddhapaccekabuddhānañca manussalokato aññattha anibbattanato, hasanacittañca kāyābhāvato, rūpāvacarāni arūpīnaṃ rūpavirāgabhāvanāvasena tadārammaṇesu jhānesupi virattabhāvato arūpabhave na uppajjantīti sabbānipi etāni tettiṃsa cittāni hadayaṃ nissāyeva pavattanti.
+
+71\. Pañcarūpāvacarakusalato avasesāni dvādasa lokiyakusalāni, paṭighadvayato avasesāni dasa akusalāni, pañcadvārāvajjanahasanarūpāvacarakiriyehi avasesāni terasa kiriyacittāni, paṭhamamaggato avasesāni satta anuttarāni cāti imesaṃ vasena dvecattālīsavidhā manoviññāṇadhātusaṅkhātā dhammā pañcavokārabhavavasena **hadayaṃ nissāya vā,** catuvokārabhavavasena **anissāyavā** pavattanti.
+
+73\. **Kāme** bhave chavatthuṃ nissitā satta viññāṇadhātuyo, **rūpe** bhave tivatthuṃ nissitā ghānaviññāṇādittayavajjitā catubbidhā viññāṇadhātuyo, **āruppe** bhave anissitā ekā manoviññāṇadhātu matāti yojanā.
+
+74\. Kāmāvacaravipākapañcadvārāvajjanapaṭighadvayahasanavasena sattavīsati kāmāvacarāni, pannarasa rūpāvacarāni, paṭhamamaggoti **tecattālīsa** nissāyeva jāyare, tatoyeva avasesā āruppavipākavajjitā **dvecattālīsa** nissāya ca anissāya ca jāyare, **pākāruppā** cattāro anissitāyevāti sambandho.
+
+*Vatthusaṅgahavaṇṇanā niṭṭhitā.*
+
+*Iti abhidhammatthavibhāviniyā nāma abhidhammatthasaṅgahavaṇṇanāya*
+
+*Pakiṇṇakaparicchedavaṇṇanā niṭṭhitā.*
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+1\. 𑀇𑀤𑀸𑀦𑀺 𑀬𑀣𑀸𑀯𑀼𑀢𑁆𑀢𑀸𑀦𑀁 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸𑀦𑀁 𑀯𑁂𑀤𑀦𑀸𑀤𑀺𑀯𑀺𑀪𑀸𑀕𑀢𑁄, 𑀢𑀁𑀢𑀁𑀯𑁂𑀤𑀦𑀸𑀤𑀺𑀪𑁂𑀤𑀪𑀺𑀦𑁆𑀦𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀯𑀺𑀪𑀸𑀕𑀢𑁄 𑀘 𑀧𑀓𑀺𑀡𑁆𑀡𑀓𑀲𑀗𑁆𑀕𑀳𑀁 𑀤𑀲𑁆𑀲𑁂𑀢𑀼𑀁 **‘‘𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀬𑀣𑀸𑀬𑁄𑀕’’**𑀦𑁆𑀢𑁆𑀬𑀸𑀤𑀺 𑀆𑀭𑀤𑁆𑀥𑀁. 𑀬𑀣𑀸𑀬𑁄𑀕𑀁 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸 **𑀲𑀪𑀸𑀯𑀢𑁄** 𑀅𑀢𑁆𑀢𑀦𑁄 𑀅𑀢𑁆𑀢𑀦𑁄 𑀲𑀪𑀸𑀯𑀯𑀲𑁂𑀦 𑀏𑀓𑀽𑀦𑀦𑀯𑀼𑀢𑀺𑀯𑀺𑀥𑀫𑁆𑀧𑀺 𑀘𑀺𑀢𑁆𑀢𑀁 𑀆𑀭𑀫𑁆𑀫𑀡𑀯𑀺𑀚𑀸𑀦𑀦𑀲𑀪𑀸𑀯𑀲𑀸𑀫𑀜𑁆𑀜𑁂𑀦 𑀏𑀓𑀯𑀺𑀥𑀁, 𑀲𑀩𑁆𑀩𑀘𑀺𑀢𑁆𑀢𑀲𑀸𑀥𑀸𑀭𑀡𑁄 𑀨𑀲𑁆𑀲𑁄 𑀨𑀼𑀲𑀦𑀲𑀪𑀸𑀯𑁂𑀦 𑀏𑀓𑀯𑀺𑀥𑁄𑀢𑁆𑀬𑀸𑀤𑀺𑀦𑀸 **𑀢𑁂𑀧𑀜𑁆𑀜𑀸𑀲** 𑀳𑁄𑀦𑁆𑀢𑀺.
+
+2\. 𑀇𑀤𑀸𑀦𑀺 𑀢𑁂𑀲𑀁 𑀥𑀫𑁆𑀫𑀸𑀦𑀁 𑀬𑀣𑀸𑀭𑀳𑀁 𑀯𑁂𑀤𑀦𑀸…𑀧𑁂… 𑀯𑀢𑁆𑀣𑀼𑀢𑁄 **𑀲𑀗𑁆𑀕𑀳𑁄 𑀦𑀸𑀫** 𑀯𑁂𑀤𑀦𑀸𑀲𑀗𑁆𑀕𑀳𑀸𑀤𑀺𑀦𑀸𑀫𑀓𑁄 𑀧𑀓𑀺𑀡𑁆𑀡𑀓𑀲𑀗𑁆𑀕𑀳𑁄 **𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀯𑀲𑁂𑀦𑁂𑀯** 𑀢𑀁𑀢𑀁𑀯𑁂𑀤𑀦𑀸𑀤𑀺𑀪𑁂𑀤𑀪𑀺𑀦𑁆𑀦𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀸𑀦𑀁 𑀯𑀲𑁂𑀦𑁂𑀯 𑀦 𑀓𑀢𑁆𑀣𑀘𑀺 𑀢𑀁𑀯𑀺𑀭𑀳𑁂𑀦 **𑀦𑀻𑀬𑀢𑁂** 𑀉𑀧𑀦𑀻𑀬𑀢𑁂, 𑀆𑀳𑀭𑀻𑀬𑀢𑀻𑀢𑁆𑀬𑀢𑁆𑀣𑁄.
+
+#### 𑀯𑁂𑀤𑀦𑀸𑀲𑀗𑁆𑀕𑀳𑀯𑀡𑁆𑀡𑀦𑀸
+
+3\. **𑀢𑀢𑁆𑀣𑀸**𑀢𑀺 𑀢𑁂𑀲𑀼 𑀙𑀲𑀼 𑀲𑀗𑁆𑀕𑀳𑁂𑀲𑀼. 𑀲𑀼𑀔𑀸𑀤𑀺𑀯𑁂𑀤𑀦𑀸𑀦𑀁, 𑀢𑀁𑀲𑀳𑀕𑀢𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀸𑀦𑀜𑁆𑀘 𑀯𑀺𑀪𑀸𑀕𑀯𑀲𑁂𑀦 𑀲𑀗𑁆𑀕𑀳𑁄 **𑀯𑁂𑀤𑀦𑀸𑀲𑀗𑁆𑀕𑀳𑁄**. 𑀤𑀼𑀓𑁆𑀔𑀢𑁄, 𑀲𑀼𑀔𑀢𑁄 𑀘 𑀅𑀜𑁆𑀜𑀸 **𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀸** **𑀫**-𑀓𑀸𑀭𑀸𑀕𑀫𑀯𑀲𑁂𑀦. 𑀦𑀦𑀼 𑀘 ‘‘𑀤𑁆𑀯𑁂𑀫𑀸, 𑀪𑀺𑀓𑁆𑀔𑀯𑁂, 𑀯𑁂𑀤𑀦𑀸 𑀲𑀼𑀔𑀸 𑀤𑀼𑀓𑁆𑀔𑀸’’𑀢𑀺 (𑀲𑀁. 𑀦𑀺. 4.267) 𑀯𑀘𑀦𑀢𑁄 𑀤𑁆𑀯𑁂 𑀏𑀯 𑀯𑁂𑀤𑀦𑀸𑀢𑀺? 𑀲𑀘𑁆𑀘𑀁, 𑀢𑀁 𑀧𑀦 𑀅𑀦𑀯𑀚𑁆𑀚𑀧𑀓𑁆𑀔𑀺𑀓𑀁 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀲𑀼𑀔𑀯𑁂𑀤𑀦𑀸𑀬𑀁, 𑀲𑀸𑀯𑀚𑁆𑀚𑀧𑀓𑁆𑀔𑀺𑀓𑀜𑁆𑀘 𑀤𑀼𑀓𑁆𑀔𑀯𑁂𑀤𑀦𑀸𑀬𑀁 𑀲𑀗𑁆𑀕𑀳𑁂𑀢𑁆𑀯𑀸 𑀯𑀼𑀢𑁆𑀢𑀁. 𑀬𑀫𑁆𑀧𑀺 𑀓𑀢𑁆𑀣𑀘𑀺 𑀲𑀼𑀢𑁆𑀢𑁂 ‘‘𑀬𑀁 𑀓𑀺𑀜𑁆𑀘𑀺 𑀯𑁂𑀤𑀬𑀺𑀢𑀫𑀺𑀤𑀫𑁂𑀢𑁆𑀣 𑀤𑀼𑀓𑁆𑀔𑀲𑁆𑀲𑀸’’𑀢𑀺 (𑀲𑀁. 𑀦𑀺. 4.259) 𑀯𑀘𑀦𑀁, 𑀢𑀁 𑀲𑀗𑁆𑀔𑀸𑀭𑀤𑀼𑀓𑁆𑀔𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀯𑁂𑀤𑀦𑀸𑀦𑀁 𑀤𑀼𑀓𑁆𑀔𑀲𑀪𑀸𑀯𑀢𑁆𑀢𑀸 𑀯𑀼𑀢𑁆𑀢𑀁. 𑀬𑀣𑀸𑀳 – ‘‘𑀲𑀗𑁆𑀔𑀸𑀭𑀸𑀦𑀺𑀘𑁆𑀘𑀢𑀁, 𑀆𑀦𑀦𑁆𑀤, 𑀫𑀬𑀸 𑀲𑀦𑁆𑀥𑀸𑀬 𑀪𑀸𑀲𑀺𑀢𑀁 𑀲𑀗𑁆𑀔𑀸𑀭𑀯𑀺𑀧𑀭𑀺𑀡𑀸𑀫𑀢𑀜𑁆𑀘 𑀬𑀁 𑀓𑀺𑀜𑁆𑀘𑀺𑀯𑁂𑀤𑀬𑀺𑀢𑀫𑀺𑀤𑀫𑁂𑀢𑁆𑀣 𑀤𑀼𑀓𑁆𑀔𑀲𑁆𑀲𑀸’’𑀢𑀺 (𑀲𑀁. 𑀦𑀺. 4.259; 𑀇𑀢𑀺𑀯𑀼. 𑀅𑀝𑁆𑀞. 52). 𑀢𑀲𑁆𑀫𑀸 𑀢𑀺𑀲𑁆𑀲𑁄𑀬𑁂𑀯 𑀯𑁂𑀤𑀦𑀸𑀢𑀺 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀸. 𑀢𑁂𑀦𑀸𑀳 𑀪𑀕𑀯𑀸 – ‘‘𑀢𑀺𑀲𑁆𑀲𑁄 𑀇𑀫𑀸, 𑀪𑀺𑀓𑁆𑀔𑀯𑁂, 𑀯𑁂𑀤𑀦𑀸 𑀲𑀼𑀔𑀸 𑀤𑀼𑀓𑁆𑀔𑀸 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀸 𑀘𑀸’’𑀢𑀺 (𑀇𑀢𑀺𑀯𑀼. 52-53; 𑀲𑀁. 𑀦𑀺. 4.249-251). 𑀏𑀯𑀁 𑀢𑀺𑀯𑀺𑀥𑀸𑀧𑀺 𑀧𑀦𑁂𑀢𑀸 **𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀤𑁂𑀲𑀦𑀸𑀬𑀁** ‘‘𑀲𑀼𑀔𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀤𑀼𑀓𑁆𑀔𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬’’𑀦𑁆𑀢𑀺 (𑀯𑀺𑀪. 219) 𑀧𑀜𑁆𑀘𑀥𑀸 𑀤𑁂𑀲𑀺𑀢𑀸𑀢𑀺 𑀢𑀁𑀯𑀲𑁂𑀦𑀧𑁂𑀢𑁆𑀣 𑀯𑀺𑀪𑀸𑀕𑀁 𑀤𑀲𑁆𑀲𑁂𑀢𑀼𑀁 **‘‘𑀲𑀼𑀔𑀁 𑀤𑀼𑀓𑁆𑀔’’**𑀦𑁆𑀢𑁆𑀬𑀸𑀤𑀺 𑀯𑀼𑀢𑁆𑀢𑀁. 𑀓𑀸𑀬𑀺𑀓𑀫𑀸𑀦𑀲𑀺𑀓𑀲𑀸𑀢𑀸𑀲𑀸𑀢𑀪𑁂𑀤𑀢𑁄 𑀳𑀺 𑀲𑀼𑀔𑀁 𑀤𑀼𑀓𑁆𑀔𑀜𑁆𑀘 𑀧𑀘𑁆𑀘𑁂𑀓𑀁 𑀤𑁆𑀯𑀺𑀥𑀸 𑀯𑀺𑀪𑀚𑀺𑀢𑁆𑀯𑀸 ‘‘𑀲𑀼𑀔𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀤𑀼𑀓𑁆𑀔𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬’’𑀦𑁆𑀢𑀺 (𑀯𑀺𑀪. 219) 𑀤𑁂𑀲𑀺𑀢𑀸, 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀧𑀦 𑀪𑁂𑀤𑀸𑀪𑀸𑀯𑀢𑁄 𑀉𑀧𑁂𑀓𑁆𑀔𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀦𑁆𑀢𑀺 𑀏𑀓𑀥𑀸𑀯. 𑀬𑀣𑀸 𑀳𑀺 𑀲𑀼𑀔𑀤𑀼𑀓𑁆𑀔𑀸𑀦𑀺 𑀅𑀜𑁆𑀜𑀣𑀸 𑀓𑀸𑀬𑀲𑁆𑀲 𑀅𑀦𑀼𑀕𑁆𑀕𑀳𑀫𑀼𑀧𑀖𑀸𑀢𑀜𑁆𑀘 𑀓𑀭𑁄𑀦𑁆𑀢𑀺, 𑀅𑀜𑁆𑀜𑀣𑀸 𑀫𑀦𑀲𑁄, 𑀦𑁂𑀯𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸, 𑀢𑀲𑁆𑀫𑀸 𑀲𑀸 𑀏𑀓𑀥𑀸𑀯 𑀤𑁂𑀲𑀺𑀢𑀸, 𑀢𑁂𑀦𑀸𑀳𑀼 𑀧𑁄𑀭𑀸𑀡𑀸 –
+
+‘‘𑀓𑀸𑀬𑀺𑀓𑀁 𑀫𑀸𑀦𑀲𑀁 𑀤𑀼𑀓𑁆𑀔𑀁, 𑀲𑀼𑀔𑀜𑁆𑀘𑁄𑀧𑁂𑀓𑁆𑀔𑀯𑁂𑀤𑀦𑀸; 
+𑀏𑀓𑀁 𑀫𑀸𑀦𑀲𑀫𑁂𑀯𑁂𑀢𑀺, 𑀧𑀜𑁆𑀘𑀥𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀪𑁂𑀤𑀢𑁄’’𑀢𑀺. (𑀲. 𑀲. 74);
+
+𑀢𑀢𑁆𑀣 𑀇𑀝𑁆𑀞𑀨𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀸𑀦𑀼𑀪𑀯𑀦𑀮𑀓𑁆𑀔𑀡𑀁 **𑀲𑀼𑀔𑀁**. 𑀅𑀦𑀺𑀝𑁆𑀞𑀨𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀸𑀦𑀼𑀪𑀯𑀦𑀮𑀓𑁆𑀔𑀡𑀁 **𑀤𑀼𑀓𑁆𑀔𑀁**. 𑀲𑀪𑀸𑀯𑀢𑁄, 𑀧𑀭𑀺𑀓𑀧𑁆𑀧𑀢𑁄 𑀯𑀸 𑀇𑀝𑁆𑀞𑀸𑀦𑀼𑀪𑀯𑀦𑀮𑀓𑁆𑀔𑀡𑀁 **𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀁**. 𑀢𑀣𑀸 𑀅𑀦𑀺𑀝𑁆𑀞𑀸𑀦𑀼𑀪𑀯𑀦𑀮𑀓𑁆𑀔𑀡𑀁 **𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁**. 𑀫𑀚𑁆𑀛𑀢𑁆𑀢𑀸𑀦𑀼𑀪𑀯𑀦𑀮𑀓𑁆𑀔𑀡𑀸 **𑀉𑀧𑁂𑀓𑁆𑀔𑀸**.
+
+5\. **𑀘𑀢𑀼𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲** 𑀧𑀘𑁆𑀘𑁂𑀓𑀁 𑀮𑁄𑀓𑀺𑀬𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀪𑁂𑀤𑁂𑀦 𑀏𑀓𑀸𑀤𑀲𑀯𑀺𑀥𑀢𑁆𑀢𑀸.
+
+7\. **𑀲𑁂𑀲𑀸𑀦𑀻**𑀢𑀺 𑀲𑀼𑀔𑀤𑀼𑀓𑁆𑀔𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑁂𑀳𑀺 𑀅𑀯𑀲𑁂𑀲𑀸𑀦𑀺 𑀅𑀓𑀼𑀲𑀮𑀢𑁄 𑀙, 𑀅𑀳𑁂𑀢𑀼𑀓𑀢𑁄 𑀘𑀼𑀤𑁆𑀤𑀲, 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀲𑁄𑀪𑀦𑀢𑁄 𑀤𑁆𑀯𑀸𑀤𑀲, 𑀧𑀜𑁆𑀘𑀫𑀚𑁆𑀛𑀸𑀦𑀺𑀓𑀸𑀦𑀺 𑀢𑁂𑀯𑀻𑀲𑀸𑀢𑀺 𑀲𑀩𑁆𑀩𑀸𑀦𑀺𑀧𑀺 **𑀧𑀜𑁆𑀘𑀧𑀜𑁆𑀜𑀸𑀲**.
+
+*𑀯𑁂𑀤𑀦𑀸𑀲𑀗𑁆𑀕𑀳𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+#### 𑀳𑁂𑀢𑀼𑀲𑀗𑁆𑀕𑀳𑀯𑀡𑁆𑀡𑀦𑀸
+
+10\. 𑀮𑁄𑀪𑀸𑀤𑀺𑀳𑁂𑀢𑀽𑀦𑀁 𑀯𑀺𑀪𑀸𑀕𑀯𑀲𑁂𑀦, 𑀢𑀁𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀯𑀲𑁂𑀦 𑀘 𑀲𑀗𑁆𑀕𑀳𑁄 **𑀳𑁂𑀢𑀼𑀲𑀗𑁆𑀕𑀳𑁄**. 𑀳𑁂𑀢𑀯𑁄 𑀦𑀸𑀫 𑀙𑀩𑁆𑀩𑀺𑀥𑀸 𑀪𑀯𑀦𑁆𑀢𑀻𑀢𑀺 𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑁄. 𑀳𑁂𑀢𑀼𑀪𑀸𑀯𑁄 𑀧𑀦 𑀦𑁂𑀲𑀁 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸𑀦𑀁 𑀲𑀼𑀧𑁆𑀧𑀢𑀺𑀝𑁆𑀞𑀺𑀢𑀪𑀸𑀯𑀲𑀸𑀥𑀦𑀲𑀗𑁆𑀔𑀸𑀢𑁄 𑀫𑀽𑀮𑀪𑀸𑀯𑁄. 𑀮𑀤𑁆𑀥𑀳𑁂𑀢𑀼𑀧𑀘𑁆𑀘𑀬𑀸 𑀳𑀺 𑀥𑀫𑁆𑀫𑀸 𑀯𑀺𑀭𑀼𑀴𑁆𑀳𑀫𑀽𑀮𑀸 𑀯𑀺𑀬 𑀧𑀸𑀤𑀧𑀸 𑀣𑀺𑀭𑀸 𑀳𑁄𑀦𑁆𑀢𑀺, 𑀦 𑀅𑀳𑁂𑀢𑀼𑀓𑀸 𑀯𑀺𑀬 𑀚𑀮𑀢𑀮𑁂 𑀲𑁂𑀯𑀸𑀮𑀲𑀤𑀺𑀲𑀸. 𑀏𑀯𑀜𑁆𑀘 𑀓𑀢𑁆𑀯𑀸 𑀏𑀢𑁂 𑀫𑀽𑀮𑀲𑀤𑀺𑀲𑀢𑀸𑀬 ‘‘𑀫𑀽𑀮𑀸𑀦𑀻’’𑀢𑀺 𑀘 𑀯𑀼𑀘𑁆𑀘𑀦𑁆𑀢𑀺. 𑀅𑀧𑀭𑁂 𑀧𑀦 ‘‘𑀓𑀼𑀲𑀮𑀸𑀤𑀻𑀦𑀁 𑀓𑀼𑀲𑀮𑀸𑀤𑀺𑀪𑀸𑀯𑀲𑀸𑀥𑀦𑀁 𑀳𑁂𑀢𑀼𑀪𑀸𑀯𑁄’’𑀢𑀺 𑀯𑀤𑀦𑁆𑀢𑀺, 𑀏𑀯𑀁 𑀲𑀢𑀺 𑀳𑁂𑀢𑀽𑀦𑀁 𑀅𑀢𑁆𑀢𑀦𑁄 𑀓𑀼𑀲𑀮𑀸𑀤𑀺𑀪𑀸𑀯𑀲𑀸𑀥𑀦𑁄 𑀅𑀜𑁆𑀜𑁄 𑀳𑁂𑀢𑀼 𑀫𑀕𑁆𑀕𑀺𑀢𑀩𑁆𑀩𑁄 𑀲𑀺𑀬𑀸. 𑀅𑀣 𑀲𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀳𑁂𑀢𑀼𑀧𑀝𑀺𑀩𑀤𑁆𑀥𑁄 𑀢𑁂𑀲𑀁 𑀓𑀼𑀲𑀮𑀸𑀤𑀺𑀪𑀸𑀯𑁄, 𑀏𑀯𑀫𑁆𑀧𑀺 𑀫𑁄𑀫𑀽𑀳𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑁆𑀲 𑀳𑁂𑀢𑀼𑀦𑁄 𑀅𑀓𑀼𑀲𑀮𑀪𑀸𑀯𑁄 𑀅𑀧𑁆𑀧𑀝𑀺𑀩𑀤𑁆𑀥𑁄 𑀲𑀺𑀬𑀸. 𑀅𑀣 𑀢𑀲𑁆𑀲 𑀲𑀪𑀸𑀯𑀢𑁄 𑀅𑀓𑀼𑀲𑀮𑀪𑀸𑀯𑁄𑀧𑀺 𑀲𑀺𑀬𑀸, 𑀏𑀯𑀁 𑀲𑀢𑀺 𑀲𑁂𑀲𑀳𑁂𑀢𑀽𑀦𑀫𑁆𑀧𑀺 𑀲𑀪𑀸𑀯𑀢𑁄𑀯 𑀓𑀼𑀲𑀮𑀸𑀤𑀺𑀪𑀸𑀯𑁄𑀢𑀺 𑀢𑁂𑀲𑀁 𑀯𑀺𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀥𑀫𑁆𑀫𑀸𑀦𑀫𑁆𑀧𑀺 𑀲𑁄 𑀳𑁂𑀢𑀼𑀧𑀝𑀺𑀩𑀤𑁆𑀥𑁄 𑀦 𑀲𑀺𑀬𑀸. 𑀬𑀤𑀺 𑀘 𑀳𑁂𑀢𑀼𑀧𑀝𑀺𑀩𑀤𑁆𑀥𑁄 𑀓𑀼𑀲𑀮𑀸𑀤𑀺𑀪𑀸𑀯𑁄, 𑀢𑀤𑀸 𑀅𑀳𑁂𑀢𑀼𑀓𑀸𑀦𑀁 𑀅𑀩𑁆𑀬𑀸𑀓𑀢𑀪𑀸𑀯𑁄 𑀦 𑀲𑀺𑀬𑀸𑀢𑀺 𑀅𑀮𑀫𑀢𑀺𑀦𑀺𑀧𑁆𑀧𑀻𑀴𑀦𑁂𑀦. 𑀓𑀼𑀲𑀮𑀸𑀤𑀺𑀪𑀸𑀯𑁄 𑀧𑀦 𑀓𑀼𑀲𑀮𑀸𑀓𑀼𑀲𑀮𑀸𑀦𑀁 𑀬𑁄𑀦𑀺𑀲𑁄𑀅𑀬𑁄𑀦𑀺𑀲𑁄𑀫𑀦𑀲𑀺𑀓𑀸𑀭𑀧𑁆𑀧𑀝𑀺𑀩𑀤𑁆𑀥𑁄. 𑀬𑀣𑀸𑀳 – ‘‘𑀬𑁄𑀦𑀺𑀲𑁄, 𑀪𑀺𑀓𑁆𑀔𑀯𑁂, 𑀫𑀦𑀲𑀺𑀓𑀭𑁄𑀢𑁄 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸 𑀘𑁂𑀯 𑀓𑀼𑀲𑀮𑀸 𑀥𑀫𑁆𑀫𑀸 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑁆𑀢𑀺, 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀸 𑀘 𑀓𑀼𑀲𑀮𑀸 𑀥𑀫𑁆𑀫𑀸 𑀅𑀪𑀺𑀯𑀟𑁆𑀠𑀦𑁆𑀢𑀻’’𑀢𑁆𑀬𑀸𑀤𑀺 (𑀅. 𑀦𑀺. 1.67), 𑀅𑀩𑁆𑀬𑀸𑀓𑀢𑀸𑀦𑀁 𑀧𑀦 𑀅𑀩𑁆𑀬𑀸𑀓𑀢𑀪𑀸𑀯𑁄 𑀦𑀺𑀭𑀦𑀼𑀲𑀬𑀲𑀦𑁆𑀢𑀸𑀦𑀧𑁆𑀧𑀝𑀺𑀩𑀤𑁆𑀥𑁄 𑀓𑀫𑁆𑀫𑀧𑁆𑀧𑀝𑀺𑀩𑀤𑁆𑀥𑁄 𑀅𑀯𑀺𑀧𑀸𑀓𑀪𑀸𑀯𑀧𑁆𑀧𑀝𑀺𑀩𑀤𑁆𑀥𑁄 𑀘𑀸𑀢𑀺 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀁.
+
+16\. 𑀇𑀤𑀸𑀦𑀺 𑀳𑁂𑀢𑀽𑀦𑀁 𑀚𑀸𑀢𑀺𑀪𑁂𑀤𑀁 𑀤𑀲𑁆𑀲𑁂𑀢𑀼𑀁 **‘‘𑀮𑁄𑀪𑁄 𑀤𑁄𑀲𑁄 𑀘𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺 𑀯𑀼𑀢𑁆𑀢𑀁.
+
+*𑀳𑁂𑀢𑀼𑀲𑀗𑁆𑀕𑀳𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+#### 𑀓𑀺𑀘𑁆𑀘𑀲𑀗𑁆𑀕𑀳𑀯𑀡𑁆𑀡𑀦𑀸
+
+18\. 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀸𑀤𑀻𑀦𑀁 𑀓𑀺𑀘𑁆𑀘𑀸𑀦𑀁 𑀯𑀺𑀪𑀸𑀕𑀯𑀲𑁂𑀦, 𑀢𑀁𑀓𑀺𑀘𑁆𑀘𑀯𑀦𑁆𑀢𑀸𑀦𑀜𑁆𑀘 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑀯𑀲𑁂𑀦 𑀲𑀗𑁆𑀕𑀳𑁄 **𑀓𑀺𑀘𑁆𑀘𑀲𑀗𑁆𑀕𑀳𑁄**. 𑀪𑀯𑀢𑁄 𑀪𑀯𑀲𑁆𑀲 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀸𑀦𑀁 **𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑀺𑀘𑁆𑀘𑀁**. 𑀅𑀯𑀺𑀘𑁆𑀙𑁂𑀤𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀳𑁂𑀢𑀼𑀪𑀸𑀯𑁂𑀦 𑀪𑀯𑀲𑁆𑀲 𑀅𑀗𑁆𑀕𑀪𑀸𑀯𑁄 **𑀪𑀯𑀗𑁆𑀕𑀓𑀺𑀘𑁆𑀘𑀁. 𑀆𑀯𑀚𑁆𑀚𑀦𑀓𑀺𑀘𑁆𑀘𑀸𑀤𑀻𑀦𑀺** 𑀳𑁂𑀝𑁆𑀞𑀸 𑀯𑀼𑀢𑁆𑀢𑀯𑀘𑀦𑀢𑁆𑀣𑀸𑀦𑀼𑀲𑀸𑀭𑁂𑀦 𑀬𑀣𑀸𑀭𑀳𑀁 𑀬𑁄𑀚𑁂𑀢𑀩𑁆𑀩𑀸𑀦𑀺. 𑀆𑀭𑀫𑁆𑀫𑀡𑁂 𑀢𑀁𑀢𑀁𑀓𑀺𑀘𑁆𑀘𑀲𑀸𑀥𑀦𑀯𑀲𑁂𑀦 𑀅𑀦𑁂𑀓𑀓𑁆𑀔𑀢𑁆𑀢𑀼𑀁, 𑀏𑀓𑀓𑁆𑀔𑀢𑁆𑀢𑀼𑀁 𑀯𑀸 𑀚𑀯𑀫𑀸𑀦𑀲𑁆𑀲 𑀯𑀺𑀬 𑀧𑀯𑀢𑁆𑀢𑀺 **𑀚𑀯𑀦𑀓𑀺𑀘𑁆𑀘𑀁**. 𑀢𑀁𑀢𑀁𑀚𑀯𑀦𑀕𑁆𑀕𑀳𑀺𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀲𑁆𑀲 𑀆𑀭𑀫𑁆𑀫𑀡𑀓𑀭𑀡𑀁 **𑀢𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀓𑀺𑀘𑁆𑀘𑀁**. 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀪𑀯𑀢𑁄 𑀧𑀭𑀺𑀕𑀴𑁆𑀳𑀦𑀁 **𑀘𑀼𑀢𑀺𑀓𑀺𑀘𑁆𑀘𑀁**.
+
+19\. 𑀇𑀫𑀸𑀦𑀺 𑀧𑀦 𑀓𑀺𑀘𑁆𑀘𑀸𑀦𑀺 𑀞𑀸𑀦𑀯𑀲𑁂𑀦 𑀧𑀸𑀓𑀝𑀸𑀦𑀺 𑀳𑁄𑀦𑁆𑀢𑀻𑀢𑀺 𑀢𑀁 𑀤𑀸𑀦𑀺 𑀧𑀪𑁂𑀤𑀢𑁄 𑀤𑀲𑁆𑀲𑁂𑀢𑀼𑀁 **‘‘𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀻’’**𑀢𑁆𑀬𑀸𑀤𑀺 𑀯𑀼𑀢𑁆𑀢𑀁, 𑀢𑀢𑁆𑀣 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀸 𑀞𑀸𑀦𑀁 **𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀞𑀸𑀦𑀁**. 𑀓𑀸𑀫𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀯𑀺𑀦𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀞𑀸𑀦𑀁 𑀦𑀸𑀫 𑀦𑀢𑁆𑀣𑀺, 𑀲𑀼𑀔𑀕𑁆𑀕𑀳𑀡𑀢𑁆𑀣𑀁 𑀧𑀦 ‘‘𑀲𑀺𑀮𑀸𑀧𑀼𑀢𑁆𑀢𑀓𑀲𑁆𑀲 𑀲𑀭𑀻𑀭’’𑀦𑁆𑀢𑁆𑀬𑀸𑀤𑀻𑀲𑀼 𑀯𑀺𑀬 𑀅𑀪𑁂𑀤𑁂𑀧𑀺 𑀪𑁂𑀤𑀧𑀭𑀺𑀓𑀧𑁆𑀧𑀦𑀸𑀢𑀺 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀁. 𑀏𑀯𑀁 𑀲𑁂𑀲𑁂𑀲𑀼𑀧𑀺. 𑀤𑀲𑁆𑀲𑀦𑀸𑀤𑀻𑀦𑀁 𑀧𑀜𑁆𑀘𑀦𑁆𑀦𑀁 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀦𑀁 𑀞𑀸𑀦𑀁 **𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀞𑀸𑀦𑀁. 𑀆𑀤𑀺**-𑀲𑀤𑁆𑀤𑁂𑀦 𑀲𑀫𑁆𑀧𑀝𑀺𑀘𑁆𑀙𑀦𑀞𑀸𑀦𑀸𑀤𑀻𑀦𑀁 𑀲𑀗𑁆𑀕𑀳𑁄.
+
+𑀢𑀢𑁆𑀣 𑀘𑀼𑀢𑀺𑀪𑀯𑀗𑁆𑀕𑀸𑀦𑀁 𑀅𑀦𑁆𑀢𑀭𑀸 **𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀞𑀸𑀦𑀁**. 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀆𑀯𑀚𑁆𑀚𑀦𑀸𑀦𑀁, 𑀚𑀯𑀦𑀸𑀯𑀚𑁆𑀚𑀦𑀸𑀦𑀁, 𑀢𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀯𑀚𑁆𑀚𑀦𑀸𑀦𑀁, 𑀯𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀦𑀸𑀯𑀚𑁆𑀚𑀦𑀸𑀦𑀁, 𑀓𑀤𑀸𑀘𑀺 𑀚𑀯𑀦𑀘𑀼𑀢𑀻𑀦𑀁, 𑀢𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀘𑀼𑀢𑀻𑀦𑀜𑁆𑀘 𑀅𑀦𑁆𑀢𑀭𑀸 **𑀪𑀯𑀗𑁆𑀕𑀞𑀸𑀦𑀁**. 𑀪𑀯𑀗𑁆𑀕𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀦𑀁, 𑀪𑀯𑀗𑁆𑀕𑀚𑀯𑀦𑀸𑀦𑀜𑁆𑀘 𑀅𑀦𑁆𑀢𑀭𑀸 **𑀆𑀯𑀚𑁆𑀚𑀦𑀞𑀸𑀦𑀁**. 𑀧𑀜𑁆𑀘𑀤𑁆𑀯𑀸𑀭𑀸𑀯𑀚𑁆𑀚𑀦𑀲𑀫𑁆𑀧𑀝𑀺𑀘𑁆𑀙𑀦𑀸𑀦𑀫𑀦𑁆𑀢𑀭𑀸 **𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀞𑀸𑀦𑀁**. 𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀸𑀦𑀫𑀦𑁆𑀢𑀭𑀸 **𑀲𑀫𑁆𑀧𑀝𑀺𑀘𑁆𑀙𑀦𑀞𑀸𑀦𑀁**. 𑀲𑀫𑁆𑀧𑀝𑀺𑀘𑁆𑀙𑀦𑀯𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀦𑀸𑀦𑀫𑀦𑁆𑀢𑀭𑀸 **𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀞𑀸𑀦𑀁**. 𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀚𑀯𑀦𑀸𑀦𑀁, 𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀪𑀯𑀗𑁆𑀕𑀸𑀦𑀜𑁆𑀘 𑀅𑀦𑁆𑀢𑀭𑀸 **𑀯𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀦𑀞𑀸𑀦𑀁**. 𑀯𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀦𑀢𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀁, 𑀯𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀦𑀪𑀯𑀗𑁆𑀕𑀸𑀦𑀁, 𑀯𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀦𑀘𑀼𑀢𑀻𑀦𑀁, 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀸𑀯𑀚𑁆𑀚𑀦𑀢𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀁, 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀸𑀯𑀚𑁆𑀚𑀦𑀪𑀯𑀗𑁆𑀕𑀸𑀦𑀁, 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀸𑀯𑀚𑁆𑀚𑀦𑀘𑀼𑀢𑀻𑀦𑀜𑁆𑀘 𑀅𑀦𑁆𑀢𑀭𑀸 **𑀚𑀯𑀦𑀞𑀸𑀦𑀁**. 𑀚𑀯𑀦𑀪𑀯𑀗𑁆𑀕𑀸𑀦𑀁, 𑀚𑀯𑀦𑀘𑀼𑀢𑀻𑀦𑀜𑁆𑀘 𑀅𑀦𑁆𑀢𑀭𑀸 **𑀢𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀞𑀸𑀦𑀁**. 𑀚𑀯𑀦𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀻𑀦𑀁, 𑀢𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀻𑀦𑀁, 𑀪𑀯𑀗𑁆𑀕𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀻𑀦𑀁 𑀯𑀸 𑀅𑀦𑁆𑀢𑀭𑀸 **𑀘𑀼𑀢𑀺𑀞𑀸𑀦𑀁** 𑀦𑀸𑀫.
+
+20\. **𑀤𑁆𑀯𑁂 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀸𑀦𑀺** 𑀲𑀼𑀔𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀲𑁆𑀲 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀯𑀲𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀪𑀸𑀯𑀸𑀪𑀸𑀯𑀢𑁄𑀢𑀺𑀅𑀥𑀺𑀧𑁆𑀧𑀸𑀬𑁄. 𑀏𑀯𑀜𑁆𑀘 𑀓𑀢𑁆𑀯𑀸 **𑀧𑀝𑁆𑀞𑀸𑀦𑁂** ‘‘𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀥𑀫𑁆𑀫𑀁 𑀧𑀝𑀺𑀘𑁆𑀘 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑁄 𑀥𑀫𑁆𑀫𑁄 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀢𑀺 𑀦 𑀳𑁂𑀢𑀼𑀧𑀘𑁆𑀘𑀬𑀸’’𑀢𑀺 (𑀧𑀝𑁆𑀞𑀸. 4.13.179) 𑀏𑀯𑀫𑀸𑀕𑀢𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀧𑀤𑀲𑁆𑀲 𑀯𑀺𑀪𑀗𑁆𑀕𑁂 ‘‘𑀅𑀳𑁂𑀢𑀼𑀓𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀏𑀓𑀁 𑀔𑀦𑁆𑀥𑀁 𑀧𑀝𑀺𑀘𑁆𑀘 𑀤𑁆𑀯𑁂 𑀔𑀦𑁆𑀥𑀸, 𑀤𑁆𑀯𑁂 𑀔𑀦𑁆𑀥𑁂 𑀧𑀝𑀺𑀘𑁆𑀘 𑀏𑀓𑁄 𑀔𑀦𑁆𑀥𑁄, 𑀅𑀳𑁂𑀢𑀼𑀓𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑁆𑀔𑀡𑁂 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀏𑀓𑀁 𑀔𑀦𑁆𑀥𑀁 𑀧𑀝𑀺𑀘𑁆𑀘 𑀤𑁆𑀯𑁂 𑀔𑀦𑁆𑀥𑀸, 𑀤𑁆𑀯𑁂 𑀔𑀦𑁆𑀥𑁂 𑀧𑀝𑀺𑀘𑁆𑀘 𑀏𑀓𑁄 𑀔𑀦𑁆𑀥𑁄’’𑀢𑀺 (𑀧𑀝𑁆𑀞𑀸. 4.13.179) 𑀏𑀯𑀁 𑀧𑀯𑀢𑁆𑀢𑀺𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀯𑀲𑁂𑀦 𑀧𑀝𑀺𑀘𑁆𑀘𑀦𑀬𑁄 𑀉𑀤𑁆𑀥𑀝𑁄, 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀧𑀤𑀯𑀺𑀪𑀗𑁆𑀕𑁂 𑀧𑀦 ‘‘𑀅𑀳𑁂𑀢𑀼𑀓𑀁 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀁 𑀏𑀓𑀁 𑀔𑀦𑁆𑀥𑀁 𑀧𑀝𑀺𑀘𑁆𑀘𑀢𑀬𑁄 𑀔𑀦𑁆𑀥𑀸…𑀧𑁂… 𑀤𑁆𑀯𑁂 𑀔𑀦𑁆𑀥𑀸. 𑀅𑀳𑁂𑀢𑀼𑀓𑀁 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀁 𑀏𑀓𑀁 𑀔𑀦𑁆𑀥𑀁 𑀧𑀝𑀺𑀘𑁆𑀘 𑀤𑁆𑀯𑁂 𑀔𑀦𑁆𑀥𑀸 …𑀧𑁂… 𑀏𑀓𑁄 𑀔𑀦𑁆𑀥𑁄’’𑀢𑀺 (𑀧𑀝𑁆𑀞𑀸. 4.13.144, 167) 𑀧𑀯𑀢𑁆𑀢𑀺𑀯𑀲𑁂𑀦𑁂𑀯 𑀉𑀤𑁆𑀥𑀝𑁄, 𑀦 𑀧𑀦 ‘‘𑀅𑀳𑁂𑀢𑀼𑀓𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑁆𑀔𑀡𑁂’’𑀢𑁆𑀬𑀸𑀤𑀺𑀦𑀸 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀯𑀲𑁂𑀦, 𑀢𑀲𑁆𑀫𑀸 𑀬𑀣𑀸𑀥𑀫𑁆𑀫𑀲𑀸𑀲𑀦𑁂 𑀅𑀯𑀘𑀦𑀫𑁆𑀧𑀺 𑀅𑀪𑀸𑀯𑀫𑁂𑀯 𑀤𑀻𑀧𑁂𑀢𑀻𑀢𑀺 𑀦 𑀢𑀲𑁆𑀲 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀺 𑀅𑀢𑁆𑀣𑀺. 𑀬𑀢𑁆𑀣 𑀧𑀦 𑀮𑀩𑁆𑀪𑀫𑀸𑀦𑀲𑁆𑀲𑀧𑀺 𑀓𑀲𑁆𑀲𑀘𑀺 𑀅𑀯𑀘𑀦𑀁, 𑀢𑀢𑁆𑀣 𑀓𑀸𑀭𑀡𑀁 𑀉𑀧𑀭𑀺 𑀆𑀯𑀺 𑀪𑀯𑀺𑀲𑁆𑀲𑀢𑀺.
+
+25\. 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀸𑀯𑀚𑁆𑀚𑀦𑀲𑁆𑀲 𑀧𑀭𑀺𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑁂 𑀤𑁆𑀯𑀢𑁆𑀢𑀺𑀓𑁆𑀔𑀢𑁆𑀢𑀼𑀁 𑀧𑀯𑀢𑁆𑀢𑀫𑀸𑀦𑀲𑁆𑀲𑀧𑀺 𑀦𑀢𑁆𑀣𑀺 𑀚𑀯𑀦𑀓𑀺𑀘𑁆𑀘𑀁 𑀢𑀲𑁆𑀲 𑀆𑀭𑀫𑁆𑀫𑀡𑀭𑀲𑀸𑀦𑀼𑀪𑀯𑀦𑀸𑀪𑀸𑀯𑀢𑁄𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁 **‘‘𑀆𑀯𑀚𑁆𑀚𑀦𑀤𑁆𑀯𑀬𑀯𑀚𑁆𑀚𑀺𑀢𑀸𑀦𑀻’’**𑀢𑀺. 𑀏𑀯𑀜𑁆𑀘 𑀓𑀢𑁆𑀯𑀸 𑀯𑀼𑀢𑁆𑀢𑀁 **𑀅𑀝𑁆𑀞𑀓𑀣𑀸𑀬𑀁** ‘‘𑀚𑀯𑀦𑀝𑁆𑀞𑀸𑀦𑁂 𑀞𑀢𑁆𑀯𑀸’’𑀢𑀺 (𑀥. 𑀲. 𑀅𑀝𑁆𑀞. 498 𑀯𑀺𑀧𑀸𑀓𑀼𑀤𑁆𑀥𑀸𑀭𑀓𑀣𑀸). 𑀇𑀢𑀭𑀣𑀸 ‘‘𑀚𑀯𑀦𑀁 𑀳𑀼𑀢𑁆𑀯𑀸’’𑀢𑀺 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁 𑀲𑀺𑀬𑀸𑀢𑀺. **𑀓𑀼𑀲𑀮𑀸𑀓𑀼𑀲𑀮𑀨𑀮𑀓𑀺𑀭𑀺𑀬𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀻**𑀢𑀺 𑀏𑀓𑀯𑀻𑀲𑀢𑀺 𑀮𑁄𑀓𑀺𑀬𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀓𑀼𑀲𑀮𑀸𑀦𑀺, 𑀤𑁆𑀯𑀸𑀤𑀲 𑀅𑀓𑀼𑀲𑀮𑀸𑀦𑀺, 𑀘𑀢𑁆𑀢𑀸𑀭𑀺 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀨𑀮𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺, 𑀅𑀝𑁆𑀞𑀸𑀭𑀲 𑀢𑁂𑀪𑀽𑀫𑀓𑀓𑀺𑀭𑀺𑀬𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺. 𑀏𑀓𑀘𑀺𑀢𑁆𑀢𑀓𑁆𑀔𑀡𑀺𑀓𑀫𑁆𑀧𑀺 𑀳𑀺 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀫𑀕𑁆𑀕𑀸𑀤𑀺𑀓𑀁 𑀢𑀁𑀲𑀪𑀸𑀯𑀯𑀦𑁆𑀢𑀢𑀸𑀬 𑀚𑀯𑀦𑀓𑀺𑀘𑁆𑀘𑀁 𑀦𑀸𑀫, 𑀬𑀣𑀸 𑀏𑀓𑁂𑀓𑀕𑁄𑀘𑀭𑀯𑀺𑀲𑀬𑀫𑁆𑀧𑀺 𑀲𑀩𑁆𑀩𑀜𑁆𑀜𑀼𑀢𑀜𑁆𑀜𑀸𑀡𑀁 𑀲𑀓𑀮𑀯𑀺𑀲𑀬𑀸𑀯𑀩𑁄𑀥𑀦𑀲𑀸𑀫𑀢𑁆𑀣𑀺𑀬𑀬𑁄𑀕𑀢𑁄 𑀦 𑀓𑀤𑀸𑀘𑀺 𑀢𑀁𑀦𑀸𑀫𑀁 𑀯𑀺𑀚𑀳𑀢𑀻𑀢𑀺.
+
+27\. 𑀏𑀯𑀁 𑀓𑀺𑀘𑁆𑀘𑀪𑁂𑀤𑁂𑀦 𑀯𑀼𑀢𑁆𑀢𑀸𑀦𑁂𑀯 𑀬𑀣𑀸𑀲𑀓𑀁 𑀮𑀩𑁆𑀪𑀫𑀸𑀦𑀓𑀺𑀘𑁆𑀘𑀕𑀡𑀦𑀯𑀲𑁂𑀦 𑀲𑀫𑁆𑀧𑀺𑀡𑁆𑀟𑁂𑀢𑁆𑀯𑀸 𑀤𑀲𑁆𑀲𑁂𑀢𑀼𑀁 **‘‘𑀢𑁂𑀲𑀼 𑀧𑀦𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺 𑀯𑀼𑀢𑁆𑀢𑀁.
+
+33\. 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀸𑀤𑀬𑁄 𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀸 **𑀦𑀸𑀫𑀓𑀺𑀘𑁆𑀘𑀪𑁂𑀤𑁂𑀦** 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀸𑀤𑀻𑀦𑀁 𑀦𑀸𑀫𑀸𑀦𑀁, 𑀓𑀺𑀘𑁆𑀘𑀸𑀦𑀜𑁆𑀘 𑀪𑁂𑀤𑁂𑀦, 𑀅𑀣 𑀯𑀸 **𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀸𑀤𑀬𑁄 𑀦𑀸𑀫** 𑀢𑀦𑁆𑀦𑀸𑀫𑀓𑀸 𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀸 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀸𑀤𑀻𑀦𑀁 𑀓𑀺𑀘𑁆𑀘𑀸𑀦𑀁 𑀪𑁂𑀤𑁂𑀦 𑀘𑀼𑀤𑁆𑀤𑀲, 𑀞𑀸𑀦𑀪𑁂𑀤𑁂𑀦 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀸𑀤𑀻𑀦𑀁𑀬𑁂𑀯 𑀞𑀸𑀦𑀸𑀦𑀁 𑀪𑁂𑀤𑁂𑀦 𑀤𑀲𑀥𑀸 𑀧𑀓𑀸𑀲𑀺𑀢𑀸𑀢𑀺 𑀬𑁄𑀚𑀦𑀸. 𑀏𑀓𑀓𑀺𑀘𑁆𑀘𑀞𑀸𑀦𑀤𑁆𑀯𑀺𑀓𑀺𑀘𑁆𑀘𑀞𑀸𑀦𑀢𑀺𑀓𑀺𑀘𑁆𑀘𑀞𑀸𑀦𑀘𑀢𑀼𑀓𑀺𑀘𑁆𑀘𑀞𑀸𑀦𑀧𑀜𑁆𑀘𑀓𑀺𑀘𑁆𑀘𑀞𑀸𑀦𑀸𑀦𑀺 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁 𑀅𑀝𑁆𑀞𑀲𑀝𑁆𑀞𑀺, 𑀢𑀣𑀸 𑀤𑁆𑀯𑁂 𑀘 𑀦𑀯 𑀘 𑀅𑀝𑁆𑀞 𑀘 𑀤𑁆𑀯𑁂 𑀘𑀸𑀢𑀺 𑀦𑀺𑀤𑁆𑀤𑀺𑀲𑁂𑀢𑀺 𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑁄.
+
+*𑀓𑀺𑀘𑁆𑀘𑀲𑀗𑁆𑀕𑀳𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+#### 𑀤𑁆𑀯𑀸𑀭𑀲𑀗𑁆𑀕𑀳𑀯𑀡𑁆𑀡𑀦𑀸
+
+35\. 𑀤𑁆𑀯𑀸𑀭𑀸𑀦𑀁, 𑀤𑁆𑀯𑀸𑀭𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀜𑁆𑀘 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑀯𑀲𑁂𑀦 𑀲𑀗𑁆𑀕𑀳𑁄 **𑀤𑁆𑀯𑀸𑀭𑀲𑀗𑁆𑀕𑀳𑁄**. 𑀆𑀯𑀚𑁆𑀚𑀦𑀸𑀤𑀻𑀦𑀁 𑀅𑀭𑀽𑀧𑀥𑀫𑁆𑀫𑀸𑀦𑀁 𑀧𑀯𑀢𑁆𑀢𑀺𑀫𑀼𑀔𑀪𑀸𑀯𑀢𑁄 𑀤𑁆𑀯𑀸𑀭𑀸𑀦𑀺 𑀯𑀺𑀬𑀸𑀢𑀺 **𑀤𑁆𑀯𑀸𑀭𑀸𑀦𑀺**.
+
+36\. **𑀘𑀓𑁆𑀔𑀼𑀫𑁂𑀯𑀸**𑀢𑀺 𑀧𑀲𑀸𑀤𑀘𑀓𑁆𑀔𑀼𑀫𑁂𑀯.
+
+37\. 𑀆𑀯𑀚𑁆𑀚𑀦𑀸𑀤𑀻𑀦𑀁 𑀫𑀦𑀸𑀦𑀁, 𑀫𑀦𑁄𑀬𑁂𑀯 𑀯𑀸 𑀤𑁆𑀯𑀸𑀭𑀦𑁆𑀢𑀺 **𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀁. 𑀪𑀯𑀗𑁆𑀕**𑀦𑁆𑀢𑀺 𑀆𑀯𑀚𑁆𑀚𑀦𑀸𑀦𑀦𑁆𑀢𑀭𑀁 𑀪𑀯𑀗𑁆𑀕𑀁. 𑀢𑁂𑀦𑀸𑀳𑀼 𑀧𑁄𑀭𑀸𑀡𑀸 –
+
+‘‘𑀲𑀸𑀯𑀚𑁆𑀚𑀦𑀁 𑀪𑀯𑀗𑁆𑀕𑀦𑁆𑀢𑀼, 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀦𑁆𑀢𑀺 𑀯𑀼𑀘𑁆𑀘𑀢𑀻’’𑀢𑀺;
+
+39\. **𑀢𑀢𑁆𑀣𑀸**𑀢𑀺 𑀢𑁂𑀲𑀼 𑀘𑀓𑁆𑀔𑀸𑀤𑀺𑀤𑁆𑀯𑀸𑀭𑁂𑀲𑀼 𑀘𑀓𑁆𑀔𑀼𑀤𑁆𑀯𑀸𑀭𑁂 𑀙𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀬𑀣𑀸𑀭𑀳𑀫𑀼𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑁆𑀢𑀻𑀢𑀺 𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑁄. 𑀧𑀜𑁆𑀘𑀤𑁆𑀯𑀸𑀭𑀸𑀯𑀚𑁆𑀚𑀦𑀫𑁂𑀓𑀁, 𑀘𑀓𑁆𑀔𑀼𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀤𑀻𑀦𑀺 𑀉𑀪𑀬𑀯𑀺𑀧𑀸𑀓𑀯𑀲𑁂𑀦 𑀲𑀢𑁆𑀢, 𑀯𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀦𑀫𑁂𑀓𑀁, 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀚𑀯𑀦𑀸𑀦𑀺 𑀘 𑀓𑀼𑀲𑀮𑀸𑀓𑀼𑀲𑀮𑀦𑀺𑀭𑀸𑀯𑀚𑁆𑀚𑀦𑀓𑀺𑀭𑀺𑀬𑀯𑀲𑁂𑀦 𑀏𑀓𑀽𑀦𑀢𑀺𑀁𑀲, 𑀢𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀺 𑀘 𑀅𑀕𑁆𑀕𑀳𑀺𑀢𑀕𑁆𑀕𑀳𑀡𑁂𑀦 𑀅𑀝𑁆𑀞𑁂𑀯𑀸𑀢𑀺 **𑀙𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲. 𑀬𑀣𑀸𑀭𑀳**𑀦𑁆𑀢𑀺 𑀇𑀝𑁆𑀞𑀸𑀤𑀺𑀆𑀭𑀫𑁆𑀫𑀡𑁂 𑀬𑁄𑀦𑀺𑀲𑁄𑀅𑀬𑁄𑀦𑀺𑀲𑁄𑀫𑀦𑀲𑀺𑀓𑀸𑀭𑀦𑀺𑀭𑀦𑀼𑀲𑀬𑀲𑀦𑁆𑀢𑀸𑀦𑀸𑀤𑀻𑀦𑀁 𑀅𑀦𑀼𑀭𑀽𑀧𑀯𑀲𑁂𑀦. **𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀻**𑀢𑀺 𑀆𑀯𑀚𑁆𑀚𑀦𑀸𑀤𑀺𑀢𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀧𑀭𑀺𑀬𑁄𑀲𑀸𑀦𑁂𑀦 𑀲𑀩𑁆𑀩𑁂𑀦𑀧𑀺 𑀧𑀓𑀸𑀭𑁂𑀦 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸𑀦𑁂𑀯𑀸𑀢𑀺 𑀬𑁄𑀚𑀦𑀸. 𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀺 𑀘𑀢𑀼𑀧𑀜𑁆𑀜𑀸𑀲 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀻𑀢𑀺 𑀯𑀸 𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑁄. 𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀺 𑀢𑀁𑀢𑀁𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀯𑀲𑁂𑀦 𑀞𑀺𑀢𑀸𑀦𑀺 𑀅𑀕𑁆𑀕𑀳𑀺𑀢𑀕𑁆𑀕𑀳𑀡𑁂𑀦 𑀘𑀓𑁆𑀔𑀼𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑁂𑀲𑀼 𑀙𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀲𑁄𑀢𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀤𑀻𑀦𑀁 𑀘𑀢𑀼𑀦𑁆𑀦𑀁 𑀬𑀼𑀕𑀴𑀸𑀦𑀁 𑀧𑀓𑁆𑀔𑁂𑀧𑁂𑀦 𑀘𑀢𑀼𑀧𑀜𑁆𑀜𑀸𑀲𑀧𑀻𑀢𑁆𑀬𑀢𑁆𑀣𑁄.
+
+41\. 𑀘𑀓𑁆𑀔𑀸𑀤𑀺𑀤𑁆𑀯𑀸𑀭𑁂𑀲𑀼 𑀅𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀦𑀢𑁄, 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀲𑀗𑁆𑀔𑀸𑀢𑀪𑀯𑀗𑁆𑀕𑀢𑁄 𑀆𑀭𑀫𑁆𑀫𑀡𑀦𑁆𑀢𑀭𑀕𑁆𑀕𑀳𑀡𑀯𑀲𑁂𑀦 𑀅𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀢𑁄 𑀘 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀸𑀦𑀺 **𑀏𑀓𑀽𑀦𑀯𑀻𑀲𑀢𑀺 𑀤𑁆𑀯𑀸𑀭𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀸𑀦𑀺**.
+
+42\. 𑀤𑁆𑀯𑀺𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀦𑀺 𑀲𑀓𑀲𑀓𑀤𑁆𑀯𑀸𑀭𑁂, 𑀙𑀩𑁆𑀩𑀻𑀲𑀢𑀺 𑀫𑀳𑀕𑁆𑀕𑀢𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀚𑀯𑀦𑀸𑀦𑀺 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑁂𑀬𑁂𑀯 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑀢𑁄 𑀙𑀢𑁆𑀢𑀺𑀁𑀲 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀬𑀣𑀸𑀭𑀳𑀁 𑀲𑀓𑀲𑀓𑀤𑁆𑀯𑀸𑀭𑀸𑀦𑀼𑀭𑀽𑀧𑀁 **𑀏𑀓𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺**.
+
+45\. 𑀧𑀜𑁆𑀘𑀤𑁆𑀯𑀸𑀭𑁂𑀲𑀼 𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀢𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀯𑀲𑁂𑀦, 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑁂 𑀘 𑀢𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀦𑀢𑁄 **𑀙𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀸𑀦𑀺 𑀘𑁂𑀯** 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀸𑀤𑀺𑀯𑀲𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀸 **𑀤𑁆𑀯𑀸𑀭𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀸𑀦𑀺 𑀘**.
+
+47\. 𑀧𑀜𑁆𑀘𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀸𑀦𑀺 𑀘 𑀙𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀸𑀦𑀺 𑀘 **𑀧𑀜𑁆𑀘𑀙𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀸𑀦𑀺**. 𑀙𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀸𑀦𑀺 𑀘 𑀢𑀸𑀦𑀺 𑀓𑀤𑀸𑀘𑀺 𑀤𑁆𑀯𑀸𑀭𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀸𑀦𑀺 𑀘𑀸𑀢𑀺 **𑀙𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀸𑀦𑀺**. 𑀅𑀣 𑀯𑀸 𑀙𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀸𑀦𑀺 𑀘 𑀙𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀸𑀦𑀺 𑀘𑀸𑀢𑀺 **𑀙𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀸𑀦𑀻**𑀢𑀺 𑀏𑀓𑀤𑁂𑀲𑀲𑀭𑀽𑀧𑁂𑀓𑀲𑁂𑀲𑁄 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑁄.
+
+*𑀤𑁆𑀯𑀸𑀭𑀲𑀗𑁆𑀕𑀳𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+#### 𑀆𑀮𑀫𑁆𑀩𑀡𑀲𑀗𑁆𑀕𑀳𑀯𑀡𑁆𑀡𑀦𑀸
+
+48\. 𑀆𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀁 𑀲𑀭𑀽𑀧𑀢𑁄, 𑀯𑀺𑀪𑀸𑀕𑀢𑁄, 𑀢𑀁𑀯𑀺𑀲𑀬𑀘𑀺𑀢𑁆𑀢𑀢𑁄 𑀘 𑀲𑀗𑁆𑀕𑀳𑁄 **𑀆𑀮𑀫𑁆𑀩𑀡𑀲𑀗𑁆𑀕𑀳𑁄**. 𑀯𑀡𑁆𑀡𑀯𑀺𑀓𑀸𑀭𑀁 𑀆𑀧𑀚𑁆𑀚𑀫𑀸𑀦𑀁 𑀭𑀽𑀧𑀬𑀢𑀺 𑀳𑀤𑀬𑀗𑁆𑀕𑀢𑀪𑀸𑀯𑀁 𑀧𑀓𑀸𑀲𑁂𑀢𑀻𑀢𑀺 𑀭𑀽𑀧𑀁, 𑀢𑀤𑁂𑀯 𑀤𑀼𑀩𑁆𑀩𑀮𑀧𑀼𑀭𑀺𑀲𑁂𑀦 𑀤𑀡𑁆𑀟𑀸𑀤𑀺 𑀯𑀺𑀬 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑁂𑀳𑀺 𑀆𑀮𑀫𑁆𑀩𑀻𑀬𑀢𑀺, 𑀢𑀸𑀦𑀺 𑀯𑀸 𑀆𑀕𑀦𑁆𑀢𑁆𑀯𑀸 𑀏𑀢𑁆𑀣 𑀭𑀫𑀦𑁆𑀢𑀻𑀢𑀺 𑀆𑀭𑀫𑁆𑀫𑀡𑀦𑁆𑀢𑀺 **𑀭𑀽𑀧𑀸𑀭𑀫𑁆𑀫𑀡𑀁**. 𑀲𑀤𑁆𑀤𑀻𑀬𑀢𑀻𑀢𑀺 𑀲𑀤𑁆𑀤𑁄, 𑀲𑁄𑀬𑁂𑀯 𑀆𑀭𑀫𑁆𑀫𑀡𑀦𑁆𑀢𑀺 **𑀲𑀤𑁆𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀁**. 𑀕𑀦𑁆𑀥𑀬𑀢𑀺 𑀅𑀢𑁆𑀢𑀦𑁄 𑀯𑀢𑁆𑀣𑀼𑀁 𑀲𑀽𑀘𑁂𑀢𑀺 ‘‘𑀇𑀤𑀫𑁂𑀢𑁆𑀣 𑀅𑀢𑁆𑀣𑀻’’𑀢𑀺 𑀧𑁂𑀲𑀼𑀜𑁆𑀜𑀁 𑀓𑀭𑁄𑀦𑁆𑀢𑀁 𑀯𑀺𑀬 𑀳𑁄𑀢𑀻𑀢𑀺 𑀕𑀦𑁆𑀥𑁄, 𑀲𑁄𑀬𑁂𑀯 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 **𑀕𑀦𑁆𑀥𑀸𑀭𑀫𑁆𑀫𑀡𑀁**. 𑀭𑀲𑀦𑁆𑀢𑀺 𑀢𑀁 𑀲𑀢𑁆𑀢𑀸 𑀅𑀲𑁆𑀲𑀸𑀤𑁂𑀦𑁆𑀢𑀻𑀢𑀺 𑀭𑀲𑁄, 𑀲𑁄𑀬𑁂𑀯 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 **𑀭𑀲𑀸𑀭𑀫𑁆𑀫𑀡𑀁**. 𑀨𑀼𑀲𑀻𑀬𑀢𑀻𑀢𑀺 𑀨𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀁, 𑀢𑀤𑁂𑀯 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 **𑀨𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀸𑀭𑀫𑁆𑀫𑀡𑀁**. 𑀥𑀫𑁆𑀫𑁄𑀬𑁂𑀯 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 **𑀥𑀫𑁆𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀁**.
+
+49\. **𑀢𑀢𑁆𑀣𑀸**𑀢𑀺 𑀢𑁂𑀲𑀼 𑀭𑀽𑀧𑀸𑀤𑀺𑀆𑀭𑀫𑁆𑀫𑀡𑁂𑀲𑀼, **𑀭𑀽𑀧𑀫𑁂𑀯𑀸**𑀢𑀺 𑀯𑀡𑁆𑀡𑀸𑀬𑀢𑀦𑀲𑀗𑁆𑀔𑀸𑀢𑀁 𑀭𑀽𑀧𑀫𑁂𑀯. **𑀲𑀤𑁆𑀤𑀸𑀤𑀬𑁄**𑀢𑀺 𑀲𑀤𑁆𑀤𑀸𑀬𑀢𑀦𑀸𑀤𑀺𑀲𑀗𑁆𑀔𑀸𑀢𑀸 𑀲𑀤𑁆𑀤𑀸𑀤𑀬𑁄, 𑀆𑀧𑁄𑀥𑀸𑀢𑀼𑀯𑀚𑁆𑀚𑀺𑀢𑀪𑀽𑀢𑀢𑁆𑀢𑀬𑀲𑀗𑁆𑀔𑀸𑀢𑀁 𑀨𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀸𑀬𑀢𑀦𑀜𑁆𑀘.
+
+50\. 𑀧𑀜𑁆𑀘𑀸𑀭𑀫𑁆𑀫𑀡𑀧𑀲𑀸𑀤𑀸𑀦𑀺 𑀞𑀧𑁂𑀢𑁆𑀯𑀸 𑀲𑁂𑀲𑀸𑀦𑀺 𑀲𑁄𑀴𑀲 **𑀲𑀼𑀔𑀼𑀫𑀭𑀽𑀧𑀸𑀦𑀺**.
+
+51\. **𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦**𑀦𑁆𑀢𑀺 𑀯𑀢𑁆𑀢𑀫𑀸𑀦𑀁.
+
+52\. **𑀙𑀩𑁆𑀩𑀺𑀥𑀫𑁆𑀧𑀻**𑀢𑀺 𑀭𑀽𑀧𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀙𑀩𑁆𑀩𑀺𑀥𑀫𑁆𑀧𑀺. 𑀯𑀺𑀦𑀸𑀲𑀸𑀪𑀸𑀯𑀢𑁄 𑀅𑀢𑀻𑀢𑀸𑀤𑀺𑀓𑀸𑀮𑀯𑀲𑁂𑀦 𑀦𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀢𑁆𑀢𑀸 𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀁, 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺 𑀘 **𑀓𑀸𑀮𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁** 𑀦𑀸𑀫. **𑀬𑀣𑀸𑀭𑀳**𑀦𑁆𑀢𑀺 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀚𑀯𑀦𑀅𑀪𑀺𑀜𑁆𑀜𑀸𑀲𑁂𑀲𑀫𑀳𑀕𑁆𑀕𑀢𑀸𑀤𑀺𑀚𑀯𑀦𑀸𑀦𑀁 𑀅𑀦𑀼𑀭𑀽𑀧𑀢𑁄. 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀚𑀯𑀦𑀸𑀦𑀜𑁆𑀳𑀺 𑀳𑀲𑀺𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀯𑀚𑁆𑀚𑀸𑀦𑀁 𑀙𑀩𑁆𑀩𑀺𑀥𑀫𑁆𑀧𑀺 𑀢𑀺𑀓𑀸𑀮𑀺𑀓𑀁, 𑀓𑀸𑀮𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀜𑁆𑀘 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 𑀳𑁄𑀢𑀺. 𑀳𑀲𑀺𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀲𑁆𑀲 𑀢𑀺𑀓𑀸𑀮𑀺𑀓𑀫𑁂𑀯. 𑀢𑀣𑀸 𑀳𑀺𑀲𑁆𑀲 𑀏𑀓𑀦𑁆𑀢𑀧𑀭𑀺𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀢𑀁 𑀯𑀓𑁆𑀔𑀢𑀺. 𑀤𑀺𑀩𑁆𑀩𑀘𑀓𑁆𑀔𑀸𑀤𑀺𑀯𑀲𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀲𑁆𑀲 𑀧𑀦 𑀅𑀪𑀺𑀜𑁆𑀜𑀸𑀚𑀯𑀦𑀲𑁆𑀲 𑀬𑀣𑀸𑀭𑀳𑀁 𑀙𑀩𑁆𑀩𑀺𑀥𑀫𑁆𑀧𑀺 𑀢𑀺𑀓𑀸𑀮𑀺𑀓𑀁, 𑀓𑀸𑀮𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀜𑁆𑀘 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 𑀳𑁄𑀢𑀺. 𑀯𑀺𑀪𑀸𑀕𑁄 𑀧𑀦𑁂𑀢𑁆𑀣 𑀦𑀯𑀫𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁂 𑀆𑀯𑀺 𑀪𑀯𑀺𑀲𑁆𑀲𑀢𑀺. 𑀲𑁂𑀲𑀸𑀦𑀁 𑀧𑀦 𑀓𑀸𑀮𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁, 𑀅𑀢𑀻𑀢𑀜𑁆𑀘 𑀬𑀣𑀸𑀭𑀳𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀳𑁄𑀢𑀺.
+
+53\. 𑀤𑁆𑀯𑀸𑀭…𑀧𑁂… 𑀲𑀗𑁆𑀔𑀸𑀢𑀸𑀦𑀁 𑀙𑀩𑁆𑀩𑀺𑀥𑀫𑁆𑀧𑀺 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 𑀳𑁄𑀢𑀻𑀢𑀺 𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑁄, 𑀢𑀁 𑀧𑀦 𑀦𑁂𑀲𑀁 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 𑀦 𑀆𑀯𑀚𑁆𑀚𑀦𑀲𑁆𑀲 𑀯𑀺𑀬 𑀓𑁂𑀦𑀘𑀺 𑀅𑀕𑁆𑀕𑀳𑀺𑀢𑀫𑁂𑀯 𑀕𑁄𑀘𑀭𑀪𑀸𑀯𑀁 𑀕𑀘𑁆𑀙𑀢𑀺, 𑀦 𑀘 𑀧𑀜𑁆𑀘𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀚𑀯𑀦𑀸𑀦𑀁 𑀯𑀺𑀬 𑀏𑀓𑀦𑁆𑀢𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀁, 𑀦𑀸𑀧𑀺 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀚𑀯𑀦𑀸𑀦𑀁 𑀯𑀺𑀬 𑀢𑀺𑀓𑀸𑀮𑀺𑀓𑀫𑁂𑀯, 𑀅𑀯𑀺𑀲𑁂𑀲𑁂𑀦 𑀓𑀸𑀮𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀯𑀸, 𑀦𑀸𑀧𑀺 𑀫𑀭𑀡𑀸𑀲𑀦𑁆𑀦𑀢𑁄 𑀧𑀼𑀭𑀺𑀫𑀪𑀸𑀕𑀚𑀯𑀦𑀸𑀦𑀁 𑀯𑀺𑀬 𑀓𑀫𑁆𑀫𑀓𑀫𑁆𑀫𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀆𑀕𑀫𑀲𑀺𑀤𑁆𑀥𑀺𑀯𑁄𑀳𑀸𑀭𑀯𑀺𑀦𑀺𑀫𑀼𑀢𑁆𑀢𑀦𑁆𑀢𑀺 𑀆𑀳 **‘‘𑀬𑀣𑀸𑀲𑀫𑁆𑀪𑀯𑀁…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀢’’**𑀦𑁆𑀢𑀺. 𑀢𑀢𑁆𑀣 **𑀬𑀣𑀸𑀲𑀫𑁆𑀪𑀯**𑀦𑁆𑀢𑀺 𑀢𑀁𑀢𑀁𑀪𑀽𑀫𑀺𑀓𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀘𑀼𑀢𑀻𑀦𑀁 𑀢𑀁𑀢𑀁𑀤𑁆𑀯𑀸𑀭𑀕𑁆𑀕𑀳𑀺𑀢𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀲𑀫𑁆𑀪𑀯𑀸𑀦𑀼𑀭𑀽𑀧𑀢𑁄. 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸𑀦𑀜𑁆𑀳𑀺 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀸𑀦𑀁 𑀢𑀸𑀯 𑀭𑀽𑀧𑀸𑀤𑀺𑀧𑀜𑁆𑀘𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀙𑀤𑁆𑀯𑀸𑀭𑀕𑁆𑀕𑀳𑀺𑀢𑀁 𑀬𑀣𑀸𑀭𑀳𑀁 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀫𑀢𑀻𑀢𑀜𑁆𑀘 𑀓𑀫𑁆𑀫𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀫𑀢𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀳𑁄𑀢𑀺, 𑀢𑀣𑀸 𑀘𑀼𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀅𑀢𑀻𑀢𑀫𑁂𑀯. 𑀥𑀫𑁆𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀧𑀦 𑀢𑁂𑀲𑀁 𑀢𑀺𑀡𑁆𑀡𑀦𑁆𑀦𑀫𑁆𑀧𑀺 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀕𑁆𑀕𑀳𑀺𑀢𑀫𑁂𑀯 𑀅𑀢𑀻𑀢𑀁 𑀓𑀫𑁆𑀫𑀓𑀫𑁆𑀫𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀫𑀢𑀁, 𑀢𑀣𑀸 𑀭𑀽𑀧𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀏𑀓𑀫𑁂𑀯 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀕𑁆𑀕𑀳𑀺𑀢𑀁 𑀏𑀓𑀦𑁆𑀢𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀁 𑀕𑀢𑀺𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀫𑀢𑀦𑁆𑀢𑀺 𑀏𑀯𑀁 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀸𑀤𑀻𑀦𑀁 𑀬𑀣𑀸𑀲𑀫𑁆𑀪𑀯𑀁 𑀙𑀤𑁆𑀯𑀸𑀭𑀕𑁆𑀕𑀳𑀺𑀢𑀁 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀫𑀢𑀻𑀢𑀜𑁆𑀘 𑀓𑀫𑁆𑀫𑀓𑀫𑁆𑀫𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀕𑀢𑀺𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀫𑀢𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀳𑁄𑀢𑀺.
+
+𑀫𑀳𑀕𑁆𑀕𑀢𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀸𑀤𑀻𑀲𑀼 𑀧𑀦 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸𑀦𑀁, 𑀧𑀞𑀫𑀢𑀢𑀺𑀬𑀸𑀭𑀼𑀧𑁆𑀧𑀸𑀦𑀜𑁆𑀘 𑀥𑀫𑁆𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀫𑁂𑀯 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀕𑁆𑀕𑀳𑀺𑀢𑀁 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀪𑀽𑀢𑀁 𑀓𑀫𑁆𑀫𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀫𑀢𑀁, 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀘𑀢𑀼𑀢𑁆𑀣𑀸𑀭𑀼𑀧𑁆𑀧𑀸𑀦𑀁 𑀅𑀢𑀻𑀢𑀫𑁂𑀯𑀸𑀢𑀺 𑀏𑀯𑀁 𑀫𑀳𑀕𑁆𑀕𑀢𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀘𑀼𑀢𑀻𑀦𑀁 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀕𑁆𑀕𑀳𑀺𑀢𑀁 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀪𑀽𑀢𑀁, 𑀅𑀢𑀻𑀢𑀁 𑀯𑀸 𑀓𑀫𑁆𑀫𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀫𑀢𑀫𑁂𑀯 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 𑀳𑁄𑀢𑀺.
+
+**𑀬𑁂𑀪𑀼𑀬𑁆𑀬𑁂𑀦 𑀪𑀯𑀦𑁆𑀢𑀭𑁂 𑀙𑀤𑁆𑀯𑀸𑀭𑀕𑁆𑀕𑀳𑀺𑀢**𑀦𑁆𑀢𑀺 𑀩𑀸𑀳𑀼𑀮𑁆𑀮𑁂𑀦 𑀅𑀢𑀻𑀢𑀸𑀦𑀦𑁆𑀢𑀭𑀪𑀯𑁂 𑀫𑀭𑀡𑀸𑀲𑀦𑁆𑀦𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀙𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀚𑀯𑀦𑁂𑀳𑀺 𑀕𑀳𑀺𑀢𑀁. 𑀅𑀲𑀜𑁆𑀜𑀻𑀪𑀯𑀢𑁄 𑀘𑀼𑀢𑀸𑀦𑀜𑁆𑀳𑀺 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀯𑀺𑀲𑀬𑀲𑁆𑀲 𑀅𑀦𑀦𑁆𑀢𑀭𑀸𑀢𑀻𑀢𑀪𑀯𑁂 𑀦 𑀓𑁂𑀦𑀘𑀺 𑀤𑁆𑀯𑀸𑀭𑁂𑀦 𑀕𑀳𑀡𑀁 𑀅𑀢𑁆𑀣𑀻𑀢𑀺 𑀢𑀤𑁂𑀯𑁂𑀢𑁆𑀣 𑀬𑁂𑀪𑀼𑀬𑁆𑀬𑀕𑁆𑀕𑀳𑀡𑁂𑀦 𑀩𑁆𑀬𑀪𑀺𑀘𑀸𑀭𑀺𑀢𑀁. 𑀓𑁂𑀯𑀮𑀜𑁆𑀳𑀺 𑀓𑀫𑁆𑀫𑀩𑀮𑁂𑀦𑁂𑀯 𑀢𑁂𑀲𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀸 𑀓𑀫𑁆𑀫𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀸𑀤𑀺𑀓𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀉𑀧𑀝𑁆𑀞𑀸𑀢𑀺. 𑀢𑀣𑀸 𑀳𑀺 **𑀲𑀘𑁆𑀘𑀲𑀗𑁆𑀔𑁂𑀧𑁂** 𑀅𑀲𑀜𑁆𑀜𑀻𑀪𑀯𑀢𑁄 𑀘𑀼𑀢𑀲𑁆𑀲 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀧𑀼𑀘𑁆𑀙𑀺𑀢𑁆𑀯𑀸 –
+
+‘‘𑀪𑀯𑀦𑁆𑀢𑀭𑀓𑀢𑀁 𑀓𑀫𑁆𑀫𑀁, 𑀬𑀫𑁄𑀓𑀸𑀲𑀁 𑀮𑀪𑁂 𑀢𑀢𑁄; 
+𑀳𑁄𑀢𑀺 𑀲𑀸 𑀲𑀦𑁆𑀥𑀺 𑀢𑁂𑀦𑁂𑀯, 𑀉𑀧𑀝𑁆𑀞𑀸𑀧𑀺𑀢𑀕𑁄𑀘𑀭𑁂’’𑀢𑀺. (𑀲. 𑀲. 171) –
+
+𑀓𑁂𑀯𑀮𑀁 𑀓𑀫𑁆𑀫𑀩𑀮𑁂𑀦𑁂𑀯 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀕𑁄𑀘𑀭𑀲𑁆𑀲 𑀉𑀧𑀝𑁆𑀞𑀸𑀦𑀁 𑀯𑀼𑀢𑁆𑀢𑀁. 𑀇𑀢𑀭𑀣𑀸 𑀳𑀺 𑀚𑀯𑀦𑀕𑁆𑀕𑀳𑀺𑀢𑀲𑁆𑀲𑀧𑀺 𑀆𑀭𑀫𑁆𑀫𑀡𑀲𑁆𑀲 𑀓𑀫𑁆𑀫𑀩𑀮𑁂𑀦𑁂𑀯 𑀉𑀧𑀝𑁆𑀞𑀸𑀧𑀺𑀬𑀫𑀸𑀦𑀢𑁆𑀢𑀸 **‘‘𑀢𑁂𑀦𑁂𑀯𑀸’’**𑀢𑀺 𑀲𑀸𑀯𑀥𑀸𑀭𑀡𑀯𑀘𑀦𑀲𑁆𑀲 𑀅𑀥𑀺𑀧𑁆𑀧𑀸𑀬𑀲𑀼𑀜𑁆𑀜𑀢𑀸 𑀆𑀧𑀚𑁆𑀚𑁂𑀬𑁆𑀬𑀸𑀢𑀺. 𑀦𑀦𑀼 𑀘 𑀢𑁂𑀲𑀫𑁆𑀧𑀺 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀕𑁄𑀘𑀭𑁄 𑀓𑀫𑁆𑀫𑀪𑀯𑁂 𑀓𑁂𑀦𑀘𑀺 𑀤𑁆𑀯𑀸𑀭𑁂𑀦 𑀚𑀯𑀦𑀕𑁆𑀕𑀳𑀺𑀢𑁄 𑀲𑀫𑁆𑀪𑀯𑀢𑀻𑀢𑀺? 𑀲𑀘𑁆𑀘𑀁 𑀲𑀫𑁆𑀪𑀯𑀢𑀺 𑀓𑀫𑁆𑀫𑀓𑀫𑁆𑀫𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀫𑀢𑁄, 𑀕𑀢𑀺𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀫𑀢𑁄 𑀧𑀦 𑀲𑀩𑁆𑀩𑁂𑀲𑀫𑁆𑀧𑀺 𑀫𑀭𑀡𑀓𑀸𑀮𑁂𑀬𑁂𑀯 𑀉𑀧𑀝𑁆𑀞𑀸𑀢𑀻𑀢𑀺 𑀓𑀼𑀢𑁄 𑀢𑀲𑁆𑀲 𑀓𑀫𑁆𑀫𑀪𑀯𑁂 𑀕𑀳𑀡𑀲𑀫𑁆𑀪𑀯𑁄. 𑀅𑀧𑀺𑀘𑁂𑀢𑁆𑀣 𑀫𑀭𑀡𑀸𑀲𑀦𑁆𑀦𑀧𑀯𑀢𑁆𑀢𑀚𑀯𑀦𑁂𑀳𑀺 𑀕𑀳𑀺𑀢𑀫𑁂𑀯 𑀲𑀦𑁆𑀥𑀸𑀬 ‘‘𑀙𑀤𑁆𑀯𑀸𑀭𑀕𑁆𑀕𑀳𑀺𑀢’’𑀦𑁆𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁, 𑀏𑀯𑀜𑁆𑀘 𑀓𑀢𑁆𑀯𑀸 𑀆𑀘𑀭𑀺𑀬𑁂𑀦 𑀇𑀫𑀲𑁆𑀫𑀺𑀁𑀬𑁂𑀯 𑀅𑀥𑀺𑀓𑀸𑀭𑁂 **𑀧𑀭𑀫𑀢𑁆𑀣𑀯𑀺𑀦𑀺𑀘𑁆𑀙𑀬𑁂** 𑀯𑀼𑀢𑁆𑀢𑀁 –
+
+‘‘𑀫𑀭𑀡𑀸𑀲𑀦𑁆𑀦𑀲𑀢𑁆𑀢𑀲𑁆𑀲, 𑀬𑀣𑁄𑀧𑀝𑁆𑀞𑀺𑀢𑀕𑁄𑀘𑀭𑀁; 
+𑀙𑀤𑁆𑀯𑀸𑀭𑁂𑀲𑀼 𑀢𑀫𑀸𑀭𑀩𑁆𑀪, 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺 𑀪𑀯𑀦𑁆𑀢𑀭𑁂’’𑀢𑀺. (𑀧𑀭𑀫. 𑀯𑀺. 89);
+
+**‘‘𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦’’**𑀦𑁆𑀢𑁆𑀬𑀸𑀤𑀺𑀦𑀸 𑀅𑀦𑀸𑀕𑀢𑀲𑁆𑀲 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀕𑁄𑀘𑀭𑀪𑀸𑀯𑀁 𑀦𑀺𑀯𑀸𑀭𑁂𑀢𑀺. 𑀦 𑀳𑀺 𑀢𑀁 𑀅𑀢𑀻𑀢𑀓𑀫𑁆𑀫𑀓𑀫𑁆𑀫𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀯𑀺𑀬 𑀅𑀦𑀼𑀪𑀽𑀢𑀁, 𑀦𑀸𑀧𑀺 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀓𑀫𑁆𑀫𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀕𑀢𑀺𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀯𑀺𑀬 𑀆𑀧𑀸𑀣𑀕𑀢𑀜𑁆𑀘 𑀳𑁄𑀢𑀻𑀢𑀺, 𑀓𑀫𑁆𑀫𑀓𑀫𑁆𑀫𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀸𑀤𑀻𑀦𑀜𑁆𑀘 𑀲𑀭𑀽𑀧𑀁 𑀲𑀬𑀫𑁂𑀯 𑀯𑀓𑁆𑀔𑀢𑀺.
+
+54\. **𑀢𑁂𑀲𑀽**𑀢𑀺 𑀭𑀽𑀧𑀸𑀤𑀺𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀤𑀺𑀓𑀫𑁆𑀫𑀸𑀤𑀺𑀆𑀭𑀫𑁆𑀫𑀡𑁂𑀲𑀼 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑁂𑀲𑀼. 𑀭𑀽𑀧𑀸𑀤𑀻𑀲𑀼 𑀏𑀓𑁂𑀓𑀁 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 𑀏𑀢𑁂𑀲𑀦𑁆𑀢𑀺 **𑀭𑀽𑀧𑀸𑀤𑀺𑀏𑀓𑁂𑀓𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀺**.
+
+55\. 𑀭𑀽𑀧𑀸𑀤𑀺𑀓𑀁 𑀧𑀜𑁆𑀘𑀯𑀺𑀥𑀫𑁆𑀧𑀺 𑀆𑀭𑀫𑁆𑀫𑀡𑀫𑁂𑀢𑀲𑁆𑀲𑀸𑀢𑀺 **𑀭𑀽𑀧𑀸𑀤𑀺𑀧𑀜𑁆𑀘𑀸𑀭𑀫𑁆𑀫𑀡𑀁**.
+
+56\. **𑀲𑁂𑀲𑀸𑀦𑀻**𑀢𑀺 𑀤𑁆𑀯𑀺𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀝𑀺𑀘𑁆𑀙𑀦𑁂𑀳𑀺 𑀅𑀯𑀲𑁂𑀲𑀸𑀦𑀺 𑀏𑀓𑀸𑀤𑀲 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺. **𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀺 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀻**𑀢𑀺 𑀲𑀩𑁆𑀩𑁂𑀦𑀧𑀺 𑀙𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑀤𑁆𑀯𑀸𑀭𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀙𑀴𑀸𑀭𑀫𑁆𑀫𑀡𑀯𑀲𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀸𑀓𑀸𑀭𑁂𑀦 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀸𑀦𑀺𑀧𑀺 𑀏𑀓𑀦𑁆𑀢𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀲𑀪𑀸𑀯𑀙𑀴𑀸𑀭𑀫𑁆𑀫𑀡𑀕𑁄𑀘𑀭𑀸𑀦𑀺. 𑀏𑀢𑁆𑀣 𑀳𑀺 𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀢𑀸𑀯 𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀭𑀽𑀧𑀸𑀤𑀺𑀧𑀜𑁆𑀘𑀸𑀭𑀫𑁆𑀫𑀡𑁂, 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀙𑀴𑀸𑀭𑀫𑁆𑀫𑀡𑀲𑀗𑁆𑀔𑀸𑀢𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸𑀭𑀫𑁆𑀫𑀡𑁂𑀬𑁂𑀯 𑀧𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺.
+
+𑀳𑀲𑀦𑀘𑀺𑀢𑁆𑀢𑀫𑁆𑀧𑀺 𑀧𑀥𑀸𑀦𑀲𑀸𑀭𑀼𑀧𑁆𑀧𑀝𑁆𑀞𑀸𑀦𑀁 𑀤𑀺𑀲𑁆𑀯𑀸 𑀢𑀼𑀲𑁆𑀲𑀦𑁆𑀢𑀲𑁆𑀲 𑀭𑀽𑀧𑀸𑀭𑀫𑁆𑀫𑀡𑁂, 𑀪𑀡𑁆𑀟𑀪𑀸𑀚𑀦𑀝𑁆𑀞𑀸𑀦𑁂 𑀫𑀳𑀸𑀲𑀤𑁆𑀤𑀁 𑀲𑀼𑀢𑁆𑀯𑀸 ‘‘𑀏𑀯𑀭𑀽𑀧𑀸 𑀮𑁄𑀮𑀼𑀧𑁆𑀧𑀢𑀡𑁆𑀳𑀸 𑀫𑁂 𑀧𑀳𑀻𑀦𑀸’’𑀢𑀺 𑀢𑀼𑀲𑁆𑀲𑀦𑁆𑀢𑀲𑁆𑀲 𑀲𑀤𑁆𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑁂, 𑀕𑀦𑁆𑀥𑀸𑀤𑀻𑀳𑀺 𑀘𑁂𑀢𑀺𑀬𑀧𑀽𑀚𑀦𑀓𑀸𑀮𑁂 𑀢𑀼𑀲𑁆𑀲𑀦𑁆𑀢𑀲𑁆𑀲 𑀕𑀦𑁆𑀥𑀸𑀭𑀫𑁆𑀫𑀡𑁂, 𑀭𑀲𑀲𑀫𑁆𑀧𑀦𑁆𑀦𑀁 𑀧𑀺𑀡𑁆𑀟𑀧𑀸𑀢𑀁 𑀲𑀩𑁆𑀭𑀳𑁆𑀫𑀘𑀸𑀭𑀻𑀳𑀺 𑀪𑀸𑀚𑁂𑀢𑁆𑀯𑀸 𑀧𑀭𑀺𑀪𑀼𑀜𑁆𑀚𑀦𑀓𑀸𑀮𑁂 𑀢𑀼𑀲𑁆𑀲𑀦𑁆𑀢𑀲𑁆𑀲 𑀭𑀲𑀸𑀭𑀫𑁆𑀫𑀡𑁂, 𑀆𑀪𑀺𑀲𑀫𑀸𑀘𑀸𑀭𑀺𑀓𑀯𑀢𑁆𑀢𑀧𑀭𑀺𑀧𑀽𑀭𑀡𑀓𑀸𑀮𑁂 𑀢𑀼𑀲𑁆𑀲𑀦𑁆𑀢𑀲𑁆𑀲 𑀨𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀸𑀭𑀫𑁆𑀫𑀡𑁂, 𑀧𑀼𑀩𑁆𑀩𑁂𑀦𑀺𑀯𑀸𑀲𑀜𑀸𑀡𑀸𑀤𑀻𑀳𑀺 𑀕𑀳𑀺𑀢𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀥𑀫𑁆𑀫𑀁 𑀆𑀭𑀩𑁆𑀪 𑀢𑀼𑀲𑁆𑀲𑀦𑁆𑀢𑀲𑁆𑀲 𑀥𑀫𑁆𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑁂𑀢𑀺 𑀏𑀯𑀁 𑀧𑀭𑀺𑀢𑁆𑀢𑀥𑀫𑁆𑀫𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑁂𑀲𑁆𑀯𑁂𑀯 𑀙𑀲𑀼 𑀆𑀭𑀫𑁆𑀫𑀡𑁂𑀲𑀼 𑀧𑀯𑀢𑁆𑀢𑀢𑀺.
+
+57\. 𑀤𑁆𑀯𑀸𑀤𑀲𑀸𑀓𑀼𑀲𑀮𑀅𑀝𑁆𑀞𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀚𑀯𑀦𑀯𑀲𑁂𑀦 𑀯𑀻𑀲𑀢𑀺 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀅𑀢𑁆𑀢𑀦𑁄 𑀚𑀴𑀪𑀸𑀯𑀢𑁄 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀥𑀫𑁆𑀫𑁂 𑀆𑀭𑀩𑁆𑀪 𑀧𑀯𑀢𑁆𑀢𑀺𑀢𑀼𑀁 𑀦 𑀲𑀓𑁆𑀓𑁄𑀦𑁆𑀢𑀻𑀢𑀺 𑀦𑀯𑀯𑀺𑀥𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀥𑀫𑁆𑀫𑁂 𑀯𑀚𑁆𑀚𑁂𑀢𑁆𑀯𑀸 𑀢𑁂𑀪𑀽𑀫𑀓𑀸𑀦𑀺, 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀜𑁆𑀘 𑀆𑀭𑀩𑁆𑀪 𑀧𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀻𑀢𑀺 𑀆𑀳 **‘‘𑀅𑀓𑀼𑀲𑀮𑀸𑀦𑀺 𑀘𑁂𑀯𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺. 𑀇𑀫𑁂𑀲𑀼 𑀳𑀺 𑀅𑀓𑀼𑀲𑀮𑀢𑁄 𑀘𑀢𑁆𑀢𑀸𑀭𑁄 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀸 𑀧𑀭𑀺𑀢𑁆𑀢𑀥𑀫𑁆𑀫𑁂 𑀆𑀭𑀩𑁆𑀪 𑀧𑀭𑀸𑀫𑀲𑀦𑀅𑀲𑁆𑀲𑀸𑀤𑀦𑀸𑀪𑀺𑀦𑀦𑁆𑀤𑀦𑀓𑀸𑀮𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸𑀭𑀫𑁆𑀫𑀡𑀸, 𑀢𑁂𑀦𑁂𑀯𑀸𑀓𑀸𑀭𑁂𑀦 𑀲𑀢𑁆𑀢𑀯𑀻𑀲𑀢𑀺 𑀫𑀳𑀕𑁆𑀕𑀢𑀥𑀫𑁆𑀫𑁂 𑀆𑀭𑀩𑁆𑀪 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁 𑀫𑀳𑀕𑁆𑀕𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸, 𑀲𑀫𑁆𑀫𑀼𑀢𑀺𑀥𑀫𑁆𑀫𑁂 𑀆𑀭𑀩𑁆𑀪 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸. 𑀤𑀺𑀝𑁆𑀞𑀺𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀸𑀧𑀺 𑀢𑁂𑀬𑁂𑀯 𑀥𑀫𑁆𑀫𑁂 𑀆𑀭𑀩𑁆𑀪 𑀓𑁂𑀯𑀮𑀁 𑀅𑀲𑁆𑀲𑀸𑀤𑀦𑀸𑀪𑀺𑀦𑀦𑁆𑀤𑀦𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁, 𑀧𑀝𑀺𑀖𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘 𑀤𑀼𑀲𑁆𑀲𑀦𑀯𑀺𑀧𑁆𑀧𑀝𑀺𑀲𑀸𑀭𑀯𑀲𑁂𑀦, 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀲𑀳𑀕𑀢𑁄 𑀅𑀦𑀺𑀝𑁆𑀞𑀗𑁆𑀕𑀫𑀦𑀯𑀲𑁂𑀦, 𑀉𑀤𑁆𑀥𑀘𑁆𑀘𑀲𑀳𑀕𑀢𑁄 𑀯𑀺𑀓𑁆𑀔𑀺𑀧𑀦𑀯𑀲𑁂𑀦, 𑀅𑀯𑀽𑀧𑀲𑀫𑀯𑀲𑁂𑀦 𑀘 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁 𑀧𑀭𑀺𑀢𑁆𑀢𑀫𑀳𑀕𑁆𑀕𑀢𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑁄, 𑀓𑀼𑀲𑀮𑀢𑁄 𑀘𑀢𑁆𑀢𑀸𑀭𑁄, 𑀓𑀺𑀭𑀺𑀬𑀢𑁄 𑀘𑀢𑁆𑀢𑀸𑀭𑁄𑀢𑀺 𑀅𑀝𑁆𑀞 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀸 𑀲𑁂𑀓𑁆𑀔𑀧𑀼𑀣𑀼𑀚𑁆𑀚𑀦𑀔𑀻𑀡𑀸𑀲𑀯𑀸𑀦𑀁 𑀅𑀲𑀓𑁆𑀓𑀘𑁆𑀘𑀤𑀸𑀦𑀧𑀘𑁆𑀘𑀯𑁂𑀓𑁆𑀔𑀡𑀥𑀫𑁆𑀫𑀲𑁆𑀲𑀯𑀦𑀸𑀤𑀻𑀲𑀼 𑀧𑀭𑀺𑀢𑁆𑀢𑀥𑀫𑁆𑀫𑁂 𑀆𑀭𑀩𑁆𑀪 𑀧𑀯𑀢𑁆𑀢𑀺𑀓𑀸𑀮𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸𑀭𑀫𑁆𑀫𑀡𑀸, 𑀅𑀢𑀺𑀧𑀕𑀼𑀡𑀚𑁆𑀛𑀸𑀦𑀧𑀘𑁆𑀘𑀯𑁂𑀓𑁆𑀔𑀡𑀓𑀸𑀮𑁂 𑀫𑀳𑀕𑁆𑀕𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸, 𑀓𑀲𑀺𑀡𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀸𑀤𑀻𑀲𑀼 𑀧𑀭𑀺𑀓𑀫𑁆𑀫𑀸𑀤𑀺𑀓𑀸𑀮𑁂 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀢𑀺 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀁.
+
+58\. **𑀅𑀭𑀳𑀢𑁆𑀢𑀫𑀕𑁆𑀕𑀨𑀮𑀯𑀚𑁆𑀚𑀺𑀢𑀲𑀩𑁆𑀩𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀺** 𑀲𑁂𑀓𑁆𑀔𑀧𑀼𑀣𑀼𑀚𑁆𑀚𑀦𑀲𑀦𑁆𑀢𑀸𑀦𑁂𑀲𑁆𑀯𑁂𑀯 𑀧𑀯𑀢𑁆𑀢𑀦𑀢𑁄. 𑀲𑁂𑀓𑁆𑀔𑀸𑀧𑀺 𑀳𑀺 𑀞𑀧𑁂𑀢𑁆𑀯𑀸 𑀮𑁄𑀓𑀺𑀬𑀘𑀺𑀢𑁆𑀢𑀁 𑀅𑀭𑀳𑀢𑁄 𑀫𑀕𑁆𑀕𑀨𑀮𑀲𑀗𑁆𑀔𑀸𑀢𑀁 𑀧𑀸𑀝𑀺𑀧𑀼𑀕𑁆𑀕𑀮𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑀁 𑀚𑀸𑀦𑀺𑀢𑀼𑀁 𑀦 𑀲𑀓𑁆𑀓𑁄𑀦𑁆𑀢𑀺 𑀅𑀦𑀥𑀺𑀕𑀢𑀢𑁆𑀢𑀸, 𑀢𑀣𑀸 𑀧𑀼𑀣𑀼𑀚𑁆𑀚𑀦𑀸𑀤𑀬𑁄𑀧𑀺 𑀲𑁄𑀢𑀸𑀧𑀦𑁆𑀦𑀸𑀤𑀻𑀦𑀁, 𑀲𑁂𑀓𑁆𑀔𑀸𑀦𑀁 𑀧𑀦 𑀅𑀢𑁆𑀢𑀦𑁄 𑀅𑀢𑁆𑀢𑀦𑁄 𑀫𑀕𑁆𑀕𑀨𑀮𑀧𑀘𑁆𑀘𑀯𑁂𑀓𑁆𑀔𑀡𑁂𑀲𑀼 𑀧𑀭𑀲𑀦𑁆𑀢𑀸𑀦𑀕𑀢𑀫𑀕𑁆𑀕𑀨𑀮𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀬 𑀅𑀪𑀺𑀜𑁆𑀜𑀸𑀬 𑀧𑀭𑀺𑀓𑀫𑁆𑀫𑀓𑀸𑀮𑁂, 𑀅𑀪𑀺𑀜𑁆𑀜𑀸𑀘𑀺𑀢𑁆𑀢𑁂𑀦𑁂𑀯 𑀫𑀕𑁆𑀕𑀨𑀮𑀸𑀦𑀁 𑀧𑀭𑀺𑀘𑁆𑀙𑀺𑀦𑁆𑀤𑀦𑀓𑀸𑀮𑁂 𑀘 𑀅𑀢𑁆𑀢𑀦𑁄 𑀅𑀢𑁆𑀢𑀦𑁄 𑀲𑀫𑀸𑀦𑀸𑀦𑀁, 𑀳𑁂𑀝𑁆𑀞𑀺𑀫𑀸𑀦𑀜𑁆𑀘 𑀫𑀕𑁆𑀕𑀨𑀮𑀥𑀫𑁆𑀫𑁂 𑀆𑀭𑀩𑁆𑀪 𑀓𑀼𑀲𑀮𑀚𑀯𑀦𑀸𑀦𑀁 𑀧𑀯𑀢𑁆𑀢𑀺 𑀅𑀢𑁆𑀣𑀻𑀢𑀺 𑀅𑀭𑀳𑀢𑁆𑀢𑀫𑀕𑁆𑀕𑀨𑀮𑀲𑁆𑀲𑁂𑀯 𑀧𑀝𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀓𑀢𑁄. 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀫𑀳𑀕𑁆𑀕𑀢𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀸𑀦𑀺 𑀧𑀦 𑀲𑁂𑀓𑁆𑀔𑀧𑀼𑀣𑀼𑀚𑁆𑀚𑀦𑀸𑀦𑀁 𑀲𑀓𑁆𑀓𑀘𑁆𑀘𑀤𑀸𑀦𑀧𑀘𑁆𑀘𑀯𑁂𑀓𑁆𑀔𑀡𑀥𑀫𑁆𑀫𑀲𑁆𑀲𑀯𑀦𑀲𑀗𑁆𑀔𑀸𑀭𑀲𑀫𑁆𑀫𑀲𑀦𑀓𑀲𑀺𑀡𑀧𑀭𑀺𑀓𑀫𑁆𑀫𑀸𑀤𑀻𑀲𑀼 𑀢𑀁𑀢𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑀺𑀓𑀸𑀪𑀺𑀜𑁆𑀜𑀸𑀦𑀁 𑀧𑀭𑀺𑀓𑀫𑁆𑀫𑀓𑀸𑀮𑁂, 𑀕𑁄𑀢𑁆𑀭𑀪𑀼𑀯𑁄𑀤𑀸𑀦𑀓𑀸𑀮𑁂, 𑀤𑀺𑀩𑁆𑀩𑀘𑀓𑁆𑀔𑀸𑀤𑀻𑀳𑀺 𑀭𑀽𑀧𑀯𑀺𑀚𑀸𑀦𑀦𑀸𑀤𑀺𑀓𑀸𑀮𑁂 𑀘 𑀓𑀼𑀲𑀮𑀚𑀯𑀦𑀸𑀦𑀁 𑀕𑁄𑀘𑀭𑀪𑀸𑀯𑀁 𑀕𑀘𑁆𑀙𑀦𑁆𑀢𑀺.
+
+59\. **𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀺 𑀲𑀩𑁆𑀩𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀻**𑀢𑀺 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀫𑀳𑀕𑁆𑀕𑀢𑀲𑀩𑁆𑀩𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀯𑀲𑁂𑀦 𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀺 𑀲𑀩𑁆𑀩𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀺, 𑀦 𑀧𑀦 𑀅𑀓𑀼𑀲𑀮𑀸𑀤𑀬𑁄 𑀯𑀺𑀬 𑀲𑀧𑁆𑀧𑀤𑁂𑀲𑀲𑀩𑁆𑀩𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀻𑀢𑁆𑀬𑀢𑁆𑀣𑁄. 𑀓𑀺𑀭𑀺𑀬𑀚𑀯𑀦𑀸𑀦𑀜𑁆𑀳𑀺 𑀲𑀩𑁆𑀩𑀜𑁆𑀜𑀼𑀢𑀜𑁆𑀜𑀸𑀡𑀸𑀤𑀺𑀯𑀲𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁, 𑀯𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀦𑀲𑁆𑀲 𑀘 𑀢𑀁𑀢𑀁𑀧𑀼𑀭𑁂𑀘𑀸𑀭𑀺𑀓𑀯𑀲𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁 𑀦 𑀘 𑀓𑀺𑀜𑁆𑀘𑀺 𑀅𑀕𑁄𑀘𑀭𑀁 𑀦𑀸𑀫 𑀅𑀢𑁆𑀣𑀺.
+
+60\. 𑀧𑀞𑀫𑀢𑀢𑀺𑀬𑀸𑀭𑀼𑀧𑁆𑀧𑀸𑀭𑀫𑁆𑀫𑀡𑀢𑁆𑀢𑀸 **𑀆𑀭𑀼𑀧𑁆𑀧𑁂𑀲𑀼 𑀤𑀼𑀢𑀺𑀬𑀘𑀢𑀼𑀢𑁆𑀣𑀸𑀦𑀺 𑀫𑀳𑀕𑁆𑀕𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀺**.
+
+61\. **𑀲𑁂𑀲𑀸𑀦𑀺…𑀧𑁂… 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀻**𑀢𑀺 𑀧𑀦𑁆𑀦𑀭𑀲 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸𑀦𑀺, 𑀧𑀞𑀫𑀢𑀢𑀺𑀬𑀸𑀭𑀼𑀧𑁆𑀧𑀸𑀦𑀺 𑀘𑀸𑀢𑀺 𑀏𑀓𑀯𑀻𑀲𑀢𑀺 𑀓𑀲𑀺𑀡𑀸𑀤𑀺𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀻𑀲𑀼 𑀧𑀯𑀢𑁆𑀢𑀦𑀢𑁄 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀺.
+
+63\. 𑀢𑁂𑀯𑀻𑀲𑀢𑀺𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀯𑀺𑀧𑀸𑀓𑀧𑀜𑁆𑀘𑀤𑁆𑀯𑀸𑀭𑀸𑀯𑀚𑁆𑀚𑀦𑀳𑀲𑀦𑀯𑀲𑁂𑀦 𑀧𑀜𑁆𑀘𑀯𑀻𑀲𑀢𑀺 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 **𑀧𑀭𑀺𑀢𑁆𑀣𑀫𑁆𑀳𑀺** 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸𑀭𑀫𑁆𑀫𑀡𑁂 𑀬𑁂𑀯 𑀪𑀯𑀦𑁆𑀢𑀺. 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀜𑁆𑀳𑀺 𑀫𑀳𑀕𑁆𑀕𑀢𑀸𑀤𑀬𑁄 𑀉𑀧𑀸𑀤𑀸𑀬 𑀫𑀦𑁆𑀤𑀸𑀦𑀼𑀪𑀸𑀯𑀢𑀸𑀬 𑀧𑀭𑀺𑀲𑀫𑀦𑁆𑀢𑀢𑁄 𑀅𑀢𑁆𑀢𑀁 𑀔𑀡𑁆𑀟𑀺𑀢𑀁 𑀯𑀺𑀬𑀸𑀢𑀺 **𑀧𑀭𑀺𑀢𑁆𑀢𑀁**. ‘‘𑀙 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀫𑀳𑀕𑁆𑀕𑀢𑁂𑀬𑁂𑀯𑀸’’𑀢𑁆𑀬𑀸𑀤𑀺𑀦𑀸 𑀲𑀩𑁆𑀩𑀢𑁆𑀣 𑀲𑀸𑀯𑀥𑀸𑀭𑀡𑀬𑁄𑀚𑀦𑀸 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀸.
+
+*𑀆𑀮𑀫𑁆𑀩𑀡𑀲𑀗𑁆𑀕𑀳𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+#### 𑀯𑀢𑁆𑀣𑀼𑀲𑀗𑁆𑀕𑀳𑀯𑀡𑁆𑀡𑀦𑀸
+
+64\. 𑀯𑀢𑁆𑀣𑀼𑀯𑀺𑀪𑀸𑀕𑀢𑁄, 𑀢𑀩𑁆𑀩𑀢𑁆𑀣𑀼𑀓𑀘𑀺𑀢𑁆𑀢𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑀯𑀲𑁂𑀦 𑀘 𑀲𑀗𑁆𑀕𑀳𑁄 **𑀯𑀢𑁆𑀣𑀼𑀲𑀗𑁆𑀕𑀳𑁄**. 𑀯𑀲𑀦𑁆𑀢𑀺 𑀏𑀢𑁂𑀲𑀼 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀢𑀦𑁆𑀦𑀺𑀲𑁆𑀲𑀬𑀢𑁆𑀢𑀸𑀢𑀺 **𑀯𑀢𑁆𑀣𑀽𑀦𑀺**.
+
+65\. **𑀢𑀸𑀦𑀺 𑀓𑀸𑀫𑀮𑁄𑀓𑁂 𑀲𑀩𑁆𑀩𑀸𑀦𑀺𑀧𑀺 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀺** 𑀧𑀭𑀺𑀧𑀼𑀡𑁆𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀲𑁆𑀲 𑀢𑀢𑁆𑀣𑁂𑀯 𑀉𑀧𑀮𑀩𑁆𑀪𑀦𑀢𑁄. **𑀧𑀺**-𑀲𑀤𑁆𑀤𑁂𑀦 𑀧𑀦 𑀅𑀦𑁆𑀥𑀩𑀥𑀺𑀭𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀓𑁂𑀲𑀜𑁆𑀘𑀺 𑀅𑀲𑀫𑁆𑀪𑀯𑀁 𑀤𑀻𑀧𑁂𑀢𑀺.
+
+66\. **𑀖𑀸𑀦𑀸𑀤𑀺𑀢𑁆𑀢𑀬𑀁 𑀦𑀢𑁆𑀣𑀺** 𑀩𑁆𑀭𑀳𑁆𑀫𑀸𑀦𑀁 𑀓𑀸𑀫𑀯𑀺𑀭𑀸𑀕𑀪𑀸𑀯𑀦𑀸𑀯𑀲𑁂𑀦 𑀕𑀦𑁆𑀥𑀭𑀲𑀨𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑁂𑀲𑀼 𑀯𑀺𑀭𑀢𑁆𑀢𑀢𑀸𑀬 𑀢𑀩𑁆𑀩𑀺𑀲𑀬𑀧𑁆𑀧𑀲𑀸𑀤𑁂𑀲𑀼𑀧𑀺 𑀯𑀺𑀭𑀸𑀕𑀲𑀪𑀸𑀯𑀢𑁄. 𑀩𑀼𑀤𑁆𑀥𑀤𑀲𑁆𑀲𑀦𑀥𑀫𑁆𑀫𑀲𑁆𑀲𑀯𑀦𑀸𑀤𑀺𑀅𑀢𑁆𑀣𑀁 𑀧𑀦 𑀘𑀓𑁆𑀔𑀼𑀲𑁄𑀢𑁂𑀲𑀼 𑀅𑀯𑀺𑀭𑀢𑁆𑀢𑀪𑀸𑀯𑀢𑁄 𑀘𑀓𑁆𑀔𑀸𑀤𑀺𑀤𑁆𑀯𑀬𑀁 𑀢𑀢𑁆𑀣 𑀉𑀧𑀮𑀩𑁆𑀪𑀢𑀺.
+
+67\. **𑀅𑀭𑀽𑀧𑀮𑁄𑀓𑁂 𑀲𑀩𑁆𑀩𑀸𑀦𑀺𑀧𑀺** 𑀙 𑀯𑀢𑁆𑀣𑀽𑀦𑀺 𑀦 **𑀲𑀁𑀯𑀺𑀚𑁆𑀚𑀦𑁆𑀢𑀺** 𑀅𑀭𑀽𑀧𑀻𑀦𑀁 𑀭𑀽𑀧𑀯𑀺𑀭𑀸𑀕𑀪𑀸𑀯𑀦𑀸𑀩𑀮𑁂𑀦 𑀢𑀢𑁆𑀣 𑀲𑀩𑁆𑀩𑁂𑀦 𑀲𑀩𑁆𑀩𑀁 𑀭𑀽𑀧𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀸 𑀅𑀪𑀸𑀯𑀢𑁄.
+
+68\. 𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀦𑁂𑀯 𑀦𑀺𑀲𑁆𑀲𑀢𑁆𑀢𑀦𑀺𑀚𑁆𑀚𑀻𑀯𑀝𑁆𑀞𑁂𑀦 𑀥𑀸𑀢𑀼𑀬𑁄𑀢𑀺 **𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼𑀬𑁄**.
+
+69\. 𑀫𑀦𑀦𑀫𑀢𑁆𑀢𑀸 𑀥𑀸𑀢𑀼 **𑀫𑀦𑁄𑀥𑀸𑀢𑀼**.
+
+70\. 𑀫𑀦𑁄𑀬𑁂𑀯 𑀯𑀺𑀲𑀺𑀝𑁆𑀞𑀯𑀺𑀚𑀸𑀦𑀦𑀓𑀺𑀘𑁆𑀘𑀬𑁄𑀕𑀢𑁄 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀁 𑀦𑀺𑀲𑁆𑀲𑀢𑁆𑀢𑀦𑀺𑀚𑁆𑀚𑀻𑀯𑀝𑁆𑀞𑁂𑀦 𑀥𑀸𑀢𑀼 𑀘𑀸𑀢𑀺 **𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼**. 𑀫𑀦𑀲𑁄 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀽𑀢𑀺 𑀯𑀸 **𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼**. 𑀲𑀸 𑀳𑀺 𑀫𑀦𑀢𑁄𑀬𑁂𑀯 𑀅𑀦𑀦𑁆𑀢𑀭𑀧𑀘𑁆𑀘𑀬𑀢𑁄 𑀲𑀫𑁆𑀪𑀽𑀬𑀫𑀦𑀲𑁄𑀬𑁂𑀯 𑀅𑀦𑀦𑁆𑀢𑀭𑀧𑀘𑁆𑀘𑀬𑀪𑀽𑀢𑀸𑀢𑀺 𑀫𑀦𑀲𑁄 𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑀺𑀦𑀻 𑀳𑁄𑀢𑀺. 𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀢𑁆𑀢𑀬𑀲𑁆𑀲, 𑀅𑀝𑁆𑀞𑀫𑀳𑀸𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀁, 𑀧𑀝𑀺𑀖𑀤𑁆𑀯𑀬𑀲𑁆𑀲, 𑀧𑀞𑀫𑀫𑀕𑁆𑀕𑀲𑁆𑀲, 𑀳𑀲𑀺𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀲𑁆𑀲, 𑀧𑀦𑁆𑀦𑀭𑀲𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸𑀦𑀜𑁆𑀘 𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀸 𑀬𑀣𑀸𑀯𑀼𑀢𑁆𑀢𑀫𑀦𑁄𑀥𑀸𑀢𑀼𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀽𑀳𑀺 𑀅𑀯𑀲𑁂𑀲𑀸 𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼 𑀲𑀗𑁆𑀔𑀸𑀢𑀸 𑀘 𑀢𑀺𑀁𑀲 𑀥𑀫𑁆𑀫𑀸 𑀦 𑀓𑁂𑀯𑀮𑀁 𑀫𑀦𑁄𑀥𑀸𑀢𑀼𑀬𑁂𑀯, 𑀢𑀣𑀸 𑀳𑀤𑀬𑀁 𑀦𑀺𑀲𑁆𑀲𑀸𑀬𑁂𑀯 𑀧𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀻𑀢𑀺 𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑁄.
+
+𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀫𑀳𑀸𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀳𑀺 𑀏𑀓𑀸𑀤𑀲 𑀤𑁆𑀯𑀸𑀭𑀸𑀪𑀸𑀯𑀢𑁄, 𑀓𑀺𑀘𑁆𑀘𑀸𑀪𑀸𑀯𑀢𑁄 𑀘 𑀆𑀭𑀼𑀧𑁆𑀧𑁂 𑀦 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑁆𑀢𑀺. 𑀧𑀝𑀺𑀖𑀲𑁆𑀲 𑀅𑀦𑀻𑀯𑀭𑀡𑀸𑀯𑀢𑁆𑀣𑀲𑁆𑀲 𑀅𑀪𑀸𑀯𑀢𑁄 𑀢𑀁𑀲𑀳𑀕𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀤𑁆𑀯𑀬𑀁 𑀭𑀽𑀧𑀮𑁄𑀓𑁂𑀧𑀺 𑀦𑀢𑁆𑀣𑀺, 𑀧𑀕𑁂𑀯 𑀆𑀭𑀼𑀧𑁆𑀧𑁂. 𑀧𑀞𑀫𑀫𑀕𑁆𑀕𑁄𑀧𑀺 𑀧𑀭𑀢𑁄𑀖𑁄𑀲𑀧𑀘𑁆𑀘𑀬𑀸𑀪𑀸𑀯𑁂 𑀲𑀸𑀯𑀓𑀸𑀦𑀁 𑀅𑀦𑀼𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑀢𑁄, 𑀩𑀼𑀤𑁆𑀥𑀧𑀘𑁆𑀘𑁂𑀓𑀩𑀼𑀤𑁆𑀥𑀸𑀦𑀜𑁆𑀘 𑀫𑀦𑀼𑀲𑁆𑀲𑀮𑁄𑀓𑀢𑁄 𑀅𑀜𑁆𑀜𑀢𑁆𑀣 𑀅𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀦𑀢𑁄, 𑀳𑀲𑀦𑀘𑀺𑀢𑁆𑀢𑀜𑁆𑀘 𑀓𑀸𑀬𑀸𑀪𑀸𑀯𑀢𑁄, 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸𑀦𑀺 𑀅𑀭𑀽𑀧𑀻𑀦𑀁 𑀭𑀽𑀧𑀯𑀺𑀭𑀸𑀕𑀪𑀸𑀯𑀦𑀸𑀯𑀲𑁂𑀦 𑀢𑀤𑀸𑀭𑀫𑁆𑀫𑀡𑁂𑀲𑀼 𑀛𑀸𑀦𑁂𑀲𑀼𑀧𑀺 𑀯𑀺𑀭𑀢𑁆𑀢𑀪𑀸𑀯𑀢𑁄 𑀅𑀭𑀽𑀧𑀪𑀯𑁂 𑀦 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑁆𑀢𑀻𑀢𑀺 𑀲𑀩𑁆𑀩𑀸𑀦𑀺𑀧𑀺 𑀏𑀢𑀸𑀦𑀺 𑀢𑁂𑀢𑁆𑀢𑀺𑀁𑀲 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀳𑀤𑀬𑀁 𑀦𑀺𑀲𑁆𑀲𑀸𑀬𑁂𑀯 𑀧𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺.
+
+71\. 𑀧𑀜𑁆𑀘𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀢𑁄 𑀅𑀯𑀲𑁂𑀲𑀸𑀦𑀺 𑀤𑁆𑀯𑀸𑀤𑀲 𑀮𑁄𑀓𑀺𑀬𑀓𑀼𑀲𑀮𑀸𑀦𑀺, 𑀧𑀝𑀺𑀖𑀤𑁆𑀯𑀬𑀢𑁄 𑀅𑀯𑀲𑁂𑀲𑀸𑀦𑀺 𑀤𑀲 𑀅𑀓𑀼𑀲𑀮𑀸𑀦𑀺, 𑀧𑀜𑁆𑀘𑀤𑁆𑀯𑀸𑀭𑀸𑀯𑀚𑁆𑀚𑀦𑀳𑀲𑀦𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀓𑀺𑀭𑀺𑀬𑁂𑀳𑀺 𑀅𑀯𑀲𑁂𑀲𑀸𑀦𑀺 𑀢𑁂𑀭𑀲 𑀓𑀺𑀭𑀺𑀬𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺, 𑀧𑀞𑀫𑀫𑀕𑁆𑀕𑀢𑁄 𑀅𑀯𑀲𑁂𑀲𑀸𑀦𑀺 𑀲𑀢𑁆𑀢 𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀸𑀦𑀺 𑀘𑀸𑀢𑀺 𑀇𑀫𑁂𑀲𑀁 𑀯𑀲𑁂𑀦 𑀤𑁆𑀯𑁂𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲𑀯𑀺𑀥𑀸 𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼𑀲𑀗𑁆𑀔𑀸𑀢𑀸 𑀥𑀫𑁆𑀫𑀸 𑀧𑀜𑁆𑀘𑀯𑁄𑀓𑀸𑀭𑀪𑀯𑀯𑀲𑁂𑀦 **𑀳𑀤𑀬𑀁 𑀦𑀺𑀲𑁆𑀲𑀸𑀬 𑀯𑀸,** 𑀘𑀢𑀼𑀯𑁄𑀓𑀸𑀭𑀪𑀯𑀯𑀲𑁂𑀦 **𑀅𑀦𑀺𑀲𑁆𑀲𑀸𑀬𑀯𑀸** 𑀧𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺.
+
+73\. **𑀓𑀸𑀫𑁂** 𑀪𑀯𑁂 𑀙𑀯𑀢𑁆𑀣𑀼𑀁 𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀸 𑀲𑀢𑁆𑀢 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼𑀬𑁄, **𑀭𑀽𑀧𑁂** 𑀪𑀯𑁂 𑀢𑀺𑀯𑀢𑁆𑀣𑀼𑀁 𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀸 𑀖𑀸𑀦𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀤𑀺𑀢𑁆𑀢𑀬𑀯𑀚𑁆𑀚𑀺𑀢𑀸 𑀘𑀢𑀼𑀩𑁆𑀩𑀺𑀥𑀸 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼𑀬𑁄, **𑀆𑀭𑀼𑀧𑁆𑀧𑁂** 𑀪𑀯𑁂 𑀅𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀸 𑀏𑀓𑀸 𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼 𑀫𑀢𑀸𑀢𑀺 𑀬𑁄𑀚𑀦𑀸.
+
+74\. 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀯𑀺𑀧𑀸𑀓𑀧𑀜𑁆𑀘𑀤𑁆𑀯𑀸𑀭𑀸𑀯𑀚𑁆𑀚𑀦𑀧𑀝𑀺𑀖𑀤𑁆𑀯𑀬𑀳𑀲𑀦𑀯𑀲𑁂𑀦 𑀲𑀢𑁆𑀢𑀯𑀻𑀲𑀢𑀺 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸𑀦𑀺, 𑀧𑀦𑁆𑀦𑀭𑀲 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸𑀦𑀺, 𑀧𑀞𑀫𑀫𑀕𑁆𑀕𑁄𑀢𑀺 **𑀢𑁂𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲** 𑀦𑀺𑀲𑁆𑀲𑀸𑀬𑁂𑀯 𑀚𑀸𑀬𑀭𑁂, 𑀢𑀢𑁄𑀬𑁂𑀯 𑀅𑀯𑀲𑁂𑀲𑀸 𑀆𑀭𑀼𑀧𑁆𑀧𑀯𑀺𑀧𑀸𑀓𑀯𑀚𑁆𑀚𑀺𑀢𑀸 **𑀤𑁆𑀯𑁂𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲** 𑀦𑀺𑀲𑁆𑀲𑀸𑀬 𑀘 𑀅𑀦𑀺𑀲𑁆𑀲𑀸𑀬 𑀘 𑀚𑀸𑀬𑀭𑁂, **𑀧𑀸𑀓𑀸𑀭𑀼𑀧𑁆𑀧𑀸** 𑀘𑀢𑁆𑀢𑀸𑀭𑁄 𑀅𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀸𑀬𑁂𑀯𑀸𑀢𑀺 𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑁄.
+
+*𑀯𑀢𑁆𑀣𑀼𑀲𑀗𑁆𑀕𑀳𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+*𑀇𑀢𑀺 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀢𑁆𑀣𑀯𑀺𑀪𑀸𑀯𑀺𑀦𑀺𑀬𑀸 𑀦𑀸𑀫 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀢𑁆𑀣𑀲𑀗𑁆𑀕𑀳𑀯𑀡𑁆𑀡𑀦𑀸𑀬*
+
+*𑀧𑀓𑀺𑀡𑁆𑀡𑀓𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+</TabItem>
+</Tabs>

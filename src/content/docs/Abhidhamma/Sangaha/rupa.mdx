@@ -1,0 +1,1814 @@
+---
+title: "Rūpa — Compendium of Form"
+description: "Chapter 6 of the *Abhidhammatthasaṅgaha* (*Rūpapariccheda*) and its *Abhidhammatthavibhāvinīṭīkā* sub-commentary, enumerating and classifying the twenty-eight kinds of form, their origins, groups, and modes of occurrence, together with the exposition of extinguishment (*nibbāna*)."
+sidebar:
+  label: "6 Rūpa"
+  order: 425
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+
+Chapter 6 of the *Abhidhammatthasaṅgaha* (*Rūpapariccheda*) and its *Abhidhammatthavibhāvinīṭīkā* sub-commentary, enumerating and classifying the twenty-eight kinds of form, their origins, groups, and modes of occurrence, together with the exposition of extinguishment (*nibbāna*).
+
+## Structural Overview (`28` `Rūpa`s & `Nibbāna`)
+
+Chapter 6 analyses the third and fourth ultimate realities: **28** types of `rūpa` (form)—comprising 18 `nipphanna` (concrete) and 10 `anipphanna` (non-concrete) forms—their 4 origins (`samuṭṭhāna`), their 21 material groups (`kalāpa`), and `nibbāna` (extinguishment).
+
+```mermaid
+flowchart TB
+    RN["Ch 6: Rūpa (28 Forms) & Nibbāna"]
+    RN --> R28["28 Rūpa (Form)"]
+    RN --> N1["1 Nibbāna (Extinguishment)"]
+
+    R28 --> NIP["18 Nipphanna (Concrete Form)"]
+    R28 --> ANI["10 Anipphanna (Non-Concrete Form)"]
+
+    NIP --> MB["4 Mahābhūta (Earth, Water, Fire, Air)"]
+    NIP --> UP1["14 Concrete Upādāya (5 Pasāda, 4 Gocara, 2 Bhāva, Hadaya, Jīvita, Āhāra)"]
+    ANI --> UP2["1 Space · 2 Intimations · 3 Mutability · 4 Characteristics"]
+
+    N1 --> N2["Sa-upādisesa (With Residue) · Anupādisesa (Without Residue)"]
+    N1 --> N3["Suññata (Void) · Animitta (Signless) · Appaṇihita (Desireless)"]
+```
+
+```mermaid
+sankey-beta
+28 Rupa (Form),18 Nipphanna (Concrete Form),18
+28 Rupa (Form),10 Anipphanna (Non-Concrete Form),10
+
+18 Nipphanna (Concrete Form),4 Mahabhuta (Great Components),4
+18 Nipphanna (Concrete Form),5 Pasada (Sense Sensitivities),5
+18 Nipphanna (Concrete Form),4 Gocara (Objective Sense Fields),4
+18 Nipphanna (Concrete Form),2 Bhava (Sex Faculties),2
+18 Nipphanna (Concrete Form),1 Hadayavatthu (Heart-Base),1
+18 Nipphanna (Concrete Form),1 Jivitindriya (Life Faculty),1
+18 Nipphanna (Concrete Form),1 Ahara (Nutriment),1
+
+10 Anipphanna (Non-Concrete Form),1 Pariccheda (Space Element),1
+10 Anipphanna (Non-Concrete Form),2 Vinnatti (Intimations),2
+10 Anipphanna (Non-Concrete Form),3 Vikara (Mutability),3
+10 Anipphanna (Non-Concrete Form),4 Lakkhana (Characteristics),4
+```
+
+### Summary of the 28 `Rūpa`s & Four Origins (`Samuṭṭhāna`)
+
+| Class (`term` (gloss)) | Sub-Groups | Count | Member Phenomena |
+| :--- | :--- | :---: | :--- |
+| `Mahābhūta` (Great Components) | Primary elements | 4 | `pathavī` (earth), `āpo` (water), `tejo` (fire), `vāyo` (air) |
+| `Pasādarūpa` (Sensitive Form) | Sense organs | 5 | `cakkhu` (eye), `sota` (ear), `ghāna` (nose), `jivhā` (tongue), `kāya` (body) |
+| `Gocararūpa` (Objective Fields) | Sense objects | 4 | `rūpa` (visible form), `sadda` (sound), `gandha` (odour), `rasa` (taste) [*tangible = 3 `mahābhūta`*] |
+| `Bhāva`, `Hadaya`, `Jīvita`, `Āhāra` | Vital & relational concrete forms | 5 | `itthibhāva` (femininity), `purisabhāva` (masculinity), `hadayavatthu` (heart-base), `jīvitindriya` (life faculty), `kabaḷīkārāhāra` (edible nutriment) |
+| `Anipphannarūpa` (Non-Concrete Form) | Space, intimations, mutability, phases | 10 | `ākāsa` (space); `kāya-`/`vacī-viññatti` (2 intimations); `lahutā`, `mudutā`, `kammaññatā` (3 mutability); `upacaya`, `santati`, `jaratā`, `aniccatā` (4 characteristics) |
+
+| Origin (`samuṭṭhāna`) | Number of `Kalāpa`s (Material Groups) | Key Scope |
+| :--- | :---: | :--- |
+| `Kamma` (action-born) | 9 | Eye, ear, nose, tongue, body, female, male, heart-base decads + life nonad |
+| `Citta` (mind-born) | 6 | Pure octad, bodily/vocal intimation groups, mutability groups |
+| `Utu` (temperature-born) | 4 | Pure octad, sound nonad, mutability undecad, sound-mutability dodecad |
+| `Āhāra` (nutriment-born) | 2 | Pure octad, mutability undecad |
+
+## Root Text (*Abhidhammatthasaṅgaha*)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+Up to this point, indeed, the phenomena of mind and mental factors, together with their divisions and modes of occurrence, have been analysed.
+
+Now `rūpaṁ` (form) is explained.
+
+By way of enumeration, classification, origination, groups.
+
+And sequence of occurrence—thus there is a fivefold compendium of it.
+
+#### `Rūpasamuddeso` (Enumeration of Form)
+
+This twofold form—the four `mahābhūta` (great components) and form derived from the four great components—comes to be summarised in eleven ways.
+
+How? The earth `dhātu` (component), the water component, the fire component, and the wind component are called component form.
+
+Eye, ear, nose, tongue, and body are called sensitivity form.
+
+Visible form, sound, odour, taste, and tangibility—consisting of the three components excluding the water component—are called domain form.
+
+Femininity and masculinity are called sex form.
+
+The `hadayavatthu` (heart-base) is called heart form.
+
+The life `indriya` (faculty) is called life form.
+
+Edible nutriment is called nutriment form.
+
+Thus these eighteen kinds of form are summarised as intrinsic-nature form, characteristic-possessing form, concretely produced form, true form, and form for comprehension.
+
+The space component is called delimiting form.
+
+Bodily intimation and verbal intimation are called intimation form.
+
+Lightness, malleability, and wieldiness of form, together with the two intimations, are called alteration form.
+
+Production, continuity, ageing, and impermanence of form are called characteristic form.
+
+Here `jāti` (birth)-form itself is spoken of under the names of production and continuity; thus these eleven kinds of form become twenty-eight kinds by way of their individual natures.
+
+How?
+
+With components, sensitivities, domains, sex, heart,  
+life, and nutriment forms, there are eighteen kinds.
+
+And delimitation, intimation, alteration, and characteristic  
+ten non-concretely produced kinds; thus there are twenty-eight kinds.
+
+This is the enumeration of form here.
+
+#### `Rūpavibhāgo` (Classification of Form)
+
+Although all this form is of one kind—being `ahetuka` (rootless), with cause, with `sāsavaṁ` (defilements), constructed, mundane, sensory-sphere, without object, and not to be abandoned—it becomes manifold by way of internal, external, and so forth.
+
+How? The fivefold sensitivity form is called internal form; the rest is external form.
+
+The sixfold form consisting of the sensitivities and the heart is called base form; the rest is non-base form.
+
+The sevenfold form consisting of the sensitivities and intimations is called door form; the rest is non-door form.
+
+The eightfold form consisting of the sensitivities, sex, and life is called faculty form; the rest is non-faculty form.
+
+The twelvefold form consisting of the sensitivities and domains is gross form, near form, and impinging form; the rest is subtle form, far form, and non-impinging form.
+
+Action-born form is action-grasped form; the rest is non-action-grasped form.
+
+The visible-form `āyatana` (sense base) is visible form; the rest is `anidassana` (invisible) form.
+
+The pair beginning with the eye without physical contact, and the triad beginning with the nose with physical contact—thus these five kinds are domain-apprehending form; the rest is non-domain-apprehending form.
+
+Colour, odour, taste, nutritive essence, and the tetrad of great components—thus these eight kinds are inseparable form; the rest is separable form.
+
+In this very way, the discerning classify these twenty-eight kinds.
+
+Appropriately by divisions beginning with internal and external.
+
+This is the classification of form here.
+
+#### `Rūpasamuṭṭhānanayo` (Method of Origination of Form)
+
+`Kammaṁ` (Action), `cittaṁ` (mind), temperature, and nutriment—these are the four originators of form.
+
+Here, the twenty-five kinds of `kusala` (wholesome) and `akusala` (unwholesome) action—sensory-sphere and `rūpāvacara` (form-sphere)—once accumulated, originate action-originated form moment by moment in the internal continuum, starting from reconnection.
+
+The seventy-five kinds of mind, excluding the formless results and the two sets of fivefold sense consciousness, originate mind-originated form right as they arise, starting from the first `bhavaṅga` (life-continuum).
+
+Among these, absorption `javana` (impulsion) also sustains the postures.
+
+Determining, sensory-sphere impulsions, and direct knowledge also originate intimation.
+
+Among these, the thirteen `somanassa` (gladness) impulsions also generate smiling.
+
+The fire component, designated as cold and hot temperature, upon reaching its presence phase, originates temperature-originated form both internally and externally as appropriate.
+
+Nutriment, consisting of nutritive essence, originates nutriment-originated form upon reaching its presence phase at the time of assimilation.
+
+Here, the heart and faculty forms are solely action-born.
+
+The two intimations are solely mind-born.
+
+Sound is mind-born and temperature-born.
+
+The triad beginning with lightness arises from temperature, mind, and nutriment.
+
+The inseparable forms and the space component arise from all four.
+
+The characteristic forms are not born from anything.
+
+Eighteen, fifteen, thirteen, and twelve.
+
+Are born respectively from action, mind, temperature, and nutriment.
+
+Because characteristics are simply the intrinsic nature of forms being born and so forth.
+
+It is declared that they are not born from anything.
+
+This is the method of origination of form here.
+
+#### `Kalāpayojanā` (Arrangement of Material Groups)
+
+Having a single arising, a single `nirodhā` (cessation), a single support, and occurring together, there are twenty-one form groups.
+
+Here, life and the inseparable forms together with the eye are called the eye decad. Likewise, together with the ear and so forth, the ear decad, nose decad, tongue decad, body decad, femininity decad, masculinity decad, and `hadayavatthu` (heart-base) decad should be construed in order. The inseparable forms alone together with life are called the life nonad. These are the nine action-originated groups.
+
+The inseparable forms alone are the pure octad; the same together with bodily intimation is the bodily-intimation nonad; together with verbal intimation and sound is the verbal-intimation decad; together with lightness and so forth is the lightness-triad undecad; the bodily-intimation lightness-triad dodecad; and the verbal-intimation sound lightness-triad tridecad—these are the six mind-originated groups.
+
+The pure octad, the sound nonad, the lightness-triad undecad, and the sound lightness-triad dodecad—these are the four temperature-originated groups.
+
+The pure octad and the lightness-triad undecad—these are the two nutriment-originated groups.
+
+Among these, two temperature-originated groups—the pure octad and the sound nonad—are also found externally; all the rest, however, are solely internal.
+
+Originated by action, mind, temperature, and nutriment respectively.
+
+There are nine, six, four, and two—twenty-one groups.
+
+Because space and the characteristics are the delimitation and characteristics of groups,  
+the discerning say they are not constituents of a group.
+
+This is the arrangement of groups here.
+
+#### `Rūpapavattikkamo` (Sequence of Occurrence of Form)
+
+All these forms are obtained without deficiency during ongoing occurrence in the sensory world, as appropriate.
+
+At reconnection, however, for moisture-born and spontaneously born beings, at most seven decads appear—namely the eye, ear, nose, tongue, body, sex, and `hadayavatthu` (heart-base) decads; at minimum, the eye, ear, nose, and sex decads are sometimes not obtained, so the deficiency of groups is to be understood accordingly.
+
+For womb-born beings, three decads appear—namely the body, sex, and heart-base decads; even there, the sex decad is sometimes not obtained. Thereafter, during ongoing occurrence, the eye decad and the rest appear in sequence.
+
+In this way, starting from reconnection, action-originated groups; starting from the second mind, mind-originated groups; starting from the presence phase, temperature-originated groups; and starting from the suffusion of nutritive essence, nutriment-originated groups—this continuum of form groups from four originators continues uninterruptedly in the sensory world as long as lifespan lasts, like the flame of a lamp or the current of a river.
+
+At the time of death, however, starting from the presence phase of the seventeenth mind prior to the passing-away mind, action-born forms no longer arise; and the action-born forms that arose earlier continue and cease at the very same time as the passing-away mind. Thereafter mind-born and nutriment-born forms cease, and thereafter the succession of temperature-originated forms continues as long as what is called a corpse remains.
+
+In this very way, for beings who have died, form again occurs in the next existence.
+
+Starting from reconnection.
+
+In the form world, however, the nose, tongue, body, and sex decads, as well as nutriment-born groups, are not obtained; therefore at the time of their reconnection, four action-originated groups are obtained—namely the three decads of eye, ear, and heart-base, and the life nonad—and during ongoing occurrence, mind-originated and temperature-originated groups are also obtained.
+
+For non-apperceptive beings, the eye, ear, heart-base, and sound are not obtained either, nor are any mind-born forms; therefore at the time of their reconnection only the life nonad remains, and during ongoing occurrence temperature-originated form excluding sound remains.
+
+In this way, the twofold occurrence of form—by way of reconnection and ongoing occurrence—is to be understood in the three realms called sensory, form, and non-apperceptive.
+
+There are twenty-eight in the sensory realms, twenty-three in the form realms.
+
+Only seventeen for non-apperceptive beings, and none at all in the formless realms.
+
+Sound, alteration, ageing, and death are not obtained at arising;  
+during ongoing occurrence, however, nothing is not obtained.
+
+This is the sequence of occurrence of form here.
+
+#### `Nibbānabhedo` (Division of Extinguishment)
+
+`Nibbānaṁ` (Extinguishment), however, which is called transcendent, to be realised by the knowledge of the four `magga` (paths), and serving as the object of the paths and fruits, is called `nibbāna` (extinguishment) because it has departed from `taṇhā` (craving), which is called weaving.
+
+Although this is of one kind by its intrinsic nature, it becomes twofold by way of a causal distinction: the extinguishment component with residue remaining, and the extinguishment component without residue remaining.
+
+Likewise, it becomes threefold by division of aspect: empty, signless, and undirected.
+
+Great sages freed from craving speak of extinguishment as the state that is deathless, absolute, `asaṅkhata` (unconstructed), and unsurpassed.
+
+Mahesayo freed from craving speak of extinguishment as the state that is deathless, absolute, unconstructed, and unsurpassed.
+
+Thus the Tathāgatas declare ultimate reality in four ways alone:  
+mind, `cetasika` (mental factor), form, and extinguishment.
+
+Thus ends the sixth chapter in the Abhidhammatthasaṅgaha, entitled the Analysis of the Compendium of Form.
+
+Thus ends the sixth chapter in the Abhidhammatthasaṅgaha, entitled the Analysis of the Compendium of Form.
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+1\. Ettāvatā vibhattā hi, sappabhedappavattikā.
+
+Cittacetasikā dhammā, rūpaṃ dāni pavuccati.
+
+2\. Samuddesā vibhāgā ca, samuṭṭhānā kalāpato.
+
+Pavattikkamato ceti, pañcadhā tattha saṅgaho.
+
+#### Rūpasamuddeso
+
+3\. Cattāri mahābhūtāni, catunnañca mahābhūtānaṃ upādāyarūpanti **duvidhampetaṃ rūpaṃ** ekādasavidhena saṅgahaṃ gacchati.
+
+4\. Kathaṃ? Pathavīdhātu āpodhātu tejodhātu vāyodhātu **bhūtarūpaṃ** nāma.
+
+5\. Cakkhu sotaṃ ghānaṃ jivhā kāyo **pasādarūpaṃ** nāma.
+
+6\. Rūpaṃ saddo gandho raso āpodhātuvivajjitaṃ bhūtattayasaṅkhātaṃ phoṭṭhabbaṃ **gocararūpaṃ** nāma.
+
+7\. Itthattaṃ purisattaṃ **bhāvarūpaṃ** nāma.
+
+8\. Hadayavatthu **hadayarūpaṃ** nāma.
+
+9\. Jīvitindriyaṃ **jīvitarūpaṃ** nāma.
+
+10\. Kabaḷīkāro āhāro **āhārarūpaṃ** nāma.
+
+11\. Iti ca aṭṭhārasavidhampetaṃ rūpaṃ sabhāvarūpaṃ salakkhaṇarūpaṃ nipphannarūpaṃ rūparūpaṃ sammasanarūpanti ca saṅgahaṃ gacchati.
+
+12\. Ākāsadhātu **paricchedarūpaṃ** nāma.
+
+13\. Kāyaviññatti vacīviññatti **viññattirūpaṃ** nāma.
+
+14\. Rūpassa lahutā mudutā kammaññatā viññattidvayaṃ **vikārarūpaṃ** nāma.
+
+15\. Rūpassa upacayo santati jaratā aniccatā **lakkhaṇarūpaṃ** nāma.
+
+16\. Jātirūpameva panettha upacayasantatināmena pavuccatīti ekādasavidhampetaṃ rūpaṃ aṭṭhavīsatividhaṃ hoti sarūpavasena.
+
+17\. Kathaṃ –
+
+Bhūtappasādavisayā, bhāvo hadayamiccapi; 
+Jīvitāhārarūpehi, aṭṭhārasavidhaṃ tathā.
+
+Paricchedo ca viññatti, vikāro lakkhaṇanti ca; 
+Anipphannā dasa ceti, aṭṭhavīsavidhaṃ bhave.
+
+*Ayamettha rūpasamuddeso.*
+
+#### Rūpavibhāgo
+
+18\. Sabbañca panetaṃ rūpaṃ ahetukaṃ sappaccayaṃ sāsavaṃ saṅkhataṃ lokiyaṃ kāmāvacaraṃ anārammaṇaṃ appahātabbamevāti ekavidhampi ajjhattikabāhirādivasena bahudhā bhedaṃ gacchati.
+
+19\. Kathaṃ? Pasādasaṅkhātaṃ pañcavidhampi **ajjhattikarūpaṃ** nāma, itaraṃ **bāhirarūpaṃ**.
+
+20\. Pasādahadayasaṅkhātaṃ chabbidhampi **vatthurūpaṃ** nāma, itaraṃ **avatthurūpaṃ**.
+
+21\. Pasādaviññattisaṅkhātaṃ sattavidhampi **dvārarūpaṃ** nāma, itaraṃ advārarūpaṃ.
+
+22\. Pasādabhāvajīvitasaṅkhātaṃ aṭṭhavidhampi **indriyarūpaṃ** nāma, itaraṃ **anindriyarūpaṃ**.
+
+23\. Pasādavisayasaṅkhātaṃ dvādasavidhampi **oḷārikarūpaṃ santikerūpaṃ, sappaṭigharūpañca,** itaraṃ **sukhumarūpaṃ dūrerūpaṃ appaṭigharūpañca**.
+
+24\. Kammajaṃ **upādinnarūpaṃ,** itaraṃ **anupādinnarūpaṃ**.
+
+25\. Rūpāyatanaṃ **sanidassanarūpaṃ,** itaraṃ **anidassanarūpaṃ**.
+
+26\. Cakkhādidvayaṃ asampattavasena, ghānādittayaṃ sampattavasenāti pañcavidhampi **gocaraggāhikarūpaṃ,** itaraṃ **agocaraggāhikarūpaṃ**.
+
+27\. Vaṇṇo gandho raso ojā bhūtacatukkañceti aṭṭhavidhampi **avinibbhogarūpaṃ,** itaraṃ **vinibbhogarūpaṃ**.
+
+28\. Iccevamaṭṭhavīsati-vidhampi ca vicakkhaṇā.
+
+Ajjhattikādibhedena, vibhajanti yathārahaṃ.
+
+*Ayamettha rūpavibhāgo.*
+
+#### Rūpasamuṭṭhānanayo
+
+29\. Kammaṃ cittaṃ utu āhāro ceti **cattāri rūpasamuṭṭhānāni** nāma.
+
+30\. Tattha kāmāvacaraṃ rūpāvacarañceti pañcavīsatividhampi kusalākusalakammamabhisaṅkhataṃ ajjhattikasantāne kammasamuṭṭhānarūpaṃ paṭisandhimupādāya khaṇe khaṇe samuṭṭhāpeti.
+
+31\. Arūpavipākadvipañcaviññāṇavajjitaṃ pañcasattatividhampi cittaṃ cittasamuṭṭhānarūpaṃ paṭhamabhavaṅgamupādāya jāyantameva samuṭṭhāpeti.
+
+32\. Tattha appanājavanaṃ iriyāpathampi sannāmeti.
+
+33\. Voṭṭhabbanakāmāvacarajavanābhiññā pana viññattimpi samuṭṭhāpenti.
+
+34\. Somanassajavanāni panettha terasa hasanampi janenti.
+
+35\. Sītuṇhotusamaññātā tejodhātu ṭhitippattāva utusamuṭṭhānarūpaṃ ajjhattañca bahiddhā ca yathārahaṃ samuṭṭhāpeti.
+
+36\. Ojāsaṅkhāto āhāro āhārasamuṭṭhānarūpaṃ ajjhoharaṇakāle ṭhānappattova samuṭṭhāpeti.
+
+37\. Tattha hadayaindriyarūpāni kammajāneva.
+
+38\. Viññattidvayaṃ cittajameva.
+
+39\. Saddo cittotujo.
+
+40\. Lahutādittayaṃ utucittāhārehi sambhoti.
+
+41\. Avinibbhogarūpāni ceva ākāsadhātu ca. Catūhi sambhūtāni.
+
+42\. Lakkhaṇarūpāni na kutoci jāyanti.
+
+43\. Aṭṭhārasa pannarasa, terasa dvādasāti ca.
+
+Kammacittotukāhāra-jāni honti yathākkamaṃ.
+
+44\. Jāyamānādirūpānaṃ, sabhāvattā hi kevalaṃ.
+
+Lakkhaṇāni na jāyanti, kehicīti pakāsitaṃ.
+
+*Ayamettha rūpasamuṭṭhānanayo.*
+
+#### Kalāpayojanā
+
+45\. Ekuppādā ekanirodhā ekanissayā sahavuttino **ekavīsati rūpakalāpā** nāma.
+
+46\. Tattha jīvitaṃ avinibbhogarūpañca cakkhunā saha cakkhudasakanti pavuccati. Tathā sotādīhi saddhiṃ sotadasakaṃ ghānadasakaṃ jivhādasakaṃ kāyadasakaṃ itthibhāvadasakaṃ pumbhāvadasakaṃ vatthudasakañceti yathākkamaṃ yojetabbaṃ. Avinibbhogarūpameva jīvitena saha jīvitanavakanti pavuccati. Ime **nava kammasamuṭṭhānakalāpā**.
+
+47\. Avinibbhogarūpaṃ pana suddhaṭṭhakaṃ, tadeva kāyaviññattiyā saha kāyaviññattinavakaṃ, vacīviññattisaddehi saha vacīviññattidasakaṃ, lahutādīhi saddhiṃ lahutādekādasakaṃ, kāyaviññattilahutādidvādasakaṃ, vacīviññattisaddalahutāditerasakañceti **cha cittasamuṭṭhānakalāpā**.
+
+48\. Suddhaṭṭhakaṃ saddanavakaṃ lahutādekādasakaṃ saddalahutādidvādasakañceti **cattāro utusamuṭṭhānakalāpā**.
+
+49\. Suddhaṭṭhakaṃ lahutādekādasakañceti **dveāhārasamuṭṭhānakalāpā**.
+
+50\. Tattha suddhaṭṭhakaṃ saddanavakañceti dve utusamuṭṭhānakalāpā bahiddhāpi labbhanti, avasesā pana sabbepi ajjhattikamevāti.
+
+51\. Kammacittotukāhāra-samuṭṭhānā yathākkamaṃ.
+
+Nava cha caturo dveti, kalāpā ekavīsati.
+
+Kalāpānaṃ pariccheda-lakkhaṇattā vicakkhaṇā; 
+Na kalāpaṅgamiccāhu, ākāsaṃ lakkhaṇāni ca.
+
+*Ayamettha kalāpayojanā.*
+
+#### Rūpapavattikkamo
+
+52\. Sabbānipi panetāni rūpāni kāmaloke yathārahaṃ anūnāni pavattiyaṃ upalabbhanti.
+
+53\. Paṭisandhiyaṃ pana saṃsedajānañceva opapātikānañca cakkhusotaghānajivhākāyabhāvavatthudasakasaṅkhātāni satta dasakāni pātubhavanti ukkaṭṭhavasena, omakavasena pana cakkhusotaghānabhāvadasakāni kadācipi na labbhanti, tasmā tesaṃ vasena kalāpahāni veditabbā.
+
+54\. Gabbhaseyyakasattānaṃ pana kāyabhāvavatthudasakasaṅkhātāni tīṇi dasakāni pātubhavanti, tatthāpi bhāvadasakaṃ kadāci na labbhati, tato paraṃ pavattikāle kamena cakkhudasakādīni ca pātubhavanti.
+
+55\. Iccevaṃ paṭisandhimupādāya kammasamuṭṭhānā, dutiyacittamupādāya cittasamuṭṭhānā, ṭhitikālamupādāya utusamuṭṭhānā, ojāpharaṇamupādāya āhārasamuṭṭhānā ceti catusamuṭṭhānarūpakalāpasantati kāmaloke dīpajālā viya, nadīsoto viya ca yāvatāyukamabbocchinnā pavattati.
+
+56\. Maraṇakāle pana cuticittoparisattarasamacittassa ṭhitikālamupādāya kammajarūpāni na uppajjanti, puretaramuppannāni ca kammajarūpāni cuticittasamakālameva pavattitvā nirujjhanti, tato paraṃ cittajāhārajarūpañca vocchijjati, tato paraṃ utusamuṭṭhānarūpaparamparā yāva matakaḷevarasaṅkhātā pavattanti.
+
+57\. Iccevaṃ matasattānaṃ, punadeva bhavantare.
+
+Paṭisandhimupādāya, tathā rūpaṃ pavattati.
+
+58\. Rūpaloke pana ghānajivhākāyabhāvadasakāni ca āhārajakalāpāni ca na labbhanti, tasmā tesaṃ paṭisandhikāle cakkhusotavatthuvasena tīṇi dasakāni jīvitanavakañceti cattāro kammasamuṭṭhānakalāpā, pavattiyaṃ cittotusamuṭṭhānā ca labbhanti.
+
+59\. Asaññasattānaṃ pana cakkhusotavatthusaddāpi na labbhanti, tathā sabbānipi cittajarūpāni, tasmā tesaṃ paṭisandhikāle jīvitanavakameva, pavattiyañca saddavajjitaṃ utusamuṭṭhānarūpaṃ atiricchati.
+
+60\. Iccevaṃ kāmarūpāsaññīsaṅkhātesu tīsu ṭhānesu paṭisandhipavattivasena duvidhā rūpappavatti veditabbā.
+
+61\. Aṭṭhavīsati kāmesu, honti tevīsa rūpisu.
+
+Sattaraseva saññīnaṃ, arūpe natthi kiñcipi.
+
+Saddo vikāro jaratā, maraṇañcopapattiyaṃ; 
+Na labbhanti pavatte tu, na kiñcipi na labbhati.
+
+*Ayamettha rūpapavattikkamo.*
+
+#### Nibbānabhedo
+
+62\. **Nibbānaṃ** pana lokuttarasaṅkhātaṃ catumaggañāṇena sacchikātabbaṃ maggaphalānamārammaṇabhūtaṃ vānasaṅkhātāya taṇhāya nikkhantattā nibbānanti pavuccati.
+
+63\. Tadetaṃ sabhāvato ekavidhampi saupādisesanibbānadhātu anupādisesanibbānadhātu ceti duvidhaṃ hoti kāraṇapariyāyena.
+
+64\. Tathā suññataṃ animittaṃ appaṇihitañceti tividhaṃ hoti ākārabhedena.
+
+65\. Padamaccutamaccantaṃ, asaṅkhatamanuttaraṃ.
+
+Nibbānamiti bhāsanti, vānamuttā mahesayo.
+
+Iti cittaṃ cetasikaṃ, rūpaṃ nibbānamiccapi; 
+Paramatthaṃ pakāsenti, catudhāva tathāgatā.
+
+*Iti abhidhammatthasaṅgahe rūpasaṅgahavibhāgo nāma*
+
+*Chaṭṭho paricchedo.*
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+1\. 𑀏𑀢𑁆𑀢𑀸𑀯𑀢𑀸 𑀯𑀺𑀪𑀢𑁆𑀢𑀸 𑀳𑀺, 𑀲𑀧𑁆𑀧𑀪𑁂𑀤𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀓𑀸.
+
+𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸, 𑀭𑀽𑀧𑀁 𑀤𑀸𑀦𑀺 𑀧𑀯𑀼𑀘𑁆𑀘𑀢𑀺.
+
+2\. 𑀲𑀫𑀼𑀤𑁆𑀤𑁂𑀲𑀸 𑀯𑀺𑀪𑀸𑀕𑀸 𑀘, 𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸 𑀓𑀮𑀸𑀧𑀢𑁄.
+
+𑀧𑀯𑀢𑁆𑀢𑀺𑀓𑁆𑀓𑀫𑀢𑁄 𑀘𑁂𑀢𑀺, 𑀧𑀜𑁆𑀘𑀥𑀸 𑀢𑀢𑁆𑀣 𑀲𑀗𑁆𑀕𑀳𑁄.
+
+#### 𑀭𑀽𑀧𑀲𑀫𑀼𑀤𑁆𑀤𑁂𑀲𑁄
+
+3\. 𑀘𑀢𑁆𑀢𑀸𑀭𑀺 𑀫𑀳𑀸𑀪𑀽𑀢𑀸𑀦𑀺, 𑀘𑀢𑀼𑀦𑁆𑀦𑀜𑁆𑀘 𑀫𑀳𑀸𑀪𑀽𑀢𑀸𑀦𑀁 𑀉𑀧𑀸𑀤𑀸𑀬𑀭𑀽𑀧𑀦𑁆𑀢𑀺 **𑀤𑀼𑀯𑀺𑀥𑀫𑁆𑀧𑁂𑀢𑀁 𑀭𑀽𑀧𑀁** 𑀏𑀓𑀸𑀤𑀲𑀯𑀺𑀥𑁂𑀦 𑀲𑀗𑁆𑀕𑀳𑀁 𑀕𑀘𑁆𑀙𑀢𑀺.
+
+4\. 𑀓𑀣𑀁? 𑀧𑀣𑀯𑀻𑀥𑀸𑀢𑀼 𑀆𑀧𑁄𑀥𑀸𑀢𑀼 𑀢𑁂𑀚𑁄𑀥𑀸𑀢𑀼 𑀯𑀸𑀬𑁄𑀥𑀸𑀢𑀼 **𑀪𑀽𑀢𑀭𑀽𑀧𑀁** 𑀦𑀸𑀫.
+
+5\. 𑀘𑀓𑁆𑀔𑀼 𑀲𑁄𑀢𑀁 𑀖𑀸𑀦𑀁 𑀚𑀺𑀯𑁆𑀳𑀸 𑀓𑀸𑀬𑁄 **𑀧𑀲𑀸𑀤𑀭𑀽𑀧𑀁** 𑀦𑀸𑀫.
+
+6\. 𑀭𑀽𑀧𑀁 𑀲𑀤𑁆𑀤𑁄 𑀕𑀦𑁆𑀥𑁄 𑀭𑀲𑁄 𑀆𑀧𑁄𑀥𑀸𑀢𑀼𑀯𑀺𑀯𑀚𑁆𑀚𑀺𑀢𑀁 𑀪𑀽𑀢𑀢𑁆𑀢𑀬𑀲𑀗𑁆𑀔𑀸𑀢𑀁 𑀨𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀁 **𑀕𑁄𑀘𑀭𑀭𑀽𑀧𑀁** 𑀦𑀸𑀫.
+
+7\. 𑀇𑀢𑁆𑀣𑀢𑁆𑀢𑀁 𑀧𑀼𑀭𑀺𑀲𑀢𑁆𑀢𑀁 **𑀪𑀸𑀯𑀭𑀽𑀧𑀁** 𑀦𑀸𑀫.
+
+8\. 𑀳𑀤𑀬𑀯𑀢𑁆𑀣𑀼 **𑀳𑀤𑀬𑀭𑀽𑀧𑀁** 𑀦𑀸𑀫.
+
+9\. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 **𑀚𑀻𑀯𑀺𑀢𑀭𑀽𑀧𑀁** 𑀦𑀸𑀫.
+
+10\. 𑀓𑀩𑀴𑀻𑀓𑀸𑀭𑁄 𑀆𑀳𑀸𑀭𑁄 **𑀆𑀳𑀸𑀭𑀭𑀽𑀧𑀁** 𑀦𑀸𑀫.
+
+11\. 𑀇𑀢𑀺 𑀘 𑀅𑀝𑁆𑀞𑀸𑀭𑀲𑀯𑀺𑀥𑀫𑁆𑀧𑁂𑀢𑀁 𑀭𑀽𑀧𑀁 𑀲𑀪𑀸𑀯𑀭𑀽𑀧𑀁 𑀲𑀮𑀓𑁆𑀔𑀡𑀭𑀽𑀧𑀁 𑀦𑀺𑀧𑁆𑀨𑀦𑁆𑀦𑀭𑀽𑀧𑀁 𑀭𑀽𑀧𑀭𑀽𑀧𑀁 𑀲𑀫𑁆𑀫𑀲𑀦𑀭𑀽𑀧𑀦𑁆𑀢𑀺 𑀘 𑀲𑀗𑁆𑀕𑀳𑀁 𑀕𑀘𑁆𑀙𑀢𑀺.
+
+12\. 𑀆𑀓𑀸𑀲𑀥𑀸𑀢𑀼 **𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑀭𑀽𑀧𑀁** 𑀦𑀸𑀫.
+
+13\. 𑀓𑀸𑀬𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺 𑀯𑀘𑀻𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺 **𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀭𑀽𑀧𑀁** 𑀦𑀸𑀫.
+
+14\. 𑀭𑀽𑀧𑀲𑁆𑀲 𑀮𑀳𑀼𑀢𑀸 𑀫𑀼𑀤𑀼𑀢𑀸 𑀓𑀫𑁆𑀫𑀜𑁆𑀜𑀢𑀸 𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀤𑁆𑀯𑀬𑀁 **𑀯𑀺𑀓𑀸𑀭𑀭𑀽𑀧𑀁** 𑀦𑀸𑀫.
+
+15\. 𑀭𑀽𑀧𑀲𑁆𑀲 𑀉𑀧𑀘𑀬𑁄 𑀲𑀦𑁆𑀢𑀢𑀺 𑀚𑀭𑀢𑀸 𑀅𑀦𑀺𑀘𑁆𑀘𑀢𑀸 **𑀮𑀓𑁆𑀔𑀡𑀭𑀽𑀧𑀁** 𑀦𑀸𑀫.
+
+16\. 𑀚𑀸𑀢𑀺𑀭𑀽𑀧𑀫𑁂𑀯 𑀧𑀦𑁂𑀢𑁆𑀣 𑀉𑀧𑀘𑀬𑀲𑀦𑁆𑀢𑀢𑀺𑀦𑀸𑀫𑁂𑀦 𑀧𑀯𑀼𑀘𑁆𑀘𑀢𑀻𑀢𑀺 𑀏𑀓𑀸𑀤𑀲𑀯𑀺𑀥𑀫𑁆𑀧𑁂𑀢𑀁 𑀭𑀽𑀧𑀁 𑀅𑀝𑁆𑀞𑀯𑀻𑀲𑀢𑀺𑀯𑀺𑀥𑀁 𑀳𑁄𑀢𑀺 𑀲𑀭𑀽𑀧𑀯𑀲𑁂𑀦.
+
+17\. 𑀓𑀣𑀁 –
+
+𑀪𑀽𑀢𑀧𑁆𑀧𑀲𑀸𑀤𑀯𑀺𑀲𑀬𑀸, 𑀪𑀸𑀯𑁄 𑀳𑀤𑀬𑀫𑀺𑀘𑁆𑀘𑀧𑀺; 
+𑀚𑀻𑀯𑀺𑀢𑀸𑀳𑀸𑀭𑀭𑀽𑀧𑁂𑀳𑀺, 𑀅𑀝𑁆𑀞𑀸𑀭𑀲𑀯𑀺𑀥𑀁 𑀢𑀣𑀸.
+
+𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁄 𑀘 𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺, 𑀯𑀺𑀓𑀸𑀭𑁄 𑀮𑀓𑁆𑀔𑀡𑀦𑁆𑀢𑀺 𑀘; 
+𑀅𑀦𑀺𑀧𑁆𑀨𑀦𑁆𑀦𑀸 𑀤𑀲 𑀘𑁂𑀢𑀺, 𑀅𑀝𑁆𑀞𑀯𑀻𑀲𑀯𑀺𑀥𑀁 𑀪𑀯𑁂.
+
+*𑀅𑀬𑀫𑁂𑀢𑁆𑀣 𑀭𑀽𑀧𑀲𑀫𑀼𑀤𑁆𑀤𑁂𑀲𑁄.*
+
+#### 𑀭𑀽𑀧𑀯𑀺𑀪𑀸𑀕𑁄
+
+18\. 𑀲𑀩𑁆𑀩𑀜𑁆𑀘 𑀧𑀦𑁂𑀢𑀁 𑀭𑀽𑀧𑀁 𑀅𑀳𑁂𑀢𑀼𑀓𑀁 𑀲𑀧𑁆𑀧𑀘𑁆𑀘𑀬𑀁 𑀲𑀸𑀲𑀯𑀁 𑀲𑀗𑁆𑀔𑀢𑀁 𑀮𑁄𑀓𑀺𑀬𑀁 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁 𑀅𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀅𑀧𑁆𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀫𑁂𑀯𑀸𑀢𑀺 𑀏𑀓𑀯𑀺𑀥𑀫𑁆𑀧𑀺 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀺𑀓𑀩𑀸𑀳𑀺𑀭𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀩𑀳𑀼𑀥𑀸 𑀪𑁂𑀤𑀁 𑀕𑀘𑁆𑀙𑀢𑀺.
+
+19\. 𑀓𑀣𑀁? 𑀧𑀲𑀸𑀤𑀲𑀗𑁆𑀔𑀸𑀢𑀁 𑀧𑀜𑁆𑀘𑀯𑀺𑀥𑀫𑁆𑀧𑀺 **𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀺𑀓𑀭𑀽𑀧𑀁** 𑀦𑀸𑀫, 𑀇𑀢𑀭𑀁 **𑀩𑀸𑀳𑀺𑀭𑀭𑀽𑀧𑀁**.
+
+20\. 𑀧𑀲𑀸𑀤𑀳𑀤𑀬𑀲𑀗𑁆𑀔𑀸𑀢𑀁 𑀙𑀩𑁆𑀩𑀺𑀥𑀫𑁆𑀧𑀺 **𑀯𑀢𑁆𑀣𑀼𑀭𑀽𑀧𑀁** 𑀦𑀸𑀫, 𑀇𑀢𑀭𑀁 **𑀅𑀯𑀢𑁆𑀣𑀼𑀭𑀽𑀧𑀁**.
+
+21\. 𑀧𑀲𑀸𑀤𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀲𑀗𑁆𑀔𑀸𑀢𑀁 𑀲𑀢𑁆𑀢𑀯𑀺𑀥𑀫𑁆𑀧𑀺 **𑀤𑁆𑀯𑀸𑀭𑀭𑀽𑀧𑀁** 𑀦𑀸𑀫, 𑀇𑀢𑀭𑀁 𑀅𑀤𑁆𑀯𑀸𑀭𑀭𑀽𑀧𑀁.
+
+22\. 𑀧𑀲𑀸𑀤𑀪𑀸𑀯𑀚𑀻𑀯𑀺𑀢𑀲𑀗𑁆𑀔𑀸𑀢𑀁 𑀅𑀝𑁆𑀞𑀯𑀺𑀥𑀫𑁆𑀧𑀺 **𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀭𑀽𑀧𑀁** 𑀦𑀸𑀫, 𑀇𑀢𑀭𑀁 **𑀅𑀦𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀭𑀽𑀧𑀁**.
+
+23\. 𑀧𑀲𑀸𑀤𑀯𑀺𑀲𑀬𑀲𑀗𑁆𑀔𑀸𑀢𑀁 𑀤𑁆𑀯𑀸𑀤𑀲𑀯𑀺𑀥𑀫𑁆𑀧𑀺 **𑀑𑀴𑀸𑀭𑀺𑀓𑀭𑀽𑀧𑀁 𑀲𑀦𑁆𑀢𑀺𑀓𑁂𑀭𑀽𑀧𑀁, 𑀲𑀧𑁆𑀧𑀝𑀺𑀖𑀭𑀽𑀧𑀜𑁆𑀘,** 𑀇𑀢𑀭𑀁 **𑀲𑀼𑀔𑀼𑀫𑀭𑀽𑀧𑀁 𑀤𑀽𑀭𑁂𑀭𑀽𑀧𑀁 𑀅𑀧𑁆𑀧𑀝𑀺𑀖𑀭𑀽𑀧𑀜𑁆𑀘**.
+
+24\. 𑀓𑀫𑁆𑀫𑀚𑀁 **𑀉𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀭𑀽𑀧𑀁,** 𑀇𑀢𑀭𑀁 **𑀅𑀦𑀼𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀭𑀽𑀧𑀁**.
+
+25\. 𑀭𑀽𑀧𑀸𑀬𑀢𑀦𑀁 **𑀲𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀭𑀽𑀧𑀁,** 𑀇𑀢𑀭𑀁 **𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀭𑀽𑀧𑀁**.
+
+26\. 𑀘𑀓𑁆𑀔𑀸𑀤𑀺𑀤𑁆𑀯𑀬𑀁 𑀅𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀯𑀲𑁂𑀦, 𑀖𑀸𑀦𑀸𑀤𑀺𑀢𑁆𑀢𑀬𑀁 𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀯𑀲𑁂𑀦𑀸𑀢𑀺 𑀧𑀜𑁆𑀘𑀯𑀺𑀥𑀫𑁆𑀧𑀺 **𑀕𑁄𑀘𑀭𑀕𑁆𑀕𑀸𑀳𑀺𑀓𑀭𑀽𑀧𑀁,** 𑀇𑀢𑀭𑀁 **𑀅𑀕𑁄𑀘𑀭𑀕𑁆𑀕𑀸𑀳𑀺𑀓𑀭𑀽𑀧𑀁**.
+
+27\. 𑀯𑀡𑁆𑀡𑁄 𑀕𑀦𑁆𑀥𑁄 𑀭𑀲𑁄 𑀑𑀚𑀸 𑀪𑀽𑀢𑀘𑀢𑀼𑀓𑁆𑀓𑀜𑁆𑀘𑁂𑀢𑀺 𑀅𑀝𑁆𑀞𑀯𑀺𑀥𑀫𑁆𑀧𑀺 **𑀅𑀯𑀺𑀦𑀺𑀩𑁆𑀪𑁄𑀕𑀭𑀽𑀧𑀁,** 𑀇𑀢𑀭𑀁 **𑀯𑀺𑀦𑀺𑀩𑁆𑀪𑁄𑀕𑀭𑀽𑀧𑀁**.
+
+28\. 𑀇𑀘𑁆𑀘𑁂𑀯𑀫𑀝𑁆𑀞𑀯𑀻𑀲𑀢𑀺-𑀯𑀺𑀥𑀫𑁆𑀧𑀺 𑀘 𑀯𑀺𑀘𑀓𑁆𑀔𑀡𑀸.
+
+𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀺𑀓𑀸𑀤𑀺𑀪𑁂𑀤𑁂𑀦, 𑀯𑀺𑀪𑀚𑀦𑁆𑀢𑀺 𑀬𑀣𑀸𑀭𑀳𑀁.
+
+*𑀅𑀬𑀫𑁂𑀢𑁆𑀣 𑀭𑀽𑀧𑀯𑀺𑀪𑀸𑀕𑁄.*
+
+#### 𑀭𑀽𑀧𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀦𑀬𑁄
+
+29\. 𑀓𑀫𑁆𑀫𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀢𑀼 𑀆𑀳𑀸𑀭𑁄 𑀘𑁂𑀢𑀺 **𑀘𑀢𑁆𑀢𑀸𑀭𑀺 𑀭𑀽𑀧𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀺** 𑀦𑀸𑀫.
+
+30\. 𑀢𑀢𑁆𑀣 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀜𑁆𑀘𑁂𑀢𑀺 𑀧𑀜𑁆𑀘𑀯𑀻𑀲𑀢𑀺𑀯𑀺𑀥𑀫𑁆𑀧𑀺 𑀓𑀼𑀲𑀮𑀸𑀓𑀼𑀲𑀮𑀓𑀫𑁆𑀫𑀫𑀪𑀺𑀲𑀗𑁆𑀔𑀢𑀁 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀺𑀓𑀲𑀦𑁆𑀢𑀸𑀦𑁂 𑀓𑀫𑁆𑀫𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀭𑀽𑀧𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀫𑀼𑀧𑀸𑀤𑀸𑀬 𑀔𑀡𑁂 𑀔𑀡𑁂 𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀧𑁂𑀢𑀺.
+
+31\. 𑀅𑀭𑀽𑀧𑀯𑀺𑀧𑀸𑀓𑀤𑁆𑀯𑀺𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀯𑀚𑁆𑀚𑀺𑀢𑀁 𑀧𑀜𑁆𑀘𑀲𑀢𑁆𑀢𑀢𑀺𑀯𑀺𑀥𑀫𑁆𑀧𑀺 𑀘𑀺𑀢𑁆𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀭𑀽𑀧𑀁 𑀧𑀞𑀫𑀪𑀯𑀗𑁆𑀕𑀫𑀼𑀧𑀸𑀤𑀸𑀬 𑀚𑀸𑀬𑀦𑁆𑀢𑀫𑁂𑀯 𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀧𑁂𑀢𑀺.
+
+32\. 𑀢𑀢𑁆𑀣 𑀅𑀧𑁆𑀧𑀦𑀸𑀚𑀯𑀦𑀁 𑀇𑀭𑀺𑀬𑀸𑀧𑀣𑀫𑁆𑀧𑀺 𑀲𑀦𑁆𑀦𑀸𑀫𑁂𑀢𑀺.
+
+33\. 𑀯𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀦𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀚𑀯𑀦𑀸𑀪𑀺𑀜𑁆𑀜𑀸 𑀧𑀦 𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀫𑁆𑀧𑀺 𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀧𑁂𑀦𑁆𑀢𑀺.
+
+34\. 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀚𑀯𑀦𑀸𑀦𑀺 𑀧𑀦𑁂𑀢𑁆𑀣 𑀢𑁂𑀭𑀲 𑀳𑀲𑀦𑀫𑁆𑀧𑀺 𑀚𑀦𑁂𑀦𑁆𑀢𑀺.
+
+35\. 𑀲𑀻𑀢𑀼𑀡𑁆𑀳𑁄𑀢𑀼𑀲𑀫𑀜𑁆𑀜𑀸𑀢𑀸 𑀢𑁂𑀚𑁄𑀥𑀸𑀢𑀼 𑀞𑀺𑀢𑀺𑀧𑁆𑀧𑀢𑁆𑀢𑀸𑀯 𑀉𑀢𑀼𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀭𑀽𑀧𑀁 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀜𑁆𑀘 𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀘 𑀬𑀣𑀸𑀭𑀳𑀁 𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀧𑁂𑀢𑀺.
+
+36\. 𑀑𑀚𑀸𑀲𑀗𑁆𑀔𑀸𑀢𑁄 𑀆𑀳𑀸𑀭𑁄 𑀆𑀳𑀸𑀭𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀭𑀽𑀧𑀁 𑀅𑀚𑁆𑀛𑁄𑀳𑀭𑀡𑀓𑀸𑀮𑁂 𑀞𑀸𑀦𑀧𑁆𑀧𑀢𑁆𑀢𑁄𑀯 𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀧𑁂𑀢𑀺.
+
+37\. 𑀢𑀢𑁆𑀣 𑀳𑀤𑀬𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀭𑀽𑀧𑀸𑀦𑀺 𑀓𑀫𑁆𑀫𑀚𑀸𑀦𑁂𑀯.
+
+38\. 𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀤𑁆𑀯𑀬𑀁 𑀘𑀺𑀢𑁆𑀢𑀚𑀫𑁂𑀯.
+
+39\. 𑀲𑀤𑁆𑀤𑁄 𑀘𑀺𑀢𑁆𑀢𑁄𑀢𑀼𑀚𑁄.
+
+40\. 𑀮𑀳𑀼𑀢𑀸𑀤𑀺𑀢𑁆𑀢𑀬𑀁 𑀉𑀢𑀼𑀘𑀺𑀢𑁆𑀢𑀸𑀳𑀸𑀭𑁂𑀳𑀺 𑀲𑀫𑁆𑀪𑁄𑀢𑀺.
+
+41\. 𑀅𑀯𑀺𑀦𑀺𑀩𑁆𑀪𑁄𑀕𑀭𑀽𑀧𑀸𑀦𑀺 𑀘𑁂𑀯 𑀆𑀓𑀸𑀲𑀥𑀸𑀢𑀼 𑀘. 𑀘𑀢𑀽𑀳𑀺 𑀲𑀫𑁆𑀪𑀽𑀢𑀸𑀦𑀺.
+
+42\. 𑀮𑀓𑁆𑀔𑀡𑀭𑀽𑀧𑀸𑀦𑀺 𑀦 𑀓𑀼𑀢𑁄𑀘𑀺 𑀚𑀸𑀬𑀦𑁆𑀢𑀺.
+
+43\. 𑀅𑀝𑁆𑀞𑀸𑀭𑀲 𑀧𑀦𑁆𑀦𑀭𑀲, 𑀢𑁂𑀭𑀲 𑀤𑁆𑀯𑀸𑀤𑀲𑀸𑀢𑀺 𑀘.
+
+𑀓𑀫𑁆𑀫𑀘𑀺𑀢𑁆𑀢𑁄𑀢𑀼𑀓𑀸𑀳𑀸𑀭-𑀚𑀸𑀦𑀺 𑀳𑁄𑀦𑁆𑀢𑀺 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁.
+
+44\. 𑀚𑀸𑀬𑀫𑀸𑀦𑀸𑀤𑀺𑀭𑀽𑀧𑀸𑀦𑀁, 𑀲𑀪𑀸𑀯𑀢𑁆𑀢𑀸 𑀳𑀺 𑀓𑁂𑀯𑀮𑀁.
+
+𑀮𑀓𑁆𑀔𑀡𑀸𑀦𑀺 𑀦 𑀚𑀸𑀬𑀦𑁆𑀢𑀺, 𑀓𑁂𑀳𑀺𑀘𑀻𑀢𑀺 𑀧𑀓𑀸𑀲𑀺𑀢𑀁.
+
+*𑀅𑀬𑀫𑁂𑀢𑁆𑀣 𑀭𑀽𑀧𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀦𑀬𑁄.*
+
+#### 𑀓𑀮𑀸𑀧𑀬𑁄𑀚𑀦𑀸
+
+45\. 𑀏𑀓𑀼𑀧𑁆𑀧𑀸𑀤𑀸 𑀏𑀓𑀦𑀺𑀭𑁄𑀥𑀸 𑀏𑀓𑀦𑀺𑀲𑁆𑀲𑀬𑀸 𑀲𑀳𑀯𑀼𑀢𑁆𑀢𑀺𑀦𑁄 **𑀏𑀓𑀯𑀻𑀲𑀢𑀺 𑀭𑀽𑀧𑀓𑀮𑀸𑀧𑀸** 𑀦𑀸𑀫.
+
+46\. 𑀢𑀢𑁆𑀣 𑀚𑀻𑀯𑀺𑀢𑀁 𑀅𑀯𑀺𑀦𑀺𑀩𑁆𑀪𑁄𑀕𑀭𑀽𑀧𑀜𑁆𑀘 𑀘𑀓𑁆𑀔𑀼𑀦𑀸 𑀲𑀳 𑀘𑀓𑁆𑀔𑀼𑀤𑀲𑀓𑀦𑁆𑀢𑀺 𑀧𑀯𑀼𑀘𑁆𑀘𑀢𑀺. 𑀢𑀣𑀸 𑀲𑁄𑀢𑀸𑀤𑀻𑀳𑀺 𑀲𑀤𑁆𑀥𑀺𑀁 𑀲𑁄𑀢𑀤𑀲𑀓𑀁 𑀖𑀸𑀦𑀤𑀲𑀓𑀁 𑀚𑀺𑀯𑁆𑀳𑀸𑀤𑀲𑀓𑀁 𑀓𑀸𑀬𑀤𑀲𑀓𑀁 𑀇𑀢𑁆𑀣𑀺𑀪𑀸𑀯𑀤𑀲𑀓𑀁 𑀧𑀼𑀫𑁆𑀪𑀸𑀯𑀤𑀲𑀓𑀁 𑀯𑀢𑁆𑀣𑀼𑀤𑀲𑀓𑀜𑁆𑀘𑁂𑀢𑀺 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁 𑀬𑁄𑀚𑁂𑀢𑀩𑁆𑀩𑀁. 𑀅𑀯𑀺𑀦𑀺𑀩𑁆𑀪𑁄𑀕𑀭𑀽𑀧𑀫𑁂𑀯 𑀚𑀻𑀯𑀺𑀢𑁂𑀦 𑀲𑀳 𑀚𑀻𑀯𑀺𑀢𑀦𑀯𑀓𑀦𑁆𑀢𑀺 𑀧𑀯𑀼𑀘𑁆𑀘𑀢𑀺. 𑀇𑀫𑁂 **𑀦𑀯 𑀓𑀫𑁆𑀫𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀓𑀮𑀸𑀧𑀸**.
+
+47\. 𑀅𑀯𑀺𑀦𑀺𑀩𑁆𑀪𑁄𑀕𑀭𑀽𑀧𑀁 𑀧𑀦 𑀲𑀼𑀤𑁆𑀥𑀝𑁆𑀞𑀓𑀁, 𑀢𑀤𑁂𑀯 𑀓𑀸𑀬𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀬𑀸 𑀲𑀳 𑀓𑀸𑀬𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀦𑀯𑀓𑀁, 𑀯𑀘𑀻𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀲𑀤𑁆𑀤𑁂𑀳𑀺 𑀲𑀳 𑀯𑀘𑀻𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀤𑀲𑀓𑀁, 𑀮𑀳𑀼𑀢𑀸𑀤𑀻𑀳𑀺 𑀲𑀤𑁆𑀥𑀺𑀁 𑀮𑀳𑀼𑀢𑀸𑀤𑁂𑀓𑀸𑀤𑀲𑀓𑀁, 𑀓𑀸𑀬𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀮𑀳𑀼𑀢𑀸𑀤𑀺𑀤𑁆𑀯𑀸𑀤𑀲𑀓𑀁, 𑀯𑀘𑀻𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀲𑀤𑁆𑀤𑀮𑀳𑀼𑀢𑀸𑀤𑀺𑀢𑁂𑀭𑀲𑀓𑀜𑁆𑀘𑁂𑀢𑀺 **𑀙 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀓𑀮𑀸𑀧𑀸**.
+
+48\. 𑀲𑀼𑀤𑁆𑀥𑀝𑁆𑀞𑀓𑀁 𑀲𑀤𑁆𑀤𑀦𑀯𑀓𑀁 𑀮𑀳𑀼𑀢𑀸𑀤𑁂𑀓𑀸𑀤𑀲𑀓𑀁 𑀲𑀤𑁆𑀤𑀮𑀳𑀼𑀢𑀸𑀤𑀺𑀤𑁆𑀯𑀸𑀤𑀲𑀓𑀜𑁆𑀘𑁂𑀢𑀺 **𑀘𑀢𑁆𑀢𑀸𑀭𑁄 𑀉𑀢𑀼𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀓𑀮𑀸𑀧𑀸**.
+
+49\. 𑀲𑀼𑀤𑁆𑀥𑀝𑁆𑀞𑀓𑀁 𑀮𑀳𑀼𑀢𑀸𑀤𑁂𑀓𑀸𑀤𑀲𑀓𑀜𑁆𑀘𑁂𑀢𑀺 **𑀤𑁆𑀯𑁂𑀆𑀳𑀸𑀭𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀓𑀮𑀸𑀧𑀸**.
+
+50\. 𑀢𑀢𑁆𑀣 𑀲𑀼𑀤𑁆𑀥𑀝𑁆𑀞𑀓𑀁 𑀲𑀤𑁆𑀤𑀦𑀯𑀓𑀜𑁆𑀘𑁂𑀢𑀺 𑀤𑁆𑀯𑁂 𑀉𑀢𑀼𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀓𑀮𑀸𑀧𑀸 𑀩𑀳𑀺𑀤𑁆𑀥𑀸𑀧𑀺 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀺, 𑀅𑀯𑀲𑁂𑀲𑀸 𑀧𑀦 𑀲𑀩𑁆𑀩𑁂𑀧𑀺 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀺𑀓𑀫𑁂𑀯𑀸𑀢𑀺.
+
+51\. 𑀓𑀫𑁆𑀫𑀘𑀺𑀢𑁆𑀢𑁄𑀢𑀼𑀓𑀸𑀳𑀸𑀭-𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁.
+
+𑀦𑀯 𑀙 𑀘𑀢𑀼𑀭𑁄 𑀤𑁆𑀯𑁂𑀢𑀺, 𑀓𑀮𑀸𑀧𑀸 𑀏𑀓𑀯𑀻𑀲𑀢𑀺.
+
+𑀓𑀮𑀸𑀧𑀸𑀦𑀁 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤-𑀮𑀓𑁆𑀔𑀡𑀢𑁆𑀢𑀸 𑀯𑀺𑀘𑀓𑁆𑀔𑀡𑀸; 
+𑀦 𑀓𑀮𑀸𑀧𑀗𑁆𑀕𑀫𑀺𑀘𑁆𑀘𑀸𑀳𑀼, 𑀆𑀓𑀸𑀲𑀁 𑀮𑀓𑁆𑀔𑀡𑀸𑀦𑀺 𑀘.
+
+*𑀅𑀬𑀫𑁂𑀢𑁆𑀣 𑀓𑀮𑀸𑀧𑀬𑁄𑀚𑀦𑀸.*
+
+#### 𑀭𑀽𑀧𑀧𑀯𑀢𑁆𑀢𑀺𑀓𑁆𑀓𑀫𑁄
+
+52\. 𑀲𑀩𑁆𑀩𑀸𑀦𑀺𑀧𑀺 𑀧𑀦𑁂𑀢𑀸𑀦𑀺 𑀭𑀽𑀧𑀸𑀦𑀺 𑀓𑀸𑀫𑀮𑁄𑀓𑁂 𑀬𑀣𑀸𑀭𑀳𑀁 𑀅𑀦𑀽𑀦𑀸𑀦𑀺 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁 𑀉𑀧𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀺.
+
+53\. 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀁 𑀧𑀦 𑀲𑀁𑀲𑁂𑀤𑀚𑀸𑀦𑀜𑁆𑀘𑁂𑀯 𑀑𑀧𑀧𑀸𑀢𑀺𑀓𑀸𑀦𑀜𑁆𑀘 𑀘𑀓𑁆𑀔𑀼𑀲𑁄𑀢𑀖𑀸𑀦𑀚𑀺𑀯𑁆𑀳𑀸𑀓𑀸𑀬𑀪𑀸𑀯𑀯𑀢𑁆𑀣𑀼𑀤𑀲𑀓𑀲𑀗𑁆𑀔𑀸𑀢𑀸𑀦𑀺 𑀲𑀢𑁆𑀢 𑀤𑀲𑀓𑀸𑀦𑀺 𑀧𑀸𑀢𑀼𑀪𑀯𑀦𑁆𑀢𑀺 𑀉𑀓𑁆𑀓𑀝𑁆𑀞𑀯𑀲𑁂𑀦, 𑀑𑀫𑀓𑀯𑀲𑁂𑀦 𑀧𑀦 𑀘𑀓𑁆𑀔𑀼𑀲𑁄𑀢𑀖𑀸𑀦𑀪𑀸𑀯𑀤𑀲𑀓𑀸𑀦𑀺 𑀓𑀤𑀸𑀘𑀺𑀧𑀺 𑀦 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀺, 𑀢𑀲𑁆𑀫𑀸 𑀢𑁂𑀲𑀁 𑀯𑀲𑁂𑀦 𑀓𑀮𑀸𑀧𑀳𑀸𑀦𑀺 𑀯𑁂𑀤𑀺𑀢𑀩𑁆𑀩𑀸.
+
+54\. 𑀕𑀩𑁆𑀪𑀲𑁂𑀬𑁆𑀬𑀓𑀲𑀢𑁆𑀢𑀸𑀦𑀁 𑀧𑀦 𑀓𑀸𑀬𑀪𑀸𑀯𑀯𑀢𑁆𑀣𑀼𑀤𑀲𑀓𑀲𑀗𑁆𑀔𑀸𑀢𑀸𑀦𑀺 𑀢𑀻𑀡𑀺 𑀤𑀲𑀓𑀸𑀦𑀺 𑀧𑀸𑀢𑀼𑀪𑀯𑀦𑁆𑀢𑀺, 𑀢𑀢𑁆𑀣𑀸𑀧𑀺 𑀪𑀸𑀯𑀤𑀲𑀓𑀁 𑀓𑀤𑀸𑀘𑀺 𑀦 𑀮𑀩𑁆𑀪𑀢𑀺, 𑀢𑀢𑁄 𑀧𑀭𑀁 𑀧𑀯𑀢𑁆𑀢𑀺𑀓𑀸𑀮𑁂 𑀓𑀫𑁂𑀦 𑀘𑀓𑁆𑀔𑀼𑀤𑀲𑀓𑀸𑀤𑀻𑀦𑀺 𑀘 𑀧𑀸𑀢𑀼𑀪𑀯𑀦𑁆𑀢𑀺.
+
+55\. 𑀇𑀘𑁆𑀘𑁂𑀯𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀫𑀼𑀧𑀸𑀤𑀸𑀬 𑀓𑀫𑁆𑀫𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸, 𑀤𑀼𑀢𑀺𑀬𑀘𑀺𑀢𑁆𑀢𑀫𑀼𑀧𑀸𑀤𑀸𑀬 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸, 𑀞𑀺𑀢𑀺𑀓𑀸𑀮𑀫𑀼𑀧𑀸𑀤𑀸𑀬 𑀉𑀢𑀼𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸, 𑀑𑀚𑀸𑀨𑀭𑀡𑀫𑀼𑀧𑀸𑀤𑀸𑀬 𑀆𑀳𑀸𑀭𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸 𑀘𑁂𑀢𑀺 𑀘𑀢𑀼𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀭𑀽𑀧𑀓𑀮𑀸𑀧𑀲𑀦𑁆𑀢𑀢𑀺 𑀓𑀸𑀫𑀮𑁄𑀓𑁂 𑀤𑀻𑀧𑀚𑀸𑀮𑀸 𑀯𑀺𑀬, 𑀦𑀤𑀻𑀲𑁄𑀢𑁄 𑀯𑀺𑀬 𑀘 𑀬𑀸𑀯𑀢𑀸𑀬𑀼𑀓𑀫𑀩𑁆𑀩𑁄𑀘𑁆𑀙𑀺𑀦𑁆𑀦𑀸 𑀧𑀯𑀢𑁆𑀢𑀢𑀺.
+
+56\. 𑀫𑀭𑀡𑀓𑀸𑀮𑁂 𑀧𑀦 𑀘𑀼𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑁄𑀧𑀭𑀺𑀲𑀢𑁆𑀢𑀭𑀲𑀫𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀞𑀺𑀢𑀺𑀓𑀸𑀮𑀫𑀼𑀧𑀸𑀤𑀸𑀬 𑀓𑀫𑁆𑀫𑀚𑀭𑀽𑀧𑀸𑀦𑀺 𑀦 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑁆𑀢𑀺, 𑀧𑀼𑀭𑁂𑀢𑀭𑀫𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀦𑀺 𑀘 𑀓𑀫𑁆𑀫𑀚𑀭𑀽𑀧𑀸𑀦𑀺 𑀘𑀼𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀓𑀸𑀮𑀫𑁂𑀯 𑀧𑀯𑀢𑁆𑀢𑀺𑀢𑁆𑀯𑀸 𑀦𑀺𑀭𑀼𑀚𑁆𑀛𑀦𑁆𑀢𑀺, 𑀢𑀢𑁄 𑀧𑀭𑀁 𑀘𑀺𑀢𑁆𑀢𑀚𑀸𑀳𑀸𑀭𑀚𑀭𑀽𑀧𑀜𑁆𑀘 𑀯𑁄𑀘𑁆𑀙𑀺𑀚𑁆𑀚𑀢𑀺, 𑀢𑀢𑁄 𑀧𑀭𑀁 𑀉𑀢𑀼𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀭𑀽𑀧𑀧𑀭𑀫𑁆𑀧𑀭𑀸 𑀬𑀸𑀯 𑀫𑀢𑀓𑀴𑁂𑀯𑀭𑀲𑀗𑁆𑀔𑀸𑀢𑀸 𑀧𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺.
+
+57\. 𑀇𑀘𑁆𑀘𑁂𑀯𑀁 𑀫𑀢𑀲𑀢𑁆𑀢𑀸𑀦𑀁, 𑀧𑀼𑀦𑀤𑁂𑀯 𑀪𑀯𑀦𑁆𑀢𑀭𑁂.
+
+𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀫𑀼𑀧𑀸𑀤𑀸𑀬, 𑀢𑀣𑀸 𑀭𑀽𑀧𑀁 𑀧𑀯𑀢𑁆𑀢𑀢𑀺.
+
+58\. 𑀭𑀽𑀧𑀮𑁄𑀓𑁂 𑀧𑀦 𑀖𑀸𑀦𑀚𑀺𑀯𑁆𑀳𑀸𑀓𑀸𑀬𑀪𑀸𑀯𑀤𑀲𑀓𑀸𑀦𑀺 𑀘 𑀆𑀳𑀸𑀭𑀚𑀓𑀮𑀸𑀧𑀸𑀦𑀺 𑀘 𑀦 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀺, 𑀢𑀲𑁆𑀫𑀸 𑀢𑁂𑀲𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑀸𑀮𑁂 𑀘𑀓𑁆𑀔𑀼𑀲𑁄𑀢𑀯𑀢𑁆𑀣𑀼𑀯𑀲𑁂𑀦 𑀢𑀻𑀡𑀺 𑀤𑀲𑀓𑀸𑀦𑀺 𑀚𑀻𑀯𑀺𑀢𑀦𑀯𑀓𑀜𑁆𑀘𑁂𑀢𑀺 𑀘𑀢𑁆𑀢𑀸𑀭𑁄 𑀓𑀫𑁆𑀫𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀓𑀮𑀸𑀧𑀸, 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁 𑀘𑀺𑀢𑁆𑀢𑁄𑀢𑀼𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸 𑀘 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀺.
+
+59\. 𑀅𑀲𑀜𑁆𑀜𑀲𑀢𑁆𑀢𑀸𑀦𑀁 𑀧𑀦 𑀘𑀓𑁆𑀔𑀼𑀲𑁄𑀢𑀯𑀢𑁆𑀣𑀼𑀲𑀤𑁆𑀤𑀸𑀧𑀺 𑀦 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀺, 𑀢𑀣𑀸 𑀲𑀩𑁆𑀩𑀸𑀦𑀺𑀧𑀺 𑀘𑀺𑀢𑁆𑀢𑀚𑀭𑀽𑀧𑀸𑀦𑀺, 𑀢𑀲𑁆𑀫𑀸 𑀢𑁂𑀲𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑀸𑀮𑁂 𑀚𑀻𑀯𑀺𑀢𑀦𑀯𑀓𑀫𑁂𑀯, 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀜𑁆𑀘 𑀲𑀤𑁆𑀤𑀯𑀚𑁆𑀚𑀺𑀢𑀁 𑀉𑀢𑀼𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀭𑀽𑀧𑀁 𑀅𑀢𑀺𑀭𑀺𑀘𑁆𑀙𑀢𑀺.
+
+60\. 𑀇𑀘𑁆𑀘𑁂𑀯𑀁 𑀓𑀸𑀫𑀭𑀽𑀧𑀸𑀲𑀜𑁆𑀜𑀻𑀲𑀗𑁆𑀔𑀸𑀢𑁂𑀲𑀼 𑀢𑀻𑀲𑀼 𑀞𑀸𑀦𑁂𑀲𑀼 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀧𑀯𑀢𑁆𑀢𑀺𑀯𑀲𑁂𑀦 𑀤𑀼𑀯𑀺𑀥𑀸 𑀭𑀽𑀧𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺 𑀯𑁂𑀤𑀺𑀢𑀩𑁆𑀩𑀸.
+
+61\. 𑀅𑀝𑁆𑀞𑀯𑀻𑀲𑀢𑀺 𑀓𑀸𑀫𑁂𑀲𑀼, 𑀳𑁄𑀦𑁆𑀢𑀺 𑀢𑁂𑀯𑀻𑀲 𑀭𑀽𑀧𑀺𑀲𑀼.
+
+𑀲𑀢𑁆𑀢𑀭𑀲𑁂𑀯 𑀲𑀜𑁆𑀜𑀻𑀦𑀁, 𑀅𑀭𑀽𑀧𑁂 𑀦𑀢𑁆𑀣𑀺 𑀓𑀺𑀜𑁆𑀘𑀺𑀧𑀺.
+
+𑀲𑀤𑁆𑀤𑁄 𑀯𑀺𑀓𑀸𑀭𑁄 𑀚𑀭𑀢𑀸, 𑀫𑀭𑀡𑀜𑁆𑀘𑁄𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀁; 
+𑀦 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀺 𑀧𑀯𑀢𑁆𑀢𑁂 𑀢𑀼, 𑀦 𑀓𑀺𑀜𑁆𑀘𑀺𑀧𑀺 𑀦 𑀮𑀩𑁆𑀪𑀢𑀺.
+
+*𑀅𑀬𑀫𑁂𑀢𑁆𑀣 𑀭𑀽𑀧𑀧𑀯𑀢𑁆𑀢𑀺𑀓𑁆𑀓𑀫𑁄.*
+
+#### 𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀪𑁂𑀤𑁄
+
+62\. **𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀁** 𑀧𑀦 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀲𑀗𑁆𑀔𑀸𑀢𑀁 𑀘𑀢𑀼𑀫𑀕𑁆𑀕𑀜𑀸𑀡𑁂𑀦 𑀲𑀘𑁆𑀙𑀺𑀓𑀸𑀢𑀩𑁆𑀩𑀁 𑀫𑀕𑁆𑀕𑀨𑀮𑀸𑀦𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀪𑀽𑀢𑀁 𑀯𑀸𑀦𑀲𑀗𑁆𑀔𑀸𑀢𑀸𑀬 𑀢𑀡𑁆𑀳𑀸𑀬 𑀦𑀺𑀓𑁆𑀔𑀦𑁆𑀢𑀢𑁆𑀢𑀸 𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀦𑁆𑀢𑀺 𑀧𑀯𑀼𑀘𑁆𑀘𑀢𑀺.
+
+63\. 𑀢𑀤𑁂𑀢𑀁 𑀲𑀪𑀸𑀯𑀢𑁄 𑀏𑀓𑀯𑀺𑀥𑀫𑁆𑀧𑀺 𑀲𑀉𑀧𑀸𑀤𑀺𑀲𑁂𑀲𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀥𑀸𑀢𑀼 𑀅𑀦𑀼𑀧𑀸𑀤𑀺𑀲𑁂𑀲𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀥𑀸𑀢𑀼 𑀘𑁂𑀢𑀺 𑀤𑀼𑀯𑀺𑀥𑀁 𑀳𑁄𑀢𑀺 𑀓𑀸𑀭𑀡𑀧𑀭𑀺𑀬𑀸𑀬𑁂𑀦.
+
+64\. 𑀢𑀣𑀸 𑀲𑀼𑀜𑁆𑀜𑀢𑀁 𑀅𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀅𑀧𑁆𑀧𑀡𑀺𑀳𑀺𑀢𑀜𑁆𑀘𑁂𑀢𑀺 𑀢𑀺𑀯𑀺𑀥𑀁 𑀳𑁄𑀢𑀺 𑀆𑀓𑀸𑀭𑀪𑁂𑀤𑁂𑀦.
+
+65\. 𑀧𑀤𑀫𑀘𑁆𑀘𑀼𑀢𑀫𑀘𑁆𑀘𑀦𑁆𑀢𑀁, 𑀅𑀲𑀗𑁆𑀔𑀢𑀫𑀦𑀼𑀢𑁆𑀢𑀭𑀁.
+
+𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀫𑀺𑀢𑀺 𑀪𑀸𑀲𑀦𑁆𑀢𑀺, 𑀯𑀸𑀦𑀫𑀼𑀢𑁆𑀢𑀸 𑀫𑀳𑁂𑀲𑀬𑁄.
+
+𑀇𑀢𑀺 𑀘𑀺𑀢𑁆𑀢𑀁 𑀘𑁂𑀢𑀲𑀺𑀓𑀁, 𑀭𑀽𑀧𑀁 𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀫𑀺𑀘𑁆𑀘𑀧𑀺; 
+𑀧𑀭𑀫𑀢𑁆𑀣𑀁 𑀧𑀓𑀸𑀲𑁂𑀦𑁆𑀢𑀺, 𑀘𑀢𑀼𑀥𑀸𑀯 𑀢𑀣𑀸𑀕𑀢𑀸.
+
+*𑀇𑀢𑀺 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀢𑁆𑀣𑀲𑀗𑁆𑀕𑀳𑁂 𑀭𑀽𑀧𑀲𑀗𑁆𑀕𑀳𑀯𑀺𑀪𑀸𑀕𑁄 𑀦𑀸𑀫*
+
+*𑀙𑀝𑁆𑀞𑁄 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁄.*
+</TabItem>
+<TabItem label="Interlinear">
+1.1 Ettāvatā vibhattā hi, sappabhedappavattikā.  
+🚹⨀③(ettāvant) 🚹⨂①🔽(ta)(vibhatta) ⏏️(hi) 🚹⨀⓪(sa) 🚺⨀⓪(pabhā) 🚹⨂①(appavattika)  
+thus far | analysed in detail | for / indeed | seven | light | not occurring  
+Up to this point, indeed, the phenomena of mind and mental factors, together with their divisions and modes of occurrence, have been analysed.
+
+2.1 Cittacetasikā dhammā, rūpaṁ dāni pavuccati.  
+🚻⨂①🆎(citta+cetasika) 🚹⨂①(dhamma) 🚻⨀①(rūpa) 🚻⨂①(da) 🔴⨀🤟▶️(pavuccati)  
+mind and mind states | phenomena | form | now | is stated  
+Now `rūpaṁ` (form) is explained.
+
+3.1 Samuddesā vibhāgā ca, samuṭṭhānā kalāpato.  
+🚹⨀⓪(samudda) *️⃣🤟🚺⨀①(eta) 🚹⨂①(vibhāga) ⏏️(ca) 🚹⨂①(samuṭṭhāna) 🚹⨀⑤(kalāpa)  
+sea | she | (gram) classification | and | arising (from) | quiver (of arrows)  
+By way of enumeration, classification, origination, groups.
+
+4.1 Pavattikkamato ceti, pañcadhā tattha saṅgaho.  
+🚺⨀①(pavatti) 🚹⨀⑤(kama) 🚹⨀⓪(cetī) ⏏️(pañcadhā) ⏏️(tattha) 🚹⨀①(saṅgaha)  
+story | order | Cetī | fivefold | therein | compendium  
+And sequence of occurrence—thus there is a fivefold compendium of it.
+
+#### Enumeration of Form
+
+5.1 Cattāri mahābhūtāni, catunnañca mahābhūtānaṁ upādāyarūpanti duvidhampetaṁ rūpaṁ ekādasavidhena saṅgahaṁ gacchati.  
+🚻⨂①(catu) 🚻⨂①🆎(mahā+bhūta) 🚹⨂④(catu) 🚻⨂④🆎(mahā+bhūta) 🚻⨀①🆎(upādāya+rūpa) ⏏️(iti) 🚻⨀①🆎(dvi+vidha) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(rūpa) 🚹⨀③🆎(ekādasa+vidha) 🚹⨀②(saṅgaha) 🟢⨀🤟▶️(gacchati)  
+four (4) | primary states | for four | four great component | derived form (of) | thus | two-fold | even | this | form | eleven-fold | combination | enters into  
+This twofold form—the four `mahābhūta` (great components) and form derived from the four great components—comes to be summarised in eleven ways.
+
+6.1 Kathaṁ?  
+⏏️(kathaṁ)  
+how  
+How?
+
+6.2 Pathavīdhātu āpodhātu tejodhātu vāyodhātu bhūtarūpaṁ nāma.  
+🚺⨀①🆎(pathavī+dhātu) 🚺⨀①🆎(āpo+dhātu) 🚺⨀①🆎(tejo+dhātu) 🚺⨀①🆎(vāyo+dhātu) 🚹⨀⓪🔽(ta)(bhūta) 🚻⨀①(rūpa) ⏏️(nāma)  
+solids | liquids | fiery state | gas | existing | form | by name  
+The earth `dhātu` (component), the water component, the fire component, and the wind component are called component form.
+
+7.1 Cakkhu sotaṁ ghānaṁ jivhā kāyo pasādarūpaṁ nāma.  
+🚻⨀①(cakkhu) 🚻⨀①(sota) 🚻⨀①(ghāna) 🚺⨀①(jivhā) *️⃣🤟🚺⨂①(ka) 🚹⨀⓪(pasāda) 🚻⨀①(rūpa) ⏏️(nāma)  
+eye | stream | nose | tongue | who? | inspiration | form | by name  
+Eye, ear, nose, tongue, and body are called sensitivity form.
+
+8.1 Rūpaṁ saddo gandho raso āpodhātuvivajjitaṁ bhūtattayasaṅkhātaṁ phoṭṭhabbaṁ gocararūpaṁ nāma.  
+🚻⨀①(rūpa) 🚹⨀①(sadda) 🚹⨀①(gandha) 🚹⨀①(rasa) 🚺⨀①🆎(āpo+dhātu) 🚻⨀①🔽(ita)(vivajjita) 🚹⨀⓪🔽(ta)(bhūta) 🚻⨀⓪(taya) 🚻⨀①🔽(ta)(saṅkhāta) 🚻⨀①🔽(tabba)(phoṭṭhabba) 🚹⨀⓪🆎(go+cara) 🚻⨀①(rūpa) ⏏️(nāma)  
+form | sound | smell | taste | liquids | free from | existing | triad | reckoned | tangible | food | form | by name  
+Visible form, sound, odour, taste, and tangibility—consisting of the three components excluding the water component—are called domain form.
+
+9.1 Itthattaṁ purisattaṁ bhāvarūpaṁ nāma.  
+🚻⨀①(itthatta) 🚻⨀①(purisatta) 🚹⨀⓪(bhāva) 🚻⨀①(rūpa) ⏏️(nāma)  
+present state | male state | (gram) impersonal voice | form | by name  
+Femininity and masculinity are called sex form.
+
+10.1 Hadayavatthu hadayarūpaṁ nāma.  
+🚻⨀①🆎(hadaya+vatthu) 🚻⨀⓪🔽(ya)(hadaya) 🚻⨀①(rūpa) ⏏️(nāma)  
+heart base | heart | form | by name  
+The heart-base is called heart form.
+
+11.1 Jīvitindriyaṁ jīvitarūpaṁ nāma.  
+🚻⨀①🆎(jīvita+indriya) 🚻⨀⓪(jīvita) 🚻⨀①(rūpa) ⏏️(nāma)  
+life faculty | life | form | by name  
+The life `indriya` (faculty) is called life form.
+
+12.1 Kabaḷīkāro āhāro āhārarūpaṁ nāma.  
+🚹⨀①🆎(kabaḷ+kāra) 🚹⨀①(āhāra) 🚹⨀⓪(āhāra) 🚻⨀①(rūpa) ⏏️(nāma)  
+(of food) material | food (for) | food (for) | form | by name  
+Edible nutriment is called nutriment form.
+
+13.1 Iti ca aṭṭhārasavidhampetaṁ rūpaṁ sabhāvarūpaṁ salakkhaṇarūpaṁ nipphannarūpaṁ rūparūpaṁ sammasanarūpanti ca saṅgahaṁ gacchati.  
+⏏️(iti) ⏏️(ca) ⚧⨂①🆎(aṭṭha+dasa) 🚻⨀①(vidha) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(rūpa) 🚺⨀①(sabhā) 🚻⨀①🆎(evaṁ+rūpa) 🚹⨀⓪(sa) 🚻⨀①(lakkhaṇarūpa) 🚻⨀⓪(nipphanna) 🚻⨀①(rūpa) 🚻⨀①(rūparūpa) 🚻⨀⓪(sammasana) 🚻⨀①(rūpa) ⏏️(iti) ⏏️(ca) 🚹⨀②(saṅgaha) 🟢⨀🤟▶️(gacchati)  
+thus | and | eighteen | fold | even | this | form | society | such | seven | matter as characteristic | (gram) completion | form | concrete form, physical form | grasping | form | thus | and | combination | enters into  
+Thus these eighteen kinds of form are summarised as intrinsic-nature form, characteristic-possessing form, concretely produced form, true form, and form for comprehension.
+
+14.1 Ākāsadhātu paricchedarūpaṁ nāma.  
+🚺⨀①🆎(ākāsa+dhātu) 🚻⨀①(paricchedarūpa) ⏏️(nāma)  
+space | delimiting-form | by name  
+The space component is called delimiting form.
+
+15.1 Kāyaviññatti vacīviññatti viññattirūpaṁ nāma.  
+🚺⨀①🆎(kāya+viññatti) 🚺⨀①🆎(vacī+viññatti) 🚺⨀①(viññatti) 🚻⨀①(rūpa) ⏏️(nāma)  
+(abhi) bodily intimation | (abhi) verbal intimation | information | form | by name  
+Bodily intimation and verbal intimation are called intimation form.
+
+16.1 Rūpassa lahutā mudutā kammaññatā viññattidvayaṁ vikārarūpaṁ nāma.  
+🚻⨀④(rūpa) 🚺⨀①🔽(tā)(lahutā) 🚺⨀①🔽(tā)(mudutā) 🚺⨀①🔽(tā)(kammaññatā) 🚺⨀①(viññatti) 🚻⨀①(dvaya) 🚻⨀①(vikārarūpa) ⏏️(nāma)  
+form | lightness | softness | wieldiness | information | pair | changeability of form | by name  
+Lightness, malleability, and wieldiness of form, together with the two intimations, are called alteration form.
+
+17.1 Rūpassa upacayo santati jaratā aniccatā lakkhaṇarūpaṁ nāma.  
+🚻⨀④(rūpa) 🚹⨀①(upacaya) 🚺⨀①(santati) 🚺⨀①🔽(tā)(jaratā) 🚺⨀①🔽(tā)🆎(anicca+tā) 🚻⨀①(lakkhaṇarūpa) ⏏️(nāma)  
+form | heap | continuity | (abhi) decay of materiality | fact of impermanent | matter as characteristic | by name  
+Production, continuity, ageing, and impermanence of form are called characteristic form.
+
+18.1 Jātirūpameva panettha upacayasantatināmena pavuccatīti ekādasavidhampetaṁ rūpaṁ aṭṭhavīsatividhaṁ hoti sarūpavasena.  
+🚺⨀①(jāti) 🚻⨀①(rūpa) ⏏️(eva) ⏏️(pana) ⏏️(ettha) 🚹⨀⓪(upacaya) 🚺⨀①(santati) 🚹⨀③(nāma) 🔴⨀🤟▶️(pavuccati) ⏏️(iti) 🚻⨀①🆎(ekādasa+vidha) ⏏️(api) *️⃣🤟🚻⨀①(eta) 🚻⨀①(rūpa) ⚧⨂①(aṭṭha) 🚻⨀①🆎(vīsati+vidha) 🟢⨀🤟▶️(hoti) 🚹⨀⓪(sarūpa) 🚹⨀③(vasa)  
+birth | form | indeed | however | here | heap | continuity | called | is stated | thus | eleven-fold | even | this | form | eight | twenty-fold | is | of the sarūpa | by way of  
+Here `jāti` (birth)-form itself is spoken of under the names of production and continuity; thus these eleven kinds of form become twenty-eight kinds by way of their individual natures.
+
+19.1 Kathaṁ –  
+⏏️(kathaṁ)  
+how  
+How?
+
+20.1 Bhūtappasādavisayā, bhāvo hadayamiccapi;  
+🚹⨀⓪🔽(ta)(bhūta) 🚹⨀⓪(pasāda) 🚹⨂①(visaya) 🚹⨀①(bhāva) 🚻⨀①🔽(ya)(hadaya) ⏏️(iti) ⏏️(api)  
+existing | inspiration | realm | (gram) impersonal voice | heart | thus | even
+
+20.2 Jīvitāhārarūpehi, aṭṭhārasavidhaṁ tathā.  
+🚻⨀⓪(jīvita) 🚹⨀⓪(āhāra) 🚻⨂③(rūpa) ⚧⨂①🆎(aṭṭha+dasa) 🚻⨀①(vidha) ⏏️(tathā)  
+life | food (for) | form | eighteen | fold | likewise
+
+With components, sensitivities, domains, sex, heart,  
+life, and nutriment forms, there are eighteen kinds.
+
+21.1 Paricchedo ca viññatti, vikāro lakkhaṇanti ca;  
+🚹⨀①(pariccheda) ⏏️(ca) 🚺⨀①(viññatti) 🚹⨀①(vikāra) 🚻⨀①(lakkhaṇa) ⏏️(iti) ⏏️(ca)  
+boundary | and | information | (for the worse) change | Lakkhaṇa | thus | and
+
+21.2 Anipphannā dasa ceti, aṭṭhavīsavidhaṁ bhave.  
+🚹⨂①(anipphanna) ⚧⨂①(dasa) 🚹⨀⓪(cetī) 🚹⨀⓪🆎(aṭṭha+vīsā) 🚻⨀①(vidha) 🟢⨀🤟⏯(bhavati)  
+unproduced | ten (10) | Cetī | twenty-eighth (28th) | fold | becomes
+
+And delimitation, intimation, alteration, and characteristic  
+ten non-concretely produced kinds; thus there are twenty-eight kinds.
+
+22.1 Ayamettha rūpasamuddeso.  
+🚻⨀①(aya) ⏏️(ettha) 🚻⨀⓪(rūpa) 🚹⨀⓪(samudda) *️⃣🤟🚹⨀①(eta)  
+this | here | form | sea | this  
+This is the enumeration of form here.
+
+#### Classification of Form
+
+23.1 Sabbañca panetaṁ rūpaṁ ahetukaṁ sappaccayaṁ sāsavaṁ saṅkhataṁ lokiyaṁ kāmāvacaraṁ anārammaṇaṁ appahātabbamevāti ekavidhampi ajjhattikabāhirādivasena bahudhā bhedaṁ gacchati.  
+⏏️(sabbaṁ) ⏏️(pana) *️⃣🤟🚻⨀①(eta) 🚻⨀①(rūpa) 🚻⨀①🔽(ka)🆎(ahetu+ka) 🚻⨀①(sappaccaya) 🚻⨀①🆎(sa+āsava) 🚻⨀①🔽(ta)(saṅkhata) 🚻⨀①(lokiya) 🚻⨀①🆎(kāma+avacara) 🚻⨀①🆎(na+ārammaṇa) 🚻⨀①🔽(tabba)(appahātabba) ⏏️(eva) ⏏️(iti) 🚻⨀①(ekavidha) ⏏️(api) 🚹⨂①🆎(ajjhattika+bāhira) 🚻⨀③(divasa) ⏏️(bahudhā) 🚻⨀①(bheda) 🟢⨀🤟▶️(gacchati)  
+completely | however | this | form | causeless | cause | defilement | created | worldly | sense-sphere | baseless | unable to be rid of | indeed | thus | of one kind, similar | even | internal and external | day | in many ways | breaking | enters into  
+Although all this form is of one kind—being rootless, with cause, with `sāsavaṁ` (defilements), constructed, mundane, sensory-sphere, without object, and not to be abandoned—it becomes manifold by way of internal, external, and so forth.
+
+24.1 Kathaṁ?  
+⏏️(kathaṁ)  
+how  
+How?
+
+24.2 Pasādasaṅkhātaṁ pañcavidhampi ajjhattikarūpaṁ nāma, itaraṁ bāhirarūpaṁ.  
+🚹⨀⓪(pasāda) 🚻⨀①🔽(ta)(saṅkhāta) 🚻⨀①🆎(pañca+vidha) ⏏️(api) 🚹⨀⓪🔽(ika)(ajjhattika) 🚻⨀①(rūpa) ⏏️(nāma) *️⃣🤟🚻⨀①(itara) 🚹⨀⓪(bāhira) 🚻⨀①(rūpa)  
+inspiration | reckoned | five-fold | even | internal | form | by name | other | outer | form  
+The fivefold sensitivity form is called internal form; the rest is external form.
+
+25.1 Pasādahadayasaṅkhātaṁ chabbidhampi vatthurūpaṁ nāma, itaraṁ avatthurūpaṁ.  
+🚹⨀⓪(pasāda) 🚻⨀⓪🔽(ya)(hadaya) 🚻⨀①🔽(ta)(saṅkhāta) 🚻⨀①🆎(chaḷ+vidha) ⏏️(api) 🚻⨀①🆎(vatthu+rūpa) ⏏️(nāma) *️⃣🤟🚻⨀①(itara) ⏏️(na) 🚻⨀①🆎(vatthu+rūpa)  
+inspiration | heart | reckoned | six-fold | even | matter belonging to the heart-base | by name | other | not | matter belonging to the heart-base  
+The sixfold form consisting of the sensitivities and the heart is called base form; the rest is non-base form.
+
+26.1 Pasādaviññattisaṅkhātaṁ sattavidhampi dvārarūpaṁ nāma, itaraṁ advārarūpaṁ.  
+🚹⨀⓪(pasāda) 🚺⨀①(viññatti) 🚻⨀①🔽(ta)(saṅkhāta) 🚻⨀①🆎(satta+vidha) ⏏️(api) 🚻⨀⓪(dvāra) 🚻⨀①(rūpa) ⏏️(nāma) *️⃣🤟🚻⨀①(itara) ⏏️(na) 🚻⨀⓪(dvāra) 🚻⨀①(rūpa)  
+inspiration | information | reckoned | seven kinds | even | door | form | by name | other | not | door | form  
+The sevenfold form consisting of the sensitivities and intimations is called door form; the rest is non-door form.
+
+27.1 Pasādabhāvajīvitasaṅkhātaṁ aṭṭhavidhampi indriyarūpaṁ nāma, itaraṁ anindriyarūpaṁ.  
+🚹⨀⓪(pasāda) 🚹⨀⓪(bhāva) 🚻⨀⓪(jīvita) 🚻⨀①🔽(ta)(saṅkhāta) 🚻⨀①🆎(aṭṭha+vidha) ⏏️(api) 🚻⨀⓪(indriya) 🚻⨀①(rūpa) ⏏️(nāma) *️⃣🤟🚻⨀①(itara) ⏏️(na) 🚻⨀⓪(indriya) 🚻⨀①(rūpa)  
+inspiration | (gram) impersonal voice | life | reckoned | eightfold | even | sense | form | by name | other | not | sense | form  
+The eightfold form consisting of the sensitivities, sex, and life is called faculty form; the rest is non-faculty form.
+
+28.1 Pasādavisayasaṅkhātaṁ dvādasavidhampi oḷārikarūpaṁ santikerūpaṁ, sappaṭigharūpañca, itaraṁ sukhumarūpaṁ dūrerūpaṁ appaṭigharūpañca.  
+🚹⨀⓪(pasāda) 🚹⨀⓪(visaya) 🚻⨀①🔽(ta)(saṅkhāta) 🚻⨀①🆎(dvādasa+vidha) ⏏️(api) 🚹⨀⓪(oḷārika) 🚻⨀①(rūpa) ⏏️(santike) 🚻⨀①(rūpa) 🚹⨀⓪(sappaṭigha) 🚻⨀①(rūpa) ⏏️(ca) *️⃣🤟🚻⨀①(itara) 🚻⨀①🆎(sukhuma+rūpa) ⏏️(dūre) 🚻⨀①(rūpa) 🚹⨀⓪🆎(na+paṭigha) 🚻⨀①(rūpa) ⏏️(ca)  
+inspiration | realm | reckoned | twelve-fold | even | coarse | form | to | form | resisting, reacting, producing reaction | form | and | other | subtle form | away | form | unobstructed | form | and  
+The twelvefold form consisting of the sensitivities and domains is gross form, near form, and impinging form; the rest is subtle form, far form, and non-impinging form.
+
+29.1 Kammajaṁ upādinnarūpaṁ, itaraṁ anupādinnarūpaṁ.  
+🚻⨀①🆎(kamma+ja) 🚹⨀⓪🔽(na)(upādinna) 🚻⨀①(rūpa) *️⃣🤟🚻⨀①(itara) 🚹⨀⓪🔽(na)🆎(na+upādinna) 🚻⨀①(rūpa)  
+produced by action | grasped | form | other | not grasped | form  
+Action-born form is action-grasped form; the rest is non-action-grasped form.
+
+30.1 Rūpāyatanaṁ sanidassanarūpaṁ, itaraṁ anidassanarūpaṁ.  
+🚻⨀①🆎(rūpa+āyatana) 🚹⨀⓪(sanidassana) 🚻⨀①(rūpa) *️⃣🤟🚻⨀①(itara) 🚹⨀⓪🆎(na+nidassana) 🚻⨀①(rūpa)  
+field of forms | visible | form | other | attribute-less | form  
+The visible-form `āyatana` (sense base) is visible form; the rest is `anidassana` (invisible) form.
+
+31.1 Cakkhādidvayaṁ asampattavasena, ghānādittayaṁ sampattavasenāti pañcavidhampi gocaraggāhikarūpaṁ, itaraṁ agocaraggāhikarūpaṁ.  
+🚻⨀①🆎(cakkhu+ādi) 🚻⨀①(dvaya) 🚹⨀⓪🔽(ta)🆎(na+sampatta) 🚹⨀③(vasa) 🚻⨀⓪(ghāna) 🚹⨀①🔽(ta)(āditta) 🚻⨀①(aya) 🚹⨀⓪🔽(ta)(sampatta) 🚹⨀③(vasa) ⏏️(iti) 🚻⨀①🆎(pañca+vidha) ⏏️(api) 🚹⨀⓪🆎(go+cara) 🚹⨀⓪(gāhika) 🚻⨀①(rūpa) *️⃣🤟🚻⨀①(itara) 🚹⨀⓪🆎(na+gocara) 🚹⨀⓪(gāhika) 🚻⨀①(rūpa)  
+eye, etc. | pair | not reached (by) | by way of | nose | blazing | this | reached | by way of | thus | five-fold | even | food | grabbing | form | other | unsuitable place | grabbing | form  
+The pair beginning with the eye without physical contact, and the triad beginning with the nose with physical contact—thus these five kinds are domain-grasping form; the rest is non-domain-grasping form.
+
+32.1 Vaṇṇo gandho raso ojā bhūtacatukkañceti aṭṭhavidhampi avinibbhogarūpaṁ, itaraṁ vinibbhogarūpaṁ.  
+🚹⨀①(vaṇṇa) 🚹⨀①(gandha) 🚹⨀①(rasa) 🚺⨀①(ojā) 🚹⨀⓪🔽(ta)(bhūta) 🚻⨀①🔽(ka)(catukka) ⏏️(ca) ⏏️(iti) 🚻⨀①🆎(aṭṭha+vidha) ⏏️(api) 🚹⨀⓪(avinibbhoga) 🚻⨀①(rūpa) *️⃣🤟🚻⨀①(itara) 🚹⨀⓪(vinibbhoga) 🚻⨀①(rūpa)  
+having a certain colour | smell | taste | divine food | existing | four-fold | and | thus | eightfold | even | indistinct, that cannot be separated | form | other | separation | form  
+Colour, odour, taste, nutritive essence, and the tetrad of great components—thus these eight kinds are inseparable form; the rest is separable form.
+
+33.1 Iccevamaṭṭhavīsati-vidhampi ca vicakkhaṇā.  
+⏏️(iti) ⏏️(evaṁ) 🚺⨀①🆎(aṭṭha+vīsati) 🚻⨀①(vidha) ⏏️(api) ⏏️(ca) 🚹⨂①(vicakkhaṇa)  
+thus | thus | twenty-eight | fold | even | and | the discerning  
+In this very way, the discerning classify these twenty-eight kinds.
+
+34.1 Ajjhattikādibhedena, vibhajanti yathārahaṁ.  
+🚹⨀⓪🔽(ika)(ajjhattika) 🚹⨀①(ādi) 🚹⨀③(bheda) 🟢⨂🤟▶️(vibhajati) ⏏️(yathārahaṁ)  
+internal | first | by division | analyse | according to fitness  
+Appropriately by divisions beginning with internal and external.
+
+35.1 Ayamettha rūpavibhāgo.  
+🚻⨀①(aya) ⏏️(ettha) 🚻⨀⓪(rūpa) 🚹⨀①(vibhāga)  
+this | here | form | (gram) classification  
+This is the classification of form here.
+
+#### Method of Origination of Form
+
+36.1 Kammaṁ cittaṁ utu āhāro ceti cattāri rūpasamuṭṭhānāni nāma.  
+🚻⨀①(kamma) 🚻⨀①(citta) 🚹⨀①(utu) 🚹⨀①(āhāra) 🚹⨀⓪(cetī) 🚻⨂①(catu) 🚻⨀⓪(rūpa) 🚻⨂①(samuṭṭhāna) ⏏️(nāma)  
+action | mind | weather | food (for) | Cetī | four (4) | form | arising (from) | by name  
+`Kammaṁ` (Action), `cittaṁ` (mind), temperature, and nutriment—these are the four originators of form.
+
+37.1 Tattha kāmāvacaraṁ rūpāvacarañceti pañcavīsatividhampi kusalākusalakammamabhisaṅkhataṁ ajjhattikasantāne kammasamuṭṭhānarūpaṁ paṭisandhimupādāya khaṇe khaṇe samuṭṭhāpeti.  
+⏏️(tattha) 🚻⨀①🆎(kāma+avacara) 🚻⨀①🆎(rūpa+avacara) ⏏️(ca) ⏏️(iti) ⚧⨂①(pañca) 🚻⨀①🆎(vīsati+vidha) ⏏️(api) 🚻⨀①🆎(kusalākusala+kamma) 🚻⨀①🔽(ta)(abhisaṅkhata) 🚹⨀⓪🔽(ika)(ajjhattika) 🚹⨂②(santāna) 🚹⨀⓪(kammasamuṭṭhāna) 🚻⨀①(rūpa) 🚻⨀①(paṭisandhi) ⏏️(upādāya) 🚹⨂②(khaṇa) 🚹⨂②(khaṇa) 🟠⨀🤟▶️(samuṭṭhahati)  
+therein | sense-sphere | form-sphere | and | thus | five | twenty-fold | even | wholesome and unwholesome action | intentionally generated | internal | continuity | arising from karma, kamma-originated | form | connected (with) | derived (from) | moment | moment | raises up  
+Here, the twenty-five kinds of wholesome and unwholesome action—sensory-sphere and form-sphere—once accumulated, originate action-originated form moment by moment in the internal continuum, starting from reconnection.
+
+38.1 Arūpavipākadvipañcaviññāṇavajjitaṁ pañcasattatividhampi cittaṁ cittasamuṭṭhānarūpaṁ paṭhamabhavaṅgamupādāya jāyantameva samuṭṭhāpeti.  
+🚹⨀⓪🆎(na+rūpa) 🚹⨀⓪(vipāka) ?(dvi) ?(pañcaviññāṇa) 🚻⨀①🔽(ita)(vajjita) 🚺⨀①(pañcasattati) 🚻⨀①(vidha) ⏏️(api) 🚻⨀①(citta) 🚹⨀⓪🆎(citta+samuṭṭhāna) 🚻⨀①(rūpa) 🚹⨀⓪(paṭhama) 🚻⨀①🆎(bhava+aṅga) ⏏️(upādāya) 🔵⨂🤟⏹(jāyati) ⏏️(eva) 🟠⨀🤟▶️(samuṭṭhahati)  
+formless | resultant | two | fivefold consciousness | devoid (of) | seventy-five (75) | fold | even | mind | originating from mind | form | first | life-continuum consciousness | derived (from) | is born (in) | indeed | raises up  
+The seventy-five kinds of mind, excluding the formless results and the two sets of fivefold sense consciousness, originate mind-originated form right as they arise, starting from the first life-continuum.
+
+39.1 Tattha appanājavanaṁ iriyāpathampi sannāmeti.  
+⏏️(tattha) 🚺⨀①(appanā) 🚻⨀①(javana) 🚹⨀②🆎(iriyā+patha) ⏏️(api) 🟠⨀🤟▶️(sannāmeti)  
+therein | absorption | fast | motion | even | brings together  
+Among these, absorption impulsion also sustains the postures.
+
+40.1 Voṭṭhabbanakāmāvacarajavanābhiññā pana viññattimpi samuṭṭhāpenti.  
+🚻⨀⓪(voṭṭhabbana) 🚹⨀⓪🆎(kāma+avacara) 🚺⨂③(javana) 🚺⨀①(aññā) ⏏️(pana) 🚺⨀②(viññatti) ⏏️(api) 🟠⨂🤟▶️(samuṭṭhahati)  
+determining | sense-sphere | fast | gnosis | however | information | even | raises up  
+Determining, sensory-sphere impulsions, and direct knowledge also originate intimation.
+
+41.1 Somanassajavanāni panettha terasa hasanampi janenti.  
+🚻⨀⓪🆎(su+manassa) 🚻⨂①(javana) ⏏️(pana) ⏏️(ettha) 🚹⨀⓪🆎(ti+dasama) 🚻⨀①(hasana) ⏏️(api) 🟠⨂🤟▶️(jāyati)  
+(mental) pleasure | fast | however | here | thirteen | laughter | even | generates  
+Among these, the thirteen gladness impulsions also generate smiling.
+
+42.1 Sītuṇhotusamaññātā tejodhātu ṭhitippattāva utusamuṭṭhānarūpaṁ ajjhattañca bahiddhā ca yathārahaṁ samuṭṭhāpeti.  
+🚻⨀⓪🆎(sīta+uṇha) 🚹⨀①(utu) 🚹⨂①🔽(ta)(samaññāta) 🚺⨀①🆎(tejo+dhātu) 🚺⨀①(ṭhiti) 🚹⨂①🔽(ta)(patta) ⏏️(eva) 🚹⨀⓪(utusamuṭṭhāna) 🚻⨀①(rūpa) 🚻⨀①(ajjhatta) ⏏️(ca) ⏏️(bahiddhā) ⏏️(ca) ⏏️(yathārahaṁ) 🟠⨀🤟▶️(samuṭṭhahati)  
+cold and heat | weather | known as | fiery state | stability | reached | indeed | temperature-originated (class of components of the form-aggregate) | form | self | and | externally | and | according to fitness | raises up  
+The fire component, designated as cold and hot temperature, upon reaching its presence phase, originates temperature-originated form both internally and externally as appropriate.
+
+43.1 Ojāsaṅkhāto āhāro āhārasamuṭṭhānarūpaṁ ajjhoharaṇakāle ṭhānappattova samuṭṭhāpeti.  
+🚺⨀①(ojā) 🚺⨀⑤(saṅkhā) 🚹⨀①(āhāra) 🚹⨀⓪(āhārasamuṭṭhāna) 🚻⨀①(rūpa) 🚻⨀⓪(ajjhoharaṇa) 🚹⨂②(kāla) 🚻⨀⓪(ṭhāna) 🚹⨀①🔽(ta)(patta) ⏏️(eva) 🟠⨀🤟▶️(samuṭṭhahati)  
+divine food | measurement | food (for) | having nutriment as origin, nutriment-originated | form | (of a whip) application | time | (physical) place | reached | indeed | raises up  
+Nutriment, consisting of nutritive essence, originates nutriment-originated form upon reaching its presence phase at the time of assimilation.
+
+44.1 Tattha hadayaindriyarūpāni kammajāneva.  
+⏏️(tattha) 🚻⨀⓪🔽(ya)(hadaya) 🚻⨀⓪(indriya) 🚻⨂①(rūpa) 🚹⨂④🆎(kamma+ja) ⏏️(eva)  
+therein | heart | sense | form | produced by action | indeed  
+Here, the heart and faculty forms are solely action-born.
+
+45.1 Viññattidvayaṁ cittajameva.  
+🚺⨀①(viññatti) 🚻⨀①(dvaya) 🚻⨀①🆎(citta+ja) ⏏️(eva)  
+information | pair | mind-born | indeed  
+The two intimations are solely mind-born.
+
+46.1 Saddo cittotujo.  
+🚹⨀①(sadda) 🚹⨀⓪(citta) 🚹⨀①🆎(utu+ja)  
+sound | mind | produced by heat  
+Sound is mind-born and temperature-born.
+
+47.1 Lahutādittayaṁ utucittāhārehi sambhoti.  
+🚹⨀①(lahu) 🚹⨀①(tādi) 🚻⨀①(taya) 🚹⨀①(utu) 🚹⨀⓪(citta) 🚹⨂③(āhāra) 🟢⨀🤟▶️(sambhoti)  
+quick | such | triad | weather | mind | food (for) | arises  
+The triad beginning with lightness arises from temperature, mind, and nutriment.
+
+48.1 Avinibbhogarūpāni ceva ākāsadhātu ca.  
+🚹⨀⓪(avinibbhoga) 🚻⨂①(rūpa) ⏏️(ca) ⏏️(eva) 🚺⨀①🆎(ākāsa+dhātu) ⏏️(ca)  
+indistinct, that cannot be separated | form | and | indeed | space | and  
+The inseparable forms and the space component
+
+48.2 Catūhi sambhūtāni.  
+🚹⨂③(catu) 🚻⨂①🔽(ta)(sambhūta)  
+with four | produced (by)  
+arise from all four.
+
+49.1 Lakkhaṇarūpāni na kutoci jāyanti.  
+🚻⨂①(lakkhaṇarūpa) ⏏️(na) ⏏️(kutoci) 🟢⨂🤟▶️(jāyati)  
+matter as characteristic | not | from somewhere | arise  
+The characteristic forms are not born from anything.
+
+50.1 Aṭṭhārasa pannarasa, terasa dvādasāti ca.  
+⚧⨂①🆎(aṭṭha+dasa) ⚧⨂①🆎(pañca+dasa) 🚹⨀⓪🆎(ti+dasama) ⚧⨂①🆎(dve+dasa) ⏏️(iti) ⏏️(ca)  
+eighteen | fifteen | thirteen | twelve | thus | and  
+Eighteen, fifteen, thirteen, and twelve.
+
+51.1 Kammacittotukāhāra-jāni honti yathākkamaṁ.  
+🚻⨀①(kamma) 🚹⨀⓪(citta) 🚹⨀⓪🔽(ka)(utuka) 🚹⨀⓪(āhāra) 🚻⨂①(ja) 🟢⨂🤟▶️(hoti) ⏏️(yathākkamaṁ)  
+action | mind | seasonal | food (for) | born (from) | is | in order  
+Are born respectively from action, mind, temperature, and nutriment.
+
+52.1 Jāyamānādirūpānaṁ, sabhāvattā hi kevalaṁ.  
+🚹⨀⓪🔽(māna)(jāyamāna) 🚹⨀①(ādi) 🚻⨂④(rūpa) 🚻⨂①🆎(sa+bhāva+tta) ⏏️(hi) 🚻⨀①(kevala)  
+being born | first | form | fact of having a certain nature | for / indeed | all  
+Because characteristics are simply the intrinsic nature of forms being born and so forth.
+
+53.1 Lakkhaṇāni na jāyanti, kehicīti pakāsitaṁ.  
+🚻⨂①(lakkhaṇa) ⏏️(na) 🟢⨂🤟▶️(jāyati) *️⃣🤟🚹⨂③(kaci) 🚻⨀①🔽(ita)(pakāsita)  
+auspicious sign | not | arise | by whoever | explained (with)  
+It is declared that they are not born from anything.
+
+54.1 Ayamettha rūpasamuṭṭhānanayo.  
+🚻⨀①(aya) ⏏️(ettha) 🚻⨀⓪(rūpa) 🚹⨀①(samuṭṭhāna) 🚹⨀①🆎(na+aya)  
+this | here | form | arising (from) | method  
+This is the method of origination of form here.
+
+#### Arrangement of Groups
+
+55.1 Ekuppādā ekanirodhā ekanissayā sahavuttino ekavīsati rūpakalāpā nāma.  
+*️⃣🤟🚻⨀⓪(eka) 🚹⨂①(uppāda) *️⃣🤟🚻⨀⓪(eka) 🚹⨂①(nirodha) *️⃣🤟🚻⨀⓪(eka) 🚹⨂①(nissaya) ⏏️(saha) 🚹⨂①(vuttī) 🚺⨀①🆎(eka+vīsati) 🚹⨂①🆎(rūpa+kalāpa) ⏏️(nāma)  
+one | arising | one | cessation | one | dependency | together | with livelihood | twenty-one | collection of material elements | by name  
+Having a single arising, a single `nirodhā` (cessation), a single support, and occurring together, there are twenty-one form groups.
+
+56.1 Tattha jīvitaṁ avinibbhogarūpañca cakkhunā saha cakkhudasakanti pavuccati.  
+⏏️(tattha) 🚻⨀①(jīvita) 🚹⨀⓪(avinibbhoga) 🚻⨀①(rūpa) ⏏️(ca) 🚻⨀③(cakkhu) ⏏️(saha) 🚻⨀①(cakkhu) 🚻⨀①🔽(ka)(dasaka) ⏏️(iti) 🔴⨀🤟▶️(pavuccati)  
+therein | life | indistinct, that cannot be separated | form | and | eye | together | eye | decade | thus | is stated  
+Here, life and the inseparable forms together with the eye are called the eye decad.
+
+56.2 Tathā sotādīhi saddhiṁ sotadasakaṁ ghānadasakaṁ jivhādasakaṁ kāyadasakaṁ itthibhāvadasakaṁ pumbhāvadasakaṁ vatthudasakañceti yathākkamaṁ yojetabbaṁ.  
+⏏️(tathā) 🚹⨀⓪(sota) 🚹⨂③(ādi) ⏏️(saddhiṁ) 🚹⨀⓪(sota) 🚻⨀①🔽(ka)(dasaka) 🚻⨀⓪(ghāna) 🚻⨀①🔽(ka)(dasaka) 🚺⨀①(jivhā) 🚻⨀①🔽(ka)(dasaka) 🚹⨀⓪(kāya) 🚻⨀①🔽(ka)(dasaka) 🚹⨀⓪🆎(itthi+bhāva) 🚻⨀①🔽(ka)(dasaka) ⏏️(puṁ) 🔵⨀👆⏹(bhavati) 🚻⨀①🔽(ka)🆎(adasa+ka) 🚻⨀①(vatthudasaka) ⏏️(ca) ⏏️(iti) ⏏️(yathākkamaṁ) 🚻⨀①🔽(tabba)(yojetabba)  
+likewise | stream | first | together with | stream | decade | nose | decade | tongue | decade | mental body | decade | being a woman | decade | male | cultivates | without a fringe | physical-basis decad | and | thus | in order | (gram) should be added  
+Likewise, together with the ear and so forth, the ear decad, nose decad, tongue decad, body decad, femininity decad, masculinity decad, and heart-base decad should be construed in order.
+
+56.3 Avinibbhogarūpameva jīvitena saha jīvitanavakanti pavuccati.  
+🚹⨀⓪(avinibbhoga) 🚻⨀①(rūpa) ⏏️(eva) 🚻⨀③(jīvita) ⏏️(saha) 🚻⨀⓪(jīvita) 🚻⨀①🔽(ka)(navaka) ⏏️(iti) 🔴⨀🤟▶️(pavuccati)  
+indistinct, that cannot be separated | form | indeed | life | together | life | consisting of nine | thus | is stated  
+The inseparable forms alone together with life are called the life nonad.
+
+56.4 Ime nava kammasamuṭṭhānakalāpā.  
+*️⃣🤟⨂②(ima) 🚹⨀⓪(nava) 🚹⨀⓪(kammasamuṭṭhāna) 🚹⨂①(kalāpa)  
+these | new | arising from karma, kamma-originated | quiver (of arrows)  
+These are the nine action-originated groups.
+
+57.1 Avinibbhogarūpaṁ pana suddhaṭṭhakaṁ, tadeva kāyaviññattiyā saha kāyaviññattinavakaṁ, vacīviññattisaddehi saha vacīviññattidasakaṁ, lahutādīhi saddhiṁ lahutādekādasakaṁ, kāyaviññattilahutādidvādasakaṁ, vacīviññattisaddalahutāditerasakañceti cha cittasamuṭṭhānakalāpā.  
+🚹⨀⓪(avinibbhoga) 🚻⨀①(rūpa) ⏏️(pana) 🚹⨂①🔽(ta)(suddha) 🚻⨀①🔽(ka)(aṭṭhaka) *️⃣🤟🚻⨀①(ta) ⏏️(eva) 🚺⨀③🆎(kāya+viññatti) ⏏️(saha) 🚺⨀①🆎(kāya+viññatti) 🚻⨀①🔽(ka)(navaka) 🚺⨀①🆎(vacī+viññatti) 🚹⨂③(sadda) ⏏️(saha) 🚺⨀①🆎(vacī+viññatti) 🚻⨀①🔽(ka)(dasaka) 🚹⨀⑤(lahu) 🚹⨂③(ādi) ⏏️(saddhiṁ) 🚺⨀①🔽(tā)(lahutā) 🚻⨀①🔽(ka)🆎(ekādasa+ka) 🚺⨀①🆎(kāya+viññatti) 🚹⨀⑤(lahu) 🚹⨀①(ādi) 🚻⨀①🔽(ka)🆎(dvādasa+ka) 🚺⨀①🆎(vacī+viññatti) 🚹⨀⓪(sadda) 🚹⨀①(lahu) 🚹⨀①(tādi) 🚻⨀①(terasaka) ⏏️(ca) ⏏️(iti) ⚧⨂①(cha) 🚹⨀⓪🆎(citta+samuṭṭhāna) 🚹⨂①(kalāpa)  
+indistinct, that cannot be separated | form | however | clean | octad | that | indeed | (abhi) bodily intimation | together | (abhi) bodily intimation | consisting of nine | (abhi) verbal intimation | sound | together | (abhi) verbal intimation | decade | quick | first | together with | lightness | eleventh | (abhi) bodily intimation | quick | first | twelve days | (abhi) verbal intimation | sound | quick | such | group of 13 | and | thus | six | originating from mind | quiver (of arrows)  
+The inseparable forms alone are the pure octad; the same together with bodily intimation is the bodily-intimation nonad; together with verbal intimation and sound is the verbal-intimation decad; together with lightness and so forth is the lightness-triad undecad; the bodily-intimation lightness-triad dodecad; and the verbal-intimation sound lightness-triad tridecad—these are the six mind-originated groups.
+
+58.1 Suddhaṭṭhakaṁ saddanavakaṁ lahutādekādasakaṁ saddalahutādidvādasakañceti cattāro utusamuṭṭhānakalāpā.  
+🚹⨂①🔽(ta)(suddha) 🚻⨀①🔽(ka)(aṭṭhaka) 🚻⨀①(saddanavaka) 🚺⨀①🔽(tā)(lahutā) 🚻⨀①🔽(ka)🆎(ekādasa+ka) 🚹⨀⓪(sadda) 🚹⨀①(lahu) 🚹⨀①(tādi) 🚻⨀①🔽(ka)🆎(dvādasa+ka) ⏏️(ca) ⏏️(iti) 🚹⨂①(catu) 🚹⨀⓪(utusamuṭṭhāna) 🚹⨂①(kalāpa)  
+clean | octad | sound ennead | lightness | eleventh | sound | quick | such | twelve days | and | thus | four | temperature-originated (class of components of the form-aggregate) | quiver (of arrows)  
+The pure octad, the sound nonad, the lightness-triad undecad, and the sound lightness-triad dodecad—these are the four temperature-originated groups.
+
+59.1 Suddhaṭṭhakaṁ lahutādekādasakañceti dveāhārasamuṭṭhānakalāpā.  
+🚹⨂①🔽(ta)(suddha) 🚻⨀①🔽(ka)(aṭṭhaka) 🚺⨀①🔽(tā)(lahutā) ?(ekādasakañca) ⏏️(iti) ⚧⨂①(dvi) 🚹⨀⓪(āhārasamuṭṭhāna) 🚹⨂①(kalāpa)  
+clean | octad | lightness | ekādasakañca | thus | two | having nutriment as origin, nutriment-originated | quiver (of arrows)  
+The pure octad and the lightness-triad undecad—these are the two nutriment-originated groups.
+
+60.1 Tattha suddhaṭṭhakaṁ saddanavakañceti dve utusamuṭṭhānakalāpā bahiddhāpi labbhanti, avasesā pana sabbepi ajjhattikamevāti.  
+⏏️(tattha) 🚹⨂①🔽(ta)(suddha) 🚻⨀①🔽(ka)(aṭṭhaka) 🚻⨀①(saddanavaka) ⏏️(ca) ⏏️(iti) ⚧⨂①(dvi) 🚹⨀⓪(utusamuṭṭhāna) 🚹⨂①(kalāpa) ⏏️(bahiddhā) 🔴⨂🤟▶️(labhati) 🚹⨂①(avasesa) ⏏️(pana) *️⃣🤟🚹⨂①(sabba) 🚻⨀①🔽(ika)(ajjhattika) ⏏️(eva) ⏏️(iti)  
+therein | clean | octad | sound ennead | and | thus | two | temperature-originated (class of components of the form-aggregate) | quiver (of arrows) | externally | are found | remaining | however | all | internal | indeed | thus  
+Among these, two temperature-originated groups—the pure octad and the sound nonad—are also found externally; all the rest, however, are solely internal.
+
+61.1 Kammacittotukāhāra-samuṭṭhānā yathākkamaṁ.  
+🚻⨀①(kamma) 🚹⨀⓪(citta) 🚹⨀⓪🔽(ka)(utuka) 🚹⨀⓪(āhāra) 🚹⨂①(samuṭṭhāna) ⏏️(yathākkamaṁ)  
+action | mind | seasonal | food (for) | arising (from) | in order  
+Originated by action, mind, temperature, and nutriment respectively.
+
+62.1 Nava cha caturo dveti, kalāpā ekavīsati.  
+🚹⨀⓪(nava) ⚧⨂①(cha) ⨂②(catu) ?(dveti) 🚹⨂①(kalāpa) 🚺⨀①🆎(eka+vīsati)  
+Nava | six | four (4) | two thus | quiver (of arrows) | twenty-one  
+There are nine, six, four, and two—twenty-one groups.
+
+63.1 Kalāpānaṁ pariccheda-lakkhaṇattā vicakkhaṇā;  
+🚹⨂④(kalāpa) 🚹⨀⓪(pariccheda) 🚻⨂①🆎(lakkhaṇa+tta) 🚹⨂①(vicakkhaṇa)  
+quiver (of arrows) | boundary | fact of having a quality | the discerning
+
+63.2 Na kalāpaṅgamiccāhu, ākāsaṁ lakkhaṇāni ca.  
+⏏️(na) 🚺⨀⓪(kalāpī) 🚻⨀①(aṅga) ⏏️(iti) 🟢⨂🤟🔄(āha) 🚹⨀②(ākāsa) 🚻⨂①(lakkhaṇa) ⏏️(ca)  
+not | bundle | part of the body | thus | they say | open space | auspicious sign | and
+
+Because space and the characteristics are the delimitation and characteristics of groups,  
+the discerning say they are not constituents of a group.
+
+64.1 Ayamettha kalāpayojanā.  
+🚻⨀①(aya) ⏏️(ettha) 🚹⨀⓪(kalāpa) 🚺⨀①(yojanā)  
+this | here | quiver (of arrows) | (of the sense or meaning) applying  
+This is the arrangement of groups here.
+
+#### Sequence of Occurrence of Form
+
+65.1 Sabbānipi panetāni rūpāni kāmaloke yathārahaṁ anūnāni pavattiyaṁ upalabbhanti.  
+*️⃣🤟🚻⨂①(sabba) ⏏️(api) ⏏️(pana) *️⃣🤟🚻⨂①(eta) 🚻⨂①(rūpa) 🚹⨂②🆎(kāma+loka) ⏏️(yathārahaṁ) 🚻⨂①🆎(na+ūna) 🚻⨀①🔽(tabba)(pavattiya) 🔴⨂🤟▶️(upalabhati)  
+all | even | however | these | form | world of the pleasures | according to fitness | not lacking | to be tipped over | is found  
+All these forms are obtained without deficiency during ongoing occurrence in the sensory world, as appropriate.
+
+66.1 Paṭisandhiyaṁ pana saṁsedajānañceva opapātikānañca cakkhusotaghānajivhākāyabhāvavatthudasakasaṅkhātāni satta dasakāni pātubhavanti ukkaṭṭhavasena, omakavasena pana cakkhusotaghānabhāvadasakāni kadācipi na labbhanti, tasmā tesaṁ vasena kalāpahāni veditabbā.  
+🚺⨀⑦(paṭisandhi) ⏏️(pana) 🚹⨂④🆎(saṁseda+ja) ⏏️(ca) ⏏️(eva) 🚹⨂④(opapātika) ⏏️(ca) 🚻⨀⓪🆎(cakkhu+sota) 🚻⨀⓪(ghāna) 🚺⨀①(jivhā) 🚹⨀⓪(kāya) 🚹⨀⓪(bhāva) 🚻⨀⓪(vatthudasaka) 🚻⨂①🔽(ta)(saṅkhāta) 🚹⨀⓪🔽(ta)(satta) 🚻⨂①🔽(ka)(dasaka) 🟢⨂🤟▶️(pātubhavati) ⏏️(ukkaṭṭhavasena) 🚹⨀⓪🔽(ka)(omaka) 🚹⨀③(vasa) ⏏️(pana) 🚻⨀⓪🆎(cakkhu+sota) 🚻⨀⓪(ghāna) 🚹⨀⓪(bhāva) 🚻⨂①🔽(ka)(dasaka) ⏏️(kadāci) ⏏️(na) 🔴⨂🤟▶️(labhati) *️⃣🤟🚹⨀⑤(ta) *️⃣🤟🚹⨂④(ta) 🚹⨀③(vasa) 🚹⨀⓪(kalāpa) 🚻⨂①(aha) 🚹⨂①🔽(tabba)(veditabba)  
+rebirth-linking | however | moisture-born | and | indeed | spontaneously reborn | and | eye and ear | nose | tongue | mental body | (gram) impersonal voice | physical-basis decad | reckoned | seven | decade | appears (to) | in the highest terms | inferior | by way of | however | eye and ear | nose | (gram) impersonal voice | decade | sometimes | not | are found | from that | of those | by way of | quiver (of arrows) | day | to be known  
+At reconnection, however, for moisture-born and spontaneously born beings, at most seven decads appear—namely the eye, ear, nose, tongue, body, sex, and heart-base decads; at minimum, the eye, ear, nose, and sex decads are sometimes not obtained, so the deficiency of groups is to be understood accordingly.
+
+67.1 Gabbhaseyyakasattānaṁ pana kāyabhāvavatthudasakasaṅkhātāni tīṇi dasakāni pātubhavanti, tatthāpi bhāvadasakaṁ kadāci na labbhati, tato paraṁ pavattikāle kamena cakkhudasakādīni ca pātubhavanti.  
+🚹⨀⓪(gabbhaseyyaka) 🚹⨂④🔽(ta)(satta) ⏏️(pana) 🚹⨀⓪(kāya) 🚹⨀⓪(bhāva) 🚻⨀⓪(vatthudasaka) 🚻⨂①🔽(ta)(saṅkhāta) ⨂②(ti) 🚻⨂①🔽(ka)(dasaka) 🟢⨂🤟▶️(pātubhavati) ⏏️(tattha) 🚹⨀⓪(bhāva) 🚻⨀①🔽(ka)(dasaka) ⏏️(kadāci) ⏏️(na) 🔴⨀🤟▶️(labhati) *️⃣🤟⨀⑤(ta) *️⃣🤟🚻⨀①(para) 🚹⨂②🆎(pavatti+kāla) 🚹⨀③(kama) 🚻⨀①(cakkhu) 🚻⨀⓪🔽(ka)(dasaka) 🚻⨂①(ādi) ⏏️(ca) 🟢⨂🤟▶️(pātubhavati)  
+who is born in an uterus, viviparous | clung | however | mental body | (gram) impersonal voice | physical-basis decad | reckoned | three (3) | decade | appears (to) | there | (gram) impersonal voice | decade | occasionally | not | is found | from that | hereafter | time when occurring (in) | order | eye | decade | first | and | appears (to)  
+For womb-born beings, three decads appear—namely the body, sex, and heart-base decads; even there, the sex decad is sometimes not obtained. Thereafter, during ongoing occurrence, the eye decad and the rest appear in sequence.
+
+68.1 Iccevaṁ paṭisandhimupādāya kammasamuṭṭhānā, dutiyacittamupādāya cittasamuṭṭhānā, ṭhitikālamupādāya utusamuṭṭhānā, ojāpharaṇamupādāya āhārasamuṭṭhānā ceti catusamuṭṭhānarūpakalāpasantati kāmaloke dīpajālā viya, nadīsoto viya ca yāvatāyukamabbocchinnā pavattati.  
+⏏️(iti) ⏏️(evaṁ) 🚻⨀①(paṭisandhi) ⏏️(upādāya) 🚹⨂①(kammasamuṭṭhāna) 🚹⨀⓪(dutiya) 🚻⨀①(citta) ⏏️(upādāya) 🚹⨂①🆎(citta+samuṭṭhāna) 🚺⨀①(ṭhiti) 🚹⨀②(kāla) ⏏️(upādāya) 🚹⨂①(utusamuṭṭhāna) 🚺⨀①(ojā) 🚻⨀①(pharaṇa) ⏏️(upādāya) 🚹⨂①(āhārasamuṭṭhāna) 🚹⨀⓪(cetī) 🚹⨀⓪🆎(catu+samuṭṭhāna) 🚹⨀⓪🆎(rūpa+kalāpa) 🚺⨀①(santati) 🚹⨂②🆎(kāma+loka) 🚹⨀⓪(dīpa) 🚺⨀①(jālā) ⏏️(viya) 🚹⨀①🆎(nadī+sota) ⏏️(viya) ⏏️(ca) ⏏️(yāvatāyukaṁ) 🚹⨂①🔽(na)🆎(na+vocchinna) 🟢⨀🤟▶️(pavattati)  
+thus | thus | connected (with) | derived (from) | arising from karma, kamma-originated | second | mind | derived (from) | originating from mind | stability | time | derived (from) | temperature-originated (class of components of the form-aggregate) | divine food | pervading | derived (from) | having nutriment as origin, nutriment-originated | Cetī | having four origins | collection of material elements | continuity | world of the pleasures | lamp | flame | like | stream of a river | like | and | as long as one's life lasts | unbroken | rolls forward  
+In this way, starting from reconnection, action-originated groups; starting from the second mind, mind-originated groups; starting from the presence phase, temperature-originated groups; and starting from the suffusion of nutritive essence, nutriment-originated groups—this continuum of form groups from four originators continues uninterruptedly in the sensory world as long as lifespan lasts, like the flame of a lamp or the current of a river.
+
+69.1 Maraṇakāle pana cuticittoparisattarasamacittassa ṭhitikālamupādāya kammajarūpāni na uppajjanti, puretaramuppannāni ca kammajarūpāni cuticittasamakālameva pavattitvā nirujjhanti, tato paraṁ cittajāhārajarūpañca vocchijjati, tato paraṁ utusamuṭṭhānarūpaparamparā yāva matakaḷevarasaṅkhātā pavattanti.  
+🚹⨂②🆎(maraṇa+kāla) ⏏️(pana) 🚻⨀⓪(cuticitta) ⏏️(upari) 🚹⨀⓪🆎(satta+dasama) 🚹⨀④(citta) 🚺⨀①(ṭhiti) 🚹⨀②(kāla) ⏏️(upādāya) 🚹⨀⓪🆎(kamma+ja) 🚻⨂①(rūpa) ⏏️(na) 🟢⨂🤟▶️(uppajjati) ⏏️(puretaraṁ) 🚻⨂①🔽(na)(uppanna) ⏏️(ca) 🚹⨀⓪🆎(kamma+ja) 🚻⨂①(rūpa) 🚻⨀⓪(cuticitta) ⏏️(sama) 🚹⨀②(kāla) ⏏️(eva) 🔽(tvā)(pavattati) 🔴⨂🤟▶️(nirujjhati) *️⃣🤟⨀⑤(ta) *️⃣🤟🚻⨀①(para) 🚹⨀⓪🆎(citta+ja) 🚹⨀⓪🆎(āhāra+ja) 🚻⨀①(rūpa) ⏏️(ca) 🔴⨀🤟▶️(vocchijjati) *️⃣🤟⨀⑤(ta) *️⃣🤟🚻⨀①(para) 🚹⨀⓪(utusamuṭṭhāna) 🚻⨀⓪(rūpa) 🚺⨀①🆎(paraṁ+parā) ⏏️(yāva) 🚹⨀⓪🔽(ta)(mata) 🚻⨀⓪(kaḷevara) 🚹⨂①🔽(ta)(saṅkhāta) 🟢⨂🤟▶️(pavattati)  
+time when dying | however | death consciousness, last thought moment of life | above | seventeenth (17th) | mind | stability | time | derived (from) | produced by action | form | not | appears | before any one else | arisen | and | produced by action | form | death consciousness, last thought moment of life | in all | time | indeed | having moved on, having proceeded, having existed | dissolves | from that | hereafter | mind-born | produced by nutrition | form | and | is completely cut off | from that | hereafter | temperature-originated (class of components of the form-aggregate) | form | lineage | as long as | dead | body | reckoned | rolls forward  
+At the time of death, however, starting from the presence phase of the seventeenth mind prior to the passing-away mind, action-born forms no longer arise; and the action-born forms that arose earlier continue and cease at the very same time as the passing-away mind. Thereafter mind-born and nutriment-born forms cease, and thereafter the succession of temperature-originated forms continues as long as what is called a corpse remains.
+
+70.1 Iccevaṁ matasattānaṁ, punadeva bhavantare.  
+⏏️(iti) ⏏️(evaṁ) 🚹⨀⓪🔽(ta)(mata) 🚹⨂④🔽(ta)(satta) ⏏️(puna) ?(d) ⏏️(eva) 🚻⨂②(bhavantara)  
+thus | thus | dead | clung | again | d | indeed | another existence  
+In this very way, for beings who have died, form again occurs in the next existence.
+
+71.1 Paṭisandhimupādāya, tathā rūpaṁ pavattati.  
+🚻⨀①(paṭisandhi) ⏏️(upādāya) ⏏️(tathā) 🚻⨀①(rūpa) 🟢⨀🤟▶️(pavattati)  
+connected (with) | derived (from) | likewise | form | rolls forward  
+Starting from reconnection.
+
+72.1 Rūpaloke pana ghānajivhākāyabhāvadasakāni ca āhārajakalāpāni ca na labbhanti, tasmā tesaṁ paṭisandhikāle cakkhusotavatthuvasena tīṇi dasakāni jīvitanavakañceti cattāro kammasamuṭṭhānakalāpā, pavattiyaṁ cittotusamuṭṭhānā ca labbhanti.  
+🚻⨀⓪(rūpa) 🚹⨂②(loka) ⏏️(pana) 🚻⨀⓪(ghāna) 🚺⨀①(jivhā) 🚹⨀⓪(kāya) 🚹⨀⓪(bhāva) 🚻⨂①🔽(ka)(dasaka) ⏏️(ca) 🚹⨀⓪🆎(āhāra+ja) 🚹⨂②(kala) 🚻⨂①(āpa) ⏏️(ca) ⏏️(na) 🔴⨂🤟▶️(labhati) *️⃣🤟🚹⨀⑤(ta) *️⃣🤟🚹⨂④(ta) 🚺⨀①(paṭisandhi) 🚹⨂②(kāla) 🚻⨀⓪🆎(cakkhu+sota) ⏏️(vatthuvasena) ⨂②(ti) 🚻⨂①🔽(ka)(dasaka) 🚻⨀⓪(jīvita) 🚻⨀①🔽(ka)(navaka) ⏏️(ca) ⏏️(iti) 🚹⨂①(catu) 🚹⨀⓪(kammasamuṭṭhāna) 🚹⨂①(kalāpa) 🚻⨀①🔽(tabba)(pavattiya) 🚹⨀⓪(citta) 🚹⨂①(utusamuṭṭhāna) ⏏️(ca) 🔴⨂🤟▶️(labhati)  
+form | world | however | nose | tongue | mental body | (gram) impersonal voice | decade | and | produced by nutrition | sweet low sound | water | and | not | are found | from that | of those | relinking | time | eye and ear | due to the basis | three (3) | decade | life | consisting of nine | and | thus | four | arising from karma, kamma-originated | quiver (of arrows) | to be tipped over | mind | temperature-originated (class of components of the form-aggregate) | and | are found  
+In the form world, however, the nose, tongue, body, and sex decads, as well as nutriment-born groups, are not obtained; therefore at the time of their reconnection, four action-originated groups are obtained—namely the three decads of eye, ear, and heart-base, and the life nonad—and during ongoing occurrence, mind-originated and temperature-originated groups are also obtained.
+
+73.1 Asaññasattānaṁ pana cakkhusotavatthusaddāpi na labbhanti, tathā sabbānipi cittajarūpāni, tasmā tesaṁ paṭisandhikāle jīvitanavakameva, pavattiyañca saddavajjitaṁ utusamuṭṭhānarūpaṁ atiricchati.  
+🚹⨂④🆎(asañña+satta) ⏏️(pana) 🚻⨀⓪🆎(cakkhu+sota) 🚻⨀①(vatthu) 🚹⨀⓪(sadda) ⏏️(api) ⏏️(na) 🔴⨂🤟▶️(labhati) ⏏️(tathā) *️⃣🤟🚻⨂①(sabba) ⏏️(api) 🚹⨀⓪🆎(citta+ja) 🚻⨂①(rūpa) *️⃣🤟🚹⨀⑤(ta) *️⃣🤟🚹⨂④(ta) 🚺⨀①(paṭisandhi) 🚹⨂②(kāla) 🚻⨀⓪(jīvita) 🚻⨀①🔽(ka)(navaka) ⏏️(eva) 🚻⨀①🔽(tabba)(pavattiya) ⏏️(ca) 🚹⨀⓪(sadda) 🚻⨀①🔽(ita)(vajjita) 🚹⨀⓪(utusamuṭṭhāna) 🚻⨀①(rūpa) 🔼(ati) 🟢⨀🤟▶️(icchati)  
+impercipient being | however | eye and ear | base | sound | even | not | are found | likewise | all | even | mind-born | form | from that | of those | relinking | time | life | consisting of nine | indeed | to be tipped over | and | sound | devoid (of) | temperature-originated (class of components of the form-aggregate) | form | too | wishes  
+For non-apperceptive beings, the eye, ear, heart-base, and sound are not obtained either, nor are any mind-born forms; therefore at the time of their reconnection only the life nonad remains, and during ongoing occurrence temperature-originated form excluding sound remains.
+
+74.1 Iccevaṁ kāmarūpāsaññīsaṅkhātesu tīsu ṭhānesu paṭisandhipavattivasena duvidhā rūpappavatti veditabbā.  
+⏏️(iti) ⏏️(evaṁ) 🚹⨀⓪(kāma) 🚻⨂①(rūpa) 🚹⨀①(saññī) 🚹⨂⑦🔽(ta)(saṅkhāta) 🚻⨂⑦(ti) 🚻⨂⑦(ṭhāna) 🚺⨀①(paṭisandhi) 🚺⨀①(pavatti) 🚹⨀③(vasa) 🚹⨂①🆎(dvi+vidha) 🚻⨀⓪(rūpa) 🚺⨀①(pavatti) 🚹⨂①🔽(tabba)(veditabba)  
+thus | thus | sense desire | form | having perceptions | reckoned | in three | (physical) place | relinking | story | by way of | two-fold | form | story | to be known  
+In this way, the twofold occurrence of form—by way of reconnection and ongoing occurrence—is to be understood in the three realms called sensory, form, and non-apperceptive.
+
+75.1 Aṭṭhavīsati kāmesu, honti tevīsa rūpisu.  
+🚺⨀①🆎(aṭṭha+vīsati) 🚹⨂⑦(kāma) 🟢⨂🤟▶️(hoti) 🚺⨀①🆎(ti+vīsā) 🚹⨂⑦(rūpī)  
+twenty-eight | sense desire | is | twenty-three | form  
+There are twenty-eight in the sensory realms, twenty-three in the form realms.
+
+76.1 Sattaraseva saññīnaṁ, arūpe natthi kiñcipi.  
+?(sattar) 🚹⨀⓪🔽(anta)🆎(na+sevanta) 🚹⨂④(saññī) 🚹⨂②🆎(na+rūpa) 🟢⨀🤟▶️(natthi) ⏏️(kiñci)  
+sattar | indeed | having perceptions | formless | is not | something  
+Only seventeen for non-apperceptive beings, and none at all in the formless realms.
+
+77.1 Saddo vikāro jaratā, maraṇañcopapattiyaṁ;  
+🚹⨀①(sadda) 🚹⨀①(vikāra) 🚺⨀①🔽(tā)(jaratā) 🚻⨀①(maraṇa) ⏏️(ca) 🚺⨀⑦(upapatti)  
+sound | (for the worse) change | (abhi) decay of materiality | death | and | rebirth
+
+77.2 Na labbhanti pavatte tu, na kiñcipi na labbhati.  
+⏏️(na) 🔴⨂🤟▶️(labhati) 🔵⨀👆⏹(pavattati) ⏏️(tu) ⏏️(na) ⏏️(kiñci) ⏏️(na) 🔴⨀🤟▶️(labhati)  
+not | are found | sets in motion | but | not | something | not | is found
+
+Sound, alteration, ageing, and death are not obtained at arising;  
+during ongoing occurrence, however, nothing is not obtained.
+
+78.1 Ayamettha rūpapavattikkamo.  
+🚻⨀①(aya) ⏏️(ettha) 🚻⨀⓪(rūpa) 🚺⨀①(pavatti) 🚹⨀①(kama)  
+this | here | form | story | order  
+This is the sequence of occurrence of form here.
+
+#### Division of Extinguishment
+
+79.1 Nibbānaṁ pana lokuttarasaṅkhātaṁ catumaggañāṇena sacchikātabbaṁ maggaphalānamārammaṇabhūtaṁ vānasaṅkhātāya taṇhāya nikkhantattā nibbānanti pavuccati.  
+🚻⨀①(nibbāna) ⏏️(pana) 🚹⨀⓪🆎(loka+uttara) 🚻⨀①🔽(ta)(saṅkhāta) ?(catu) 🚻⨀③🆎(magga+ñāṇa) 🚻⨀①🔽(tabba)🆎(sacchi+kātabba) 🚻⨂⑥🆎(magga+phala) 🚻⨀①🆎(ārammaṇa+bhūta) 🚺⨀③(vānasaṅkhāta) 🚺⨀③(taṇha) 🚻⨂①(nikkhantatta) 🚻⨀①(nibbāna) ⏏️(iti) 🔴⨀🤟▶️(pavuccati)  
+extinguishment | however | supramundane | reckoned | four | understanding the path | should be personally experienced | path and fruition | (of contemplation) become an object | known as desire | with craving | fact of having departed (from) | extinguishment | thus | is stated  
+`Nibbānaṁ` (Extinguishment), however, which is called transcendent, to be realised by the knowledge of the four `magga` (paths), and serving as the object of the paths and fruits, is called extinguishment because it has departed from `taṇhā` (craving), which is called weaving.
+
+80.1 Tadetaṁ sabhāvato ekavidhampi saupādisesanibbānadhātu anupādisesanibbānadhātu ceti duvidhaṁ hoti kāraṇapariyāyena.  
+*️⃣🤟🚻⨀①(ta) *️⃣🤟🚻⨀①(eta) 🚹⨀⑤🆎(sa+bhāva) 🚻⨀①(ekavidha) ⏏️(api) 🚺⨀①(saupādisesanibbānadhātu) 🚹⨀⓪🆎(anupādi+sesa) 🚺⨀①🆎(nibbāna+dhātu) 🚹⨀⓪(cetī) 🚻⨀①🆎(dvi+vidha) 🟢⨀🤟▶️(hoti) 🚻⨀⓪(kāraṇa) 🚹⨀③(pariyāya)  
+that | this | normal behaviour | of one kind, similar | even | nibbāna element with residue remaining | with no grasping | state of being liberated | Cetī | two-fold | is | task | way  
+Although this is of one kind by its intrinsic nature, it becomes twofold by way of a causal distinction: the extinguishment component with residue remaining, and the extinguishment component without residue remaining.
+
+81.1 Tathā suññataṁ animittaṁ appaṇihitañceti tividhaṁ hoti ākārabhedena.  
+⏏️(tathā) 🚻⨀①(suññata) 🚻⨀①🔽(ta)🆎(na+nimitta) 🚻⨀①🔽(ita)🆎(na+paṇihita) ⏏️(ca) ⏏️(iti) 🚻⨀①🆎(ti+vidha) 🟢⨀🤟▶️(hoti) 🚹⨀⓪(ākāra) 🚹⨀③(bheda)  
+likewise | empty | signless | undirected | and | thus | three kinds of | is | way | by division  
+Likewise, it becomes threefold by division of aspect: empty, signless, and undirected.
+
+82.1 Padamaccutamaccantaṁ, asaṅkhatamanuttaraṁ.  
+🚻⨀⓪(pada) 🚹⨀⓪🔽(ta)🆎(na+cuta) 🚻⨀①(accanta) 🚹⨀⓪🔽(ta)🆎(na+saṅkhata) 🚻⨀①🔽(tara)🆎(na+uttara)  
+foot | everlasting | final | non-contingent | unsurpassed  
+Great sages freed from craving speak of extinguishment as the state that is deathless, absolute, `asaṅkhata` (unconstructed), and unsurpassed.
+
+83.1 Nibbānamiti bhāsanti, vānamuttā mahesayo.  
+🚻⨀①(nibbāna) ⏏️(iti) 🟢⨂🤟▶️(bhāsati) 🚻⨀⓪(vāna) 🚺⨀①(muttā) 🚹⨂①🆎(mahā+isi)  
+extinguishment | thus | speaks | craving | pearl | Mahesis  
+Mahesayo freed from craving speak of extinguishment as the state that is deathless, absolute, unconstructed, and unsurpassed.
+
+84.1 Iti cittaṁ cetasikaṁ, rūpaṁ nibbānamiccapi;  
+⏏️(iti) 🚻⨀①(citta) 🚻⨀①🔽(ika)(cetasika) 🚻⨀①(rūpa) 🚻⨀①(nibbāna) ⏏️(iti) ⏏️(api)  
+thus | mind | mental factor | form | extinguishment | thus | even
+
+84.2 Paramatthaṁ pakāsenti, catudhāva tathāgatā.  
+🚹⨀②🆎(parama+attha) 🟠⨂🤟▶️(pakāsati) ⏏️(catudhā) 🚹⨂①🆎(tathā+gata)  
+ultimate goal | ascribes | in four ways | thus-gone one
+
+Thus the Tathāgatas declare ultimate reality in four ways alone:  
+mind, mental factor, form, and extinguishment.
+
+85.1 Iti abhidhammatthasaṅgahe rūpasaṅgahavibhāgo nāma  
+⏏️(iti) 🚹⨂①(abhidhamma) 🚹⨀⓪(attha) 🚹⨂②(saṅgaha) 🚹⨀⓪🆎(rūpa+saṅgaha) 🚹⨀①(vibhāga) ⏏️(nāma)  
+thus | details of the Dhamma | meaning | support | classification of form | (gram) classification | by name  
+Thus ends the sixth chapter in the Abhidhammatthasaṅgaha, entitled the Analysis of the Compendium of Form.
+
+86.1 Chaṭṭho paricchedo.  
+🚹⨀①(chaṭṭha) 🚹⨀①(pariccheda)  
+sixth (6th) | boundary  
+Thus ends the sixth chapter in the Abhidhammatthasaṅgaha, entitled the Analysis of the Compendium of Form.
+</TabItem>
+</Tabs>
+
+## Sub-Commentary (*Abhidhammatthavibhāvinīṭīkā*)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+1\. Having thus shown the twofold Abhidhamma reality by way of mind and mental factors, now beginning to show form and immediately after that extinguishment, the author says, **"Up to this point..."** and so on. The syntactic construction is: `hi` (**since**) **up to this point**—by the five chapters—the phenomena of **mind and mental factors**, **together with their divisions and modes of occurrence**—possessing divisions stated by three chapters (enumeration, exposition, and further exposition) and modes of occurrence stated by two chapters (ongoing occurrence and reconnection)—have been analysed, now form is explained as it comes next in order.
+
+2\. Now to set out the summary `mātikā` (table) for the analysis of form as promised, **"By way of enumeration..."** and so on is stated. Brief listing is `samuddesa` (**enumeration**). Dividing by way of onefold and so forth is `vibhāga` (**classification**). That from which a fruit originates is `samuṭṭhāna` (**origination**), namely the causes producing form such as action. The eye decad and so forth are `kalāpā` (**groups**). **And by sequence of occurrence**: by the sequence of arising of forms according to divisions of existence, time, and beings.
+
+#### Commentary on the Enumeration of Form
+
+3\. Because they have come to `bhūtā` (be)—manifested—as `mahantā` (great) by way of composite components in both action-grasped and non-action-grasped continuums, they are **great components** (*mahābhūtā*, Dhs-a 584). Or because great `abbhutāni` (marvels) or unreal `abhūtāni` (appearances) occur in them through displaying many kinds of wonders or many unreal appearances, magicians and the like are called *mahābhūtā*; being like them because, though not themselves blue and so forth by nature, they display derived forms such as blue, they are **great components**. Or like yakkhinīs and the like who deceive beings with pleasing colours, shapes, and so on, because they deceive beings by displaying pleasing female and male forms and the like, great unreal appearances exist in them—thus **great components**. For this has been said:
+
+"Because they manifest as great, or are like great magicians, or because they deceive through what is unreal, they are reckoned as 'great components'." (*Abhidhammāvatāra* 626)
+
+Or because they are great through great manifestation, and derived forms exist in them, and they have come to be—thus `mahābhūtāni` (**great components**). Form that occurs depending on the great components is `upādāyarūpa` (**derived form**). If so, from the statement "depending on one great component, the [other] three great components [arise]" (Paṭṭh 1.1.53), since each great component is a support for the remaining great components, would they too not incur the status of derived form? It is not so, because that designation is established exclusively for forms that occur solely by depending. What depends on the great components and is itself depended upon by others is not derived form; what solely depends and is not depended upon by anything—that alone is derived form; thus there is no consequence of applying that term to the great components. Moreover, the characteristic of derived form is "derived form of the four great components"; hence those occurring in dependence on three do not have the status of derived form.
+
+4\. `pathavī` (Earth) is so called in the sense of spreading `pathana` (out): like ordinary earth for trees, mountains, and so on, it stands out and presents itself as the foundation for conascent forms. Because earth itself is a `dhātu` (component) through bearing its own characteristic and through being like bodily or rocky constituent components in the sense of being non-being and lifeless, it is the `pathavīdhātu` (**earth component**). That which `āpeti` (pervades)—spreads through—conascent forms, or causes them to increase and `āpāyati` (grow), is `āpo` (**water**). That which `tejeti` (ripens)—matures—or sharpens and heats the other three components by its keenness is `tejo` (**fire**). That which `vāyati` (moves)—causes the mass of components to reach another place as the cause of arising in a different location—is `vāyo` (**wind**). And these four should be understood as having respectively the characteristics of hardness, fluidity/cohesion, heat, and distension/support.
+
+5\. The etymologies of eye and the rest have already been told above. `pasādarūpa` (**Sensitivity form**): because it is the cause of the clarity of the four great components. It has respectively the characteristic of sensitivity of the great components originated by action rooted in the desire to see, to hear, to smell, to taste, and to touch. Here, first, the eye pervades the seven ocular membranes like oil pervading seven layers of cotton wool, in a spot the size of a louse's head in the centre of the black disc where the reflections of bodies standing in front appear; assisted by the four components performing the functions of holding, binding, maturing, and moving—like a royal prince attended by four nurses performing the functions of holding, bathing, dressing, and fanning—supported by temperature, mind, and nutriment, protected by life, and surrounded by colour and so forth, it occurs accomplishing the status of base and door for eye-consciousness and the rest as appropriate; the rest is called the "composite eye" (*sasambhāracakkhu*). Likewise, the ear and the rest occur pervading respectively: a spot shaped like a finger-ring grown with fine reddish hairs inside the ear-cavity; a spot shaped like a goat's hoof inside the nostril; a spot shaped like the tip of a blue lotus petal in the middle of the tongue; while the remaining one occurs pervading the entire rest of the body, excluding the seat of action-born fire and the tips of head-hair, body-hair, nails, and dry skin. Even so, it is not confused with the others because they have distinct supports and characteristics; for even visible form, taste, and so forth, which share a single support, are unmixed because of their distinct characteristics—how much more so the sensitivities, which have distinct supports.
+
+6\. Because the water component is too subtle to be touched, the author says **"consisting of the three components excluding the water component"**. Even though coldness is apprehended by touch, that is simply fire; for when heat is mild, the notion of cold arises, since there is no separate quality called coldness. This is known from the instability of the notion of cold, like near and far shores: for in the hot season, those who stand in the sun and enter the shade have the notion of cold, whereas those who stay there a long time have the notion of heat. And if the water component were coldness, it would be found together with heat in a single group, yet it is not found thus; therefore it is known that the water component is not coldness. Those who say, "Fluidity is the water component, and it is apprehended by touch," should be told: "Saying that fluidity is apprehended by touch is merely a conceit of yours, just as with shape." For this was said by the ancients:
+
+"Touching the three components that occur together with fluidity, this world imagines, 'I touch fluidity.' Just as one who touches the components and grasps shape with the mind thinks 'I touch it directly', so should fluidity be understood."
+
+`gocararūpa` (**Domain form**): because it is the domain of the five sense consciousnesses. *Gocara* ("pasture/domain") is a name for object, because the `gāvo` (faculties) `caranti` (range) here. These five kinds have respectively the characteristic of being the domain of eye-consciousness and so forth, or the characteristic of impinging on the eye and so forth.
+
+7\. The state of being female is **femininity** (*itthatta*, Dhs-a 632). The state of being male is `purisatta` (**masculinity**). Here, femininity has the characteristic of being the cause of female physical features, signs, deportment, and bearing; masculinity has the characteristic of being the cause of male physical features and so forth. Here, the female bodily form is *itthiliṅga*; voice and disposition are *itthinimitta* (as causes for apperceiving "woman"); indistinct standing, walking, sitting, and so forth are *itthikutta*; female shape is *itthākappa*. Male features and so forth should be understood in the same way. In the commentary, however, female features and so forth are explained differently, summarised thus:
+
+"`liṅga` (Feature) is the shape of hands and so forth; `nimitta` (sign) is smiling and the like; `kutta` (deportment) is playing with winnowing baskets and so on; `ākappa` (bearing) is gait and the like."
+
+`bhāvarūpa` (**Sex form**): because through it the designation and notion of "female" and so forth come to be. Like the body faculty, it stands pervading the entire body.
+
+8\. The heart itself, being the support of the mind component and mind-consciousness component, is also a base—thus the `hadayavatthu` (**heart-base**). Indeed, it has the characteristic of being the support for those two components, and it occurs depending on about half a handful of blood inside the cavity of the heart. Even though it is not named in the *Rūpakaṇḍa* (of the *Dhammasaṅgaṇī*), its existence is to be understood from scripture and from reasoning. Scripture is the *Paṭṭhāna* statement handed down thus: "Depending on that form, the mind component and the mind-consciousness component occur—that form is a cause to the mind component, the mind-consciousness component, and the phenomena associated with them by support cause" (Paṭṭh 1.1.8). Reasoning should be understood thus:
+
+"The two components of beings in sensory and form realms have a concretely produced material basis, because they occur bound up with form, like eye-consciousness and the rest. They do not depend on the eye and so forth, because those are bases for other [consciousnesses]; nor on visible form and so forth, because those occur externally as well. Nor is it the life faculty, because that is assigned to another function; nor the pair of sex forms, because those two components occur even when sex forms are absent. Therefore it is to be known as a material base other than those. Because of the different method of teaching in the dyads of base and object, the Great Sage did not name it in the *Dhammasaṅgaṇī* text."
+
+9\. That by which they live is `jīvita` (life); that itself is a `indriya` (faculty) through exercising lordship in protecting action-born forms—thus the `jīvitindriya` (**life faculty**). Indeed, it has the characteristic of protecting action-born forms: even though conascent forms endure only for their own single moment, it protects them simply by being the cause of their occurrence. For action alone is not the cause of their persistence—as nutriment and so forth are for nutriment-born forms—because action does not exist at that moment. Together with the digestive fire, it occurs pervading the entire action-grasped body without remainder.
+
+10\. What is swallowed after making it into a morsel is `kabaḷīkāro āhāro` (**edible nutriment**); this is stated in order to show nutriment together with its physical basis. Here, however, `āhārarūpa` (**nutriment form**) is specifically the nutritive `ojā` (essence)—the sap of swallowed food, called the essence-bearer running through every limb—which is the cause of supporting the body with its faculties. Indeed, it has the characteristic of being the cause of supporting the body with its faculties, or the characteristic of bringing forth form with nutritive essence as the eighth.
+
+11\. Because it is found by its own intrinsic nature such as hardness and so forth, it is called `sabhāvarūpa` (**intrinsic-nature form**). Because it is accompanied by characteristics such as arising or impermanence, it is `salakkhaṇa` (**characteristic-possessing**). Because it is concretely produced in its own intrinsic nature by causes such as action—not merely as a delimitation or the like—it is called `nipphannarūpa` (**concretely produced form**). The nature of being molested/altered is *rūpa*, and what is endowed with it is also *rūpa* (like "piles" or "blue lotus"); since the word *rūpa* is applied by convention even to what does not have that nature, it is specified with a second *rūpa* as `rūparūpa` (**true form**), like "painful suffering" (*dukkhadukkha*). Because, transcending mere delimitation and the like, it is found in its own intrinsic nature and is therefore fit to be comprehended by applying the three characteristics, it is `sammasanarūpa` (**form for comprehension**).
+
+12\. What is not ploughed/scratched (*na kassati*) is *akāsa*, which is *ākāsa* ("space"); being a component in the sense of being lifeless, it is the `ākāsadhātu` (**space component**). Form that delimits the forms belonging to each group—such as the eye decad—so that they are unmixed with other groups, or is delimited by them, or is merely their delimitation, is `paricchedarūpa` (**delimiting form**). For it is as though delimiting each form group. Even when the great components of one group are in contact with the great components of another group, the distinctness of each form—the boundary of form—is space. And space itself is untouched by those of which it is the delimitation; otherwise there would be no delimitation, since those forms would become interpenetrating—for non-interpenetration is non-contact. Therefore the Blessed One said, "Untouched by the four great components" (Dhs 637).
+
+13\. That which intimates intention through the moving body and is itself known through it is `kāyaviññatti` (**bodily intimation**). That which intimates intention through speech consisting of conscious sound and is itself known through it is `vacīviññatti` (**verbal intimation**). Here, bodily intimation is a distinct alteration—distinct from the moving body, its movement, and the wind component causing it—which serves as a cooperative cause for the mind-originated wind component that produces stepping forward and so forth in stiffening, upholding, and moving conascent forms, perceived as the cause of the physical body's movement, like the exertion-alteration at the time of grasping with full strength when lifting a heavy stone. For it intimates intention through the moving body: in movements lacking the alteration of intimation, such as the swaying of trees, no grasping of intention ("this one is doing this") is seen. And in hand movements and the like, because it is grasped immediately after grasping the moving body by mind-door impulsions whose interval is unnoticed, it is itself known through the body.
+
+How do hand movements and the like occur by way of intimation? It is explained: among the seven impulsions in a single adverting process, the wind component originated by the seventh impulsion—accompanied by the alteration of intimation and supported by the wind components originated by the first and subsequent impulsions—moves the mind-born body by being the cause of arising in another place, while those arising from the earlier impulsions assist it merely by stiffening and upholding. Just as in a cart to be pulled by seven yokes of oxen, only the oxen yoked to the seventh yoke—supported by the oxen yoked to the six yokes below—move the cart, while those yoked to the first yoke and so on assist them merely by supporting and holding it, so this should be understood.
+
+And here "movement" is simply arising in a different location, because phenomena do not travel even a hair's breadth from the place where they arose; otherwise they would not be effortless and momentary. "Being the cause of arising in a different location" means simply arising there together with its conascent forms in a place different from the place occupied by the forms originated by the lower impulsions. Here, when the mind-born form moves, the rest moves through connection with it, like a lump of dry cow dung thrown into a river current. Even the wind components originated by the first and earlier impulsions, though unable to move it thus, are accompanied by the alteration of intimation because of the alteration of facing towards the direction in which one wishes to step forward and so forth. With this in mind, the author will also state that mind-door adverting originates intimation. **Verbal intimation** is a distinct alteration serving as the cause for the mind-originated earth component that produces speech articulation to strike against the action-grasped forms at the points of syllable production. Whatever else needs to be said here should be understood in the manner stated for bodily intimation.
+
+There is this distinction, however: just as there it was said "immediately after grasping the moving body", so here one should construe "immediately after hearing the sound being heard". And here, because there is no stiffening and the like, the method of "originated by the seventh impulsion" does not apply: sound arises right with the impact, and impact occurs even at the first impulsion and so forth. And here, just as on seeing signs such as an ox's skull or palm leaves hoisted up, immediately afterwards by a mind-door process whose interval is unnoticed one grasps the sign of water associated with the ox's skull and so grasps water, so on grasping the moving body or uttered sound, immediately afterwards by a mind-door process whose interval is unnoticed—having the previously established association as its decisive support—one grasps the intentional alteration; this is the simile common to both.
+
+14\. The state of being light is `lahutā` (**lightness**). The state of being malleable is `mudutā` (**malleability**). The state of being wieldy is `kammaññatā` (**wieldiness**). These should be understood respectively as the non-heaviness of forms (like a healthy person), their non-rigidity (like well-tanned leather), and their fitness for bodily actions (like well-refined gold). Even though the triad beginning with lightness never abandon one another, their difference is stated by way of forms dominated by each alteration: lightness is the alteration of form originated by causes opposing the disturbance of components that causes sluggishness; malleability is that originated by causes opposing the disturbance of components that causes stiffness; wieldiness is that originated by causes opposing the disturbance of components that causes unfitness for bodily actions.
+
+15\. Initial accumulation is `upacaya` (**production**), meaning first accumulation, since the prefix *upa-* illuminates the sense of "first" as in *upaññatta*. Continuation is `santati` (**continuity**), meaning uninterrupted succession. Here, the arising of form from reconnection up to the arising of the decads beginning with the eye is called production; thereafter it is called continuity. The maturing of forms—which endure only for their own single moment—by way of facing towards cessation is `jarā` (ageing), that itself is `jaratā` (**ageing**). Not to be approached as permanent and fixed is *anicca*; its state is `aniccatā` (**impermanence**), the breakup of form. `lakkhaṇarūpa` (**Characteristic form**): because it is the cause of characterising phenomena by way of their respective phases.
+
+16\. **Birth-form itself**: because form arises moment by moment from reconnection onwards, birth-form—called birth and reckoned as form because it occurs bound up with the four continuums of form as the arising of form—is spoken of as production and continuity, because it was divided and stated as "production, continuity" (Dhs 642) for the sake of those to be guided according to the different modes of occurrence (initial vs. ongoing). With this in mind, to show their identity in meaning, the exposition says: "What is the accumulation of the sense bases is the production of form; what is the production of form is the continuity of form" (Dhs 641–642). **Even though elevenfold**: even though of eleven kinds by way of summarising similar categories.
+
+17\. Four components, five sensitivities, four domains, twofold sex, and heart form—together with the two forms of life and nutriment—make eighteen kinds; likewise delimitation, twofold intimation, threefold alteration, and fourfold characteristic—these ten are `anipphannā` (**non-concretely produced**) because they are not generated separately by causes apart from being the delimitation, alteration, and so forth of forms—thus there are twenty-eight kinds.
+
+Here ends the commentary on the enumeration of form.
+
+#### Commentary on the Classification of Form
+
+18\. Now to show the method of onefold and other classifications of the forms just enumerated, **"Although all this..."** and so on is stated. Because it lacks associated roots such as non-greed, it is **rootless**. Because it possesses its respective causes, it is **with cause**. Because it is accompanied by defilements such as the defilement of sensory pleasure occurring with reference to it, it is **with defilements**. Because it is constructed by causes, it is **constructed**. Because it is bound to the world consisting of the fuel collections, it is **mundane**. Because it is ranged over by sensory craving, it is **sensory-sphere**. Because, unlike non-form phenomena, it grasps no object, it has no object—thus **without object**. Because it is not to be abandoned by substitution of opposites and so on, it is **not to be abandoned**. The word **"thus"** (*iti*) has the sense of "of this sort", encompassing the entire onefold method such as "indeterminate" and so forth.
+
+19\. `ajjhattikarūpa` (**Internal form**): because it occurs with reference to the "self" consisting of the individual existence. Admittedly other things also arise internally, yet by convention only the eye and so forth are internal. Or because they are extraordinarily helpful to the individual existence, as though saying, "If we did not exist, you would be like a log of wood," the eye and so forth specifically are called internal. Or occurring as a door with reference to the mind called "self", it is internal (*ajjhatta*, i.e. *ajjhattika*). Being outside that, the remaining twenty-three kinds are **external form**.
+
+20\. The remaining twenty-two kinds are **non-base form**.
+
+22\. **All eight kinds are faculty form**: through exercising lordship over the five sense consciousnesses, over physical features and so forth, and over protecting conascent forms. For the fivefold sensitivity form exercises lordship over eye-consciousness and so forth by making them keen or dull according to its own keenness or dullness. The pair of sex forms exercises lordship over female features and so forth because, even though they arise from their own causes, they predominantly arise in that manner only in a continuum endowed with sex form—not, however, by being a faculty cause. And life exercises lordship over protecting action-born forms because their persistence for their own moment is bound to the life faculty; and it itself occurs only in connection with the phenomena it sustains, like a boatman.
+
+23\. Being coarse through attaining the status of domain and domain-possessor, it is **gross form**. For that very reason, being easy to grasp, it is called **near form** (*santikerūpa*, proximate form). The facing towards one another—striking against one another—of things in contact either by themselves or through their support, or not in contact, is like a blow—thus `paṭigha` (**impingement**). For just as when there is a blow, something weak shakes, so when they face one another, the life-continuum—which is weak because of its non-form nature—shakes. What has impingement is `sappaṭigha` (**impinging**). Here, tangibility has contact by itself; nose, tongue, body, odour, and taste have contact through their support; and eye, ear, visible form, and sound have non-contact in both ways. The remaining sixteen kinds, lacking grossness and so forth, are **subtle form** and the rest.
+
+24\. Eighteen kinds born from action are `upādinnarūpa` (**action-grasped form**), because they are grasped and taken as its own fruit by action attended by craving and view. The remaining ten kinds, taking what is not grasped, are **non-action-grasped form**.
+
+25\. Occurring together with `nidassana` (visibility), namely the state of being seeable, it is `sanidassana` (**visible**). For the state of being the domain of eye-consciousness is called *nidassana*; and even though it is not different from the visible-form sense base, to distinguish it from other phenomena it is fitting to speak of it as if it were different—"together with visibility" (*sanidassana*). For among phenomena unified by the generality of being phenomena, a distinguishing feature that creates difference is appropriately spoken of figuratively as if different; for in that way a specific meaning is understood.
+
+26\. `asampattavasena` (**Without physical contact**): by way of a domain that has not come into physical contact with it, or by way of itself not reaching the place of the domain. For the eye and ear do not come into physical contact with visible form and sound, or they themselves grasp objects without physical contact. Therefore this is said:
+
+"Among these, the eye and ear grasp without contact, because they are causes for the arising of consciousness on domains that are at a distance and larger [than themselves]. Indeed, the eye sees the colour of a great mountain standing far away or behind crystal and the like; and sound in space, or inside a drum-skin, or the great sound of a bell and the like is the domain of the ear. If it went to the place of the domain and grasped it by pervading it, then even an obstructed thing would be its domain. If that [object] came to the proximity of the faculty through a succession of components, then colour born of action, mind, or nutriment and sound born of mind would not be their domains, for they do not arise outside—yet in the texts they are stated without distinction to be their domains. And if these two grasped only what is near themselves, one would see the colour of one's own eyeball and the root of one's eyebrow; there would be no distinguishing of direction and place for sound; and an archer's arrow would fall right at his own ear."
+
+**Domain-grasping form**: because, presided over by consciousness, it has the nature of grasping its respective domain. The remaining twenty-three kinds, lacking the grasping of a domain, are **non-domain-grasping form**.
+
+27\. What is to be described and seen is `vaṇṇa` (**colour**). What produces form immediately after its own arising is `ojā` (**nutritive essence**). **Inseparable form**: because nowhere is there any separation or separate occurrence from one another. For the view of those who assert the absence of odour and so forth in the form world has already been refuted by teachers in various places (Vibh-mṭ 227; Vibh-anuṭ 227).
+
+28\. In **"in this very way"** here too the word **"thus"** (*iti*) has the sense of "of this sort", encompassing all dyads, triads, and other classifications not mentioned here.
+
+Here ends the commentary on the classification of form.
+
+#### Commentary on the Method of Origination of Form
+
+29\. Which are those actions and so forth, and how, where, and when are they originators of form? Hence the author says **"Here..."** and so on. **Starting from reconnection**: starting from the arising moment of the reconnection mind. **Moment by moment**: at each of the three moments of every mind—meaning uninterruptedly. Others, however, deny the presence moment of mind (Vibh-mṭ 20) and the arising of form at the dissolution moment (Vibh-mṭ 20). Although their argument for the absence of a presence moment and the reply to it have already been told above, here too, for easy grasping, it is summarised together with their argument against the arising of form at the dissolution moment and the reply to it:
+
+"In the *Vibhaṅga*, in passages beginning 'arisen and arising', at the dissolution moment it is 'arisen' and not 'arising'; at arising it is 'arising and arisen'—thus only dissolution and arising are declared, not a presence moment of mind. If one holds that presence exists because it is said 'arising, passing away, and alteration of what stands are discerned' (AN 3.47), since alteration is not found in a single phenomenon and because of the word 'discerned', even there it is continuity-presence that is stated; therefore no presence of mind is seen in the Pāli, and in the Abhidhamma its absence is wholly a denial. And from the denial 'no' to the question 'when someone's origin ceases, does suffering arise for him?', form does not arise at dissolution; therefore some say all causes are causes of form only at the arising of mind.
+
+To this it is said: just as in a single phenomenon the dissolution phase is accepted as distinct from the arising phase, so too the phase facing dissolution must be accepted as presence; it was not taught in the *Vibhaṅga* because of the method of presentation. And because arising and so forth were taught to state the characteristic of the constructed itself, continuity-presence is not what is declared there either; since a prefix operates simply in the sense of the verbal root, the meaning of 'is discerned' (*paññāyati*) is 'is known'. As for the non-arising of form at dissolution, that was spoken either by way of mind-born forms or with reference to the formless realm; for it is the nature of the *Yamaka* to apply things as available. Therefore it is not the case that mind has no presence, nor that form cannot arise at dissolution."
+
+31\. Because the formless results are produced by cultivation of dispassion towards form—so their cause is opposed to it—and lack a place, and because the two sets of fivefold sense consciousness lack association with mental-disposition factors which are special causes for generating form, these fourteen minds do not originate form; hence the author says **"excluding the formless results and the two sets of fivefold sense consciousness"**. Because reconnection mind and passing-away mind are included within the nineteen life-continuum minds, they are not separate minds, so they were not excluded from the count. Even though not excluded from the count, the reconnection mind does not originate form because it occurs depending on a weak base lacking postnascence cause and unsupported by nutriment and so forth, and because being a newcomer, action-born forms stand occupying the place of mind-originated forms. As for the passing-away mind, in the commentary (Dhs-a 636; Vibh-a 26) it is stated: "Only the passing-away mind of one whose defilements are destroyed does not originate form, because of the exceedingly peaceful occurrence in a continuum whose root of the round is pacified" (Dhs-mṭ 636). Teacher Ānanda and others, however, say: "The passing-away mind of no one originates form." Their decision should be understood in brief in the *Mūlaṭīkā* and in detail in the *Abhidhammatthavikāsinī*. **Starting from the first life-continuum**: starting from the first life-continuum generated immediately after reconnection. **Originates right as it arises**: not while standing or dissolving, because it possesses productive capacity only at the arising moment through obtaining proximity and other causes.
+
+32\. Because it is the pathway of occurrence of bodily `iriyā` (activity), it is `iriyāpatha` (**posture**)—walking and so on; in meaning, it is the occurrence of form in that state. That too it **sustains**, supports as it occurs. For just as when the life-continuum occurs uninterrupted by process minds, the limbs slump, it is not so when these thirty-two minds and the twenty-six waking minds to be mentioned occur; then the limbs are propped up and continue right in the occurring posture.
+
+33\. **Also originate intimation**: not merely form and posture. Even though stated without qualification here, only determining and impulsions occurring in the mind door originate intimation, and likewise those generating smiling, because those occurring in the five doors are very weak. Admittedly there is no posture or intimation apart from form, yet not every mind that originates form sustains posture or generates the alteration of intimation; whereas a mind that generates intimation certainly sustains posture, since posture is inseparable from intimation, and one that sustains posture generates form—to show this distinction, posture and intimation are mentioned separately from form.
+
+34\. **Thirteen**: four from wholesome, four from unwholesome, and five from functional—making thirteen. Among these, untrained persons smile with the eight wholesome and unwholesome minds; trainees with those excluding the ones accompanied by view; and arahants with the five functional minds. Even there, Buddhas smile only with the four rooted functional minds, not with the rootless one, because of the statement: "Having attained unobstructed knowledge in the past and so forth, all bodily action of the Blessed Buddha endowed with these three qualities is preceded by knowledge and conforms to knowledge" (MNid 69; CNid 85; Paṭis 3.5); for they say the occurrence of the smile-producing mind, which lacks discerning wisdom, is not fitting for Buddhas. Yet even when their smiling occurs by the smile-producing mind, because it follows upon the knowledges of past lives, future, and omniscience, it indeed conforms to knowledge. With this in mind, it is said in the commentary (Dhs-a 568): "At the end of the exercise of those knowledges, this mind arises causing a smile"; therefore its occurrence in Buddhas cannot be denied.
+
+35\. Because temperature and nutritive essence are strong specifically at the presence moment through obtaining the support of postnascence and other causes, it is said **"the fire component, upon reaching its presence phase..."** and so on.
+
+37\. Here, the nine **heart and faculty forms**, being born solely from action, are **solely action-born**. For whatever was born, is born, and will be born from action is called "action-born", just as milk [is called cow-born].
+
+40\. Because it depends on present causes, the triad beginning with lightness is not action-born—otherwise it would have to exist at all times; hence it is said **"the triad beginning with lightness arises from temperature, mind, and nutriment"**.
+
+43\. Nine exclusively action-born plus nine action-born among the four-originated make eighteen action-born; five alteration forms, sound, inseparable forms, and space make fifteen mind-born; sound, the triad beginning with lightness, and the nine inseparable-and-space forms make thirteen temperature-born; the triad beginning with lightness, inseparable forms, and space make twelve nutriment-born.
+
+44\. Because characteristics are simply the intrinsic nature of forms **being born and so forth**—being born, maturing, and dissolving—and lack their own characteristics of birth and so forth, it is declared that **characteristics are not born from anything**, from any causes. For eyes and the like, which are endowed with arising and so forth, have characteristics of birth and so forth, but not so birth and the rest: if they too had birth and so forth, an infinite regress would result. As for passages such as "the visible-form sense base... edible nutriment—these phenomena are mind-originated" (Dhs 1201) where birth is allowed to be born from something, that too should be understood with reference to its being perceived as an alteration of the phenomenon being born at the moment when the causes producing form enter into causal status with unimpeded activity towards producing form. And as for the statement, "Birth, bhikkhus, is impermanent, constructed, contingently coarisen; ageing and death, bhikkhus, are impermanent, constructed, contingently coarisen" (SN 2.20), there too the intention is because they are characteristics of contingently coarisen things. Hence the ancients said:
+
+"In the text, birth's being born from something is figurative; because they are the intrinsic nature of constructed things, constructedness is stated of the three."
+
+Here ends the commentary on the method of origination of form.
+
+#### Commentary on the Arrangement of Groups
+
+45\. Because these forms, even when arising from action and so forth, do not originate one by one, but only in masses, to show the numerical delimitation and individual nature of the masses, **"Having a single arising..."** and so on is stated. **Occurring together**: occurring together by way of the forms belonging to each individual group, not by way of all groups arising together with one another.
+
+46\. That whose measure is ten is a `dasaka` (**decad**)—a name for a collection; a decad characterised by or dominated by the eye is the **eye decad**. The same applies to the rest.
+
+47\. Because sound is also included by mentioning verbal intimation—since verbal intimation is inseparable from it—it is called the **verbal-intimation decad**.
+
+50\. Do all twenty-one groups exist everywhere, or do some exist only in certain places? Hence the author says **"Among these..."** and so on.
+
+Here ends the commentary on the arrangement of groups.
+
+#### Commentary on the Sequence of Occurrence of Form
+
+52\. Now to show their occurrence by way of possibility, by way of ongoing occurrence and reconnection, and by way of mode of birth, **"All these forms..."** and so on is stated. **As appropriate**: in accordance with beings who have sex form and complete sense bases.
+
+53\. Born in moist places such as lotus interiors or womb impurities are `saṃsedajā` (**moisture-born**). Those who have spontaneous `upapāta` (arising) are `opapātikā` (**spontaneously born**); here a superior spontaneous arising is taken by way of the highest grade, as when one says "a maiden should be given to a handsome man". **Seven decads appear**: because they are found with complete sense bases. **Are sometimes not obtained**: by way of the congenitally blind, congenitally deaf, congenitally anosmic, neuter beings, and beings of the first aeon. Here, because spontaneously born beings in good destinations, generated by powerful action, cannot have defective faculties, the non-obtaining of eye, ear, and nose is by way of moisture-born beings, while the non-obtaining of sex form is also by way of spontaneously born beings of the first aeon. In bad destinations, the non-obtaining of eye, ear, and sex form is by way of both, whereas the non-obtaining of nose is solely by way of moisture-born beings, not spontaneously born beings. Indeed, in the *Dhammahadayavibhaṅga*, from the statement "at the moment of arising in the sensory component, for some eleven sense bases appear, for some ten, for some another ten, for some nine, for some seven" (Vibh 1007), for a spontaneously born being with complete faculties eleven sense bases excluding the sound sense base are stated; for a blind one, ten excluding the eye sense base; for a deaf one, ten excluding the ear sense base; for one both blind and deaf, nine excluding both; and for a womb-born being, seven sense bases excluding eye, ear, nose, tongue, and sound. If there were also a noseless spontaneously born being, ten would have to be stated three times (blind, deaf, noseless), nine three times (blind-deaf, blind-noseless, deaf-noseless), and eight for one blind, deaf, and noseless; yet it is not stated thus. Therefore there is no defect of the nose in a spontaneously born being. So too it is said in the *Yamaka* commentary: "There is no noseless spontaneously born being; if there were, it would say 'for some eight sense bases'" (Yam-a 18–21).
+
+For moisture-born beings, however, the absence of a nose cannot be denied, because the text "at the moment of arising in the sensory component..." (Vibh 1007) was spoken with reference solely to spontaneous birth, and the mention of seven sense bases—impossible for others—was spoken with reference solely to womb-born beings. As for the commentarial statement "moisture-born beings are stated by including them with spontaneously born beings through having complete sense bases", that too was spoken by way of including only moisture-born beings with complete sense bases among the spontaneously born. Others, however, because the *Yamaka* states the co-occurrence of nose and tongue, assert that since a tongueless being is impossible, a noseless being is also impossible; even there, one can indeed say that their co-occurrence was stated by way of their non-occurrence separately in sensory existence—just as eye and ear occur in form existence without nose and tongue, nose and tongue do not occur without each other because neither arises in form existence.
+
+54\. Those who lie in a womb—in a mother's belly—are womb-dwellers; being `sattā` (attached) to forms and so forth, they are `gabbhaseyyakasattā` (**womb-born beings**), namely egg-born and womb-born. **Three decads appear**: which are called the *kalala* form; massed together, they are clear and translucent like a single drop adhering to the tip of a single strand of fine wool dipped into clear sesame oil and lifted out. **Is sometimes not obtained**: by way of sexless beings. **Thereafter**: after reconnection. **During ongoing occurrence**: in the seventh week, or according to the sub-commentator, in the eleventh week. **In sequence**: a week after the appearance of the eye decad, the ear decad; a week after that, the nose decad; a week after that, the tongue decad—thus in sequence. This meaning is shown in the commentary as well.
+
+55\. **The presence phase**: the presence phase of the reconnection mind. For temperature conascent with the reconnection mind, reaching its presence phase, originates a pure octad at its presence moment; that arisen then does so at the dissolution moment, and so on in sequence temperature produces form. **Starting from the suffusion of nutritive essence**: starting from the time when nutritive essence—from food swallowed by the mother for a womb-born being, or from saliva in the mouth for moisture-born and spontaneously born beings—suffuses the body along the essence-bearing channels.
+
+56\. That which has the passing-away mind as its final one is `cuticittopari` (**prior to the passing-away mind**). **Action-born forms no longer arise**: because if they arose there would be no death; for upon the cutting off of action-born forms one is called "dead". As it is said:
+
+"When life, heat, and consciousness abandon this body, then it lies cast aside, like a useless log." (SN 3.95, slightly varied)
+
+**Earlier**: at the arising moment of the seventeenth [prior mind]. **Thereafter mind-born and nutriment-born forms cease**: because they do not arise in a lifeless continuum, the mind-born and nutriment-born forms already generated continue for a short time thereafter and cease. Other teachers, however, explain that mind-born form ceases even prior to the passing-away mind.
+
+58\. The reason for the absence of nose, tongue, and body in the form world has already been stated. The pair of sex forms do not occur there because they are a decisive support for gross sensory passion and Brahmās lack that. **Nutriment-born groups are not obtained**: because without swallowed food, even the nutritive essence present in the body does not originate form; for temperature and nutriment originate form only upon obtaining external temperature and nutriment as a decisive support. **The life nonad**: in the absence of the body sensitivity, the life nonad takes the place of the body decad.
+
+59\. `atiricchati` (**Remains**): remains over from the forms obtainable at reconnection and during ongoing occurrence for the other Brahmās. At the time of death, however, because Brahmās leave no corpse behind, all triple-originated and double-originated forms cease together.
+
+61\. **Twenty-three in the form realms**: through the absence of five—nose, tongue, body, and the two sex forms. Some say, "The triad beginning with lightness is not in them either, because they lack the disturbance of components that causes sluggishness and so forth." That is not a valid reason: the occurrence of opposing states does not depend on something needing to be pacified—otherwise lightness and so forth would be absent in rooted functional minds as well. **"Sound, alteration..."** and so on is stated as common to all.
+
+Here ends the commentary on the sequence of occurrence of form.
+
+#### Commentary on the Division of Extinguishment
+
+62\. Having thus expounded mind, mental factors, and form by way of analysis, now expounding extinguishment, the author says **"Extinguishment, however..."** and so on. By **"to be realised by the knowledge of the four paths"**, he shows that extinguishment is established by direct perception for the respective liberated persons. By **"serving as the object of the paths and fruits"**, he shows that it is established by inference for virtuous untrained persons. For knowledge having constructed phenomena or informational concepts as its object is incapable of eradicating and tranquillising defilements, yet eradication and tranquillisation of defilements do exist in the world; therefore it is established that there exists a single phenomenon called extinguishment—opposite to constructed and conventional phenomena—serving as the object of the paths and fruits that accomplish the eradication and tranquillisation of defilements. And by showing its establishment through direct perception and inference, he rejects the doctrine of those who mistakenly hold that extinguishment is mere non-existence—enough of excessive elaboration. Because it has **departed from**—gone beyond by transcending its domain—craving `vāna` (**called weaving**), so called from weaving and stitching together the phenomena of the three planes differentiated as collections and so forth from lower to higher.
+
+63\. **By its intrinsic nature**: by its own characteristic of peace. What is taken up by sensory-pleasure fuel and the rest is *upādi*—a synonym for the five collections; that very *upādi* remaining after defilements are gone is *upādisesa*; what occurs together with that is *saupādisesā*; that itself is the extinguishment component—thus the **extinguishment component with residue remaining**. **By way of a causal distinction**: on the basis of the presence or absence of remaining residue, which is the cause for designating it as "with residue remaining" and so forth.
+
+64\. Because it is empty of passion, hatred, and delusion both as object and by association, it is `suñña` (empty), that itself is `suññata` (**empty**); likewise, being free from the signs of passion and so forth, it is `animitta` (**signless**); being free from the aspiration of passion and so forth, it is `appaṇihita` (**undirected**). Or being empty of all constructed phenomena, it is **empty**; lacking the sign of all constructed phenomena, it is **signless**; lacking the aspiration of craving, it is **undirected**.
+
+65\. Because it has no passing away, it is `accuta` (**deathless**). Because it has passed beyond end and limit, it is `accanta` (**absolute**). Because it is not constructed by causes, it is `asaṅkhata` (**unconstructed**). Because there is nothing higher than it, or nothing higher that can rightly be spoken of, it is `anuttara` (**unsurpassed**). Freed from weaving—craving—completely departed from it, they are `vānamuttā` (**freed from craving**). Those who `esanti` (seek) great things such as the collection of ethical conduct are `mahesayo` (**great sages**). **"Thus mind..."** and so on is the conclusion of mind and the rest analysed across the six chapters.
+
+Here ends the commentary on the division of extinguishment.
+
+Thus ends the commentary on the Chapter on Form in the *Abhidhammatthavibhāvinī*, the commentary on the *Abhidhammatthasaṅgaha*.
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+1\. Evaṃ tāva cittacetasikavasena duvidhaṃ abhidhammatthaṃ dassetvā idāni rūpaṃ, tadanantarañca nibbānaṃ dassetumārabhanto āha **‘‘ettāvatā’’**tyādi. **Sappabhedappavattikā** uddesaniddesapaṭiniddesavasena tīhi paricchedehi vuttappabhedavanto, pavattipaṭisandhivasena dvīhi paricchedehi vuttappavattivanto ca **cittacetasikā dhammā ettāvatā** pañcahi paricchedehi vibhattā **hi** yasmā, idāni yathānuppattaṃ rūpaṃ pavuccatīti yojanā.
+
+2\. Idāni yathāpaṭiññātarūpavibhāgatthaṃ mātikaṃ ṭhapetuṃ **‘‘samuddesā’’**tyādi vuttaṃ. Saṅkhepato uddisanaṃ **samuddeso**. Ekavidhādivasena vibhajanaṃ **vibhāgo,** samuṭṭhāti etasmā phalanti **samuṭṭhānaṃ,** kammādayo rūpajanakapaccayā. Cakkhudasakādayo **kalāpā. Pavattikkamato ce**ti bhavakālasattabhedena rūpānaṃ uppattikkamato.
+
+#### Rūpasamuddesavaṇṇanā
+
+3\. Upādinnānupādinnasantānesu sasambhāradhātuvasena mahantā hutvā bhūtā pātubhūtāti **mahābhūtā** (dha. sa. aṭṭha. 584). Athavā anekavidhaabbhutavisesadassanena, anekābhūtadassanena vā mahantāni abbhutāni, abhūtāni vā etesūti mahābhūtā, māyākārādayo. Tehi samānā sayaṃ anīlādisabhāvāneva nīlādiupādāyarūpadassanāditoti **mahābhūtā**. Manāpavaṇṇasaṇṭhānādīhi vā sattānaṃ vañcikā yakkhiniādayo viya manāpaitthipurisarūpadassanādinā sattānaṃ vañcakattā mahantāni abhūtāni etesūti **mahābhūtā**. Vuttampi hetaṃ –
+
+‘‘Mahantā pātubhūtāti, mahābhūtasamāti vā; 
+Vañcakattā abhūtena, ‘mahābhūtā’ti sammatā’’ti. (abhidha. 626);
+
+Atha vā mahantapātubhāvato mahantāni bhavanti etesu upādārūpāni, bhūtāni cāti **mahābhūtāni**. Mahābhūte upādāya pavattaṃ rūpaṃ **upādāyarūpaṃ**. Yadi evaṃ ‘‘ekaṃ mahābhūtaṃ paṭicca tato mahābhūtā’’tyādivacanato (paṭṭhā. 1.1.53) ekekamahābhūtā sesamahābhūtānaṃ nissayā hontīti tesampi upādāyarūpatāpasaṅgoti? Nayidamevaṃ upādāyeva pavattarūpānaṃ taṃsamaññāsiddhito. Yañhi mahābhūte upādiyati, sayañca aññehi upādīyati. Na taṃ upādāyarūpaṃ. Yaṃ pana upādīyateva, na kenaci upādīyati, tadeva upādāyarūpanti natthi bhūtānaṃ tabbohārappasaṅgo. Apica catunnaṃ mahābhūtānaṃ upādāyarūpanti upādāyarūpalakkhaṇanti natthi tayo upādāya pavattānaṃ upādāyarūpatāti.
+
+4\. Pathanaṭṭhena pathavī, tarupabbatādīnaṃ pakatipathavī viya sahajātarūpānaṃ patiṭṭhānabhāvena pakkhāyati, upaṭṭhātīti vuttaṃ hoti, pathavī eva dhātu salakkhaṇadhāraṇādito nissattanijjīvaṭṭhena sarīraselāvayavadhātusadisattā cāti **pathavīdhātu**. Āpeti sahajātarūpāni pattharati, āpāyati vā brūheti vaḍḍhetīti **āpo**. Tejeti paripāceti, niseti vā tikkhabhāvena sesabhūtattayaṃ usmāpetīti **tejo**. Vāyati desantaruppattihetubhāvena bhūtasaṅghātaṃ pāpetīti **vāyo**. Catassopi panetā yathākkamaṃ kathinattadavattauṇhattavitthambhanattalakkhaṇāti daṭṭhabbaṃ.
+
+5\. Cakkhādīnaṃ vacanattho heṭṭhā kathitova. **Pasādarūpaṃ nāma** catunnaṃ mahābhūtānaṃ pasannabhāvahetukattā. Taṃ pana yathākkamaṃ daṭṭhukāmatāsotukāmatāghāyitukāmatāsāyitukāmatāphusitukāmatānidānakammasamuṭṭhānabhūtappasādalakkhaṇaṃ. Tattha cakkhu tāva majjhe kaṇhamaṇḍalassa ūkāsirappamāṇe abhimukhe ṭhitānaṃ sarīrasaṇṭhānuppattipadese telamiva picupaṭalāni sattakkhipaṭalāni byāpetvā dhāraṇanahāpanamaṇḍanabījanakiccāhi catūhi dhātīhi viya khattiyakumāro sandhāraṇabandhanaparipācanasamudīraṇakiccāhi catūhi dhātūhi katūpakāraṃ utucittāhārehi upatthambhiyamānaṃ āyunā paripāliyamānaṃ vaṇṇādīhi parivāritaṃ yathāyogaṃ cakkhuviññāṇādīnaṃ vatthudvārabhāvaṃ sadhentaṃ pavattati, itaraṃ ‘‘sasambhāracakkhū’’ti vuccati. Evaṃ sotādayopi yathākkamaṃ sotabilabbhantare aṅgulivedhanākāraṃ upacitatanutambalomaṃ, nāsikabbhantare ajapadasaṇṭhānaṃ, jivhāmajjhe uppaladalaggasaṇṭhānaṃ padesaṃ abhibyāpetvā pavattanti, itaraṃ pana ṭhapetvā kammajatejassa patiṭṭhānaṭṭhānaṃ kesaggalomagganakhaggasukkhacammāni ca avasesaṃ sakalasarīraṃ pharitvā pavattati. Evaṃ santepi itarehi tassa saṅkaro na hoti bhinnanissayalakkhaṇattā. Ekanissayānipi hi rūparasādīni lakkhaṇabhedato asaṃkiṇṇāti kiṃ pana bhinnanissayā pasādā.
+
+6\. Āpodhātuyā sukhumabhāvena phusituṃ asakkuṇeyyattā vuttaṃ **‘‘āpodhātu vivajjitaṃ bhūtattayasaṅkhāta’’**nti. Kiñcāpi hi sītatā phusitvā gayhati, sā pana tejoyeva. Mande hi uṇhatte sītabuddhi sītatāsaṅkhātassa kassaci guṇassa abhāvato. Tayidaṃ sītabuddhiyā anavaṭṭhitabhāvato viññāyati pārāpāre viya. Tathā hi ghammakāle ātape ṭhatvā chāyaṃ paviṭṭhānaṃ sītabuddhi hoti, tattheva cirakālaṃ ṭhitānaṃ uṇhabuddhi. Yadi ca āpodhātu sītatā siyā, uṇhabhāvena saha ekasmiṃ kalāpe upalabbheyya, na cevaṃ upalabbhati, tasmā viññāyati ‘‘na āpodhātu sītatā’’ti. Ye pana ‘‘davatā āpodhātu, sā ca phusitvā gayhatī’’ti vadanti, te vattabbā ‘‘davatā nāma phusitvā gayhatīti idaṃ āyasmantānaṃ abhimānamattaṃ saṇṭhāne viyā’’ti. Vuttañhetaṃ porāṇehi –
+
+‘‘Davatāsahavuttīni, tīṇi bhūtāni samphusaṃ; 
+Davataṃ samphusāmīti, lokoyamabhimaññati.
+
+‘‘Bhūte phusitvā saṇṭhānaṃ, manasā gaṇhato yathā; 
+Paccakkhato phusāmīti, viññeyyā davatā tathā’’ti.
+
+**Gocararūpaṃ nāma** pañcaviññāṇavisayabhāvato. Gāvo indriyāni caranti etthāti gocaranti hi ārammaṇassetaṃ nāmaṃ. Taṃ panetaṃ pañcavidhampi yathākkamaṃ cakkhuviññāṇādīnaṃ gocarabhāvalakkhaṇaṃ, cakkhādipaṭihananalakkhaṇaṃ vā.
+
+7\. Itthiyā bhāvo **itthattaṃ** (dha. sa. aṭṭha. 632). Purisassa bhāvo **purisattaṃ**. Tattha itthiliṅganimittakuttākappahetubhāvalakkhaṇaṃ itthattaṃ, purisaliṅgādihetubhāvalakkhaṇaṃ purisattaṃ. Tattha itthīnaṃ aṅgajātaṃ **itthiliṅgaṃ**. Sarādhippāyā **itthinimittaṃ** ‘‘itthī’’ti sañjānanassa paccayabhāvato. Avisadaṭhānagamananisajjādi **itthikuttaṃ**. Itthisaṇṭhānaṃ **itthākappo**. Purisaliṅgādīnipi vuttanayena daṭṭhabbāni. **Aṭṭhakathāyaṃ** pana aññathā itthiliṅgādīni vaṇṇitāni. Taṃ pana evaṃ saṅgahetvā vadanti –
+
+‘‘Liṅgaṃ hatthādisaṇṭhānaṃ, nimittaṃ mihitādikaṃ; 
+Kuttaṃ suppādinā kīḷā, ākappo gamanādika’’nti.
+
+**Bhāvarūpaṃ nāma** bhavati etena itthādiabhidhānaṃ, buddhi cāti katvā. Taṃ panetaṃ kāyindriyaṃ viya sakalasarīraṃ pharitvā tiṭṭhati.
+
+8\. Hadayameva manodhātumanoviññāṇadhātūnaṃ nissayattā vatthu cāti **hadayavatthu**. Tathā hi taṃ dhātudvayanissayabhāvalakkhaṇaṃ, tañca hadayakosabbhantare aḍḍhapasatamattaṃ lohitaṃ nissāya pavattati. **Rūpakaṇḍe** avuttassapi panetassa āgamato, yuttito ca atthibhāvo daṭṭhabbo. Tattha, taṃ rūpaṃ nissāya manodhātu ca manoviññāṇadhātu ca vattanti ‘‘yaṃ rūpaṃ manodhātuyā ca manoviññāṇadhātuyā ca taṃsampayuttakānañca dhammānaṃ nissayapaccayena paccayo’’ti (paṭṭhā. 1.1.8) evamāgataṃ paṭṭhānavacanaṃ āgamo. Yutti panevaṃ daṭṭhabbā –
+
+‘‘Nipphannabhūtikādhārā, dve dhātū kāmarūpinaṃ; 
+Rūpānubandhavuttittā, cakkhuviññāṇādayo viya.
+
+‘‘Cakkhādinissitānetā, tassaññādhārabhāvato; 
+Nāpi rūpādike tesaṃ, bahiddhāpi pavattito.
+
+‘‘Na cāpi jīvitaṃ tassa, kiccantaraniyuttito; 
+Na ca bhāvadvayaṃ tasmiṃ, asantepi pavattito.
+
+‘‘Tasmā tadaññaṃ vatthu taṃ, bhūtikanti vijāniyaṃ; 
+Vatthālambadukānantu, desanābhedato idaṃ; 
+**Dhammasaṅgaṇi**pāṭhasmiṃ, na akkhātaṃ mahesinā’’ti.
+
+9\. Jīvanti tenāti jīvitaṃ, tadeva kammajarūpaparipālane ādhipaccayogato indriyanti **jīvitindriyaṃ**. Tathā hetaṃ kammajarūpaparipālanalakkhaṇaṃ. Yathāsakaṃ khaṇamattaṭṭhāyīnampi hi sahajātānaṃ pavattihetubhāveneva anupālakaṃ. Na hi tesaṃ kammaṃyeva ṭhitikāraṇaṃ hoti āhārajādīnaṃ āhārādi viya kammassa taṅkhaṇābhāvato. Idaṃ pana saha pācanagginā anavasesaupādinnakāyaṃ byāpetvā pavattati.
+
+10\. Kabaḷaṃ katvā ajjhoharīyatīti **kabaḷīkāro āhāro,** idañca savatthukaṃ katvā āhāraṃ dassetuṃ vuttaṃ. Sendriyakāyopatthambhanahetubhūtā pana aṅgamaṅgānusārī rasaharasaṅkhātā ajjhoharitabbāhārasinehabhūtā ojā idha āhārarūpaṃ nāma. Tathā hetaṃ sendriyakāyopatthambhanahetubhāvalakkhaṇaṃ, ojaṭṭhamakarūpāharaṇalakkhaṇaṃ vā.
+
+11\. Kakkhaḷattādinā attano attano sabhāvena upalabbhanato **sabhāvarūpaṃ nāma**. Uppādādīhi, aniccatādīhi vā lakkhaṇehi sahitanti **salakkhaṇaṃ**. Paricchedādibhāvaṃ vinā attano sabhāveneva kammādīhi paccayehi nipphannattā **nippharūpaṃ nāma**. Ruppanasabhāvo rūpaṃ, tena yuttampi rūpaṃ, yathā ‘‘arisaso, nīluppala’’nti, svāyaṃ rūpa-saddo ruḷhiyā ataṃsabhāvepi pavattatīti aparena rūpa-saddena visesetvā **‘‘rūparūpa’’**nti vuttaṃ yathā ‘‘dukkhadukkha’’nti. Paricchedādibhāvaṃ atikkamitvā sabhāveneva upalabbhanato lakkhaṇattayāropanena sammasituṃ arahattā **sammasanarūpaṃ**.
+
+12\. Na kassatīti akāso. Akāsoyeva ākāso, nijjīvaṭṭhena dhātu cāti **ākāsadhātu**. Cakkhudasakādiekekakalāpagatarūpānaṃ kalāpantarehi asaṃkiṇṇabhāvāpādanavasena paricchedakaṃ, tehi vā paricchijjamānaṃ, tesaṃ paricchedamattaṃ vā rūpaṃ **paricchedarūpaṃ**. Tañhi taṃ taṃ rūpakalāpaṃ paricchindantaṃ viya hoti. Vijjamānepi ca kalāpantarabhūtehi kalāpantarabhūtānaṃ samphuṭṭhabhāve taṃtaṃrūpavivittatā rūpapariyanto ākāso. Yesañca so paricchedo, tehi sayaṃ asamphuṭṭhoyeva. Aññathā paricchinnatā na siyā tesaṃ rūpānaṃ byāpībhāvāpattito. Abyāpitā hi asamphuṭṭhatā. Tenāha bhagavā ‘‘asamphuṭṭhaṃ catūhi mahābhūtehī’’ti (dha. sa. 637).
+
+13\. Calamānakāyena adhippāyaṃ viññāpeti, sayañca tena viññāyatīti **kāyaviññatti**. Saviññāṇakasaddasaṅkhātavācāya adhippāyaṃ viññāpeti, sayañca tāya viññāyatīti **vacīviññatti**. Tattha abhikkamādijanakacittasamuṭṭhānavāyodhātuyā sahajātarūpasanthambhanasandhāraṇacalitesu sahakārīkāraṇabhūto phandamānakāyaphandanataṃhetukavāyodhātuvinimutto mahantaṃ pāsāṇaṃ ukkhipantassa sabbathāmena gahaṇakāle ussāhanavikāro viya rūpakāyassa pariphandanapaccayabhāvena upalabbhamāno vikāro kāyaviññatti. Sā hi phandamānakāyena adhippāyaṃ viññāpeti. Na hi viññattivikārarahitesu rukkhacalanādīsu ‘‘idamesa kāretī’’ti adhippāyaggahaṇaṃ diṭṭhanti. Hatthacalanādīsu ca phandamānakāyaggahaṇānantaraṃ aviññāyamānantarehi manodvārajavanehi gayhamānattā sayañca kāyena viññāyati.
+
+Kathaṃ pana viññattivasena hatthacalanādayo hontīti? Vuccate – ekāvajjanavīthiyaṃ sattasu javanesu sattamajavanasamuṭṭhānavāyodhātu viññattivikārasahitāva paṭhamajavanādisamuṭṭhānāhi vāyodhātūhi laddhopatthambhā desantaruppattihetubhāvena calayati cittajaṃ, purimajavanādisambhūtā pana santhambhanasandhāraṇamattakarā tassa upakārāya hontīti. Yathā hi sattahi yugehi ākaḍḍhitabbasakaṭe sattamayugayuttāyeva goṇā heṭṭhā chasu yugesu yuttagoṇehi laddhūpatthambhā sakaṭaṃ cālenti, paṭhamayugādiyuttā pana upatthambhanasandhāraṇamattameva sādhentā tesaṃ upakārāya honti, evaṃsampadamidaṃ daṭṭhabbaṃ.
+
+Desantaruppattiyeva cettha calanaṃ uppannadesato kesaggamattampi dhammānaṃ saṅkamanābhāvato. Itarathā nesaṃ abyāpārakatā, khaṇikatā ca na siyā. Desantaruppattihetubhāvoti ca yathā attanā sahajarūpāni heṭṭhimajavanasamuṭṭhitarūpehi patiṭṭhitaṭṭhānato aññattha uppajjanti, evaṃ tehi saha tattha uppattiyevāti daṭṭhabbaṃ, ettha pana cittaje calite taṃsambandhena itarampi calati nadīsote pakkhittasukkhagomayapiṇḍaṃ viya. Tathā calayituṃ asakkonti yopi paṭhamajavanādisamuṭṭhānavāyodhātuyo viññattivikārasahitāyeva yena disābhāgena ayaṃ abhikkamādīni pavattetukāmo, tadabhimukhabhāvavikārasambhavato. Evañca katvā manodvārāvajjanassapi viññattisamuṭṭhāpakattaṃ vakkhati. Vacībhedakaracittasamuṭṭhānapathavīdhātuyā akkharuppattiṭṭhānagataupādinnarūpehi saha ghaṭṭanapaccayabhūto eko vikāro vacīviññatti. Yaṃ panettha vattabbaṃ, taṃ kāyaviññattiyaṃ vuttanayena daṭṭhabbaṃ.
+
+Ayaṃ pana viseso – yathā tattha ‘‘phandamānakāyaggahaṇānantara’’nti vuttaṃ, evamidha ‘‘suyyamānasaddasavanānantara’’nti yojetabbaṃ. Idha ca santhambhanādīnaṃ abhāvato sattamajavanasamuṭṭhitātyādinayo na labbhati. Ghaṭṭanena hi saddhiṃyeva saddo uppajjati. Ghaṭṭanañca paṭhamajavanādīsupi labbhateva. Ettha ca yathā ussāpetvā baddhagosīsatālapaṇṇādirūpāni disvā tadanantarappavattāya aviññāyamānantarāya manodvāravīthiyā gosīsādīnaṃ udakasahacāritappakāraṃ saññāṇaṃ gahetvā udakaggahaṇaṃ hoti, evaṃ vipphandamānasamuccāriyamānakāyasadde gahetvā tadanantarappavattāya aviññāyamānantarāya manodvāravīthiyā purimasiddhasambandhūpanissayāya sādhippāyavikāraggahaṇaṃ hotīti ayaṃ dvinnaṃ sādhāraṇā upamā.
+
+14\. Lahubhāvo **lahutā**. Mudubhāvo **mudutā**. Kammaññabhāvo **kammaññatā**. Yathākkamañcetā arogino viya rūpānaṃ agarutā suparimadditacammassa viya akathinatā sudhantasuvaṇṇassa viya sarīrakiriyānaṃ anukūlabhāvoti daṭṭhabbaṃ. Aññamaññaṃ avijahantassapi hi lahutādittayassa taṃtaṃvikārādhikarūpehi nānattaṃ vuccati, dandhattakaradhātukkhobhappaṭipakkhapaccayasamuṭṭhāno hi rūpavikāro lahutā. Thaddhattakaradhātukkhobhappaṭipakkhapaccayasamuṭṭhāno mudutā. Sarīrakiriyānaṃ ananukūlabhāvakaradhātukkhobhappaṭipakkhapaccayasamuṭṭhāno kammaññatāti.
+
+15\. Upacayanaṃ **upacayo,** paṭhamacayotyattho ‘‘upaññatta’’ntyādīsu viya upa-saddassa paṭhamatthajotanato. Santāno **santati,** pabandhotyattho. Tattha paṭisandhito paṭṭhāya yāva cakkhādidasakānaṃ uppatti, etthantare rūpuppādo upacayo nāma. Tato paraṃ santati nāma. Yathāsakaṃ khaṇamattaṭṭhāyīnaṃ rūpānaṃ nirodhābhimukhabhāvavasena jīraṇaṃ jarā, sāyeva **jaratā,** niccadhuvabhāvena na iccaṃ anupagantabbanti aniccaṃ, tassa bhāvo **aniccatā,** rūpaparibhedo. **Lakkhaṇarūpaṃ nāma** dhammānaṃ taṃtaṃavatthāvasena lakkhaṇahetuttā.
+
+16\. **Jātirūpamevā**ti paṭisandhito paṭṭhāya rūpānaṃ khaṇe khaṇe uppattibhāvato jātisaṅkhātaṃ rūpuppattibhāvena catusantatirūpappaṭibaddhavuttittā rūpasammatañca jātirūpameva upacayasantatibhāvena pavuccati paṭhamupariniccattasaṅkhātappavattiākārabhedato veneyyavasena ‘‘upacayo santatī’’ti (dha. sa. 642) vibhajitvā vuttattā. Evañca katvā tāsaṃ niddese atthato abhedaṃ dassetuṃ ‘‘yo āyatanānaṃ ācayo, so rūpassa upacayo. Yo rūpassa upacayo, sā rūpassa santatī’’ti (dha. sa. 641-642) vuttaṃ. **Ekādasavidhampī**ti sabhāgasaṅgahavasena ekādasappakārampi.
+
+17\. Cattāro bhūtā, pañca pasādā, cattāro visayā, duvidho bhāvo, hadayarūpamiccapi idaṃ jīvitāhārarūpehi dvīhi saha aṭṭhārasavidhaṃ, tathā paricchedo ca duvidhā viññatti, tividho vikāro, catubbidhaṃ lakkhaṇanti rūpānaṃ paricchedavikārādibhāvaṃ vinā visuṃ paccayehi anibbattattā ime **anipphannā** dasa ceti aṭṭhavīsatividhaṃ bhave.
+
+*Rūpasamuddesavaṇṇanā niṭṭhitā.*
+
+#### Rūpavibhāgavaṇṇanā
+
+18\. Idāni yathāuddiṭṭharūpānaṃ ekavidhādinayadassanatthaṃ **‘‘sabbañca paneta’’**ntyādi vuttaṃ. Sampayuttassa alobhādihetuno abhāvā **ahetukaṃ**. Yathāsakaṃ paccayavantatāya **sappaccayaṃ**. Attānaṃ ārabbha pavattehi kāmāsavādīhi sahitattā **sāsavaṃ**. Paccayehi abhisaṅkhatattā **saṅkhataṃ**. Upādānakkhandhasaṅkhāte loke niyuttatāya **lokiyaṃ**. Kāmataṇhāya avacaritattā **kāmāvacaraṃ**. Arūpadhammānaṃ viya kassaci ārammaṇassa aggahaṇato nāssa ārammaṇanti **anārammaṇaṃ**. Tadaṅgādivasena pahātabbatābhāvato **appahātabbaṃ**. **Iti**-saddo pakārattho, tena ‘‘abyākata’’ntyādikaṃ sabbaṃ ekavidhanayaṃ saṅgaṇhāti.
+
+19\. **Ajjhattikarūpaṃ** attabhāvasaṅkhātaṃ attānaṃ adhikicca uddissa pavattattā. Kāmaṃ aññepi hi ajjhattasambhūtā atthi, ruḷhīvasena pana cakkhādikaṃyeva ajjhattikaṃ. Atha vā ‘‘yadi mayaṃ na homa, tvaṃ kaṭṭhakaliṅgarūpamo bhavissasī’’ti vadantā viya attabhāvassa sātisayaṃ upakārattā cakkhādīneva visesato ajjhattikāni nāma. Attasaṅkhātaṃ vā cittaṃ adhikicca tassa dvārabhāvena pavattatīti ajjhattaṃ, tadeva ajjhattikaṃ. Tato bahibhūtattā itaraṃ tevīsatividhaṃ **bāhirarūpaṃ**.
+
+20\. Itaraṃ bāvīsatividhaṃ **avatthurūpaṃ**.
+
+22\. **Aṭṭhavidhampi** **indriyarūpaṃ** pañcaviññāṇesu liṅgādīsu sahajarūpaparipālane ca ādhipaccayogato. Pasādarūpassa hi pañcavidhassa cakkhuviññāṇādīsu ādhipaccaṃ attano paṭumandādibhāvena tesampi paṭumandādibhāvāpādanato. Bhāvadvayassāpi itthiliṅgādīsu ādhipaccaṃ yathāsakaṃ paccayehi uppajjamānānampi tesaṃ yebhuyyena sabhāvakasantāneyeva taṃtadākārena uppajjanato, na pana indriyapaccayabhāvato. Jīvitassa ca kammajaparipālane ādhipaccaṃ tesaṃ yathāsakaṃ khaṇaṭṭhānassa jīvitindriyappaṭibaddhattā. Sayañca attanā ṭhapitadhammasambandheneva pavattati nāviko viya.
+
+23\. Visayavisayibhāvappattivasena thūlattā **oḷārikarūpaṃ**. Tatoyeva gahaṇassa sukarattā **santikerūpaṃ āsannarūpaṃ** nāma. Yo sayaṃ, nissayavasena ca sampattānaṃ, asampattānañca paṭimukhabhāvo aññamaññapatanaṃ, so paṭigho viyāti paṭigho. Yathā hi paṭighāte sati dubbalassa calanaṃ hoti, evaṃ aññamaññaṃ paṭimukhabhāve sati arūpasabhāvattā dubbalassa bhavaṅgassa calanaṃ hoti. Paṭigho yassa atthi taṃ **sappaṭighaṃ**. Tattha sayaṃ sampatti phoṭṭhabbassa, nissayavasena sampatti ghānajivhākāyagandharasānaṃ, ubhayathāpi asampatti cakkhusotarūpasaddānanti daṭṭhabbaṃ. Itaraṃ soḷasavidhaṃ oḷārikatādisabhāvābhāvato **sukhumarūpā**dikaṃ.
+
+24\. Kammato jātaṃ aṭṭhārasavidhaṃ **upādinnarūpaṃ** taṇhādiṭṭhīhi upetena kammunā attano phalabhāvena ādinnattā gahitattā. Itaraṃ aggahitaggahaṇenadasavidhaṃ **anupādinnarūpaṃ**.
+
+25\. Daṭṭhabbabhāvasaṅkhātena nidassanena saha vattatīti **sanidassanaṃ**. Cakkhuviññāṇagocarabhāvo hi nidassananti vuccati tassa ca rūpāyatanato anaññattepi aññehi dhammehi taṃ visesetuṃ aññaṃ viya katvā vattuṃ vaṭṭatīti saha nidassanena sanidassananti. Dhammabhāvasāmaññena hi ekībhūtesu dhammesu yo nānattakaro viseso, so añño viya katvā upacarituṃ yutto. Evañhi atthavisesāvabodho hoti.
+
+26\. **Asampattavasenā**ti attānaṃ asampattassa gocarassa vasena, attanā visayappadesaṃ vā asampattavasena. Cakkhusotāni hi rūpasaddehi asampattāni, sayaṃ vā tāni asampattāneva ārammaṇaṃ gaṇhanti. Tenetaṃ vuccati –
+
+‘‘Cakkhusotaṃ panetesu, hotāsampattagāhakaṃ; 
+Viññāṇuppattihetuttā, santarādhikagocare.
+
+‘‘Tathā hi dūradesaṭṭhaṃ, phalikāditirohitaṃ; 
+Mahantañca nagādīnaṃ, vaṇṇaṃ cakkhu udikkhati.
+
+‘‘Ākāsādigato kucchi-cammānantarikopi ca; 
+Mahanto ca ghaṇṭādīnaṃ, saddo sotassa gocaro.
+
+‘‘Gantvā visayadesaṃ taṃ, pharitvā gaṇhatīti ce; 
+Adhiṭṭhānavidhānepi, tassa so gocaro siyā.
+
+‘‘Bhūtappabandhato so ce, yāti indriyasannidhiṃ; 
+Kammacittojasambhūto, vaṇṇo saddo ca cittajo.
+
+‘‘Na tesaṃ gocarā honti, na hi sambhonti te bahi; 
+Vuttā ca avisesena, pāṭhe taṃvisayāva te.
+
+‘‘Yadi cetaṃ dvayaṃ attasamīpaṃyeva gaṇhati; 
+Akkhivaṇṇaṃ tathā mūlaṃ, passeyya bhamukassa ca.
+
+‘‘Disādesavavatthānaṃ, saddassa na bhaveyya ca; 
+Siyā ca saravedhissa, sakaṇṇe sarapātana’’nti.
+
+**Gocaraggāhikarūpaṃ** viññāṇādhiṭṭhitaṃ hutvā taṃtaṃgocaraggahaṇasabhāvattā. Itaraṃ tevīsatividhaṃ **agocaraggāhikarūpaṃ** gocaraggahaṇābhāvato.
+
+27\. Vaṇṇitabbo daṭṭhabboti **vaṇṇo**. Attano udayānantaraṃ rūpaṃ janetīti **ojā. Avinibbhogarūpaṃ** katthacipi aññamaññaṃ vinibhuñjanassa visuṃ visuṃ pavattiyā abhāvato. Rūpaloke gandhādīnaṃ abhāvavādimatampi hi tattha tattha (vibha. mūlaṭī. 227; vibha. anuṭī. 227) ācariyehi paṭikkhittameva.
+
+28\. **Icceva**nti etthapi **iti**-saddo pakārattho, tena idha anāgatampi sabbaṃ dukatikādibhedaṃ saṅgaṇhāti.
+
+*Rūpavibhāgavaṇṇanā niṭṭhitā.*
+
+#### Rūpasamuṭṭhānanayavaṇṇanā
+
+29\. Kāni pana tāni kammādīni, kathaṃ, kattha, kadā ca rūpasamuṭṭhānānīti āha **‘‘tatthā’’**tyādi. **Paṭisandhimupādāyā**ti paṭisandhicittassa uppādakkhaṇaṃ upādāya. **Khaṇe khaṇe**ti ekekassa cittassa tīsu tīsu khaṇesu, nirantaramevāti vuttaṃ hoti. Apare pana cittassa ṭhitikkhaṇaṃ (vibha. mūlaṭī. 20 pakiṇṇakakathāvaṇṇanā), bhaṅgakkhaṇe ca rūpuppādaṃ (vibha. mūlaṭī. 20 pakiṇṇakakathāvaṇṇanā) paṭisedhenti. Tattha kiñcāpi ṭhitikkhaṇābhāve tesaṃ upapatti ceva tattha vattabbañca heṭṭhā kathitameva, idhāpi pana bhaṅgakkhaṇe rūpuppādābhāve upapattiyā tattha vattabbena ca saha sukhaggahaṇatthaṃ saṅgahetvā vuccati –
+
+‘‘Uppannuppajjamānanti, vibhaṅge evamādinaṃ; 
+Bhaṅgakkhaṇasmiṃ uppannaṃ, no ca uppajjamānakaṃ.
+
+‘‘Uppajjamānamuppāde, uppannañcātiādinā; 
+Bhaṅguppādāva akkhātā, na cittassa ṭhitikkhaṇo.
+
+‘‘‘Uppādo ca vayo ceva, aññathattaṃ ṭhitassa ca; 
+Paññāyatī’ti (a. ni. 3.47) vuttattā, ṭhiti atthīti ce mataṃ.
+
+‘‘Aññathattassa ekasmiṃ, dhamme anupaladdhito; 
+Paññāṇavacanā ceva, pabandhaṭṭhiti tatthapi.
+
+‘‘Vuttā tasmā na cittassa, ṭhiti dissati pāḷiyaṃ; 
+Abhidhamme abhāvopi, nisedhoyeva sabbathā.
+
+‘‘Yadā samudayo yassa, nirujjhati tadāssa kiṃ; 
+Dukkhamuppajjatītyettha, pañhe noti nisedhato.
+
+‘‘Rūpuppādo na bhaṅgasmiṃ, tasmā sabbepi paccayā; 
+Uppādeyeva cittassa, rūpahetūti kecana.
+
+‘‘Vuccate tattha ekasmiṃ, dhammeyeva yathā matā; 
+Uppādāvatthato bhinnā, bhaṅgāvatthā tatheva tu.
+
+‘‘Bhaṅgassābhimukhāvatthā, icchitabbā ayaṃ ṭhiti; 
+Nayadassanato esā, vibhaṅge na tu desitā.
+
+‘‘Lakkhaṇaṃ saṅkhatasseva, vattumuppādaādinaṃ; 
+Desitattā na tatthāpi, pabandhassa ṭhitīritā.
+
+‘‘Upasaggassa dhātūnamattheyeva pavattito; 
+Paññāyatīti cetassa, attho viññāyate iti.
+
+‘‘Bhaṅge rūpassa nuppādo, cittajānaṃ vasena vā; 
+Āruppaṃvābhisandhāya, bhāsito yamakassa hi.
+
+‘‘Sabhāvoyaṃ yathālābha-yojanāti tato nahi; 
+Na cittaṭṭhiti bhaṅge ca, na rūpassa asambhavo’’ti.
+
+31\. Rūpavirāgabhāvanānibbattattā hetuno tabbidhuratāya, anokāsatāya ca arūpavipākā, rūpajanane visesapaccayehi jhānaṅgehi sampayogābhāvato dvipañcaviññāṇāni cāti cuddasa cittāni rūpaṃ na samuṭṭhāpentīti vuttaṃ **‘‘āruppavipākadvipañcaviññāṇavajjita’’**nti. Paṭisandhicittaṃ, pana cuticittañca ekūnavīsati bhavaṅgasseva antogadhattā cittantaraṃ na hotīti na tassa vajjanaṃ kataṃ. Kiñcāpi na kataṃ, pacchājātapaccayarahitaṃ, pana āhārādīhi ca anupatthaddhaṃ dubbalavatthuṃ nissāya pavattattā, attano ca āgantukatāya kammajarūpehi cittasamuṭṭhānarūpānaṃ ṭhānaṃ gahetvā ṭhitattā ca paṭisandhicittaṃ rūpasamuṭṭhāpakaṃ na hoti. Cuticitte pana **aṭṭhakathāyaṃ** (dha. sa. aṭṭha. 636; vibha. aṭṭha. 26 pakiṇṇakakathā) tāva ‘‘vūpasantavaṭṭamūlasmiṃ santāne sātisayaṃ santavuttitāya khīṇāsavasseva cuticittaṃ rūpaṃ na samuṭṭhāpetī’’ti (dha. sa. mūlaṭī. 636) vuttaṃ. **Ānandācariyā**dayo pana ‘‘sabbesampi cuticittaṃ rūpaṃ na samuṭṭhāpetī’’ti vadanti. Vinicchayo pana nesaṃ saṅkhepato **mūlaṭīkādīsu,** vitthārato ca **abhidhammatthavikāsiniyaṃ** vuttanayena daṭṭhabbo. **Paṭhamabhavaṅgamupādāyā**ti paṭisandhiyā anantaranibbattapaṭhamabhavaṅgato paṭṭhāya. **Jāyantameva samuṭṭhāpeti,** na pana ṭhitaṃ, bhijjamānaṃ vā anantarādipaccayalābhena uppādakkhaṇeyeva janakasāmatthiyayogato.
+
+32\. Iriyāya kāyikakiriyāya pavattipathabhāvato **iriyāpatho,** gamanādi, atthato tadavatthā rūpappavatti. Tampi **sandhāreti** yathāpavattaṃ upatthambheti. Yathā hi vīthicittehi abbokiṇṇe bhavaṅge pavattamāne aṅgāni osīdanti, na evametesu dvattiṃsavidhesu, vakkhamānesu ca chabbīsatiyā jāgaraṇacittesu pavattamānesu. Tadā pana aṅgāni upatthaddhāni yathāpavattairiyāpathabhāveneva pavattanti.
+
+33\. **Viññattimpi samuṭṭhāpenti,** na kevalaṃ rūpiriyāpathāneva. Avisesavacanepi panettha manodvārappavattāneva voṭṭhabbanajavanāni viññattisamuṭṭhāpakāni, tathā hāsajanakāni ca pañcadvārappavattānaṃ paridubbalabhāvatoti daṭṭhabbaṃ. Kāmañcettha rūpavinimutto iriyāpatho, viññatti vā natthi, tathāpi na sabbaṃ rūpasamuṭṭhāpakaṃ cittaṃ iriyāpathūpatthambhakaṃ, viññattivikārajanakañca hoti. Yaṃ pana cittaṃ viññattijanakaṃ, taṃ ekaṃsato iriyāpathūpatthambhakaṃ iriyāpathassa viññattiyā saha avinābhāvato. Iriyāpathūpatthambhakañca rūpajanakanti imassa visesadassanatthaṃ rūpato iriyāpathaviññattīnaṃ visuṃ gahaṇaṃ.
+
+34\. **Terasā**ti kusalato cattāri, akusalato cattāri, kiriyato pañcāti terasa. Tesu hi puthujjanā aṭṭhahi kusalākusalehi hasanti, sekkhā diṭṭhisahagatavajjitehi, asekkhā pana pañcahi kiriyacittehi, tatthāpi buddhā catūhi sahetukakiriyacitteheva hasanti, na ahetukena ‘‘atītaṃsādīsu appaṭihatañāṇaṃ patvā imehi tīhi dhammehi samannāgatassa buddhassa bhagavato sabbaṃ kāyakammaṃ ñāṇapubbaṅgamaṃ ñāṇānuparivattī’’ti vacanato (mahāni. 69; cūḷani. mogharājamāṇavapucchāniddesa 85; paṭi. ma. 3.5). Na hi vicāraṇapaññārahitassa hasituppādassa buddhānaṃ pavatti yuttāti vadanti. Hasituppādacittena pana pavattiyamānampi tesaṃ sitakaraṇaṃ pubbenivāsaanāgataṃsasabbaññutaññāṇānaṃ anuvattakattā ñāṇānuparivattiyevāti. Evañca katvā **aṭṭhakathāyaṃ** (dha. sa. aṭṭha. 568) ‘‘tesaṃ ñāṇānaṃ ciṇṇapariyante idaṃ cittaṃ hāsayamānaṃ uppajjatī’’ti vuttaṃ, tasmā na tassa buddhānaṃ pavatti sakkā nivāretuṃ.
+
+35\. Pacchājātādipaccayūpatthambhalābhena ṭhitikkhaṇeyeva utuojānaṃ balavabhāvoti vuttaṃ **‘‘tejodhātu ṭhitippattā’’**tyādi.
+
+37\. Tattha **hadayaindriyarūpāni** nava kammatoyeva jātattā **kammajāneva**. Yañhi jātaṃ, jāyati, jāyissati ca, taṃ ‘‘kammaja’’nti vuccati yathā duddhanti.
+
+40\. Paccuppannapaccayāpekkhattā lahutādittayaṃ kammajaṃ na hoti, itarathā sabbadābhāvīhi bhavitabbanti vuttaṃ **‘‘lahutādittayaṃ utucittāhārehi sambhotī’’**ti.
+
+43\. Ekantakammajāni nava, catujesu kammajāni navāti aṭṭhārasa kammajāni, pañcavikārarūpasaddaavinibbhogarūpaākāsavasena pannarasa cittajāni, saddo, lahutādittayaṃ, avinibbhogākāsarūpāni navāti terasa utujāni, lahutādittayaavinibbhogākāsavasena dvādasa āhārajāni.
+
+44\. Kevalaṃ **jāyamānādirūpānaṃ** jāyamānaparipaccamānabhijjamānarūpānaṃ **sabhāvattā** sabhāvamattaṃ vinā attano jātiādilakkhaṇābhāvato **lakkhaṇāni kehici** paccayehi na jāyantīti pakāsitaṃ. Uppādādiyuttānañhi cakkhādīnaṃ jātiādīni lakkhaṇāni vijjanti, na evaṃ jātiādīnaṃ. Yadi tesampi jātiādīni siyuṃ, evaṃ anavatthānameva āpajjeyya. Yaṃ pana ‘‘rūpāyatanaṃ…pe… kabaḷīkāro āhāro. Ime dhammā cittasamuṭṭhānā’’tyādīsu (dha. sa. 1201) jātiyā kutocijātattaṃ anuññātaṃ, tampi rūpajanakapaccayānaṃ rūpuppādanaṃ pati anuparatabyāpārānaṃ paccayabhāvūpagamanakkhaṇe jāyamānadhammavikārabhāvena upalabbhamānataṃ sandhāyāti daṭṭhabbaṃ. Yampi ‘‘jāti, bhikkhave, aniccā saṅkhatā paṭiccasamuppannā. Jarāmaraṇaṃ, bhikkhave, aniccaṃ saṅkhataṃ paṭiccasamuppanna’’nti vacanaṃ (saṃ. ni. 2.20), tatthāpi paṭiccasamuppannānaṃ lakkhaṇabhāvatoti ayametthābhisandhi. Tenāhu porāṇā –
+
+‘‘Pāṭhe kutoci jātattaṃ, jātiyā pariyāyato; 
+Saṅkhatānaṃ sabhāvattā, tīsu saṅkhatatoditā’’ti.
+
+*Rūpasamuṭṭhānanayavaṇṇanā niṭṭhitā.*
+
+#### Kalāpayojanāvaṇṇanā
+
+45\. Yasmā panetāni rūpāni kammādito uppajjamānānipi na ekekaṃ samuṭṭhahanti, atha kho piṇḍatova. Tasmā piṇḍānaṃ gaṇanaparicchedaṃ, sarūpañca dassetuṃ **‘‘ekuppādā’’**tyādi vuttaṃ. **Sahavuttino**ti visuṃ visuṃ kalāpagatarūpavasena sahavuttino, na sabbakalāpānaṃ aññamaññaṃ sahuppattivasena.
+
+46\. Dasa parimāṇā assāti dasakaṃ, samudāyassetaṃ nāmaṃ, cakkhunā upalakkhitaṃ, tappadhānaṃ vā dasakaṃ **cakkhudasakaṃ**. Evaṃ sesesupi.
+
+47\. Vacīviññattiggahaṇena saddopi saṅgahito hoti tassā tadavinābhāvatoti vuttaṃ **‘‘vacīviññattidasaka’’**nti.
+
+50\. Kiṃ panete ekavīsati kalāpā sabbepi sabbattha honti, udāhu keci katthacīti āha **‘‘tatthā’’**tyādi.
+
+*Kalāpayojanāvaṇṇanā niṭṭhitā.*
+
+#### Rūpapavattikkamavaṇṇanā
+
+52\. Idāni nesaṃ sambhavavasena, pavattipaṭisandhivasena, yonivasena ca pavattiṃ dassetuṃ **‘‘sabbānipi panetānī’’**tyādi vuttaṃ. **Yathāraha**nti sabhāvakaparipuṇṇāyatanānaṃ anurūpato.
+
+53\. Kamalakuharagabbhamalādisaṃsedaṭṭhānesu jātā **saṃsedajā**. Upapāto nesaṃ atthīti **opapātikā,** ukkaṃsagatiparicchedavasena cettha visiṭṭhaupapāto gahito yathā ‘‘abhirūpassa kaññā dātabbā’’ti. **Satta dasakāni pātubhavanti** paripuṇṇāyatanabhāvena upalabbhanato. **Kadāci na labbhanti** jaccandhajaccabadhirajaccāghānanapuṃsakaādikappikānaṃ vasena. Tattha sugatiyaṃ mahānubhāvena kammunā nibbattamānānaṃ opapātikānaṃ indriyavekallāyogato cakkhusotaghānālābho saṃsedajānaṃ, bhāvālābho paṭhamakappikaopapātikānaṃ vasenapi. Duggatiyaṃ pana cakkhusotabhāvālābho dvinnampi vasena, ghānālābho saṃsedajānameva vasena, na opapātikānaṃ vasenāti daṭṭhabbaṃ. Tathā hi **dhammahadayavibhaṅge** ‘‘kāmadhātuyā upapattikkhaṇe kassaci ekādasāyatanāni pātubhavanti, kassaci dasa, kassaci aparānipi dasa, kassaci nava, kassaci sattā’’ti (vibha. 1007) vacanato paripuṇṇindriyassa opapātikassa saddāyatanavajjitāni ekādasāyatanāni vuttāni. Andhassa cakkhāyatanavajjitāni dasa, tathā badhirassa sotāyatanavajjitāni, andhabadhirassa tadubhayavajjitāni nava, gabbhaseyyakassa cakkhusotaghānajivhāsaddāyatanavajjitānisattāyatanāni vuttāni. Yadi pana aghānakopi opapātiko siyā, andhabadhirāghānakānaṃ vasena tikkhattuṃ dasa, andhabadhiraandhāghānakabadhirāghānakānaṃ vasena tikkhattuṃ nava, andhabadhirāghānakassa vasena ca aṭṭha āyatanāni vattabbāni siyuṃ, na panevaṃ vuttāni. Tasmā natthi opapātikassa ghānavekallanti. Tathā ca vuttaṃ **yamakaṭṭhakathāyaṃ** ‘‘aghānako opapātiko natthi. Yadi bhaveyya, kassaci aṭṭhāyatanānīti vadeyyā’’ti (yama. aṭṭha. āyatanayamaka. 18-21).
+
+Saṃsedajānaṃ pana ghānābhāvo na sakkā nivāretuṃ ‘‘kāmadhātuyā upapattikkhaṇe’’tyādipāḷiyā (vibha. 1007) opapātikayonimeva sandhāya, sattāyatanaggahaṇassa ca aññesaṃ asambhavato gabbhaseyyakameva sandhāya vuttattā. Yaṃ pana ‘‘saṃsedajayonikā paripuṇṇāyatanabhāvena opapātikasaṅgahaṃ katvā vuttā’’ti aṭṭhakathāvacanaṃ, tampi paripuṇṇāyatanaṃyeva saṃsedajānaṃ opapātikesu saṅgahavasena vuttaṃ. Apare pana yamake ghānajivhānaṃ sahacāritā vuttāti ajivhassa asambhavato aghānakassapi abhāvameva vaṇṇenti, tatthāpi yathā cakkhusotāni rūpabhave ghānajivhāhi vinā pavattanti, na evaṃ ghānajivhā aññamaññaṃ vinā pavattanti dvinnampi rūpabhave anuppajjanatoti evaṃ visuṃ visuṃ kāmabhave appavattivasena tesaṃ sahacāritā vuttāti na na sakkā vattunti.
+
+54\. Gabbhe mātukucchiyaṃ sentīti gabbhaseyyakā, teyeva rūpādīsu sattatāya sattāti **gabbhaseyyakasattā**. Ete aṇḍajajalābujā. **Tīṇi dasakāni pātubhavanti,** yāni ‘‘kalalarūpa’’nti vuccanti, paripiṇḍitāni ca tāni jātiuṇṇāya ekassa aṃsuno pasannatilatele pakkhipitvā uddhaṭassa paggharitvā agge ṭhitabindumattāni acchāni vippasannāni. **Kadāci na labbhati** abhāvakasattānaṃ vasena. **Tato para**nti paṭisandhito paraṃ. **Pavattikāle**ti sattame sattāhe, **ṭīkākāra**matena ekādasame sattāhe vā. **Kamenā**ti cakkhudasakapātubhāvato sattāhātikkamena sotadasakaṃ, tato sattāhātikkamena ghānadasakaṃ, tato sattāhātikkamena jivhādasakanti evaṃ anukkamena. **Aṭṭhakathāyampi** hi ayamattho dassitova.
+
+55\. **Ṭhitikāla**nti paṭisandhicittassa ṭhitikālaṃ. Paṭisandhicittasahajātā hi utu ṭhānappattā tassa ṭhitikkhaṇe suddhaṭṭhakaṃ samuṭṭhāpeti, tadā uppannā bhaṅgakkhaṇetyādinā anukkamena utu rūpaṃ janeti. **Ojāpharaṇamupādāyā**ti gabbhaseyyakassa mātu ajjhohaṭāhārato saṃsedajopapātikānañca mukhagatasemhādito ojāya rasaharaṇīanusārena sarīre pharaṇakālato paṭṭhāya.
+
+56\. Cuticittaṃ uparimaṃ etassāti **cuticittopari. Kammajarūpāni na uppajjanti** taduppattiyaṃ maraṇābhāvato. Kammajarūpavicchede hi ‘‘mato’’ti vuccati. Yathāha –
+
+‘‘Āyu usmā ca viññāṇaṃ, yadā kāyaṃ jahantimaṃ; 
+Apaviddho tadā seti, niratthaṃva kaliṅgara’’nti. (saṃ. ni. 3.95 thokaṃ visadisaṃ);
+
+**Puretara**nti sattarasamassa uppādakkhaṇe. **Tatoparaṃ cittajāhārajarūpañca vocchijjatī**ti ajīvakasantāne tesaṃ uppattiyā abhāvato yathānibbattaṃ cittajaṃ, āhārajañca tato paraṃ kiñci kālaṃ pavattitvā nirujjhati. Apare pana ācariyā ‘‘cittajarūpaṃ cuticittato puretarameva vocchijjatī’’ti vaṇṇenti.
+
+58\. Rūpaloke ghānajivhākāyānaṃ abhāve kāraṇaṃ vuttameva. Bhāvadvayaṃ pana bahalakāmarāgūpanissayattā brahmānañca tadabhāvato tattha na pavattati. **Āhārajakalāpāni ca na labbhanti** ajjhohaṭāhārābhāvena sarīragatassapi āhārassa rūpasamuṭṭhāpanābhāvato. Bāhirañhi utuṃ, āhārañca upanissayaṃ labhitvā utuāhārā rūpaṃ samuṭṭhāpenti. **Jīvitanavaka**nti kāyābhāvato kāyadasakaṭṭhāniyaṃ jīvitanavakaṃ.
+
+59\. **Atiricchati** sesabrahmānaṃ paṭisandhiyaṃ, pavatte ca upalabhitabbarūpato avasiṭṭhaṃ hoti, maraṇakāle pana brahmānaṃ sarīranikkhepābhāvato sabbesampi tisamuṭṭhānāni, dvisamuṭṭhānāni ca saheva nirujjhanti.
+
+61\. **Rūpesu tevīsati** ghānajivhākāyabhāvadvayavasena pañcannaṃ abhāvato. Keci pana ‘‘lahutādittayampi tesu natthi dandhattakarādidhātukkhobhābhāvato’’ti vadanti, taṃ akāraṇaṃ. Na hi vūpasametabbāpekkhā tabbirodhidhammappavatti tathā sati sahetukakiriyacittesu lahutādīnaṃ abhāvappasaṅgato. **‘‘Saddo vikāro’’**tyādi sabbesampi sādhāraṇavasena vuttaṃ.
+
+*Rūpapavattikkamavaṇṇanā niṭṭhitā.*
+
+#### Nibbānabhedavaṇṇanā
+
+62\. Ettāvatā cittacetasikarūpāni vibhāgato niddisitvā idāni nibbānaṃ niddisanto āha **‘‘nibbānaṃ panā’’**tyādi. **‘‘Catumaggañāṇena sacchikātabba’’**nti iminā nibbānassa taṃtaṃariyapuggalānaṃ paccakkhasiddhataṃ dasseti. **‘‘Maggaphalānamārammaṇabhūta’’**nti iminā kalyāṇaputhujjanānaṃ anumānasiddhataṃ. Saṅkhatadhammārammaṇañhi, paññattārammaṇaṃ vā ñāṇaṃ kilesānaṃ samucchedapaṭippassambhane asamatthaṃ, atthi ca loke kilesasamucchedādi. Tasmā atthi saṅkhatasammutidhammaviparīto kilesānaṃ samucchedapaṭippassaddhikarānaṃ maggaphalānaṃ ārammaṇabhūto nibbānaṃ nāma eko dhammoti siddhaṃ. Paccakkhānumānasiddhatāsandassanena ca abhāvamattaṃ nibbānanti vippaṭipannānaṃ vādaṃ nisedhetīti alamatippapañcena. Khandhādibhede tebhūmakadhamme heṭṭhupariyavasena vinanato saṃsibbanato **vānasaṅkhātāya** taṇhāya **nikkhantattā** visayātikkamavasena atītattā.
+
+63\. **Sabhāvato**ti attano santilakkhaṇena. Upādīyati kāmupādādīhīti upādi, pañcakkhandhassetaṃ adhivacanaṃ, upādiyeva seso kilesehīti upādiseso, tena saha vattatīti saupādisesā, sā eva nibbānadhātūti **saupādisesanibbānadhātu. Kāraṇapariyāyenā**ti saupādisesādivasena paññāpane kāraṇabhūtassa upādisesa bhāvābhāvassa lesena.
+
+64\. Ārammaṇato, sampayogato ca rāgadosamohehi suññattā suññaṃ, suññameva **suññataṃ,** tathā rāgādinimittarahitattā **animittaṃ**. Rāgādipaṇidhirahitattā **appaṇihitaṃ**. Sabbasaṅkhārehi vā suññattā **suññataṃ**. Sabbasaṅkhāranimittābhāvato **animittaṃ**. Taṇhāpaṇidhiyā abhāvato **appaṇihitaṃ**.
+
+65\. Cavanābhāvato **accutaṃ**. Antassa pariyosānassa atikkantattā **accantaṃ**. Paccayehi asaṅkhatattā **asaṅkhataṃ**. Attano uttaritarassa abhāvato, sahadhammena vattabbassa uttarassa vā abhāvato **anuttaraṃ**. Vānato taṇhāto muttattā sabbaso apagatattā **vānamuttā**. Mahante sīlakkhandhādike esanti gavesantīti **mahesayo. ‘‘Iti citta’’**ntyādi chahi paricchedehi vibhattānaṃ cittādīnaṃ nigamanaṃ.
+
+*Nibbānabhedavaṇṇanā niṭṭhitā.*
+
+*Iti abhidhammatthavibhāviniyā nāma abhidhammatthasaṅgahavaṇṇanāya*
+
+*Rūpaparicchedavaṇṇanā niṭṭhitā.*
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+1\. 𑀏𑀯𑀁 𑀢𑀸𑀯 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀯𑀲𑁂𑀦 𑀤𑀼𑀯𑀺𑀥𑀁 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀢𑁆𑀣𑀁 𑀤𑀲𑁆𑀲𑁂𑀢𑁆𑀯𑀸 𑀇𑀤𑀸𑀦𑀺 𑀭𑀽𑀧𑀁, 𑀢𑀤𑀦𑀦𑁆𑀢𑀭𑀜𑁆𑀘 𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀁 𑀤𑀲𑁆𑀲𑁂𑀢𑀼𑀫𑀸𑀭𑀪𑀦𑁆𑀢𑁄 𑀆𑀳 **‘‘𑀏𑀢𑁆𑀢𑀸𑀯𑀢𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺. **𑀲𑀧𑁆𑀧𑀪𑁂𑀤𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀓𑀸** 𑀉𑀤𑁆𑀤𑁂𑀲𑀦𑀺𑀤𑁆𑀤𑁂𑀲𑀧𑀝𑀺𑀦𑀺𑀤𑁆𑀤𑁂𑀲𑀯𑀲𑁂𑀦 𑀢𑀻𑀳𑀺 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁂𑀳𑀺 𑀯𑀼𑀢𑁆𑀢𑀧𑁆𑀧𑀪𑁂𑀤𑀯𑀦𑁆𑀢𑁄, 𑀧𑀯𑀢𑁆𑀢𑀺𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀯𑀲𑁂𑀦 𑀤𑁆𑀯𑀻𑀳𑀺 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁂𑀳𑀺 𑀯𑀼𑀢𑁆𑀢𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀯𑀦𑁆𑀢𑁄 𑀘 **𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸 𑀏𑀢𑁆𑀢𑀸𑀯𑀢𑀸** 𑀧𑀜𑁆𑀘𑀳𑀺 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁂𑀳𑀺 𑀯𑀺𑀪𑀢𑁆𑀢𑀸 **𑀳𑀺** 𑀬𑀲𑁆𑀫𑀸, 𑀇𑀤𑀸𑀦𑀺 𑀬𑀣𑀸𑀦𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀁 𑀭𑀽𑀧𑀁 𑀧𑀯𑀼𑀘𑁆𑀘𑀢𑀻𑀢𑀺 𑀬𑁄𑀚𑀦𑀸.
+
+2\. 𑀇𑀤𑀸𑀦𑀺 𑀬𑀣𑀸𑀧𑀝𑀺𑀜𑁆𑀜𑀸𑀢𑀭𑀽𑀧𑀯𑀺𑀪𑀸𑀕𑀢𑁆𑀣𑀁 𑀫𑀸𑀢𑀺𑀓𑀁 𑀞𑀧𑁂𑀢𑀼𑀁 **‘‘𑀲𑀫𑀼𑀤𑁆𑀤𑁂𑀲𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺 𑀯𑀼𑀢𑁆𑀢𑀁. 𑀲𑀗𑁆𑀔𑁂𑀧𑀢𑁄 𑀉𑀤𑁆𑀤𑀺𑀲𑀦𑀁 **𑀲𑀫𑀼𑀤𑁆𑀤𑁂𑀲𑁄**. 𑀏𑀓𑀯𑀺𑀥𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀯𑀺𑀪𑀚𑀦𑀁 **𑀯𑀺𑀪𑀸𑀕𑁄,** 𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀢𑀺 𑀏𑀢𑀲𑁆𑀫𑀸 𑀨𑀮𑀦𑁆𑀢𑀺 **𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀁,** 𑀓𑀫𑁆𑀫𑀸𑀤𑀬𑁄 𑀭𑀽𑀧𑀚𑀦𑀓𑀧𑀘𑁆𑀘𑀬𑀸. 𑀘𑀓𑁆𑀔𑀼𑀤𑀲𑀓𑀸𑀤𑀬𑁄 **𑀓𑀮𑀸𑀧𑀸. 𑀧𑀯𑀢𑁆𑀢𑀺𑀓𑁆𑀓𑀫𑀢𑁄 𑀘𑁂**𑀢𑀺 𑀪𑀯𑀓𑀸𑀮𑀲𑀢𑁆𑀢𑀪𑁂𑀤𑁂𑀦 𑀭𑀽𑀧𑀸𑀦𑀁 𑀉𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀓𑁆𑀓𑀫𑀢𑁄.
+
+#### 𑀭𑀽𑀧𑀲𑀫𑀼𑀤𑁆𑀤𑁂𑀲𑀯𑀡𑁆𑀡𑀦𑀸
+
+3\. 𑀉𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸𑀦𑀼𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀲𑀦𑁆𑀢𑀸𑀦𑁂𑀲𑀼 𑀲𑀲𑀫𑁆𑀪𑀸𑀭𑀥𑀸𑀢𑀼𑀯𑀲𑁂𑀦 𑀫𑀳𑀦𑁆𑀢𑀸 𑀳𑀼𑀢𑁆𑀯𑀸 𑀪𑀽𑀢𑀸 𑀧𑀸𑀢𑀼𑀪𑀽𑀢𑀸𑀢𑀺 **𑀫𑀳𑀸𑀪𑀽𑀢𑀸** (𑀥. 𑀲. 𑀅𑀝𑁆𑀞. 584). 𑀅𑀣𑀯𑀸 𑀅𑀦𑁂𑀓𑀯𑀺𑀥𑀅𑀩𑁆𑀪𑀼𑀢𑀯𑀺𑀲𑁂𑀲𑀤𑀲𑁆𑀲𑀦𑁂𑀦, 𑀅𑀦𑁂𑀓𑀸𑀪𑀽𑀢𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀯𑀸 𑀫𑀳𑀦𑁆𑀢𑀸𑀦𑀺 𑀅𑀩𑁆𑀪𑀼𑀢𑀸𑀦𑀺, 𑀅𑀪𑀽𑀢𑀸𑀦𑀺 𑀯𑀸 𑀏𑀢𑁂𑀲𑀽𑀢𑀺 𑀫𑀳𑀸𑀪𑀽𑀢𑀸, 𑀫𑀸𑀬𑀸𑀓𑀸𑀭𑀸𑀤𑀬𑁄. 𑀢𑁂𑀳𑀺 𑀲𑀫𑀸𑀦𑀸 𑀲𑀬𑀁 𑀅𑀦𑀻𑀮𑀸𑀤𑀺𑀲𑀪𑀸𑀯𑀸𑀦𑁂𑀯 𑀦𑀻𑀮𑀸𑀤𑀺𑀉𑀧𑀸𑀤𑀸𑀬𑀭𑀽𑀧𑀤𑀲𑁆𑀲𑀦𑀸𑀤𑀺𑀢𑁄𑀢𑀺 **𑀫𑀳𑀸𑀪𑀽𑀢𑀸**. 𑀫𑀦𑀸𑀧𑀯𑀡𑁆𑀡𑀲𑀡𑁆𑀞𑀸𑀦𑀸𑀤𑀻𑀳𑀺 𑀯𑀸 𑀲𑀢𑁆𑀢𑀸𑀦𑀁 𑀯𑀜𑁆𑀘𑀺𑀓𑀸 𑀬𑀓𑁆𑀔𑀺𑀦𑀺𑀆𑀤𑀬𑁄 𑀯𑀺𑀬 𑀫𑀦𑀸𑀧𑀇𑀢𑁆𑀣𑀺𑀧𑀼𑀭𑀺𑀲𑀭𑀽𑀧𑀤𑀲𑁆𑀲𑀦𑀸𑀤𑀺𑀦𑀸 𑀲𑀢𑁆𑀢𑀸𑀦𑀁 𑀯𑀜𑁆𑀘𑀓𑀢𑁆𑀢𑀸 𑀫𑀳𑀦𑁆𑀢𑀸𑀦𑀺 𑀅𑀪𑀽𑀢𑀸𑀦𑀺 𑀏𑀢𑁂𑀲𑀽𑀢𑀺 **𑀫𑀳𑀸𑀪𑀽𑀢𑀸**. 𑀯𑀼𑀢𑁆𑀢𑀫𑁆𑀧𑀺 𑀳𑁂𑀢𑀁 –
+
+‘‘𑀫𑀳𑀦𑁆𑀢𑀸 𑀧𑀸𑀢𑀼𑀪𑀽𑀢𑀸𑀢𑀺, 𑀫𑀳𑀸𑀪𑀽𑀢𑀲𑀫𑀸𑀢𑀺 𑀯𑀸; 
+𑀯𑀜𑁆𑀘𑀓𑀢𑁆𑀢𑀸 𑀅𑀪𑀽𑀢𑁂𑀦, ‘𑀫𑀳𑀸𑀪𑀽𑀢𑀸’𑀢𑀺 𑀲𑀫𑁆𑀫𑀢𑀸’’𑀢𑀺. (𑀅𑀪𑀺𑀥. 626);
+
+𑀅𑀣 𑀯𑀸 𑀫𑀳𑀦𑁆𑀢𑀧𑀸𑀢𑀼𑀪𑀸𑀯𑀢𑁄 𑀫𑀳𑀦𑁆𑀢𑀸𑀦𑀺 𑀪𑀯𑀦𑁆𑀢𑀺 𑀏𑀢𑁂𑀲𑀼 𑀉𑀧𑀸𑀤𑀸𑀭𑀽𑀧𑀸𑀦𑀺, 𑀪𑀽𑀢𑀸𑀦𑀺 𑀘𑀸𑀢𑀺 **𑀫𑀳𑀸𑀪𑀽𑀢𑀸𑀦𑀺**. 𑀫𑀳𑀸𑀪𑀽𑀢𑁂 𑀉𑀧𑀸𑀤𑀸𑀬 𑀧𑀯𑀢𑁆𑀢𑀁 𑀭𑀽𑀧𑀁 **𑀉𑀧𑀸𑀤𑀸𑀬𑀭𑀽𑀧𑀁**. 𑀬𑀤𑀺 𑀏𑀯𑀁 ‘‘𑀏𑀓𑀁 𑀫𑀳𑀸𑀪𑀽𑀢𑀁 𑀧𑀝𑀺𑀘𑁆𑀘 𑀢𑀢𑁄 𑀫𑀳𑀸𑀪𑀽𑀢𑀸’’𑀢𑁆𑀬𑀸𑀤𑀺𑀯𑀘𑀦𑀢𑁄 (𑀧𑀝𑁆𑀞𑀸. 1.1.53) 𑀏𑀓𑁂𑀓𑀫𑀳𑀸𑀪𑀽𑀢𑀸 𑀲𑁂𑀲𑀫𑀳𑀸𑀪𑀽𑀢𑀸𑀦𑀁 𑀦𑀺𑀲𑁆𑀲𑀬𑀸 𑀳𑁄𑀦𑁆𑀢𑀻𑀢𑀺 𑀢𑁂𑀲𑀫𑁆𑀧𑀺 𑀉𑀧𑀸𑀤𑀸𑀬𑀭𑀽𑀧𑀢𑀸𑀧𑀲𑀗𑁆𑀕𑁄𑀢𑀺? 𑀦𑀬𑀺𑀤𑀫𑁂𑀯𑀁 𑀉𑀧𑀸𑀤𑀸𑀬𑁂𑀯 𑀧𑀯𑀢𑁆𑀢𑀭𑀽𑀧𑀸𑀦𑀁 𑀢𑀁𑀲𑀫𑀜𑁆𑀜𑀸𑀲𑀺𑀤𑁆𑀥𑀺𑀢𑁄. 𑀬𑀜𑁆𑀳𑀺 𑀫𑀳𑀸𑀪𑀽𑀢𑁂 𑀉𑀧𑀸𑀤𑀺𑀬𑀢𑀺, 𑀲𑀬𑀜𑁆𑀘 𑀅𑀜𑁆𑀜𑁂𑀳𑀺 𑀉𑀧𑀸𑀤𑀻𑀬𑀢𑀺. 𑀦 𑀢𑀁 𑀉𑀧𑀸𑀤𑀸𑀬𑀭𑀽𑀧𑀁. 𑀬𑀁 𑀧𑀦 𑀉𑀧𑀸𑀤𑀻𑀬𑀢𑁂𑀯, 𑀦 𑀓𑁂𑀦𑀘𑀺 𑀉𑀧𑀸𑀤𑀻𑀬𑀢𑀺, 𑀢𑀤𑁂𑀯 𑀉𑀧𑀸𑀤𑀸𑀬𑀭𑀽𑀧𑀦𑁆𑀢𑀺 𑀦𑀢𑁆𑀣𑀺 𑀪𑀽𑀢𑀸𑀦𑀁 𑀢𑀩𑁆𑀩𑁄𑀳𑀸𑀭𑀧𑁆𑀧𑀲𑀗𑁆𑀕𑁄. 𑀅𑀧𑀺𑀘 𑀘𑀢𑀼𑀦𑁆𑀦𑀁 𑀫𑀳𑀸𑀪𑀽𑀢𑀸𑀦𑀁 𑀉𑀧𑀸𑀤𑀸𑀬𑀭𑀽𑀧𑀦𑁆𑀢𑀺 𑀉𑀧𑀸𑀤𑀸𑀬𑀭𑀽𑀧𑀮𑀓𑁆𑀔𑀡𑀦𑁆𑀢𑀺 𑀦𑀢𑁆𑀣𑀺 𑀢𑀬𑁄 𑀉𑀧𑀸𑀤𑀸𑀬 𑀧𑀯𑀢𑁆𑀢𑀸𑀦𑀁 𑀉𑀧𑀸𑀤𑀸𑀬𑀭𑀽𑀧𑀢𑀸𑀢𑀺.
+
+4\. 𑀧𑀣𑀦𑀝𑁆𑀞𑁂𑀦 𑀧𑀣𑀯𑀻, 𑀢𑀭𑀼𑀧𑀩𑁆𑀩𑀢𑀸𑀤𑀻𑀦𑀁 𑀧𑀓𑀢𑀺𑀧𑀣𑀯𑀻 𑀯𑀺𑀬 𑀲𑀳𑀚𑀸𑀢𑀭𑀽𑀧𑀸𑀦𑀁 𑀧𑀢𑀺𑀝𑁆𑀞𑀸𑀦𑀪𑀸𑀯𑁂𑀦 𑀧𑀓𑁆𑀔𑀸𑀬𑀢𑀺, 𑀉𑀧𑀝𑁆𑀞𑀸𑀢𑀻𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁 𑀳𑁄𑀢𑀺, 𑀧𑀣𑀯𑀻 𑀏𑀯 𑀥𑀸𑀢𑀼 𑀲𑀮𑀓𑁆𑀔𑀡𑀥𑀸𑀭𑀡𑀸𑀤𑀺𑀢𑁄 𑀦𑀺𑀲𑁆𑀲𑀢𑁆𑀢𑀦𑀺𑀚𑁆𑀚𑀻𑀯𑀝𑁆𑀞𑁂𑀦 𑀲𑀭𑀻𑀭𑀲𑁂𑀮𑀸𑀯𑀬𑀯𑀥𑀸𑀢𑀼𑀲𑀤𑀺𑀲𑀢𑁆𑀢𑀸 𑀘𑀸𑀢𑀺 **𑀧𑀣𑀯𑀻𑀥𑀸𑀢𑀼**. 𑀆𑀧𑁂𑀢𑀺 𑀲𑀳𑀚𑀸𑀢𑀭𑀽𑀧𑀸𑀦𑀺 𑀧𑀢𑁆𑀣𑀭𑀢𑀺, 𑀆𑀧𑀸𑀬𑀢𑀺 𑀯𑀸 𑀩𑁆𑀭𑀽𑀳𑁂𑀢𑀺 𑀯𑀟𑁆𑀠𑁂𑀢𑀻𑀢𑀺 **𑀆𑀧𑁄**. 𑀢𑁂𑀚𑁂𑀢𑀺 𑀧𑀭𑀺𑀧𑀸𑀘𑁂𑀢𑀺, 𑀦𑀺𑀲𑁂𑀢𑀺 𑀯𑀸 𑀢𑀺𑀓𑁆𑀔𑀪𑀸𑀯𑁂𑀦 𑀲𑁂𑀲𑀪𑀽𑀢𑀢𑁆𑀢𑀬𑀁 𑀉𑀲𑁆𑀫𑀸𑀧𑁂𑀢𑀻𑀢𑀺 **𑀢𑁂𑀚𑁄**. 𑀯𑀸𑀬𑀢𑀺 𑀤𑁂𑀲𑀦𑁆𑀢𑀭𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀳𑁂𑀢𑀼𑀪𑀸𑀯𑁂𑀦 𑀪𑀽𑀢𑀲𑀗𑁆𑀖𑀸𑀢𑀁 𑀧𑀸𑀧𑁂𑀢𑀻𑀢𑀺 **𑀯𑀸𑀬𑁄**. 𑀘𑀢𑀲𑁆𑀲𑁄𑀧𑀺 𑀧𑀦𑁂𑀢𑀸 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁 𑀓𑀣𑀺𑀦𑀢𑁆𑀢𑀤𑀯𑀢𑁆𑀢𑀉𑀡𑁆𑀳𑀢𑁆𑀢𑀯𑀺𑀢𑁆𑀣𑀫𑁆𑀪𑀦𑀢𑁆𑀢𑀮𑀓𑁆𑀔𑀡𑀸𑀢𑀺 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀁.
+
+5\. 𑀘𑀓𑁆𑀔𑀸𑀤𑀻𑀦𑀁 𑀯𑀘𑀦𑀢𑁆𑀣𑁄 𑀳𑁂𑀝𑁆𑀞𑀸 𑀓𑀣𑀺𑀢𑁄𑀯. **𑀧𑀲𑀸𑀤𑀭𑀽𑀧𑀁 𑀦𑀸𑀫** 𑀘𑀢𑀼𑀦𑁆𑀦𑀁 𑀫𑀳𑀸𑀪𑀽𑀢𑀸𑀦𑀁 𑀧𑀲𑀦𑁆𑀦𑀪𑀸𑀯𑀳𑁂𑀢𑀼𑀓𑀢𑁆𑀢𑀸. 𑀢𑀁 𑀧𑀦 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁 𑀤𑀝𑁆𑀞𑀼𑀓𑀸𑀫𑀢𑀸𑀲𑁄𑀢𑀼𑀓𑀸𑀫𑀢𑀸𑀖𑀸𑀬𑀺𑀢𑀼𑀓𑀸𑀫𑀢𑀸𑀲𑀸𑀬𑀺𑀢𑀼𑀓𑀸𑀫𑀢𑀸𑀨𑀼𑀲𑀺𑀢𑀼𑀓𑀸𑀫𑀢𑀸𑀦𑀺𑀤𑀸𑀦𑀓𑀫𑁆𑀫𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀪𑀽𑀢𑀧𑁆𑀧𑀲𑀸𑀤𑀮𑀓𑁆𑀔𑀡𑀁. 𑀢𑀢𑁆𑀣 𑀘𑀓𑁆𑀔𑀼 𑀢𑀸𑀯 𑀫𑀚𑁆𑀛𑁂 𑀓𑀡𑁆𑀳𑀫𑀡𑁆𑀟𑀮𑀲𑁆𑀲 𑀊𑀓𑀸𑀲𑀺𑀭𑀧𑁆𑀧𑀫𑀸𑀡𑁂 𑀅𑀪𑀺𑀫𑀼𑀔𑁂 𑀞𑀺𑀢𑀸𑀦𑀁 𑀲𑀭𑀻𑀭𑀲𑀡𑁆𑀞𑀸𑀦𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀧𑀤𑁂𑀲𑁂 𑀢𑁂𑀮𑀫𑀺𑀯 𑀧𑀺𑀘𑀼𑀧𑀝𑀮𑀸𑀦𑀺 𑀲𑀢𑁆𑀢𑀓𑁆𑀔𑀺𑀧𑀝𑀮𑀸𑀦𑀺 𑀩𑁆𑀬𑀸𑀧𑁂𑀢𑁆𑀯𑀸 𑀥𑀸𑀭𑀡𑀦𑀳𑀸𑀧𑀦𑀫𑀡𑁆𑀟𑀦𑀩𑀻𑀚𑀦𑀓𑀺𑀘𑁆𑀘𑀸𑀳𑀺 𑀘𑀢𑀽𑀳𑀺 𑀥𑀸𑀢𑀻𑀳𑀺 𑀯𑀺𑀬 𑀔𑀢𑁆𑀢𑀺𑀬𑀓𑀼𑀫𑀸𑀭𑁄 𑀲𑀦𑁆𑀥𑀸𑀭𑀡𑀩𑀦𑁆𑀥𑀦𑀧𑀭𑀺𑀧𑀸𑀘𑀦𑀲𑀫𑀼𑀤𑀻𑀭𑀡𑀓𑀺𑀘𑁆𑀘𑀸𑀳𑀺 𑀘𑀢𑀽𑀳𑀺 𑀥𑀸𑀢𑀽𑀳𑀺 𑀓𑀢𑀽𑀧𑀓𑀸𑀭𑀁 𑀉𑀢𑀼𑀘𑀺𑀢𑁆𑀢𑀸𑀳𑀸𑀭𑁂𑀳𑀺 𑀉𑀧𑀢𑁆𑀣𑀫𑁆𑀪𑀺𑀬𑀫𑀸𑀦𑀁 𑀆𑀬𑀼𑀦𑀸 𑀧𑀭𑀺𑀧𑀸𑀮𑀺𑀬𑀫𑀸𑀦𑀁 𑀯𑀡𑁆𑀡𑀸𑀤𑀻𑀳𑀺 𑀧𑀭𑀺𑀯𑀸𑀭𑀺𑀢𑀁 𑀬𑀣𑀸𑀬𑁄𑀕𑀁 𑀘𑀓𑁆𑀔𑀼𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀤𑀻𑀦𑀁 𑀯𑀢𑁆𑀣𑀼𑀤𑁆𑀯𑀸𑀭𑀪𑀸𑀯𑀁 𑀲𑀥𑁂𑀦𑁆𑀢𑀁 𑀧𑀯𑀢𑁆𑀢𑀢𑀺, 𑀇𑀢𑀭𑀁 ‘‘𑀲𑀲𑀫𑁆𑀪𑀸𑀭𑀘𑀓𑁆𑀔𑀽’’𑀢𑀺 𑀯𑀼𑀘𑁆𑀘𑀢𑀺. 𑀏𑀯𑀁 𑀲𑁄𑀢𑀸𑀤𑀬𑁄𑀧𑀺 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁 𑀲𑁄𑀢𑀩𑀺𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀭𑁂 𑀅𑀗𑁆𑀕𑀼𑀮𑀺𑀯𑁂𑀥𑀦𑀸𑀓𑀸𑀭𑀁 𑀉𑀧𑀘𑀺𑀢𑀢𑀦𑀼𑀢𑀫𑁆𑀩𑀮𑁄𑀫𑀁, 𑀦𑀸𑀲𑀺𑀓𑀩𑁆𑀪𑀦𑁆𑀢𑀭𑁂 𑀅𑀚𑀧𑀤𑀲𑀡𑁆𑀞𑀸𑀦𑀁, 𑀚𑀺𑀯𑁆𑀳𑀸𑀫𑀚𑁆𑀛𑁂 𑀉𑀧𑁆𑀧𑀮𑀤𑀮𑀕𑁆𑀕𑀲𑀡𑁆𑀞𑀸𑀦𑀁 𑀧𑀤𑁂𑀲𑀁 𑀅𑀪𑀺𑀩𑁆𑀬𑀸𑀧𑁂𑀢𑁆𑀯𑀸 𑀧𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺, 𑀇𑀢𑀭𑀁 𑀧𑀦 𑀞𑀧𑁂𑀢𑁆𑀯𑀸 𑀓𑀫𑁆𑀫𑀚𑀢𑁂𑀚𑀲𑁆𑀲 𑀧𑀢𑀺𑀝𑁆𑀞𑀸𑀦𑀝𑁆𑀞𑀸𑀦𑀁 𑀓𑁂𑀲𑀕𑁆𑀕𑀮𑁄𑀫𑀕𑁆𑀕𑀦𑀔𑀕𑁆𑀕𑀲𑀼𑀓𑁆𑀔𑀘𑀫𑁆𑀫𑀸𑀦𑀺 𑀘 𑀅𑀯𑀲𑁂𑀲𑀁 𑀲𑀓𑀮𑀲𑀭𑀻𑀭𑀁 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀧𑀯𑀢𑁆𑀢𑀢𑀺. 𑀏𑀯𑀁 𑀲𑀦𑁆𑀢𑁂𑀧𑀺 𑀇𑀢𑀭𑁂𑀳𑀺 𑀢𑀲𑁆𑀲 𑀲𑀗𑁆𑀓𑀭𑁄 𑀦 𑀳𑁄𑀢𑀺 𑀪𑀺𑀦𑁆𑀦𑀦𑀺𑀲𑁆𑀲𑀬𑀮𑀓𑁆𑀔𑀡𑀢𑁆𑀢𑀸. 𑀏𑀓𑀦𑀺𑀲𑁆𑀲𑀬𑀸𑀦𑀺𑀧𑀺 𑀳𑀺 𑀭𑀽𑀧𑀭𑀲𑀸𑀤𑀻𑀦𑀺 𑀮𑀓𑁆𑀔𑀡𑀪𑁂𑀤𑀢𑁄 𑀅𑀲𑀁𑀓𑀺𑀡𑁆𑀡𑀸𑀢𑀺 𑀓𑀺𑀁 𑀧𑀦 𑀪𑀺𑀦𑁆𑀦𑀦𑀺𑀲𑁆𑀲𑀬𑀸 𑀧𑀲𑀸𑀤𑀸.
+
+6\. 𑀆𑀧𑁄𑀥𑀸𑀢𑀼𑀬𑀸 𑀲𑀼𑀔𑀼𑀫𑀪𑀸𑀯𑁂𑀦 𑀨𑀼𑀲𑀺𑀢𑀼𑀁 𑀅𑀲𑀓𑁆𑀓𑀼𑀡𑁂𑀬𑁆𑀬𑀢𑁆𑀢𑀸 𑀯𑀼𑀢𑁆𑀢𑀁 **‘‘𑀆𑀧𑁄𑀥𑀸𑀢𑀼 𑀯𑀺𑀯𑀚𑁆𑀚𑀺𑀢𑀁 𑀪𑀽𑀢𑀢𑁆𑀢𑀬𑀲𑀗𑁆𑀔𑀸𑀢’’**𑀦𑁆𑀢𑀺. 𑀓𑀺𑀜𑁆𑀘𑀸𑀧𑀺 𑀳𑀺 𑀲𑀻𑀢𑀢𑀸 𑀨𑀼𑀲𑀺𑀢𑁆𑀯𑀸 𑀕𑀬𑁆𑀳𑀢𑀺, 𑀲𑀸 𑀧𑀦 𑀢𑁂𑀚𑁄𑀬𑁂𑀯. 𑀫𑀦𑁆𑀤𑁂 𑀳𑀺 𑀉𑀡𑁆𑀳𑀢𑁆𑀢𑁂 𑀲𑀻𑀢𑀩𑀼𑀤𑁆𑀥𑀺 𑀲𑀻𑀢𑀢𑀸𑀲𑀗𑁆𑀔𑀸𑀢𑀲𑁆𑀲 𑀓𑀲𑁆𑀲𑀘𑀺 𑀕𑀼𑀡𑀲𑁆𑀲 𑀅𑀪𑀸𑀯𑀢𑁄. 𑀢𑀬𑀺𑀤𑀁 𑀲𑀻𑀢𑀩𑀼𑀤𑁆𑀥𑀺𑀬𑀸 𑀅𑀦𑀯𑀝𑁆𑀞𑀺𑀢𑀪𑀸𑀯𑀢𑁄 𑀯𑀺𑀜𑁆𑀜𑀸𑀬𑀢𑀺 𑀧𑀸𑀭𑀸𑀧𑀸𑀭𑁂 𑀯𑀺𑀬. 𑀢𑀣𑀸 𑀳𑀺 𑀖𑀫𑁆𑀫𑀓𑀸𑀮𑁂 𑀆𑀢𑀧𑁂 𑀞𑀢𑁆𑀯𑀸 𑀙𑀸𑀬𑀁 𑀧𑀯𑀺𑀝𑁆𑀞𑀸𑀦𑀁 𑀲𑀻𑀢𑀩𑀼𑀤𑁆𑀥𑀺 𑀳𑁄𑀢𑀺, 𑀢𑀢𑁆𑀣𑁂𑀯 𑀘𑀺𑀭𑀓𑀸𑀮𑀁 𑀞𑀺𑀢𑀸𑀦𑀁 𑀉𑀡𑁆𑀳𑀩𑀼𑀤𑁆𑀥𑀺. 𑀬𑀤𑀺 𑀘 𑀆𑀧𑁄𑀥𑀸𑀢𑀼 𑀲𑀻𑀢𑀢𑀸 𑀲𑀺𑀬𑀸, 𑀉𑀡𑁆𑀳𑀪𑀸𑀯𑁂𑀦 𑀲𑀳 𑀏𑀓𑀲𑁆𑀫𑀺𑀁 𑀓𑀮𑀸𑀧𑁂 𑀉𑀧𑀮𑀩𑁆𑀪𑁂𑀬𑁆𑀬, 𑀦 𑀘𑁂𑀯𑀁 𑀉𑀧𑀮𑀩𑁆𑀪𑀢𑀺, 𑀢𑀲𑁆𑀫𑀸 𑀯𑀺𑀜𑁆𑀜𑀸𑀬𑀢𑀺 ‘‘𑀦 𑀆𑀧𑁄𑀥𑀸𑀢𑀼 𑀲𑀻𑀢𑀢𑀸’’𑀢𑀺. 𑀬𑁂 𑀧𑀦 ‘‘𑀤𑀯𑀢𑀸 𑀆𑀧𑁄𑀥𑀸𑀢𑀼, 𑀲𑀸 𑀘 𑀨𑀼𑀲𑀺𑀢𑁆𑀯𑀸 𑀕𑀬𑁆𑀳𑀢𑀻’’𑀢𑀺 𑀯𑀤𑀦𑁆𑀢𑀺, 𑀢𑁂 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 ‘‘𑀤𑀯𑀢𑀸 𑀦𑀸𑀫 𑀨𑀼𑀲𑀺𑀢𑁆𑀯𑀸 𑀕𑀬𑁆𑀳𑀢𑀻𑀢𑀺 𑀇𑀤𑀁 𑀆𑀬𑀲𑁆𑀫𑀦𑁆𑀢𑀸𑀦𑀁 𑀅𑀪𑀺𑀫𑀸𑀦𑀫𑀢𑁆𑀢𑀁 𑀲𑀡𑁆𑀞𑀸𑀦𑁂 𑀯𑀺𑀬𑀸’’𑀢𑀺. 𑀯𑀼𑀢𑁆𑀢𑀜𑁆𑀳𑁂𑀢𑀁 𑀧𑁄𑀭𑀸𑀡𑁂𑀳𑀺 –
+
+‘‘𑀤𑀯𑀢𑀸𑀲𑀳𑀯𑀼𑀢𑁆𑀢𑀻𑀦𑀺, 𑀢𑀻𑀡𑀺 𑀪𑀽𑀢𑀸𑀦𑀺 𑀲𑀫𑁆𑀨𑀼𑀲𑀁; 
+𑀤𑀯𑀢𑀁 𑀲𑀫𑁆𑀨𑀼𑀲𑀸𑀫𑀻𑀢𑀺, 𑀮𑁄𑀓𑁄𑀬𑀫𑀪𑀺𑀫𑀜𑁆𑀜𑀢𑀺.
+
+‘‘𑀪𑀽𑀢𑁂 𑀨𑀼𑀲𑀺𑀢𑁆𑀯𑀸 𑀲𑀡𑁆𑀞𑀸𑀦𑀁, 𑀫𑀦𑀲𑀸 𑀕𑀡𑁆𑀳𑀢𑁄 𑀬𑀣𑀸; 
+𑀧𑀘𑁆𑀘𑀓𑁆𑀔𑀢𑁄 𑀨𑀼𑀲𑀸𑀫𑀻𑀢𑀺, 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸 𑀤𑀯𑀢𑀸 𑀢𑀣𑀸’’𑀢𑀺.
+
+**𑀕𑁄𑀘𑀭𑀭𑀽𑀧𑀁 𑀦𑀸𑀫** 𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀯𑀺𑀲𑀬𑀪𑀸𑀯𑀢𑁄. 𑀕𑀸𑀯𑁄 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸𑀦𑀺 𑀘𑀭𑀦𑁆𑀢𑀺 𑀏𑀢𑁆𑀣𑀸𑀢𑀺 𑀕𑁄𑀘𑀭𑀦𑁆𑀢𑀺 𑀳𑀺 𑀆𑀭𑀫𑁆𑀫𑀡𑀲𑁆𑀲𑁂𑀢𑀁 𑀦𑀸𑀫𑀁. 𑀢𑀁 𑀧𑀦𑁂𑀢𑀁 𑀧𑀜𑁆𑀘𑀯𑀺𑀥𑀫𑁆𑀧𑀺 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁 𑀘𑀓𑁆𑀔𑀼𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀤𑀻𑀦𑀁 𑀕𑁄𑀘𑀭𑀪𑀸𑀯𑀮𑀓𑁆𑀔𑀡𑀁, 𑀘𑀓𑁆𑀔𑀸𑀤𑀺𑀧𑀝𑀺𑀳𑀦𑀦𑀮𑀓𑁆𑀔𑀡𑀁 𑀯𑀸.
+
+7\. 𑀇𑀢𑁆𑀣𑀺𑀬𑀸 𑀪𑀸𑀯𑁄 **𑀇𑀢𑁆𑀣𑀢𑁆𑀢𑀁** (𑀥. 𑀲. 𑀅𑀝𑁆𑀞. 632). 𑀧𑀼𑀭𑀺𑀲𑀲𑁆𑀲 𑀪𑀸𑀯𑁄 **𑀧𑀼𑀭𑀺𑀲𑀢𑁆𑀢𑀁**. 𑀢𑀢𑁆𑀣 𑀇𑀢𑁆𑀣𑀺𑀮𑀺𑀗𑁆𑀕𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀓𑀼𑀢𑁆𑀢𑀸𑀓𑀧𑁆𑀧𑀳𑁂𑀢𑀼𑀪𑀸𑀯𑀮𑀓𑁆𑀔𑀡𑀁 𑀇𑀢𑁆𑀣𑀢𑁆𑀢𑀁, 𑀧𑀼𑀭𑀺𑀲𑀮𑀺𑀗𑁆𑀕𑀸𑀤𑀺𑀳𑁂𑀢𑀼𑀪𑀸𑀯𑀮𑀓𑁆𑀔𑀡𑀁 𑀧𑀼𑀭𑀺𑀲𑀢𑁆𑀢𑀁. 𑀢𑀢𑁆𑀣 𑀇𑀢𑁆𑀣𑀻𑀦𑀁 𑀅𑀗𑁆𑀕𑀚𑀸𑀢𑀁 **𑀇𑀢𑁆𑀣𑀺𑀮𑀺𑀗𑁆𑀕𑀁**. 𑀲𑀭𑀸𑀥𑀺𑀧𑁆𑀧𑀸𑀬𑀸 **𑀇𑀢𑁆𑀣𑀺𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁** ‘‘𑀇𑀢𑁆𑀣𑀻’’𑀢𑀺 𑀲𑀜𑁆𑀚𑀸𑀦𑀦𑀲𑁆𑀲 𑀧𑀘𑁆𑀘𑀬𑀪𑀸𑀯𑀢𑁄. 𑀅𑀯𑀺𑀲𑀤𑀞𑀸𑀦𑀕𑀫𑀦𑀦𑀺𑀲𑀚𑁆𑀚𑀸𑀤𑀺 **𑀇𑀢𑁆𑀣𑀺𑀓𑀼𑀢𑁆𑀢𑀁**. 𑀇𑀢𑁆𑀣𑀺𑀲𑀡𑁆𑀞𑀸𑀦𑀁 **𑀇𑀢𑁆𑀣𑀸𑀓𑀧𑁆𑀧𑁄**. 𑀧𑀼𑀭𑀺𑀲𑀮𑀺𑀗𑁆𑀕𑀸𑀤𑀻𑀦𑀺𑀧𑀺 𑀯𑀼𑀢𑁆𑀢𑀦𑀬𑁂𑀦 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀸𑀦𑀺. **𑀅𑀝𑁆𑀞𑀓𑀣𑀸𑀬𑀁** 𑀧𑀦 𑀅𑀜𑁆𑀜𑀣𑀸 𑀇𑀢𑁆𑀣𑀺𑀮𑀺𑀗𑁆𑀕𑀸𑀤𑀻𑀦𑀺 𑀯𑀡𑁆𑀡𑀺𑀢𑀸𑀦𑀺. 𑀢𑀁 𑀧𑀦 𑀏𑀯𑀁 𑀲𑀗𑁆𑀕𑀳𑁂𑀢𑁆𑀯𑀸 𑀯𑀤𑀦𑁆𑀢𑀺 –
+
+‘‘𑀮𑀺𑀗𑁆𑀕𑀁 𑀳𑀢𑁆𑀣𑀸𑀤𑀺𑀲𑀡𑁆𑀞𑀸𑀦𑀁, 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀫𑀺𑀳𑀺𑀢𑀸𑀤𑀺𑀓𑀁; 
+𑀓𑀼𑀢𑁆𑀢𑀁 𑀲𑀼𑀧𑁆𑀧𑀸𑀤𑀺𑀦𑀸 𑀓𑀻𑀴𑀸, 𑀆𑀓𑀧𑁆𑀧𑁄 𑀕𑀫𑀦𑀸𑀤𑀺𑀓’’𑀦𑁆𑀢𑀺.
+
+**𑀪𑀸𑀯𑀭𑀽𑀧𑀁 𑀦𑀸𑀫** 𑀪𑀯𑀢𑀺 𑀏𑀢𑁂𑀦 𑀇𑀢𑁆𑀣𑀸𑀤𑀺𑀅𑀪𑀺𑀥𑀸𑀦𑀁, 𑀩𑀼𑀤𑁆𑀥𑀺 𑀘𑀸𑀢𑀺 𑀓𑀢𑁆𑀯𑀸. 𑀢𑀁 𑀧𑀦𑁂𑀢𑀁 𑀓𑀸𑀬𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀯𑀺𑀬 𑀲𑀓𑀮𑀲𑀭𑀻𑀭𑀁 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀢𑀺𑀝𑁆𑀞𑀢𑀺.
+
+8\. 𑀳𑀤𑀬𑀫𑁂𑀯 𑀫𑀦𑁄𑀥𑀸𑀢𑀼𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀽𑀦𑀁 𑀦𑀺𑀲𑁆𑀲𑀬𑀢𑁆𑀢𑀸 𑀯𑀢𑁆𑀣𑀼 𑀘𑀸𑀢𑀺 **𑀳𑀤𑀬𑀯𑀢𑁆𑀣𑀼**. 𑀢𑀣𑀸 𑀳𑀺 𑀢𑀁 𑀥𑀸𑀢𑀼𑀤𑁆𑀯𑀬𑀦𑀺𑀲𑁆𑀲𑀬𑀪𑀸𑀯𑀮𑀓𑁆𑀔𑀡𑀁, 𑀢𑀜𑁆𑀘 𑀳𑀤𑀬𑀓𑁄𑀲𑀩𑁆𑀪𑀦𑁆𑀢𑀭𑁂 𑀅𑀟𑁆𑀠𑀧𑀲𑀢𑀫𑀢𑁆𑀢𑀁 𑀮𑁄𑀳𑀺𑀢𑀁 𑀦𑀺𑀲𑁆𑀲𑀸𑀬 𑀧𑀯𑀢𑁆𑀢𑀢𑀺. **𑀭𑀽𑀧𑀓𑀡𑁆𑀟𑁂** 𑀅𑀯𑀼𑀢𑁆𑀢𑀲𑁆𑀲𑀧𑀺 𑀧𑀦𑁂𑀢𑀲𑁆𑀲 𑀆𑀕𑀫𑀢𑁄, 𑀬𑀼𑀢𑁆𑀢𑀺𑀢𑁄 𑀘 𑀅𑀢𑁆𑀣𑀺𑀪𑀸𑀯𑁄 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑁄. 𑀢𑀢𑁆𑀣, 𑀢𑀁 𑀭𑀽𑀧𑀁 𑀦𑀺𑀲𑁆𑀲𑀸𑀬 𑀫𑀦𑁄𑀥𑀸𑀢𑀼 𑀘 𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼 𑀘 𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺 ‘‘𑀬𑀁 𑀭𑀽𑀧𑀁 𑀫𑀦𑁄𑀥𑀸𑀢𑀼𑀬𑀸 𑀘 𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼𑀬𑀸 𑀘 𑀢𑀁𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀓𑀸𑀦𑀜𑁆𑀘 𑀥𑀫𑁆𑀫𑀸𑀦𑀁 𑀦𑀺𑀲𑁆𑀲𑀬𑀧𑀘𑁆𑀘𑀬𑁂𑀦 𑀧𑀘𑁆𑀘𑀬𑁄’’𑀢𑀺 (𑀧𑀝𑁆𑀞𑀸. 1.1.8) 𑀏𑀯𑀫𑀸𑀕𑀢𑀁 𑀧𑀝𑁆𑀞𑀸𑀦𑀯𑀘𑀦𑀁 𑀆𑀕𑀫𑁄. 𑀬𑀼𑀢𑁆𑀢𑀺 𑀧𑀦𑁂𑀯𑀁 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀸 –
+
+‘‘𑀦𑀺𑀧𑁆𑀨𑀦𑁆𑀦𑀪𑀽𑀢𑀺𑀓𑀸𑀥𑀸𑀭𑀸, 𑀤𑁆𑀯𑁂 𑀥𑀸𑀢𑀽 𑀓𑀸𑀫𑀭𑀽𑀧𑀺𑀦𑀁; 
+𑀭𑀽𑀧𑀸𑀦𑀼𑀩𑀦𑁆𑀥𑀯𑀼𑀢𑁆𑀢𑀺𑀢𑁆𑀢𑀸, 𑀘𑀓𑁆𑀔𑀼𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀤𑀬𑁄 𑀯𑀺𑀬.
+
+‘‘𑀘𑀓𑁆𑀔𑀸𑀤𑀺𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀸𑀦𑁂𑀢𑀸, 𑀢𑀲𑁆𑀲𑀜𑁆𑀜𑀸𑀥𑀸𑀭𑀪𑀸𑀯𑀢𑁄; 
+𑀦𑀸𑀧𑀺 𑀭𑀽𑀧𑀸𑀤𑀺𑀓𑁂 𑀢𑁂𑀲𑀁, 𑀩𑀳𑀺𑀤𑁆𑀥𑀸𑀧𑀺 𑀧𑀯𑀢𑁆𑀢𑀺𑀢𑁄.
+
+‘‘𑀦 𑀘𑀸𑀧𑀺 𑀚𑀻𑀯𑀺𑀢𑀁 𑀢𑀲𑁆𑀲, 𑀓𑀺𑀘𑁆𑀘𑀦𑁆𑀢𑀭𑀦𑀺𑀬𑀼𑀢𑁆𑀢𑀺𑀢𑁄; 
+𑀦 𑀘 𑀪𑀸𑀯𑀤𑁆𑀯𑀬𑀁 𑀢𑀲𑁆𑀫𑀺𑀁, 𑀅𑀲𑀦𑁆𑀢𑁂𑀧𑀺 𑀧𑀯𑀢𑁆𑀢𑀺𑀢𑁄.
+
+‘‘𑀢𑀲𑁆𑀫𑀸 𑀢𑀤𑀜𑁆𑀜𑀁 𑀯𑀢𑁆𑀣𑀼 𑀢𑀁, 𑀪𑀽𑀢𑀺𑀓𑀦𑁆𑀢𑀺 𑀯𑀺𑀚𑀸𑀦𑀺𑀬𑀁; 
+𑀯𑀢𑁆𑀣𑀸𑀮𑀫𑁆𑀩𑀤𑀼𑀓𑀸𑀦𑀦𑁆𑀢𑀼, 𑀤𑁂𑀲𑀦𑀸𑀪𑁂𑀤𑀢𑁄 𑀇𑀤𑀁; 
+**𑀥𑀫𑁆𑀫𑀲𑀗𑁆𑀕𑀡𑀺**𑀧𑀸𑀞𑀲𑁆𑀫𑀺𑀁, 𑀦 𑀅𑀓𑁆𑀔𑀸𑀢𑀁 𑀫𑀳𑁂𑀲𑀺𑀦𑀸’’𑀢𑀺.
+
+9\. 𑀚𑀻𑀯𑀦𑁆𑀢𑀺 𑀢𑁂𑀦𑀸𑀢𑀺 𑀚𑀻𑀯𑀺𑀢𑀁, 𑀢𑀤𑁂𑀯 𑀓𑀫𑁆𑀫𑀚𑀭𑀽𑀧𑀧𑀭𑀺𑀧𑀸𑀮𑀦𑁂 𑀆𑀥𑀺𑀧𑀘𑁆𑀘𑀬𑁄𑀕𑀢𑁄 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀦𑁆𑀢𑀺 **𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁**. 𑀢𑀣𑀸 𑀳𑁂𑀢𑀁 𑀓𑀫𑁆𑀫𑀚𑀭𑀽𑀧𑀧𑀭𑀺𑀧𑀸𑀮𑀦𑀮𑀓𑁆𑀔𑀡𑀁. 𑀬𑀣𑀸𑀲𑀓𑀁 𑀔𑀡𑀫𑀢𑁆𑀢𑀝𑁆𑀞𑀸𑀬𑀻𑀦𑀫𑁆𑀧𑀺 𑀳𑀺 𑀲𑀳𑀚𑀸𑀢𑀸𑀦𑀁 𑀧𑀯𑀢𑁆𑀢𑀺𑀳𑁂𑀢𑀼𑀪𑀸𑀯𑁂𑀦𑁂𑀯 𑀅𑀦𑀼𑀧𑀸𑀮𑀓𑀁. 𑀦 𑀳𑀺 𑀢𑁂𑀲𑀁 𑀓𑀫𑁆𑀫𑀁𑀬𑁂𑀯 𑀞𑀺𑀢𑀺𑀓𑀸𑀭𑀡𑀁 𑀳𑁄𑀢𑀺 𑀆𑀳𑀸𑀭𑀚𑀸𑀤𑀻𑀦𑀁 𑀆𑀳𑀸𑀭𑀸𑀤𑀺 𑀯𑀺𑀬 𑀓𑀫𑁆𑀫𑀲𑁆𑀲 𑀢𑀗𑁆𑀔𑀡𑀸𑀪𑀸𑀯𑀢𑁄. 𑀇𑀤𑀁 𑀧𑀦 𑀲𑀳 𑀧𑀸𑀘𑀦𑀕𑁆𑀕𑀺𑀦𑀸 𑀅𑀦𑀯𑀲𑁂𑀲𑀉𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀓𑀸𑀬𑀁 𑀩𑁆𑀬𑀸𑀧𑁂𑀢𑁆𑀯𑀸 𑀧𑀯𑀢𑁆𑀢𑀢𑀺.
+
+10\. 𑀓𑀩𑀴𑀁 𑀓𑀢𑁆𑀯𑀸 𑀅𑀚𑁆𑀛𑁄𑀳𑀭𑀻𑀬𑀢𑀻𑀢𑀺 **𑀓𑀩𑀴𑀻𑀓𑀸𑀭𑁄 𑀆𑀳𑀸𑀭𑁄,** 𑀇𑀤𑀜𑁆𑀘 𑀲𑀯𑀢𑁆𑀣𑀼𑀓𑀁 𑀓𑀢𑁆𑀯𑀸 𑀆𑀳𑀸𑀭𑀁 𑀤𑀲𑁆𑀲𑁂𑀢𑀼𑀁 𑀯𑀼𑀢𑁆𑀢𑀁. 𑀲𑁂𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀓𑀸𑀬𑁄𑀧𑀢𑁆𑀣𑀫𑁆𑀪𑀦𑀳𑁂𑀢𑀼𑀪𑀽𑀢𑀸 𑀧𑀦 𑀅𑀗𑁆𑀕𑀫𑀗𑁆𑀕𑀸𑀦𑀼𑀲𑀸𑀭𑀻 𑀭𑀲𑀳𑀭𑀲𑀗𑁆𑀔𑀸𑀢𑀸 𑀅𑀚𑁆𑀛𑁄𑀳𑀭𑀺𑀢𑀩𑁆𑀩𑀸𑀳𑀸𑀭𑀲𑀺𑀦𑁂𑀳𑀪𑀽𑀢𑀸 𑀑𑀚𑀸 𑀇𑀥 𑀆𑀳𑀸𑀭𑀭𑀽𑀧𑀁 𑀦𑀸𑀫. 𑀢𑀣𑀸 𑀳𑁂𑀢𑀁 𑀲𑁂𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀓𑀸𑀬𑁄𑀧𑀢𑁆𑀣𑀫𑁆𑀪𑀦𑀳𑁂𑀢𑀼𑀪𑀸𑀯𑀮𑀓𑁆𑀔𑀡𑀁, 𑀑𑀚𑀝𑁆𑀞𑀫𑀓𑀭𑀽𑀧𑀸𑀳𑀭𑀡𑀮𑀓𑁆𑀔𑀡𑀁 𑀯𑀸.
+
+11\. 𑀓𑀓𑁆𑀔𑀴𑀢𑁆𑀢𑀸𑀤𑀺𑀦𑀸 𑀅𑀢𑁆𑀢𑀦𑁄 𑀅𑀢𑁆𑀢𑀦𑁄 𑀲𑀪𑀸𑀯𑁂𑀦 𑀉𑀧𑀮𑀩𑁆𑀪𑀦𑀢𑁄 **𑀲𑀪𑀸𑀯𑀭𑀽𑀧𑀁 𑀦𑀸𑀫**. 𑀉𑀧𑁆𑀧𑀸𑀤𑀸𑀤𑀻𑀳𑀺, 𑀅𑀦𑀺𑀘𑁆𑀘𑀢𑀸𑀤𑀻𑀳𑀺 𑀯𑀸 𑀮𑀓𑁆𑀔𑀡𑁂𑀳𑀺 𑀲𑀳𑀺𑀢𑀦𑁆𑀢𑀺 **𑀲𑀮𑀓𑁆𑀔𑀡𑀁**. 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑀸𑀤𑀺𑀪𑀸𑀯𑀁 𑀯𑀺𑀦𑀸 𑀅𑀢𑁆𑀢𑀦𑁄 𑀲𑀪𑀸𑀯𑁂𑀦𑁂𑀯 𑀓𑀫𑁆𑀫𑀸𑀤𑀻𑀳𑀺 𑀧𑀘𑁆𑀘𑀬𑁂𑀳𑀺 𑀦𑀺𑀧𑁆𑀨𑀦𑁆𑀦𑀢𑁆𑀢𑀸 **𑀦𑀺𑀧𑁆𑀨𑀭𑀽𑀧𑀁 𑀦𑀸𑀫**. 𑀭𑀼𑀧𑁆𑀧𑀦𑀲𑀪𑀸𑀯𑁄 𑀭𑀽𑀧𑀁, 𑀢𑁂𑀦 𑀬𑀼𑀢𑁆𑀢𑀫𑁆𑀧𑀺 𑀭𑀽𑀧𑀁, 𑀬𑀣𑀸 ‘‘𑀅𑀭𑀺𑀲𑀲𑁄, 𑀦𑀻𑀮𑀼𑀧𑁆𑀧𑀮’’𑀦𑁆𑀢𑀺, 𑀲𑁆𑀯𑀸𑀬𑀁 𑀭𑀽𑀧-𑀲𑀤𑁆𑀤𑁄 𑀭𑀼𑀴𑁆𑀳𑀺𑀬𑀸 𑀅𑀢𑀁𑀲𑀪𑀸𑀯𑁂𑀧𑀺 𑀧𑀯𑀢𑁆𑀢𑀢𑀻𑀢𑀺 𑀅𑀧𑀭𑁂𑀦 𑀭𑀽𑀧-𑀲𑀤𑁆𑀤𑁂𑀦 𑀯𑀺𑀲𑁂𑀲𑁂𑀢𑁆𑀯𑀸 **‘‘𑀭𑀽𑀧𑀭𑀽𑀧’’**𑀦𑁆𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁 𑀬𑀣𑀸 ‘‘𑀤𑀼𑀓𑁆𑀔𑀤𑀼𑀓𑁆𑀔’’𑀦𑁆𑀢𑀺. 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑀸𑀤𑀺𑀪𑀸𑀯𑀁 𑀅𑀢𑀺𑀓𑁆𑀓𑀫𑀺𑀢𑁆𑀯𑀸 𑀲𑀪𑀸𑀯𑁂𑀦𑁂𑀯 𑀉𑀧𑀮𑀩𑁆𑀪𑀦𑀢𑁄 𑀮𑀓𑁆𑀔𑀡𑀢𑁆𑀢𑀬𑀸𑀭𑁄𑀧𑀦𑁂𑀦 𑀲𑀫𑁆𑀫𑀲𑀺𑀢𑀼𑀁 𑀅𑀭𑀳𑀢𑁆𑀢𑀸 **𑀲𑀫𑁆𑀫𑀲𑀦𑀭𑀽𑀧𑀁**.
+
+12\. 𑀦 𑀓𑀲𑁆𑀲𑀢𑀻𑀢𑀺 𑀅𑀓𑀸𑀲𑁄. 𑀅𑀓𑀸𑀲𑁄𑀬𑁂𑀯 𑀆𑀓𑀸𑀲𑁄, 𑀦𑀺𑀚𑁆𑀚𑀻𑀯𑀝𑁆𑀞𑁂𑀦 𑀥𑀸𑀢𑀼 𑀘𑀸𑀢𑀺 **𑀆𑀓𑀸𑀲𑀥𑀸𑀢𑀼**. 𑀘𑀓𑁆𑀔𑀼𑀤𑀲𑀓𑀸𑀤𑀺𑀏𑀓𑁂𑀓𑀓𑀮𑀸𑀧𑀕𑀢𑀭𑀽𑀧𑀸𑀦𑀁 𑀓𑀮𑀸𑀧𑀦𑁆𑀢𑀭𑁂𑀳𑀺 𑀅𑀲𑀁𑀓𑀺𑀡𑁆𑀡𑀪𑀸𑀯𑀸𑀧𑀸𑀤𑀦𑀯𑀲𑁂𑀦 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑀓𑀁, 𑀢𑁂𑀳𑀺 𑀯𑀸 𑀧𑀭𑀺𑀘𑁆𑀙𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀁, 𑀢𑁂𑀲𑀁 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑀫𑀢𑁆𑀢𑀁 𑀯𑀸 𑀭𑀽𑀧𑀁 **𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑀭𑀽𑀧𑀁**. 𑀢𑀜𑁆𑀳𑀺 𑀢𑀁 𑀢𑀁 𑀭𑀽𑀧𑀓𑀮𑀸𑀧𑀁 𑀧𑀭𑀺𑀘𑁆𑀙𑀺𑀦𑁆𑀤𑀦𑁆𑀢𑀁 𑀯𑀺𑀬 𑀳𑁄𑀢𑀺. 𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑁂𑀧𑀺 𑀘 𑀓𑀮𑀸𑀧𑀦𑁆𑀢𑀭𑀪𑀽𑀢𑁂𑀳𑀺 𑀓𑀮𑀸𑀧𑀦𑁆𑀢𑀭𑀪𑀽𑀢𑀸𑀦𑀁 𑀲𑀫𑁆𑀨𑀼𑀝𑁆𑀞𑀪𑀸𑀯𑁂 𑀢𑀁𑀢𑀁𑀭𑀽𑀧𑀯𑀺𑀯𑀺𑀢𑁆𑀢𑀢𑀸 𑀭𑀽𑀧𑀧𑀭𑀺𑀬𑀦𑁆𑀢𑁄 𑀆𑀓𑀸𑀲𑁄. 𑀬𑁂𑀲𑀜𑁆𑀘 𑀲𑁄 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁄, 𑀢𑁂𑀳𑀺 𑀲𑀬𑀁 𑀅𑀲𑀫𑁆𑀨𑀼𑀝𑁆𑀞𑁄𑀬𑁂𑀯. 𑀅𑀜𑁆𑀜𑀣𑀸 𑀧𑀭𑀺𑀘𑁆𑀙𑀺𑀦𑁆𑀦𑀢𑀸 𑀦 𑀲𑀺𑀬𑀸 𑀢𑁂𑀲𑀁 𑀭𑀽𑀧𑀸𑀦𑀁 𑀩𑁆𑀬𑀸𑀧𑀻𑀪𑀸𑀯𑀸𑀧𑀢𑁆𑀢𑀺𑀢𑁄. 𑀅𑀩𑁆𑀬𑀸𑀧𑀺𑀢𑀸 𑀳𑀺 𑀅𑀲𑀫𑁆𑀨𑀼𑀝𑁆𑀞𑀢𑀸. 𑀢𑁂𑀦𑀸𑀳 𑀪𑀕𑀯𑀸 ‘‘𑀅𑀲𑀫𑁆𑀨𑀼𑀝𑁆𑀞𑀁 𑀘𑀢𑀽𑀳𑀺 𑀫𑀳𑀸𑀪𑀽𑀢𑁂𑀳𑀻’’𑀢𑀺 (𑀥. 𑀲. 637).
+
+13\. 𑀘𑀮𑀫𑀸𑀦𑀓𑀸𑀬𑁂𑀦 𑀅𑀥𑀺𑀧𑁆𑀧𑀸𑀬𑀁 𑀯𑀺𑀜𑁆𑀜𑀸𑀧𑁂𑀢𑀺, 𑀲𑀬𑀜𑁆𑀘 𑀢𑁂𑀦 𑀯𑀺𑀜𑁆𑀜𑀸𑀬𑀢𑀻𑀢𑀺 **𑀓𑀸𑀬𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺**. 𑀲𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀓𑀲𑀤𑁆𑀤𑀲𑀗𑁆𑀔𑀸𑀢𑀯𑀸𑀘𑀸𑀬 𑀅𑀥𑀺𑀧𑁆𑀧𑀸𑀬𑀁 𑀯𑀺𑀜𑁆𑀜𑀸𑀧𑁂𑀢𑀺, 𑀲𑀬𑀜𑁆𑀘 𑀢𑀸𑀬 𑀯𑀺𑀜𑁆𑀜𑀸𑀬𑀢𑀻𑀢𑀺 **𑀯𑀘𑀻𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺**. 𑀢𑀢𑁆𑀣 𑀅𑀪𑀺𑀓𑁆𑀓𑀫𑀸𑀤𑀺𑀚𑀦𑀓𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀯𑀸𑀬𑁄𑀥𑀸𑀢𑀼𑀬𑀸 𑀲𑀳𑀚𑀸𑀢𑀭𑀽𑀧𑀲𑀦𑁆𑀣𑀫𑁆𑀪𑀦𑀲𑀦𑁆𑀥𑀸𑀭𑀡𑀘𑀮𑀺𑀢𑁂𑀲𑀼 𑀲𑀳𑀓𑀸𑀭𑀻𑀓𑀸𑀭𑀡𑀪𑀽𑀢𑁄 𑀨𑀦𑁆𑀤𑀫𑀸𑀦𑀓𑀸𑀬𑀨𑀦𑁆𑀤𑀦𑀢𑀁𑀳𑁂𑀢𑀼𑀓𑀯𑀸𑀬𑁄𑀥𑀸𑀢𑀼𑀯𑀺𑀦𑀺𑀫𑀼𑀢𑁆𑀢𑁄 𑀫𑀳𑀦𑁆𑀢𑀁 𑀧𑀸𑀲𑀸𑀡𑀁 𑀉𑀓𑁆𑀔𑀺𑀧𑀦𑁆𑀢𑀲𑁆𑀲 𑀲𑀩𑁆𑀩𑀣𑀸𑀫𑁂𑀦 𑀕𑀳𑀡𑀓𑀸𑀮𑁂 𑀉𑀲𑁆𑀲𑀸𑀳𑀦𑀯𑀺𑀓𑀸𑀭𑁄 𑀯𑀺𑀬 𑀭𑀽𑀧𑀓𑀸𑀬𑀲𑁆𑀲 𑀧𑀭𑀺𑀨𑀦𑁆𑀤𑀦𑀧𑀘𑁆𑀘𑀬𑀪𑀸𑀯𑁂𑀦 𑀉𑀧𑀮𑀩𑁆𑀪𑀫𑀸𑀦𑁄 𑀯𑀺𑀓𑀸𑀭𑁄 𑀓𑀸𑀬𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺. 𑀲𑀸 𑀳𑀺 𑀨𑀦𑁆𑀤𑀫𑀸𑀦𑀓𑀸𑀬𑁂𑀦 𑀅𑀥𑀺𑀧𑁆𑀧𑀸𑀬𑀁 𑀯𑀺𑀜𑁆𑀜𑀸𑀧𑁂𑀢𑀺. 𑀦 𑀳𑀺 𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀯𑀺𑀓𑀸𑀭𑀭𑀳𑀺𑀢𑁂𑀲𑀼 𑀭𑀼𑀓𑁆𑀔𑀘𑀮𑀦𑀸𑀤𑀻𑀲𑀼 ‘‘𑀇𑀤𑀫𑁂𑀲 𑀓𑀸𑀭𑁂𑀢𑀻’’𑀢𑀺 𑀅𑀥𑀺𑀧𑁆𑀧𑀸𑀬𑀕𑁆𑀕𑀳𑀡𑀁 𑀤𑀺𑀝𑁆𑀞𑀦𑁆𑀢𑀺. 𑀳𑀢𑁆𑀣𑀘𑀮𑀦𑀸𑀤𑀻𑀲𑀼 𑀘 𑀨𑀦𑁆𑀤𑀫𑀸𑀦𑀓𑀸𑀬𑀕𑁆𑀕𑀳𑀡𑀸𑀦𑀦𑁆𑀢𑀭𑀁 𑀅𑀯𑀺𑀜𑁆𑀜𑀸𑀬𑀫𑀸𑀦𑀦𑁆𑀢𑀭𑁂𑀳𑀺 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀚𑀯𑀦𑁂𑀳𑀺 𑀕𑀬𑁆𑀳𑀫𑀸𑀦𑀢𑁆𑀢𑀸 𑀲𑀬𑀜𑁆𑀘 𑀓𑀸𑀬𑁂𑀦 𑀯𑀺𑀜𑁆𑀜𑀸𑀬𑀢𑀺.
+
+𑀓𑀣𑀁 𑀧𑀦 𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀯𑀲𑁂𑀦 𑀳𑀢𑁆𑀣𑀘𑀮𑀦𑀸𑀤𑀬𑁄 𑀳𑁄𑀦𑁆𑀢𑀻𑀢𑀺? 𑀯𑀼𑀘𑁆𑀘𑀢𑁂 – 𑀏𑀓𑀸𑀯𑀚𑁆𑀚𑀦𑀯𑀻𑀣𑀺𑀬𑀁 𑀲𑀢𑁆𑀢𑀲𑀼 𑀚𑀯𑀦𑁂𑀲𑀼 𑀲𑀢𑁆𑀢𑀫𑀚𑀯𑀦𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀯𑀸𑀬𑁄𑀥𑀸𑀢𑀼 𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀯𑀺𑀓𑀸𑀭𑀲𑀳𑀺𑀢𑀸𑀯 𑀧𑀞𑀫𑀚𑀯𑀦𑀸𑀤𑀺𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀳𑀺 𑀯𑀸𑀬𑁄𑀥𑀸𑀢𑀽𑀳𑀺 𑀮𑀤𑁆𑀥𑁄𑀧𑀢𑁆𑀣𑀫𑁆𑀪𑀸 𑀤𑁂𑀲𑀦𑁆𑀢𑀭𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀳𑁂𑀢𑀼𑀪𑀸𑀯𑁂𑀦 𑀘𑀮𑀬𑀢𑀺 𑀘𑀺𑀢𑁆𑀢𑀚𑀁, 𑀧𑀼𑀭𑀺𑀫𑀚𑀯𑀦𑀸𑀤𑀺𑀲𑀫𑁆𑀪𑀽𑀢𑀸 𑀧𑀦 𑀲𑀦𑁆𑀣𑀫𑁆𑀪𑀦𑀲𑀦𑁆𑀥𑀸𑀭𑀡𑀫𑀢𑁆𑀢𑀓𑀭𑀸 𑀢𑀲𑁆𑀲 𑀉𑀧𑀓𑀸𑀭𑀸𑀬 𑀳𑁄𑀦𑁆𑀢𑀻𑀢𑀺. 𑀬𑀣𑀸 𑀳𑀺 𑀲𑀢𑁆𑀢𑀳𑀺 𑀬𑀼𑀕𑁂𑀳𑀺 𑀆𑀓𑀟𑁆𑀠𑀺𑀢𑀩𑁆𑀩𑀲𑀓𑀝𑁂 𑀲𑀢𑁆𑀢𑀫𑀬𑀼𑀕𑀬𑀼𑀢𑁆𑀢𑀸𑀬𑁂𑀯 𑀕𑁄𑀡𑀸 𑀳𑁂𑀝𑁆𑀞𑀸 𑀙𑀲𑀼 𑀬𑀼𑀕𑁂𑀲𑀼 𑀬𑀼𑀢𑁆𑀢𑀕𑁄𑀡𑁂𑀳𑀺 𑀮𑀤𑁆𑀥𑀽𑀧𑀢𑁆𑀣𑀫𑁆𑀪𑀸 𑀲𑀓𑀝𑀁 𑀘𑀸𑀮𑁂𑀦𑁆𑀢𑀺, 𑀧𑀞𑀫𑀬𑀼𑀕𑀸𑀤𑀺𑀬𑀼𑀢𑁆𑀢𑀸 𑀧𑀦 𑀉𑀧𑀢𑁆𑀣𑀫𑁆𑀪𑀦𑀲𑀦𑁆𑀥𑀸𑀭𑀡𑀫𑀢𑁆𑀢𑀫𑁂𑀯 𑀲𑀸𑀥𑁂𑀦𑁆𑀢𑀸 𑀢𑁂𑀲𑀁 𑀉𑀧𑀓𑀸𑀭𑀸𑀬 𑀳𑁄𑀦𑁆𑀢𑀺, 𑀏𑀯𑀁𑀲𑀫𑁆𑀧𑀤𑀫𑀺𑀤𑀁 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀁.
+
+𑀤𑁂𑀲𑀦𑁆𑀢𑀭𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀬𑁂𑀯 𑀘𑁂𑀢𑁆𑀣 𑀘𑀮𑀦𑀁 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀤𑁂𑀲𑀢𑁄 𑀓𑁂𑀲𑀕𑁆𑀕𑀫𑀢𑁆𑀢𑀫𑁆𑀧𑀺 𑀥𑀫𑁆𑀫𑀸𑀦𑀁 𑀲𑀗𑁆𑀓𑀫𑀦𑀸𑀪𑀸𑀯𑀢𑁄. 𑀇𑀢𑀭𑀣𑀸 𑀦𑁂𑀲𑀁 𑀅𑀩𑁆𑀬𑀸𑀧𑀸𑀭𑀓𑀢𑀸, 𑀔𑀡𑀺𑀓𑀢𑀸 𑀘 𑀦 𑀲𑀺𑀬𑀸. 𑀤𑁂𑀲𑀦𑁆𑀢𑀭𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀳𑁂𑀢𑀼𑀪𑀸𑀯𑁄𑀢𑀺 𑀘 𑀬𑀣𑀸 𑀅𑀢𑁆𑀢𑀦𑀸 𑀲𑀳𑀚𑀭𑀽𑀧𑀸𑀦𑀺 𑀳𑁂𑀝𑁆𑀞𑀺𑀫𑀚𑀯𑀦𑀲𑀫𑀼𑀝𑁆𑀞𑀺𑀢𑀭𑀽𑀧𑁂𑀳𑀺 𑀧𑀢𑀺𑀝𑁆𑀞𑀺𑀢𑀝𑁆𑀞𑀸𑀦𑀢𑁄 𑀅𑀜𑁆𑀜𑀢𑁆𑀣 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑁆𑀢𑀺, 𑀏𑀯𑀁 𑀢𑁂𑀳𑀺 𑀲𑀳 𑀢𑀢𑁆𑀣 𑀉𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀬𑁂𑀯𑀸𑀢𑀺 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀁, 𑀏𑀢𑁆𑀣 𑀧𑀦 𑀘𑀺𑀢𑁆𑀢𑀚𑁂 𑀘𑀮𑀺𑀢𑁂 𑀢𑀁𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑁂𑀦 𑀇𑀢𑀭𑀫𑁆𑀧𑀺 𑀘𑀮𑀢𑀺 𑀦𑀤𑀻𑀲𑁄𑀢𑁂 𑀧𑀓𑁆𑀔𑀺𑀢𑁆𑀢𑀲𑀼𑀓𑁆𑀔𑀕𑁄𑀫𑀬𑀧𑀺𑀡𑁆𑀟𑀁 𑀯𑀺𑀬. 𑀢𑀣𑀸 𑀘𑀮𑀬𑀺𑀢𑀼𑀁 𑀅𑀲𑀓𑁆𑀓𑁄𑀦𑁆𑀢𑀺 𑀬𑁄𑀧𑀺 𑀧𑀞𑀫𑀚𑀯𑀦𑀸𑀤𑀺𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀯𑀸𑀬𑁄𑀥𑀸𑀢𑀼𑀬𑁄 𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀯𑀺𑀓𑀸𑀭𑀲𑀳𑀺𑀢𑀸𑀬𑁂𑀯 𑀬𑁂𑀦 𑀤𑀺𑀲𑀸𑀪𑀸𑀕𑁂𑀦 𑀅𑀬𑀁 𑀅𑀪𑀺𑀓𑁆𑀓𑀫𑀸𑀤𑀻𑀦𑀺 𑀧𑀯𑀢𑁆𑀢𑁂𑀢𑀼𑀓𑀸𑀫𑁄, 𑀢𑀤𑀪𑀺𑀫𑀼𑀔𑀪𑀸𑀯𑀯𑀺𑀓𑀸𑀭𑀲𑀫𑁆𑀪𑀯𑀢𑁄. 𑀏𑀯𑀜𑁆𑀘 𑀓𑀢𑁆𑀯𑀸 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀸𑀯𑀚𑁆𑀚𑀦𑀲𑁆𑀲𑀧𑀺 𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀧𑀓𑀢𑁆𑀢𑀁 𑀯𑀓𑁆𑀔𑀢𑀺. 𑀯𑀘𑀻𑀪𑁂𑀤𑀓𑀭𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀧𑀣𑀯𑀻𑀥𑀸𑀢𑀼𑀬𑀸 𑀅𑀓𑁆𑀔𑀭𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀝𑁆𑀞𑀸𑀦𑀕𑀢𑀉𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀭𑀽𑀧𑁂𑀳𑀺 𑀲𑀳 𑀖𑀝𑁆𑀝𑀦𑀧𑀘𑁆𑀘𑀬𑀪𑀽𑀢𑁄 𑀏𑀓𑁄 𑀯𑀺𑀓𑀸𑀭𑁄 𑀯𑀘𑀻𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺. 𑀬𑀁 𑀧𑀦𑁂𑀢𑁆𑀣 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁, 𑀢𑀁 𑀓𑀸𑀬𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀬𑀁 𑀯𑀼𑀢𑁆𑀢𑀦𑀬𑁂𑀦 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀁.
+
+𑀅𑀬𑀁 𑀧𑀦 𑀯𑀺𑀲𑁂𑀲𑁄 – 𑀬𑀣𑀸 𑀢𑀢𑁆𑀣 ‘‘𑀨𑀦𑁆𑀤𑀫𑀸𑀦𑀓𑀸𑀬𑀕𑁆𑀕𑀳𑀡𑀸𑀦𑀦𑁆𑀢𑀭’’𑀦𑁆𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁, 𑀏𑀯𑀫𑀺𑀥 ‘‘𑀲𑀼𑀬𑁆𑀬𑀫𑀸𑀦𑀲𑀤𑁆𑀤𑀲𑀯𑀦𑀸𑀦𑀦𑁆𑀢𑀭’’𑀦𑁆𑀢𑀺 𑀬𑁄𑀚𑁂𑀢𑀩𑁆𑀩𑀁. 𑀇𑀥 𑀘 𑀲𑀦𑁆𑀣𑀫𑁆𑀪𑀦𑀸𑀤𑀻𑀦𑀁 𑀅𑀪𑀸𑀯𑀢𑁄 𑀲𑀢𑁆𑀢𑀫𑀚𑀯𑀦𑀲𑀫𑀼𑀝𑁆𑀞𑀺𑀢𑀸𑀢𑁆𑀬𑀸𑀤𑀺𑀦𑀬𑁄 𑀦 𑀮𑀩𑁆𑀪𑀢𑀺. 𑀖𑀝𑁆𑀝𑀦𑁂𑀦 𑀳𑀺 𑀲𑀤𑁆𑀥𑀺𑀁𑀬𑁂𑀯 𑀲𑀤𑁆𑀤𑁄 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀢𑀺. 𑀖𑀝𑁆𑀝𑀦𑀜𑁆𑀘 𑀧𑀞𑀫𑀚𑀯𑀦𑀸𑀤𑀻𑀲𑀼𑀧𑀺 𑀮𑀩𑁆𑀪𑀢𑁂𑀯. 𑀏𑀢𑁆𑀣 𑀘 𑀬𑀣𑀸 𑀉𑀲𑁆𑀲𑀸𑀧𑁂𑀢𑁆𑀯𑀸 𑀩𑀤𑁆𑀥𑀕𑁄𑀲𑀻𑀲𑀢𑀸𑀮𑀧𑀡𑁆𑀡𑀸𑀤𑀺𑀭𑀽𑀧𑀸𑀦𑀺 𑀤𑀺𑀲𑁆𑀯𑀸 𑀢𑀤𑀦𑀦𑁆𑀢𑀭𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀸𑀬 𑀅𑀯𑀺𑀜𑁆𑀜𑀸𑀬𑀫𑀸𑀦𑀦𑁆𑀢𑀭𑀸𑀬 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀯𑀻𑀣𑀺𑀬𑀸 𑀕𑁄𑀲𑀻𑀲𑀸𑀤𑀻𑀦𑀁 𑀉𑀤𑀓𑀲𑀳𑀘𑀸𑀭𑀺𑀢𑀧𑁆𑀧𑀓𑀸𑀭𑀁 𑀲𑀜𑁆𑀜𑀸𑀡𑀁 𑀕𑀳𑁂𑀢𑁆𑀯𑀸 𑀉𑀤𑀓𑀕𑁆𑀕𑀳𑀡𑀁 𑀳𑁄𑀢𑀺, 𑀏𑀯𑀁 𑀯𑀺𑀧𑁆𑀨𑀦𑁆𑀤𑀫𑀸𑀦𑀲𑀫𑀼𑀘𑁆𑀘𑀸𑀭𑀺𑀬𑀫𑀸𑀦𑀓𑀸𑀬𑀲𑀤𑁆𑀤𑁂 𑀕𑀳𑁂𑀢𑁆𑀯𑀸 𑀢𑀤𑀦𑀦𑁆𑀢𑀭𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀸𑀬 𑀅𑀯𑀺𑀜𑁆𑀜𑀸𑀬𑀫𑀸𑀦𑀦𑁆𑀢𑀭𑀸𑀬 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀯𑀻𑀣𑀺𑀬𑀸 𑀧𑀼𑀭𑀺𑀫𑀲𑀺𑀤𑁆𑀥𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑀽𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑀸𑀬 𑀲𑀸𑀥𑀺𑀧𑁆𑀧𑀸𑀬𑀯𑀺𑀓𑀸𑀭𑀕𑁆𑀕𑀳𑀡𑀁 𑀳𑁄𑀢𑀻𑀢𑀺 𑀅𑀬𑀁 𑀤𑁆𑀯𑀺𑀦𑁆𑀦𑀁 𑀲𑀸𑀥𑀸𑀭𑀡𑀸 𑀉𑀧𑀫𑀸.
+
+14\. 𑀮𑀳𑀼𑀪𑀸𑀯𑁄 **𑀮𑀳𑀼𑀢𑀸**. 𑀫𑀼𑀤𑀼𑀪𑀸𑀯𑁄 **𑀫𑀼𑀤𑀼𑀢𑀸**. 𑀓𑀫𑁆𑀫𑀜𑁆𑀜𑀪𑀸𑀯𑁄 **𑀓𑀫𑁆𑀫𑀜𑁆𑀜𑀢𑀸**. 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀜𑁆𑀘𑁂𑀢𑀸 𑀅𑀭𑁄𑀕𑀺𑀦𑁄 𑀯𑀺𑀬 𑀭𑀽𑀧𑀸𑀦𑀁 𑀅𑀕𑀭𑀼𑀢𑀸 𑀲𑀼𑀧𑀭𑀺𑀫𑀤𑁆𑀤𑀺𑀢𑀘𑀫𑁆𑀫𑀲𑁆𑀲 𑀯𑀺𑀬 𑀅𑀓𑀣𑀺𑀦𑀢𑀸 𑀲𑀼𑀥𑀦𑁆𑀢𑀲𑀼𑀯𑀡𑁆𑀡𑀲𑁆𑀲 𑀯𑀺𑀬 𑀲𑀭𑀻𑀭𑀓𑀺𑀭𑀺𑀬𑀸𑀦𑀁 𑀅𑀦𑀼𑀓𑀽𑀮𑀪𑀸𑀯𑁄𑀢𑀺 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀁. 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁 𑀅𑀯𑀺𑀚𑀳𑀦𑁆𑀢𑀲𑁆𑀲𑀧𑀺 𑀳𑀺 𑀮𑀳𑀼𑀢𑀸𑀤𑀺𑀢𑁆𑀢𑀬𑀲𑁆𑀲 𑀢𑀁𑀢𑀁𑀯𑀺𑀓𑀸𑀭𑀸𑀥𑀺𑀓𑀭𑀽𑀧𑁂𑀳𑀺 𑀦𑀸𑀦𑀢𑁆𑀢𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺, 𑀤𑀦𑁆𑀥𑀢𑁆𑀢𑀓𑀭𑀥𑀸𑀢𑀼𑀓𑁆𑀔𑁄𑀪𑀧𑁆𑀧𑀝𑀺𑀧𑀓𑁆𑀔𑀧𑀘𑁆𑀘𑀬𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑁄 𑀳𑀺 𑀭𑀽𑀧𑀯𑀺𑀓𑀸𑀭𑁄 𑀮𑀳𑀼𑀢𑀸. 𑀣𑀤𑁆𑀥𑀢𑁆𑀢𑀓𑀭𑀥𑀸𑀢𑀼𑀓𑁆𑀔𑁄𑀪𑀧𑁆𑀧𑀝𑀺𑀧𑀓𑁆𑀔𑀧𑀘𑁆𑀘𑀬𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑁄 𑀫𑀼𑀤𑀼𑀢𑀸. 𑀲𑀭𑀻𑀭𑀓𑀺𑀭𑀺𑀬𑀸𑀦𑀁 𑀅𑀦𑀦𑀼𑀓𑀽𑀮𑀪𑀸𑀯𑀓𑀭𑀥𑀸𑀢𑀼𑀓𑁆𑀔𑁄𑀪𑀧𑁆𑀧𑀝𑀺𑀧𑀓𑁆𑀔𑀧𑀘𑁆𑀘𑀬𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑁄 𑀓𑀫𑁆𑀫𑀜𑁆𑀜𑀢𑀸𑀢𑀺.
+
+15\. 𑀉𑀧𑀘𑀬𑀦𑀁 **𑀉𑀧𑀘𑀬𑁄,** 𑀧𑀞𑀫𑀘𑀬𑁄𑀢𑁆𑀬𑀢𑁆𑀣𑁄 ‘‘𑀉𑀧𑀜𑁆𑀜𑀢𑁆𑀢’’𑀦𑁆𑀢𑁆𑀬𑀸𑀤𑀻𑀲𑀼 𑀯𑀺𑀬 𑀉𑀧-𑀲𑀤𑁆𑀤𑀲𑁆𑀲 𑀧𑀞𑀫𑀢𑁆𑀣𑀚𑁄𑀢𑀦𑀢𑁄. 𑀲𑀦𑁆𑀢𑀸𑀦𑁄 **𑀲𑀦𑁆𑀢𑀢𑀺,** 𑀧𑀩𑀦𑁆𑀥𑁄𑀢𑁆𑀬𑀢𑁆𑀣𑁄. 𑀢𑀢𑁆𑀣 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀢𑁄 𑀧𑀝𑁆𑀞𑀸𑀬 𑀬𑀸𑀯 𑀘𑀓𑁆𑀔𑀸𑀤𑀺𑀤𑀲𑀓𑀸𑀦𑀁 𑀉𑀧𑁆𑀧𑀢𑁆𑀢𑀺, 𑀏𑀢𑁆𑀣𑀦𑁆𑀢𑀭𑁂 𑀭𑀽𑀧𑀼𑀧𑁆𑀧𑀸𑀤𑁄 𑀉𑀧𑀘𑀬𑁄 𑀦𑀸𑀫. 𑀢𑀢𑁄 𑀧𑀭𑀁 𑀲𑀦𑁆𑀢𑀢𑀺 𑀦𑀸𑀫. 𑀬𑀣𑀸𑀲𑀓𑀁 𑀔𑀡𑀫𑀢𑁆𑀢𑀝𑁆𑀞𑀸𑀬𑀻𑀦𑀁 𑀭𑀽𑀧𑀸𑀦𑀁 𑀦𑀺𑀭𑁄𑀥𑀸𑀪𑀺𑀫𑀼𑀔𑀪𑀸𑀯𑀯𑀲𑁂𑀦 𑀚𑀻𑀭𑀡𑀁 𑀚𑀭𑀸, 𑀲𑀸𑀬𑁂𑀯 **𑀚𑀭𑀢𑀸,** 𑀦𑀺𑀘𑁆𑀘𑀥𑀼𑀯𑀪𑀸𑀯𑁂𑀦 𑀦 𑀇𑀘𑁆𑀘𑀁 𑀅𑀦𑀼𑀧𑀕𑀦𑁆𑀢𑀩𑁆𑀩𑀦𑁆𑀢𑀺 𑀅𑀦𑀺𑀘𑁆𑀘𑀁, 𑀢𑀲𑁆𑀲 𑀪𑀸𑀯𑁄 **𑀅𑀦𑀺𑀘𑁆𑀘𑀢𑀸,** 𑀭𑀽𑀧𑀧𑀭𑀺𑀪𑁂𑀤𑁄. **𑀮𑀓𑁆𑀔𑀡𑀭𑀽𑀧𑀁 𑀦𑀸𑀫** 𑀥𑀫𑁆𑀫𑀸𑀦𑀁 𑀢𑀁𑀢𑀁𑀅𑀯𑀢𑁆𑀣𑀸𑀯𑀲𑁂𑀦 𑀮𑀓𑁆𑀔𑀡𑀳𑁂𑀢𑀼𑀢𑁆𑀢𑀸.
+
+16\. **𑀚𑀸𑀢𑀺𑀭𑀽𑀧𑀫𑁂𑀯𑀸**𑀢𑀺 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀢𑁄 𑀧𑀝𑁆𑀞𑀸𑀬 𑀭𑀽𑀧𑀸𑀦𑀁 𑀔𑀡𑁂 𑀔𑀡𑁂 𑀉𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀪𑀸𑀯𑀢𑁄 𑀚𑀸𑀢𑀺𑀲𑀗𑁆𑀔𑀸𑀢𑀁 𑀭𑀽𑀧𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀪𑀸𑀯𑁂𑀦 𑀘𑀢𑀼𑀲𑀦𑁆𑀢𑀢𑀺𑀭𑀽𑀧𑀧𑁆𑀧𑀝𑀺𑀩𑀤𑁆𑀥𑀯𑀼𑀢𑁆𑀢𑀺𑀢𑁆𑀢𑀸 𑀭𑀽𑀧𑀲𑀫𑁆𑀫𑀢𑀜𑁆𑀘 𑀚𑀸𑀢𑀺𑀭𑀽𑀧𑀫𑁂𑀯 𑀉𑀧𑀘𑀬𑀲𑀦𑁆𑀢𑀢𑀺𑀪𑀸𑀯𑁂𑀦 𑀧𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀞𑀫𑀼𑀧𑀭𑀺𑀦𑀺𑀘𑁆𑀘𑀢𑁆𑀢𑀲𑀗𑁆𑀔𑀸𑀢𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀆𑀓𑀸𑀭𑀪𑁂𑀤𑀢𑁄 𑀯𑁂𑀦𑁂𑀬𑁆𑀬𑀯𑀲𑁂𑀦 ‘‘𑀉𑀧𑀘𑀬𑁄 𑀲𑀦𑁆𑀢𑀢𑀻’’𑀢𑀺 (𑀥. 𑀲. 642) 𑀯𑀺𑀪𑀚𑀺𑀢𑁆𑀯𑀸 𑀯𑀼𑀢𑁆𑀢𑀢𑁆𑀢𑀸. 𑀏𑀯𑀜𑁆𑀘 𑀓𑀢𑁆𑀯𑀸 𑀢𑀸𑀲𑀁 𑀦𑀺𑀤𑁆𑀤𑁂𑀲𑁂 𑀅𑀢𑁆𑀣𑀢𑁄 𑀅𑀪𑁂𑀤𑀁 𑀤𑀲𑁆𑀲𑁂𑀢𑀼𑀁 ‘‘𑀬𑁄 𑀆𑀬𑀢𑀦𑀸𑀦𑀁 𑀆𑀘𑀬𑁄, 𑀲𑁄 𑀭𑀽𑀧𑀲𑁆𑀲 𑀉𑀧𑀘𑀬𑁄. 𑀬𑁄 𑀭𑀽𑀧𑀲𑁆𑀲 𑀉𑀧𑀘𑀬𑁄, 𑀲𑀸 𑀭𑀽𑀧𑀲𑁆𑀲 𑀲𑀦𑁆𑀢𑀢𑀻’’𑀢𑀺 (𑀥. 𑀲. 641-642) 𑀯𑀼𑀢𑁆𑀢𑀁. **𑀏𑀓𑀸𑀤𑀲𑀯𑀺𑀥𑀫𑁆𑀧𑀻**𑀢𑀺 𑀲𑀪𑀸𑀕𑀲𑀗𑁆𑀕𑀳𑀯𑀲𑁂𑀦 𑀏𑀓𑀸𑀤𑀲𑀧𑁆𑀧𑀓𑀸𑀭𑀫𑁆𑀧𑀺.
+
+17\. 𑀘𑀢𑁆𑀢𑀸𑀭𑁄 𑀪𑀽𑀢𑀸, 𑀧𑀜𑁆𑀘 𑀧𑀲𑀸𑀤𑀸, 𑀘𑀢𑁆𑀢𑀸𑀭𑁄 𑀯𑀺𑀲𑀬𑀸, 𑀤𑀼𑀯𑀺𑀥𑁄 𑀪𑀸𑀯𑁄, 𑀳𑀤𑀬𑀭𑀽𑀧𑀫𑀺𑀘𑁆𑀘𑀧𑀺 𑀇𑀤𑀁 𑀚𑀻𑀯𑀺𑀢𑀸𑀳𑀸𑀭𑀭𑀽𑀧𑁂𑀳𑀺 𑀤𑁆𑀯𑀻𑀳𑀺 𑀲𑀳 𑀅𑀝𑁆𑀞𑀸𑀭𑀲𑀯𑀺𑀥𑀁, 𑀢𑀣𑀸 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁄 𑀘 𑀤𑀼𑀯𑀺𑀥𑀸 𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺, 𑀢𑀺𑀯𑀺𑀥𑁄 𑀯𑀺𑀓𑀸𑀭𑁄, 𑀘𑀢𑀼𑀩𑁆𑀩𑀺𑀥𑀁 𑀮𑀓𑁆𑀔𑀡𑀦𑁆𑀢𑀺 𑀭𑀽𑀧𑀸𑀦𑀁 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑀯𑀺𑀓𑀸𑀭𑀸𑀤𑀺𑀪𑀸𑀯𑀁 𑀯𑀺𑀦𑀸 𑀯𑀺𑀲𑀼𑀁 𑀧𑀘𑁆𑀘𑀬𑁂𑀳𑀺 𑀅𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑁆𑀢𑀸 𑀇𑀫𑁂 **𑀅𑀦𑀺𑀧𑁆𑀨𑀦𑁆𑀦𑀸** 𑀤𑀲 𑀘𑁂𑀢𑀺 𑀅𑀝𑁆𑀞𑀯𑀻𑀲𑀢𑀺𑀯𑀺𑀥𑀁 𑀪𑀯𑁂.
+
+*𑀭𑀽𑀧𑀲𑀫𑀼𑀤𑁆𑀤𑁂𑀲𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+#### 𑀭𑀽𑀧𑀯𑀺𑀪𑀸𑀕𑀯𑀡𑁆𑀡𑀦𑀸
+
+18\. 𑀇𑀤𑀸𑀦𑀺 𑀬𑀣𑀸𑀉𑀤𑁆𑀤𑀺𑀝𑁆𑀞𑀭𑀽𑀧𑀸𑀦𑀁 𑀏𑀓𑀯𑀺𑀥𑀸𑀤𑀺𑀦𑀬𑀤𑀲𑁆𑀲𑀦𑀢𑁆𑀣𑀁 **‘‘𑀲𑀩𑁆𑀩𑀜𑁆𑀘 𑀧𑀦𑁂𑀢’’**𑀦𑁆𑀢𑁆𑀬𑀸𑀤𑀺 𑀯𑀼𑀢𑁆𑀢𑀁. 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑁆𑀲 𑀅𑀮𑁄𑀪𑀸𑀤𑀺𑀳𑁂𑀢𑀼𑀦𑁄 𑀅𑀪𑀸𑀯𑀸 **𑀅𑀳𑁂𑀢𑀼𑀓𑀁**. 𑀬𑀣𑀸𑀲𑀓𑀁 𑀧𑀘𑁆𑀘𑀬𑀯𑀦𑁆𑀢𑀢𑀸𑀬 **𑀲𑀧𑁆𑀧𑀘𑁆𑀘𑀬𑀁**. 𑀅𑀢𑁆𑀢𑀸𑀦𑀁 𑀆𑀭𑀩𑁆𑀪 𑀧𑀯𑀢𑁆𑀢𑁂𑀳𑀺 𑀓𑀸𑀫𑀸𑀲𑀯𑀸𑀤𑀻𑀳𑀺 𑀲𑀳𑀺𑀢𑀢𑁆𑀢𑀸 **𑀲𑀸𑀲𑀯𑀁**. 𑀧𑀘𑁆𑀘𑀬𑁂𑀳𑀺 𑀅𑀪𑀺𑀲𑀗𑁆𑀔𑀢𑀢𑁆𑀢𑀸 **𑀲𑀗𑁆𑀔𑀢𑀁**. 𑀉𑀧𑀸𑀤𑀸𑀦𑀓𑁆𑀔𑀦𑁆𑀥𑀲𑀗𑁆𑀔𑀸𑀢𑁂 𑀮𑁄𑀓𑁂 𑀦𑀺𑀬𑀼𑀢𑁆𑀢𑀢𑀸𑀬 **𑀮𑁄𑀓𑀺𑀬𑀁**. 𑀓𑀸𑀫𑀢𑀡𑁆𑀳𑀸𑀬 𑀅𑀯𑀘𑀭𑀺𑀢𑀢𑁆𑀢𑀸 **𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁**. 𑀅𑀭𑀽𑀧𑀥𑀫𑁆𑀫𑀸𑀦𑀁 𑀯𑀺𑀬 𑀓𑀲𑁆𑀲𑀘𑀺 𑀆𑀭𑀫𑁆𑀫𑀡𑀲𑁆𑀲 𑀅𑀕𑁆𑀕𑀳𑀡𑀢𑁄 𑀦𑀸𑀲𑁆𑀲 𑀆𑀭𑀫𑁆𑀫𑀡𑀦𑁆𑀢𑀺 **𑀅𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑀁**. 𑀢𑀤𑀗𑁆𑀕𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀢𑀸𑀪𑀸𑀯𑀢𑁄 **𑀅𑀧𑁆𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀁**. **𑀇𑀢𑀺**-𑀲𑀤𑁆𑀤𑁄 𑀧𑀓𑀸𑀭𑀢𑁆𑀣𑁄, 𑀢𑁂𑀦 ‘‘𑀅𑀩𑁆𑀬𑀸𑀓𑀢’’𑀦𑁆𑀢𑁆𑀬𑀸𑀤𑀺𑀓𑀁 𑀲𑀩𑁆𑀩𑀁 𑀏𑀓𑀯𑀺𑀥𑀦𑀬𑀁 𑀲𑀗𑁆𑀕𑀡𑁆𑀳𑀸𑀢𑀺.
+
+19\. **𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀺𑀓𑀭𑀽𑀧𑀁** 𑀅𑀢𑁆𑀢𑀪𑀸𑀯𑀲𑀗𑁆𑀔𑀸𑀢𑀁 𑀅𑀢𑁆𑀢𑀸𑀦𑀁 𑀅𑀥𑀺𑀓𑀺𑀘𑁆𑀘 𑀉𑀤𑁆𑀤𑀺𑀲𑁆𑀲 𑀧𑀯𑀢𑁆𑀢𑀢𑁆𑀢𑀸. 𑀓𑀸𑀫𑀁 𑀅𑀜𑁆𑀜𑁂𑀧𑀺 𑀳𑀺 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀲𑀫𑁆𑀪𑀽𑀢𑀸 𑀅𑀢𑁆𑀣𑀺, 𑀭𑀼𑀴𑁆𑀳𑀻𑀯𑀲𑁂𑀦 𑀧𑀦 𑀘𑀓𑁆𑀔𑀸𑀤𑀺𑀓𑀁𑀬𑁂𑀯 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀺𑀓𑀁. 𑀅𑀣 𑀯𑀸 ‘‘𑀬𑀤𑀺 𑀫𑀬𑀁 𑀦 𑀳𑁄𑀫, 𑀢𑁆𑀯𑀁 𑀓𑀝𑁆𑀞𑀓𑀮𑀺𑀗𑁆𑀕𑀭𑀽𑀧𑀫𑁄 𑀪𑀯𑀺𑀲𑁆𑀲𑀲𑀻’’𑀢𑀺 𑀯𑀤𑀦𑁆𑀢𑀸 𑀯𑀺𑀬 𑀅𑀢𑁆𑀢𑀪𑀸𑀯𑀲𑁆𑀲 𑀲𑀸𑀢𑀺𑀲𑀬𑀁 𑀉𑀧𑀓𑀸𑀭𑀢𑁆𑀢𑀸 𑀘𑀓𑁆𑀔𑀸𑀤𑀻𑀦𑁂𑀯 𑀯𑀺𑀲𑁂𑀲𑀢𑁄 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀺𑀓𑀸𑀦𑀺 𑀦𑀸𑀫. 𑀅𑀢𑁆𑀢𑀲𑀗𑁆𑀔𑀸𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 𑀅𑀥𑀺𑀓𑀺𑀘𑁆𑀘 𑀢𑀲𑁆𑀲 𑀤𑁆𑀯𑀸𑀭𑀪𑀸𑀯𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀢𑀻𑀢𑀺 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁, 𑀢𑀤𑁂𑀯 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀺𑀓𑀁. 𑀢𑀢𑁄 𑀩𑀳𑀺𑀪𑀽𑀢𑀢𑁆𑀢𑀸 𑀇𑀢𑀭𑀁 𑀢𑁂𑀯𑀻𑀲𑀢𑀺𑀯𑀺𑀥𑀁 **𑀩𑀸𑀳𑀺𑀭𑀭𑀽𑀧𑀁**.
+
+20\. 𑀇𑀢𑀭𑀁 𑀩𑀸𑀯𑀻𑀲𑀢𑀺𑀯𑀺𑀥𑀁 **𑀅𑀯𑀢𑁆𑀣𑀼𑀭𑀽𑀧𑀁**.
+
+22\. **𑀅𑀝𑁆𑀞𑀯𑀺𑀥𑀫𑁆𑀧𑀺** **𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀭𑀽𑀧𑀁** 𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑁂𑀲𑀼 𑀮𑀺𑀗𑁆𑀕𑀸𑀤𑀻𑀲𑀼 𑀲𑀳𑀚𑀭𑀽𑀧𑀧𑀭𑀺𑀧𑀸𑀮𑀦𑁂 𑀘 𑀆𑀥𑀺𑀧𑀘𑁆𑀘𑀬𑁄𑀕𑀢𑁄. 𑀧𑀲𑀸𑀤𑀭𑀽𑀧𑀲𑁆𑀲 𑀳𑀺 𑀧𑀜𑁆𑀘𑀯𑀺𑀥𑀲𑁆𑀲 𑀘𑀓𑁆𑀔𑀼𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀤𑀻𑀲𑀼 𑀆𑀥𑀺𑀧𑀘𑁆𑀘𑀁 𑀅𑀢𑁆𑀢𑀦𑁄 𑀧𑀝𑀼𑀫𑀦𑁆𑀤𑀸𑀤𑀺𑀪𑀸𑀯𑁂𑀦 𑀢𑁂𑀲𑀫𑁆𑀧𑀺 𑀧𑀝𑀼𑀫𑀦𑁆𑀤𑀸𑀤𑀺𑀪𑀸𑀯𑀸𑀧𑀸𑀤𑀦𑀢𑁄. 𑀪𑀸𑀯𑀤𑁆𑀯𑀬𑀲𑁆𑀲𑀸𑀧𑀺 𑀇𑀢𑁆𑀣𑀺𑀮𑀺𑀗𑁆𑀕𑀸𑀤𑀻𑀲𑀼 𑀆𑀥𑀺𑀧𑀘𑁆𑀘𑀁 𑀬𑀣𑀸𑀲𑀓𑀁 𑀧𑀘𑁆𑀘𑀬𑁂𑀳𑀺 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀫𑀸𑀦𑀸𑀦𑀫𑁆𑀧𑀺 𑀢𑁂𑀲𑀁 𑀬𑁂𑀪𑀼𑀬𑁆𑀬𑁂𑀦 𑀲𑀪𑀸𑀯𑀓𑀲𑀦𑁆𑀢𑀸𑀦𑁂𑀬𑁂𑀯 𑀢𑀁𑀢𑀤𑀸𑀓𑀸𑀭𑁂𑀦 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑀢𑁄, 𑀦 𑀧𑀦 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀧𑀘𑁆𑀘𑀬𑀪𑀸𑀯𑀢𑁄. 𑀚𑀻𑀯𑀺𑀢𑀲𑁆𑀲 𑀘 𑀓𑀫𑁆𑀫𑀚𑀧𑀭𑀺𑀧𑀸𑀮𑀦𑁂 𑀆𑀥𑀺𑀧𑀘𑁆𑀘𑀁 𑀢𑁂𑀲𑀁 𑀬𑀣𑀸𑀲𑀓𑀁 𑀔𑀡𑀝𑁆𑀞𑀸𑀦𑀲𑁆𑀲 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀧𑁆𑀧𑀝𑀺𑀩𑀤𑁆𑀥𑀢𑁆𑀢𑀸. 𑀲𑀬𑀜𑁆𑀘 𑀅𑀢𑁆𑀢𑀦𑀸 𑀞𑀧𑀺𑀢𑀥𑀫𑁆𑀫𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑁂𑀦𑁂𑀯 𑀧𑀯𑀢𑁆𑀢𑀢𑀺 𑀦𑀸𑀯𑀺𑀓𑁄 𑀯𑀺𑀬.
+
+23\. 𑀯𑀺𑀲𑀬𑀯𑀺𑀲𑀬𑀺𑀪𑀸𑀯𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀯𑀲𑁂𑀦 𑀣𑀽𑀮𑀢𑁆𑀢𑀸 **𑀑𑀴𑀸𑀭𑀺𑀓𑀭𑀽𑀧𑀁**. 𑀢𑀢𑁄𑀬𑁂𑀯 𑀕𑀳𑀡𑀲𑁆𑀲 𑀲𑀼𑀓𑀭𑀢𑁆𑀢𑀸 **𑀲𑀦𑁆𑀢𑀺𑀓𑁂𑀭𑀽𑀧𑀁 𑀆𑀲𑀦𑁆𑀦𑀭𑀽𑀧𑀁** 𑀦𑀸𑀫. 𑀬𑁄 𑀲𑀬𑀁, 𑀦𑀺𑀲𑁆𑀲𑀬𑀯𑀲𑁂𑀦 𑀘 𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀸𑀦𑀁, 𑀅𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀸𑀦𑀜𑁆𑀘 𑀧𑀝𑀺𑀫𑀼𑀔𑀪𑀸𑀯𑁄 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀧𑀢𑀦𑀁, 𑀲𑁄 𑀧𑀝𑀺𑀖𑁄 𑀯𑀺𑀬𑀸𑀢𑀺 𑀧𑀝𑀺𑀖𑁄. 𑀬𑀣𑀸 𑀳𑀺 𑀧𑀝𑀺𑀖𑀸𑀢𑁂 𑀲𑀢𑀺 𑀤𑀼𑀩𑁆𑀩𑀮𑀲𑁆𑀲 𑀘𑀮𑀦𑀁 𑀳𑁄𑀢𑀺, 𑀏𑀯𑀁 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁 𑀧𑀝𑀺𑀫𑀼𑀔𑀪𑀸𑀯𑁂 𑀲𑀢𑀺 𑀅𑀭𑀽𑀧𑀲𑀪𑀸𑀯𑀢𑁆𑀢𑀸 𑀤𑀼𑀩𑁆𑀩𑀮𑀲𑁆𑀲 𑀪𑀯𑀗𑁆𑀕𑀲𑁆𑀲 𑀘𑀮𑀦𑀁 𑀳𑁄𑀢𑀺. 𑀧𑀝𑀺𑀖𑁄 𑀬𑀲𑁆𑀲 𑀅𑀢𑁆𑀣𑀺 𑀢𑀁 **𑀲𑀧𑁆𑀧𑀝𑀺𑀖𑀁**. 𑀢𑀢𑁆𑀣 𑀲𑀬𑀁 𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀺 𑀨𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀲𑁆𑀲, 𑀦𑀺𑀲𑁆𑀲𑀬𑀯𑀲𑁂𑀦 𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀺 𑀖𑀸𑀦𑀚𑀺𑀯𑁆𑀳𑀸𑀓𑀸𑀬𑀕𑀦𑁆𑀥𑀭𑀲𑀸𑀦𑀁, 𑀉𑀪𑀬𑀣𑀸𑀧𑀺 𑀅𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀺 𑀘𑀓𑁆𑀔𑀼𑀲𑁄𑀢𑀭𑀽𑀧𑀲𑀤𑁆𑀤𑀸𑀦𑀦𑁆𑀢𑀺 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀁. 𑀇𑀢𑀭𑀁 𑀲𑁄𑀴𑀲𑀯𑀺𑀥𑀁 𑀑𑀴𑀸𑀭𑀺𑀓𑀢𑀸𑀤𑀺𑀲𑀪𑀸𑀯𑀸𑀪𑀸𑀯𑀢𑁄 **𑀲𑀼𑀔𑀼𑀫𑀭𑀽𑀧𑀸**𑀤𑀺𑀓𑀁.
+
+24\. 𑀓𑀫𑁆𑀫𑀢𑁄 𑀚𑀸𑀢𑀁 𑀅𑀝𑁆𑀞𑀸𑀭𑀲𑀯𑀺𑀥𑀁 **𑀉𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀭𑀽𑀧𑀁** 𑀢𑀡𑁆𑀳𑀸𑀤𑀺𑀝𑁆𑀞𑀻𑀳𑀺 𑀉𑀧𑁂𑀢𑁂𑀦 𑀓𑀫𑁆𑀫𑀼𑀦𑀸 𑀅𑀢𑁆𑀢𑀦𑁄 𑀨𑀮𑀪𑀸𑀯𑁂𑀦 𑀆𑀤𑀺𑀦𑁆𑀦𑀢𑁆𑀢𑀸 𑀕𑀳𑀺𑀢𑀢𑁆𑀢𑀸. 𑀇𑀢𑀭𑀁 𑀅𑀕𑁆𑀕𑀳𑀺𑀢𑀕𑁆𑀕𑀳𑀡𑁂𑀦𑀤𑀲𑀯𑀺𑀥𑀁 **𑀅𑀦𑀼𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀭𑀽𑀧𑀁**.
+
+25\. 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀪𑀸𑀯𑀲𑀗𑁆𑀔𑀸𑀢𑁂𑀦 𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀲𑀳 𑀯𑀢𑁆𑀢𑀢𑀻𑀢𑀺 **𑀲𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀁**. 𑀘𑀓𑁆𑀔𑀼𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀕𑁄𑀘𑀭𑀪𑀸𑀯𑁄 𑀳𑀺 𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀦𑁆𑀢𑀺 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀢𑀲𑁆𑀲 𑀘 𑀭𑀽𑀧𑀸𑀬𑀢𑀦𑀢𑁄 𑀅𑀦𑀜𑁆𑀜𑀢𑁆𑀢𑁂𑀧𑀺 𑀅𑀜𑁆𑀜𑁂𑀳𑀺 𑀥𑀫𑁆𑀫𑁂𑀳𑀺 𑀢𑀁 𑀯𑀺𑀲𑁂𑀲𑁂𑀢𑀼𑀁 𑀅𑀜𑁆𑀜𑀁 𑀯𑀺𑀬 𑀓𑀢𑁆𑀯𑀸 𑀯𑀢𑁆𑀢𑀼𑀁 𑀯𑀝𑁆𑀝𑀢𑀻𑀢𑀺 𑀲𑀳 𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀲𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀦𑁆𑀢𑀺. 𑀥𑀫𑁆𑀫𑀪𑀸𑀯𑀲𑀸𑀫𑀜𑁆𑀜𑁂𑀦 𑀳𑀺 𑀏𑀓𑀻𑀪𑀽𑀢𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀬𑁄 𑀦𑀸𑀦𑀢𑁆𑀢𑀓𑀭𑁄 𑀯𑀺𑀲𑁂𑀲𑁄, 𑀲𑁄 𑀅𑀜𑁆𑀜𑁄 𑀯𑀺𑀬 𑀓𑀢𑁆𑀯𑀸 𑀉𑀧𑀘𑀭𑀺𑀢𑀼𑀁 𑀬𑀼𑀢𑁆𑀢𑁄. 𑀏𑀯𑀜𑁆𑀳𑀺 𑀅𑀢𑁆𑀣𑀯𑀺𑀲𑁂𑀲𑀸𑀯𑀩𑁄𑀥𑁄 𑀳𑁄𑀢𑀺.
+
+26\. **𑀅𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀯𑀲𑁂𑀦𑀸**𑀢𑀺 𑀅𑀢𑁆𑀢𑀸𑀦𑀁 𑀅𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀲𑁆𑀲 𑀕𑁄𑀘𑀭𑀲𑁆𑀲 𑀯𑀲𑁂𑀦, 𑀅𑀢𑁆𑀢𑀦𑀸 𑀯𑀺𑀲𑀬𑀧𑁆𑀧𑀤𑁂𑀲𑀁 𑀯𑀸 𑀅𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀯𑀲𑁂𑀦. 𑀘𑀓𑁆𑀔𑀼𑀲𑁄𑀢𑀸𑀦𑀺 𑀳𑀺 𑀭𑀽𑀧𑀲𑀤𑁆𑀤𑁂𑀳𑀺 𑀅𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀸𑀦𑀺, 𑀲𑀬𑀁 𑀯𑀸 𑀢𑀸𑀦𑀺 𑀅𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀸𑀦𑁂𑀯 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 𑀕𑀡𑁆𑀳𑀦𑁆𑀢𑀺. 𑀢𑁂𑀦𑁂𑀢𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 –
+
+‘‘𑀘𑀓𑁆𑀔𑀼𑀲𑁄𑀢𑀁 𑀧𑀦𑁂𑀢𑁂𑀲𑀼, 𑀳𑁄𑀢𑀸𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀕𑀸𑀳𑀓𑀁; 
+𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀳𑁂𑀢𑀼𑀢𑁆𑀢𑀸, 𑀲𑀦𑁆𑀢𑀭𑀸𑀥𑀺𑀓𑀕𑁄𑀘𑀭𑁂.
+
+‘‘𑀢𑀣𑀸 𑀳𑀺 𑀤𑀽𑀭𑀤𑁂𑀲𑀝𑁆𑀞𑀁, 𑀨𑀮𑀺𑀓𑀸𑀤𑀺𑀢𑀺𑀭𑁄𑀳𑀺𑀢𑀁; 
+𑀫𑀳𑀦𑁆𑀢𑀜𑁆𑀘 𑀦𑀕𑀸𑀤𑀻𑀦𑀁, 𑀯𑀡𑁆𑀡𑀁 𑀘𑀓𑁆𑀔𑀼 𑀉𑀤𑀺𑀓𑁆𑀔𑀢𑀺.
+
+‘‘𑀆𑀓𑀸𑀲𑀸𑀤𑀺𑀕𑀢𑁄 𑀓𑀼𑀘𑁆𑀙𑀺-𑀘𑀫𑁆𑀫𑀸𑀦𑀦𑁆𑀢𑀭𑀺𑀓𑁄𑀧𑀺 𑀘; 
+𑀫𑀳𑀦𑁆𑀢𑁄 𑀘 𑀖𑀡𑁆𑀝𑀸𑀤𑀻𑀦𑀁, 𑀲𑀤𑁆𑀤𑁄 𑀲𑁄𑀢𑀲𑁆𑀲 𑀕𑁄𑀘𑀭𑁄.
+
+‘‘𑀕𑀦𑁆𑀢𑁆𑀯𑀸 𑀯𑀺𑀲𑀬𑀤𑁂𑀲𑀁 𑀢𑀁, 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀕𑀡𑁆𑀳𑀢𑀻𑀢𑀺 𑀘𑁂; 
+𑀅𑀥𑀺𑀝𑁆𑀞𑀸𑀦𑀯𑀺𑀥𑀸𑀦𑁂𑀧𑀺, 𑀢𑀲𑁆𑀲 𑀲𑁄 𑀕𑁄𑀘𑀭𑁄 𑀲𑀺𑀬𑀸.
+
+‘‘𑀪𑀽𑀢𑀧𑁆𑀧𑀩𑀦𑁆𑀥𑀢𑁄 𑀲𑁄 𑀘𑁂, 𑀬𑀸𑀢𑀺 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀲𑀦𑁆𑀦𑀺𑀥𑀺𑀁; 
+𑀓𑀫𑁆𑀫𑀘𑀺𑀢𑁆𑀢𑁄𑀚𑀲𑀫𑁆𑀪𑀽𑀢𑁄, 𑀯𑀡𑁆𑀡𑁄 𑀲𑀤𑁆𑀤𑁄 𑀘 𑀘𑀺𑀢𑁆𑀢𑀚𑁄.
+
+‘‘𑀦 𑀢𑁂𑀲𑀁 𑀕𑁄𑀘𑀭𑀸 𑀳𑁄𑀦𑁆𑀢𑀺, 𑀦 𑀳𑀺 𑀲𑀫𑁆𑀪𑁄𑀦𑁆𑀢𑀺 𑀢𑁂 𑀩𑀳𑀺; 
+𑀯𑀼𑀢𑁆𑀢𑀸 𑀘 𑀅𑀯𑀺𑀲𑁂𑀲𑁂𑀦, 𑀧𑀸𑀞𑁂 𑀢𑀁𑀯𑀺𑀲𑀬𑀸𑀯 𑀢𑁂.
+
+‘‘𑀬𑀤𑀺 𑀘𑁂𑀢𑀁 𑀤𑁆𑀯𑀬𑀁 𑀅𑀢𑁆𑀢𑀲𑀫𑀻𑀧𑀁𑀬𑁂𑀯 𑀕𑀡𑁆𑀳𑀢𑀺; 
+𑀅𑀓𑁆𑀔𑀺𑀯𑀡𑁆𑀡𑀁 𑀢𑀣𑀸 𑀫𑀽𑀮𑀁, 𑀧𑀲𑁆𑀲𑁂𑀬𑁆𑀬 𑀪𑀫𑀼𑀓𑀲𑁆𑀲 𑀘.
+
+‘‘𑀤𑀺𑀲𑀸𑀤𑁂𑀲𑀯𑀯𑀢𑁆𑀣𑀸𑀦𑀁, 𑀲𑀤𑁆𑀤𑀲𑁆𑀲 𑀦 𑀪𑀯𑁂𑀬𑁆𑀬 𑀘; 
+𑀲𑀺𑀬𑀸 𑀘 𑀲𑀭𑀯𑁂𑀥𑀺𑀲𑁆𑀲, 𑀲𑀓𑀡𑁆𑀡𑁂 𑀲𑀭𑀧𑀸𑀢𑀦’’𑀦𑁆𑀢𑀺.
+
+**𑀕𑁄𑀘𑀭𑀕𑁆𑀕𑀸𑀳𑀺𑀓𑀭𑀽𑀧𑀁** 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀥𑀺𑀝𑁆𑀞𑀺𑀢𑀁 𑀳𑀼𑀢𑁆𑀯𑀸 𑀢𑀁𑀢𑀁𑀕𑁄𑀘𑀭𑀕𑁆𑀕𑀳𑀡𑀲𑀪𑀸𑀯𑀢𑁆𑀢𑀸. 𑀇𑀢𑀭𑀁 𑀢𑁂𑀯𑀻𑀲𑀢𑀺𑀯𑀺𑀥𑀁 **𑀅𑀕𑁄𑀘𑀭𑀕𑁆𑀕𑀸𑀳𑀺𑀓𑀭𑀽𑀧𑀁** 𑀕𑁄𑀘𑀭𑀕𑁆𑀕𑀳𑀡𑀸𑀪𑀸𑀯𑀢𑁄.
+
+27\. 𑀯𑀡𑁆𑀡𑀺𑀢𑀩𑁆𑀩𑁄 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑁄𑀢𑀺 **𑀯𑀡𑁆𑀡𑁄**. 𑀅𑀢𑁆𑀢𑀦𑁄 𑀉𑀤𑀬𑀸𑀦𑀦𑁆𑀢𑀭𑀁 𑀭𑀽𑀧𑀁 𑀚𑀦𑁂𑀢𑀻𑀢𑀺 **𑀑𑀚𑀸. 𑀅𑀯𑀺𑀦𑀺𑀩𑁆𑀪𑁄𑀕𑀭𑀽𑀧𑀁** 𑀓𑀢𑁆𑀣𑀘𑀺𑀧𑀺 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁 𑀯𑀺𑀦𑀺𑀪𑀼𑀜𑁆𑀚𑀦𑀲𑁆𑀲 𑀯𑀺𑀲𑀼𑀁 𑀯𑀺𑀲𑀼𑀁 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀸 𑀅𑀪𑀸𑀯𑀢𑁄. 𑀭𑀽𑀧𑀮𑁄𑀓𑁂 𑀕𑀦𑁆𑀥𑀸𑀤𑀻𑀦𑀁 𑀅𑀪𑀸𑀯𑀯𑀸𑀤𑀺𑀫𑀢𑀫𑁆𑀧𑀺 𑀳𑀺 𑀢𑀢𑁆𑀣 𑀢𑀢𑁆𑀣 (𑀯𑀺𑀪. 𑀫𑀽𑀮𑀝𑀻. 227; 𑀯𑀺𑀪. 𑀅𑀦𑀼𑀝𑀻. 227) 𑀆𑀘𑀭𑀺𑀬𑁂𑀳𑀺 𑀧𑀝𑀺𑀓𑁆𑀔𑀺𑀢𑁆𑀢𑀫𑁂𑀯.
+
+28\. **𑀇𑀘𑁆𑀘𑁂𑀯**𑀦𑁆𑀢𑀺 𑀏𑀢𑁆𑀣𑀧𑀺 **𑀇𑀢𑀺**-𑀲𑀤𑁆𑀤𑁄 𑀧𑀓𑀸𑀭𑀢𑁆𑀣𑁄, 𑀢𑁂𑀦 𑀇𑀥 𑀅𑀦𑀸𑀕𑀢𑀫𑁆𑀧𑀺 𑀲𑀩𑁆𑀩𑀁 𑀤𑀼𑀓𑀢𑀺𑀓𑀸𑀤𑀺𑀪𑁂𑀤𑀁 𑀲𑀗𑁆𑀕𑀡𑁆𑀳𑀸𑀢𑀺.
+
+*𑀭𑀽𑀧𑀯𑀺𑀪𑀸𑀕𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+#### 𑀭𑀽𑀧𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸
+
+29\. 𑀓𑀸𑀦𑀺 𑀧𑀦 𑀢𑀸𑀦𑀺 𑀓𑀫𑁆𑀫𑀸𑀤𑀻𑀦𑀺, 𑀓𑀣𑀁, 𑀓𑀢𑁆𑀣, 𑀓𑀤𑀸 𑀘 𑀭𑀽𑀧𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀻𑀢𑀺 𑀆𑀳 **‘‘𑀢𑀢𑁆𑀣𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺. **𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀫𑀼𑀧𑀸𑀤𑀸𑀬𑀸**𑀢𑀺 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀉𑀧𑁆𑀧𑀸𑀤𑀓𑁆𑀔𑀡𑀁 𑀉𑀧𑀸𑀤𑀸𑀬. **𑀔𑀡𑁂 𑀔𑀡𑁂**𑀢𑀺 𑀏𑀓𑁂𑀓𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀢𑀻𑀲𑀼 𑀢𑀻𑀲𑀼 𑀔𑀡𑁂𑀲𑀼, 𑀦𑀺𑀭𑀦𑁆𑀢𑀭𑀫𑁂𑀯𑀸𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁 𑀳𑁄𑀢𑀺. 𑀅𑀧𑀭𑁂 𑀧𑀦 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀞𑀺𑀢𑀺𑀓𑁆𑀔𑀡𑀁 (𑀯𑀺𑀪. 𑀫𑀽𑀮𑀝𑀻. 20 𑀧𑀓𑀺𑀡𑁆𑀡𑀓𑀓𑀣𑀸𑀯𑀡𑁆𑀡𑀦𑀸), 𑀪𑀗𑁆𑀕𑀓𑁆𑀔𑀡𑁂 𑀘 𑀭𑀽𑀧𑀼𑀧𑁆𑀧𑀸𑀤𑀁 (𑀯𑀺𑀪. 𑀫𑀽𑀮𑀝𑀻. 20 𑀧𑀓𑀺𑀡𑁆𑀡𑀓𑀓𑀣𑀸𑀯𑀡𑁆𑀡𑀦𑀸) 𑀧𑀝𑀺𑀲𑁂𑀥𑁂𑀦𑁆𑀢𑀺. 𑀢𑀢𑁆𑀣 𑀓𑀺𑀜𑁆𑀘𑀸𑀧𑀺 𑀞𑀺𑀢𑀺𑀓𑁆𑀔𑀡𑀸𑀪𑀸𑀯𑁂 𑀢𑁂𑀲𑀁 𑀉𑀧𑀧𑀢𑁆𑀢𑀺 𑀘𑁂𑀯 𑀢𑀢𑁆𑀣 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀜𑁆𑀘 𑀳𑁂𑀝𑁆𑀞𑀸 𑀓𑀣𑀺𑀢𑀫𑁂𑀯, 𑀇𑀥𑀸𑀧𑀺 𑀧𑀦 𑀪𑀗𑁆𑀕𑀓𑁆𑀔𑀡𑁂 𑀭𑀽𑀧𑀼𑀧𑁆𑀧𑀸𑀤𑀸𑀪𑀸𑀯𑁂 𑀉𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀢𑀢𑁆𑀣 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑁂𑀦 𑀘 𑀲𑀳 𑀲𑀼𑀔𑀕𑁆𑀕𑀳𑀡𑀢𑁆𑀣𑀁 𑀲𑀗𑁆𑀕𑀳𑁂𑀢𑁆𑀯𑀸 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 –
+
+‘‘𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀼𑀧𑁆𑀧𑀚𑁆𑀚𑀫𑀸𑀦𑀦𑁆𑀢𑀺, 𑀯𑀺𑀪𑀗𑁆𑀕𑁂 𑀏𑀯𑀫𑀸𑀤𑀺𑀦𑀁; 
+𑀪𑀗𑁆𑀕𑀓𑁆𑀔𑀡𑀲𑁆𑀫𑀺𑀁 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀁, 𑀦𑁄 𑀘 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀫𑀸𑀦𑀓𑀁.
+
+‘‘𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀫𑀸𑀦𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑁂, 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀜𑁆𑀘𑀸𑀢𑀺𑀆𑀤𑀺𑀦𑀸; 
+𑀪𑀗𑁆𑀕𑀼𑀧𑁆𑀧𑀸𑀤𑀸𑀯 𑀅𑀓𑁆𑀔𑀸𑀢𑀸, 𑀦 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀞𑀺𑀢𑀺𑀓𑁆𑀔𑀡𑁄.
+
+‘‘‘𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀘 𑀯𑀬𑁄 𑀘𑁂𑀯, 𑀅𑀜𑁆𑀜𑀣𑀢𑁆𑀢𑀁 𑀞𑀺𑀢𑀲𑁆𑀲 𑀘; 
+𑀧𑀜𑁆𑀜𑀸𑀬𑀢𑀻’𑀢𑀺 (𑀅. 𑀦𑀺. 3.47) 𑀯𑀼𑀢𑁆𑀢𑀢𑁆𑀢𑀸, 𑀞𑀺𑀢𑀺 𑀅𑀢𑁆𑀣𑀻𑀢𑀺 𑀘𑁂 𑀫𑀢𑀁.
+
+‘‘𑀅𑀜𑁆𑀜𑀣𑀢𑁆𑀢𑀲𑁆𑀲 𑀏𑀓𑀲𑁆𑀫𑀺𑀁, 𑀥𑀫𑁆𑀫𑁂 𑀅𑀦𑀼𑀧𑀮𑀤𑁆𑀥𑀺𑀢𑁄; 
+𑀧𑀜𑁆𑀜𑀸𑀡𑀯𑀘𑀦𑀸 𑀘𑁂𑀯, 𑀧𑀩𑀦𑁆𑀥𑀝𑁆𑀞𑀺𑀢𑀺 𑀢𑀢𑁆𑀣𑀧𑀺.
+
+‘‘𑀯𑀼𑀢𑁆𑀢𑀸 𑀢𑀲𑁆𑀫𑀸 𑀦 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲, 𑀞𑀺𑀢𑀺 𑀤𑀺𑀲𑁆𑀲𑀢𑀺 𑀧𑀸𑀴𑀺𑀬𑀁; 
+𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑁂 𑀅𑀪𑀸𑀯𑁄𑀧𑀺, 𑀦𑀺𑀲𑁂𑀥𑁄𑀬𑁂𑀯 𑀲𑀩𑁆𑀩𑀣𑀸.
+
+‘‘𑀬𑀤𑀸 𑀲𑀫𑀼𑀤𑀬𑁄 𑀬𑀲𑁆𑀲, 𑀦𑀺𑀭𑀼𑀚𑁆𑀛𑀢𑀺 𑀢𑀤𑀸𑀲𑁆𑀲 𑀓𑀺𑀁; 
+𑀤𑀼𑀓𑁆𑀔𑀫𑀼𑀧𑁆𑀧𑀚𑁆𑀚𑀢𑀻𑀢𑁆𑀬𑁂𑀢𑁆𑀣, 𑀧𑀜𑁆𑀳𑁂 𑀦𑁄𑀢𑀺 𑀦𑀺𑀲𑁂𑀥𑀢𑁄.
+
+‘‘𑀭𑀽𑀧𑀼𑀧𑁆𑀧𑀸𑀤𑁄 𑀦 𑀪𑀗𑁆𑀕𑀲𑁆𑀫𑀺𑀁, 𑀢𑀲𑁆𑀫𑀸 𑀲𑀩𑁆𑀩𑁂𑀧𑀺 𑀧𑀘𑁆𑀘𑀬𑀸; 
+𑀉𑀧𑁆𑀧𑀸𑀤𑁂𑀬𑁂𑀯 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲, 𑀭𑀽𑀧𑀳𑁂𑀢𑀽𑀢𑀺 𑀓𑁂𑀘𑀦.
+
+‘‘𑀯𑀼𑀘𑁆𑀘𑀢𑁂 𑀢𑀢𑁆𑀣 𑀏𑀓𑀲𑁆𑀫𑀺𑀁, 𑀥𑀫𑁆𑀫𑁂𑀬𑁂𑀯 𑀬𑀣𑀸 𑀫𑀢𑀸; 
+𑀉𑀧𑁆𑀧𑀸𑀤𑀸𑀯𑀢𑁆𑀣𑀢𑁄 𑀪𑀺𑀦𑁆𑀦𑀸, 𑀪𑀗𑁆𑀕𑀸𑀯𑀢𑁆𑀣𑀸 𑀢𑀣𑁂𑀯 𑀢𑀼.
+
+‘‘𑀪𑀗𑁆𑀕𑀲𑁆𑀲𑀸𑀪𑀺𑀫𑀼𑀔𑀸𑀯𑀢𑁆𑀣𑀸, 𑀇𑀘𑁆𑀙𑀺𑀢𑀩𑁆𑀩𑀸 𑀅𑀬𑀁 𑀞𑀺𑀢𑀺; 
+𑀦𑀬𑀤𑀲𑁆𑀲𑀦𑀢𑁄 𑀏𑀲𑀸, 𑀯𑀺𑀪𑀗𑁆𑀕𑁂 𑀦 𑀢𑀼 𑀤𑁂𑀲𑀺𑀢𑀸.
+
+‘‘𑀮𑀓𑁆𑀔𑀡𑀁 𑀲𑀗𑁆𑀔𑀢𑀲𑁆𑀲𑁂𑀯, 𑀯𑀢𑁆𑀢𑀼𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑀆𑀤𑀺𑀦𑀁; 
+𑀤𑁂𑀲𑀺𑀢𑀢𑁆𑀢𑀸 𑀦 𑀢𑀢𑁆𑀣𑀸𑀧𑀺, 𑀧𑀩𑀦𑁆𑀥𑀲𑁆𑀲 𑀞𑀺𑀢𑀻𑀭𑀺𑀢𑀸.
+
+‘‘𑀉𑀧𑀲𑀕𑁆𑀕𑀲𑁆𑀲 𑀥𑀸𑀢𑀽𑀦𑀫𑀢𑁆𑀣𑁂𑀬𑁂𑀯 𑀧𑀯𑀢𑁆𑀢𑀺𑀢𑁄; 
+𑀧𑀜𑁆𑀜𑀸𑀬𑀢𑀻𑀢𑀺 𑀘𑁂𑀢𑀲𑁆𑀲, 𑀅𑀢𑁆𑀣𑁄 𑀯𑀺𑀜𑁆𑀜𑀸𑀬𑀢𑁂 𑀇𑀢𑀺.
+
+‘‘𑀪𑀗𑁆𑀕𑁂 𑀭𑀽𑀧𑀲𑁆𑀲 𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑁄, 𑀘𑀺𑀢𑁆𑀢𑀚𑀸𑀦𑀁 𑀯𑀲𑁂𑀦 𑀯𑀸; 
+𑀆𑀭𑀼𑀧𑁆𑀧𑀁𑀯𑀸𑀪𑀺𑀲𑀦𑁆𑀥𑀸𑀬, 𑀪𑀸𑀲𑀺𑀢𑁄 𑀬𑀫𑀓𑀲𑁆𑀲 𑀳𑀺.
+
+‘‘𑀲𑀪𑀸𑀯𑁄𑀬𑀁 𑀬𑀣𑀸𑀮𑀸𑀪-𑀬𑁄𑀚𑀦𑀸𑀢𑀺 𑀢𑀢𑁄 𑀦𑀳𑀺; 
+𑀦 𑀘𑀺𑀢𑁆𑀢𑀝𑁆𑀞𑀺𑀢𑀺 𑀪𑀗𑁆𑀕𑁂 𑀘, 𑀦 𑀭𑀽𑀧𑀲𑁆𑀲 𑀅𑀲𑀫𑁆𑀪𑀯𑁄’’𑀢𑀺.
+
+31\. 𑀭𑀽𑀧𑀯𑀺𑀭𑀸𑀕𑀪𑀸𑀯𑀦𑀸𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑁆𑀢𑀸 𑀳𑁂𑀢𑀼𑀦𑁄 𑀢𑀩𑁆𑀩𑀺𑀥𑀼𑀭𑀢𑀸𑀬, 𑀅𑀦𑁄𑀓𑀸𑀲𑀢𑀸𑀬 𑀘 𑀅𑀭𑀽𑀧𑀯𑀺𑀧𑀸𑀓𑀸, 𑀭𑀽𑀧𑀚𑀦𑀦𑁂 𑀯𑀺𑀲𑁂𑀲𑀧𑀘𑁆𑀘𑀬𑁂𑀳𑀺 𑀛𑀸𑀦𑀗𑁆𑀕𑁂𑀳𑀺 𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀸𑀪𑀸𑀯𑀢𑁄 𑀤𑁆𑀯𑀺𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀦𑀺 𑀘𑀸𑀢𑀺 𑀘𑀼𑀤𑁆𑀤𑀲 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺 𑀭𑀽𑀧𑀁 𑀦 𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀧𑁂𑀦𑁆𑀢𑀻𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁 **‘‘𑀆𑀭𑀼𑀧𑁆𑀧𑀯𑀺𑀧𑀸𑀓𑀤𑁆𑀯𑀺𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀯𑀚𑁆𑀚𑀺𑀢’’**𑀦𑁆𑀢𑀺. 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀘𑀺𑀢𑁆𑀢𑀁, 𑀧𑀦 𑀘𑀼𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑀜𑁆𑀘 𑀏𑀓𑀽𑀦𑀯𑀻𑀲𑀢𑀺 𑀪𑀯𑀗𑁆𑀕𑀲𑁆𑀲𑁂𑀯 𑀅𑀦𑁆𑀢𑁄𑀕𑀥𑀢𑁆𑀢𑀸 𑀘𑀺𑀢𑁆𑀢𑀦𑁆𑀢𑀭𑀁 𑀦 𑀳𑁄𑀢𑀻𑀢𑀺 𑀦 𑀢𑀲𑁆𑀲 𑀯𑀚𑁆𑀚𑀦𑀁 𑀓𑀢𑀁. 𑀓𑀺𑀜𑁆𑀘𑀸𑀧𑀺 𑀦 𑀓𑀢𑀁, 𑀧𑀘𑁆𑀙𑀸𑀚𑀸𑀢𑀧𑀘𑁆𑀘𑀬𑀭𑀳𑀺𑀢𑀁, 𑀧𑀦 𑀆𑀳𑀸𑀭𑀸𑀤𑀻𑀳𑀺 𑀘 𑀅𑀦𑀼𑀧𑀢𑁆𑀣𑀤𑁆𑀥𑀁 𑀤𑀼𑀩𑁆𑀩𑀮𑀯𑀢𑁆𑀣𑀼𑀁 𑀦𑀺𑀲𑁆𑀲𑀸𑀬 𑀧𑀯𑀢𑁆𑀢𑀢𑁆𑀢𑀸, 𑀅𑀢𑁆𑀢𑀦𑁄 𑀘 𑀆𑀕𑀦𑁆𑀢𑀼𑀓𑀢𑀸𑀬 𑀓𑀫𑁆𑀫𑀚𑀭𑀽𑀧𑁂𑀳𑀺 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀭𑀽𑀧𑀸𑀦𑀁 𑀞𑀸𑀦𑀁 𑀕𑀳𑁂𑀢𑁆𑀯𑀸 𑀞𑀺𑀢𑀢𑁆𑀢𑀸 𑀘 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀘𑀺𑀢𑁆𑀢𑀁 𑀭𑀽𑀧𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀧𑀓𑀁 𑀦 𑀳𑁄𑀢𑀺. 𑀘𑀼𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑁂 𑀧𑀦 **𑀅𑀝𑁆𑀞𑀓𑀣𑀸𑀬𑀁** (𑀥. 𑀲. 𑀅𑀝𑁆𑀞. 636; 𑀯𑀺𑀪. 𑀅𑀝𑁆𑀞. 26 𑀧𑀓𑀺𑀡𑁆𑀡𑀓𑀓𑀣𑀸) 𑀢𑀸𑀯 ‘‘𑀯𑀽𑀧𑀲𑀦𑁆𑀢𑀯𑀝𑁆𑀝𑀫𑀽𑀮𑀲𑁆𑀫𑀺𑀁 𑀲𑀦𑁆𑀢𑀸𑀦𑁂 𑀲𑀸𑀢𑀺𑀲𑀬𑀁 𑀲𑀦𑁆𑀢𑀯𑀼𑀢𑁆𑀢𑀺𑀢𑀸𑀬 𑀔𑀻𑀡𑀸𑀲𑀯𑀲𑁆𑀲𑁂𑀯 𑀘𑀼𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑀁 𑀭𑀽𑀧𑀁 𑀦 𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀧𑁂𑀢𑀻’’𑀢𑀺 (𑀥. 𑀲. 𑀫𑀽𑀮𑀝𑀻. 636) 𑀯𑀼𑀢𑁆𑀢𑀁. **𑀆𑀦𑀦𑁆𑀤𑀸𑀘𑀭𑀺𑀬𑀸**𑀤𑀬𑁄 𑀧𑀦 ‘‘𑀲𑀩𑁆𑀩𑁂𑀲𑀫𑁆𑀧𑀺 𑀘𑀼𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑀁 𑀭𑀽𑀧𑀁 𑀦 𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀧𑁂𑀢𑀻’’𑀢𑀺 𑀯𑀤𑀦𑁆𑀢𑀺. 𑀯𑀺𑀦𑀺𑀘𑁆𑀙𑀬𑁄 𑀧𑀦 𑀦𑁂𑀲𑀁 𑀲𑀗𑁆𑀔𑁂𑀧𑀢𑁄 **𑀫𑀽𑀮𑀝𑀻𑀓𑀸𑀤𑀻𑀲𑀼,** 𑀯𑀺𑀢𑁆𑀣𑀸𑀭𑀢𑁄 𑀘 **𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀢𑁆𑀣𑀯𑀺𑀓𑀸𑀲𑀺𑀦𑀺𑀬𑀁** 𑀯𑀼𑀢𑁆𑀢𑀦𑀬𑁂𑀦 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑁄. **𑀧𑀞𑀫𑀪𑀯𑀗𑁆𑀕𑀫𑀼𑀧𑀸𑀤𑀸𑀬𑀸**𑀢𑀺 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀸 𑀅𑀦𑀦𑁆𑀢𑀭𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀧𑀞𑀫𑀪𑀯𑀗𑁆𑀕𑀢𑁄 𑀧𑀝𑁆𑀞𑀸𑀬. **𑀚𑀸𑀬𑀦𑁆𑀢𑀫𑁂𑀯 𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀧𑁂𑀢𑀺,** 𑀦 𑀧𑀦 𑀞𑀺𑀢𑀁, 𑀪𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀁 𑀯𑀸 𑀅𑀦𑀦𑁆𑀢𑀭𑀸𑀤𑀺𑀧𑀘𑁆𑀘𑀬𑀮𑀸𑀪𑁂𑀦 𑀉𑀧𑁆𑀧𑀸𑀤𑀓𑁆𑀔𑀡𑁂𑀬𑁂𑀯 𑀚𑀦𑀓𑀲𑀸𑀫𑀢𑁆𑀣𑀺𑀬𑀬𑁄𑀕𑀢𑁄.
+
+32\. 𑀇𑀭𑀺𑀬𑀸𑀬 𑀓𑀸𑀬𑀺𑀓𑀓𑀺𑀭𑀺𑀬𑀸𑀬 𑀧𑀯𑀢𑁆𑀢𑀺𑀧𑀣𑀪𑀸𑀯𑀢𑁄 **𑀇𑀭𑀺𑀬𑀸𑀧𑀣𑁄,** 𑀕𑀫𑀦𑀸𑀤𑀺, 𑀅𑀢𑁆𑀣𑀢𑁄 𑀢𑀤𑀯𑀢𑁆𑀣𑀸 𑀭𑀽𑀧𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺. 𑀢𑀫𑁆𑀧𑀺 **𑀲𑀦𑁆𑀥𑀸𑀭𑁂𑀢𑀺** 𑀬𑀣𑀸𑀧𑀯𑀢𑁆𑀢𑀁 𑀉𑀧𑀢𑁆𑀣𑀫𑁆𑀪𑁂𑀢𑀺. 𑀬𑀣𑀸 𑀳𑀺 𑀯𑀻𑀣𑀺𑀘𑀺𑀢𑁆𑀢𑁂𑀳𑀺 𑀅𑀩𑁆𑀩𑁄𑀓𑀺𑀡𑁆𑀡𑁂 𑀪𑀯𑀗𑁆𑀕𑁂 𑀧𑀯𑀢𑁆𑀢𑀫𑀸𑀦𑁂 𑀅𑀗𑁆𑀕𑀸𑀦𑀺 𑀑𑀲𑀻𑀤𑀦𑁆𑀢𑀺, 𑀦 𑀏𑀯𑀫𑁂𑀢𑁂𑀲𑀼 𑀤𑁆𑀯𑀢𑁆𑀢𑀺𑀁𑀲𑀯𑀺𑀥𑁂𑀲𑀼, 𑀯𑀓𑁆𑀔𑀫𑀸𑀦𑁂𑀲𑀼 𑀘 𑀙𑀩𑁆𑀩𑀻𑀲𑀢𑀺𑀬𑀸 𑀚𑀸𑀕𑀭𑀡𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀧𑀯𑀢𑁆𑀢𑀫𑀸𑀦𑁂𑀲𑀼. 𑀢𑀤𑀸 𑀧𑀦 𑀅𑀗𑁆𑀕𑀸𑀦𑀺 𑀉𑀧𑀢𑁆𑀣𑀤𑁆𑀥𑀸𑀦𑀺 𑀬𑀣𑀸𑀧𑀯𑀢𑁆𑀢𑀇𑀭𑀺𑀬𑀸𑀧𑀣𑀪𑀸𑀯𑁂𑀦𑁂𑀯 𑀧𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺.
+
+33\. **𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀫𑁆𑀧𑀺 𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀧𑁂𑀦𑁆𑀢𑀺,** 𑀦 𑀓𑁂𑀯𑀮𑀁 𑀭𑀽𑀧𑀺𑀭𑀺𑀬𑀸𑀧𑀣𑀸𑀦𑁂𑀯. 𑀅𑀯𑀺𑀲𑁂𑀲𑀯𑀘𑀦𑁂𑀧𑀺 𑀧𑀦𑁂𑀢𑁆𑀣 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀸𑀦𑁂𑀯 𑀯𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀦𑀚𑀯𑀦𑀸𑀦𑀺 𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀧𑀓𑀸𑀦𑀺, 𑀢𑀣𑀸 𑀳𑀸𑀲𑀚𑀦𑀓𑀸𑀦𑀺 𑀘 𑀧𑀜𑁆𑀘𑀤𑁆𑀯𑀸𑀭𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀸𑀦𑀁 𑀧𑀭𑀺𑀤𑀼𑀩𑁆𑀩𑀮𑀪𑀸𑀯𑀢𑁄𑀢𑀺 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀁. 𑀓𑀸𑀫𑀜𑁆𑀘𑁂𑀢𑁆𑀣 𑀭𑀽𑀧𑀯𑀺𑀦𑀺𑀫𑀼𑀢𑁆𑀢𑁄 𑀇𑀭𑀺𑀬𑀸𑀧𑀣𑁄, 𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺 𑀯𑀸 𑀦𑀢𑁆𑀣𑀺, 𑀢𑀣𑀸𑀧𑀺 𑀦 𑀲𑀩𑁆𑀩𑀁 𑀭𑀽𑀧𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀧𑀓𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀇𑀭𑀺𑀬𑀸𑀧𑀣𑀽𑀧𑀢𑁆𑀣𑀫𑁆𑀪𑀓𑀁, 𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀯𑀺𑀓𑀸𑀭𑀚𑀦𑀓𑀜𑁆𑀘 𑀳𑁄𑀢𑀺. 𑀬𑀁 𑀧𑀦 𑀘𑀺𑀢𑁆𑀢𑀁 𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀚𑀦𑀓𑀁, 𑀢𑀁 𑀏𑀓𑀁𑀲𑀢𑁄 𑀇𑀭𑀺𑀬𑀸𑀧𑀣𑀽𑀧𑀢𑁆𑀣𑀫𑁆𑀪𑀓𑀁 𑀇𑀭𑀺𑀬𑀸𑀧𑀣𑀲𑁆𑀲 𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀬𑀸 𑀲𑀳 𑀅𑀯𑀺𑀦𑀸𑀪𑀸𑀯𑀢𑁄. 𑀇𑀭𑀺𑀬𑀸𑀧𑀣𑀽𑀧𑀢𑁆𑀣𑀫𑁆𑀪𑀓𑀜𑁆𑀘 𑀭𑀽𑀧𑀚𑀦𑀓𑀦𑁆𑀢𑀺 𑀇𑀫𑀲𑁆𑀲 𑀯𑀺𑀲𑁂𑀲𑀤𑀲𑁆𑀲𑀦𑀢𑁆𑀣𑀁 𑀭𑀽𑀧𑀢𑁄 𑀇𑀭𑀺𑀬𑀸𑀧𑀣𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀻𑀦𑀁 𑀯𑀺𑀲𑀼𑀁 𑀕𑀳𑀡𑀁.
+
+34\. **𑀢𑁂𑀭𑀲𑀸**𑀢𑀺 𑀓𑀼𑀲𑀮𑀢𑁄 𑀘𑀢𑁆𑀢𑀸𑀭𑀺, 𑀅𑀓𑀼𑀲𑀮𑀢𑁄 𑀘𑀢𑁆𑀢𑀸𑀭𑀺, 𑀓𑀺𑀭𑀺𑀬𑀢𑁄 𑀧𑀜𑁆𑀘𑀸𑀢𑀺 𑀢𑁂𑀭𑀲. 𑀢𑁂𑀲𑀼 𑀳𑀺 𑀧𑀼𑀣𑀼𑀚𑁆𑀚𑀦𑀸 𑀅𑀝𑁆𑀞𑀳𑀺 𑀓𑀼𑀲𑀮𑀸𑀓𑀼𑀲𑀮𑁂𑀳𑀺 𑀳𑀲𑀦𑁆𑀢𑀺, 𑀲𑁂𑀓𑁆𑀔𑀸 𑀤𑀺𑀝𑁆𑀞𑀺𑀲𑀳𑀕𑀢𑀯𑀚𑁆𑀚𑀺𑀢𑁂𑀳𑀺, 𑀅𑀲𑁂𑀓𑁆𑀔𑀸 𑀧𑀦 𑀧𑀜𑁆𑀘𑀳𑀺 𑀓𑀺𑀭𑀺𑀬𑀘𑀺𑀢𑁆𑀢𑁂𑀳𑀺, 𑀢𑀢𑁆𑀣𑀸𑀧𑀺 𑀩𑀼𑀤𑁆𑀥𑀸 𑀘𑀢𑀽𑀳𑀺 𑀲𑀳𑁂𑀢𑀼𑀓𑀓𑀺𑀭𑀺𑀬𑀘𑀺𑀢𑁆𑀢𑁂𑀳𑁂𑀯 𑀳𑀲𑀦𑁆𑀢𑀺, 𑀦 𑀅𑀳𑁂𑀢𑀼𑀓𑁂𑀦 ‘‘𑀅𑀢𑀻𑀢𑀁𑀲𑀸𑀤𑀻𑀲𑀼 𑀅𑀧𑁆𑀧𑀝𑀺𑀳𑀢𑀜𑀸𑀡𑀁 𑀧𑀢𑁆𑀯𑀸 𑀇𑀫𑁂𑀳𑀺 𑀢𑀻𑀳𑀺 𑀥𑀫𑁆𑀫𑁂𑀳𑀺 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑀲𑁆𑀲 𑀩𑀼𑀤𑁆𑀥𑀲𑁆𑀲 𑀪𑀕𑀯𑀢𑁄 𑀲𑀩𑁆𑀩𑀁 𑀓𑀸𑀬𑀓𑀫𑁆𑀫𑀁 𑀜𑀸𑀡𑀧𑀼𑀩𑁆𑀩𑀗𑁆𑀕𑀫𑀁 𑀜𑀸𑀡𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀻’’𑀢𑀺 𑀯𑀘𑀦𑀢𑁄 (𑀫𑀳𑀸𑀦𑀺. 69; 𑀘𑀽𑀴𑀦𑀺. 𑀫𑁄𑀖𑀭𑀸𑀚𑀫𑀸𑀡𑀯𑀧𑀼𑀘𑁆𑀙𑀸𑀦𑀺𑀤𑁆𑀤𑁂𑀲 85; 𑀧𑀝𑀺. 𑀫. 3.5). 𑀦 𑀳𑀺 𑀯𑀺𑀘𑀸𑀭𑀡𑀧𑀜𑁆𑀜𑀸𑀭𑀳𑀺𑀢𑀲𑁆𑀲 𑀳𑀲𑀺𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀲𑁆𑀲 𑀩𑀼𑀤𑁆𑀥𑀸𑀦𑀁 𑀧𑀯𑀢𑁆𑀢𑀺 𑀬𑀼𑀢𑁆𑀢𑀸𑀢𑀺 𑀯𑀤𑀦𑁆𑀢𑀺. 𑀳𑀲𑀺𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀘𑀺𑀢𑁆𑀢𑁂𑀦 𑀧𑀦 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀫𑀸𑀦𑀫𑁆𑀧𑀺 𑀢𑁂𑀲𑀁 𑀲𑀺𑀢𑀓𑀭𑀡𑀁 𑀧𑀼𑀩𑁆𑀩𑁂𑀦𑀺𑀯𑀸𑀲𑀅𑀦𑀸𑀕𑀢𑀁𑀲𑀲𑀩𑁆𑀩𑀜𑁆𑀜𑀼𑀢𑀜𑁆𑀜𑀸𑀡𑀸𑀦𑀁 𑀅𑀦𑀼𑀯𑀢𑁆𑀢𑀓𑀢𑁆𑀢𑀸 𑀜𑀸𑀡𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀬𑁂𑀯𑀸𑀢𑀺. 𑀏𑀯𑀜𑁆𑀘 𑀓𑀢𑁆𑀯𑀸 **𑀅𑀝𑁆𑀞𑀓𑀣𑀸𑀬𑀁** (𑀥. 𑀲. 𑀅𑀝𑁆𑀞. 568) ‘‘𑀢𑁂𑀲𑀁 𑀜𑀸𑀡𑀸𑀦𑀁 𑀘𑀺𑀡𑁆𑀡𑀧𑀭𑀺𑀬𑀦𑁆𑀢𑁂 𑀇𑀤𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀳𑀸𑀲𑀬𑀫𑀸𑀦𑀁 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀢𑀻’’𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁, 𑀢𑀲𑁆𑀫𑀸 𑀦 𑀢𑀲𑁆𑀲 𑀩𑀼𑀤𑁆𑀥𑀸𑀦𑀁 𑀧𑀯𑀢𑁆𑀢𑀺 𑀲𑀓𑁆𑀓𑀸 𑀦𑀺𑀯𑀸𑀭𑁂𑀢𑀼𑀁.
+
+35\. 𑀧𑀘𑁆𑀙𑀸𑀚𑀸𑀢𑀸𑀤𑀺𑀧𑀘𑁆𑀘𑀬𑀽𑀧𑀢𑁆𑀣𑀫𑁆𑀪𑀮𑀸𑀪𑁂𑀦 𑀞𑀺𑀢𑀺𑀓𑁆𑀔𑀡𑁂𑀬𑁂𑀯 𑀉𑀢𑀼𑀑𑀚𑀸𑀦𑀁 𑀩𑀮𑀯𑀪𑀸𑀯𑁄𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁 **‘‘𑀢𑁂𑀚𑁄𑀥𑀸𑀢𑀼 𑀞𑀺𑀢𑀺𑀧𑁆𑀧𑀢𑁆𑀢𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺.
+
+37\. 𑀢𑀢𑁆𑀣 **𑀳𑀤𑀬𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀭𑀽𑀧𑀸𑀦𑀺** 𑀦𑀯 𑀓𑀫𑁆𑀫𑀢𑁄𑀬𑁂𑀯 𑀚𑀸𑀢𑀢𑁆𑀢𑀸 **𑀓𑀫𑁆𑀫𑀚𑀸𑀦𑁂𑀯**. 𑀬𑀜𑁆𑀳𑀺 𑀚𑀸𑀢𑀁, 𑀚𑀸𑀬𑀢𑀺, 𑀚𑀸𑀬𑀺𑀲𑁆𑀲𑀢𑀺 𑀘, 𑀢𑀁 ‘‘𑀓𑀫𑁆𑀫𑀚’’𑀦𑁆𑀢𑀺 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀬𑀣𑀸 𑀤𑀼𑀤𑁆𑀥𑀦𑁆𑀢𑀺.
+
+40\. 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀧𑀘𑁆𑀘𑀬𑀸𑀧𑁂𑀓𑁆𑀔𑀢𑁆𑀢𑀸 𑀮𑀳𑀼𑀢𑀸𑀤𑀺𑀢𑁆𑀢𑀬𑀁 𑀓𑀫𑁆𑀫𑀚𑀁 𑀦 𑀳𑁄𑀢𑀺, 𑀇𑀢𑀭𑀣𑀸 𑀲𑀩𑁆𑀩𑀤𑀸𑀪𑀸𑀯𑀻𑀳𑀺 𑀪𑀯𑀺𑀢𑀩𑁆𑀩𑀦𑁆𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁 **‘‘𑀮𑀳𑀼𑀢𑀸𑀤𑀺𑀢𑁆𑀢𑀬𑀁 𑀉𑀢𑀼𑀘𑀺𑀢𑁆𑀢𑀸𑀳𑀸𑀭𑁂𑀳𑀺 𑀲𑀫𑁆𑀪𑁄𑀢𑀻’’**𑀢𑀺.
+
+43\. 𑀏𑀓𑀦𑁆𑀢𑀓𑀫𑁆𑀫𑀚𑀸𑀦𑀺 𑀦𑀯, 𑀘𑀢𑀼𑀚𑁂𑀲𑀼 𑀓𑀫𑁆𑀫𑀚𑀸𑀦𑀺 𑀦𑀯𑀸𑀢𑀺 𑀅𑀝𑁆𑀞𑀸𑀭𑀲 𑀓𑀫𑁆𑀫𑀚𑀸𑀦𑀺, 𑀧𑀜𑁆𑀘𑀯𑀺𑀓𑀸𑀭𑀭𑀽𑀧𑀲𑀤𑁆𑀤𑀅𑀯𑀺𑀦𑀺𑀩𑁆𑀪𑁄𑀕𑀭𑀽𑀧𑀆𑀓𑀸𑀲𑀯𑀲𑁂𑀦 𑀧𑀦𑁆𑀦𑀭𑀲 𑀘𑀺𑀢𑁆𑀢𑀚𑀸𑀦𑀺, 𑀲𑀤𑁆𑀤𑁄, 𑀮𑀳𑀼𑀢𑀸𑀤𑀺𑀢𑁆𑀢𑀬𑀁, 𑀅𑀯𑀺𑀦𑀺𑀩𑁆𑀪𑁄𑀕𑀸𑀓𑀸𑀲𑀭𑀽𑀧𑀸𑀦𑀺 𑀦𑀯𑀸𑀢𑀺 𑀢𑁂𑀭𑀲 𑀉𑀢𑀼𑀚𑀸𑀦𑀺, 𑀮𑀳𑀼𑀢𑀸𑀤𑀺𑀢𑁆𑀢𑀬𑀅𑀯𑀺𑀦𑀺𑀩𑁆𑀪𑁄𑀕𑀸𑀓𑀸𑀲𑀯𑀲𑁂𑀦 𑀤𑁆𑀯𑀸𑀤𑀲 𑀆𑀳𑀸𑀭𑀚𑀸𑀦𑀺.
+
+44\. 𑀓𑁂𑀯𑀮𑀁 **𑀚𑀸𑀬𑀫𑀸𑀦𑀸𑀤𑀺𑀭𑀽𑀧𑀸𑀦𑀁** 𑀚𑀸𑀬𑀫𑀸𑀦𑀧𑀭𑀺𑀧𑀘𑁆𑀘𑀫𑀸𑀦𑀪𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀭𑀽𑀧𑀸𑀦𑀁 **𑀲𑀪𑀸𑀯𑀢𑁆𑀢𑀸** 𑀲𑀪𑀸𑀯𑀫𑀢𑁆𑀢𑀁 𑀯𑀺𑀦𑀸 𑀅𑀢𑁆𑀢𑀦𑁄 𑀚𑀸𑀢𑀺𑀆𑀤𑀺𑀮𑀓𑁆𑀔𑀡𑀸𑀪𑀸𑀯𑀢𑁄 **𑀮𑀓𑁆𑀔𑀡𑀸𑀦𑀺 𑀓𑁂𑀳𑀺𑀘𑀺** 𑀧𑀘𑁆𑀘𑀬𑁂𑀳𑀺 𑀦 𑀚𑀸𑀬𑀦𑁆𑀢𑀻𑀢𑀺 𑀧𑀓𑀸𑀲𑀺𑀢𑀁. 𑀉𑀧𑁆𑀧𑀸𑀤𑀸𑀤𑀺𑀬𑀼𑀢𑁆𑀢𑀸𑀦𑀜𑁆𑀳𑀺 𑀘𑀓𑁆𑀔𑀸𑀤𑀻𑀦𑀁 𑀚𑀸𑀢𑀺𑀆𑀤𑀻𑀦𑀺 𑀮𑀓𑁆𑀔𑀡𑀸𑀦𑀺 𑀯𑀺𑀚𑁆𑀚𑀦𑁆𑀢𑀺, 𑀦 𑀏𑀯𑀁 𑀚𑀸𑀢𑀺𑀆𑀤𑀻𑀦𑀁. 𑀬𑀤𑀺 𑀢𑁂𑀲𑀫𑁆𑀧𑀺 𑀚𑀸𑀢𑀺𑀆𑀤𑀻𑀦𑀺 𑀲𑀺𑀬𑀼𑀁, 𑀏𑀯𑀁 𑀅𑀦𑀯𑀢𑁆𑀣𑀸𑀦𑀫𑁂𑀯 𑀆𑀧𑀚𑁆𑀚𑁂𑀬𑁆𑀬. 𑀬𑀁 𑀧𑀦 ‘‘𑀭𑀽𑀧𑀸𑀬𑀢𑀦𑀁…𑀧𑁂… 𑀓𑀩𑀴𑀻𑀓𑀸𑀭𑁄 𑀆𑀳𑀸𑀭𑁄. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸’’𑀢𑁆𑀬𑀸𑀤𑀻𑀲𑀼 (𑀥. 𑀲. 1201) 𑀚𑀸𑀢𑀺𑀬𑀸 𑀓𑀼𑀢𑁄𑀘𑀺𑀚𑀸𑀢𑀢𑁆𑀢𑀁 𑀅𑀦𑀼𑀜𑁆𑀜𑀸𑀢𑀁, 𑀢𑀫𑁆𑀧𑀺 𑀭𑀽𑀧𑀚𑀦𑀓𑀧𑀘𑁆𑀘𑀬𑀸𑀦𑀁 𑀭𑀽𑀧𑀼𑀧𑁆𑀧𑀸𑀤𑀦𑀁 𑀧𑀢𑀺 𑀅𑀦𑀼𑀧𑀭𑀢𑀩𑁆𑀬𑀸𑀧𑀸𑀭𑀸𑀦𑀁 𑀧𑀘𑁆𑀘𑀬𑀪𑀸𑀯𑀽𑀧𑀕𑀫𑀦𑀓𑁆𑀔𑀡𑁂 𑀚𑀸𑀬𑀫𑀸𑀦𑀥𑀫𑁆𑀫𑀯𑀺𑀓𑀸𑀭𑀪𑀸𑀯𑁂𑀦 𑀉𑀧𑀮𑀩𑁆𑀪𑀫𑀸𑀦𑀢𑀁 𑀲𑀦𑁆𑀥𑀸𑀬𑀸𑀢𑀺 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀁. 𑀬𑀫𑁆𑀧𑀺 ‘‘𑀚𑀸𑀢𑀺, 𑀪𑀺𑀓𑁆𑀔𑀯𑁂, 𑀅𑀦𑀺𑀘𑁆𑀘𑀸 𑀲𑀗𑁆𑀔𑀢𑀸 𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸. 𑀚𑀭𑀸𑀫𑀭𑀡𑀁, 𑀪𑀺𑀓𑁆𑀔𑀯𑁂, 𑀅𑀦𑀺𑀘𑁆𑀘𑀁 𑀲𑀗𑁆𑀔𑀢𑀁 𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀦𑁆𑀦’’𑀦𑁆𑀢𑀺 𑀯𑀘𑀦𑀁 (𑀲𑀁. 𑀦𑀺. 2.20), 𑀢𑀢𑁆𑀣𑀸𑀧𑀺 𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀦𑀁 𑀮𑀓𑁆𑀔𑀡𑀪𑀸𑀯𑀢𑁄𑀢𑀺 𑀅𑀬𑀫𑁂𑀢𑁆𑀣𑀸𑀪𑀺𑀲𑀦𑁆𑀥𑀺. 𑀢𑁂𑀦𑀸𑀳𑀼 𑀧𑁄𑀭𑀸𑀡𑀸 –
+
+‘‘𑀧𑀸𑀞𑁂 𑀓𑀼𑀢𑁄𑀘𑀺 𑀚𑀸𑀢𑀢𑁆𑀢𑀁, 𑀚𑀸𑀢𑀺𑀬𑀸 𑀧𑀭𑀺𑀬𑀸𑀬𑀢𑁄; 
+𑀲𑀗𑁆𑀔𑀢𑀸𑀦𑀁 𑀲𑀪𑀸𑀯𑀢𑁆𑀢𑀸, 𑀢𑀻𑀲𑀼 𑀲𑀗𑁆𑀔𑀢𑀢𑁄𑀤𑀺𑀢𑀸’’𑀢𑀺.
+
+*𑀭𑀽𑀧𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+#### 𑀓𑀮𑀸𑀧𑀬𑁄𑀚𑀦𑀸𑀯𑀡𑁆𑀡𑀦𑀸
+
+45\. 𑀬𑀲𑁆𑀫𑀸 𑀧𑀦𑁂𑀢𑀸𑀦𑀺 𑀭𑀽𑀧𑀸𑀦𑀺 𑀓𑀫𑁆𑀫𑀸𑀤𑀺𑀢𑁄 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀫𑀸𑀦𑀸𑀦𑀺𑀧𑀺 𑀦 𑀏𑀓𑁂𑀓𑀁 𑀲𑀫𑀼𑀝𑁆𑀞𑀳𑀦𑁆𑀢𑀺, 𑀅𑀣 𑀔𑁄 𑀧𑀺𑀡𑁆𑀟𑀢𑁄𑀯. 𑀢𑀲𑁆𑀫𑀸 𑀧𑀺𑀡𑁆𑀟𑀸𑀦𑀁 𑀕𑀡𑀦𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑀁, 𑀲𑀭𑀽𑀧𑀜𑁆𑀘 𑀤𑀲𑁆𑀲𑁂𑀢𑀼𑀁 **‘‘𑀏𑀓𑀼𑀧𑁆𑀧𑀸𑀤𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺 𑀯𑀼𑀢𑁆𑀢𑀁. **𑀲𑀳𑀯𑀼𑀢𑁆𑀢𑀺𑀦𑁄**𑀢𑀺 𑀯𑀺𑀲𑀼𑀁 𑀯𑀺𑀲𑀼𑀁 𑀓𑀮𑀸𑀧𑀕𑀢𑀭𑀽𑀧𑀯𑀲𑁂𑀦 𑀲𑀳𑀯𑀼𑀢𑁆𑀢𑀺𑀦𑁄, 𑀦 𑀲𑀩𑁆𑀩𑀓𑀮𑀸𑀧𑀸𑀦𑀁 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁 𑀲𑀳𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀯𑀲𑁂𑀦.
+
+46\. 𑀤𑀲 𑀧𑀭𑀺𑀫𑀸𑀡𑀸 𑀅𑀲𑁆𑀲𑀸𑀢𑀺 𑀤𑀲𑀓𑀁, 𑀲𑀫𑀼𑀤𑀸𑀬𑀲𑁆𑀲𑁂𑀢𑀁 𑀦𑀸𑀫𑀁, 𑀘𑀓𑁆𑀔𑀼𑀦𑀸 𑀉𑀧𑀮𑀓𑁆𑀔𑀺𑀢𑀁, 𑀢𑀧𑁆𑀧𑀥𑀸𑀦𑀁 𑀯𑀸 𑀤𑀲𑀓𑀁 **𑀘𑀓𑁆𑀔𑀼𑀤𑀲𑀓𑀁**. 𑀏𑀯𑀁 𑀲𑁂𑀲𑁂𑀲𑀼𑀧𑀺.
+
+47\. 𑀯𑀘𑀻𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀕𑁆𑀕𑀳𑀡𑁂𑀦 𑀲𑀤𑁆𑀤𑁄𑀧𑀺 𑀲𑀗𑁆𑀕𑀳𑀺𑀢𑁄 𑀳𑁄𑀢𑀺 𑀢𑀲𑁆𑀲𑀸 𑀢𑀤𑀯𑀺𑀦𑀸𑀪𑀸𑀯𑀢𑁄𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁 **‘‘𑀯𑀘𑀻𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀤𑀲𑀓’’**𑀦𑁆𑀢𑀺.
+
+50\. 𑀓𑀺𑀁 𑀧𑀦𑁂𑀢𑁂 𑀏𑀓𑀯𑀻𑀲𑀢𑀺 𑀓𑀮𑀸𑀧𑀸 𑀲𑀩𑁆𑀩𑁂𑀧𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀣 𑀳𑁄𑀦𑁆𑀢𑀺, 𑀉𑀤𑀸𑀳𑀼 𑀓𑁂𑀘𑀺 𑀓𑀢𑁆𑀣𑀘𑀻𑀢𑀺 𑀆𑀳 **‘‘𑀢𑀢𑁆𑀣𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺.
+
+*𑀓𑀮𑀸𑀧𑀬𑁄𑀚𑀦𑀸𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+#### 𑀭𑀽𑀧𑀧𑀯𑀢𑁆𑀢𑀺𑀓𑁆𑀓𑀫𑀯𑀡𑁆𑀡𑀦𑀸
+
+52\. 𑀇𑀤𑀸𑀦𑀺 𑀦𑁂𑀲𑀁 𑀲𑀫𑁆𑀪𑀯𑀯𑀲𑁂𑀦, 𑀧𑀯𑀢𑁆𑀢𑀺𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀯𑀲𑁂𑀦, 𑀬𑁄𑀦𑀺𑀯𑀲𑁂𑀦 𑀘 𑀧𑀯𑀢𑁆𑀢𑀺𑀁 𑀤𑀲𑁆𑀲𑁂𑀢𑀼𑀁 **‘‘𑀲𑀩𑁆𑀩𑀸𑀦𑀺𑀧𑀺 𑀧𑀦𑁂𑀢𑀸𑀦𑀻’’**𑀢𑁆𑀬𑀸𑀤𑀺 𑀯𑀼𑀢𑁆𑀢𑀁. **𑀬𑀣𑀸𑀭𑀳**𑀦𑁆𑀢𑀺 𑀲𑀪𑀸𑀯𑀓𑀧𑀭𑀺𑀧𑀼𑀡𑁆𑀡𑀸𑀬𑀢𑀦𑀸𑀦𑀁 𑀅𑀦𑀼𑀭𑀽𑀧𑀢𑁄.
+
+53\. 𑀓𑀫𑀮𑀓𑀼𑀳𑀭𑀕𑀩𑁆𑀪𑀫𑀮𑀸𑀤𑀺𑀲𑀁𑀲𑁂𑀤𑀝𑁆𑀞𑀸𑀦𑁂𑀲𑀼 𑀚𑀸𑀢𑀸 **𑀲𑀁𑀲𑁂𑀤𑀚𑀸**. 𑀉𑀧𑀧𑀸𑀢𑁄 𑀦𑁂𑀲𑀁 𑀅𑀢𑁆𑀣𑀻𑀢𑀺 **𑀑𑀧𑀧𑀸𑀢𑀺𑀓𑀸,** 𑀉𑀓𑁆𑀓𑀁𑀲𑀕𑀢𑀺𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑀯𑀲𑁂𑀦 𑀘𑁂𑀢𑁆𑀣 𑀯𑀺𑀲𑀺𑀝𑁆𑀞𑀉𑀧𑀧𑀸𑀢𑁄 𑀕𑀳𑀺𑀢𑁄 𑀬𑀣𑀸 ‘‘𑀅𑀪𑀺𑀭𑀽𑀧𑀲𑁆𑀲 𑀓𑀜𑁆𑀜𑀸 𑀤𑀸𑀢𑀩𑁆𑀩𑀸’’𑀢𑀺. **𑀲𑀢𑁆𑀢 𑀤𑀲𑀓𑀸𑀦𑀺 𑀧𑀸𑀢𑀼𑀪𑀯𑀦𑁆𑀢𑀺** 𑀧𑀭𑀺𑀧𑀼𑀡𑁆𑀡𑀸𑀬𑀢𑀦𑀪𑀸𑀯𑁂𑀦 𑀉𑀧𑀮𑀩𑁆𑀪𑀦𑀢𑁄. **𑀓𑀤𑀸𑀘𑀺 𑀦 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀺** 𑀚𑀘𑁆𑀘𑀦𑁆𑀥𑀚𑀘𑁆𑀘𑀩𑀥𑀺𑀭𑀚𑀘𑁆𑀘𑀸𑀖𑀸𑀦𑀦𑀧𑀼𑀁𑀲𑀓𑀆𑀤𑀺𑀓𑀧𑁆𑀧𑀺𑀓𑀸𑀦𑀁 𑀯𑀲𑁂𑀦. 𑀢𑀢𑁆𑀣 𑀲𑀼𑀕𑀢𑀺𑀬𑀁 𑀫𑀳𑀸𑀦𑀼𑀪𑀸𑀯𑁂𑀦 𑀓𑀫𑁆𑀫𑀼𑀦𑀸 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀫𑀸𑀦𑀸𑀦𑀁 𑀑𑀧𑀧𑀸𑀢𑀺𑀓𑀸𑀦𑀁 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀯𑁂𑀓𑀮𑁆𑀮𑀸𑀬𑁄𑀕𑀢𑁄 𑀘𑀓𑁆𑀔𑀼𑀲𑁄𑀢𑀖𑀸𑀦𑀸𑀮𑀸𑀪𑁄 𑀲𑀁𑀲𑁂𑀤𑀚𑀸𑀦𑀁, 𑀪𑀸𑀯𑀸𑀮𑀸𑀪𑁄 𑀧𑀞𑀫𑀓𑀧𑁆𑀧𑀺𑀓𑀑𑀧𑀧𑀸𑀢𑀺𑀓𑀸𑀦𑀁 𑀯𑀲𑁂𑀦𑀧𑀺. 𑀤𑀼𑀕𑁆𑀕𑀢𑀺𑀬𑀁 𑀧𑀦 𑀘𑀓𑁆𑀔𑀼𑀲𑁄𑀢𑀪𑀸𑀯𑀸𑀮𑀸𑀪𑁄 𑀤𑁆𑀯𑀺𑀦𑁆𑀦𑀫𑁆𑀧𑀺 𑀯𑀲𑁂𑀦, 𑀖𑀸𑀦𑀸𑀮𑀸𑀪𑁄 𑀲𑀁𑀲𑁂𑀤𑀚𑀸𑀦𑀫𑁂𑀯 𑀯𑀲𑁂𑀦, 𑀦 𑀑𑀧𑀧𑀸𑀢𑀺𑀓𑀸𑀦𑀁 𑀯𑀲𑁂𑀦𑀸𑀢𑀺 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀁. 𑀢𑀣𑀸 𑀳𑀺 **𑀥𑀫𑁆𑀫𑀳𑀤𑀬𑀯𑀺𑀪𑀗𑁆𑀕𑁂** ‘‘𑀓𑀸𑀫𑀥𑀸𑀢𑀼𑀬𑀸 𑀉𑀧𑀧𑀢𑁆𑀢𑀺𑀓𑁆𑀔𑀡𑁂 𑀓𑀲𑁆𑀲𑀘𑀺 𑀏𑀓𑀸𑀤𑀲𑀸𑀬𑀢𑀦𑀸𑀦𑀺 𑀧𑀸𑀢𑀼𑀪𑀯𑀦𑁆𑀢𑀺, 𑀓𑀲𑁆𑀲𑀘𑀺 𑀤𑀲, 𑀓𑀲𑁆𑀲𑀘𑀺 𑀅𑀧𑀭𑀸𑀦𑀺𑀧𑀺 𑀤𑀲, 𑀓𑀲𑁆𑀲𑀘𑀺 𑀦𑀯, 𑀓𑀲𑁆𑀲𑀘𑀺 𑀲𑀢𑁆𑀢𑀸’’𑀢𑀺 (𑀯𑀺𑀪. 1007) 𑀯𑀘𑀦𑀢𑁄 𑀧𑀭𑀺𑀧𑀼𑀡𑁆𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀲𑁆𑀲 𑀑𑀧𑀧𑀸𑀢𑀺𑀓𑀲𑁆𑀲 𑀲𑀤𑁆𑀤𑀸𑀬𑀢𑀦𑀯𑀚𑁆𑀚𑀺𑀢𑀸𑀦𑀺 𑀏𑀓𑀸𑀤𑀲𑀸𑀬𑀢𑀦𑀸𑀦𑀺 𑀯𑀼𑀢𑁆𑀢𑀸𑀦𑀺. 𑀅𑀦𑁆𑀥𑀲𑁆𑀲 𑀘𑀓𑁆𑀔𑀸𑀬𑀢𑀦𑀯𑀚𑁆𑀚𑀺𑀢𑀸𑀦𑀺 𑀤𑀲, 𑀢𑀣𑀸 𑀩𑀥𑀺𑀭𑀲𑁆𑀲 𑀲𑁄𑀢𑀸𑀬𑀢𑀦𑀯𑀚𑁆𑀚𑀺𑀢𑀸𑀦𑀺, 𑀅𑀦𑁆𑀥𑀩𑀥𑀺𑀭𑀲𑁆𑀲 𑀢𑀤𑀼𑀪𑀬𑀯𑀚𑁆𑀚𑀺𑀢𑀸𑀦𑀺 𑀦𑀯, 𑀕𑀩𑁆𑀪𑀲𑁂𑀬𑁆𑀬𑀓𑀲𑁆𑀲 𑀘𑀓𑁆𑀔𑀼𑀲𑁄𑀢𑀖𑀸𑀦𑀚𑀺𑀯𑁆𑀳𑀸𑀲𑀤𑁆𑀤𑀸𑀬𑀢𑀦𑀯𑀚𑁆𑀚𑀺𑀢𑀸𑀦𑀺𑀲𑀢𑁆𑀢𑀸𑀬𑀢𑀦𑀸𑀦𑀺 𑀯𑀼𑀢𑁆𑀢𑀸𑀦𑀺. 𑀬𑀤𑀺 𑀧𑀦 𑀅𑀖𑀸𑀦𑀓𑁄𑀧𑀺 𑀑𑀧𑀧𑀸𑀢𑀺𑀓𑁄 𑀲𑀺𑀬𑀸, 𑀅𑀦𑁆𑀥𑀩𑀥𑀺𑀭𑀸𑀖𑀸𑀦𑀓𑀸𑀦𑀁 𑀯𑀲𑁂𑀦 𑀢𑀺𑀓𑁆𑀔𑀢𑁆𑀢𑀼𑀁 𑀤𑀲, 𑀅𑀦𑁆𑀥𑀩𑀥𑀺𑀭𑀅𑀦𑁆𑀥𑀸𑀖𑀸𑀦𑀓𑀩𑀥𑀺𑀭𑀸𑀖𑀸𑀦𑀓𑀸𑀦𑀁 𑀯𑀲𑁂𑀦 𑀢𑀺𑀓𑁆𑀔𑀢𑁆𑀢𑀼𑀁 𑀦𑀯, 𑀅𑀦𑁆𑀥𑀩𑀥𑀺𑀭𑀸𑀖𑀸𑀦𑀓𑀲𑁆𑀲 𑀯𑀲𑁂𑀦 𑀘 𑀅𑀝𑁆𑀞 𑀆𑀬𑀢𑀦𑀸𑀦𑀺 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸𑀦𑀺 𑀲𑀺𑀬𑀼𑀁, 𑀦 𑀧𑀦𑁂𑀯𑀁 𑀯𑀼𑀢𑁆𑀢𑀸𑀦𑀺. 𑀢𑀲𑁆𑀫𑀸 𑀦𑀢𑁆𑀣𑀺 𑀑𑀧𑀧𑀸𑀢𑀺𑀓𑀲𑁆𑀲 𑀖𑀸𑀦𑀯𑁂𑀓𑀮𑁆𑀮𑀦𑁆𑀢𑀺. 𑀢𑀣𑀸 𑀘 𑀯𑀼𑀢𑁆𑀢𑀁 **𑀬𑀫𑀓𑀝𑁆𑀞𑀓𑀣𑀸𑀬𑀁** ‘‘𑀅𑀖𑀸𑀦𑀓𑁄 𑀑𑀧𑀧𑀸𑀢𑀺𑀓𑁄 𑀦𑀢𑁆𑀣𑀺. 𑀬𑀤𑀺 𑀪𑀯𑁂𑀬𑁆𑀬, 𑀓𑀲𑁆𑀲𑀘𑀺 𑀅𑀝𑁆𑀞𑀸𑀬𑀢𑀦𑀸𑀦𑀻𑀢𑀺 𑀯𑀤𑁂𑀬𑁆𑀬𑀸’’𑀢𑀺 (𑀬𑀫. 𑀅𑀝𑁆𑀞. 𑀆𑀬𑀢𑀦𑀬𑀫𑀓. 18-21).
+
+𑀲𑀁𑀲𑁂𑀤𑀚𑀸𑀦𑀁 𑀧𑀦 𑀖𑀸𑀦𑀸𑀪𑀸𑀯𑁄 𑀦 𑀲𑀓𑁆𑀓𑀸 𑀦𑀺𑀯𑀸𑀭𑁂𑀢𑀼𑀁 ‘‘𑀓𑀸𑀫𑀥𑀸𑀢𑀼𑀬𑀸 𑀉𑀧𑀧𑀢𑁆𑀢𑀺𑀓𑁆𑀔𑀡𑁂’’𑀢𑁆𑀬𑀸𑀤𑀺𑀧𑀸𑀴𑀺𑀬𑀸 (𑀯𑀺𑀪. 1007) 𑀑𑀧𑀧𑀸𑀢𑀺𑀓𑀬𑁄𑀦𑀺𑀫𑁂𑀯 𑀲𑀦𑁆𑀥𑀸𑀬, 𑀲𑀢𑁆𑀢𑀸𑀬𑀢𑀦𑀕𑁆𑀕𑀳𑀡𑀲𑁆𑀲 𑀘 𑀅𑀜𑁆𑀜𑁂𑀲𑀁 𑀅𑀲𑀫𑁆𑀪𑀯𑀢𑁄 𑀕𑀩𑁆𑀪𑀲𑁂𑀬𑁆𑀬𑀓𑀫𑁂𑀯 𑀲𑀦𑁆𑀥𑀸𑀬 𑀯𑀼𑀢𑁆𑀢𑀢𑁆𑀢𑀸. 𑀬𑀁 𑀧𑀦 ‘‘𑀲𑀁𑀲𑁂𑀤𑀚𑀬𑁄𑀦𑀺𑀓𑀸 𑀧𑀭𑀺𑀧𑀼𑀡𑁆𑀡𑀸𑀬𑀢𑀦𑀪𑀸𑀯𑁂𑀦 𑀑𑀧𑀧𑀸𑀢𑀺𑀓𑀲𑀗𑁆𑀕𑀳𑀁 𑀓𑀢𑁆𑀯𑀸 𑀯𑀼𑀢𑁆𑀢𑀸’’𑀢𑀺 𑀅𑀝𑁆𑀞𑀓𑀣𑀸𑀯𑀘𑀦𑀁, 𑀢𑀫𑁆𑀧𑀺 𑀧𑀭𑀺𑀧𑀼𑀡𑁆𑀡𑀸𑀬𑀢𑀦𑀁𑀬𑁂𑀯 𑀲𑀁𑀲𑁂𑀤𑀚𑀸𑀦𑀁 𑀑𑀧𑀧𑀸𑀢𑀺𑀓𑁂𑀲𑀼 𑀲𑀗𑁆𑀕𑀳𑀯𑀲𑁂𑀦 𑀯𑀼𑀢𑁆𑀢𑀁. 𑀅𑀧𑀭𑁂 𑀧𑀦 𑀬𑀫𑀓𑁂 𑀖𑀸𑀦𑀚𑀺𑀯𑁆𑀳𑀸𑀦𑀁 𑀲𑀳𑀘𑀸𑀭𑀺𑀢𑀸 𑀯𑀼𑀢𑁆𑀢𑀸𑀢𑀺 𑀅𑀚𑀺𑀯𑁆𑀳𑀲𑁆𑀲 𑀅𑀲𑀫𑁆𑀪𑀯𑀢𑁄 𑀅𑀖𑀸𑀦𑀓𑀲𑁆𑀲𑀧𑀺 𑀅𑀪𑀸𑀯𑀫𑁂𑀯 𑀯𑀡𑁆𑀡𑁂𑀦𑁆𑀢𑀺, 𑀢𑀢𑁆𑀣𑀸𑀧𑀺 𑀬𑀣𑀸 𑀘𑀓𑁆𑀔𑀼𑀲𑁄𑀢𑀸𑀦𑀺 𑀭𑀽𑀧𑀪𑀯𑁂 𑀖𑀸𑀦𑀚𑀺𑀯𑁆𑀳𑀸𑀳𑀺 𑀯𑀺𑀦𑀸 𑀧𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺, 𑀦 𑀏𑀯𑀁 𑀖𑀸𑀦𑀚𑀺𑀯𑁆𑀳𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁 𑀯𑀺𑀦𑀸 𑀧𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺 𑀤𑁆𑀯𑀺𑀦𑁆𑀦𑀫𑁆𑀧𑀺 𑀭𑀽𑀧𑀪𑀯𑁂 𑀅𑀦𑀼𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑀢𑁄𑀢𑀺 𑀏𑀯𑀁 𑀯𑀺𑀲𑀼𑀁 𑀯𑀺𑀲𑀼𑀁 𑀓𑀸𑀫𑀪𑀯𑁂 𑀅𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀯𑀲𑁂𑀦 𑀢𑁂𑀲𑀁 𑀲𑀳𑀘𑀸𑀭𑀺𑀢𑀸 𑀯𑀼𑀢𑁆𑀢𑀸𑀢𑀺 𑀦 𑀦 𑀲𑀓𑁆𑀓𑀸 𑀯𑀢𑁆𑀢𑀼𑀦𑁆𑀢𑀺.
+
+54\. 𑀕𑀩𑁆𑀪𑁂 𑀫𑀸𑀢𑀼𑀓𑀼𑀘𑁆𑀙𑀺𑀬𑀁 𑀲𑁂𑀦𑁆𑀢𑀻𑀢𑀺 𑀕𑀩𑁆𑀪𑀲𑁂𑀬𑁆𑀬𑀓𑀸, 𑀢𑁂𑀬𑁂𑀯 𑀭𑀽𑀧𑀸𑀤𑀻𑀲𑀼 𑀲𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀢𑁆𑀢𑀸𑀢𑀺 **𑀕𑀩𑁆𑀪𑀲𑁂𑀬𑁆𑀬𑀓𑀲𑀢𑁆𑀢𑀸**. 𑀏𑀢𑁂 𑀅𑀡𑁆𑀟𑀚𑀚𑀮𑀸𑀩𑀼𑀚𑀸. **𑀢𑀻𑀡𑀺 𑀤𑀲𑀓𑀸𑀦𑀺 𑀧𑀸𑀢𑀼𑀪𑀯𑀦𑁆𑀢𑀺,** 𑀬𑀸𑀦𑀺 ‘‘𑀓𑀮𑀮𑀭𑀽𑀧’’𑀦𑁆𑀢𑀺 𑀯𑀼𑀘𑁆𑀘𑀦𑁆𑀢𑀺, 𑀧𑀭𑀺𑀧𑀺𑀡𑁆𑀟𑀺𑀢𑀸𑀦𑀺 𑀘 𑀢𑀸𑀦𑀺 𑀚𑀸𑀢𑀺𑀉𑀡𑁆𑀡𑀸𑀬 𑀏𑀓𑀲𑁆𑀲 𑀅𑀁𑀲𑀼𑀦𑁄 𑀧𑀲𑀦𑁆𑀦𑀢𑀺𑀮𑀢𑁂𑀮𑁂 𑀧𑀓𑁆𑀔𑀺𑀧𑀺𑀢𑁆𑀯𑀸 𑀉𑀤𑁆𑀥𑀝𑀲𑁆𑀲 𑀧𑀕𑁆𑀖𑀭𑀺𑀢𑁆𑀯𑀸 𑀅𑀕𑁆𑀕𑁂 𑀞𑀺𑀢𑀩𑀺𑀦𑁆𑀤𑀼𑀫𑀢𑁆𑀢𑀸𑀦𑀺 𑀅𑀘𑁆𑀙𑀸𑀦𑀺 𑀯𑀺𑀧𑁆𑀧𑀲𑀦𑁆𑀦𑀸𑀦𑀺. **𑀓𑀤𑀸𑀘𑀺 𑀦 𑀮𑀩𑁆𑀪𑀢𑀺** 𑀅𑀪𑀸𑀯𑀓𑀲𑀢𑁆𑀢𑀸𑀦𑀁 𑀯𑀲𑁂𑀦. **𑀢𑀢𑁄 𑀧𑀭**𑀦𑁆𑀢𑀺 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀢𑁄 𑀧𑀭𑀁. **𑀧𑀯𑀢𑁆𑀢𑀺𑀓𑀸𑀮𑁂**𑀢𑀺 𑀲𑀢𑁆𑀢𑀫𑁂 𑀲𑀢𑁆𑀢𑀸𑀳𑁂, **𑀝𑀻𑀓𑀸𑀓𑀸𑀭**𑀫𑀢𑁂𑀦 𑀏𑀓𑀸𑀤𑀲𑀫𑁂 𑀲𑀢𑁆𑀢𑀸𑀳𑁂 𑀯𑀸. **𑀓𑀫𑁂𑀦𑀸**𑀢𑀺 𑀘𑀓𑁆𑀔𑀼𑀤𑀲𑀓𑀧𑀸𑀢𑀼𑀪𑀸𑀯𑀢𑁄 𑀲𑀢𑁆𑀢𑀸𑀳𑀸𑀢𑀺𑀓𑁆𑀓𑀫𑁂𑀦 𑀲𑁄𑀢𑀤𑀲𑀓𑀁, 𑀢𑀢𑁄 𑀲𑀢𑁆𑀢𑀸𑀳𑀸𑀢𑀺𑀓𑁆𑀓𑀫𑁂𑀦 𑀖𑀸𑀦𑀤𑀲𑀓𑀁, 𑀢𑀢𑁄 𑀲𑀢𑁆𑀢𑀸𑀳𑀸𑀢𑀺𑀓𑁆𑀓𑀫𑁂𑀦 𑀚𑀺𑀯𑁆𑀳𑀸𑀤𑀲𑀓𑀦𑁆𑀢𑀺 𑀏𑀯𑀁 𑀅𑀦𑀼𑀓𑁆𑀓𑀫𑁂𑀦. **𑀅𑀝𑁆𑀞𑀓𑀣𑀸𑀬𑀫𑁆𑀧𑀺** 𑀳𑀺 𑀅𑀬𑀫𑀢𑁆𑀣𑁄 𑀤𑀲𑁆𑀲𑀺𑀢𑁄𑀯.
+
+55\. **𑀞𑀺𑀢𑀺𑀓𑀸𑀮**𑀦𑁆𑀢𑀺 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀞𑀺𑀢𑀺𑀓𑀸𑀮𑀁. 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀚𑀸𑀢𑀸 𑀳𑀺 𑀉𑀢𑀼 𑀞𑀸𑀦𑀧𑁆𑀧𑀢𑁆𑀢𑀸 𑀢𑀲𑁆𑀲 𑀞𑀺𑀢𑀺𑀓𑁆𑀔𑀡𑁂 𑀲𑀼𑀤𑁆𑀥𑀝𑁆𑀞𑀓𑀁 𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀧𑁂𑀢𑀺, 𑀢𑀤𑀸 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀸 𑀪𑀗𑁆𑀕𑀓𑁆𑀔𑀡𑁂𑀢𑁆𑀬𑀸𑀤𑀺𑀦𑀸 𑀅𑀦𑀼𑀓𑁆𑀓𑀫𑁂𑀦 𑀉𑀢𑀼 𑀭𑀽𑀧𑀁 𑀚𑀦𑁂𑀢𑀺. **𑀑𑀚𑀸𑀨𑀭𑀡𑀫𑀼𑀧𑀸𑀤𑀸𑀬𑀸**𑀢𑀺 𑀕𑀩𑁆𑀪𑀲𑁂𑀬𑁆𑀬𑀓𑀲𑁆𑀲 𑀫𑀸𑀢𑀼 𑀅𑀚𑁆𑀛𑁄𑀳𑀝𑀸𑀳𑀸𑀭𑀢𑁄 𑀲𑀁𑀲𑁂𑀤𑀚𑁄𑀧𑀧𑀸𑀢𑀺𑀓𑀸𑀦𑀜𑁆𑀘 𑀫𑀼𑀔𑀕𑀢𑀲𑁂𑀫𑁆𑀳𑀸𑀤𑀺𑀢𑁄 𑀑𑀚𑀸𑀬 𑀭𑀲𑀳𑀭𑀡𑀻𑀅𑀦𑀼𑀲𑀸𑀭𑁂𑀦 𑀲𑀭𑀻𑀭𑁂 𑀨𑀭𑀡𑀓𑀸𑀮𑀢𑁄 𑀧𑀝𑁆𑀞𑀸𑀬.
+
+56\. 𑀘𑀼𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑀭𑀺𑀫𑀁 𑀏𑀢𑀲𑁆𑀲𑀸𑀢𑀺 **𑀘𑀼𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑁄𑀧𑀭𑀺. 𑀓𑀫𑁆𑀫𑀚𑀭𑀽𑀧𑀸𑀦𑀺 𑀦 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑁆𑀢𑀺** 𑀢𑀤𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀬𑀁 𑀫𑀭𑀡𑀸𑀪𑀸𑀯𑀢𑁄. 𑀓𑀫𑁆𑀫𑀚𑀭𑀽𑀧𑀯𑀺𑀘𑁆𑀙𑁂𑀤𑁂 𑀳𑀺 ‘‘𑀫𑀢𑁄’’𑀢𑀺 𑀯𑀼𑀘𑁆𑀘𑀢𑀺. 𑀬𑀣𑀸𑀳 –
+
+‘‘𑀆𑀬𑀼 𑀉𑀲𑁆𑀫𑀸 𑀘 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀁, 𑀬𑀤𑀸 𑀓𑀸𑀬𑀁 𑀚𑀳𑀦𑁆𑀢𑀺𑀫𑀁; 
+𑀅𑀧𑀯𑀺𑀤𑁆𑀥𑁄 𑀢𑀤𑀸 𑀲𑁂𑀢𑀺, 𑀦𑀺𑀭𑀢𑁆𑀣𑀁𑀯 𑀓𑀮𑀺𑀗𑁆𑀕𑀭’’𑀦𑁆𑀢𑀺. (𑀲𑀁. 𑀦𑀺. 3.95 𑀣𑁄𑀓𑀁 𑀯𑀺𑀲𑀤𑀺𑀲𑀁);
+
+**𑀧𑀼𑀭𑁂𑀢𑀭**𑀦𑁆𑀢𑀺 𑀲𑀢𑁆𑀢𑀭𑀲𑀫𑀲𑁆𑀲 𑀉𑀧𑁆𑀧𑀸𑀤𑀓𑁆𑀔𑀡𑁂. **𑀢𑀢𑁄𑀧𑀭𑀁 𑀘𑀺𑀢𑁆𑀢𑀚𑀸𑀳𑀸𑀭𑀚𑀭𑀽𑀧𑀜𑁆𑀘 𑀯𑁄𑀘𑁆𑀙𑀺𑀚𑁆𑀚𑀢𑀻**𑀢𑀺 𑀅𑀚𑀻𑀯𑀓𑀲𑀦𑁆𑀢𑀸𑀦𑁂 𑀢𑁂𑀲𑀁 𑀉𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀅𑀪𑀸𑀯𑀢𑁄 𑀬𑀣𑀸𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀚𑀁, 𑀆𑀳𑀸𑀭𑀚𑀜𑁆𑀘 𑀢𑀢𑁄 𑀧𑀭𑀁 𑀓𑀺𑀜𑁆𑀘𑀺 𑀓𑀸𑀮𑀁 𑀧𑀯𑀢𑁆𑀢𑀺𑀢𑁆𑀯𑀸 𑀦𑀺𑀭𑀼𑀚𑁆𑀛𑀢𑀺. 𑀅𑀧𑀭𑁂 𑀧𑀦 𑀆𑀘𑀭𑀺𑀬𑀸 ‘‘𑀘𑀺𑀢𑁆𑀢𑀚𑀭𑀽𑀧𑀁 𑀘𑀼𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑀢𑁄 𑀧𑀼𑀭𑁂𑀢𑀭𑀫𑁂𑀯 𑀯𑁄𑀘𑁆𑀙𑀺𑀚𑁆𑀚𑀢𑀻’’𑀢𑀺 𑀯𑀡𑁆𑀡𑁂𑀦𑁆𑀢𑀺.
+
+58\. 𑀭𑀽𑀧𑀮𑁄𑀓𑁂 𑀖𑀸𑀦𑀚𑀺𑀯𑁆𑀳𑀸𑀓𑀸𑀬𑀸𑀦𑀁 𑀅𑀪𑀸𑀯𑁂 𑀓𑀸𑀭𑀡𑀁 𑀯𑀼𑀢𑁆𑀢𑀫𑁂𑀯. 𑀪𑀸𑀯𑀤𑁆𑀯𑀬𑀁 𑀧𑀦 𑀩𑀳𑀮𑀓𑀸𑀫𑀭𑀸𑀕𑀽𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑀢𑁆𑀢𑀸 𑀩𑁆𑀭𑀳𑁆𑀫𑀸𑀦𑀜𑁆𑀘 𑀢𑀤𑀪𑀸𑀯𑀢𑁄 𑀢𑀢𑁆𑀣 𑀦 𑀧𑀯𑀢𑁆𑀢𑀢𑀺. **𑀆𑀳𑀸𑀭𑀚𑀓𑀮𑀸𑀧𑀸𑀦𑀺 𑀘 𑀦 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀺** 𑀅𑀚𑁆𑀛𑁄𑀳𑀝𑀸𑀳𑀸𑀭𑀸𑀪𑀸𑀯𑁂𑀦 𑀲𑀭𑀻𑀭𑀕𑀢𑀲𑁆𑀲𑀧𑀺 𑀆𑀳𑀸𑀭𑀲𑁆𑀲 𑀭𑀽𑀧𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀧𑀦𑀸𑀪𑀸𑀯𑀢𑁄. 𑀩𑀸𑀳𑀺𑀭𑀜𑁆𑀳𑀺 𑀉𑀢𑀼𑀁, 𑀆𑀳𑀸𑀭𑀜𑁆𑀘 𑀉𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑀁 𑀮𑀪𑀺𑀢𑁆𑀯𑀸 𑀉𑀢𑀼𑀆𑀳𑀸𑀭𑀸 𑀭𑀽𑀧𑀁 𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀧𑁂𑀦𑁆𑀢𑀺. **𑀚𑀻𑀯𑀺𑀢𑀦𑀯𑀓**𑀦𑁆𑀢𑀺 𑀓𑀸𑀬𑀸𑀪𑀸𑀯𑀢𑁄 𑀓𑀸𑀬𑀤𑀲𑀓𑀝𑁆𑀞𑀸𑀦𑀺𑀬𑀁 𑀚𑀻𑀯𑀺𑀢𑀦𑀯𑀓𑀁.
+
+59\. **𑀅𑀢𑀺𑀭𑀺𑀘𑁆𑀙𑀢𑀺** 𑀲𑁂𑀲𑀩𑁆𑀭𑀳𑁆𑀫𑀸𑀦𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀁, 𑀧𑀯𑀢𑁆𑀢𑁂 𑀘 𑀉𑀧𑀮𑀪𑀺𑀢𑀩𑁆𑀩𑀭𑀽𑀧𑀢𑁄 𑀅𑀯𑀲𑀺𑀝𑁆𑀞𑀁 𑀳𑁄𑀢𑀺, 𑀫𑀭𑀡𑀓𑀸𑀮𑁂 𑀧𑀦 𑀩𑁆𑀭𑀳𑁆𑀫𑀸𑀦𑀁 𑀲𑀭𑀻𑀭𑀦𑀺𑀓𑁆𑀔𑁂𑀧𑀸𑀪𑀸𑀯𑀢𑁄 𑀲𑀩𑁆𑀩𑁂𑀲𑀫𑁆𑀧𑀺 𑀢𑀺𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀺, 𑀤𑁆𑀯𑀺𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀺 𑀘 𑀲𑀳𑁂𑀯 𑀦𑀺𑀭𑀼𑀚𑁆𑀛𑀦𑁆𑀢𑀺.
+
+61\. **𑀭𑀽𑀧𑁂𑀲𑀼 𑀢𑁂𑀯𑀻𑀲𑀢𑀺** 𑀖𑀸𑀦𑀚𑀺𑀯𑁆𑀳𑀸𑀓𑀸𑀬𑀪𑀸𑀯𑀤𑁆𑀯𑀬𑀯𑀲𑁂𑀦 𑀧𑀜𑁆𑀘𑀦𑁆𑀦𑀁 𑀅𑀪𑀸𑀯𑀢𑁄. 𑀓𑁂𑀘𑀺 𑀧𑀦 ‘‘𑀮𑀳𑀼𑀢𑀸𑀤𑀺𑀢𑁆𑀢𑀬𑀫𑁆𑀧𑀺 𑀢𑁂𑀲𑀼 𑀦𑀢𑁆𑀣𑀺 𑀤𑀦𑁆𑀥𑀢𑁆𑀢𑀓𑀭𑀸𑀤𑀺𑀥𑀸𑀢𑀼𑀓𑁆𑀔𑁄𑀪𑀸𑀪𑀸𑀯𑀢𑁄’’𑀢𑀺 𑀯𑀤𑀦𑁆𑀢𑀺, 𑀢𑀁 𑀅𑀓𑀸𑀭𑀡𑀁. 𑀦 𑀳𑀺 𑀯𑀽𑀧𑀲𑀫𑁂𑀢𑀩𑁆𑀩𑀸𑀧𑁂𑀓𑁆𑀔𑀸 𑀢𑀩𑁆𑀩𑀺𑀭𑁄𑀥𑀺𑀥𑀫𑁆𑀫𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺 𑀢𑀣𑀸 𑀲𑀢𑀺 𑀲𑀳𑁂𑀢𑀼𑀓𑀓𑀺𑀭𑀺𑀬𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀮𑀳𑀼𑀢𑀸𑀤𑀻𑀦𑀁 𑀅𑀪𑀸𑀯𑀧𑁆𑀧𑀲𑀗𑁆𑀕𑀢𑁄. **‘‘𑀲𑀤𑁆𑀤𑁄 𑀯𑀺𑀓𑀸𑀭𑁄’’**𑀢𑁆𑀬𑀸𑀤𑀺 𑀲𑀩𑁆𑀩𑁂𑀲𑀫𑁆𑀧𑀺 𑀲𑀸𑀥𑀸𑀭𑀡𑀯𑀲𑁂𑀦 𑀯𑀼𑀢𑁆𑀢𑀁.
+
+*𑀭𑀽𑀧𑀧𑀯𑀢𑁆𑀢𑀺𑀓𑁆𑀓𑀫𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+#### 𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀪𑁂𑀤𑀯𑀡𑁆𑀡𑀦𑀸
+
+62\. 𑀏𑀢𑁆𑀢𑀸𑀯𑀢𑀸 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀭𑀽𑀧𑀸𑀦𑀺 𑀯𑀺𑀪𑀸𑀕𑀢𑁄 𑀦𑀺𑀤𑁆𑀤𑀺𑀲𑀺𑀢𑁆𑀯𑀸 𑀇𑀤𑀸𑀦𑀺 𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀁 𑀦𑀺𑀤𑁆𑀤𑀺𑀲𑀦𑁆𑀢𑁄 𑀆𑀳 **‘‘𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀁 𑀧𑀦𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺. **‘‘𑀘𑀢𑀼𑀫𑀕𑁆𑀕𑀜𑀸𑀡𑁂𑀦 𑀲𑀘𑁆𑀙𑀺𑀓𑀸𑀢𑀩𑁆𑀩’’**𑀦𑁆𑀢𑀺 𑀇𑀫𑀺𑀦𑀸 𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀲𑁆𑀲 𑀢𑀁𑀢𑀁𑀅𑀭𑀺𑀬𑀧𑀼𑀕𑁆𑀕𑀮𑀸𑀦𑀁 𑀧𑀘𑁆𑀘𑀓𑁆𑀔𑀲𑀺𑀤𑁆𑀥𑀢𑀁 𑀤𑀲𑁆𑀲𑁂𑀢𑀺. **‘‘𑀫𑀕𑁆𑀕𑀨𑀮𑀸𑀦𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀪𑀽𑀢’’**𑀦𑁆𑀢𑀺 𑀇𑀫𑀺𑀦𑀸 𑀓𑀮𑁆𑀬𑀸𑀡𑀧𑀼𑀣𑀼𑀚𑁆𑀚𑀦𑀸𑀦𑀁 𑀅𑀦𑀼𑀫𑀸𑀦𑀲𑀺𑀤𑁆𑀥𑀢𑀁. 𑀲𑀗𑁆𑀔𑀢𑀥𑀫𑁆𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀜𑁆𑀳𑀺, 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀯𑀸 𑀜𑀸𑀡𑀁 𑀓𑀺𑀮𑁂𑀲𑀸𑀦𑀁 𑀲𑀫𑀼𑀘𑁆𑀙𑁂𑀤𑀧𑀝𑀺𑀧𑁆𑀧𑀲𑁆𑀲𑀫𑁆𑀪𑀦𑁂 𑀅𑀲𑀫𑀢𑁆𑀣𑀁, 𑀅𑀢𑁆𑀣𑀺 𑀘 𑀮𑁄𑀓𑁂 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑀼𑀘𑁆𑀙𑁂𑀤𑀸𑀤𑀺. 𑀢𑀲𑁆𑀫𑀸 𑀅𑀢𑁆𑀣𑀺 𑀲𑀗𑁆𑀔𑀢𑀲𑀫𑁆𑀫𑀼𑀢𑀺𑀥𑀫𑁆𑀫𑀯𑀺𑀧𑀭𑀻𑀢𑁄 𑀓𑀺𑀮𑁂𑀲𑀸𑀦𑀁 𑀲𑀫𑀼𑀘𑁆𑀙𑁂𑀤𑀧𑀝𑀺𑀧𑁆𑀧𑀲𑁆𑀲𑀤𑁆𑀥𑀺𑀓𑀭𑀸𑀦𑀁 𑀫𑀕𑁆𑀕𑀨𑀮𑀸𑀦𑀁 𑀆𑀭𑀫𑁆𑀫𑀡𑀪𑀽𑀢𑁄 𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀁 𑀦𑀸𑀫 𑀏𑀓𑁄 𑀥𑀫𑁆𑀫𑁄𑀢𑀺 𑀲𑀺𑀤𑁆𑀥𑀁. 𑀧𑀘𑁆𑀘𑀓𑁆𑀔𑀸𑀦𑀼𑀫𑀸𑀦𑀲𑀺𑀤𑁆𑀥𑀢𑀸𑀲𑀦𑁆𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀘 𑀅𑀪𑀸𑀯𑀫𑀢𑁆𑀢𑀁 𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀦𑁆𑀢𑀺 𑀯𑀺𑀧𑁆𑀧𑀝𑀺𑀧𑀦𑁆𑀦𑀸𑀦𑀁 𑀯𑀸𑀤𑀁 𑀦𑀺𑀲𑁂𑀥𑁂𑀢𑀻𑀢𑀺 𑀅𑀮𑀫𑀢𑀺𑀧𑁆𑀧𑀧𑀜𑁆𑀘𑁂𑀦. 𑀔𑀦𑁆𑀥𑀸𑀤𑀺𑀪𑁂𑀤𑁂 𑀢𑁂𑀪𑀽𑀫𑀓𑀥𑀫𑁆𑀫𑁂 𑀳𑁂𑀝𑁆𑀞𑀼𑀧𑀭𑀺𑀬𑀯𑀲𑁂𑀦 𑀯𑀺𑀦𑀦𑀢𑁄 𑀲𑀁𑀲𑀺𑀩𑁆𑀩𑀦𑀢𑁄 **𑀯𑀸𑀦𑀲𑀗𑁆𑀔𑀸𑀢𑀸𑀬** 𑀢𑀡𑁆𑀳𑀸𑀬 **𑀦𑀺𑀓𑁆𑀔𑀦𑁆𑀢𑀢𑁆𑀢𑀸** 𑀯𑀺𑀲𑀬𑀸𑀢𑀺𑀓𑁆𑀓𑀫𑀯𑀲𑁂𑀦 𑀅𑀢𑀻𑀢𑀢𑁆𑀢𑀸.
+
+63\. **𑀲𑀪𑀸𑀯𑀢𑁄**𑀢𑀺 𑀅𑀢𑁆𑀢𑀦𑁄 𑀲𑀦𑁆𑀢𑀺𑀮𑀓𑁆𑀔𑀡𑁂𑀦. 𑀉𑀧𑀸𑀤𑀻𑀬𑀢𑀺 𑀓𑀸𑀫𑀼𑀧𑀸𑀤𑀸𑀤𑀻𑀳𑀻𑀢𑀺 𑀉𑀧𑀸𑀤𑀺, 𑀧𑀜𑁆𑀘𑀓𑁆𑀔𑀦𑁆𑀥𑀲𑁆𑀲𑁂𑀢𑀁 𑀅𑀥𑀺𑀯𑀘𑀦𑀁, 𑀉𑀧𑀸𑀤𑀺𑀬𑁂𑀯 𑀲𑁂𑀲𑁄 𑀓𑀺𑀮𑁂𑀲𑁂𑀳𑀻𑀢𑀺 𑀉𑀧𑀸𑀤𑀺𑀲𑁂𑀲𑁄, 𑀢𑁂𑀦 𑀲𑀳 𑀯𑀢𑁆𑀢𑀢𑀻𑀢𑀺 𑀲𑀉𑀧𑀸𑀤𑀺𑀲𑁂𑀲𑀸, 𑀲𑀸 𑀏𑀯 𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀥𑀸𑀢𑀽𑀢𑀺 **𑀲𑀉𑀧𑀸𑀤𑀺𑀲𑁂𑀲𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀥𑀸𑀢𑀼. 𑀓𑀸𑀭𑀡𑀧𑀭𑀺𑀬𑀸𑀬𑁂𑀦𑀸**𑀢𑀺 𑀲𑀉𑀧𑀸𑀤𑀺𑀲𑁂𑀲𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀧𑀜𑁆𑀜𑀸𑀧𑀦𑁂 𑀓𑀸𑀭𑀡𑀪𑀽𑀢𑀲𑁆𑀲 𑀉𑀧𑀸𑀤𑀺𑀲𑁂𑀲 𑀪𑀸𑀯𑀸𑀪𑀸𑀯𑀲𑁆𑀲 𑀮𑁂𑀲𑁂𑀦.
+
+64\. 𑀆𑀭𑀫𑁆𑀫𑀡𑀢𑁄, 𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀢𑁄 𑀘 𑀭𑀸𑀕𑀤𑁄𑀲𑀫𑁄𑀳𑁂𑀳𑀺 𑀲𑀼𑀜𑁆𑀜𑀢𑁆𑀢𑀸 𑀲𑀼𑀜𑁆𑀜𑀁, 𑀲𑀼𑀜𑁆𑀜𑀫𑁂𑀯 **𑀲𑀼𑀜𑁆𑀜𑀢𑀁,** 𑀢𑀣𑀸 𑀭𑀸𑀕𑀸𑀤𑀺𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀭𑀳𑀺𑀢𑀢𑁆𑀢𑀸 **𑀅𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁**. 𑀭𑀸𑀕𑀸𑀤𑀺𑀧𑀡𑀺𑀥𑀺𑀭𑀳𑀺𑀢𑀢𑁆𑀢𑀸 **𑀅𑀧𑁆𑀧𑀡𑀺𑀳𑀺𑀢𑀁**. 𑀲𑀩𑁆𑀩𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀳𑀺 𑀯𑀸 𑀲𑀼𑀜𑁆𑀜𑀢𑁆𑀢𑀸 **𑀲𑀼𑀜𑁆𑀜𑀢𑀁**. 𑀲𑀩𑁆𑀩𑀲𑀗𑁆𑀔𑀸𑀭𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀸𑀪𑀸𑀯𑀢𑁄 **𑀅𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁**. 𑀢𑀡𑁆𑀳𑀸𑀧𑀡𑀺𑀥𑀺𑀬𑀸 𑀅𑀪𑀸𑀯𑀢𑁄 **𑀅𑀧𑁆𑀧𑀡𑀺𑀳𑀺𑀢𑀁**.
+
+65\. 𑀘𑀯𑀦𑀸𑀪𑀸𑀯𑀢𑁄 **𑀅𑀘𑁆𑀘𑀼𑀢𑀁**. 𑀅𑀦𑁆𑀢𑀲𑁆𑀲 𑀧𑀭𑀺𑀬𑁄𑀲𑀸𑀦𑀲𑁆𑀲 𑀅𑀢𑀺𑀓𑁆𑀓𑀦𑁆𑀢𑀢𑁆𑀢𑀸 **𑀅𑀘𑁆𑀘𑀦𑁆𑀢𑀁**. 𑀧𑀘𑁆𑀘𑀬𑁂𑀳𑀺 𑀅𑀲𑀗𑁆𑀔𑀢𑀢𑁆𑀢𑀸 **𑀅𑀲𑀗𑁆𑀔𑀢𑀁**. 𑀅𑀢𑁆𑀢𑀦𑁄 𑀉𑀢𑁆𑀢𑀭𑀺𑀢𑀭𑀲𑁆𑀲 𑀅𑀪𑀸𑀯𑀢𑁄, 𑀲𑀳𑀥𑀫𑁆𑀫𑁂𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀲𑁆𑀲 𑀉𑀢𑁆𑀢𑀭𑀲𑁆𑀲 𑀯𑀸 𑀅𑀪𑀸𑀯𑀢𑁄 **𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀁**. 𑀯𑀸𑀦𑀢𑁄 𑀢𑀡𑁆𑀳𑀸𑀢𑁄 𑀫𑀼𑀢𑁆𑀢𑀢𑁆𑀢𑀸 𑀲𑀩𑁆𑀩𑀲𑁄 𑀅𑀧𑀕𑀢𑀢𑁆𑀢𑀸 **𑀯𑀸𑀦𑀫𑀼𑀢𑁆𑀢𑀸**. 𑀫𑀳𑀦𑁆𑀢𑁂 𑀲𑀻𑀮𑀓𑁆𑀔𑀦𑁆𑀥𑀸𑀤𑀺𑀓𑁂 𑀏𑀲𑀦𑁆𑀢𑀺 𑀕𑀯𑁂𑀲𑀦𑁆𑀢𑀻𑀢𑀺 **𑀫𑀳𑁂𑀲𑀬𑁄. ‘‘𑀇𑀢𑀺 𑀘𑀺𑀢𑁆𑀢’’**𑀦𑁆𑀢𑁆𑀬𑀸𑀤𑀺 𑀙𑀳𑀺 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁂𑀳𑀺 𑀯𑀺𑀪𑀢𑁆𑀢𑀸𑀦𑀁 𑀘𑀺𑀢𑁆𑀢𑀸𑀤𑀻𑀦𑀁 𑀦𑀺𑀕𑀫𑀦𑀁.
+
+*𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀪𑁂𑀤𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+*𑀇𑀢𑀺 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀢𑁆𑀣𑀯𑀺𑀪𑀸𑀯𑀺𑀦𑀺𑀬𑀸 𑀦𑀸𑀫 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀢𑁆𑀣𑀲𑀗𑁆𑀕𑀳𑀯𑀡𑁆𑀡𑀦𑀸𑀬*
+
+*𑀭𑀽𑀧𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+</TabItem>
+</Tabs>

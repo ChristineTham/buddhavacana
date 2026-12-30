@@ -1,0 +1,142 @@
+---
+title: "Dhammasaṅgaṇī — Enumeration of Phenomena"
+description: "Overview of the *Dhammasaṅgaṇī* (*29Dhs*), the first book of the Theravāda Abhidhamma Piṭaka, systematically enumerating mental and material phenomena through its matrix (*Mātikā*) and fourfold exposition (*Niddesa*)."
+sidebar:
+  label: "Overview"
+  order: 400
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+
+Source text: [29Dhs Dhammasaṅgaṇīpāḷi](https://tipitaka2500.github.io/tipitaka/29Dhs.html) (*World Tipiṭaka Edition*).
+
+The ***Dhammasaṅgaṇī*** ("Enumeration of Phenomena") is the first book of the Abhidhamma Piṭaka. It opens with a comprehensive analytical matrix (*Mātikā*) of 22 triads (*tika*), 100 Abhidhamma dyads (*duka*), and 42 Suttanta dyads (*suttantikaduka*), followed by four books of detailed exposition (*Niddesa*):
+
+1. **[1 Mātikā](1-matika/)** — The complete table of 22 triads, 100 Abhidhamma dyads, and 42 Suttanta dyads.
+2. **[2.1 Cittuppādakaṇḍa (Wholesome)](2-1-cittuppada-kusala/)** — Detailed enumeration of wholesome minds across the sensory, form, formless, and transcendent spheres.
+3. **[2.1 Cittuppādakaṇḍa (Unwholesome & Indeterminate)](2-1-cittuppada-akusala-abyakata/)** — Detailed enumeration of unwholesome, resultant, and functional indeterminate minds.
+4. **[2.2 Rūpakaṇḍa](2-2-rupa/)** — Enumeration and elevenfold classification of form (*rūpa*).
+5. **[2.3 Nikkhepakaṇḍa](2-3-nikkhepa/)** — Summary exposition of every triad and dyad in the *Mātikā*.
+6. **[2.4 Aṭṭhakathākaṇḍa](2-4-atthakatha/)** — Concise commentarial key mapping each Abhidhamma triad and dyad to the ultimate categories.
+
+## Structural Map of the *Dhammasaṅgaṇī*
+
+```mermaid
+flowchart TB
+    M["1 Mātikā (Analytical Matrix — 164 Headings)"]
+    M1["1.1 Tikamātikā (22 Triads)"]
+    M2["1.2 Dukamātikā (100 Abhidhamma Dyads / 13 Clusters)"]
+    M3["1.3 Suttantikadukamātikā (42 Suttanta Dyads)"]
+
+    M --> M1
+    M --> M2
+    M --> M3
+
+    N["2 Niddesa (Four Books of Exposition)"]
+    M1 --> N
+    M2 --> N
+    M3 --> N
+
+    C1["2.1 Cittuppādakaṇḍa — Wholesome Minds (Kusaladhammā)"]
+    C2["2.1 Cittuppādakaṇḍa — Unwholesome & Indeterminate (Akusala & Abyākata)"]
+    R["2.2 Rūpakaṇḍa — Form (Rūpa, 11-Fold Matrix)"]
+    NK["2.3 Nikkhepakaṇḍa — Full Definitions of All 164 Headings"]
+    AK["2.4 Aṭṭhakathākaṇḍa — Concise Key to 122 Abhidhamma Headings"]
+
+    N --> C1
+    N --> C2
+    N --> R
+    N --> NK
+    N --> AK
+```
+
+*Volume flow by structural factor counts across the Mātikā and four Niddesa books (triads, dyads, citta, cetasika, and rūpa):*
+
+```mermaid
+---
+config:
+  sankey:
+    width: 900
+    height: 680
+---
+sankey-beta
+
+Dhammasangani,1 Matika (Headings),164
+1 Matika (Headings),1.1 Tikamatika (Triads),22
+1 Matika (Headings),1.2 Dukamatika (Abhidhamma Dyads),100
+1 Matika (Headings),1.3 Suttantikadukamatika (Suttanta Dyads),42
+Dhammasangani,2.1 Cittuppadakanda (Citta & Cetasika),177
+2.1 Cittuppadakanda (Citta & Cetasika),Citta (121 Minds),121
+Citta (121 Minds),Kusala (Wholesome),37
+Citta (121 Minds),Akusala (Unwholesome),12
+Citta (121 Minds),Vipaka (Resultant),52
+Citta (121 Minds),Kiriya (Functional),20
+2.1 Cittuppadakanda (Citta & Cetasika),Cetasika (Core Mental Factors),56
+Dhammasangani,2.2 Rupakanda (Defined Rupa),27
+2.2 Rupakanda (Defined Rupa),Mahabhuta (Great Components),4
+2.2 Rupakanda (Defined Rupa),Upadaya Rupa (Derived Form),23
+Dhammasangani,2.3 Nikkhepakanda (Defined Headings),164
+2.3 Nikkhepakanda (Defined Headings),2.3.1 Triads,22
+2.3 Nikkhepakanda (Defined Headings),2.3.2 Abhidhamma Dyads,100
+2.3 Nikkhepakanda (Defined Headings),2.3.3 Suttanta Dyads,42
+Dhammasangani,2.4 Atthakathakanda (Synopsised Headings),122
+2.4 Atthakathakanda (Synopsised Headings),2.4.1 Triads,22
+2.4 Atthakathakanda (Synopsised Headings),2.4.2 Abhidhamma Dyads,100
+```
+
+## Book-at-a-Glance Summary
+
+| Section | Original Pāḷi | English Gloss | Key Structural Counts |
+| --- | --- | --- | --- |
+| [1 Mātikā](1-matika/) | *Mātikā* | Analytical matrix | 22 *tika* (triads), 100 *abhidhammaduka* (Abhidhamma dyads), 42 *suttantikaduka* (Suttanta dyads) |
+| [2.1 Wholesome](2-1-cittuppada-kusala/) | *Cittuppādakaṇḍa* (*Kusaladhammā*) | Arising of mind (wholesome states) | 8 *kāmāvacara*, 5 *rūpāvacara*, 4 *arūpāvacara*, 4 *lokuttara* paths (20 modes) |
+| [2.1 Unwholesome & Indeterminate](2-1-cittuppada-akusala-abyakata/) | *Cittuppādakaṇḍa* (*Akusala* & *Abyākata*) | Arising of mind (unwholesome & indeterminate) | 12 *akusala*, 36 *vipāka* (resultant), 20 *kiriya* (functional) minds |
+| [2.2 Form](2-2-rupa/) | *Rūpakaṇḍa* | Chapter on form | 4 *mahābhūta* (great components) + 23 defined *upādāya rūpa* (derived forms) across 1–11-fold matrices |
+| [2.3 Summary Exposition](2-3-nikkhepa/) | *Nikkhepakaṇḍa* | Chapter of summary exposition | Full canonical definitions of all 164 *Mātikā* headings |
+| [2.4 Commentary](2-4-atthakatha/) | *Aṭṭhakathākaṇḍa* | Chapter of commentary | Concise key mapping the 122 Abhidhamma headings to ultimate realities |
+
+## Core Pāḷi–English Technical Glossary
+
+The *Dhammasaṅgaṇī* is composed almost entirely of Buddhist technical terms. This glossary aligns the original Pāḷi vocabulary with the consistent `kavi` / `buddhavacana` English equivalents used throughout all seven pages.
+
+| Original Pāḷi | English Gloss | Role in the *Dhammasaṅgaṇī* |
+| --- | --- | --- |
+| *dhamma* | phenomenon / state | Fundamental unit of Abhidhamma analysis |
+| *mātikā* / *niddesa* | matrix / exposition | Schema of 164 headings and their four-book analysis |
+| *citta* / *cetasika* | mind / mental factor | Moment of awareness and its co-arisen mental concomitants |
+| *rūpa* | form | Physical phenomena (4 *mahābhūta* + derived forms) |
+| *nibbāna* / *asaṅkhatā dhātu* | extinguishment / unconstructed component | Non-contingent reality, object of *lokuttara* paths and fruits |
+| *kusala* / *akusala* / *abyākata* | wholesome / unwholesome / indeterminate | Primary ethical triad (*Kusalattika*) |
+| *vipāka* / *kiriya* | resultant / functional | The two non-karmic classes of *abyākata* mind |
+| *khandha* / *āyatana* / *dhātu* | collection / sense-base / component | The three foundational analytical frameworks |
+| *vedanā* / *saññā* / *saṅkhāra* / *viññāṇa* | feeling / apperception / mental construction / consciousness | The four mental collections (*nāmakkhandha*) |
+| *mahābhūta* / *upādāya rūpa* | great component / derived form | The 4 primary physical components and dependent physical forms |
+| *jhāna* | mental disposition | Absorptive mental states (4-fold and 5-fold methods) |
+| *hetu* / *paccaya* | root / cause | Ethical roots (greed, aversion, delusion & opposites) vs. general contingent causes |
+| *upādāna* / *upādinna* | fuel / fuel-taken | Fuel sustaining rebirth and action-born resultant states |
+| *āsava* / *saññojana* / *gantha* | defilement / bond / bodily knot | Core negative mental clusters defined in `2.3.2` |
+| *ogha* / *yoga* / *nīvaraṇa* | flood / yoke / hindrance | Additional negative mental clusters defined in `2.3.2` |
+| *parāmāsa* / *kilesa* | misapprehension / pollution | Wrong view and the 10 mental pollutions |
+| *kāmāvacara* / *rūpāvacara* / *arūpāvacara* | sense-sphere / form-sphere / formless-sphere | The three mundane planes of mind (*tebhūmaka*) |
+| *lokuttara* / *magga* / *phala* | world-transcending / path / fruit | The four liberating paths and their four resultant fruits |
+| *paññatti* / *paṭiccasamuppāda* | informational concept / contingent coarising | Conceptual designations and contingent arising (Suttanta dyads) |
+
+## Opening Homage
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+1\. Homage to that Blessed One, the Liberated One, the Perfectly Awakened One.
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+1\. Namo tassa Bhagavato Arahato Sammāsambuddhassa.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+1\. 𑀦𑀫𑁄 𑀢𑀲𑁆𑀲 𑀪𑀕𑀯𑀢𑁄 𑀅𑀭𑀳𑀢𑁄 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑁆𑀩𑀼𑀤𑁆𑀥𑀲𑁆𑀲.
+</TabItem>
+<TabItem label="Interlinear">
+0.1 Namo tassa Bhagavato Arahato Sammāsambuddhassa.  
+namas ind | ta pron.m.dat.sg | bhagavant m.dat.sg | arahant m.dat.sg | sammā + sambuddha m.dat.sg  
+homage | to that | Blessed One | Liberated One | Perfectly Awakened One  
+Homage to that Blessed One, the Liberated One, the Perfectly Awakened One.
+</TabItem>
+</Tabs>

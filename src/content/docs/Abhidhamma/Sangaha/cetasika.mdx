@@ -1,0 +1,2125 @@
+---
+categories: ["Abhidhamma"]
+tags: ["cetasika"]
+title: "Cetasikasangahavibhāga"
+date: 2023-06-20
+weight: 421
+description: >
+  Compendium of Mental Factors
+sidebar:
+  label: "2 Cetasika"
+  order: 421
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+
+Ekuppāda-nirodhā ca ekālambana-vatthukā
+Cetoyuttā dvipaññāsa dhammā cetasikā matā.
+
+```plantuml
+@startmindmap
+*:==aññasamānacetasika
+----
+Ethically Variable Factors;
+**:===sabbacittasādhāraṇa
+----
+Universals;
+***_ 1. Contact (phassa)
+***_ 2. Feeling (vedanā)
+***_ 3. Perception (saññā)
+***_ 4. Volition (cetanā)
+***_ 5. One-pointedness (ekaggatā)
+***_ 6. Mental life faculty (jīvitindriya)
+***_ 7. Attention (manasikāra)
+**:===pakiṇṇaka
+----
+Occasionals;
+***_ 8. Initial application (vitakka)
+***_ 9. Sustained application (vicāra)
+***_ 10. Decision (adhimokkha)
+***_ 11. Energy (viriya)
+***_ 12. Zest (pīti)
+***_ 13. Desire (chanda)
+*:==akusalacetasika
+----
+Unwholesome Factors;
+**:===sabbacittasādhāraṇa
+----
+Universals;
+***_ 14. Delusion (moha)
+***_ 15. Shamelessness (ahirika)
+***_ 16. fearlessness of wrongdoing (anottappa)
+***_ 17. Restlessness (uddhacca)
+**:===pakiṇṇaka
+----
+Occasionals;
+***_ 18. Greed (lobha)
+***_ 19. Wrong view (diṭṭhi)
+***_ 20. Conceit (māna)
+***_ 21. Hatred (dosa)
+***_ 22. Envy (issā)
+***_ 23. Avarice (macchariya)
+***_ 24. Worry (kukkucca)
+***_ 25. Sloth (thīna)
+***_ 26. Torpor (middha)
+***_ 27. Doubt (vicikicchā)
+*:==sobhanacetasika
+----
+Beautiful Factors;
+**:===sobhanasādhāraṇa
+----
+Universals;
+***_ 28. Confidence (saddhā)
+***_ 29. Mindfulness (sati)
+***_ 30. Shame (hiri)
+***_ 31. fear of wrongdoing (ottappa)
+***_ 32. Non-greed (alobha)
+***_ 33. Non-hatred (adosa)
+***_ 34. Neutrality of mind (tatramajjhattatā)
+***_ 35. Tranquillity of the (mental) body (kāyapassaddhi)
+***_ 36. Tranquillity of consciousness (cittapassaddhi)
+***_ 37. Lightness of the (mental) body (kāyalahutā)
+***_ 38. Lightness of consciousness (cittalahutā)
+***_ 39. Malleability of the (mental) body (kāyamudutā)
+***_ 40. Malleability of consciousness (cittamudutā)
+***_ 41. Wieldiness of the (mental) body (kāyakammaññatā)
+***_ 42. Wieldiness of consciousness (cittakammaññatā)
+***_ 43. Proficiency of the (mental) body (kāyapāguññatā)
+***_ 44. Proficiency of consciousness (cittapāguññatā)
+***_ 45. Rectitude of the (mental) body (kāyujjukatā)
+***_ 46. Rectitude of consciousness (cittujjukatā)
+**:===virati
+----
+Abstinences;
+***_ 47. Right speech (sammāvācā)
+***_ 48. Right action (sammākammanta)
+***_ 49. Right livelihood (sammā-ājīva)
+**:===appamaññā
+----
+Illimitables;
+***_ 50. Compassion (karuṇā)
+***_ 51. Appreciative joy (muditā)
+**:===amoha
+----
+Non-Delusion;
+***_ 52. wisdom faculty (paññā)
+@endmindmap
+```
+
+```plantuml
+@startuml
+hide circle
+hide empty members
+
+class appamaññā {
+  Illimitables
+}
+class brahmavihāra {
+  divine abodes
+  sublime states
+}
+class tatramajjhattatā {
+  neutrality of mind
+}
+class upekkhā {
+  equanimity
+}
+adosa <|-- mettā
+tatramajjhattatā <|-- upekkhā
+appamaññā <|-- upekkhā
+appamaññā <|-- mettā
+appamaññā <|-- karuṇā
+appamaññā <|-- muditā
+brahmavihāra <--> appamaññā
+
+class mettā {
+  loving-kindness
+}
+class karuṇā {
+  compassion
+}
+class muditā {
+  appreciative joy
+}
+
+class dosa {
+  hatred
+}
+class adosa {
+  non-hatred
+}
+dosa <-> adosa
+@endmindmap
+```
+
+```plantuml
+@startuml
+hide circle
+hide empty members
+class moha {
+  delusion
+}
+class amoha {
+  nondelusion
+}
+class ñāna {
+  knowledge
+}
+class paññā {
+  wisdom
+}
+moha <-> amoha
+amoha <|-- ñāna
+amoha <|-- paññā
+@endmindmap
+```
+
+```plantuml
+@startuml
+hide circle
+hide empty members
+
+class ahiri {
+  shamelessness
+}
+class hiri {
+  shame
+}
+ahiri <-> hiri
+
+class anottappa {
+  fearlessness of wrongdoing
+}
+class ottappa {
+  fear of wrongdoing
+}
+anottappa <-> ottappa
+@endmindmap
+```
+
+```plantuml
+@startuml
+hide circle
+hide empty members
+class lobha {
+  greed
+}
+class alobha {
+  non-greed
+}
+alobha <-> lobha
+
+class vicikicchā {
+  doubt
+}
+class saddhā {
+  confidence
+}
+vicikicchā <-> saddhā
+@endmindmap
+```
+
+```plantuml
+@startuml
+hide circle
+hide empty members
+class viriya {
+  energy
+}
+class lahutā {
+  lightness
+}
+class thīna {
+  sloth
+}
+class middha {
+  torpor
+}
+viriya <-> thīna
+thīna <-> lahutā
+lahutā <-> middha
+@endmindmap
+```
+
+```plantuml
+@startuml
+hide circle
+hide empty members
+class uddhacca {
+  restlessness
+}
+class kukkucca {
+  worry
+}
+class passaddhi {
+  tranquility
+}
+uddhacca <-> passaddhi
+passaddhi <-> kukkucca
+@endmindmap
+```
+
+```plantuml
+@startuml
+hide circle
+hide empty members
+class diṭṭhi {
+  wrong view
+}
+class māna {
+  conceit
+}
+class mudutā {
+  malleability
+}
+diṭṭhi <-> mudutā
+mudutā <-> māna
+@endmindmap
+```
+
+```plantuml
+@startuml
+hide circle
+hide empty members
+class virati {
+  abstinences
+}
+class sampattavirati {
+  natural abstinence
+}
+class samādānavirati {
+  abstinence by undertaking precepts
+}
+class sammucchedavirati {
+  abstinence by eradication
+}
+virati *-- sampattavirati
+virati *-- samādānavirati
+virati *-- sammucchedavirati
+@enduml
+```
+
+<div id="observablehq-sunburst-eb65fb96"></div>
+<div id="observablehq-hierarchy-eb65fb96"></div>
+<div id="observablehq-icicle-eb65fb96"></div>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@observablehq/inspector@5/dist/inspector.css" />
+<script type="module" is:inline set:html={`
+import {Runtime, Inspector} from "https://cdn.jsdelivr.net/npm/@observablehq/runtime@5/dist/runtime.js";
+import define from "https://api.observablehq.com/d/ba3e05233de6427b@144.js?v=3";
+new Runtime().module(define, name => {
+  if (name === "sunburst") return new Inspector(document.querySelector("#observablehq-sunburst-eb65fb96"));
+  if (name === "hierarchy") return new Inspector(document.querySelector("#observablehq-hierarchy-eb65fb96"));
+  if (name === "icicle") return new Inspector(document.querySelector("#observablehq-icicle-eb65fb96"));
+});
+`} />
+
+## Structural Overview (`52` `Cetasika`s)
+
+Chapter 2 enumerates the **52** `cetasika`s (mental factors) across three ethical classes and maps how they combine with the 89/121 `citta`s via two complementary methods: `sampayoganaya` (method of association: which minds each factor enters) and `saṅgahanaya` (method of combination: how many factors arise in each mind).
+
+```mermaid
+flowchart TB
+    CE["52 Cetasika (Mental Factors)"]
+    CE --> AN["13 Aññasamāna (Ethically Variable)"]
+    CE --> AK["14 Akusala (Unwholesome)"]
+    CE --> SO["25 Sobhana (Beautiful)"]
+
+    AN --> AN1["7 Sabbacittasādhāraṇa (Universals)"]
+    AN --> AN2["6 Pakiṇṇaka (Occasionals)"]
+
+    AK --> AK1["4 Akusalasādhāraṇa (Unwh. Universals)"]
+    AK --> AK2["3 Lobha Triad · 4 Dosa Tetrad · 2 Thīna-Middha · 1 Vicikicchā"]
+
+    SO --> SO1["19 Sobhanasādhāraṇa (Beautiful Universals)"]
+    SO --> SO2["3 Virati (Abstinences) · 2 Appamaññā (Illimitables) · 1 Paññindriya (Wisdom)"]
+```
+
+```mermaid
+sankey-beta
+52 Cetasika (Mental Factors),13 Annasamana (Ethically Variable),13
+52 Cetasika (Mental Factors),14 Akusala (Unwholesome),14
+52 Cetasika (Mental Factors),25 Sobhana (Beautiful),25
+
+13 Annasamana (Ethically Variable),7 Sabbacittasadharana (Universals),7
+13 Annasamana (Ethically Variable),6 Pakinnaka (Occasionals),6
+
+14 Akusala (Unwholesome),4 Akusalasadharana (Unwh Universals),4
+14 Akusala (Unwholesome),3 Lobha Triad (Greed-View-Conceit),3
+14 Akusala (Unwholesome),4 Dosa Tetrad (Hatred-Envy-Stinginess-Worry),4
+14 Akusala (Unwholesome),2 Thina-Middha (Sloth and Torpor),2
+14 Akusala (Unwholesome),1 Vicikiccha (Doubt),1
+
+25 Sobhana (Beautiful),19 Sobhanasadharana (Beautiful Universals),19
+25 Sobhana (Beautiful),3 Virati (Abstinences),3
+25 Sobhana (Beautiful),2 Appamanna (Illimitables),2
+25 Sobhana (Beautiful),1 Pannindriya (Wisdom Faculty),1
+```
+
+### Summary of the 52 `Cetasika`s
+
+| Major Group (`term` (gloss)) | Sub-Group (`term` (gloss)) | Count | Member Factors |
+| :--- | :--- | :---: | :--- |
+| `Aññasamāna` (Ethically Variable — 13) | `sabbacittasādhāraṇa` (universals) | 7 | `phassa` (contact), `vedanā` (feeling), `saññā` (apperception), `cetanā` (volition), `ekaggatā` (one-pointedness), `jīvitindriya` (life faculty), `manasikāra` (attention) |
+| `Aññasamāna` (Ethically Variable — 13) | `pakiṇṇaka` (occasionals) | 6 | `vitakka` (initial application), `vicāra` (sustained application), `adhimokkha` (decision), `vīriya` (energy), `pīti` (zest), `chanda` (desire-to-act) |
+| `Akusala` (Unwholesome — 14) | `akusalasādhāraṇa` (unwh. universals) | 4 | `moha` (delusion), `ahirika` (moral shamelessness), `anottappa` (moral recklessness), `uddhacca` (restlessness) |
+| `Akusala` (Unwholesome — 14) | `akusala` occasionals | 10 | `lobha` (greed), `diṭṭhi` (wrong view), `māna` (conceit); `dosa` (aversion), `issā` (envy), `macchariya` (avarice), `kukkucca` (remorse); `thīna` (sloth), `middha` (torpor); `vicikicchā` (doubt) |
+| `Sobhana` (Beautiful — 25) | `sobhanasādhāraṇa` (beautiful universals) | 19 | `saddhā` (confidence), `sati` (awareness), `hiri` (moral shame), `ottappa` (moral dread), `alobha` (non-greed), `adosa` (non-aversion), `tatramajjhattatā` (neutrality), plus 6 pairs (`passaddhi`, `lahutā`, `mudutā`, `kammaññatā`, `pāguññatā`, `ujukatā` of mental body & mind) |
+| `Sobhana` (Beautiful — 25) | `virati` (abstinences), `appamaññā` (illimitables), `paññā` (wisdom) | 6 | 3 `virati` (right speech, action, livelihood), 2 `appamaññā` (`karuṇā` compassion, `muditā` sympathetic joy), 1 `paññindriya` (wisdom faculty) |
+
+## `2. Cetasikaparicchedo` (Chapter 2: Mental Factors)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+#### `Sampayogalakkhaṇaṃ` (Characteristic of Association)
+
+Arising and ceasing together, and having the same object and base.
+
+Fifty-two phenomena associated with mind are reckoned as `cetasikā` (mental factors).
+
+#### `Aññasamānacetasikaṃ` (Ethically Variable Mental Factors)
+
+How? `phasso` (Contact), `vedanā` (feeling), `saññā` (apperception), volition, one-pointedness, the life `indriya` (faculty), and attention: these seven mental factors are universal to all `citto` (minds) by name.
+
+Initial application, sustained application, decision, energy, rapture, and desire: these six mental factors are occasionals by name.
+
+Thus these thirteen mental factors are to be known as ethically variable. `akusala` (unwholesome) mental factors.
+
+#### `Akusalacetasikaṃ` (Unwholesome Mental Factors)
+
+Delusion, shamelessness, fearlessness of wrongdoing, restlessness, greed, `diṭṭhi` (wrong view), conceit, hatred, envy, avarice, worry, sloth, torpor, and doubt: these fourteen mental factors are `akusala` (unwholesome) by name.
+
+#### `Sobhanacetasikaṃ` (Beautiful Mental Factors)
+
+`Saddhā` (Confidence), `sati` (awareness), shame, fear of wrongdoing, non-greed, non-hatred, neutrality of mind, `samatha` (tranquillity) of the mental body, tranquillity of mind, lightness of the mental body, lightness of mind, malleability of the mental body, malleability of mind, wieldiness of the mental body, wieldiness of mind, proficiency of the mental body, proficiency of mind, rectitude of the mental body, and rectitude of mind: these nineteen mental factors are universal to minds by name.
+
+`Sammāvācā` (Right speech), `sammākammanto` (right action), and `sammāājīvo` (right livelihood): these three are abstinences by name.
+
+`Karuṇā` (Compassion) and `muditā` (happiness for others) are illimitables by name; thus, in all ways, together with the wisdom faculty, these twenty-five mental factors are to be known as beautiful.
+
+And thus far —.
+
+Thirteen ethically variable, and likewise fourteen `akusala` (unwholesome);  
+Twenty-five beautiful: thus fifty-two are declared.
+
+#### `Sampayoganayo` (Method of Association)
+
+Of those inseparable from `citta` (mind), according to fitness hereafter.
+
+The association in each arising of mind is stated individually.
+
+Seven combine everywhere, occasionals according to fitness.
+
+Fourteen indeed in `akusala` (unwholesome) minds, and beautiful ones indeed in beautiful minds.
+
+#### `Aññasamānacetasikasampayoganayo` (Association of Ethically Variable Mental Factors)
+
+How? First of all, these seven mental factors universal to all minds are found in all eighty-nine arisings of mind.
+
+Among the occasionals, however, initial application arises first in the `kāmāvacara` (sense-sphere) minds excluding the twofold fivefold consciousness, and indeed in the eleven first `jhāna` (mental disposition) minds: thus in fifty-five minds.
+
+Sustained application, however, arises in those and indeed in the eleven second mental disposition minds: thus in sixty-six minds.
+
+Decision arises in minds excluding the twofold fivefold consciousness and those accompanied by doubt.
+
+Energy arises in minds excluding five-door adverting, the twofold fivefold consciousness, receiving, and investigating.
+
+Rapture arises in minds excluding those accompanied by `domanassa` (displeasure), those accompanied by `upekkhā` (equanimity), body-consciousness, and the fourth mental disposition.
+
+Desire arises in minds excluding `ahetuka` (rootless) minds and minds rooted in sheer delusion.
+
+Those arisings of mind, however, in order —.
+
+Sixty-six, fifty-five, eleven, and sixteen;  
+Seventy, and indeed twenty, are devoid of the occasionals.
+
+Fifty-five, sixty-six, seventy-eight, seventy-three;  
+Fifty-one and sixty-nine are endowed with the occasionals.
+
+#### `Akusalacetasikasampayoganayo` (Association of Unwholesome Mental Factors)
+
+Among the `akusala` (unwholesome), however, delusion, shamelessness, fearlessness of wrongdoing, and restlessness: these four mental factors are universal to all unwholesome minds by name, and are found in all twelve unwholesome minds.
+
+Greed is found only in the eight minds accompanied by greed.
+
+`diṭṭhi` (wrong view) in the four associated with wrong view.
+
+Conceit in the four dissociated from wrong view.
+
+Hatred, envy, avarice, and worry in the two minds associated with aversion.
+
+Sloth and torpor in the five `sasaṅkhārika` (mental construction) minds.
+
+Doubt only in the mind accompanied by doubt.
+
+Four in all unmeritorious minds.
+
+Three have gone to the greed-rooted;  
+Four in the hatred-rooted,  
+And likewise a pair in the mental construction.
+
+And doubt in the doubt-mind: thus fourteen  
+Associate fivefold indeed only in the twelve unwholesome minds.
+
+#### `Sobhanacetasikasampayoganayo` (Association of Beautiful Mental Factors)
+
+Among the mind, however, first of all, these nineteen mental factors universal to minds are present in all fifty-nine minds.
+
+The three abstinences, however, are always fixed and found together in `lokuttara` (supramundane) minds; in mundane minds, however, they are seen only in `kāmāvacara` (sense-sphere) `kusala` (wholesome) minds, occasionally and separately.
+
+The illimitables, however, arise occasionally and separately indeed in twenty-eight minds: in the twelve exalted minds excluding the fifth `jhāna` (mental disposition), and in the sense-sphere wholesome minds, and in the rooted sense-sphere `kiriya` (functional) minds; here, however, some say that compassion and happiness for others do not exist in those accompanied by `upekkhā` (equanimity).
+
+`Paññā` (Wisdom), however, enters into association in forty-seven minds: in the twelve sense-sphere minds associated with `paññā` (wisdom), and indeed in all thirty-five exalted and supramundane minds.
+
+Nineteen phenomena arise in fifty-nine minds.
+
+Three in sixteen minds, a pair in twenty-eight.
+
+Wisdom is shown in forty-seven kinds;  
+Thus associated fourfold, beautiful ones indeed only in beautiful minds.
+
+Envy, avarice, worry, the abstinences, compassion, and the rest.
+
+Separately and occasionally, and conceit, and likewise sloth and torpor together.
+
+According to what has been stated, the rest are fixed in association.
+
+And now I shall proclaim their combination according to fitness.
+
+#### `Saṅgahanayo` (Method of Combination)
+
+Thirty-six phenomena in the unsurpassed, thirty-five in the exalted.
+
+Thirty-eight are found in the `kāmāvacara` (sense-sphere) beautiful.
+
+Twenty-seven in the unmeritorious, and twelve in the `ahetuka` (rootless);  
+According to possible association, the combination there is fivefold.
+
+#### `Lokuttaracittasaṅgahanayo` (Combination for Supramundane Minds)
+
+How? First of all, in the eight `lokuttara` (supramundane) minds of the first `jhāna` (mental disposition), thirty-six phenomena enter into combination: the thirteen ethically variable mental factors, and twenty-three mind mental factors excluding the illimitables; likewise in the second mental disposition minds excluding initial application; in the third mental disposition minds excluding initial application and sustained application; in the fourth mental disposition minds excluding initial application, sustained application, and rapture; and in the fifth mental disposition minds accompanied by `upekkhā` (equanimity), those same ones are combined: thus, in all ways, in the eight supramundane minds, the combination is fivefold by way of the fivefold `jhānika` (mental dispositions).
+
+Thirty-six, and thirty-five, and thirty-four in order.
+
+A pair of thirty-three: thus they stand fivefold in the unsurpassed.
+
+#### `Mahaggatacittasaṅgahanayo` (Combination for Exalted Minds)
+
+Among the exalted, however, first of all, in the three first `jhāna` (mental disposition) minds, thirty-five phenomena enter into combination: the thirteen ethically variable mental factors, and twenty-two mind mental factors excluding the three abstinences; here, however, compassion and happiness for others are to be combined only individually; likewise in the second mental disposition minds excluding initial application; in the third mental disposition minds excluding initial application and sustained application; in the fourth mental disposition minds excluding initial application, sustained application, and rapture; in the fifteen fifth mental disposition minds, however, the illimitables are not found: thus, in all ways, in the twenty-seven exalted minds, the combination is fivefold by way of the fivefold mental dispositions.
+
+Thirty-five, thirty-four, and thirty-three in order.
+
+Thirty-two and indeed thirty: thus fivefold in the exalted.
+
+#### `Kāmāvacarasobhanacittasaṅgahanayo` (Combination for Sense-Sphere Beautiful Minds)
+
+Among the `kāmāvacara` (sense-sphere) beautiful, however, first of all, in the first pair of `kusala` (wholesome) minds, thirty-eight phenomena enter into combination: the thirteen ethically variable mental factors, and the twenty-five beautiful mental factors; here, however, the five illimitables and abstinences are to be combined only individually; likewise in the second pair excluding knowledge; in the third pair associated with knowledge and excluding rapture; in the fourth pair excluding knowledge and rapture, those same ones are combined. In `kiriya` (functional) minds also, excluding the abstinences, they are likewise combined fourfold in the four pairs. And likewise in resultants, excluding the illimitables and abstinences, those same ones are combined: thus, in all ways, in the twenty-four sense-sphere minds, the combination is twelvefold by way of pairs.
+
+Thirty-eight, thirty-seven, a pair of thirty-six in the wholesome.
+
+Thirty-five, thirty-four, a pair of thirty-three in the functional;  
+Thirty-three in the `vipāka` (resultant), thirty-two, and a pair of thirty-one arise  
+In the rooted sense-sphere meritorious, resultant, and functional minds.
+
+Here the abstinences do not exist in the functional and in the exalted.
+
+The illimitables do not exist in the unsurpassed, nor both in the sense-sphere resultants;  
+`jhāna` (mental disposition) phenomena are distinguishing factors in the unsurpassed, and illimitables in the middle;  
+The abstinences, knowledge, and rapture are distinguishing factors in the limited.
+
+#### `Akusalacittasaṅgahanayo` (Combination for Unwholesome Minds)
+
+Among the `akusala` (unwholesome), however, first of all, in the first `asaṅkhārika` (unprompted) mind rooted in greed, nineteen phenomena enter into combination: the thirteen ethically variable mental factors and the four universal to unwholesome minds, making seventeen, together with greed and `diṭṭhi` (wrong view).
+
+Likewise indeed in the second unprompted mind, with greed and conceit.
+
+In the third, likewise excluding rapture, eighteen with greed and wrong view.
+
+In the fourth, likewise with greed and conceit.
+
+In the fifth unprompted mind associated with aversion, however, those same ones excluding rapture combine with four—hatred, envy, avarice, and worry—making twenty phenomena; here, however, envy, avarice, and worry are to be combined only individually.
+
+In the five mental construction minds also, they are likewise to be combined, distinguished by sloth and torpor.
+
+In the mind accompanied by restlessness, however, fifteen phenomena associate: eleven ethically variable excluding desire and rapture, and the four universal to unwholesome minds.
+
+And in the mind accompanied by doubt, devoid of decision and accompanied by doubt, likewise fifteen phenomena are found: thus, in all ways, even when combined individually in the twelve unwholesome arisings of mind, by way of enumeration they are combined sevenfold.
+
+Nineteen, eighteen, twenty, twenty-one, twenty.
+
+Twenty-two, and fifteen: thus they stand sevenfold in the unwholesome.
+
+Four universals, and ten other ethically variable ones.
+
+These fourteen are declared to be associated with all unwholesome minds.
+
+#### `Ahetukacittasaṅgahanayo` (Combination for Rootless Minds)
+
+Among the `ahetuka` (rootless), however, first of all, in the smile-producing mind, twelve ethically variable phenomena excluding desire enter into combination.
+
+Likewise in the determining mind, excluding desire and rapture.
+
+In the joyful investigating mind, excluding desire and energy.
+
+In the mind-component triad and the rootless rebirth-linking pair, excluding desire, rapture, and energy.
+
+In the twofold fivefold consciousness, those same ones excluding the occasionals are combined: thus, in all ways, in the eighteen rootless minds, by way of enumeration the combination is fourfold.
+
+Twelve, eleven, ten, and seven: thus fourfold.
+
+Is the combination in the eighteen rootless arisings of mind.
+
+Everywhere in the rootless there are seven, the rest according to fitness.
+
+Thus in detail has been stated the thirty-threefold combination.
+
+Thus, having known the association and combination of those inseparable from mind.
+
+And the distinction according to fitness, one should specify them together with mind.
+
+*Iti abhidhammatthasaṅgahe cetasikasaṅgahavibhāgo nāma*
+
+*Dutiyo paricchedo.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### Sampayogalakkhaṇaṃ
+
+1\. Ekuppādanirodhā ca, ekālambaṇavatthukā.
+
+Cetoyuttā dvipaññāsa, dhammā cetasikā matā.
+
+#### Aññasamānacetasikaṃ
+
+2\. Kathaṃ? Phasso vedanā saññā cetanā ekaggatā jīvitindriyaṃ manasikāro ceti sattime cetasikā **sabbacittasādhāraṇā** nāma.
+
+3\. Vitakko vicāro adhimokkho vīriyaṃ pīti chando cāti cha ime cetasikā **pakiṇṇakā** nāma.
+
+4\. Evamete terasa cetasikā **aññasamānā**ti veditabbā.
+
+#### Akusalacetasikaṃ
+
+5\. Moho ahirikaṃ anottappaṃ uddhaccaṃ lobho diṭṭhi māno doso issā macchariyaṃ kukkuccaṃ thinaṃ middhaṃ vicikicchā ceti cuddasime cetasikā **akusalā** nāma.
+
+#### Sobhanacetasikaṃ
+
+6\. Saddhā sati hirī ottappaṃ alobho adoso tatramajjhattatā kāyapassaddhi cittapassaddhi kāyalahutā cittalahutā kāyamudutā cittamudutā kāyakammaññatā cittakammaññatā kāyapāguññatā cittapāguññatā kāyujukatā cittujukatā ceti ekūnavīsatime cetasikā **sobhanasādhāraṇā** nāma.
+
+7\. Sammāvācā sammākammanto sammāājīvo ceti tisso **viratiyo** nāma.
+
+8\. Karuṇā muditā **appamaññāyo** nāmāti sabbathāpi paññindriyena saddhiṃ pañcavīsatime cetasikā **sobhanā**ti veditabbā.
+
+9\. Ettāvatā ca –
+
+Terasaññasamānā ca, cuddasākusalā tathā; 
+Sobhanā pañcavīsāti, dvipaññāsa pavuccare.
+
+#### Sampayoganayo
+
+10\. Tesaṃ cittāviyuttānaṃ, yathāyogamito paraṃ.
+
+Cittuppādesu paccekaṃ, sampayogo pavuccati.
+
+11\. Satta sabbattha yujjanti, yathāyogaṃ pakiṇṇakā.
+
+Cuddasākusalesveva, sobhanesveva sobhanā.
+
+#### Aññasamānacetasikasampayoganayo
+
+12\. Kathaṃ? **Sabbacittasādhāraṇā** tāva sattime cetasikā sabbesupi ekūnanavuticittuppādesu labbhanti.
+
+13\. **Pakiṇṇakesu** pana vitakko tāva dvipañcaviññāṇavajjitakāmāvacaracittesu ceva ekādasasu paṭhamajjhānacittesu ceti pañcapaññāsacittesu uppajjati.
+
+14\. Vicāro pana tesu ceva ekādasasu dutiyajjhānacittesu cāti chasaṭṭhicittesu.
+
+15\. Adhimokkho dvipañcaviññāṇavicikicchāsahagatavajjitacittesu.
+
+16\. Vīriyaṃ pañcadvārāvajjanadvipañcaviññāṇasampaṭicchanasantīraṇavajjitacittesu.
+
+17\. Pīti domanassupekkhāsahagatakāyaviññāṇacatutthajjhānavajjitacittesu.
+
+18\. Chando ahetukamomūhavajjitacittesūti.
+
+19\. Te pana cittuppādā yathākkamaṃ –
+
+Chasaṭṭhi pañcapaññāsa, ekādasa ca soḷasa; 
+Sattati vīsati ceva, pakiṇṇakavivajjitā.
+
+Pañcapaññāsa chasaṭṭhiṭṭhasattati tisattati; 
+Ekapaññāsa cekūnasattati sapakiṇṇakā.
+
+#### Akusalacetasikasampayoganayo
+
+20\. **Akusalesu** pana moho ahirikaṃ anottappaṃ uddhaccañcāti cattārome cetasikā sabbākusalasādhāraṇā nāma, sabbesupi dvādasā kusalesu labbhanti.
+
+21\. Lobho aṭṭhasu lobhasahagatacittesveva labbhati.
+
+22\. Diṭṭhi catūsu diṭṭhigatasampayuttesu.
+
+23\. Māno catūsu diṭṭhigatavippayuttesu.
+
+24\. Doso issā macchariyaṃ kukkuccañcāti dvīsu paṭighasampayuttacittesu.
+
+25\. Thinamiddhaṃ pañcasu sasaṅkhārikacittesu.
+
+26\. Vicikicchā vicikicchāsahagatacitteyevāti.
+
+27\. Sabbāpuññesu cattāro,
+
+Lobhamūle tayo gatā; 
+Dosamūlesu cattāro, 
+Sasaṅkhāre dvayaṃ tathā.
+
+Vicikicchā vicikicchā-citte cāti catuddasa; 
+Dvādasākulesveva, sampayujjanti pañcadhā.
+
+#### Sobhanacetasikasampayoganayo
+
+28\. **Sobhanesu** pana sobhanasādhāraṇā tāva ekūnavīsatime cetasikā sabbesupi ekūnasaṭṭhisobhanacittesu saṃvijjanti.
+
+29\. Viratiyo pana tissopi lokuttaracittesu sabbathāpi niyatā ekatova labbhanti, lokiyesu pana kāmāvacarakusalesveva kadāci sandissanti visuṃ visuṃ.
+
+30\. Appamaññāyo pana dvādasasu pañcamajjhānavajjitamahaggatacittesu ceva kāmāvacarakusalesu ca sahetukakāmāvacarakiriyacittesu cāti aṭṭhavīsaticittesveva kadāci nānā hutvā jāyanti, upekkhāsahagatesu panettha karuṇāmuditā na santīti keci vadanti.
+
+31\. Paññā pana dvādasasu ñāṇasampayuttakāmāvacaracittesu ceva sabbesupi pañcatiṃsamahaggatalokuttaracittesu cāti sattacattālīsacittesu sampayogaṃ gacchatīti.
+
+32\. Ekūnavīsati dhammā, jāyantekūnasaṭṭhisu.
+
+Tayo soḷasacittesu, aṭṭhavīsatiyaṃ dvayaṃ.
+
+Paññā pakāsitā, sattacattālīsavidhesupi; 
+Sampayuttā catudhevaṃ, sobhanesveva sobhanā.
+
+33\. Issāmaccherakukkucca-viratikaruṇādayo.
+
+Nānā kadāci māno ca, thina middhaṃ tathā saha.
+
+34\. Yathāvuttānusārena, sesā **niyatayogino**.
+
+**Saṅgahañca** pavakkhāmi, tesaṃ dāni yathārahaṃ.
+
+#### Saṅgahanayo
+
+35\. Chattiṃsānuttare dhammā, pañcatiṃsa mahaggate.
+
+Aṭṭhatiṃsāpi labbhanti, kāmāvacarasobhane.
+
+Sattavīsatipuññamhi, dvādasāhetuketi ca; 
+Yathāsambhavayogena, pañcadhā tattha saṅgaho.
+
+#### Lokuttaracittasaṅgahanayo
+
+36\. Kathaṃ? **Lokuttaresu** tāva aṭṭhasu paṭhamajjhānikacittesu aññasamānā terasa cetasikā, appamaññāvajjitā tevīsati sobhanacetasikā ceti chattiṃsa dhammā saṅgahaṃ gacchanti, tathā dutiyajjhānikacittesu vitakkavajjā, tatiyajjhānikacittesu vitakkavicāravajjā, catutthajjhānikacittesu vitakkavicārapītivajjā, pañcamajjhānikacittesupi upekkhāsahagatā te eva saṅgayhantīti sabbathāpi aṭṭhasu lokuttaracittesu pañcakajjhānavasena pañcadhāva saṅgaho hotīti.
+
+37\. Chattiṃsa pañcatiṃsa ca, catuttiṃsa yathākkamaṃ.
+
+Tettiṃsadvayamiccevaṃ, pañcadhānuttare ṭhitā.
+
+#### Mahaggatacittasaṅgahanayo
+
+38\. **Mahaggatesu** pana tīsu paṭhamajjhānikacittesu tāva aññasamānā terasa cetasikā, viratittayavajjitā dvāvīsati sobhanacetasikā ceti pañcatiṃsa dhammā saṅgahaṃ gacchanti, karuṇāmuditā panettha paccekameva yojetabbā, tathā dutiyajjhānikacittesu vitakkavajjā, tatiyajjhānikacittesu vitakkavicāravajjā, catutthajjhānikacittesu vitakkavicārapītivajjā, pañcamajjhānikacittesu pana pannarasasu appamaññāyo na labbhantīti sabbathāpi sattavīsatimahaggatacittesu pañcakajjhānavasena pañcadhāva saṅgaho hotīti.
+
+39\. Pañcatiṃsa catuttiṃsa, tettiṃsa ca yathākkamaṃ.
+
+Bāttiṃsa ceva tiṃseti, pañcadhāva mahaggate.
+
+#### Kāmāvacarasobhanacittasaṅgahanayo
+
+40\. **Kāmāvacarasobhanesu** pana kusalesu tāva paṭhamadvaye aññasamānā terasa cetasikā, pañcavīsati sobhanacetasikā ceti aṭṭhatiṃsa dhammā saṅgahaṃ gacchanti, appamaññāviratiyo panettha pañcapi paccekameva yojetabbā, tathā dutiyadvaye ñāṇavajjitā, tatiyadvaye ñāṇasampayuttā pītivajjitā, catutthadvaye ñāṇapītivajjitā te eva saṅgayhanti. Kiriyacittesupi virativajjitā tatheva catūsupi dukesu catudhāva saṅgayhanti. Tathā vipākesu ca appamaññāvirativajjitā te eva saṅgayhantīti sabbathāpi catuvīsatikāmāvacarasobhanacittesu dukavasena dvādasadhāva saṅgaho hotīti.
+
+41\. Aṭṭhatiṃsa sattatiṃsa, dvayaṃ chattiṃsakaṃ subhe.
+
+Pañcatiṃsa catuttiṃsa, dvayaṃ tettiṃsakaṃ kriye; 
+Tettiṃsa pāke bāttiṃsa, dvayekatiṃsakaṃ bhave; 
+Sahetukāmāvacarapuñña-pākakriyāmane.
+
+42\. Navijjantettha viratī, kriyesu ca mahaggate.
+
+Anuttare appamaññā, kāmapāke dvayaṃ tathā; 
+Anuttare jhānadhammā, appamaññā ca majjhime; 
+Viratī ñāṇapītī ca, parittesu visesakā.
+
+#### Akusalacittasaṅgahanayo
+
+43\. **Akusalesu** pana lobhamūlesu tāva paṭhame asaṅkhārike aññasamānā terasa cetasikā, akusalasādhāraṇā cattāro cāti sattarasa lobhadiṭṭhīhi saddhiṃ ekūnavīsati dhammā saṅgahaṃ gacchanti.
+
+44\. Tatheva dutiye asaṅkhārike lobhamānena.
+
+45\. Tatiye tatheva pītivajjitā lobhadiṭṭhīhi saha aṭṭhārasa.
+
+46\. Catutthe tatheva lobhamānena.
+
+47\. Pañcame pana paṭighasampayutte asaṅkhārike doso issā macchariyaṃ kukkuccañcāti catūhi saddhiṃ pītivajjitā te eva vīsati dhammā saṅgayhanti, issāmacchariyakukkuccāni panettha paccekameva yojetabbāni.
+
+48\. Sasaṅkhārikapañcakepi tatheva thinamiddhena visesetvā yojetabbā.
+
+49\. Chandapītivajjitā pana aññasamānā ekādasa, akusalasādhāraṇā cattāro cāti pannarasa dhammā uddhaccasahagate sampayujjanti.
+
+50\. Vicikicchāsahagatacitte ca adhimokkhavirahitā vicikicchāsahagatā tatheva pannarasa dhammā samupalabbhantīti sabbathāpi dvādasākusalacittuppādesu paccekaṃ yojiyamānāpi gaṇanavasena sattadhāva saṅgahitā bhavantīti.
+
+51\. Ekūnavīsāṭṭhārasa, vīsekavīsa vīsati.
+
+Dvāvīsa pannaraseti, sattadhā kusaleṭhitā.
+
+52\. Sādhāraṇā ca cattāro, samānā ca dasāpare.
+
+Cuddasete pavuccanti, **sabbākusalayogino**.
+
+#### Ahetukacittasaṅgahanayo
+
+53\. **Ahetukesu** pana hasanacitte tāva chandavajjitā aññasamānā dvādasa dhammā saṅgahaṃ gacchanti.
+
+54\. Tathā voṭṭhabbane chandapītivajjitā.
+
+55\. Sukhasantīraṇe chandavīriyavajjitā.
+
+56\. Manodhātuttikāhetukapaṭisandhiyugaḷe chandapītivīriyavajjitā.
+
+57\. Dvipañcaviññāṇe pakiṇṇakavajjitā teyeva saṅgayhantīti sabbathāpi aṭṭhārasasu ahetukesu gaṇanavasena catudhāva saṅgaho hotīti.
+
+58\. Dvādasekādasa dasa, satta cāti catubbidho.
+
+Aṭṭhārasāhetukesu, cittuppādesu saṅgaho.
+
+59\. Ahetukesu sabbattha, satta sesā yathārahaṃ.
+
+Iti vitthārato vutto, tettiṃsavidhasaṅgaho.
+
+60\. Itthaṃ cittāviyuttānaṃ, sampayogañca saṅgahaṃ.
+
+Ñatvā bhedaṃ yathāyogaṃ, cittena samamuddise.
+
+*Iti abhidhammatthasaṅgahe cetasikasaṅgahavibhāgo nāma*
+
+*Dutiyo paricchedo.*
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀮𑀓𑁆𑀔𑀡𑀁
+
+1\. 𑀏𑀓𑀼𑀧𑁆𑀧𑀸𑀤𑀦𑀺𑀭𑁄𑀥𑀸 𑀘, 𑀏𑀓𑀸𑀮𑀫𑁆𑀩𑀡𑀯𑀢𑁆𑀣𑀼𑀓𑀸.
+
+𑀘𑁂𑀢𑁄𑀬𑀼𑀢𑁆𑀢𑀸 𑀤𑁆𑀯𑀺𑀧𑀜𑁆𑀜𑀸𑀲, 𑀥𑀫𑁆𑀫𑀸 𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀫𑀢𑀸.
+
+#### 𑀅𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑀘𑁂𑀢𑀲𑀺𑀓𑀁
+
+2\. 𑀓𑀣𑀁? 𑀨𑀲𑁆𑀲𑁄 𑀯𑁂𑀤𑀦𑀸 𑀲𑀜𑁆𑀜𑀸 𑀘𑁂𑀢𑀦𑀸 𑀏𑀓𑀕𑁆𑀕𑀢𑀸 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀫𑀦𑀲𑀺𑀓𑀸𑀭𑁄 𑀘𑁂𑀢𑀺 𑀲𑀢𑁆𑀢𑀺𑀫𑁂 𑀘𑁂𑀢𑀲𑀺𑀓𑀸 **𑀲𑀩𑁆𑀩𑀘𑀺𑀢𑁆𑀢𑀲𑀸𑀥𑀸𑀭𑀡𑀸** 𑀦𑀸𑀫.
+
+3\. 𑀯𑀺𑀢𑀓𑁆𑀓𑁄 𑀯𑀺𑀘𑀸𑀭𑁄 𑀅𑀥𑀺𑀫𑁄𑀓𑁆𑀔𑁄 𑀯𑀻𑀭𑀺𑀬𑀁 𑀧𑀻𑀢𑀺 𑀙𑀦𑁆𑀤𑁄 𑀘𑀸𑀢𑀺 𑀙 𑀇𑀫𑁂 𑀘𑁂𑀢𑀲𑀺𑀓𑀸 **𑀧𑀓𑀺𑀡𑁆𑀡𑀓𑀸** 𑀦𑀸𑀫.
+
+4\. 𑀏𑀯𑀫𑁂𑀢𑁂 𑀢𑁂𑀭𑀲 𑀘𑁂𑀢𑀲𑀺𑀓𑀸 **𑀅𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑀸**𑀢𑀺 𑀯𑁂𑀤𑀺𑀢𑀩𑁆𑀩𑀸.
+
+#### 𑀅𑀓𑀼𑀲𑀮𑀘𑁂𑀢𑀲𑀺𑀓𑀁
+
+5\. 𑀫𑁄𑀳𑁄 𑀅𑀳𑀺𑀭𑀺𑀓𑀁 𑀅𑀦𑁄𑀢𑁆𑀢𑀧𑁆𑀧𑀁 𑀉𑀤𑁆𑀥𑀘𑁆𑀘𑀁 𑀮𑁄𑀪𑁄 𑀤𑀺𑀝𑁆𑀞𑀺 𑀫𑀸𑀦𑁄 𑀤𑁄𑀲𑁄 𑀇𑀲𑁆𑀲𑀸 𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁 𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀁 𑀣𑀺𑀦𑀁 𑀫𑀺𑀤𑁆𑀥𑀁 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸 𑀘𑁂𑀢𑀺 𑀘𑀼𑀤𑁆𑀤𑀲𑀺𑀫𑁂 𑀘𑁂𑀢𑀲𑀺𑀓𑀸 **𑀅𑀓𑀼𑀲𑀮𑀸** 𑀦𑀸𑀫.
+
+#### 𑀲𑁄𑀪𑀦𑀘𑁂𑀢𑀲𑀺𑀓𑀁
+
+6\. 𑀲𑀤𑁆𑀥𑀸 𑀲𑀢𑀺 𑀳𑀺𑀭𑀻 𑀑𑀢𑁆𑀢𑀧𑁆𑀧𑀁 𑀅𑀮𑁄𑀪𑁄 𑀅𑀤𑁄𑀲𑁄 𑀢𑀢𑁆𑀭𑀫𑀚𑁆𑀛𑀢𑁆𑀢𑀢𑀸 𑀓𑀸𑀬𑀧𑀲𑁆𑀲𑀤𑁆𑀥𑀺 𑀘𑀺𑀢𑁆𑀢𑀧𑀲𑁆𑀲𑀤𑁆𑀥𑀺 𑀓𑀸𑀬𑀮𑀳𑀼𑀢𑀸 𑀘𑀺𑀢𑁆𑀢𑀮𑀳𑀼𑀢𑀸 𑀓𑀸𑀬𑀫𑀼𑀤𑀼𑀢𑀸 𑀘𑀺𑀢𑁆𑀢𑀫𑀼𑀤𑀼𑀢𑀸 𑀓𑀸𑀬𑀓𑀫𑁆𑀫𑀜𑁆𑀜𑀢𑀸 𑀘𑀺𑀢𑁆𑀢𑀓𑀫𑁆𑀫𑀜𑁆𑀜𑀢𑀸 𑀓𑀸𑀬𑀧𑀸𑀕𑀼𑀜𑁆𑀜𑀢𑀸 𑀘𑀺𑀢𑁆𑀢𑀧𑀸𑀕𑀼𑀜𑁆𑀜𑀢𑀸 𑀓𑀸𑀬𑀼𑀚𑀼𑀓𑀢𑀸 𑀘𑀺𑀢𑁆𑀢𑀼𑀚𑀼𑀓𑀢𑀸 𑀘𑁂𑀢𑀺 𑀏𑀓𑀽𑀦𑀯𑀻𑀲𑀢𑀺𑀫𑁂 𑀘𑁂𑀢𑀲𑀺𑀓𑀸 **𑀲𑁄𑀪𑀦𑀲𑀸𑀥𑀸𑀭𑀡𑀸** 𑀦𑀸𑀫.
+
+7\. 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀘𑀸 𑀲𑀫𑁆𑀫𑀸𑀓𑀫𑁆𑀫𑀦𑁆𑀢𑁄 𑀲𑀫𑁆𑀫𑀸𑀆𑀚𑀻𑀯𑁄 𑀘𑁂𑀢𑀺 𑀢𑀺𑀲𑁆𑀲𑁄 **𑀯𑀺𑀭𑀢𑀺𑀬𑁄** 𑀦𑀸𑀫.
+
+8\. 𑀓𑀭𑀼𑀡𑀸 𑀫𑀼𑀤𑀺𑀢𑀸 **𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄** 𑀦𑀸𑀫𑀸𑀢𑀺 𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀺 𑀧𑀜𑁆𑀜𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂𑀦 𑀲𑀤𑁆𑀥𑀺𑀁 𑀧𑀜𑁆𑀘𑀯𑀻𑀲𑀢𑀺𑀫𑁂 𑀘𑁂𑀢𑀲𑀺𑀓𑀸 **𑀲𑁄𑀪𑀦𑀸**𑀢𑀺 𑀯𑁂𑀤𑀺𑀢𑀩𑁆𑀩𑀸.
+
+9\. 𑀏𑀢𑁆𑀢𑀸𑀯𑀢𑀸 𑀘 –
+
+𑀢𑁂𑀭𑀲𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑀸 𑀘, 𑀘𑀼𑀤𑁆𑀤𑀲𑀸𑀓𑀼𑀲𑀮𑀸 𑀢𑀣𑀸; 
+𑀲𑁄𑀪𑀦𑀸 𑀧𑀜𑁆𑀘𑀯𑀻𑀲𑀸𑀢𑀺, 𑀤𑁆𑀯𑀺𑀧𑀜𑁆𑀜𑀸𑀲 𑀧𑀯𑀼𑀘𑁆𑀘𑀭𑁂.
+
+#### 𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀦𑀬𑁄
+
+10\. 𑀢𑁂𑀲𑀁 𑀘𑀺𑀢𑁆𑀢𑀸𑀯𑀺𑀬𑀼𑀢𑁆𑀢𑀸𑀦𑀁, 𑀬𑀣𑀸𑀬𑁄𑀕𑀫𑀺𑀢𑁄 𑀧𑀭𑀁.
+
+𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑁂𑀲𑀼 𑀧𑀘𑁆𑀘𑁂𑀓𑀁, 𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑁄 𑀧𑀯𑀼𑀘𑁆𑀘𑀢𑀺.
+
+11\. 𑀲𑀢𑁆𑀢 𑀲𑀩𑁆𑀩𑀢𑁆𑀣 𑀬𑀼𑀚𑁆𑀚𑀦𑁆𑀢𑀺, 𑀬𑀣𑀸𑀬𑁄𑀕𑀁 𑀧𑀓𑀺𑀡𑁆𑀡𑀓𑀸.
+
+𑀘𑀼𑀤𑁆𑀤𑀲𑀸𑀓𑀼𑀲𑀮𑁂𑀲𑁆𑀯𑁂𑀯, 𑀲𑁄𑀪𑀦𑁂𑀲𑁆𑀯𑁂𑀯 𑀲𑁄𑀪𑀦𑀸.
+
+#### 𑀅𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑀘𑁂𑀢𑀲𑀺𑀓𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀦𑀬𑁄
+
+12\. 𑀓𑀣𑀁? **𑀲𑀩𑁆𑀩𑀘𑀺𑀢𑁆𑀢𑀲𑀸𑀥𑀸𑀭𑀡𑀸** 𑀢𑀸𑀯 𑀲𑀢𑁆𑀢𑀺𑀫𑁂 𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀲𑀩𑁆𑀩𑁂𑀲𑀼𑀧𑀺 𑀏𑀓𑀽𑀦𑀦𑀯𑀼𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑁂𑀲𑀼 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀺.
+
+13\. **𑀧𑀓𑀺𑀡𑁆𑀡𑀓𑁂𑀲𑀼** 𑀧𑀦 𑀯𑀺𑀢𑀓𑁆𑀓𑁄 𑀢𑀸𑀯 𑀤𑁆𑀯𑀺𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀯𑀚𑁆𑀚𑀺𑀢𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀘𑁂𑀯 𑀏𑀓𑀸𑀤𑀲𑀲𑀼 𑀧𑀞𑀫𑀚𑁆𑀛𑀸𑀦𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀘𑁂𑀢𑀺 𑀧𑀜𑁆𑀘𑀧𑀜𑁆𑀜𑀸𑀲𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀢𑀺.
+
+14\. 𑀯𑀺𑀘𑀸𑀭𑁄 𑀧𑀦 𑀢𑁂𑀲𑀼 𑀘𑁂𑀯 𑀏𑀓𑀸𑀤𑀲𑀲𑀼 𑀤𑀼𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀘𑀸𑀢𑀺 𑀙𑀲𑀝𑁆𑀞𑀺𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼.
+
+15\. 𑀅𑀥𑀺𑀫𑁄𑀓𑁆𑀔𑁄 𑀤𑁆𑀯𑀺𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀲𑀳𑀕𑀢𑀯𑀚𑁆𑀚𑀺𑀢𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼.
+
+16\. 𑀯𑀻𑀭𑀺𑀬𑀁 𑀧𑀜𑁆𑀘𑀤𑁆𑀯𑀸𑀭𑀸𑀯𑀚𑁆𑀚𑀦𑀤𑁆𑀯𑀺𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀝𑀺𑀘𑁆𑀙𑀦𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀯𑀚𑁆𑀚𑀺𑀢𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼.
+
+17\. 𑀧𑀻𑀢𑀺 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀼𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀓𑀸𑀬𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀘𑀢𑀼𑀢𑁆𑀣𑀚𑁆𑀛𑀸𑀦𑀯𑀚𑁆𑀚𑀺𑀢𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼.
+
+18\. 𑀙𑀦𑁆𑀤𑁄 𑀅𑀳𑁂𑀢𑀼𑀓𑀫𑁄𑀫𑀽𑀳𑀯𑀚𑁆𑀚𑀺𑀢𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀽𑀢𑀺.
+
+19\. 𑀢𑁂 𑀧𑀦 𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀸 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁 –
+
+𑀙𑀲𑀝𑁆𑀞𑀺 𑀧𑀜𑁆𑀘𑀧𑀜𑁆𑀜𑀸𑀲, 𑀏𑀓𑀸𑀤𑀲 𑀘 𑀲𑁄𑀴𑀲; 
+𑀲𑀢𑁆𑀢𑀢𑀺 𑀯𑀻𑀲𑀢𑀺 𑀘𑁂𑀯, 𑀧𑀓𑀺𑀡𑁆𑀡𑀓𑀯𑀺𑀯𑀚𑁆𑀚𑀺𑀢𑀸.
+
+𑀧𑀜𑁆𑀘𑀧𑀜𑁆𑀜𑀸𑀲 𑀙𑀲𑀝𑁆𑀞𑀺𑀝𑁆𑀞𑀲𑀢𑁆𑀢𑀢𑀺 𑀢𑀺𑀲𑀢𑁆𑀢𑀢𑀺; 
+𑀏𑀓𑀧𑀜𑁆𑀜𑀸𑀲 𑀘𑁂𑀓𑀽𑀦𑀲𑀢𑁆𑀢𑀢𑀺 𑀲𑀧𑀓𑀺𑀡𑁆𑀡𑀓𑀸.
+
+#### 𑀅𑀓𑀼𑀲𑀮𑀘𑁂𑀢𑀲𑀺𑀓𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀦𑀬𑁄
+
+20\. **𑀅𑀓𑀼𑀲𑀮𑁂𑀲𑀼** 𑀧𑀦 𑀫𑁄𑀳𑁄 𑀅𑀳𑀺𑀭𑀺𑀓𑀁 𑀅𑀦𑁄𑀢𑁆𑀢𑀧𑁆𑀧𑀁 𑀉𑀤𑁆𑀥𑀘𑁆𑀘𑀜𑁆𑀘𑀸𑀢𑀺 𑀘𑀢𑁆𑀢𑀸𑀭𑁄𑀫𑁂 𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀲𑀩𑁆𑀩𑀸𑀓𑀼𑀲𑀮𑀲𑀸𑀥𑀸𑀭𑀡𑀸 𑀦𑀸𑀫, 𑀲𑀩𑁆𑀩𑁂𑀲𑀼𑀧𑀺 𑀤𑁆𑀯𑀸𑀤𑀲𑀸 𑀓𑀼𑀲𑀮𑁂𑀲𑀼 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀺.
+
+21\. 𑀮𑁄𑀪𑁄 𑀅𑀝𑁆𑀞𑀲𑀼 𑀮𑁄𑀪𑀲𑀳𑀕𑀢𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑁆𑀯𑁂𑀯 𑀮𑀩𑁆𑀪𑀢𑀺.
+
+22\. 𑀤𑀺𑀝𑁆𑀞𑀺 𑀘𑀢𑀽𑀲𑀼 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑁂𑀲𑀼.
+
+23\. 𑀫𑀸𑀦𑁄 𑀘𑀢𑀽𑀲𑀼 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑁂𑀲𑀼.
+
+24\. 𑀤𑁄𑀲𑁄 𑀇𑀲𑁆𑀲𑀸 𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁 𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀜𑁆𑀘𑀸𑀢𑀺 𑀤𑁆𑀯𑀻𑀲𑀼 𑀧𑀝𑀺𑀖𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼.
+
+25\. 𑀣𑀺𑀦𑀫𑀺𑀤𑁆𑀥𑀁 𑀧𑀜𑁆𑀘𑀲𑀼 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼.
+
+26\. 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀲𑀳𑀕𑀢𑀘𑀺𑀢𑁆𑀢𑁂𑀬𑁂𑀯𑀸𑀢𑀺.
+
+27\. 𑀲𑀩𑁆𑀩𑀸𑀧𑀼𑀜𑁆𑀜𑁂𑀲𑀼 𑀘𑀢𑁆𑀢𑀸𑀭𑁄,
+
+𑀮𑁄𑀪𑀫𑀽𑀮𑁂 𑀢𑀬𑁄 𑀕𑀢𑀸; 
+𑀤𑁄𑀲𑀫𑀽𑀮𑁂𑀲𑀼 𑀘𑀢𑁆𑀢𑀸𑀭𑁄, 
+𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂 𑀤𑁆𑀯𑀬𑀁 𑀢𑀣𑀸.
+
+𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸-𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀸𑀢𑀺 𑀘𑀢𑀼𑀤𑁆𑀤𑀲; 
+𑀤𑁆𑀯𑀸𑀤𑀲𑀸𑀓𑀼𑀮𑁂𑀲𑁆𑀯𑁂𑀯, 𑀲𑀫𑁆𑀧𑀬𑀼𑀚𑁆𑀚𑀦𑁆𑀢𑀺 𑀧𑀜𑁆𑀘𑀥𑀸.
+
+#### 𑀲𑁄𑀪𑀦𑀘𑁂𑀢𑀲𑀺𑀓𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀦𑀬𑁄
+
+28\. **𑀲𑁄𑀪𑀦𑁂𑀲𑀼** 𑀧𑀦 𑀲𑁄𑀪𑀦𑀲𑀸𑀥𑀸𑀭𑀡𑀸 𑀢𑀸𑀯 𑀏𑀓𑀽𑀦𑀯𑀻𑀲𑀢𑀺𑀫𑁂 𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀲𑀩𑁆𑀩𑁂𑀲𑀼𑀧𑀺 𑀏𑀓𑀽𑀦𑀲𑀝𑁆𑀞𑀺𑀲𑁄𑀪𑀦𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀲𑀁𑀯𑀺𑀚𑁆𑀚𑀦𑁆𑀢𑀺.
+
+29\. 𑀯𑀺𑀭𑀢𑀺𑀬𑁄 𑀧𑀦 𑀢𑀺𑀲𑁆𑀲𑁄𑀧𑀺 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀺 𑀦𑀺𑀬𑀢𑀸 𑀏𑀓𑀢𑁄𑀯 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀺, 𑀮𑁄𑀓𑀺𑀬𑁂𑀲𑀼 𑀧𑀦 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑁂𑀲𑁆𑀯𑁂𑀯 𑀓𑀤𑀸𑀘𑀺 𑀲𑀦𑁆𑀤𑀺𑀲𑁆𑀲𑀦𑁆𑀢𑀺 𑀯𑀺𑀲𑀼𑀁 𑀯𑀺𑀲𑀼𑀁.
+
+30\. 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀧𑀦 𑀤𑁆𑀯𑀸𑀤𑀲𑀲𑀼 𑀧𑀜𑁆𑀘𑀫𑀚𑁆𑀛𑀸𑀦𑀯𑀚𑁆𑀚𑀺𑀢𑀫𑀳𑀕𑁆𑀕𑀢𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀘𑁂𑀯 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑁂𑀲𑀼 𑀘 𑀲𑀳𑁂𑀢𑀼𑀓𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀓𑀺𑀭𑀺𑀬𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀘𑀸𑀢𑀺 𑀅𑀝𑁆𑀞𑀯𑀻𑀲𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑁆𑀯𑁂𑀯 𑀓𑀤𑀸𑀘𑀺 𑀦𑀸𑀦𑀸 𑀳𑀼𑀢𑁆𑀯𑀸 𑀚𑀸𑀬𑀦𑁆𑀢𑀺, 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑁂𑀲𑀼 𑀧𑀦𑁂𑀢𑁆𑀣 𑀓𑀭𑀼𑀡𑀸𑀫𑀼𑀤𑀺𑀢𑀸 𑀦 𑀲𑀦𑁆𑀢𑀻𑀢𑀺 𑀓𑁂𑀘𑀺 𑀯𑀤𑀦𑁆𑀢𑀺.
+
+31\. 𑀧𑀜𑁆𑀜𑀸 𑀧𑀦 𑀤𑁆𑀯𑀸𑀤𑀲𑀲𑀼 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀘𑁂𑀯 𑀲𑀩𑁆𑀩𑁂𑀲𑀼𑀧𑀺 𑀧𑀜𑁆𑀘𑀢𑀺𑀁𑀲𑀫𑀳𑀕𑁆𑀕𑀢𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀘𑀸𑀢𑀺 𑀲𑀢𑁆𑀢𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀁 𑀕𑀘𑁆𑀙𑀢𑀻𑀢𑀺.
+
+32\. 𑀏𑀓𑀽𑀦𑀯𑀻𑀲𑀢𑀺 𑀥𑀫𑁆𑀫𑀸, 𑀚𑀸𑀬𑀦𑁆𑀢𑁂𑀓𑀽𑀦𑀲𑀝𑁆𑀞𑀺𑀲𑀼.
+
+𑀢𑀬𑁄 𑀲𑁄𑀴𑀲𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼, 𑀅𑀝𑁆𑀞𑀯𑀻𑀲𑀢𑀺𑀬𑀁 𑀤𑁆𑀯𑀬𑀁.
+
+𑀧𑀜𑁆𑀜𑀸 𑀧𑀓𑀸𑀲𑀺𑀢𑀸, 𑀲𑀢𑁆𑀢𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲𑀯𑀺𑀥𑁂𑀲𑀼𑀧𑀺; 
+𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀢𑀼𑀥𑁂𑀯𑀁, 𑀲𑁄𑀪𑀦𑁂𑀲𑁆𑀯𑁂𑀯 𑀲𑁄𑀪𑀦𑀸.
+
+33\. 𑀇𑀲𑁆𑀲𑀸𑀫𑀘𑁆𑀙𑁂𑀭𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘-𑀯𑀺𑀭𑀢𑀺𑀓𑀭𑀼𑀡𑀸𑀤𑀬𑁄.
+
+𑀦𑀸𑀦𑀸 𑀓𑀤𑀸𑀘𑀺 𑀫𑀸𑀦𑁄 𑀘, 𑀣𑀺𑀦 𑀫𑀺𑀤𑁆𑀥𑀁 𑀢𑀣𑀸 𑀲𑀳.
+
+34\. 𑀬𑀣𑀸𑀯𑀼𑀢𑁆𑀢𑀸𑀦𑀼𑀲𑀸𑀭𑁂𑀦, 𑀲𑁂𑀲𑀸 **𑀦𑀺𑀬𑀢𑀬𑁄𑀕𑀺𑀦𑁄**.
+
+**𑀲𑀗𑁆𑀕𑀳𑀜𑁆𑀘** 𑀧𑀯𑀓𑁆𑀔𑀸𑀫𑀺, 𑀢𑁂𑀲𑀁 𑀤𑀸𑀦𑀺 𑀬𑀣𑀸𑀭𑀳𑀁.
+
+#### 𑀲𑀗𑁆𑀕𑀳𑀦𑀬𑁄
+
+35\. 𑀙𑀢𑁆𑀢𑀺𑀁𑀲𑀸𑀦𑀼𑀢𑁆𑀢𑀭𑁂 𑀥𑀫𑁆𑀫𑀸, 𑀧𑀜𑁆𑀘𑀢𑀺𑀁𑀲 𑀫𑀳𑀕𑁆𑀕𑀢𑁂.
+
+𑀅𑀝𑁆𑀞𑀢𑀺𑀁𑀲𑀸𑀧𑀺 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀺, 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀲𑁄𑀪𑀦𑁂.
+
+𑀲𑀢𑁆𑀢𑀯𑀻𑀲𑀢𑀺𑀧𑀼𑀜𑁆𑀜𑀫𑁆𑀳𑀺, 𑀤𑁆𑀯𑀸𑀤𑀲𑀸𑀳𑁂𑀢𑀼𑀓𑁂𑀢𑀺 𑀘; 
+𑀬𑀣𑀸𑀲𑀫𑁆𑀪𑀯𑀬𑁄𑀕𑁂𑀦, 𑀧𑀜𑁆𑀘𑀥𑀸 𑀢𑀢𑁆𑀣 𑀲𑀗𑁆𑀕𑀳𑁄.
+
+#### 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀘𑀺𑀢𑁆𑀢𑀲𑀗𑁆𑀕𑀳𑀦𑀬𑁄
+
+36\. 𑀓𑀣𑀁? **𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑁂𑀲𑀼** 𑀢𑀸𑀯 𑀅𑀝𑁆𑀞𑀲𑀼 𑀧𑀞𑀫𑀚𑁆𑀛𑀸𑀦𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀅𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑀸 𑀢𑁂𑀭𑀲 𑀘𑁂𑀢𑀲𑀺𑀓𑀸, 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀯𑀚𑁆𑀚𑀺𑀢𑀸 𑀢𑁂𑀯𑀻𑀲𑀢𑀺 𑀲𑁄𑀪𑀦𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀘𑁂𑀢𑀺 𑀙𑀢𑁆𑀢𑀺𑀁𑀲 𑀥𑀫𑁆𑀫𑀸 𑀲𑀗𑁆𑀕𑀳𑀁 𑀕𑀘𑁆𑀙𑀦𑁆𑀢𑀺, 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀚𑁆𑀚𑀸, 𑀢𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀯𑀚𑁆𑀚𑀸, 𑀘𑀢𑀼𑀢𑁆𑀣𑀚𑁆𑀛𑀸𑀦𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀧𑀻𑀢𑀺𑀯𑀚𑁆𑀚𑀸, 𑀧𑀜𑁆𑀘𑀫𑀚𑁆𑀛𑀸𑀦𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼𑀧𑀺 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸 𑀢𑁂 𑀏𑀯 𑀲𑀗𑁆𑀕𑀬𑁆𑀳𑀦𑁆𑀢𑀻𑀢𑀺 𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀺 𑀅𑀝𑁆𑀞𑀲𑀼 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀧𑀜𑁆𑀘𑀓𑀚𑁆𑀛𑀸𑀦𑀯𑀲𑁂𑀦 𑀧𑀜𑁆𑀘𑀥𑀸𑀯 𑀲𑀗𑁆𑀕𑀳𑁄 𑀳𑁄𑀢𑀻𑀢𑀺.
+
+37\. 𑀙𑀢𑁆𑀢𑀺𑀁𑀲 𑀧𑀜𑁆𑀘𑀢𑀺𑀁𑀲 𑀘, 𑀘𑀢𑀼𑀢𑁆𑀢𑀺𑀁𑀲 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁.
+
+𑀢𑁂𑀢𑁆𑀢𑀺𑀁𑀲𑀤𑁆𑀯𑀬𑀫𑀺𑀘𑁆𑀘𑁂𑀯𑀁, 𑀧𑀜𑁆𑀘𑀥𑀸𑀦𑀼𑀢𑁆𑀢𑀭𑁂 𑀞𑀺𑀢𑀸.
+
+#### 𑀫𑀳𑀕𑁆𑀕𑀢𑀘𑀺𑀢𑁆𑀢𑀲𑀗𑁆𑀕𑀳𑀦𑀬𑁄
+
+38\. **𑀫𑀳𑀕𑁆𑀕𑀢𑁂𑀲𑀼** 𑀧𑀦 𑀢𑀻𑀲𑀼 𑀧𑀞𑀫𑀚𑁆𑀛𑀸𑀦𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀢𑀸𑀯 𑀅𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑀸 𑀢𑁂𑀭𑀲 𑀘𑁂𑀢𑀲𑀺𑀓𑀸, 𑀯𑀺𑀭𑀢𑀺𑀢𑁆𑀢𑀬𑀯𑀚𑁆𑀚𑀺𑀢𑀸 𑀤𑁆𑀯𑀸𑀯𑀻𑀲𑀢𑀺 𑀲𑁄𑀪𑀦𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀘𑁂𑀢𑀺 𑀧𑀜𑁆𑀘𑀢𑀺𑀁𑀲 𑀥𑀫𑁆𑀫𑀸 𑀲𑀗𑁆𑀕𑀳𑀁 𑀕𑀘𑁆𑀙𑀦𑁆𑀢𑀺, 𑀓𑀭𑀼𑀡𑀸𑀫𑀼𑀤𑀺𑀢𑀸 𑀧𑀦𑁂𑀢𑁆𑀣 𑀧𑀘𑁆𑀘𑁂𑀓𑀫𑁂𑀯 𑀬𑁄𑀚𑁂𑀢𑀩𑁆𑀩𑀸, 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀚𑁆𑀚𑀸, 𑀢𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀯𑀚𑁆𑀚𑀸, 𑀘𑀢𑀼𑀢𑁆𑀣𑀚𑁆𑀛𑀸𑀦𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀧𑀻𑀢𑀺𑀯𑀚𑁆𑀚𑀸, 𑀧𑀜𑁆𑀘𑀫𑀚𑁆𑀛𑀸𑀦𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀧𑀦 𑀧𑀦𑁆𑀦𑀭𑀲𑀲𑀼 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀦 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀻𑀢𑀺 𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀺 𑀲𑀢𑁆𑀢𑀯𑀻𑀲𑀢𑀺𑀫𑀳𑀕𑁆𑀕𑀢𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀧𑀜𑁆𑀘𑀓𑀚𑁆𑀛𑀸𑀦𑀯𑀲𑁂𑀦 𑀧𑀜𑁆𑀘𑀥𑀸𑀯 𑀲𑀗𑁆𑀕𑀳𑁄 𑀳𑁄𑀢𑀻𑀢𑀺.
+
+39\. 𑀧𑀜𑁆𑀘𑀢𑀺𑀁𑀲 𑀘𑀢𑀼𑀢𑁆𑀢𑀺𑀁𑀲, 𑀢𑁂𑀢𑁆𑀢𑀺𑀁𑀲 𑀘 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁.
+
+𑀩𑀸𑀢𑁆𑀢𑀺𑀁𑀲 𑀘𑁂𑀯 𑀢𑀺𑀁𑀲𑁂𑀢𑀺, 𑀧𑀜𑁆𑀘𑀥𑀸𑀯 𑀫𑀳𑀕𑁆𑀕𑀢𑁂.
+
+#### 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀲𑁄𑀪𑀦𑀘𑀺𑀢𑁆𑀢𑀲𑀗𑁆𑀕𑀳𑀦𑀬𑁄
+
+40\. **𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀲𑁄𑀪𑀦𑁂𑀲𑀼** 𑀧𑀦 𑀓𑀼𑀲𑀮𑁂𑀲𑀼 𑀢𑀸𑀯 𑀧𑀞𑀫𑀤𑁆𑀯𑀬𑁂 𑀅𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑀸 𑀢𑁂𑀭𑀲 𑀘𑁂𑀢𑀲𑀺𑀓𑀸, 𑀧𑀜𑁆𑀘𑀯𑀻𑀲𑀢𑀺 𑀲𑁄𑀪𑀦𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀘𑁂𑀢𑀺 𑀅𑀝𑁆𑀞𑀢𑀺𑀁𑀲 𑀥𑀫𑁆𑀫𑀸 𑀲𑀗𑁆𑀕𑀳𑀁 𑀕𑀘𑁆𑀙𑀦𑁆𑀢𑀺, 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀯𑀺𑀭𑀢𑀺𑀬𑁄 𑀧𑀦𑁂𑀢𑁆𑀣 𑀧𑀜𑁆𑀘𑀧𑀺 𑀧𑀘𑁆𑀘𑁂𑀓𑀫𑁂𑀯 𑀬𑁄𑀚𑁂𑀢𑀩𑁆𑀩𑀸, 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀤𑁆𑀯𑀬𑁂 𑀜𑀸𑀡𑀯𑀚𑁆𑀚𑀺𑀢𑀸, 𑀢𑀢𑀺𑀬𑀤𑁆𑀯𑀬𑁂 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀧𑀻𑀢𑀺𑀯𑀚𑁆𑀚𑀺𑀢𑀸, 𑀘𑀢𑀼𑀢𑁆𑀣𑀤𑁆𑀯𑀬𑁂 𑀜𑀸𑀡𑀧𑀻𑀢𑀺𑀯𑀚𑁆𑀚𑀺𑀢𑀸 𑀢𑁂 𑀏𑀯 𑀲𑀗𑁆𑀕𑀬𑁆𑀳𑀦𑁆𑀢𑀺. 𑀓𑀺𑀭𑀺𑀬𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼𑀧𑀺 𑀯𑀺𑀭𑀢𑀺𑀯𑀚𑁆𑀚𑀺𑀢𑀸 𑀢𑀣𑁂𑀯 𑀘𑀢𑀽𑀲𑀼𑀧𑀺 𑀤𑀼𑀓𑁂𑀲𑀼 𑀘𑀢𑀼𑀥𑀸𑀯 𑀲𑀗𑁆𑀕𑀬𑁆𑀳𑀦𑁆𑀢𑀺. 𑀢𑀣𑀸 𑀯𑀺𑀧𑀸𑀓𑁂𑀲𑀼 𑀘 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀯𑀺𑀭𑀢𑀺𑀯𑀚𑁆𑀚𑀺𑀢𑀸 𑀢𑁂 𑀏𑀯 𑀲𑀗𑁆𑀕𑀬𑁆𑀳𑀦𑁆𑀢𑀻𑀢𑀺 𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀺 𑀘𑀢𑀼𑀯𑀻𑀲𑀢𑀺𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀲𑁄𑀪𑀦𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀤𑀼𑀓𑀯𑀲𑁂𑀦 𑀤𑁆𑀯𑀸𑀤𑀲𑀥𑀸𑀯 𑀲𑀗𑁆𑀕𑀳𑁄 𑀳𑁄𑀢𑀻𑀢𑀺.
+
+41\. 𑀅𑀝𑁆𑀞𑀢𑀺𑀁𑀲 𑀲𑀢𑁆𑀢𑀢𑀺𑀁𑀲, 𑀤𑁆𑀯𑀬𑀁 𑀙𑀢𑁆𑀢𑀺𑀁𑀲𑀓𑀁 𑀲𑀼𑀪𑁂.
+
+𑀧𑀜𑁆𑀘𑀢𑀺𑀁𑀲 𑀘𑀢𑀼𑀢𑁆𑀢𑀺𑀁𑀲, 𑀤𑁆𑀯𑀬𑀁 𑀢𑁂𑀢𑁆𑀢𑀺𑀁𑀲𑀓𑀁 𑀓𑁆𑀭𑀺𑀬𑁂; 
+𑀢𑁂𑀢𑁆𑀢𑀺𑀁𑀲 𑀧𑀸𑀓𑁂 𑀩𑀸𑀢𑁆𑀢𑀺𑀁𑀲, 𑀤𑁆𑀯𑀬𑁂𑀓𑀢𑀺𑀁𑀲𑀓𑀁 𑀪𑀯𑁂; 
+𑀲𑀳𑁂𑀢𑀼𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀧𑀼𑀜𑁆𑀜-𑀧𑀸𑀓𑀓𑁆𑀭𑀺𑀬𑀸𑀫𑀦𑁂.
+
+42\. 𑀦𑀯𑀺𑀚𑁆𑀚𑀦𑁆𑀢𑁂𑀢𑁆𑀣 𑀯𑀺𑀭𑀢𑀻, 𑀓𑁆𑀭𑀺𑀬𑁂𑀲𑀼 𑀘 𑀫𑀳𑀕𑁆𑀕𑀢𑁂.
+
+𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑁂 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸, 𑀓𑀸𑀫𑀧𑀸𑀓𑁂 𑀤𑁆𑀯𑀬𑀁 𑀢𑀣𑀸; 
+𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑁂 𑀛𑀸𑀦𑀥𑀫𑁆𑀫𑀸, 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸 𑀘 𑀫𑀚𑁆𑀛𑀺𑀫𑁂; 
+𑀯𑀺𑀭𑀢𑀻 𑀜𑀸𑀡𑀧𑀻𑀢𑀻 𑀘, 𑀧𑀭𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀯𑀺𑀲𑁂𑀲𑀓𑀸.
+
+#### 𑀅𑀓𑀼𑀲𑀮𑀘𑀺𑀢𑁆𑀢𑀲𑀗𑁆𑀕𑀳𑀦𑀬𑁄
+
+43\. **𑀅𑀓𑀼𑀲𑀮𑁂𑀲𑀼** 𑀧𑀦 𑀮𑁄𑀪𑀫𑀽𑀮𑁂𑀲𑀼 𑀢𑀸𑀯 𑀧𑀞𑀫𑁂 𑀅𑀲𑀗𑁆𑀔𑀸𑀭𑀺𑀓𑁂 𑀅𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑀸 𑀢𑁂𑀭𑀲 𑀘𑁂𑀢𑀲𑀺𑀓𑀸, 𑀅𑀓𑀼𑀲𑀮𑀲𑀸𑀥𑀸𑀭𑀡𑀸 𑀘𑀢𑁆𑀢𑀸𑀭𑁄 𑀘𑀸𑀢𑀺 𑀲𑀢𑁆𑀢𑀭𑀲 𑀮𑁄𑀪𑀤𑀺𑀝𑁆𑀞𑀻𑀳𑀺 𑀲𑀤𑁆𑀥𑀺𑀁 𑀏𑀓𑀽𑀦𑀯𑀻𑀲𑀢𑀺 𑀥𑀫𑁆𑀫𑀸 𑀲𑀗𑁆𑀕𑀳𑀁 𑀕𑀘𑁆𑀙𑀦𑁆𑀢𑀺.
+
+44\. 𑀢𑀣𑁂𑀯 𑀤𑀼𑀢𑀺𑀬𑁂 𑀅𑀲𑀗𑁆𑀔𑀸𑀭𑀺𑀓𑁂 𑀮𑁄𑀪𑀫𑀸𑀦𑁂𑀦.
+
+45\. 𑀢𑀢𑀺𑀬𑁂 𑀢𑀣𑁂𑀯 𑀧𑀻𑀢𑀺𑀯𑀚𑁆𑀚𑀺𑀢𑀸 𑀮𑁄𑀪𑀤𑀺𑀝𑁆𑀞𑀻𑀳𑀺 𑀲𑀳 𑀅𑀝𑁆𑀞𑀸𑀭𑀲.
+
+46\. 𑀘𑀢𑀼𑀢𑁆𑀣𑁂 𑀢𑀣𑁂𑀯 𑀮𑁄𑀪𑀫𑀸𑀦𑁂𑀦.
+
+47\. 𑀧𑀜𑁆𑀘𑀫𑁂 𑀧𑀦 𑀧𑀝𑀺𑀖𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑁂 𑀅𑀲𑀗𑁆𑀔𑀸𑀭𑀺𑀓𑁂 𑀤𑁄𑀲𑁄 𑀇𑀲𑁆𑀲𑀸 𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁 𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀜𑁆𑀘𑀸𑀢𑀺 𑀘𑀢𑀽𑀳𑀺 𑀲𑀤𑁆𑀥𑀺𑀁 𑀧𑀻𑀢𑀺𑀯𑀚𑁆𑀚𑀺𑀢𑀸 𑀢𑁂 𑀏𑀯 𑀯𑀻𑀲𑀢𑀺 𑀥𑀫𑁆𑀫𑀸 𑀲𑀗𑁆𑀕𑀬𑁆𑀳𑀦𑁆𑀢𑀺, 𑀇𑀲𑁆𑀲𑀸𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀸𑀦𑀺 𑀧𑀦𑁂𑀢𑁆𑀣 𑀧𑀘𑁆𑀘𑁂𑀓𑀫𑁂𑀯 𑀬𑁄𑀚𑁂𑀢𑀩𑁆𑀩𑀸𑀦𑀺.
+
+48\. 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑀺𑀓𑀧𑀜𑁆𑀘𑀓𑁂𑀧𑀺 𑀢𑀣𑁂𑀯 𑀣𑀺𑀦𑀫𑀺𑀤𑁆𑀥𑁂𑀦 𑀯𑀺𑀲𑁂𑀲𑁂𑀢𑁆𑀯𑀸 𑀬𑁄𑀚𑁂𑀢𑀩𑁆𑀩𑀸.
+
+49\. 𑀙𑀦𑁆𑀤𑀧𑀻𑀢𑀺𑀯𑀚𑁆𑀚𑀺𑀢𑀸 𑀧𑀦 𑀅𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑀸 𑀏𑀓𑀸𑀤𑀲, 𑀅𑀓𑀼𑀲𑀮𑀲𑀸𑀥𑀸𑀭𑀡𑀸 𑀘𑀢𑁆𑀢𑀸𑀭𑁄 𑀘𑀸𑀢𑀺 𑀧𑀦𑁆𑀦𑀭𑀲 𑀥𑀫𑁆𑀫𑀸 𑀉𑀤𑁆𑀥𑀘𑁆𑀘𑀲𑀳𑀕𑀢𑁂 𑀲𑀫𑁆𑀧𑀬𑀼𑀚𑁆𑀚𑀦𑁆𑀢𑀺.
+
+50\. 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀲𑀳𑀕𑀢𑀘𑀺𑀢𑁆𑀢𑁂 𑀘 𑀅𑀥𑀺𑀫𑁄𑀓𑁆𑀔𑀯𑀺𑀭𑀳𑀺𑀢𑀸 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀲𑀳𑀕𑀢𑀸 𑀢𑀣𑁂𑀯 𑀧𑀦𑁆𑀦𑀭𑀲 𑀥𑀫𑁆𑀫𑀸 𑀲𑀫𑀼𑀧𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀻𑀢𑀺 𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀺 𑀤𑁆𑀯𑀸𑀤𑀲𑀸𑀓𑀼𑀲𑀮𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑁂𑀲𑀼 𑀧𑀘𑁆𑀘𑁂𑀓𑀁 𑀬𑁄𑀚𑀺𑀬𑀫𑀸𑀦𑀸𑀧𑀺 𑀕𑀡𑀦𑀯𑀲𑁂𑀦 𑀲𑀢𑁆𑀢𑀥𑀸𑀯 𑀲𑀗𑁆𑀕𑀳𑀺𑀢𑀸 𑀪𑀯𑀦𑁆𑀢𑀻𑀢𑀺.
+
+51\. 𑀏𑀓𑀽𑀦𑀯𑀻𑀲𑀸𑀝𑁆𑀞𑀸𑀭𑀲, 𑀯𑀻𑀲𑁂𑀓𑀯𑀻𑀲 𑀯𑀻𑀲𑀢𑀺.
+
+𑀤𑁆𑀯𑀸𑀯𑀻𑀲 𑀧𑀦𑁆𑀦𑀭𑀲𑁂𑀢𑀺, 𑀲𑀢𑁆𑀢𑀥𑀸 𑀓𑀼𑀲𑀮𑁂𑀞𑀺𑀢𑀸.
+
+52\. 𑀲𑀸𑀥𑀸𑀭𑀡𑀸 𑀘 𑀘𑀢𑁆𑀢𑀸𑀭𑁄, 𑀲𑀫𑀸𑀦𑀸 𑀘 𑀤𑀲𑀸𑀧𑀭𑁂.
+
+𑀘𑀼𑀤𑁆𑀤𑀲𑁂𑀢𑁂 𑀧𑀯𑀼𑀘𑁆𑀘𑀦𑁆𑀢𑀺, **𑀲𑀩𑁆𑀩𑀸𑀓𑀼𑀲𑀮𑀬𑁄𑀕𑀺𑀦𑁄**.
+
+#### 𑀅𑀳𑁂𑀢𑀼𑀓𑀘𑀺𑀢𑁆𑀢𑀲𑀗𑁆𑀕𑀳𑀦𑀬𑁄
+
+53\. **𑀅𑀳𑁂𑀢𑀼𑀓𑁂𑀲𑀼** 𑀧𑀦 𑀳𑀲𑀦𑀘𑀺𑀢𑁆𑀢𑁂 𑀢𑀸𑀯 𑀙𑀦𑁆𑀤𑀯𑀚𑁆𑀚𑀺𑀢𑀸 𑀅𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑀸 𑀤𑁆𑀯𑀸𑀤𑀲 𑀥𑀫𑁆𑀫𑀸 𑀲𑀗𑁆𑀕𑀳𑀁 𑀕𑀘𑁆𑀙𑀦𑁆𑀢𑀺.
+
+54\. 𑀢𑀣𑀸 𑀯𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀦𑁂 𑀙𑀦𑁆𑀤𑀧𑀻𑀢𑀺𑀯𑀚𑁆𑀚𑀺𑀢𑀸.
+
+55\. 𑀲𑀼𑀔𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑁂 𑀙𑀦𑁆𑀤𑀯𑀻𑀭𑀺𑀬𑀯𑀚𑁆𑀚𑀺𑀢𑀸.
+
+56\. 𑀫𑀦𑁄𑀥𑀸𑀢𑀼𑀢𑁆𑀢𑀺𑀓𑀸𑀳𑁂𑀢𑀼𑀓𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀼𑀕𑀴𑁂 𑀙𑀦𑁆𑀤𑀧𑀻𑀢𑀺𑀯𑀻𑀭𑀺𑀬𑀯𑀚𑁆𑀚𑀺𑀢𑀸.
+
+57\. 𑀤𑁆𑀯𑀺𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑁂 𑀧𑀓𑀺𑀡𑁆𑀡𑀓𑀯𑀚𑁆𑀚𑀺𑀢𑀸 𑀢𑁂𑀬𑁂𑀯 𑀲𑀗𑁆𑀕𑀬𑁆𑀳𑀦𑁆𑀢𑀻𑀢𑀺 𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀺 𑀅𑀝𑁆𑀞𑀸𑀭𑀲𑀲𑀼 𑀅𑀳𑁂𑀢𑀼𑀓𑁂𑀲𑀼 𑀕𑀡𑀦𑀯𑀲𑁂𑀦 𑀘𑀢𑀼𑀥𑀸𑀯 𑀲𑀗𑁆𑀕𑀳𑁄 𑀳𑁄𑀢𑀻𑀢𑀺.
+
+58\. 𑀤𑁆𑀯𑀸𑀤𑀲𑁂𑀓𑀸𑀤𑀲 𑀤𑀲, 𑀲𑀢𑁆𑀢 𑀘𑀸𑀢𑀺 𑀘𑀢𑀼𑀩𑁆𑀩𑀺𑀥𑁄.
+
+𑀅𑀝𑁆𑀞𑀸𑀭𑀲𑀸𑀳𑁂𑀢𑀼𑀓𑁂𑀲𑀼, 𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑁂𑀲𑀼 𑀲𑀗𑁆𑀕𑀳𑁄.
+
+59\. 𑀅𑀳𑁂𑀢𑀼𑀓𑁂𑀲𑀼 𑀲𑀩𑁆𑀩𑀢𑁆𑀣, 𑀲𑀢𑁆𑀢 𑀲𑁂𑀲𑀸 𑀬𑀣𑀸𑀭𑀳𑀁.
+
+𑀇𑀢𑀺 𑀯𑀺𑀢𑁆𑀣𑀸𑀭𑀢𑁄 𑀯𑀼𑀢𑁆𑀢𑁄, 𑀢𑁂𑀢𑁆𑀢𑀺𑀁𑀲𑀯𑀺𑀥𑀲𑀗𑁆𑀕𑀳𑁄.
+
+60\. 𑀇𑀢𑁆𑀣𑀁 𑀘𑀺𑀢𑁆𑀢𑀸𑀯𑀺𑀬𑀼𑀢𑁆𑀢𑀸𑀦𑀁, 𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀜𑁆𑀘 𑀲𑀗𑁆𑀕𑀳𑀁.
+
+𑀜𑀢𑁆𑀯𑀸 𑀪𑁂𑀤𑀁 𑀬𑀣𑀸𑀬𑁄𑀕𑀁, 𑀘𑀺𑀢𑁆𑀢𑁂𑀦 𑀲𑀫𑀫𑀼𑀤𑁆𑀤𑀺𑀲𑁂.
+
+*𑀇𑀢𑀺 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀢𑁆𑀣𑀲𑀗𑁆𑀕𑀳𑁂 𑀘𑁂𑀢𑀲𑀺𑀓𑀲𑀗𑁆𑀕𑀳𑀯𑀺𑀪𑀸𑀕𑁄 𑀦𑀸𑀫*
+
+*𑀤𑀼𑀢𑀺𑀬𑁄 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁄.*
+</TabItem>
+<TabItem label="Interlinear">
+#### Characteristic of association
+
+1.1 Ekuppādanirodhā ca, ekālambaṇavatthukā.  
+*️⃣🤟🚻⨀⓪(eka) 🚹⨀⓪(uppāda) 🚹⨂①(nirodha) ⏏️(ca) *️⃣🤟🚻⨀⓪(eka) 🚻⨀⓪(ālambaṇa) 🚹⨂①🔽(ka)🆎(vastu+ka)  
+one | arising | cessation | and | one | object | having base  
+Arising and ceasing together, and having the same object and base.
+
+2.1 Cetoyuttā dvipaññāsa, dhammā cetasikā matā.  
+🚹⨀①(cetas) 🚹⨂①🔽(ta)(yutta) ?(dvi) 🚹⨀⓪🆎(pañca+dasa) 🚹⨂①(dhamma) 🚹⨂①🔽(ika)(cetasika) 🚹⨂①🔽(ta)(mata)  
+mind | associated with | two | fifty | phenomena | mental factors | reckoned  
+Fifty-two phenomena associated with mind are reckoned as `cetasikā` (mental factors).
+
+#### Ethically variable mental factors
+
+3.1 Kathaṁ?  
+⏏️(kathaṁ)  
+how  
+How?
+
+3.2 Phasso vedanā saññā cetanā ekaggatā jīvitindriyaṁ manasikāro ceti sattime cetasikā sabbacittasādhāraṇā nāma.  
+🚹⨀①(phassa) 🚺⨀①(vedanā) 🚺⨀①(saññā) 🚺⨀①(cetanā) 🚺⨀①🔽(tā)🆎(eka+agga) 🚻⨀①🆎(jīvita+indriya) 🚹⨀①🆎(manasi+kāra) 🚹⨀⓪(cetī) 🚹⨀⓪🔽(ta)(satta) *️⃣🤟⨂②(ima) 🚹⨂①🔽(ika)(cetasika) ?(sabba) 🚹⨀①(citta) 🚹⨂①🆎(na+sādhāraṇa) ⏏️(nāma)  
+contact | feeling | apperception | volition | one-pointedness | life faculty | attention | Cetī | seven | these | mental factors | all | mind | universal | by name  
+`phasso` (Contact), `vedanā` (feeling), `saññā` (apperception), volition, one-pointedness, the life `indriya` (faculty), and attention: these seven mental factors are universal to all `citto` (minds) by name.
+
+4.1 Vitakko vicāro adhimokkho vīriyaṁ pīti chando cāti cha ime cetasikā pakiṇṇakā nāma.  
+🚹⨀①(vitakka) 🚹⨀①(vicāra) 🚹⨀①(adhimokkha) 🚻⨀①(vīriya) 🚺⨀①(pīti) 🚹⨀①(chanda) ⏏️(ca) ⚧⨂①(cha) *️⃣🤟⨂②(ima) 🚹⨂①🔽(ika)(cetasika) 🚹⨂①🔽(ka)(pakiṇṇaka) ⏏️(nāma)  
+initial application | sustained application | decision | energy | rapture | desire | and thus | six | these | mental factors | occasionals | by name  
+Initial application, sustained application, decision, energy, rapture, and desire: these six mental factors are occasionals by name.
+
+5.1 Evamete terasa cetasikā aññasamānāti veditabbā.  
+⏏️(evaṁ) *️⃣🤟🚹⨂①(eta) 🚹⨀⓪🆎(ti+dasama) 🚹⨂①🔽(ika)(cetasika) *️⃣🤟🚹⨀⓪🆎(na+ña) 🚹⨀⓪(samāna) ⏏️(iti) 🚹⨂①🔽(tabba)(veditabba)  
+thus | these | thirteen | mental factors | other | same | thus | to be known  
+Thus these thirteen mental factors are to be known as ethically variable. Unwholesome mental factors.
+
+#### Akusalacetasikaṃ
+
+6.1 Moho ahirikaṁ anottappaṁ uddhaccaṁ lobho diṭṭhi māno doso issā macchariyaṁ kukkuccaṁ thinaṁ middhaṁ vicikicchā ceti cuddasime cetasikā akusalā nāma.  
+🚹⨀①(moha) 🚻⨀①🔽(ka)🆎(ahirī+ka) 🚻⨀①🆎(na+ottappa) 🚻⨀①🔽(ya)(uddhacca) 🚹⨀①(lobha) 🚺⨀①(diṭṭhi) 🚹⨀①(māna) 🚹⨀①(dosa) 🚺⨀①(issā) 🚻⨀①(macchariya) 🚻⨀①🔽(ya)🆎(kukkata+ya) 🚻⨀①(thina) 🚻⨀①(middha) 🚺⨀①(vicikicchā) 🚹⨀⓪(cetī) 🚹⨀⓪🆎(catu+dasama) *️⃣🤟⨂②(ima) 🚹⨂①🔽(ika)(cetasika) 🚹⨂①🆎(na+kusala) ⏏️(nāma)  
+delusion | shamelessness | fearlessness of wrongdoing | restlessness | greed | wrong view | conceit | hatred | envy | avarice | worry | sloth | torpor | doubt | Cetī | fourteen | these | mental factors | unwholesome | by name  
+Delusion, shamelessness, fearlessness of wrongdoing, restlessness, greed, wrong view, conceit, hatred, envy, avarice, worry, sloth, torpor, and doubt: these fourteen mental factors are unwholesome by name.
+
+#### Beautiful mental factors
+
+7.1 Saddhā sati hirī ottappaṁ alobho adoso tatramajjhattatā kāyapassaddhi cittapassaddhi kāyalahutā cittalahutā kāyamudutā cittamudutā kāyakammaññatā cittakammaññatā kāyapāguññatā cittapāguññatā kāyujukatā cittujukatā ceti ekūnavīsatime cetasikā sobhanasādhāraṇā nāma.  
+🚺⨀①(saddhā) 🚺⨀①(sati) 🚺⨀①(hirī) 🚻⨀①(ottappa) 🚹⨀①🆎(na+lobha) 🚹⨀①🆎(na+dosa) 🚺⨀①(tatramajjhattatā) 🚺⨀①🆎(kāya+passaddhi) 🚺⨀①🆎(citta+passaddhi) 🚺⨀①🆎(kāya+lahutā) 🚹⨀⓪(citta) 🚺⨀①🔽(tā)(lahutā) 🚺⨀①(kāyamudutā) 🚺⨀①(cittamudutā) 🚺⨀①(kāyakammaññatā) 🚹⨀⓪(citta) 🚺⨀①🔽(tā)(kammaññatā) 🚹⨀⓪(kāya) 🚺⨀①(pāguññatā) 🚹⨀⓪(citta) 🚺⨀①(pāguññatā) 🚹⨀⓪(kāya) 🚺⨀①(ujukatā) 🚹⨀⓪(citta) 🚺⨀①(ujukatā) 🚹⨀⓪(cetī) 🚹⨂②🆎(ekūna+vīsatima) 🚹⨂①🔽(ika)(cetasika) 🚹⨀⓪(sobhana) 🚹⨂①🆎(na+sādhāraṇa) ⏏️(nāma)  
+confidence | awareness | shame | fear of wrongdoing | non-greed | non-hatred | neutrality of mind | tranquillity of mental body | tranquillity of mind | lightness of mental body | mind | lightness | malleability of mental body | malleability of mind | wieldiness of mental body | mind | wieldiness | mental body | proficiency | mind | proficiency | mental body | rectitude | mind | rectitude | Cetī | these nineteen | mental factors | beautiful | universal | by name  
+`Saddhā` (Confidence), `sati` (awareness), shame, fear of wrongdoing, non-greed, non-hatred, neutrality of mind, tranquillity of the mental body, tranquillity of mind, lightness of the mental body, lightness of mind, malleability of the mental body, malleability of mind, wieldiness of the mental body, wieldiness of mind, proficiency of the mental body, proficiency of mind, rectitude of the mental body, and rectitude of mind: these nineteen mental factors are universal to minds by name.
+
+8.1 Sammāvācā sammākammanto sammāājīvo ceti tisso viratiyo nāma.  
+🚺⨀①🆎(sammā+vācā) 🚹⨀①🆎(sammā+kammanta) 🚹⨀①🆎(sammā+ājīva) 🚹⨀⓪(cetī) 🚺⨂①(ti) 🚺⨂①(virati) ⏏️(nāma)  
+right speech | right action | right livelihood | Cetī | three | abstinences | by name  
+`Sammāvācā` (Right speech), `sammākammanto` (right action), and `sammāājīvo` (right livelihood): these three are abstinences by name.
+
+9.1 Karuṇā muditā appamaññāyo nāmāti sabbathāpi paññindriyena saddhiṁ pañcavīsatime cetasikā sobhanāti veditabbā.  
+🚺⨀①(karuṇā) 🚺⨀①(muditā) 🚺⨂①🆎(appamāṇa+yā) ⏏️(nāma) ⏏️(sabbathā) 🚻⨀③🆎(paññā+indriya) ⏏️(saddhiṁ) 🚹⨂②🆎(pañca+vīsatima) 🚹⨂①🔽(ika)(cetasika) 🚹⨀⓪(sobhana) ⏏️(iti) 🚹⨂①🔽(tabba)(veditabba)  
+compassion | happiness for others | illimitables | by name thus | in all ways | with wisdom faculty | together with | these twenty-five | mental factors | beautiful | thus | to be known  
+`Karuṇā` (Compassion) and `muditā` (happiness for others) are illimitables by name; thus, in all ways, together with the wisdom faculty, these twenty-five mental factors are to be known as beautiful.
+
+10.1 Ettāvatā ca –  
+🚹⨀③(ettāvant) ⏏️(ca)  
+thus far | and  
+And thus far —.
+
+11.1 Terasaññasamānā ca, cuddasākusalā tathā;  
+🚻⨀①🆎(ti+dasama) 🚹⨂①🆎(na+samāna) ⏏️(ca) 🚹⨂①🆎(catu+dasama) 🚹⨂①(kusalā) ⏏️(tathā)  
+thirteen | variable | and | fourteen | wholesome | likewise
+
+11.2 Sobhanā pañcavīsāti, dvipaññāsa pavuccare.  
+🚺⨀①(sobhanā) 🚹⨀⓪🆎(pañca+vīsā) ⏏️(iti) ?(dvi) 🚹⨀⓪🆎(pañca+dasa) 🔵⨂🤟▶️(pavuccati)  
+beautiful | twenty-five | thus | two | fifty | are declared
+
+Thirteen ethically variable, and likewise fourteen unwholesome;  
+Twenty-five beautiful: thus fifty-two are declared.
+
+#### Sampayoganayo
+
+12.1 Tesaṁ cittāviyuttānaṁ, yathāyogamito paraṁ.  
+*️⃣🤟🚹⨂④(ta) 🚹⨂①(citta) 🚹⨂④🔽(ta)(viyutta) ⏏️(yathā) 🚹⨀⓪(yoga) 🚹⨀①🔽(ta)(mita) *️⃣🤟🚻⨀①(para)  
+of those | minds | of those inseparable | as | association | from here | hereafter  
+Of those inseparable from `citta` (mind), according to fitness hereafter.
+
+13.1 Cittuppādesu paccekaṁ, sampayogo pavuccati.  
+🚹⨂⑦🆎(citta+uppāda) 🚻⨀①(pacceka) 🚹⨀①(sampayoga) 🔴⨀🤟▶️(pavuccati)  
+in arisings of mind | individually | association | is stated  
+The association in each arising of mind is stated individually.
+
+14.1 Satta sabbattha yujjanti, yathāyogaṁ pakiṇṇakā.  
+🚹⨀⓪🔽(ta)(satta) ⏏️(sabbattha) 🔴⨂🤟▶️(yuñjati) ⏏️(yathāyogaṁ) 🚹⨂①🔽(ka)(pakiṇṇaka)  
+Satta | everywhere | combine | according to fitness | occasionals  
+Seven combine everywhere, occasionals according to fitness.
+
+15.1 Cuddasākusalesveva, sobhanesveva sobhanā.  
+🚹⨂①🆎(catu+dasama) 🚹⨂⑦(kusala) ⏏️(eva) 🚹⨂⑦(sobhana) ⏏️(eva) 🚺⨀①(sobhanā)  
+fourteen | in wholesome minds | indeed | in beautiful minds | indeed | beautiful  
+Fourteen indeed in unwholesome minds, and beautiful ones indeed in beautiful minds.
+
+#### Method of association of ethically variable mental factors
+
+16.1 Kathaṁ?  
+⏏️(kathaṁ)  
+how  
+How?
+
+16.2 Sabbacittasādhāraṇā tāva sattime cetasikā sabbesupi ekūnanavuticittuppādesu labbhanti.  
+?(sabba) 🚹⨀①(citta) 🚹⨂①🆎(na+sādhāraṇa) ⏏️(tāva) 🚹⨀⓪🔽(ta)(satta) *️⃣🤟⨂②(ima) 🚹⨂①🔽(ika)(cetasika) *️⃣🤟🚹⨂⑦(sabba) ⏏️(api) 🚹⨀⓪🆎(eka+ūna) 🚺⨀①(navuti) 🚹⨂⑦🆎(citta+uppāda) 🔴⨂🤟▶️(labhati)  
+all | mind | universal | first | seven | these | mental factors | in all | even | one less than | ninety | in arisings of mind | are found  
+First of all, these seven mental factors universal to all minds are found in all eighty-nine arisings of mind.
+
+17.1 Pakiṇṇakesu pana vitakko tāva dvipañcaviññāṇavajjitakāmāvacaracittesu ceva ekādasasu paṭhamajjhānacittesu ceti pañcapaññāsacittesu uppajjati.  
+🚹⨂⑦🔽(ka)(pakiṇṇaka) ⏏️(pana) 🚹⨀①(vitakka) ⏏️(tāva) ?(dvi) ?(pañcaviññāṇa) 🚹⨀⓪🔽(ita)(vajjita) 🚹⨀⓪🆎(kāma+avacara) 🚹⨂⑦(citta) ⏏️(ca) ⏏️(eva) ⚧⨂⑦🆎(eka+dasa) 🚻⨀⓪🆎(paṭhama+jhāna) 🚹⨂⑦(citta) 🚹⨀⓪(cetī) 🚺⨀①🆎(pañca+paññāsā) 🚹⨂⑦(citta) 🟢⨀🤟▶️(uppajjati)  
+among occasionals | however | initial application | first | two | fivefold consciousness | excluding | sense-sphere | in minds | and | indeed | in eleven | first mental disposition | in minds | Cetī | fifty-five | in minds | arises  
+Among the occasionals, however, initial application arises first in the sense-sphere minds excluding the twofold fivefold consciousness, and indeed in the eleven first `jhāna` (mental disposition) minds: thus in fifty-five minds.
+
+18.1 Vicāro pana tesu ceva ekādasasu dutiyajjhānacittesu cāti chasaṭṭhicittesu.  
+🚹⨀①(vicāra) ⏏️(pana) *️⃣🤟🚹⨂⑦(ta) ⏏️(ca) ⏏️(eva) ⚧⨂⑦🆎(eka+dasa) 🚻⨀⓪🆎(dutiya+jhāna) 🚹⨂⑦(citta) ⏏️(ca) 🚺⨀①🆎(cha+saṭṭhi) 🚹⨂⑦(citta)  
+sustained application | however | in those | and | indeed | in eleven | second mental disposition | in minds | and thus | sixty-six | in minds  
+Sustained application, however, arises in those and indeed in the eleven second mental disposition minds: thus in sixty-six minds.
+
+19.1 Adhimokkho dvipañcaviññāṇavicikicchāsahagatavajjitacittesu.  
+🚹⨀①(adhimokkha) ?(dvi) ?(pañcaviññāṇa) 🚺⨀①(vicikicchā) 🚹⨀⓪🆎(saha+gata) 🚹⨀⓪🔽(ita)(vajjita) 🚹⨂⑦(citta)  
+decision | two | fivefold consciousness | doubt | accompanied by | excluding | in minds  
+Decision arises in minds excluding the twofold fivefold consciousness and those accompanied by doubt.
+
+20.1 Vīriyaṁ pañcadvārāvajjanadvipañcaviññāṇasampaṭicchanasantīraṇavajjitacittesu.  
+🚻⨀①(vīriya) 🚹⨂①🆎(pañca+dvāra) 🚻⨀⓪(vajjana) ?(dvi) ?(pañcaviññāṇa) 🚻⨀⓪(sampaṭicchana) 🚻⨀⓪(santīraṇa) 🚹⨀⓪🔽(ita)(vajjita) 🚹⨂⑦(citta)  
+energy | five-door | adverting | two | fivefold consciousness | receiving | investigating | excluding | in minds  
+Energy arises in minds excluding five-door adverting, the twofold fivefold consciousness, receiving, and investigating.
+
+21.1 Pīti domanassupekkhāsahagatakāyaviññāṇacatutthajjhānavajjitacittesu.  
+🚺⨀①(pīti) 🚻⨀⓪🆎(dur+manassa) 🚹⨀⓪🆎(upekkhā+sahagata) 🚻⨀⓪🆎(kāya+viññāṇa) 🚻⨀⓪🆎(catuttha+jhāna) 🚹⨀⓪🔽(ita)(vajjita) 🚹⨂⑦(citta)  
+rapture | displeasure | accompanied by equanimity | body-consciousness | fourth mental disposition | excluding | in minds  
+Rapture arises in minds excluding those accompanied by `domanassa` (displeasure), those accompanied by `upekkhā` (equanimity), body-consciousness, and the fourth mental disposition.
+
+22.1 Chando ahetukamomūhavajjitacittesūti.  
+🚹⨀①(chanda) 🚹⨀⓪🔽(ka)🆎(ahetu+ka) 🚹⨀⓪(momūha) 🚹⨀⓪🔽(ita)(vajjita) 🚹⨂⑦(citta) ⏏️(iti)  
+desire | rootless | sheer delusion | excluding | in minds | thus  
+Desire arises in minds excluding rootless minds and minds rooted in sheer delusion.
+
+23.1 Te pana cittuppādā yathākkamaṁ –  
+*️⃣🤟🚹⨂①(ta) ⏏️(pana) 🚹⨂①🆎(citta+uppāda) ⏏️(yathākkamaṁ)  
+those | however | arisings of mind | in order  
+Those arisings of mind, however, in order —.
+
+24.1 Chasaṭṭhi pañcapaññāsa, ekādasa ca soḷasa;  
+🚺⨀①🆎(cha+saṭṭhi) 🚺⨀①🆎(pañca+paññāsā) ⚧⨂①🆎(eka+dasa) ⏏️(ca) ⚧⨂①🆎(cha+dasa)  
+sixty-six | fifty-five | eleven | and | sixteen
+
+24.2 Sattati vīsati ceva, pakiṇṇakavivajjitā.  
+🚺⨀①🆎(satta+ti) 🚺⨀①🆎(dvi+dasa) ⏏️(ca) ⏏️(eva) 🚹⨀⓪🔽(ka)(pakiṇṇaka) 🚹⨂①🔽(ita)(vivajjita)  
+seventy | twenty | and | indeed | occasional | devoid of
+
+Sixty-six, fifty-five, eleven, and sixteen;  
+Seventy, and indeed twenty, are devoid of the occasionals.
+
+25.1 Pañcapaññāsa chasaṭṭhiṭṭhasattati tisattati;  
+🚺⨀①🆎(pañca+paññāsā) 🚺⨀①🆎(cha+saṭṭhi) ⚧⨂①(aṭṭha) 🚺⨀①🆎(satta+ti) 🚺⨀①(tisattati)  
+fifty-five | sixty-six | eight | seventy | seventy-three
+
+25.2 Ekapaññāsa cekūnasattati sapakiṇṇakā.  
+*️⃣🤟🚻⨀⓪(eka) 🚹⨀⓪🆎(pañca+dasa) ⏏️(ca) 🚺⨀①(ekūnasattati) 🚹⨀⓪(sa) 🚹⨂①🔽(ka)(pakiṇṇaka)  
+one | fifty | and | sixty-nine | seven | occasionals
+
+Fifty-five, sixty-six, seventy-eight, seventy-three;  
+Fifty-one and sixty-nine are endowed with the occasionals.
+
+#### Akusalacetasikasampayoganayo
+
+26.1 Akusalesu pana moho ahirikaṁ anottappaṁ uddhaccañcāti cattārome cetasikā sabbākusalasādhāraṇā nāma, sabbesupi dvādasā kusalesu labbhanti.  
+🚹⨂⑦🆎(na+kusala) ⏏️(pana) 🚹⨀①(moha) 🚻⨀①🔽(ka)🆎(ahirī+ka) 🚻⨀①🆎(na+ottappa) 🚻⨀①🔽(ya)(uddhacca) ⏏️(ca) ⏏️(iti) 🚹⨂①(catu) *️⃣🤟⨂②(ima) 🚹⨂①🔽(ika)(cetasika) *️⃣🤟🚺⨀①(sabba) 🚹⨀⓪(kusala) 🚹⨂①🆎(na+sādhāraṇa) ⏏️(nāma) *️⃣🤟🚹⨂⑦(sabba) ⏏️(api) 🚹⨂①🆎(dvi+dasa) 🚹⨂⑦(kusala) 🔴⨂🤟▶️(labhati)  
+in unwholesome minds | however | delusion | shamelessness | fearlessness of wrongdoing | restlessness | and | thus | four | these | mental factors | all | wholesome | universal | by name | in all | even | twelve | in wholesome minds | are found  
+Among the unwholesome, however, delusion, shamelessness, fearlessness of wrongdoing, and restlessness: these four mental factors are universal to all unwholesome minds by name, and are found in all twelve unwholesome minds.
+
+27.1 Lobho aṭṭhasu lobhasahagatacittesveva labbhati.  
+🚹⨀①(lobha) ⚧⨂⑦(aṭṭha) 🚹⨀⓪(lobha) 🚹⨀⓪🆎(saha+gata) 🚹⨂⑦(citta) ⏏️(eva) 🔴⨀🤟▶️(labhati)  
+greed | in eight | greed | accompanied by | in minds | indeed | is found  
+Greed is found only in the eight minds accompanied by greed.
+
+28.1 Diṭṭhi catūsu diṭṭhigatasampayuttesu.  
+🚺⨀①(diṭṭhi) 🚹⨂⑦(catu) 🚻⨀⓪🆎(diṭṭhi+gata) 🚹⨂⑦🔽(ta)(sampayutta)  
+wrong view | in four | wrong view | in those associated with  
+Wrong view in the four associated with wrong view.
+
+29.1 Māno catūsu diṭṭhigatavippayuttesu.  
+🚹⨀①(māna) 🚹⨂⑦(catu) 🚻⨀⓪🆎(diṭṭhi+gata) 🚹⨂⑦🔽(ta)(vippayutta)  
+conceit | in four | wrong view | in those dissociated from  
+Conceit in the four dissociated from wrong view.
+
+30.1 Doso issā macchariyaṁ kukkuccañcāti dvīsu paṭighasampayuttacittesu.  
+🚹⨀①(dosa) 🚺⨀①(issā) 🚻⨀①(macchariya) 🚻⨀①🔽(ya)🆎(kukkata+ya) ⏏️(ca) ⏏️(iti) ⚧⨂⑦(dvi) 🚻⨂⑦🆎(paṭighasampayutta+citta)  
+hatred | envy | avarice | worry | and | thus | in two | in minds associated with aversion  
+Hatred, envy, avarice, and worry in the two minds associated with aversion.
+
+31.1 Thinamiddhaṁ pañcasu sasaṅkhārikacittesu.  
+🚻⨀①🆎(thina+middha) ⚧⨂⑦(pañca) 🚹⨀⓪🔽(ika)(sasaṅkhārika) 🚹⨂⑦(citta)  
+sloth and torpor | in five | prompted | in minds  
+Sloth and torpor in the five `sasaṅkhārika` (mental construction) minds.
+
+32.1 Vicikicchā vicikicchāsahagatacitteyevāti.  
+🚺⨀①(vicikicchā) 🚺⨀①(vicikicchā) 🚹⨀⓪🆎(saha+gata) 🚹⨀⑦(citta) ⏏️(eva) ⏏️(iti)  
+doubt | doubt | accompanied by | in the mind | indeed | thus  
+Doubt only in the mind accompanied by doubt.
+
+33.1 Sabbāpuññesu cattāro,  
+*️⃣🤟🚺⨀①(sabba) 🚻⨂⑦🔽(ya)(puñña) 🚹⨂①(catu)  
+all | in unmeritorious minds | four  
+Four in all unmeritorious minds.
+
+34.1 Lobhamūle tayo gatā;  
+🚹⨀⓪(lobha) 🚻⨀⑦(mūla) 🚹⨂①(ti) 🚹⨂①🔽(ta)(gata)  
+greed | in the greed-rooted | three | gone
+
+34.2 Dosamūlesu cattāro,  
+🚹⨀⓪(dosa) 🚻⨂⑦(mūla) 🚹⨂①(catu)  
+hatred | in the hatred-rooted | four
+
+34.3 Sasaṅkhāre dvayaṁ tathā.  
+🚹⨀⑦(sasaṅkhāra) 🚻⨀①(dvaya) ⏏️(tathā)  
+in the mental construction | pair | likewise
+
+Three have gone to the greed-rooted;  
+Four in the hatred-rooted,  
+And likewise a pair in the mental construction.
+
+35.1 Vicikicchā vicikicchā-citte cāti catuddasa;  
+🚺⨀①(vicikicchā) 🚺⨀①(vicikicchā) 🚹⨀⑦(citta) ⏏️(ca) ⚧⨂①🆎(catu+dasa)  
+doubt | doubt | in the mind | and thus | fourteen
+
+35.2 Dvādasākulesveva, sampayujjanti pañcadhā.  
+🚹⨂①🆎(dvi+dasa) 🚻⨂⑦(kula) ⏏️(eva) *️⃣🤟🚻⨀①(sa) 🔴⨂🤟▶️(payuñjati) ⏏️(pañcadhā)  
+twelve | in unwholesome minds | indeed | in | associate | fivefold
+
+And doubt in the doubt-mind: thus fourteen  
+Associate fivefold indeed only in the twelve unwholesome minds.
+
+#### Sobhanacetasikasampayoganayo
+
+36.1 Sobhanesu pana sobhanasādhāraṇā tāva ekūnavīsatime cetasikā sabbesupi ekūnasaṭṭhisobhanacittesu saṁvijjanti.  
+🚹⨂⑦(sobhana) ⏏️(pana) 🚹⨀⓪(sobhana) 🚹⨂①🆎(na+sādhāraṇa) ⏏️(tāva) 🚹⨂②🆎(ekūna+vīsatima) 🚹⨂①🔽(ika)(cetasika) *️⃣🤟🚹⨂⑦(sabba) ⏏️(api) 🚺⨀①(ekūnasaṭṭhi) 🚹⨀⓪(sobhana) 🚹⨂⑦(citta) 🟢⨂🤟▶️(saṁvijjati)  
+in beautiful minds | however | beautiful | universal | first | these nineteen | mental factors | in all | even | fifty-nine | beautiful | in minds | are present  
+Among the mind, however, first of all, these nineteen mental factors universal to minds are present in all fifty-nine minds.
+
+37.1 Viratiyo pana tissopi lokuttaracittesu sabbathāpi niyatā ekatova labbhanti, lokiyesu pana kāmāvacarakusalesveva kadāci sandissanti visuṁ visuṁ.  
+🚺⨂①(virati) ⏏️(pana) 🚺⨂①(ti) ⏏️(api) 🚻⨂⑦🆎(lokuttara+citta) ⏏️(sabbathā) 🚹⨂①🔽(ta)(niyata) ⏏️(ekato) 🔴⨂🤟▶️(labhati) 🚹⨂⑦(lokiya) ⏏️(pana) 🚻⨂⑦🆎(kāmāvacara+kusala) ⏏️(eva) ⏏️(kadāci) 🟢⨂🤟⏭(sandati) ⏏️(visuṁ) ⏏️(visuṁ)  
+abstinences | however | three | even | in supramundane minds | in all ways | fixed | together | are found | in mundane minds | however | in sense-sphere wholesome minds | indeed | occasionally | are seen | separately | separately  
+The three abstinences, however, are always fixed and found together in supramundane minds; in mundane minds, however, they are seen only in sense-sphere wholesome minds, occasionally and separately.
+
+38.1 Appamaññāyo pana dvādasasu pañcamajjhānavajjitamahaggatacittesu ceva kāmāvacarakusalesu ca sahetukakāmāvacarakiriyacittesu cāti aṭṭhavīsaticittesveva kadāci nānā hutvā jāyanti, upekkhāsahagatesu panettha karuṇāmuditā na santīti keci vadanti.  
+🚺⨂①🆎(appamāṇa+yā) ⏏️(pana) ⚧⨂⑦🆎(dve+dasa) ⚧⨂①(pañca) 🚹⨂④(majjha) 🚻⨀⑤(vajjī) 🚹⨀⓪🆎(na+mahaggata) 🚹⨂⑦(citta) ⏏️(ca) ⏏️(eva) 🚻⨂⑦🆎(kāmāvacara+kusala) ⏏️(ca) 🚹⨀⓪🔽(ka)(sahetuka) 🚹⨀⓪🆎(kāma+avacara) 🚻⨂⑦(kiriyacitta) ⏏️(ca) 🚺⨀①🆎(aṭṭha+vīsati) 🚹⨂⑦(citta) ⏏️(eva) ⏏️(kadāci) ⏏️(nānā) 🔽(tvā)(hoti) 🟢⨂🤟▶️(jāyati) 🚹⨂⑦🆎(upekkhā+sahagata) ⏏️(pana) ⏏️(ettha) 🚺⨀①(karuṇā) 🚺⨀①(muditā) ⏏️(na) 🟢⨂🤟▶️(atthi) *️⃣🤟🚹⨂①(kaci) 🟢⨂🤟▶️(vadati)  
+illimitables | however | in twelve | five | mental disposition | excluding | not exalted | in minds | and | indeed | in sense-sphere wholesome minds | and | rooted | sense-sphere | in functional minds | and thus | twenty-eight | in minds | indeed | occasionally | separately | having become | arise | in those accompanied by equanimity | however | here | compassion | happiness for others | not | exist thus | some | say  
+The illimitables, however, arise occasionally and separately indeed in twenty-eight minds: in the twelve exalted minds excluding the fifth mental disposition, and in the sense-sphere wholesome minds, and in the rooted sense-sphere functional minds; here, however, some say that compassion and happiness for others do not exist in those accompanied by equanimity.
+
+39.1 Paññā pana dvādasasu ñāṇasampayuttakāmāvacaracittesu ceva sabbesupi pañcatiṁsamahaggatalokuttaracittesu cāti sattacattālīsacittesu sampayogaṁ gacchatīti.  
+🚺⨀①(paññā) ⏏️(pana) ⚧⨂⑦🆎(dve+dasa) 🚹⨀⓪🆎(ñāṇa+sampayutta) 🚹⨀⓪🆎(kāma+avacara) 🚹⨂⑦(citta) ⏏️(ca) ⏏️(eva) *️⃣🤟🚹⨂⑦(sabba) ⏏️(api) ⚧⨂①(pañca) 🚹⨀⓪🆎(ti+dasa) 🚹⨀⓪🆎(mahā+gata) 🚻⨂⑦🆎(lokuttara+citta) ⏏️(ca) 🚹⨀⓪🔽(ta)(satta) 🚺⨀①🆎(catu+dasa) 🚹⨂⑦(citta) 🚹⨀②(sampayoga) 🟢⨀🤟▶️(gacchati) ⏏️(iti)  
+wisdom | however | in twelve | associated with knowledge | sense-sphere | in minds | and | indeed | in all | even | five | thirty | exalted | in supramundane minds | and thus | seven | forty | in minds | association | enters into | thus  
+`Paññā` (Wisdom), however, enters into association in forty-seven minds: in the twelve sense-sphere minds associated with `paññā` (wisdom), and indeed in all thirty-five exalted and supramundane minds.
+
+40.1 Ekūnavīsati dhammā, jāyantekūnasaṭṭhisu.  
+🚺⨀①🆎(ekūna+vīsati) 🚹⨂①(dhamma) 🟢⨂🤟▶️(jāyati) 🚺⨂⑦(ekūnasaṭṭhi)  
+nineteen | phenomena | arise | in fifty-nine  
+Nineteen phenomena arise in fifty-nine minds.
+
+41.1 Tayo soḷasacittesu, aṭṭhavīsatiyaṁ dvayaṁ.  
+🚹⨂①(ti) ⚧⨂①🆎(cha+dasa) 🚹⨂⑦(citta) 🚺⨀⑦🆎(aṭṭha+vīsati) 🚻⨀①(dvaya)  
+three | sixteen | in minds | in twenty-eight | pair  
+Three in sixteen minds, a pair in twenty-eight.
+
+42.1 Paññā pakāsitā, sattacattālīsavidhesupi;  
+🚺⨀①(paññā) 🚹⨂①🔽(ita)(pakāsita) 🚹⨀⓪🔽(ta)(satta) 🚺⨀①🆎(catu+dasa) 🚹⨂⑦(vidha) ⏏️(api)  
+wisdom | shown | seven | forty | in kinds | even
+
+42.2 Sampayuttā catudhevaṁ, sobhanesveva sobhanā.  
+🚹⨂①🔽(ta)(sampayutta) ⏏️(catudhā) ⏏️(evaṁ) 🚹⨂⑦(sobhana) ⏏️(eva) 🚺⨀①(sobhanā)  
+associated | fourfold | thus | in beautiful minds | indeed | beautiful
+
+Wisdom is shown in forty-seven kinds;  
+Thus associated fourfold, beautiful ones indeed only in beautiful minds.
+
+43.1 Issāmaccherakukkucca-viratikaruṇādayo.  
+🚺⨀①(issā) 🚻⨀⓪(macchera) 🚻⨀⓪🔽(ya)🆎(kukkata+ya) 🚺⨀①(virati) 🚺⨀①(karuṇā) 🚹⨀①(ayas)  
+envy | avarice | worry | abstinence | compassion | method  
+Envy, avarice, worry, the abstinences, compassion, and the rest.
+
+44.1 Nānā kadāci māno ca, thina middhaṁ tathā saha.  
+⏏️(nānā) ⏏️(kadāci) 🚹⨀①(māna) ⏏️(ca) 🚹⨀⓪(thina) 🚻⨀①(middha) ⏏️(tathā) ⏏️(saha)  
+separately | occasionally | conceit | and | sloth | torpor | likewise | together  
+Separately and occasionally, and conceit, and likewise sloth and torpor together.
+
+45.1 Yathāvuttānusārena, sesā niyatayogino.  
+🚹⨂①🆎(yathā+vutta) 🚹⨀③(anusāra) 🚹⨂①(sesa) 🚹⨀⓪🔽(ta)(niyata) 🚹⨂①(yogī)  
+according to what was stated | in accordance with | the rest | fixed | having association  
+According to what has been stated, the rest are fixed in association.
+
+46.1 Saṅgahañca pavakkhāmi, tesaṁ dāni yathārahaṁ.  
+🚹⨀②(saṅgaha) ⏏️(ca) 🟢⨀👆⏭(pavakkhati) *️⃣🤟🚹⨂④(ta) 🚻⨂①(da) ⏏️(yathārahaṁ)  
+combination | and | I shall proclaim | of those | now | according to fitness  
+And now I shall proclaim their combination according to fitness.
+
+#### Method of combination
+
+47.1 Chattiṁsānuttare dhammā, pañcatiṁsa mahaggate.  
+🚺⨀①🆎(chaḷ+tiṁsā) 🚹⨀⑦🔽(tara)🆎(na+uttara) 🚹⨂①(dhamma) ⚧⨂①(pañca) 🚹⨀⓪🆎(ti+dasa) 🚹⨀⑦🆎(mahā+gata)  
+thirty-six | in the unsurpassed | phenomena | five | thirty | in the exalted  
+Thirty-six phenomena in the unsurpassed, thirty-five in the exalted.
+
+48.1 Aṭṭhatiṁsāpi labbhanti, kāmāvacarasobhane.  
+🚺⨀①🆎(aṭṭha+tiṁsā) ⏏️(api) 🔴⨂🤟▶️(labhati) 🚹⨀⓪🆎(kāma+avacara) 🚹⨀⑦(sobhana)  
+thirty-eight | even | are found | sense-sphere | in beautiful minds  
+Thirty-eight are found in the sense-sphere beautiful.
+
+49.1 Sattavīsatipuññamhi, dvādasāhetuketi ca;  
+🚺⨀①🆎(satta+vīsati) 🚻⨀⑦🔽(ya)(puñña) 🚹⨂①🆎(dvi+dasa) 🚹⨀⑦🔽(ka)(hetuka) ⏏️(iti) ⏏️(ca)  
+twenty-seven | in the unmeritorious | twelve | in rootless minds | thus | and
+
+49.2 Yathāsambhavayogena, pañcadhā tattha saṅgaho.  
+🚹⨀⓪🆎(yathā+sambhava) 🚹⨀③(yoga) ⏏️(pañcadhā) ⏏️(tattha) 🚹⨀①(saṅgaha)  
+according to possibility | by association | fivefold | therein | compendium
+
+Twenty-seven in the unmeritorious, and twelve in the rootless;  
+According to possible association, the combination there is fivefold.
+
+#### Method of combination for supramundane minds
+
+50.1 Kathaṁ?  
+⏏️(kathaṁ)  
+how  
+How?
+
+50.2 Lokuttaresu tāva aṭṭhasu paṭhamajjhānikacittesu aññasamānā terasa cetasikā, appamaññāvajjitā tevīsati sobhanacetasikā ceti chattiṁsa dhammā saṅgahaṁ gacchanti, tathā dutiyajjhānikacittesu vitakkavajjā, tatiyajjhānikacittesu vitakkavicāravajjā, catutthajjhānikacittesu vitakkavicārapītivajjā, pañcamajjhānikacittesupi upekkhāsahagatā te eva saṅgayhantīti sabbathāpi aṭṭhasu lokuttaracittesu pañcakajjhānavasena pañcadhāva saṅgaho hotīti.  
+🚹⨂⑦🆎(loka+uttara) ⏏️(tāva) ⚧⨂⑦(aṭṭha) 🚹⨀⓪(paṭhama) 🚹⨀⓪🔽(ika)(jhānika) 🚹⨂⑦(citta) *️⃣🤟🚹⨀⓪🆎(na+ña) 🚹⨂①(samāna) 🚹⨀⓪🆎(ti+dasama) 🚹⨂①🔽(ika)(cetasika) 🚺⨀①🆎(appamāṇa+yā) 🚹⨂①🔽(ita)(vajjita) 🚺⨀①🆎(te+vīsati) 🚹⨀⓪(sobhana) 🚹⨂①🔽(ika)(cetasika) 🚹⨀⓪(cetī) 🚺⨀①🆎(chaḷ+tiṁsā) 🚹⨂①(dhamma) 🚹⨀②(saṅgaha) 🟢⨂🤟▶️(gacchati) ⏏️(tathā) 🚹⨀⓪(dutiya) 🚹⨀⓪🔽(ika)(jhānika) 🚹⨂⑦(citta) 🚹⨀⓪(vitakka) 🟢⨀🤟⏯(vadati) 🚹⨀⓪(tatiya) 🚹⨀⓪🔽(ika)(jhānika) 🚹⨂⑦(citta) ?(vitakkavicāra) 🟢⨀🤟⏯(vadati) 🚹⨀⓪(catuttha) 🚹⨀⓪🔽(ika)(jhānika) 🚹⨂⑦(citta) ?(vitakkavicāra) 🚺⨀①(pīti) 🟢⨀🤟⏯(vadati) 🚹⨀⓪(pañcama) 🚹⨀⓪🔽(ika)(jhānika) 🚹⨂⑦(citta) ⏏️(api) 🚹⨂①🆎(upekkhā+sahagata) *️⃣🤟🚹⨂①(ta) ⏏️(eva) 🚻⨀①🔽(ya)(saṅgayha) ⏏️(iti) ⏏️(iti) ⏏️(sabbathā) ⚧⨂⑦(aṭṭha) 🚻⨂⑦🆎(lokuttara+citta) 🚻⨀⓪🔽(ka)(pañcaka) 🚻⨀⓪(jhāna) 🚹⨀③(vasa) ⏏️(pañcadhā) 🚹⨀①(saṅgaha) 🟢⨀🤟▶️(hoti) ⏏️(iti)  
+in supramundane minds | first | in eight | first | of mental disposition | in minds | other | same | thirteen | mental factors | illimitable | excluding | twenty-three | beautiful | mental factors | Cetī | thirty-six | phenomena | combination | enter into | likewise | second | of mental disposition | in minds | initial application | excluding | third | of mental disposition | in minds | initial and sustained application | excluding | fourth | of mental disposition | in minds | initial and sustained application | rapture | excluding | fifth | of mental disposition | in minds | even | accompanied by equanimity | those | indeed | combined | thus | thus | in all ways | in eight | in supramundane minds | fivefold | mental disposition | by way of | fivefold | compendium | is | thus  
+First of all, in the eight supramundane minds of the first mental disposition, thirty-six phenomena enter into combination: the thirteen ethically variable mental factors, and twenty-three mind mental factors excluding the illimitables; likewise in the second mental disposition minds excluding initial application; in the third mental disposition minds excluding initial application and sustained application; in the fourth mental disposition minds excluding initial application, sustained application, and rapture; and in the fifth mental disposition minds accompanied by equanimity, those same ones are combined: thus, in all ways, in the eight supramundane minds, the combination is fivefold by way of the fivefold `jhānika` (mental dispositions).
+
+51.1 Chattiṁsa pañcatiṁsa ca, catuttiṁsa yathākkamaṁ.  
+🚺⨀①🆎(chaḷ+tiṁsā) ⚧⨂①(pañca) 🚹⨀⓪🆎(ti+dasa) ⏏️(ca) ?(catu) 🚹⨀⓪🆎(ti+dasa) ⏏️(yathākkamaṁ)  
+thirty-six | five | thirty | and | four | thirty | in order  
+Thirty-six, and thirty-five, and thirty-four in order.
+
+52.1 Tettiṁsadvayamiccevaṁ, pañcadhānuttare ṭhitā.  
+🚺⨀①🆎(ti+tiṁsā) 🚻⨀①(dvaya) ⏏️(iti) ⏏️(evaṁ) ⏏️(pañcadhā) 🚹⨀⑦🔽(tara)🆎(na+uttara) 🚹⨂①🔽(ita)(ṭhita)  
+thirty-three | pair | thus | thus | fivefold | in the unsurpassed | stand  
+A pair of thirty-three: thus they stand fivefold in the unsurpassed.
+
+#### Method of combination for exalted minds
+
+53.1 Mahaggatesu pana tīsu paṭhamajjhānikacittesu tāva aññasamānā terasa cetasikā, viratittayavajjitā dvāvīsati sobhanacetasikā ceti pañcatiṁsa dhammā saṅgahaṁ gacchanti, karuṇāmuditā panettha paccekameva yojetabbā, tathā dutiyajjhānikacittesu vitakkavajjā, tatiyajjhānikacittesu vitakkavicāravajjā, catutthajjhānikacittesu vitakkavicārapītivajjā, pañcamajjhānikacittesu pana pannarasasu appamaññāyo na labbhantīti sabbathāpi sattavīsatimahaggatacittesu pañcakajjhānavasena pañcadhāva saṅgaho hotīti.  
+🚹⨂⑦🆎(mahā+gata) ⏏️(pana) 🚻⨂⑦(ti) 🚹⨀⓪(paṭhama) 🚹⨀⓪🔽(ika)(jhānika) 🚹⨂⑦(citta) ⏏️(tāva) *️⃣🤟🚹⨀⓪🆎(na+ña) 🚹⨂①(samāna) 🚹⨀⓪🆎(ti+dasama) 🚹⨂①🔽(ika)(cetasika) 🚺⨀①(virati) 🚻⨀⓪(taya) 🚹⨂①🔽(ita)(vajjita) 🚺⨀①🆎(dvi+vīsati) 🚹⨀⓪(sobhana) 🚹⨂①🔽(ika)(cetasika) 🚹⨀⓪(cetī) ⚧⨂①(pañca) 🚹⨀⓪🆎(ti+dasa) 🚹⨂①(dhamma) 🚹⨀②(saṅgaha) 🟢⨂🤟▶️(gacchati) 🚺⨀①(karuṇā) 🚺⨀①(muditā) ⏏️(pana) ⏏️(ettha) ⏏️(paccekaṁ) 🚹⨂①🔽(tabba)(yojetabba) ⏏️(tathā) 🚹⨀⓪(dutiya) 🚹⨀⓪🔽(ika)(jhānika) 🚹⨂⑦(citta) 🚹⨀⓪(vitakka) 🟢⨀🤟⏯(vadati) 🚹⨀⓪(tatiya) 🚹⨀⓪🔽(ika)(jhānika) 🚹⨂⑦(citta) ?(vitakkavicāra) 🟢⨀🤟⏯(vadati) 🚹⨀⓪(catuttha) 🚹⨀⓪🔽(ika)(jhānika) 🚹⨂⑦(citta) ?(vitakkavicāra) 🚺⨀①(pīti) 🟢⨀🤟⏯(vadati) 🚹⨀⓪(pañcama) 🚹⨀⓪🔽(ika)(jhānika) 🚹⨂⑦(citta) ⏏️(pana) ⚧⨂⑦🆎(pañca+dasa) 🚺⨂①🆎(appamāṇa+yā) ⏏️(na) 🔴⨂🤟▶️(labhati) ⏏️(iti) ⏏️(sabbathā) 🚺⨀①🆎(satta+vīsati) 🚹⨀⓪🆎(mahā+gata) 🚹⨂⑦(citta) 🚻⨀⓪🔽(ka)(pañcaka) 🚻⨀⓪(jhāna) 🚹⨀③(vasa) ⏏️(pañcadhā) 🚹⨀①(saṅgaha) 🟢⨀🤟▶️(hoti) ⏏️(iti)  
+in exalted minds | however | in three | first | of mental disposition | in minds | first | other | same | thirteen | mental factors | abstinence | triad | excluding | twenty-two | beautiful | mental factors | Cetī | five | thirty | phenomena | combination | enter into | compassion | happiness for others | however | here | only individually | to be combined | likewise | second | of mental disposition | in minds | initial application | excluding | third | of mental disposition | in minds | initial and sustained application | excluding | fourth | of mental disposition | in minds | initial and sustained application | rapture | excluding | fifth | of mental disposition | in minds | however | in fifteen | illimitables | not | are found | thus | in all ways | twenty-seven | exalted | in minds | fivefold | mental disposition | by way of | fivefold | compendium | is | thus  
+Among the exalted, however, first of all, in the three first mental disposition minds, thirty-five phenomena enter into combination: the thirteen ethically variable mental factors, and twenty-two mind mental factors excluding the three abstinences; here, however, compassion and happiness for others are to be combined only individually; likewise in the second mental disposition minds excluding initial application; in the third mental disposition minds excluding initial application and sustained application; in the fourth mental disposition minds excluding initial application, sustained application, and rapture; in the fifteen fifth mental disposition minds, however, the illimitables are not found: thus, in all ways, in the twenty-seven exalted minds, the combination is fivefold by way of the fivefold mental dispositions.
+
+54.1 Pañcatiṁsa catuttiṁsa, tettiṁsa ca yathākkamaṁ.  
+⚧⨂①(pañca) 🚹⨀⓪🆎(ti+dasa) ?(catu) 🚹⨀⓪🆎(ti+dasa) 🚺⨀①🆎(ti+tiṁsā) ⏏️(ca) ⏏️(yathākkamaṁ)  
+five | thirty | four | thirty | thirty-three | and | in order  
+Thirty-five, thirty-four, and thirty-three in order.
+
+55.1 Bāttiṁsa ceva tiṁseti, pañcadhāva mahaggate.  
+🚺⨀①🆎(dva+tiṁsā) ⏏️(ca) ⏏️(eva) 🚺⨀①🆎(ti+dasa) ⏏️(pañcadhā) 🚹⨀⑦🆎(mahā+gata)  
+thirty-two | and | indeed | thirty thus | fivefold | in the exalted  
+Thirty-two and indeed thirty: thus fivefold in the exalted.
+
+#### Method of combination for sense-sphere beautiful minds
+
+56.1 Kāmāvacarasobhanesu pana kusalesu tāva paṭhamadvaye aññasamānā terasa cetasikā, pañcavīsati sobhanacetasikā ceti aṭṭhatiṁsa dhammā saṅgahaṁ gacchanti, appamaññāviratiyo panettha pañcapi paccekameva yojetabbā, tathā dutiyadvaye ñāṇavajjitā, tatiyadvaye ñāṇasampayuttā pītivajjitā, catutthadvaye ñāṇapītivajjitā te eva saṅgayhanti.  
+🚹⨀⓪🆎(kāma+avacara) 🚹⨂⑦(sobhana) ⏏️(pana) 🚹⨂⑦(kusala) ⏏️(tāva) 🚹⨀⓪(paṭhama) 🚹⨀⑦(dvaya) *️⃣🤟🚹⨀⓪🆎(na+ña) 🚹⨂①(samāna) 🚹⨀⓪🆎(ti+dasama) 🚹⨂①🔽(ika)(cetasika) 🚺⨀①🆎(pañca+vīsati) 🚹⨀⓪(sobhana) 🚹⨂①🔽(ika)(cetasika) 🚹⨀⓪(cetī) 🚺⨀①🆎(aṭṭha+tiṁsā) 🚹⨂①(dhamma) 🚹⨀②(saṅgaha) 🟢⨂🤟▶️(gacchati) 🚺⨀①🆎(appamāṇa+yā) 🚺⨂①(virati) ⏏️(pana) ⏏️(ettha) ⚧⨂①(pañca) ⏏️(api) ⏏️(paccekaṁ) 🚹⨂①🔽(tabba)(yojetabba) ⏏️(tathā) 🚹⨀⓪(dutiya) 🚹⨀⑦(dvaya) 🚻⨀⓪(ñāṇa) 🚹⨂①🔽(ita)(vajjita) 🚹⨀⓪(tatiya) 🚹⨀⑦(dvaya) 🚹⨂①🆎(ñāṇa+sampayutta) 🚺⨀①(pīti) 🚹⨂①🔽(ita)(vajjita) 🚹⨀⓪(catuttha) 🚹⨀⑦(dvaya) 🚻⨀⓪(ñāṇa) 🚺⨀①(pīti) 🚹⨂①🔽(ita)(vajjita) *️⃣🤟🚹⨂①(ta) ⏏️(eva) 🚻⨀①🔽(ya)(saṅgayha) ⏏️(iti)  
+sense-sphere | in beautiful minds | however | in wholesome minds | first | first | in a pair | other | same | thirteen | mental factors | twenty-five | beautiful | mental factors | Cetī | thirty-eight | phenomena | combination | enter into | illimitable | abstinences | however | here | five | even | only individually | to be combined | likewise | second | in a pair | knowledge | excluding | third | in a pair | associated with knowledge | rapture | excluding | fourth | in a pair | knowledge | rapture | excluding | those | indeed | combined | thus  
+Among the sense-sphere beautiful, however, first of all, in the first pair of `kusala` (wholesome) minds, thirty-eight phenomena enter into combination: the thirteen ethically variable mental factors, and the twenty-five beautiful mental factors; here, however, the five illimitables and abstinences are to be combined only individually; likewise in the second pair excluding knowledge; in the third pair associated with knowledge and excluding rapture; in the fourth pair excluding knowledge and rapture, those same ones are combined.
+
+56.2 Kiriyacittesupi virativajjitā tatheva catūsupi dukesu catudhāva saṅgayhanti.  
+🚻⨂⑦(kiriyacitta) ⏏️(api) 🚺⨀①(virati) 🚹⨂①🔽(ita)(vajjita) ⏏️(tathā) ⏏️(eva) 🚹⨂⑦(catu) 🚻⨂⑦🔽(ka)(duka) ⏏️(catudhā) 🚻⨀①🔽(ya)(saṅgayha) ⏏️(iti)  
+in functional minds | even | abstinence | excluding | likewise | indeed | in four | pair | in four ways | combined | thus  
+In functional minds also, excluding the abstinences, they are likewise combined fourfold in the four pairs.
+
+56.3 Tathā vipākesu ca appamaññāvirativajjitā te eva saṅgayhantīti sabbathāpi catuvīsatikāmāvacarasobhanacittesu dukavasena dvādasadhāva saṅgaho hotīti.  
+⏏️(tathā) 🚹⨂⑦(vipāka) ⏏️(ca) 🚺⨀①🆎(appamāṇa+yā) 🚺⨀①(virati) 🚹⨂①🔽(ita)(vajjita) *️⃣🤟🚹⨂①(ta) ⏏️(eva) 🚻⨀①🔽(ya)(saṅgayha) ⏏️(iti) ⏏️(iti) ⏏️(sabbathā) 🚺⨀①🆎(catu+vīsati) 🚹⨀⓪🆎(kāma+avacara) 🚹⨀⓪(sobhana) 🚹⨂⑦(citta) 🚻⨀⓪🔽(ka)(duka) 🚹⨀③(vasa) ⚧⨂①🆎(dve+dasa) ⏏️(idha) 🚹⨀①(saṅgaha) 🟢⨀🤟▶️(hoti) ⏏️(iti)  
+likewise | (of an action) result | and | illimitable | abstinence | excluding | those | indeed | combined | thus | thus | in all ways | twenty-four | sense-sphere | beautiful | in minds | pair | by way of | twelve | here | compendium | is | thus  
+And likewise in resultants, excluding the illimitables and abstinences, those same ones are combined: thus, in all ways, in the twenty-four sense-sphere minds, the combination is twelvefold by way of pairs.
+
+57.1 Aṭṭhatiṁsa sattatiṁsa, dvayaṁ chattiṁsakaṁ subhe.  
+🚺⨀①🆎(aṭṭha+tiṁsā) 🚺⨀①🆎(satta+tiṁsā) 🚻⨀①(dvaya) 🚻⨀①(chattiṁsaka) 🚹⨂②(subha)  
+thirty-eight | thirty-seven (37) | pair | (the group) consisting of 36 | beautiful  
+Thirty-eight, thirty-seven, a pair of thirty-six in the wholesome.
+
+58.1 Pañcatiṁsa catuttiṁsa, dvayaṁ tettiṁsakaṁ kriye;  
+⚧⨂①(pañca) 🚹⨀⓪🆎(ti+dasa) ?(catu) 🚹⨀⓪🆎(ti+dasa) 🚻⨀①(dvaya) 🚺⨀①🆎(ti+tiṁsā) *️⃣🤟🚻⨀①(ka) 🚺⨀⓪(kriyā)  
+five | thirty | four | thirty | pair | thirty-three | (suffix) | in functional
+
+58.2 Tettiṁsa pāke bāttiṁsa, dvayekatiṁsakaṁ bhave;  
+🚺⨀①🆎(ti+tiṁsā) 🚹⨂②(pāka) 🚺⨀①🆎(dva+tiṁsā) 🚹⨀⓪(dvaya) 🚹⨀⓪🆎(eka+tiṁsa) *️⃣🤟🚻⨀①(ka) 🟢⨀🤟⏯(bhavati)  
+thirty-three | cooked (food) | thirty-two | twofold | thirty-first (31st) | who? | becomes
+
+58.3 Sahetukāmāvacarapuñña-pākakriyāmane.  
+🚹⨀①(sahetu) 🚹⨀⓪🆎(kāma+avacara) 🚻⨀⓪🔽(ya)(puñña) 🚹⨀⓪(pāka) 🚺⨀①(kriyā) 🚹⨂②(manas)  
+rooted | sense-sphere | meritorious | resultant | functional | mind
+
+Thirty-five, thirty-four, a pair of thirty-three in the functional;  
+Thirty-three in the resultant, thirty-two, and a pair of thirty-one arise  
+In the rooted sense-sphere meritorious, resultant, and functional minds.
+
+59.1 Navijjantettha viratī, kriyesu ca mahaggate.  
+⏏️(na) 🔵⨂🤟▶️(vindati) 🚹⨀⓪(attha) 🚺⨂①(virati) 🚺⨀⓪(kriyā) *️⃣🤟🚹⨂⑦(ima) ⏏️(ca) 🚹⨀⑦🆎(mahā+gata)  
+not | exists | meaning | stopping | functional | this | and | in the exalted  
+Here the abstinences do not exist in the functional and in the exalted.
+
+60.1 Anuttare appamaññā, kāmapāke dvayaṁ tathā;  
+🚹⨀⑦🔽(tara)🆎(na+uttara) 🚺⨀①🆎(appamāṇa+yā) 🚹⨀⓪(kāma) 🚹⨂②(pāka) 🚻⨀①(dvaya) ⏏️(tathā)  
+in the unsurpassed | illimitable | sense desire | in resultant | pair | likewise
+
+60.2 Anuttare jhānadhammā, appamaññā ca majjhime;  
+🚹⨀⑦🔽(tara)🆎(na+uttara) 🚻⨀⓪(jhāna) 🚹⨂①(dhamma) 🚺⨀①🆎(appamāṇa+yā) ⏏️(ca) 🚹⨂②(majjhima)  
+in the unsurpassed | mental disposition | phenomena | illimitable | and | middle
+
+60.3 Viratī ñāṇapītī ca, parittesu visesakā.  
+🚺⨂①(virati) 🚻⨀⓪(ñāṇa) 🚺⨂①(pīti) ⏏️(ca) 🚹⨂⑦🔽(ta)(paritta) 🚹⨂①(visesaka)  
+stopping | knowledge | delight | and | little | distinguishing mark
+
+The illimitables do not exist in the unsurpassed, nor both in the sense-sphere resultants;  
+Mental disposition phenomena are distinguishing factors in the unsurpassed, and illimitables in the middle;  
+The abstinences, knowledge, and rapture are distinguishing factors in the limited.
+
+#### Method of combination for unwholesome minds
+
+61.1 Akusalesu pana lobhamūlesu tāva paṭhame asaṅkhārike aññasamānā terasa cetasikā, akusalasādhāraṇā cattāro cāti sattarasa lobhadiṭṭhīhi saddhiṁ ekūnavīsati dhammā saṅgahaṁ gacchanti.  
+🚹⨂⑦🆎(na+kusala) ⏏️(pana) 🚹⨀⓪(lobha) 🚻⨂⑦(mūla) ⏏️(tāva) 🚹⨂②(paṭhama) 🚹⨂②🔽(ika)🆎(asaṅkhāra+ika) *️⃣🤟🚹⨀⓪🆎(na+ña) 🚹⨂①(samāna) 🚹⨀⓪🆎(ti+dasama) 🚹⨂①🔽(ika)(cetasika) 🚹⨀⓪🆎(na+kusala) 🚹⨂①🆎(na+sādhāraṇa) 🚹⨂①(catu) ⏏️(ca) 🚹⨀⓪🆎(satta+dasa) 🚹⨀⓪(lobha) 🚺⨂③(diṭṭhi) ⏏️(saddhiṁ) 🚺⨀①🆎(ekūna+vīsati) 🚹⨂①(dhamma) 🚹⨀②(saṅgaha) 🟢⨂🤟▶️(gacchati)  
+in unwholesome minds | however | greed | in the hatred-rooted | first | first (1st) | without intention | other | same | thirteen | mental factors | unwholesome | universal | four | and thus | seventeenth (17th) | greed | view | together with | nineteen | phenomena | combination | enter into  
+Among the unwholesome, however, first of all, in the first unprompted mind rooted in greed, nineteen phenomena enter into combination: the thirteen ethically variable mental factors and the four universal to unwholesome minds, making seventeen, together with greed and wrong view.
+
+62.1 Tatheva dutiye asaṅkhārike lobhamānena.  
+⏏️(tathā) ⏏️(eva) 🚹⨂②(dutiya) 🚹⨂②🔽(ika)🆎(asaṅkhāra+ika) 🚹⨀②(lobha) *️⃣🤟🚹⨀③(ima)  
+likewise | indeed | second (2nd) | without intention | greed | with this  
+Likewise indeed in the second unprompted mind, with greed and conceit.
+
+63.1 Tatiye tatheva pītivajjitā lobhadiṭṭhīhi saha aṭṭhārasa.  
+🚹⨂②(tatiya) ⏏️(tathā) ⏏️(eva) 🚺⨀①(pīti) 🚹⨂①🔽(ita)(vajjita) 🚹⨀⓪(lobha) 🚺⨂③(diṭṭhi) ⏏️(saha) ⚧⨂①🆎(aṭṭha+dasa)  
+third (3rd) | likewise | indeed | rapture | excluding | greed | view | together | eighteen  
+In the third, likewise excluding rapture, eighteen with greed and wrong view.
+
+64.1 Catutthe tatheva lobhamānena.  
+🚹⨂②(catuttha) ⏏️(tathā) ⏏️(eva) 🚹⨀②(lobha) *️⃣🤟🚹⨀③(ima)  
+fourth (4th) | likewise | indeed | greed | with this  
+In the fourth, likewise with greed and conceit.
+
+65.1 Pañcame pana paṭighasampayutte asaṅkhārike doso issā macchariyaṁ kukkuccañcāti catūhi saddhiṁ pītivajjitā te eva vīsati dhammā saṅgayhanti, issāmacchariyakukkuccāni panettha paccekameva yojetabbāni.  
+🚹⨂②(pañcama) ⏏️(pana) 🚹⨂②🆎(paṭigha+sampayutta) 🚹⨂②🔽(ika)🆎(asaṅkhāra+ika) 🚹⨀①(dosa) 🚺⨀①(issā) 🚻⨀①(macchariya) 🚻⨀①🔽(ya)🆎(kukkata+ya) ⏏️(ca) ⏏️(iti) 🚹⨂③(catu) ⏏️(saddhiṁ) 🚺⨀①(pīti) 🚹⨂①🔽(ita)(vajjita) *️⃣🤟🚹⨂①(ta) ⏏️(eva) 🚺⨀①🆎(dvi+dasa) 🚹⨂①(dhamma) 🚻⨀①🔽(ya)(saṅgayha) ⏏️(iti) 🚻⨀⓪🆎(issā+macchariya) 🚻⨂①🔽(ya)🆎(kukkata+ya) ⏏️(pana) ⏏️(ettha) ⏏️(paccekaṁ) 🚻⨂①🔽(tabba)(yojetabba)  
+fifth (5th) | however | associated with aversion | without intention | hatred | envy | avarice | worry | and | thus | with four | together with | rapture | excluding | those | indeed | twenty | phenomena | combined | thus | jealousy and stinginess | misbehaviour | however | here | only individually | (gram) should be added  
+In the fifth unprompted mind associated with aversion, however, those same ones excluding rapture combine with four—hatred, envy, avarice, and worry—making twenty phenomena; here, however, envy, avarice, and worry are to be combined only individually.
+
+66.1 Sasaṅkhārikapañcakepi tatheva thinamiddhena visesetvā yojetabbā.  
+🚹⨀⓪🔽(ika)(sasaṅkhārika) 🚻⨂②🔽(ka)(pañcaka) ⏏️(api) ⏏️(tathā) ⏏️(eva) 🚹⨀③🆎(thina+middha) 🔽(tvā)(viseseti) 🚹⨂①🔽(tabba)(yojetabba)  
+prompted | pentad | even | likewise | indeed | dull and drowsy | having qualified, having defined, having distinguished | to be combined  
+In the five mental construction minds also, they are likewise to be combined, distinguished by sloth and torpor.
+
+67.1 Chandapītivajjitā pana aññasamānā ekādasa, akusalasādhāraṇā cattāro cāti pannarasa dhammā uddhaccasahagate sampayujjanti.  
+🚹⨀⓪(chanda) 🚺⨀①(pīti) 🚹⨂①🔽(ita)(vajjita) ⏏️(pana) *️⃣🤟🚹⨀⓪🆎(na+ña) 🚹⨂①(samāna) ⚧⨂①🆎(eka+dasa) 🚹⨀⓪🆎(na+kusala) 🚹⨂①🆎(na+sādhāraṇa) 🚹⨂①(catu) ⏏️(ca) ⚧⨂①🆎(pañca+dasa) 🚹⨂①(dhamma) 🚹⨂②🆎(uddhacca+sahagata) *️⃣🤟🚻⨀①(sa) 🔴⨂🤟▶️(payuñjati)  
+interest (in) | rapture | excluding | however | other | same | eleven | unwholesome | universal | four | and thus | fifteen | phenomena | accompanied by agitation | in | associate  
+In the mind accompanied by restlessness, however, fifteen phenomena associate: eleven ethically variable excluding desire and rapture, and the four universal to unwholesome minds.
+
+68.1 Vicikicchāsahagatacitte ca adhimokkhavirahitā vicikicchāsahagatā tatheva pannarasa dhammā samupalabbhantīti sabbathāpi dvādasākusalacittuppādesu paccekaṁ yojiyamānāpi gaṇanavasena sattadhāva saṅgahitā bhavantīti.  
+🚺⨀①(vicikicchā) 🚹⨀⓪🆎(saha+gata) 🚹⨀⑦(citta) ⏏️(ca) 🚹⨀⓪(adhimokkha) 🚹⨂①(virahita) 🚺⨀①(vicikicchā) 🚹⨂①🆎(saha+gata) ⏏️(tathā) ⏏️(eva) ⚧⨂①🆎(pañca+dasa) 🚹⨂①(dhamma) ⏏️(sama) 🔴⨂🤟▶️(upalabhati) ⏏️(iti) ⏏️(sabbathā) 🚹⨂①🆎(dvi+dasa) 🚹⨀⓪(kusala) 🚹⨂⑦🆎(citta+uppāda) 🚻⨀①(pacceka) 🔴⨀🤘⏹(yojeti) 🚹⨀⓪(māna) ⏏️(api) 🚻⨀⓪(gaṇana) 🚹⨀③(vasa) ⏏️(sattadhā) 🚹⨂①🔽(ita)(saṅgahita) 🟢⨂🤟▶️(bhavati) ⏏️(iti)  
+doubt | accompanied by | in the mind | and | intention | devoid (of) | doubt | accompanied (by) | likewise | indeed | fifteen | phenomena | in all | is found | thus | in all ways | twelve | wholesome | in arisings of mind | individually | (gram) is connected | pride | even | enumeration | by way of | in seven ways | comprised (of) | is | thus  
+And in the mind accompanied by doubt, devoid of decision and accompanied by doubt, likewise fifteen phenomena are found: thus, in all ways, even when combined individually in the twelve unwholesome arisings of mind, by way of enumeration they are combined sevenfold.
+
+69.1 Ekūnavīsāṭṭhārasa, vīsekavīsa vīsati.  
+🚺⨀①🆎(ekūna+vīsā) ⚧⨂①🆎(aṭṭha+dasa) 🚹⨀⓪🆎(dvi+dasa) 🚺⨀①🆎(eka+vīsā) 🚺⨀①🆎(dvi+dasa)  
+nineteen (19) | eighteen | twentieth (20th) | twenty-one | twenty  
+Nineteen, eighteen, twenty, twenty-one, twenty.
+
+70.1 Dvāvīsa pannaraseti, sattadhā kusaleṭhitā.  
+🚹⨀⓪🆎(dvi+vīsā) ⏏️(pannarase) ⏏️(sattadhā) 🚹⨂②(kusala) 🚹⨂①🔽(ita)(ṭhita)  
+Dvāvīsa | on the fifteenth day of the lunar fortnight | in seven ways | healthy | stand  
+Twenty-two, and fifteen: thus they stand sevenfold in the unwholesome.
+
+71.1 Sādhāraṇā ca cattāro, samānā ca dasāpare.  
+🚹⨂①(sādhāraṇa) ⏏️(ca) 🚹⨂①(catu) 🚹⨂①(samāna) ⏏️(ca) 🚺⨀①(dasā) *️⃣🤟🚹⨂①(para)  
+in common | and | four | same | and | fringe | others  
+Four universals, and ten other ethically variable ones.
+
+72.1 Cuddasete pavuccanti, sabbākusalayogino.  
+🚹⨀⓪🆎(catu+dasama) *️⃣🤟🚹⨂①(eta) 🔴⨂🤟▶️(pavuccati) *️⃣🤟🚺⨀①(sabba) 🚹⨀⓪(kusala) 🚹⨂①(yogī)  
+fourteen | these | is called | all | wholesome | having association  
+These fourteen are declared to be associated with all unwholesome minds.
+
+#### Method of combination for rootless minds
+
+73.1 Ahetukesu pana hasanacitte tāva chandavajjitā aññasamānā dvādasa dhammā saṅgahaṁ gacchanti.  
+🚹⨂⑦🔽(ka)🆎(ahetu+ka) ⏏️(pana) 🚻⨀⓪(hasana) 🚹⨀⑦(citta) ⏏️(tāva) 🚹⨀⓪(chanda) 🚹⨂①🔽(ita)(vajjita) *️⃣🤟🚹⨀⓪🆎(na+ña) 🚹⨂①(samāna) ⚧⨂①🆎(dve+dasa) 🚹⨂①(dhamma) 🚹⨀②(saṅgaha) 🟢⨂🤟▶️(gacchati)  
+causeless | however | laughter | in the mind | first | interest (in) | excluding | other | same | twelve | phenomena | combination | enter into  
+Among the rootless, however, first of all, in the smile-producing mind, twelve ethically variable phenomena excluding desire enter into combination.
+
+74.1 Tathā voṭṭhabbane chandapītivajjitā.  
+⏏️(tathā) 🚻⨂②(voṭṭhabbana) 🚹⨀⓪(chanda) 🚺⨀①(pīti) 🚹⨂①🔽(ita)(vajjita)  
+likewise | (abhi) determining | interest (in) | rapture | excluding  
+Likewise in the determining mind, excluding desire and rapture.
+
+75.1 Sukhasantīraṇe chandavīriyavajjitā.  
+🚹⨀⓪(sukha) 🚻⨂②(santīraṇa) 🚻⨀⓪🆎(chanda+vīriya) 🚹⨂①🔽(ita)(vajjita)  
+pleasure | inspection | interest and effort | excluding  
+In the joyful investigating mind, excluding desire and energy.
+
+76.1 Manodhātuttikāhetukapaṭisandhiyugaḷe chandapītivīriyavajjitā.  
+🚺⨀①🆎(mano+dhātu) 🚹⨂①🔽(ka)(tika) 🚹⨀⓪🔽(ka)(hetuka) 🚺⨀①(paṭisandhi) 🚻⨂②(yugaḷa) 🚹⨀⓪(chanda) 🚺⨀①(pīti) 🚻⨀⓪(vīriya) 🚹⨂①🔽(ita)(vajjita)  
+mind | three-fold | rooted | rebirth-linking | pair | interest (in) | rapture | effort | excluding  
+In the mind-component triad and the rootless rebirth-linking pair, excluding desire, rapture, and energy.
+
+77.1 Dvipañcaviññāṇe pakiṇṇakavajjitā teyeva saṅgayhantīti sabbathāpi aṭṭhārasasu ahetukesu gaṇanavasena catudhāva saṅgaho hotīti.  
+?(dvi) 🚻⨂②(pañcaviññāṇāni) 🚹⨀⓪🔽(ka)(pakiṇṇaka) 🚹⨂①🔽(ita)(vajjita) *️⃣🤘⚧⨀①(tumha) 🚻⨀①🔽(ya)(saṅgayha) ⏏️(iti) ⏏️(iti) ⏏️(sabbathā) ⚧⨂⑦🆎(aṭṭha+dasa) 🚹⨂⑦🔽(ka)🆎(ahetu+ka) 🚻⨀⓪(gaṇana) 🚹⨀③(vasa) ⏏️(catudhā) 🚹⨀①(saṅgaha) 🟢⨀🤟▶️(hoti) ⏏️(iti)  
+two | five consciousnesses, eye, ear, nose, tongue, and body consciousness | occasional | excluding | those very ones | combined | thus | thus | in all ways | eighteen (18) | causeless | enumeration | by way of | in four ways | compendium | is | thus  
+In the twofold fivefold consciousness, those same ones excluding the occasionals are combined: thus, in all ways, in the eighteen rootless minds, by way of enumeration the combination is fourfold.
+
+78.1 Dvādasekādasa dasa, satta cāti catubbidho.  
+⚧⨂①🆎(dve+dasa) ⚧⨂①🆎(eka+dasa) ⚧⨂①(dasa) 🚹⨀⓪🔽(ta)(satta) ⏏️(ca) 🚹⨀①🆎(catu+vidha)  
+twelve | eleven | ten (10) | seven | and thus | four kinds  
+Twelve, eleven, ten, and seven: thus fourfold.
+
+79.1 Aṭṭhārasāhetukesu, cittuppādesu saṅgaho.  
+🚹⨂①🆎(aṭṭha+dasa) 🚹⨂⑦🔽(ka)(hetuka) 🚹⨂⑦🆎(citta+uppāda) 🚹⨀①(saṅgaha)  
+eighteen | having a cause | in arisings of mind | compendium  
+Is the combination in the eighteen rootless arisings of mind.
+
+80.1 Ahetukesu sabbattha, satta sesā yathārahaṁ.  
+🚹⨂⑦🔽(ka)🆎(ahetu+ka) ⏏️(sabbattha) 🚹⨀⓪🔽(ta)(satta) 🚹⨂①(sesa) ⏏️(yathārahaṁ)  
+causeless | everywhere | seven | the rest | according to fitness  
+Everywhere in the rootless there are seven, the rest according to fitness.
+
+81.1 Iti vitthārato vutto, tettiṁsavidhasaṅgaho.  
+⏏️(iti) 🚹⨀⑤(vitthāra) 🚹⨀①🔽(ta)(vutta) 🚺⨀①🆎(ti+tiṁsā) 🚹⨀⓪(vidha) 🚹⨀①(saṅgaha)  
+thus | breadth | stated | thirty-three | fold | compendium  
+Thus in detail has been stated the thirty-threefold combination.
+
+82.1 Itthaṁ cittāviyuttānaṁ, sampayogañca saṅgahaṁ.  
+⏏️(itthaṁ) 🚹⨂①(citta) 🚹⨂④🔽(ta)(viyutta) 🚹⨀②(sampayoga) ⏏️(ca) 🚹⨀②(saṅgaha)  
+thus | minds | of those inseparable | association | and | combination  
+Thus, having known the association and combination of those inseparable from mind.
+
+83.1 Ñatvā bhedaṁ yathāyogaṁ, cittena samamuddise.  
+🔽(tvā)(jānāti) 🚻⨀①(bheda) ⏏️(yathāyogaṁ) 🚹⨀③(citta) 🚻⨀①(sama) 🔵⨀👆▶️(uddisati)  
+having known | breaking | according to fitness | mind | level | recites  
+And the distinction according to fitness, one should specify them together with mind.
+
+*Iti abhidhammatthasaṅgahe cetasikasaṅgahavibhāgo nāma*
+
+*Dutiyo paricchedo.*
+</TabItem>
+</Tabs>
+
+### *Abhidhammatthavibhāvinīṭīkā* — `2. Cetasikaparicchedavaṇṇanā`
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+#### Explanation of the Characteristic of Association
+
+1\. Having thus divided mind appropriately by plane, class, association, prompting, mental disposition, object, and path, now because the turn for the division of mental factors has arrived, he first establishes the characteristic of mental factors by showing the fourfold characteristic of association, and immediately after enumerates the mental-factor phenomena in three groups—ethically variable, unwholesome, and beautiful—and sets out to show their association in sixteen ways and their combination in thirty-three ways, beginning **"arising and ceasing together..."** and so on. Those whose arising and ceasing occur together with mind are `ekuppādanirodhā` (**arising and ceasing together**). Those which have a single object and a single base are `ekālambaṇavatthukā` (**having the same object and base**). Thus `cetoyuttā` (**joined with mind**)—associated with mind—by four characteristics, the fifty-two **phenomena** (*dhammā*, so called from bearing their own characteristics), both fixed associates and unfixed associates, are reckoned as mental factors.
+
+There, if "joined with mind" were intended merely by arising together, then form-phenomena arising together with mind would also incur the status of being joined with mind; hence "ceasing together" is included. Even then, the undesired consequence of the pair of intimations that conform to mind could not be warded off—and likewise, for one who supposes *ekuppādanirodhā* to mean "having either arising together or ceasing together", form-phenomena that arose earlier and cease at the moment of mind's dissolution would be included; hence "having the same object" is included. To show that whatever possesses these three characteristics invariably has a single base as well, "having the same base" is included—enough of excessive elaboration.
+
+*The explanation of the characteristic of association is concluded.*
+
+#### Explanation of Ethically Variable Mental Factors
+
+2\. **"How?"** is a question expressing the desire to state their own-natures and modes of association. It `phusati` (touches), hence **contact** (*phasso*, Dha. Sa. Aṭṭha. 1, explanation of the fivefold group beginning with contact); it has the characteristic of touching. For although this is an immaterial phenomenon, it occurs purely in the mode of touching the object; and its occurrence in the mode of touching should be seen like salivation and the like arising in another person watching someone eating sour fruit. It `vedayati` (feels)—experiences the flavour of the object—hence `vedanā` (**feeling**); it has the characteristic of feeling. For when it comes to experiencing the flavour of the object, the remaining associated phenomena experience the flavour only partially, whereas feeling experiences it wholly as master. Thus it is said to be "like a king experiencing the flavour of fine food". Its division into pleasure and the like he himself will state. It `sañjānāti` (apperceives)—knows by making a sign—an object distinguished as blue and the like, hence `saññā` (**apperception**); it has the characteristic of apperceiving. For as it arises, like a carpenter making a mark on timber, it arises taking a mode that serves as the cause for subsequent apperception. That fits for one that makes a sign, but how for one that apperceives by a sign? That too arises taking a mode that serves as the sign for a further subsequent apperception, so there is no impossibility here.
+
+It `ceteti` (intends)—co-ordinates its associated phenomena on the object, or engages in constructing the constructed—hence `cetanā` (**intention**). For indeed, because this alone is predominant in constructing, in the *Vibhaṅga*'s Suttanta analysis, dividing the collection of mental constructions, having said "they construct the constructed, hence mental constructions" (S. 3.79), it specifies "intention born of eye-contact" and so on (Vibh. 21). It has the characteristic of intending, and should be seen as accomplishing both its own function and the functions of others, like a senior pupil or master carpenter. The elucidation of the own-natures of **one-pointedness, initial application, sustained application, and joy** has already appeared above.
+
+Associated phenomena `jīvanti` (live) by it, hence `jīvitaṃ` (life); that itself, through connection with predominance in maintaining co-arisen phenomena, is a `indriyaṃ` (faculty), hence `jīvitindriyaṃ` (**life-faculty**); it has the characteristic of maintaining, like water maintaining lotuses and the like. `karaṇaṃ` (Making) is *kāro*; making in the mind is `manasikāro` (**attention**); it has the characteristic of bringing the object to mind. For initial application, having the nature of mounting co-arisen phenomena onto the object, is as if throwing them onto it; intention, directing even phenomena that have mounted by grasping the object to their respective tasks, is like a commander of troops; attention, yoking them towards the object, is like a charioteer yoking thoroughbreds: this is their difference. Because the Bhagavā, having penetrated by own-nature the respective true own-nature and characteristic of each phenomenon, analysed those phenomena, one should accept with confidence in the Bhagavā "these phenomena have such distinctions" and apply oneself to mastering their own-nature through learning, questioning, and so on, rather than falling into confusion by misinterpreting them here and there: this is the instruction of the teachers here. Because they are common to all eighty-nine minds, invariably arising in them, they are called `sabbacittasādhāraṇā` (**universal to all minds**).
+
+3\. `adhimuccanaṃ` (Deciding) is `adhimokkho` (**decision**); it has the characteristic of resolving, and should be seen as like a boundary pillar through its immovability regarding the object. The state or action of the `vīrānaṃ` (energetic), or what is to be set in motion methodically (*vidhinā īrayitabbaṃ*), is `vīriyaṃ` (**effort**), exertion; it has the characteristic of supporting co-arisen phenomena. For by the force of effort they do not become sluggish in activity. And thus its difference from initial application and the rest is very clear. `chandanaṃ` (Wishing) is `chando` (**interest**), needing the object; it has the characteristic of desire to act. For thus it is called "like the stretching out of the mind's hand to grasp the object" (Dha. Sa. Aṭṭha. 1, explanation of the *yevāpanaka* factors). Even when occurring by way of letting go of a gift, it still needs that which is to be let go, like an archer needing to grasp the arrows to be shot. Because they are `kiṇṇā` (scattered), dispersed in various ways among beautiful and other minds, they are `pakiṇṇakā` (**occasionals**).
+
+4\. With reference to the beautiful, the others are "other", and with reference to the others, the beautiful are "other"; because they are the `samānā` (same) for both—not exclusively unwholesome or the like in nature like restlessness or confidence—they are `aññasamānā` (**ethically variable**).
+
+*The explanation of ethically variable mental factors is concluded.*
+
+#### Explanation of Unwholesome Mental Factors
+
+5\. Having thus enumerated the thirteen phenomena whose nature is both beautiful and otherwise by way of universals and occasionals, now, in the order specified above in the division of mind, to show first those included in unwholesome phenomena and then those included in beautiful phenomena, he said **"delusion..."** and so on. Because there are no phenomena exclusive to the rootless, those are not stated separately. It is `muyhati` (bewildered) regarding the object, hence `moho` (**delusion**), non-knowledge; it has the characteristic of concealing the own-nature of the object. For even while occurring by way of grasping the object, it occurs purely in the mode of covering up its true own-nature. One who is not ashamed (*na hirīyati*) is `ahiriko` (shameless)—either a person or a group of phenomena. The state of the shameless is *ahirikkaṃ*, and that itself is `ahirikaṃ` (**shamelessness**). Not fearing wrongdoing (*na ottappati*) is `anottappaṃ` (**fearlessness of wrongdoing**). There, shamelessness has the characteristic of not being disgusted by bodily misconduct and the like, like a village pig with dung; fearlessness of wrongdoing has the characteristic of not shrinking from it, like a moth with fire. Therefore the ancients said:
+
+> "The shameless is not disgusted by evil, like a pig by dung;
+> one fearless of wrongdoing does not dread it, like a moth with fire."
+
+The state of being agitated is `uddhaccaṃ` (**restlessness**); it has the characteristic of non-calm of mind, like ashes stirred up by the strike of a stone. It is `lubbhati` (greedy), hence `lobho` (**greed**); it has the characteristic of sticking to the object, like monkey-lime. Mere desire of mind to take an object is interest, whereas greed is coveting it: this is their difference. Wrong view has the characteristic of false adherence as "this alone is true, anything else is hollow". For knowledge knows the object according to its own-nature, whereas wrong view abandons own-nature and grasps it falsely: this is their difference. It `maññati` (conceits) as "I am superior" and so on, hence `māno` (**conceit**); it has the characteristic of loftiness. For thus it is said to have "desire for a banner as its manifestation" (Dha. Sa. Aṭṭha. 400). It `dussati` (hates), hence `doso` (**hatred**); it has the characteristic of fierceness, like a struck viper. It `issati` (envies), hence `issā` (**envy**); it has the characteristic of begrudging others' success. The state of a stingy person is `macchariyaṃ` (**avarice**); or that which occurs as "may this `acchariyaṃ` (wonder) not belong to others, may it belong to me alone" is **avarice**; it has the characteristic of concealing one's own success. What is badly done (*kucchitaṃ kataṃ*) is *kukataṃ*—misconduct done and good conduct undone; for what is undone is also termed "badly done", as in "what was left undone by me, that is badly done". Here, however, the mind-arising of remorse that has arisen regarding what was done or undone is *kukataṃ*; its state is `kukkuccaṃ` (**worry**), which has the characteristic of lamenting misconduct done and good conduct undone. Growing `thinanaṃ` (stiff) is `thinaṃ` (**sloth**), compactness through lack of energy and sinking. Growing `middhanaṃ` (torpid) is `middhaṃ` (**torpor**), loss of capability or obstruction of power; there, sloth has the characteristic of unwieldiness of mind, while torpor has the characteristic of unwieldiness of the triad of collections beginning with feeling: this is their difference. For thus in the **Canon** (Dha. Sa. 1162–1163) their exposition occurs: "There, what is sloth? That which is unfitness and unwieldiness of mind. There, what is torpor? That which is unfitness and unwieldiness of the `kāyassa` (body)..." Surely from the phrase "of the body" (*kāyassa*), unwieldiness of the physical body too would be torpor, so it would also incur the status of being form? It does not, because it is rejected by the reasons adduced by the teachers in various places. For indeed, to refute the doctrine of those who assert torpor to be form, the teachers set out their thesis first and elaborate it at length in the Commentaries. Here, however, is the summary:
+
+> "Some say torpor too is form—that is not fitting,
+> because it is stated among things to be abandoned, like sense-desire and the rest.
+>
+> "For this is declared among the hindrances to be abandoned,
+> whereas form is declared not to be abandoned by seeing and so on.
+>
+> "Where even a trace of abandonability of form appears
+> from the text 'Bhikkhus, abandon form which is not yours',
+>
+> "there the giving up of interest and lust towards it is illustrated,
+> for it says there 'whatever is interest and lust, abandon that' and so on.
+>
+> "If one says: 'Among form-torpor and immaterial-torpor, the immaterial is taught there',
+> that is not so, because the text states it without qualification.
+>
+> "For what is imagined as 'form-torpor' can be inferred
+> to be a hindrance too, from being torpor, just like the other.
+>
+> "And from the statement of association, it is certain it is not form,
+> for association is spoken of for immaterial collections.
+>
+> "Likewise from the text on arising in the formless, it is not form;
+> as for the sleep of those whose outflows are destroyed, that comes from bodily fatigue."
+
+*The explanation of unwholesome mental factors is concluded.*
+
+#### Explanation of Beautiful Mental Factors
+
+6\. It has `saddahati` (confidence), hence `saddhā` (**confidence**), clarity towards the Buddha and the like; it has the characteristic of clarifying associated phenomena, like a water-clearing gem. `saraṇaṃ` (Remembering) is `sati` (**awareness**), non-forgetting; it has the characteristic of reminding associated phenomena. It is `hirīyati` (ashamed), disgusted by bodily misconduct and the like, hence `hirī` (**shame**); it has the characteristic of disgust at evil. It fears `ottappati` (wrongdoing), hence `ottappaṃ` (**fear of wrongdoing**); it has the characteristic of shrinking from evil. Because it is disgusted by evil through self-respect, shame is like a daughter of a good family; because it shrinks from evil through respect for others, fear of wrongdoing is like a courtesan. The opposite of greed is `alobho` (**non-greed**); it has the characteristic of the mind's non-adherence to the object, like a liberated bhikkhu. The opposite of hatred is `adoso` (**non-hatred**); it has the characteristic of non-fierceness, like a congenial friend. Neutrality among those phenomena is **equanimity of mind / neutrality** (*tatramajjhattatā*); it has the characteristic of looking on evenly at mind and mental factors, like a charioteer looking on evenly at horses running evenly.
+
+Tranquillising of the mental body is `kāyappassaddhi` (**tranquillity of the mental body**). Tranquillising of mind is `cittappassaddhi` (**tranquillity of mind**). Both have the characteristic of allaying distress of mental body and mind. Lightness of the mental body is `kāyalahutā` (**lightness of the mental body**); likewise `cittalahutā` (**lightness of mind**). They have the characteristic of allaying heaviness of mental body and mind. Malleability of the mental body is `kāyamudutā` (**malleability of the mental body**); likewise `cittamudutā` (**malleability of mind**). They have the characteristic of allaying rigidity of mental body and mind. Fit for work (*kammani sādhu*) is *kammaññaṃ*; its state is wieldiness; wieldiness of the mental body is `kāyakammaññatā` (**wieldiness of the mental body**); likewise `cittakammaññatā` (**wieldiness of mind**). They have the characteristic of allaying unwieldiness of mental body and mind. The state of being proficient is *pāguññaṃ*, and that itself is proficiency; proficiency of the mental body is `kāyapāguññatā` (**proficiency of the mental body**); likewise `cittapāguññatā` (**proficiency of mind**). They have the characteristic of allaying illness of mental body and mind. Straightness of the mental body is `kāyujukatā` (**rectitude of the mental body**); likewise `cittujukatā` (**rectitude of mind**). They have the characteristic of uprightness of mental body and mind. Respectively, these originate from causes opposing the disturbance of components that produces agitation and the like in mental body and mind; and **"mental body"** (*kāyo*) here takes the triad of collections beginning with feeling. Because only these pairs, acting together two by two, strike down their respective opposing phenomena, twofoldness is stated only here and not in concentration and the like. Moreover, through tranquillity of mind and the rest, tranquillisation and the like occur only for mind, whereas through tranquillity of the mental body and the rest they occur also for the physical body by pervading it with refined forms originated by them; to show that meaning too, twofoldness is stated here. Because they are common to all beautiful minds, invariably arising in them, they are `sobhanasādhāraṇā` (**universal to the beautiful**).
+
+7\. By it they speak rightly, hence `sammāvācā` (**right speech**), abstinence from verbal misconduct. It is fourfold: abstaining from false speech, abstaining from divisive speech, abstaining from harsh speech, and abstaining from frivolous talk. `kamma` (Action) itself is *kammanto* (like *suttanta*, *vananta*). Rightly occurring action is `sammākammanto` (**right action**), abstinence from bodily misconduct. It is threefold: abstaining from killing living beings, abstaining from taking what is not given, and abstaining from sexual misconduct. By it they make a living rightly, hence `sammāājīvo` (**right livelihood**), abstinence from wrong livelihood. It is sevenfold as abstaining from bodily and verbal misconduct motivated by livelihood, or manifold as abstaining from wrong livelihood such as scheming and flattering. Each of these three is threefold as natural abstinence, abstinence by undertaking, and abstinence by eradication; they are called `viratiyo` (**abstinences**) from abstaining from the misconducts just stated.
+
+8\. When there is suffering in others, it `karoti` (makes)—produces—distress in the hearts of good people, or `kirati` (scatters) others' suffering, or `kiṇāti` (destroys) it, or is spread `kiriyati` (out) over the afflicted, hence `karuṇā` (**compassion**); it has the characteristic of wishing to remove others' suffering. For whether others' suffering is removed by it or not, it occurs purely in that mode. By it they `modanti` (rejoice), hence `muditā` (**happiness for others**); it has the characteristic of rejoicing in others' success. Because they have immeasurable beings as their object, they are immeasurable, and those very ones are `appamaññā` (**illimitables**). Surely he will say "four illimitables"—why are only two stated here? Because `mettā` (friendliness) and `upekkhā` (equanimity) are already included in non-hatred and neutrality. For non-hatred itself, occurring with the inclination for beings' welfare, is called **friendliness**; neutrality itself, occurring with the allaying of aversion and attraction towards them, is called **equanimity**. Therefore the ancients said:
+
+> "Because friendliness is included in non-ill-will, and equanimity
+> in neutrality, those two are not taken separately." (Abhidha. 70)
+
+It knows in various ways (*pakārena jānāti*)—understands by way of impermanence and so on—hence `paññā` (wisdom); that itself, through connection with predominance in understanding own-nature as it really is, is a faculty, hence `paññindriyaṃ` (**wisdom-faculty**). Now what is the difference among apperception, consciousness, and wisdom? Apperception merely apperceives by way of blue and so on, and cannot penetrate the characteristics; consciousness accomplishes penetration of the characteristics too, yet cannot strive to reach the path; wisdom accomplishes all three—the illustration here is the understanding of a coin by a child, a villager, and a money-changer. Here, at the time when apperception dissociated from knowledge arises by way of grasping a mode, consciousness is not prominent, while at other times it is strong; when associated with knowledge, both follow along with it. "In all ways twenty-five" is the syntactic connection.
+
+9\. **"Thirteen ethically variable..."** and so on is the summary of those stated in three groups.
+
+*The explanation of beautiful mental factors is concluded.*
+
+#### Explanation of the Method of Association
+
+10\. Never separated from mind are `cittāviyuttā` (**inseparable from mind**), meaning mental factors. It `uppajjati` (arises), hence `uppādo` (arising); mind itself is arising, hence `cittuppādo` (**mind-arising**). Elsewhere, however, mind together with its associates is called *cittuppādo*, taking *uppādo* as "that by which mind arises, the group of phenomena, and mind plus that arising is *cittuppādo*"; for grammarians accept the masculine gender in some collective compounds as well. "The association of those inseparable from mind in each mind-arising is declared hereafter according to fitness"—this is the syntactic connection.
+
+#### Explanation of the Method of Association of Ethically Variable Mental Factors
+
+13\. Because they are naturally without initial application, the twofold fivefold consciousness is excluded by these, or these exclude them, hence **excluding the twofold fivefold consciousness**, namely forty-four sense-sphere minds. In those and in the eleven first-mental-disposition minds, initial application arises—the intention being that the remaining minds are without initial application through the power of cultivation.
+
+14\. **In those very ones**—the fifty-five minds with initial application—and in the eleven second-mental-disposition minds, making sixty-six minds, sustained application arises.
+
+15\. In the seventy-eight minds excluding eleven—the twofold fivefold consciousness and the mind accompanied by doubt—decision arises.
+
+16\. In the seventy-three minds excluding sixteen—five-door adverting, the twofold fivefold consciousness, the pair of receiving minds, and the triad of investigating minds—effort arises.
+
+17\. In the fifty-one minds excluding seventy—the two accompanied by displeasure, the fifty-five accompanied by equanimity, the pair of body-consciousnesses, and the eleven fourth mental dispositions—joy arises.
+
+18\. In the sixty-nine minds excluding twenty—the eighteen rootless and the two of sheer delusion—interest arises.
+
+19\. **And those**: the ones excluding occasionals and the ones accompanied by them. **In order**: according to the sequence of those excluding and accompanied by the six occasionals beginning with initial application. **"Sixty-six, fifty-five..."** and so on should be applied appropriately by way of the enumeration of one hundred and twenty-one and the enumeration of eighty-nine.
+
+*The explanation of the method of association of ethically variable mental factors is concluded.*
+
+#### Explanation of the Method of Association of Unwholesome Mental Factors
+
+20\. Having said "universal to all unwholesome minds", to justify that very statement he said **"in all..."** and so on. For whoever engages in killing living beings and the like, all of them are—through delusion—blind to the danger in it, through shamelessness undisgusted by it, through fearlessness of wrongdoing unafraid of it, and through restlessness uncalmed; therefore these four are found in all unwholesome minds.
+
+21\. In **"only in minds accompanied by greed"**, the word **eva** ("only") also governs what follows, so the restriction should be seen in "in minds accompanied by wrong view" and so on as well. For because one who adheres to self-view and the like has "mine-making" regarding it, wrong view is found only in minds accompanied by greed. Conceit too, occurring as "I"-conceit, occurs similarly to wrong view, so it does not occur in the same mind-arising together with wrong view—like a maned lion with another such lion in the same cave—nor does it arise in hatred-rooted minds and the like, because having self-affection as its support it invariably has greed as its proximate cause; thus it is found only in those dissociated from wrong view.
+
+24\. Likewise, because one envying another's success, or unwilling to share one's own success with others, or lamenting misconduct done and good conduct undone, occurs purely by way of striking against it, envy, avarice, and worry occur only in aversion minds.
+
+25\. Because what has unwieldiness as its nature cannot occur in naturally sharp unprompted minds, sloth and torpor are found only in prompted minds.
+
+27\. **Four** mental factors go in all demeritorious minds alone; three go in the greed-rooted alone according to possibility; four go in the two hatred-rooted alone; likewise the pair in the prompted alone: this is the syntactic construction. In **"and doubt in the doubt-mind"**, the word **ca** has a restrictive sense: doubt goes in the doubt-mind alone—this is the connection.
+
+*The explanation of the method of association of unwholesome mental factors is concluded.*
+
+#### Explanation of the Method of Association of Beautiful Mental Factors
+
+29\. In supramundane minds, through foundation mental disposition and the like, there may sometimes be absence of right intention, yet never absence of the abstinences, because the path occurs by way of eradicating bodily misconduct and the like and the fruit occurs in conformity with it; therefore he said **"the abstinences, however..."** and so on. `sabbathāpi` (**In all ways**): with all the modes proceeding by way of demolishing each respective misconduct and wrong livelihood. For unlike in the mundane, in the supramundane their occurrence is not by way of abandoning false speech and the like separately, because by the respective path all misconducts and wrong livelihoods are eradicated in a single moment—some completely, and some insofar as they lead to lower realms. Surely that meaning is already established by **"together"** (*ekatova*)? Not so, because merely indicating the joint occurrence of the three does not show their occurrence in modes opposed to the fourfold verbal misconduct and the rest. Some, however, without noticing this meaning, say that *sabbathāpi* is redundant; their own ignorance is the sole cause of that. By **"fixed"** (*niyatā*) too he rules out occasional occurrence as in the mundane. For thus in the mundane they are taught under the *yevāpanaka* clause, whereas here by their own names. By the restriction **"only in sense-sphere wholesome minds"** he rules out their occurrence in sense-sphere resultant and functional minds and in exalted minds; and he will state the same below. `kadāci` (**Sometimes**): at the time of abstaining from individual misconducts such as false speech. Even when they arise sometimes, they do not arise together because they depend on the presence of their own objects, namely the specific transgressable items; hence he said **"separately"** (*visuṃ visuṃ*).
+
+30\. Because illimitables that have reached absorption never occur without gladness, he said **"in the fifth... minds"** and so on. Having attained greatness through being free from hindrances and the like, or attained by great practitioners of mental disposition, they are `mahaggatāni` (**exalted**). `nānā hutvā` (**Being separate**): having different objects, they occur separately depending on suffering or happy beings—their respective objects—coming into focus. **Here**: in these sense-sphere wholesome minds, during the cultivation of compassion and happiness for others, prior to the absorption cognitive process, preliminary preparation occurs through familiarity even with minds accompanied by equanimity—just as one reciting a well-mastered text sometimes recites even while distracted, and just as one contemplating mental constructions with well-mastered insight sometimes contemplates by force of familiarity even with minds dissociated from knowledge; therefore the view that compassion and happiness for others are impossible in sense-sphere minds accompanied by equanimity is treated as "the view of some". In the absorption cognitive process, however, they should be seen as possible exclusively in minds accompanied by gladness, because there is no repetition cause for a different feeling any more than for a different class.
+
+32\. **Three in sixteen minds**: the three phenomena beginning with right speech arise in sixteen minds, namely the eight supramundane and eight sense-sphere wholesome.
+
+33\. Having thus shown the unfixed phenomena together among those stated by fixed and unfixed association, to illustrate the fixed status of the remainder he said **"envy, avarice..."** and so on. Envy, avarice, worry, the abstinences, compassion, and the rest arise separately and sometimes; conceit too arises sometimes when occurring as "I am superior" and so on; sloth and torpor **likewise** arise sometimes when occurring as unwieldiness, **together** by way of mutual non-separation: this is the syntactic construction. Or else, construing the word **ca** in *māno ca* with *sahā* as well: sloth and torpor arise **likewise sometimes together** with envy, avarice, worry, and conceit in prompted aversion minds and prompted minds dissociated from wrong view, and **sometimes separately** when associated with other prompted minds (or even when associated with those): thus the construction should be seen. Other teachers, however, construed only this much: "conceit and sloth-and-torpor likewise arise sometimes separately and sometimes together."
+
+34\. **The remaining**: the forty-one other than the eleven unfixed just stated. Some explain "other than the unfixed *yevāpanaka* just stated, the remaining are fixed *yevāpanaka*", which is merely their own opinion, since none are adduced here under the name *yevāpanaka*. Here the Teacher has merely shown the mental factors obtainable appropriately in mind-arisings by way of fixed and unfixed; none have been adduced under the name *yevāpanaka*.
+
+Having thus shown association by delimiting minds ("among contact and the rest, this phenomenon is found in so many minds"), now to show combination by delimiting groups of mental factors ("in this mind-arising there are so many mental factors"), he said **"and the combination..."** and so on.
+
+*The explanation of the method of association of beautiful mental factors is concluded.*
+
+*The explanation of the method of association is concluded.*
+
+#### Explanation of the Method of Combination
+
+35\. **"Thirty-six..."** and so on is the numerical summary by way of the phenomena obtainable appropriately in each case.
+
+36\. Minds engaged in the first mental disposition, or that have it, are **first-mental-disposition minds**. Because the illimitables have beings as object while the supramundane have extinguishment as object, he said **"excluding the illimitables"**. By **"likewise"** (*tathā*), he carries forward "the ethically variable and the beautiful mental factors excluding the illimitables enter into combination". **Accompanied by equanimity**: excluding initial application, sustained application, joy, and pleasure, accompanied by equanimity that has taken the place of pleasure. **By way of the fivefold mental disposition**: by way of the pentad of mental dispositions taught for one of not-too-sharp knowledge who cultivates by surmounting initial application and sustained application separately. For by way of the tetrad of mental dispositions taught for one of sharp knowledge who cultivates by surmounting them together, since those excluding both initial application and sustained application occur in the second-mental-disposition minds, the combination is only fourfold: this is the intention.
+
+37\. **A pair of thirty-three**: in the fourth- and fifth-mental-disposition minds.
+
+#### Explanation of the Method of Combination of Exalted Minds
+
+38\. **In the three**: threefold as wholesome, resultant, and functional. Because exalted mental dispositions occur purely by concentrating the mind in one whose bodily and verbal conduct is already well purified through purity of ethics, and not by purifying bodily and verbal actions nor by eradicating or allaying misconduct and wrong livelihood, he said **"excluding the abstinences"**. **Individually**: separately. **In the fifteen**: in three as form-sphere and twelve as formless-sphere, making fifteen. The reason for **"the illimitables are not found"** has already been stated.
+
+*The explanation of the method of combination of exalted minds is concluded.*
+
+#### Explanation of the Method of Combination of Sense-Sphere Beautiful Minds
+
+40\. **Individually**: one by one. Because the illimitables have beings as object and the abstinences have transgressable items as their sphere, they cannot occur together in a single mind-arising; and because mundane abstinences are exclusively wholesome in nature, they cannot occur in the indeterminate, hence he said **"excluding the abstinences"**. Therefore it is said: "the five training-precepts are wholesome only" (Vibh. 715). Otherwise, like confidence, awareness, and the rest, it would say "may be wholesome, may be indeterminate". Because the fruit is a reflection of the path and allays misconduct and wrong livelihood, exclusive wholesomeness is not fitting for supramundane abstinences, so they are not included there. Because sense-sphere resultants invariably have limited objects, while the illimitables have beings as object and the abstinences are exclusively wholesome, he said **"excluding the illimitables and abstinences"**.
+
+Surely a sense-sphere wholesome mind can also have an informational concept or the like as its object, so ought not its resultant also have an object like the wholesome, as with exalted and supramundane resultants? Not so, because it is the fruit of what is subject to sense-craving. For just as a slave-woman's son, unable to do what his mother wishes, does whatever his master wishes, so a mind that is the resultant of sense-sphere action—which is like a slave-woman through being subject to sense-craving—does not take the object taken by that action, but takes solely an object of sense-craving. **Twelvefold**: counting four pairs each in the divisions of wholesome, resultant, and functional, making twelvefold in the three.
+
+42\. Now, to show the differentiating phenomena between the first-mental-disposition minds and the second and so on among these, he said **"in the unsurpassed, the mental-disposition phenomena..."** and so on. In the **unsurpassed** mind, **the mental-disposition phenomena**—by way of initial application, sustained application, joy, and pleasure—are **differentiators**. In the **middle**—exalted—the illimitables and mental-disposition phenomena. In the **limited**—sense-sphere—the abstinences, knowledge, joy, and the illimitables are differentiators: there **abstinences** differentiate resultant and functional from wholesome; **illimitables** differentiate resultant from wholesome and functional; and **knowledge and joy** differentiate the second pair and so on from the first pair and so on in the three.
+
+*The explanation of the method of combination of sense-sphere beautiful minds is concluded.*
+
+#### Explanation of the Method of Combination of Unwholesome Minds
+
+44\. **In the second unprompted**: in the unprompted mind dissociated from wrong view, nineteen phenomena—ethically variable and unwholesome universals likewise, with greed and conceit: this is the connection.
+
+45\. **In the third**: in the unprompted mind accompanied by equanimity and associated with wrong view.
+
+46\. **In the fourth**: in the unprompted mind dissociated from wrong view.
+
+47\. **"Envy, avarice, and worry are to be applied here individually"**: the intention is precisely because they have different objects.
+
+50\. Because decision occurs in the mode of certainty, it is impossible in the doubt-mind whose nature is wavering; hence he said **"devoid of decision"**.
+
+51\. Nineteen in the first and second unprompted; eighteen in the third and fourth unprompted; twenty in the fifth unprompted; twenty-one in the first and second prompted; twenty in the third and fourth prompted; twenty-two in the fifth prompted; and fifteen in the pair of sheer delusion—thus in the unwholesome they stand sevenfold: this is the syntactic construction.
+
+52\. **Universals**: the **four** common to all unwholesome minds, **and the variables**—the other ten ethically variable excluding interest, joy, and decision; these fourteen phenomena are called associates of all unwholesome minds: this is the syntactic construction.
+
+*The explanation of the method of combination of unwholesome mental factors is concluded.*
+
+#### Explanation of the Method of Combination of Rootless Minds
+
+54\. By **"likewise"** (*tathā*), he refers back to the ethically variable.
+
+56\. Because it lacks the distinguished function of cognising like the mind-consciousness component, the component that is mere cognising is the `manodhātu` (**mind-component**). **In the pair of rootless relinkings**: in the pair of equanimity-investigating minds.
+
+58\. Twelve in the smile-producing mind; eleven in determining and pleasure-investigating; ten in five (the triad of mind-component and pair of rootless relinkings); and seven in the twofold fivefold consciousness—thus in the eighteen rootless mind-arisings the combination is fourfold: this is the syntactic construction.
+
+59\. **Thirty-threefold combination**: five in the unsurpassed, likewise five in the exalted, twelve in the sense-sphere beautiful, seven in the unwholesome, and four in the rootless—making a thirty-threefold combination.
+
+60\. **Thus**, having known in the manner just stated both the **association** of mental factors **inseparable from mind** (stated by delimiting minds) and the **combination** (stated by delimiting groups of mental factors), **one should specify their division together with mind according to fitness**: one should state "the seven universals to all minds arise in eighty-nine minds, hence each is eighty-ninefold; among the occasionals, initial application arises in fifty-five minds, hence it is fifty-fivefold" and so on.
+
+*The explanation of the method of combination of rootless minds is concluded.*
+
+*Thus in the Abhidhammatthavibhāvinī, the explanation of the Abhidhammatthasaṅgaha,*
+*the explanation of the Chapter on Mental Factors is concluded.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### Sampayogalakkhaṇavaṇṇanā
+
+1\. Evaṃ tāva cittaṃ bhūmijātisampayogasaṅkhārajhānārammaṇamaggabhedena yathārahaṃ vibhajitvā idāni cetasikavibhāgassa anuppattattā paṭhamaṃ tāva catubbidhasampayogalakkhaṇasandassanavasena cetasikalakkhaṇaṃ ṭhapetvā, tadanantaraṃ aññasamānaakusalasobhanavasena tīhi rāsīhi cetasikadhamme uddisitvā, tesaṃ soḷasahākārehi sampayogaṃ, tettiṃsavidhena saṅgahañca dassetuṃ **‘‘ekuppādanirodhā cā’’**tyādi āraddhaṃ. Cittena saha ekato uppādo ca nirodho ca yesaṃ te **ekuppādanirodhā**. Ekaṃ ālambaṇañca vatthu ca yesaṃ te **ekālambaṇavatthukā**. Evaṃ catūhi lakkhaṇehi **cetoyuttā** cittena sampayuttā dvipaññāsa lakkhaṇā dhāraṇato **dhammā** niyatayogino, aniyatayogino ca cetasikā matā.
+
+Tattha yadi ekuppādamatteneva cetoyuttāti adhippetā, tadā cittena saha uppajjamānānaṃ rūpadhammānampi cetoyuttatā āpajjeyyāti ekanirodhaggahaṇaṃ. Evampi cittānuparivattino viññattidvayassa pasaṅgo nasakkā nivāretuṃ, tathā ‘‘ekato uppādo vā nirodho vā etesanti ekuppādanirodhā’’ti parikappentassa puretaramuppajjitvā cittassa bhaṅgakkhaṇe nirujjhamānānampi rūpadhammānanti ekālambaṇaggahaṇaṃ. Ye evaṃ tividhalakkhaṇā, te niyamato ekavatthuyevātidassanatthaṃ ekavatthukaggahaṇanti alamatippapañcena.
+
+*Sampayogalakkhaṇavaṇṇanā niṭṭhitā.*
+
+#### Aññasamānacetasikavaṇṇanā
+
+2\. **Katha**nti sarūpasampayogākārānaṃ kathetukamyatāpucchā. Phusatīti **phasso** (dha. sa. aṭṭha. 1 dhammudesavāraphassapañcamakarāsivaṇṇanā), svāyaṃ phusanalakkhaṇo. Ayañhi arūpadhammopi samāno ārammaṇe phusanākāreneva pavattati, sā cassa phusanākārappavatti ambilakhādakādīnaṃ passantassa parassa kheḷuppādādi viya daṭṭhabbā. Vedayati ārammaṇarasaṃ anubhavatīti **vedanā,** sā vedayitalakkhaṇā. Ārammaṇarasānubhavanañhi patvā sesasampayuttadhammā ekadesamatteneva rasaṃ anubhavanti, ekaṃsato pana issaravatāya vedanāva anubhavati. Tathā hesā ‘‘subhojanarasānubhavanakarājā viyā’’ti vuttā. Sukhādivasena panassā bhedaṃ sayameva vakkhati. Nīlādibhedaṃ ārammaṇaṃ sañjānāti saññaṃ katvā jānātīti **saññā,** sā sañjānanalakkhaṇā. Sā hi uppajjamānā dāruādīsu vaḍḍhakiādīnaṃ saññāṇakaraṇaṃ viya pacchā sañjānanassa kāraṇabhūtaṃ ākāraṃ gahetvā uppajjati. Nimittakārikāya tāvetaṃ yujjati, nimittena sañjānantiyā pana kathanti? Sāpi puna aparāya saññāya sañjānanassa nimittaṃ ākāraṃ gahetvā uppajjatīti na ettha koci asambhavo.
+
+Ceteti attanā sampayuttadhamme ārammaṇe abhisandahati, saṅkhatābhisaṅkharaṇe vā byāpāramāpajjatīti **cetanā**. Tathā hi ayameva abhisaṅkharaṇe padhānattā vibhaṅge suttantabhājaniye saṅkhārakkhandhaṃ vibhajantena ‘‘saṅkhatamabhisaṅkharontīti saṅkhārā’’ti (saṃ. ni. 3.79) vatvā ‘‘cakkhusamphassajā cetanā’’tyādinā (vibha. 21) niddiṭṭhā. Sā cetayitalakkhaṇā, jeṭṭhasissamahāvaḍḍhakiādayo viya sakiccaparakiccasādhikāti daṭṭhabbaṃ. **Ekaggatāvitakkavicārapītīnaṃ** sarūpavibhāvanaṃ heṭṭhā āgatameva.
+
+Jīvanti tena sampayuttadhammāti jīvitaṃ, tadeva sahajātānupālane ādhipaccayogena indriyanti **jīvitindriyaṃ,** taṃ anupālanalakkhaṇaṃ uppalādianupālakaṃ udakaṃ viya. Karaṇaṃ kāro, manasmiṃ kāro **manasikāro,** so cetaso ārammaṇe samannāhāralakkhaṇo. Vitakko hi sahajātadhammānaṃ ārammaṇe abhiniropanasabhāvattā te tattha pakkhipanto viya hoti, cetanā attanā ārammaṇaggahaṇena yathāruḷhe dhammepi tattha tattha niyojentī balanāyako viya hoti, manasikāro te ārammaṇābhimukhaṃ payojanato ājānīyānaṃ payojanakasārathi viyāti ayametesaṃ viseso. Dhammānañhi taṃ taṃ yāthāvasarasalakkhaṇaṃ sabhāvato paṭivijjhitvā bhagavatā te te dhammā vibhattāti bhagavati saddhāya ‘‘evaṃ visesā ime dhammā’’ti okappetvā uggahaṇaparipucchādivasena tesaṃ sabhāvasamadhigamāya yogo karaṇīyo, na pana tattha tattha vippaṭipajjantehi sammoho āpajjitabboti ayamettha ācariyānaṃ anusāsanī. Sabbesampi ekūnanavuticittānaṃ sādhāraṇā niyamato tesu uppajjanatoti **sabbacittasādhāraṇā** nāma.
+
+3\. Adhimuccanaṃ **adhimokkho,** so sanniṭṭhānalakkhaṇo, ārammaṇe niccalabhāvena indakhīlo viya daṭṭhabbo. Vīrānaṃ bhāvo, kammaṃ, vidhinā īrayitabbaṃ pavattetabbanti vā **vīriyaṃ,** ussāho, so sahajātānaṃ upatthambhanalakkhaṇo. Vīriyavasena hi tesaṃ olīnavuttitā na hoti. Evañca katvā imassa vitakkādīhi viseso supākaṭo hoti. Chandanaṃ **chando,** ārammaṇena atthikatā, so kattukāmatālakkhaṇo. Tathā hesa ‘‘ārammaṇaggahaṇe cetaso hatthappasāraṇaṃ viyā’’ti (dha. sa. aṭṭha. 1 yevāpanakavaṇṇanā) vuccati. Dānavatthuvissajjanavasena pavattakālepi cesa vissajjitabbena tena atthikova khipitabbausūnaṃ gahaṇe atthiko issāso viya. Sobhanesu taditaresu ca pakārena kiṇṇā vippakiṇṇāti **pakiṇṇakā**.
+
+4\. Sobhanāpekkhāya itare, itarāpekkhāya sobhanā ca aññe nāma, tesaṃ samānā na uddhaccasaddhādayo viya akusalādisabhāvāyevāti **aññasamānā**.
+
+*Aññasamānacetasikavaṇṇanā niṭṭhitā.*
+
+#### Akusalacetasikavaṇṇanā
+
+5\. Evaṃ tāva sabbacittasādhāraṇavasena, pakiṇṇakavasena ca sobhanetarasabhāve terasa dhamme uddisitvā idāni heṭṭhā cittavibhāge niddiṭṭhānukkamena akusaladhammapariyāpanne paṭhamaṃ, tato sobhanadhammapariyāpanne ca dassetuṃ **‘‘moho’’**tyādi vuttaṃ. Ahetukā pana āveṇikadhammā natthīti na te visuṃ vuttā. Ārammaṇe muyhatīti **moho,** aññāṇaṃ, so ārammaṇasabhāvacchādanalakkhaṇo. Ārammaṇaggahaṇavasappavattopi hesa tassa yathāsabhāvappaṭicchādanākaāreneva pavattati. Na hirīyati na lajjatīti ahiriko, puggalo, dhammasamūho vā. Ahirikassa bhāvo ahirikkaṃ, tadeva **ahirikaṃ**. Na ottappatīti **anottappaṃ**. Tattha gūthato gāmasūkaro viya kāyaduccaritādito ajigucchanalakkhaṇaṃ ahirikaṃ, aggito salabho viya tato anuttāsalakkhaṇaṃ anottappaṃ. Tenāhu porāṇā –
+
+‘‘Jigucchati nāhiriko, pāpā gūthāva sūkaro; 
+Na bhāyati anottappī, salabho viya pāvakā’’ti.
+
+Uddhatassa bhāvo **uddhaccaṃ,** taṃ cittassa avūpasamalakkhaṇaṃ pāsāṇābhighātasamuddhatabhasmaṃ viya. Lubbhatīti **lobho,** so ārammaṇe abhisaṅgalakkhaṇo makkaṭālepo viya. Cittassa ālambitukāmatāmattaṃ chando, lobho tattha abhigijjhananti ayametesaṃ viseso. ‘‘Idameva saccaṃ, moghamañña’’nti micchābhinivesalakkhaṇā diṭṭhi. Ñāṇañhi ārammaṇaṃ yathāsabhāvato jānāti, diṭṭhi yathāsabhāvaṃ vijahitvā ayāthāvato gaṇhātīti ayametesaṃ viseso. ‘‘Seyyohamasmī’’tyādinā maññatīti **māno,** so uṇṇatilakkhaṇo. Tathā hesa ‘‘ketukamyatāpaccupaṭṭhāno’’ti (dha. sa. aṭṭha. 400) vutto. Dussatīti **doso,** so caṇḍikkalakkhaṇo pahaṭāsīviso viya, issatīti **issā,** sā parasampattiusūyanalakkhaṇā. Maccharassa bhāvo **macchariyaṃ,** ‘‘mā idaṃ acchariyaṃ aññesaṃ hotu, mayhameva hotū’’ti pavattaṃ vā **macchariyaṃ,** taṃ attasampattinigūhanalakkhaṇaṃ. Kucchitaṃ katanti kukataṃ. Katākataduccaritasucaritaṃ. Akatampi hi kukata’’nti voharanti ‘‘yaṃ mayā akataṃ. Taṃ kukata’’nti. Idha pana katākataṃ ārabbha uppanno vippaṭisāracittuppādo kukataṃ, tassa bhāvo **kukkuccaṃ,** taṃ katākataduccaritasucaritānusocanalakkhaṇaṃ. Thinanaṃ **thinaṃ,** anussāhanāvasaṃsīdanavasena saṃhatabhāvo. Middhanaṃ **middhaṃ,** vigatasāmatthiyatā, asattivighāto vā, tattha thinaṃ cittassa akammaññatālakkhaṇaṃ, middhaṃ vedanādikkhandhattayassāti ayametesaṃ viseso. Tathā hi **pāḷiyaṃ** (dha. sa. 1162-1163) ‘‘tattha katamaṃ thinaṃ? Yā cittassa akallatā akammaññatā. Tattha katamaṃ middhaṃ? Yā kāyassa akallatā akammaññatā’’tyādinā imesaṃ niddeso pavatto. Nanu ca ‘‘kāyassā’’ti vacanato rūpakāyassapi akammaññatā middhanti tassa rūpabhāvopi āpajjatīti? Nāpajjati, tattha tattha ācariyehi ānītakāraṇavasenevassa paṭikkhittattā. Tathā hi middhavādimatappaṭikkhepanatthaṃ tesaṃ vādanikkhepapubbakaṃ aṭṭhakathādīsu bahudhā vitthārenti ācariyā. Ayaṃ panettha saṅgaho –
+
+‘‘Keci middhampi rūpanti, vadantetaṃ na yujjati; 
+Pahātabbesu vuttattā, kāmacchandādayo viya.
+
+‘‘Pahātabbesu akkhāta-metaṃ nīvaraṇesu hi; 
+Rūpantu na pahātabba-makkhātaṃ dassanādinā.
+
+‘‘‘Na tumhaṃ bhikkhave rūpaṃ, pajahethā’ti pāṭhato; 
+Paheyyabhāvalesopi, yattha rūpassa dissati.
+
+‘‘Tattha tabbisayacchanda-rāgahāni pakāsitā; 
+Vuttañhi tattha yo chanda-rāgakkhepotiādikaṃ.
+
+‘‘Rūpārūpesu middhesu, arūpaṃ tattha desitaṃ; 
+Iti ce natthi taṃ tattha, avisesena pāṭhato.
+
+‘‘Sakkā hi anumātuṃ yaṃ, middhaṃ rūpanti cintitaṃ; 
+Tampi nīvaraṇaṃ middha-bhāvato itaraṃ viya.
+
+‘‘Sampayogābhidhānā ca, na taṃ rūpanti nicchayo; 
+Arūpīnañhi khandhānaṃ, sampayogo pavuccati.
+
+‘‘Tathāruppe samuppatti, pāṭhato natthi rūpatā; 
+Niddā khīṇāsavānantu, kāyagelaññato siyā’’ti.
+
+*Akusalacetasikavaṇṇanā niṭṭhitā.*
+
+#### Sobhanacetasikavaṇṇanā
+
+6\. Saddahatīti **saddhā,** buddhādīsu pasādo, sā sampayuttadhammānaṃ pasādanalakkhaṇā udakappasādakamaṇi viya. Saraṇaṃ **sati,** asammoso, sā sampayuttadhammānaṃ sāraṇalakkhaṇā. Hirīyati kāyaduccaritādīhi jigucchatīti **hirī,** sā pāpato jigucchanalakkhaṇā. Ottappatīti **ottappaṃ,** taṃ pāpato uttāsalakkhaṇaṃ. Attagāravavasena pāpato jigucchanato kulavadhū viya hirī, paragāravavasena pāpato uttāsanato vesiyā viya ottappaṃ. Lobhappaṭipakkho **alobho,** so ārammaṇe cittassa alaggatālakkhaṇo muttabhikkhu viya. Dosappaṭipakkho **adoso,** so acaṇḍikkalakkhaṇo anukūlamitto viya. Tesu dhammesu majjhattatā **tatramajjhattatā,** sā cittacetasikānaṃ ajjhupekkhanalakkhaṇā samappavattānaṃ assānaṃ ajjhupekkhako sārathi viya.
+
+Kāyassa passambhanaṃ **kāyappassaddhi**. Cittassa passambhanaṃ **cittappassaddhi**. Ubhopi cetā kāyacittadarathavūpasamalakkhaṇā. Kāyassa lahubhāvo **kāyalahutā**. Tathā **cittalahutā**. Tā kāyacittagarubhāvavūpasamalakkhaṇā. Kāyassa mudubhāvo **kāyamudutā**. Tathā **cittamudutā**. Tā kāyacittathaddhabhāvavūpasamalakkhaṇā. Kammani sādhu kammaññaṃ, tassa bhāvo kammaññatā, kāyassa kammaññatā **kāyakammaññatā**. Tathā **cittakammaññatā**. Tā kāyacittaakammaññabhāvavūpasamalakkhaṇā. Paguṇassa bhāvo pāguññaṃ, tadeva pāguññatā, kāyassa pāguññatā **kāyapāguññatā**. Tathā **cittapāguññatā**. Tā kāyacittānaṃ gelaññavūpasamalakkhaṇā. Kāyassa ujukabhāvo **kāyujukatā**. Tathā **cittujukatā**. Tā kāyacittānaṃ ajjavalakkhaṇā. Yathākkamaṃ panetā kāyacittānaṃ sārambhādikaradhātukkhobhapaṭipakkhapaccayasamuṭṭhānā, **kāyo**ti cettha vedanādikkhandhattayassa gahaṇaṃ. Yasmā cete dve dve dhammāva ekato hutvā yathāsakaṃ paṭipakkhadhamme hananti, tasmā idheva duvidhatā vuttā, na samādhiādīsu. Apica cittappassaddhiādīhi cittasseva passaddhādibhāvo hoti, kāyappassaddhiādīhi pana rūpakāyassapi taṃsamuṭṭhānapaṇītarūpapharaṇavasenāti tadatthasandassanatthañcettha duvidhatā vuttā. Sobhanānaṃ sabbesampi sādhāraṇā niyamena tesu uppajjanatoti **sobhanasādhāraṇā**.
+
+7\. Sammā vadanti etāyāti **sammāvācā,** vacīduccaritavirati. Sā catubbidhā musāvādā veramaṇi, pisuṇavācā veramaṇi, pharusavācā veramaṇi, samphappalāpā veramaṇīti. Kammameva kammanto suttantavanantādayo viya. Sammā pavatto kammanto **sammākammanto,** kāyaduccaritavirati. Sā tividhā pāṇātipātā veramaṇi, adinnādānā veramaṇi, kāmesumicchācārā veramaṇīti. Sammā ājīvanti etenāti **sammāājīvo,** micchājīvavirati. So pana ājīvahetukakāyavacīduccaritato viramaṇavasena sattavidho, kuhanalapanādimicchājīvaviramaṇavasena bahuvidho vā. Tividhāpi panetā paccekaṃ sampattasamādānasamucchedavirativasena tividhā **viratiyo nāma** yathāvuttaduccaritehi viramaṇato.
+
+8\. Karoti paradukkhe sati sādhūnaṃ hadayakhedaṃ janeti, kirati vā vikkhipati paradukkhaṃ, kiṇāti vā taṃ hiṃsati, kiriyati vā dukkhitesu pasāriyatīti **karuṇā,** sā paradukkhāpanayanakāmatālakkhaṇā. Tāya hi paradukkhaṃ apanīyatu vā, mā vā, tadākāreneva sā pavattati. Modanti etāyāti **muditā,** sā parasampattianumodanalakkhaṇā, appamāṇasattārammaṇattā appamāṇā, tā eva **appamaññā**. Nanu ca ‘‘catasso appamaññā’’ti vakkhati, kasmā panettha dveyeva vuttāti? Adosatatramajjhattatāhi mettupekkhānaṃ gahitattā. Adosoyeva hi sattesu hitajjhāsayavasappavatto **mettā** nāma. Tatramajjhattatāyeva tesu paṭighānunayavūpasamappavattā **upekkhā** nāma. Tenāhu porāṇā –
+
+‘‘Abyāpādena mettā hi, tatramajjhattatāya ca; 
+Upekkhā gahitā yasmā, tasmā na gahitā ubho’’ti. (abhidha. 70);
+
+Pakārena jānāti aniccādivasena avabujjhatīti paññā, sā eva yathāsabhāvāvabodhane ādhipaccayogato indriyanti **paññindriyaṃ**. Atha saññāviññāṇapaññānaṃ kiṃ nānākaraṇanti? Saññā tāva nīlādivasena sañjānanamattaṃ karoti, lakkhaṇappaṭivedhaṃ kātuṃ na sakkoti. Viññāṇaṃ lakkhaṇappaṭivedhampi sādheti, ussakkitvā pana maggaṃ pāpetuṃ na sakkoti. Paññā pana tividhampi karoti, bālagāmikaheraññikānaṃ kahāpaṇāvabodhanamettha nidassananti. Ñāṇavippayuttasaññāya cettha ākāraggahaṇavasena uppajjanakāle viññāṇaṃ abbohārikaṃ, sesakāle balavaṃ. Ñāṇasampayuttā pana ubhopi tadanugatikā honti. Sabbathāpi pañcavīsatīti sambandho.
+
+9\. **‘‘Terasaññasamānā’’**tyādi tīhi rāsīhi vuttānaṃ saṅgaho.
+
+*Sobhanacetasikavaṇṇanā niṭṭhitā.*
+
+#### Sampayoganayavaṇṇanā
+
+10\. Cittena saha aviyuttā **cittāviyuttā,** cetasikāti vuttaṃ hoti. Uppajjatīti uppādo, cittameva uppādo **cittuppādo**. Aññattha pana sasampayuttaṃ cittaṃ cittuppādoti vuccati ‘‘uppajjati cittaṃ etenāti uppādo, dhammasamūho, cittañca taṃ uppādo cāti cittuppādo’’ti katvā. Samāhāradvandepi hi pulliṅgaṃ katthaci saddavidū icchanti. Tesaṃ cittāviyuttānaṃ cittuppādesu paccekaṃ sampayogo ito paraṃ yathāyogaṃ pavuccatīti sambandho.
+
+#### Aññasamānacetasikasampayoganayavaṇṇanā
+
+13\. Sabhāvena avitakkattā dvipañcaviññāṇāni vajjitāni etehi, tehi vā etāni vajjitānīti **dvipañcaviññāṇavajjitāni,** catucattālīsa kāmāvacaracittāni. Tesu ceva ekādasasu paṭhamajjhānacittesu ca vitakko jāyati sesānaṃ bhāvanābalena avitakkattāti adhippāyo.
+
+14\. **Tesu ceva** pañcapaññāsasavitakkacittesu, ekādasasu dutiyajjhānacittesu cāti chasaṭṭhicittesu vicāro jāyati.
+
+15\. Dvipañcaviññāṇehi, vicikicchāsahagatena cāti ekādasahi vajjitesu aṭṭhasattaticittesu adhimokkho jāyati.
+
+16\. Pañcadvārāvajjanena, dvipañcaviññāṇehi, sampaṭicchanadvayena, santīraṇattayena cāti soḷasahi vajjitesu tesattatiyā cittesu vīriyaṃ jāyati.
+
+17\. Domanassasahagatehidvīhi, upekkhāsahagatehi pañcapaññāsacittehi, kāyaviññāṇadvayena, ekādasahi catutthajjhānehi cāti sattaticittehi vajjitesu ekapaññāsacittesu pīti jāyati.
+
+18\. Ahetukehi aṭṭhārasahi, momūhehi dvīhi cāti vīsatiyā cittehi vajjitesu ekūnasattaticittesu chando jāyati.
+
+19\. **Te panā**ti pakiṇṇakavivajjitā taṃsahagatā ca. **Yathākkama**nti vitakkādichapakiṇṇakavajjitataṃsahitakamānurūpato. **‘‘Chasaṭṭhi pañcapaññāsā’’**tyādi ekavīsasatagaṇanavasena, ekūnanavutigaṇanavasena ca yathārahaṃ yojetabbaṃ.
+
+*Aññasamānacetasikasampayoganayavaṇṇanā niṭṭhitā.*
+
+#### Akusalacetasikasampayoganayavaṇṇanā
+
+20\. ‘‘Sabbākusalasādhāraṇā’’ti vatvā tadeva samatthetuṃ **‘‘sabbesupī’’**tyādi vuttaṃ. Yo hi koci pāṇātipātādīsu paṭipajjati, so sabbopi mohena tattha anādīnavadassāvī ahirikena tato ajigucchanto, anottappena anottappanto, uddhaccena avūpasanto ca hoti, tasmā te sabbākusalesu upalabbhanti.
+
+21\. **Lobhasahagatacittesvevā**ti **eva**-kāro adhikāratthāyapi hotīti ‘‘diṭṭhisahagatacittesū’’tiādīsupi avadhāraṇaṃ daṭṭhabbaṃ. Sakkāyādīsu hi abhinivisantassa tattha mamāyanasambhavato diṭṭhi lobhasahagatacittesveva labbhati. Mānopi ahaṃmānavasena pavattanato diṭṭhisadisova pavattatīti diṭṭhiyā saha ekacittuppādena pavattati kesarasīho viya aparena tathāvidhena saha ekaguhāyaṃ, na cāpi dosamūlādīsu uppajjati attasinehasannissayabhāvena ekantalobhapadaṭṭhānattāti so diṭṭhivippayuttesveva labbhati.
+
+24\. Tathā parasampattiṃ usūyantassa, attasampattiyā ca parehi sādhāraṇabhāvaṃ anicchantassa, katākataduccaritasucarite anusocantassa ca tattha tattha paṭihananavaseneva pavattanato issāmacchariyakukkuccāni paṭighacittesveva.
+
+25\. Akammaññatāpakatikassa tathā sabhāvatikkhesu asaṅkhārikesu pavattanāyogato thinamiddhaṃ sasaṅkhārikesveva labbhati.
+
+27\. Sabbāpuññesveva **cattāro** cetasikā gatā, lobhamūleyeva yathāsambhavaṃ tayo gatā, dosamūlesveva dvīsu cattāro gatā, tathā sasaṅkhāreyeva dvayanti yojanā. **Vicikicchā vicikicchācitte cā**ti **ca**-saddo avadhāraṇe. Vicikicchā vicikicchācitteyevāti sambandho.
+
+*Akusalacetasikasampayoganayavaṇṇanā niṭṭhitā.*
+
+#### Sobhanacetasikasampayoganayavaṇṇanā
+
+29\. Lokuttaracittesu pādakajjhānādivasena kadāci sammāsaṅkappaviraho siyā, na pana viratīnaṃ abhāvo maggassa kāyaduccaritādīnaṃ samucchedavasena, phalassa ca tadanukūlavasena pavattanatoti vuttaṃ **‘‘viratiyo panā’’**tyādi. **Sabbathāpī**ti sabbehipi taṃtaṃduccaritadurājīvānaṃ vidhamanavasappavattehi ākārehi. Na hi etāsaṃ lokiyesu viya lokuttaresupi musāvādādīnaṃ visuṃ visuṃ pahānavasena pavatti hoti sabbesameva duccaritadurājīvānaṃ tena tena maggena kesañci sabbaso, kesañci apāyagamanīyādiavatthāya pahānavasena ekakkhaṇe samucchindanato. Nanu cāyamattho **‘‘ekatovā’’**ti imināva siddhoti? Taṃ na, tissannaṃ ekatovuttiparidīpanamattena catubbidhavacīduccaritādīnaṃ paṭipakkhākārappavattiyā adīpitattā. Keci pana imamatthaṃ asallakkhetvāva ‘‘‘sabbathāpī’ti idaṃ atiritta’’nti vadanti, tattha tesaṃ aññāṇameva kāraṇaṃ. **‘‘Niyatā’’**ti imināpi lokiyesu viya kadāci sambhavaṃ nivāreti. Tathā hetā lokiyesu yevāpanakavasena desitā, idha pana sarūpeneva. **Kāmāvacarakusalesvevā**ti avadhāraṇena kāmāvacaravipākakiriyesu mahaggatesu ca sambhavaṃ nivāreti. Tathā ceva upari vakkhati. **Kadācī**ti musāvādādiekekaduccaritehi paṭiviramaṇakāle. Kadāci uppajjantāpi na ekato uppajjanti vītikkamitabbavatthusaṅkhātānaṃ attano ārammaṇānaṃ sambhavāpekkhattāti vuttaṃ **‘‘visuṃ visu’’**nti.
+
+30\. Appanāppattānaṃ appamaññānaṃ na kadāci somanassarahitā pavatti atthīti **‘‘pañcama…pe… cittesu cā’’**ti vuttaṃ. Vinīvaraṇāditāya mahattaṃ gatāni, mahantehi vā jhāyīhi gatāni pattānīti **mahaggatāni. Nānā hutvā**ti bhinnārammaṇattā attano ārammaṇabhūtānaṃ dukkhitasukhitasattānaṃ āpāthagamanāpekkhatāya visuṃ visuṃ hutvā. **Etthā**ti imesu kāmāvacarakusalacittesu, karuṇāmuditābhāvanākāle appanāvīthito pubbe paricayavasena upekkhāsahagatacittehipi parikammaṃ hoti, yathā taṃ paguṇaganthaṃ sajjhāyantassa kadāci aññavihitassapi sajjhāyanaṃ, yathā ca paguṇavipassanāya saṅkhāre sammasantassa kadāci paricayabalena ñāṇavippayuttacittehipi sammasananti upekkhāsahagatakāmāvacaresu karuṇāmuditānaṃ asambhavavādo kecivādo kato. Appanāvīthiyaṃ pana tāsaṃ ekantato somanassasahagatesveva sambhavo daṭṭhabbo bhinnajātikassa viya bhinnavedanassapi āsevanapaccayābhāvato.
+
+32\. **Tayo soḷasacittesū**ti sammāvācādayo tayo dhammā aṭṭhalokuttarakāmāvacarakusalavasena soḷasacittesu jāyanti.
+
+33\. Evaṃ niyatāniyatasampayogavasena vuttesu aniyatadhamme ekato dassetvā sesānaṃ niyatabhāvaṃ dīpetuṃ **‘‘issāmaccherā’’**tyādi vuttaṃ. Issāmaccherakukkuccaviratikaruṇādayo nānā kadāci jāyanti, māno ca kadāci ‘‘seyyohamasmī’’tyādivasappavattiyaṃ jāyati. Thinamiddhaṃ **tathā** kadāci akammaññatāvasappavattiyaṃ **saha** aññamaññaṃ avippayogivasena jāyatīti yojanā. Atha vā **māno cā**ti ettha **ca**-saddaṃ ‘‘sahā’’ti etthāpi yojetvā thinamiddhaṃ **tathā kadāci saha** ca sasaṅkhārikapaṭighe, diṭṭhigatavippayuttasasaṅkhārikesu ca issāmacchariyakukkuccehi, mānena ca saddhiṃ, **kadāci** taditarasasaṅkhārikacittasampayogakāle, taṃsampayogakālepi vā **nānā** ca jāyatīti yojanā daṭṭhabbā. Apare pana ācariyā ‘‘māno ca thinamiddhañca tathā kadāci nānā kadāci saha ca jāyatī’’ti ettakameva yojesuṃ.
+
+34\. **Sesā**ti yathāvuttehi ekādasahi aniyatehi itare ekacattālīsa. Keci pana ‘‘yathāvuttehi aniyatayevāpanakehi sesā niyatayevāpanakā’’ti vaṇṇenti, taṃ tesaṃ matimattaṃ, idha yevāpanakanāmena kesañci anuddhaṭattā. Kevalañhettha niyatāniyatavasena cittuppādesu yathārahaṃ labbhamānacetasikamattasandassanaṃ ācariyena kataṃ, na yevāpanakanāmena keci uddhaṭāti.
+
+Evaṃ tāva ‘‘phassādīsu ayaṃ dhammo ettakesu cittesu upalabbhatī’’ti cittaparicchedavasena sampayogaṃ dassetvā idāni ‘‘imasmiṃ cittuppāde ettakā cetasikā’’ti cetasikarāsiparicchedavasena saṅgahaṃ dassetuṃ **‘‘saṅgahañcā’’**tyādi vuttaṃ.
+
+*Sobhanacetasikasampayoganayavaṇṇanā niṭṭhitā.*
+
+*Sampayoganayavaṇṇanā niṭṭhitā.*
+
+#### Saṅgahanayavaṇṇanā
+
+35\. **‘‘Chattiṃsā’’**tyādi tattha tattha yathārahaṃ labbhamānakadhammavasena gaṇanasaṅgaho.
+
+36\. Paṭhamajjhāne niyuttāni cittāni, taṃ vā etesaṃ atthīti **paṭhamajjhānikacittāni**. Appamaññānaṃ sattārammaṇattā, lokuttarānañca nibbānārammaṇattā vuttaṃ **‘‘appamaññāvajjitā’’**ti. **‘‘Tathā’’**ti iminā aññasamānā, appamaññāvajjitā sobhanacetasikā ca saṅgahaṃ gacchantīti ākaḍḍhati. **Upekkhāsahagatā**ti vitakkavicārapītisukhavajjā sukhaṭṭhānaṃ paviṭṭhaupekkhāya sahagatā. **Pañcakajjhānavasenā**ti vitakkavicāre visuṃ visuṃ atikkamitvā bhāventassa nātitikkhañāṇassa vasena desitassa jhānapañcakassa vasena. Te pana ekato atikkamitvā bhāventassa tikkhañāṇassa vasena desitacatukkajjhānavasena dutiyajjhānikesu vitakkavicāravajjitānaṃ sambhavato catudhā eva saṅgaho hotīti adhippāyo.
+
+37\. **Tettiṃsadvayaṃ** catutthapañcamajjhānacittesu.
+
+#### Mahaggatacittasaṅgahanayavaṇṇanā
+
+38\. **Tīsū**ti kusalavipākakiriyavasena tividhesu sīlavisuddhivasena suvisodhitakāyavacīpayogassa kevalaṃ cittasamādhānamattena mahaggatajjhānāni pavattanti, na pana kāyavacīkammānaṃ visodhanavasena, nāpi duccaritadurājīvānaṃ samucchindanapaṭippassambhanavasenāti vuttaṃ **‘‘virativajjitā’’**ti. **Paccekamevā**ti visuṃ visuṃyeva. **Pannarasasū**ti rūpāvacaravasena tīsu, āruppavasena dvādasasūti pannarasasu. **Appamaññāyo na labbhantī**ti ettha kāraṇaṃ vuttameva.
+
+*Mahaggatacittasaṅgahanayavaṇṇanā niṭṭhitā.*
+
+#### Kāmāvacarasobhanacittasaṅgahanayavaṇṇanā
+
+40\. **Paccekamevā**ti ekekāyeva. Appamaññānaṃ hi sattārammaṇattā, viratīnañca vītakkamitabbavatthuvisayattā natthi tāsaṃ ekacittuppāde sambhavoti lokiyaviratīnaṃ ekantakusalasabhāvattā natthi abyākatesu sambhavoti vuttaṃ **‘‘virativajjitā’’**ti. Tenāha ‘‘pañca sikkhāpadā kusalāyevā’’ti (vibha. 715). Itarathā saddhāsatiādayo viya ‘‘siyā kusalā, siyā abyākatā’’ti vadeyya. Phalassa pana maggapaṭibimbabhūtattā, duccaritadurājīvānaṃ paṭippassambhanato ca na lokuttaraviratīnaṃ ekantakusalatā yuttāti tāsaṃ tattha aggahaṇaṃ. Kāmāvacaravipākānampi ekantaparittārammaṇattā, appamaññānañca sattārammaṇattā, viratīnampi ekantakusalattā vuttaṃ **‘‘appamaññāvirativajjitā’’**ti.
+
+Nanu ca paññattādiārammaṇampi kāmāvacarakusalaṃ hotīti tassa vipākenapi kusalasadisārammaṇena bhavitabbaṃ yathā taṃ mahaggatalokuttaravipākehīti? Nayidamevaṃ, kāmataṇhādhīnassa phalabhūtattā. Yathā hi dāsiyā putto mātarā icchitaṃ kātuṃ asakkonto sāmikeneva icchiticchitaṃ karoti, evaṃ kāmataṇhāyattatāya dāsisadisassa kāmāvacarakammassa vipākabhūtaṃ cittaṃ tena gahitārammaṇaṃ aggahetvā kāmataṇhārammaṇameva gaṇhātīti. **Dvādasadhā**ti kusalavipākakiriyabhedesu paccekaṃ cattāro cattāro dukāti katvā tīsu dvādasadhā.
+
+42\. Idāni imesu paṭhamajjhānikādīhi dutiyajjhānikādīnaṃ bhedakaradhamme dassetuṃ **‘‘anuttare jhānadhammā’’**tyādi vuttaṃ. **Anuttare** citte vitakkavicārapītisukhavasena **jhānadhammā visesakā** bhedakā. **Majjhime** mahaggate appamaññā, jhānadhammā ca. **Parittesu** kāmāvacaresu viratī, ñāṇapītī ca appamaññā ca visesakā, tattha **viratī** kusalehi vipākakiriyānaṃ visesakā, **appamaññā** kusalakiriyehi vipākānaṃ, **ñāṇapītī** pana tīsu paṭhamayugaḷādīhi dutiyayugaḷādīnanti daṭṭhabbaṃ.
+
+*Kāmāvacarasobhanacittasaṅgahanayavaṇṇanā niṭṭhitā.*
+
+#### Akusalacittasaṅgahanayavaṇṇanā
+
+44\. **Dutiye asaṅkhārike**ti diṭṭhivippayutte asaṅkhārike lobhamānena tatheva aññasamānā, akusalasādhāraṇā ca ekūnavīsati dhammāti sambandho.
+
+45\. **Tatiye**ti upekkhāsahagatadiṭṭhisampayutte asaṅkhārike.
+
+46\. **Catutthe**ti diṭṭhivippayutte asaṅkhārike.
+
+47\. **Issāmacchariyakukkuccāni panettha paccekameva yojetabbāni** bhinnārammaṇattāyevāti adhippāyo.
+
+50\. Adhimokkhassa nicchayākārappavattito dveḷhakasabhāve vicikicchācitte sambhavo natthīti **‘‘adhimokkhavirahitā’’**ti vuttaṃ.
+
+51\. Ekūnavīsati paṭhamadutiyaasaṅkhārikesu, aṭṭhārasa tatiyacatutthaasaṅkhārikesu, vīsa pañcame asaṅkhārike, ekavīsa paṭhamadutiyasasaṅkhārikesu, vīsati tatiyacatutthasasaṅkhārikesu, dvāvīsa pañcame sasaṅkhārike, pannarasa momūhadvayeti evaṃ akusale sattadhā ṭhitāti yojanā.
+
+52\. **Sādhāraṇā**ti akusalānaṃ sabbesameva sādhāraṇabhūtā **cattāro samānā ca** chandapītiadhimokkhavajjitā aññasamānā apare dasāti ete cuddasa dhammā sabbākusalayoginoti pavuccantīti yojanā.
+
+*Akusalacittasaṅgahanayavaṇṇanā niṭṭhitā.*
+
+#### Ahetukacittasaṅgahanayavaṇṇanā
+
+54\. **‘‘Tathā’’**ti iminā aññasamāne paccāmasati.
+
+56\. Manoviññāṇadhātuyā viya visiṭṭhamananakiccāyogato mananamattā dhātūti **manodhātu. Ahetukapaṭisandhiyugaḷe**ti upekkhāsantīraṇadvaye.
+
+58\. Dvādasa hasanacitte, ekādasa voṭṭhabbanasukhasantīraṇesu, dasa manodhātuttikāhetukapaṭisandhiyugaḷavasena pañcasu, satta dvipañcaviññāṇesūti aṭṭhārasāhetukesu cittuppādesu saṅgaho catubbidho hotīti yojanā.
+
+59\. **Tettiṃsavidhasaṅgaho**ti anuttare pañca, tathā mahaggate, kāmāvacarasobhane dvādasa, akusale satta, ahetuke cattāroti tettiṃsavidhasaṅgaho.
+
+60\. **Itthaṃ** yathāvuttanayena **cittāviyuttānaṃ** cetasikānaṃ cittaparicchedavasena vuttaṃ **sampayogañca** cetasikarāsiparicchedavasena vuttaṃ **saṅgahañca** ñatvā **yathāyogaṃ cittena samaṃ bhedaṃ uddise** ‘‘sabbacittasādhāraṇā tāva satta ekūnanavuticittesu uppajjanato paccekaṃ ekūnanavutividhā, pakiṇṇakesu vitakko pañcapaññāsacittesu uppajjanato pañcapaññāsavidho’’tyādinā katheyyāti attho.
+
+*Ahetukacittasaṅgahanayavaṇṇanā niṭṭhitā.*
+
+*Iti abhidhammatthavibhāviniyā nāma abhidhammatthasaṅgahavaṇṇanāya*
+
+*Cetasikaparicchedavaṇṇanā niṭṭhitā.*
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀮𑀓𑁆𑀔𑀡𑀯𑀡𑁆𑀡𑀦𑀸
+
+1\. 𑀏𑀯𑀁 𑀢𑀸𑀯 𑀘𑀺𑀢𑁆𑀢𑀁 𑀪𑀽𑀫𑀺𑀚𑀸𑀢𑀺𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀲𑀗𑁆𑀔𑀸𑀭𑀛𑀸𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑀫𑀕𑁆𑀕𑀪𑁂𑀤𑁂𑀦 𑀬𑀣𑀸𑀭𑀳𑀁 𑀯𑀺𑀪𑀚𑀺𑀢𑁆𑀯𑀸 𑀇𑀤𑀸𑀦𑀺 𑀘𑁂𑀢𑀲𑀺𑀓𑀯𑀺𑀪𑀸𑀕𑀲𑁆𑀲 𑀅𑀦𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀢𑁆𑀢𑀸 𑀧𑀞𑀫𑀁 𑀢𑀸𑀯 𑀘𑀢𑀼𑀩𑁆𑀩𑀺𑀥𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀮𑀓𑁆𑀔𑀡𑀲𑀦𑁆𑀤𑀲𑁆𑀲𑀦𑀯𑀲𑁂𑀦 𑀘𑁂𑀢𑀲𑀺𑀓𑀮𑀓𑁆𑀔𑀡𑀁 𑀞𑀧𑁂𑀢𑁆𑀯𑀸, 𑀢𑀤𑀦𑀦𑁆𑀢𑀭𑀁 𑀅𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑀅𑀓𑀼𑀲𑀮𑀲𑁄𑀪𑀦𑀯𑀲𑁂𑀦 𑀢𑀻𑀳𑀺 𑀭𑀸𑀲𑀻𑀳𑀺 𑀘𑁂𑀢𑀲𑀺𑀓𑀥𑀫𑁆𑀫𑁂 𑀉𑀤𑁆𑀤𑀺𑀲𑀺𑀢𑁆𑀯𑀸, 𑀢𑁂𑀲𑀁 𑀲𑁄𑀴𑀲𑀳𑀸𑀓𑀸𑀭𑁂𑀳𑀺 𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀁, 𑀢𑁂𑀢𑁆𑀢𑀺𑀁𑀲𑀯𑀺𑀥𑁂𑀦 𑀲𑀗𑁆𑀕𑀳𑀜𑁆𑀘 𑀤𑀲𑁆𑀲𑁂𑀢𑀼𑀁 **‘‘𑀏𑀓𑀼𑀧𑁆𑀧𑀸𑀤𑀦𑀺𑀭𑁄𑀥𑀸 𑀘𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺 𑀆𑀭𑀤𑁆𑀥𑀁. 𑀘𑀺𑀢𑁆𑀢𑁂𑀦 𑀲𑀳 𑀏𑀓𑀢𑁄 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀘 𑀦𑀺𑀭𑁄𑀥𑁄 𑀘 𑀬𑁂𑀲𑀁 𑀢𑁂 **𑀏𑀓𑀼𑀧𑁆𑀧𑀸𑀤𑀦𑀺𑀭𑁄𑀥𑀸**. 𑀏𑀓𑀁 𑀆𑀮𑀫𑁆𑀩𑀡𑀜𑁆𑀘 𑀯𑀢𑁆𑀣𑀼 𑀘 𑀬𑁂𑀲𑀁 𑀢𑁂 **𑀏𑀓𑀸𑀮𑀫𑁆𑀩𑀡𑀯𑀢𑁆𑀣𑀼𑀓𑀸**. 𑀏𑀯𑀁 𑀘𑀢𑀽𑀳𑀺 𑀮𑀓𑁆𑀔𑀡𑁂𑀳𑀺 **𑀘𑁂𑀢𑁄𑀬𑀼𑀢𑁆𑀢𑀸** 𑀘𑀺𑀢𑁆𑀢𑁂𑀦 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀤𑁆𑀯𑀺𑀧𑀜𑁆𑀜𑀸𑀲 𑀮𑀓𑁆𑀔𑀡𑀸 𑀥𑀸𑀭𑀡𑀢𑁄 **𑀥𑀫𑁆𑀫𑀸** 𑀦𑀺𑀬𑀢𑀬𑁄𑀕𑀺𑀦𑁄, 𑀅𑀦𑀺𑀬𑀢𑀬𑁄𑀕𑀺𑀦𑁄 𑀘 𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀫𑀢𑀸.
+
+𑀢𑀢𑁆𑀣 𑀬𑀤𑀺 𑀏𑀓𑀼𑀧𑁆𑀧𑀸𑀤𑀫𑀢𑁆𑀢𑁂𑀦𑁂𑀯 𑀘𑁂𑀢𑁄𑀬𑀼𑀢𑁆𑀢𑀸𑀢𑀺 𑀅𑀥𑀺𑀧𑁆𑀧𑁂𑀢𑀸, 𑀢𑀤𑀸 𑀘𑀺𑀢𑁆𑀢𑁂𑀦 𑀲𑀳 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀫𑀸𑀦𑀸𑀦𑀁 𑀭𑀽𑀧𑀥𑀫𑁆𑀫𑀸𑀦𑀫𑁆𑀧𑀺 𑀘𑁂𑀢𑁄𑀬𑀼𑀢𑁆𑀢𑀢𑀸 𑀆𑀧𑀚𑁆𑀚𑁂𑀬𑁆𑀬𑀸𑀢𑀺 𑀏𑀓𑀦𑀺𑀭𑁄𑀥𑀕𑁆𑀕𑀳𑀡𑀁. 𑀏𑀯𑀫𑁆𑀧𑀺 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄 𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀤𑁆𑀯𑀬𑀲𑁆𑀲 𑀧𑀲𑀗𑁆𑀕𑁄 𑀦𑀲𑀓𑁆𑀓𑀸 𑀦𑀺𑀯𑀸𑀭𑁂𑀢𑀼𑀁, 𑀢𑀣𑀸 ‘‘𑀏𑀓𑀢𑁄 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀯𑀸 𑀦𑀺𑀭𑁄𑀥𑁄 𑀯𑀸 𑀏𑀢𑁂𑀲𑀦𑁆𑀢𑀺 𑀏𑀓𑀼𑀧𑁆𑀧𑀸𑀤𑀦𑀺𑀭𑁄𑀥𑀸’’𑀢𑀺 𑀧𑀭𑀺𑀓𑀧𑁆𑀧𑁂𑀦𑁆𑀢𑀲𑁆𑀲 𑀧𑀼𑀭𑁂𑀢𑀭𑀫𑀼𑀧𑁆𑀧𑀚𑁆𑀚𑀺𑀢𑁆𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀪𑀗𑁆𑀕𑀓𑁆𑀔𑀡𑁂 𑀦𑀺𑀭𑀼𑀚𑁆𑀛𑀫𑀸𑀦𑀸𑀦𑀫𑁆𑀧𑀺 𑀭𑀽𑀧𑀥𑀫𑁆𑀫𑀸𑀦𑀦𑁆𑀢𑀺 𑀏𑀓𑀸𑀮𑀫𑁆𑀩𑀡𑀕𑁆𑀕𑀳𑀡𑀁. 𑀬𑁂 𑀏𑀯𑀁 𑀢𑀺𑀯𑀺𑀥𑀮𑀓𑁆𑀔𑀡𑀸, 𑀢𑁂 𑀦𑀺𑀬𑀫𑀢𑁄 𑀏𑀓𑀯𑀢𑁆𑀣𑀼𑀬𑁂𑀯𑀸𑀢𑀺𑀤𑀲𑁆𑀲𑀦𑀢𑁆𑀣𑀁 𑀏𑀓𑀯𑀢𑁆𑀣𑀼𑀓𑀕𑁆𑀕𑀳𑀡𑀦𑁆𑀢𑀺 𑀅𑀮𑀫𑀢𑀺𑀧𑁆𑀧𑀧𑀜𑁆𑀘𑁂𑀦.
+
+*𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀮𑀓𑁆𑀔𑀡𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+#### 𑀅𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑀘𑁂𑀢𑀲𑀺𑀓𑀯𑀡𑁆𑀡𑀦𑀸
+
+2\. **𑀓𑀣**𑀦𑁆𑀢𑀺 𑀲𑀭𑀽𑀧𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀸𑀓𑀸𑀭𑀸𑀦𑀁 𑀓𑀣𑁂𑀢𑀼𑀓𑀫𑁆𑀬𑀢𑀸𑀧𑀼𑀘𑁆𑀙𑀸. 𑀨𑀼𑀲𑀢𑀻𑀢𑀺 **𑀨𑀲𑁆𑀲𑁄** (𑀥. 𑀲. 𑀅𑀝𑁆𑀞. 1 𑀥𑀫𑁆𑀫𑀼𑀤𑁂𑀲𑀯𑀸𑀭𑀨𑀲𑁆𑀲𑀧𑀜𑁆𑀘𑀫𑀓𑀭𑀸𑀲𑀺𑀯𑀡𑁆𑀡𑀦𑀸), 𑀲𑁆𑀯𑀸𑀬𑀁 𑀨𑀼𑀲𑀦𑀮𑀓𑁆𑀔𑀡𑁄. 𑀅𑀬𑀜𑁆𑀳𑀺 𑀅𑀭𑀽𑀧𑀥𑀫𑁆𑀫𑁄𑀧𑀺 𑀲𑀫𑀸𑀦𑁄 𑀆𑀭𑀫𑁆𑀫𑀡𑁂 𑀨𑀼𑀲𑀦𑀸𑀓𑀸𑀭𑁂𑀦𑁂𑀯 𑀧𑀯𑀢𑁆𑀢𑀢𑀺, 𑀲𑀸 𑀘𑀲𑁆𑀲 𑀨𑀼𑀲𑀦𑀸𑀓𑀸𑀭𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺 𑀅𑀫𑁆𑀩𑀺𑀮𑀔𑀸𑀤𑀓𑀸𑀤𑀻𑀦𑀁 𑀧𑀲𑁆𑀲𑀦𑁆𑀢𑀲𑁆𑀲 𑀧𑀭𑀲𑁆𑀲 𑀔𑁂𑀴𑀼𑀧𑁆𑀧𑀸𑀤𑀸𑀤𑀺 𑀯𑀺𑀬 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀸. 𑀯𑁂𑀤𑀬𑀢𑀺 𑀆𑀭𑀫𑁆𑀫𑀡𑀭𑀲𑀁 𑀅𑀦𑀼𑀪𑀯𑀢𑀻𑀢𑀺 **𑀯𑁂𑀤𑀦𑀸,** 𑀲𑀸 𑀯𑁂𑀤𑀬𑀺𑀢𑀮𑀓𑁆𑀔𑀡𑀸. 𑀆𑀭𑀫𑁆𑀫𑀡𑀭𑀲𑀸𑀦𑀼𑀪𑀯𑀦𑀜𑁆𑀳𑀺 𑀧𑀢𑁆𑀯𑀸 𑀲𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀥𑀫𑁆𑀫𑀸 𑀏𑀓𑀤𑁂𑀲𑀫𑀢𑁆𑀢𑁂𑀦𑁂𑀯 𑀭𑀲𑀁 𑀅𑀦𑀼𑀪𑀯𑀦𑁆𑀢𑀺, 𑀏𑀓𑀁𑀲𑀢𑁄 𑀧𑀦 𑀇𑀲𑁆𑀲𑀭𑀯𑀢𑀸𑀬 𑀯𑁂𑀤𑀦𑀸𑀯 𑀅𑀦𑀼𑀪𑀯𑀢𑀺. 𑀢𑀣𑀸 𑀳𑁂𑀲𑀸 ‘‘𑀲𑀼𑀪𑁄𑀚𑀦𑀭𑀲𑀸𑀦𑀼𑀪𑀯𑀦𑀓𑀭𑀸𑀚𑀸 𑀯𑀺𑀬𑀸’’𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀸. 𑀲𑀼𑀔𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀧𑀦𑀲𑁆𑀲𑀸 𑀪𑁂𑀤𑀁 𑀲𑀬𑀫𑁂𑀯 𑀯𑀓𑁆𑀔𑀢𑀺. 𑀦𑀻𑀮𑀸𑀤𑀺𑀪𑁂𑀤𑀁 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 𑀲𑀜𑁆𑀚𑀸𑀦𑀸𑀢𑀺 𑀲𑀜𑁆𑀜𑀁 𑀓𑀢𑁆𑀯𑀸 𑀚𑀸𑀦𑀸𑀢𑀻𑀢𑀺 **𑀲𑀜𑁆𑀜𑀸,** 𑀲𑀸 𑀲𑀜𑁆𑀚𑀸𑀦𑀦𑀮𑀓𑁆𑀔𑀡𑀸. 𑀲𑀸 𑀳𑀺 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀫𑀸𑀦𑀸 𑀤𑀸𑀭𑀼𑀆𑀤𑀻𑀲𑀼 𑀯𑀟𑁆𑀠𑀓𑀺𑀆𑀤𑀻𑀦𑀁 𑀲𑀜𑁆𑀜𑀸𑀡𑀓𑀭𑀡𑀁 𑀯𑀺𑀬 𑀧𑀘𑁆𑀙𑀸 𑀲𑀜𑁆𑀚𑀸𑀦𑀦𑀲𑁆𑀲 𑀓𑀸𑀭𑀡𑀪𑀽𑀢𑀁 𑀆𑀓𑀸𑀭𑀁 𑀕𑀳𑁂𑀢𑁆𑀯𑀸 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀢𑀺. 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀓𑀸𑀭𑀺𑀓𑀸𑀬 𑀢𑀸𑀯𑁂𑀢𑀁 𑀬𑀼𑀚𑁆𑀚𑀢𑀺, 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑁂𑀦 𑀲𑀜𑁆𑀚𑀸𑀦𑀦𑁆𑀢𑀺𑀬𑀸 𑀧𑀦 𑀓𑀣𑀦𑁆𑀢𑀺? 𑀲𑀸𑀧𑀺 𑀧𑀼𑀦 𑀅𑀧𑀭𑀸𑀬 𑀲𑀜𑁆𑀜𑀸𑀬 𑀲𑀜𑁆𑀚𑀸𑀦𑀦𑀲𑁆𑀲 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀓𑀸𑀭𑀁 𑀕𑀳𑁂𑀢𑁆𑀯𑀸 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀢𑀻𑀢𑀺 𑀦 𑀏𑀢𑁆𑀣 𑀓𑁄𑀘𑀺 𑀅𑀲𑀫𑁆𑀪𑀯𑁄.
+
+𑀘𑁂𑀢𑁂𑀢𑀺 𑀅𑀢𑁆𑀢𑀦𑀸 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀥𑀫𑁆𑀫𑁂 𑀆𑀭𑀫𑁆𑀫𑀡𑁂 𑀅𑀪𑀺𑀲𑀦𑁆𑀤𑀳𑀢𑀺, 𑀲𑀗𑁆𑀔𑀢𑀸𑀪𑀺𑀲𑀗𑁆𑀔𑀭𑀡𑁂 𑀯𑀸 𑀩𑁆𑀬𑀸𑀧𑀸𑀭𑀫𑀸𑀧𑀚𑁆𑀚𑀢𑀻𑀢𑀺 **𑀘𑁂𑀢𑀦𑀸**. 𑀢𑀣𑀸 𑀳𑀺 𑀅𑀬𑀫𑁂𑀯 𑀅𑀪𑀺𑀲𑀗𑁆𑀔𑀭𑀡𑁂 𑀧𑀥𑀸𑀦𑀢𑁆𑀢𑀸 𑀯𑀺𑀪𑀗𑁆𑀕𑁂 𑀲𑀼𑀢𑁆𑀢𑀦𑁆𑀢𑀪𑀸𑀚𑀦𑀺𑀬𑁂 𑀲𑀗𑁆𑀔𑀸𑀭𑀓𑁆𑀔𑀦𑁆𑀥𑀁 𑀯𑀺𑀪𑀚𑀦𑁆𑀢𑁂𑀦 ‘‘𑀲𑀗𑁆𑀔𑀢𑀫𑀪𑀺𑀲𑀗𑁆𑀔𑀭𑁄𑀦𑁆𑀢𑀻𑀢𑀺 𑀲𑀗𑁆𑀔𑀸𑀭𑀸’’𑀢𑀺 (𑀲𑀁. 𑀦𑀺. 3.79) 𑀯𑀢𑁆𑀯𑀸 ‘‘𑀘𑀓𑁆𑀔𑀼𑀲𑀫𑁆𑀨𑀲𑁆𑀲𑀚𑀸 𑀘𑁂𑀢𑀦𑀸’’𑀢𑁆𑀬𑀸𑀤𑀺𑀦𑀸 (𑀯𑀺𑀪. 21) 𑀦𑀺𑀤𑁆𑀤𑀺𑀝𑁆𑀞𑀸. 𑀲𑀸 𑀘𑁂𑀢𑀬𑀺𑀢𑀮𑀓𑁆𑀔𑀡𑀸, 𑀚𑁂𑀝𑁆𑀞𑀲𑀺𑀲𑁆𑀲𑀫𑀳𑀸𑀯𑀟𑁆𑀠𑀓𑀺𑀆𑀤𑀬𑁄 𑀯𑀺𑀬 𑀲𑀓𑀺𑀘𑁆𑀘𑀧𑀭𑀓𑀺𑀘𑁆𑀘𑀲𑀸𑀥𑀺𑀓𑀸𑀢𑀺 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀁. **𑀏𑀓𑀕𑁆𑀕𑀢𑀸𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀧𑀻𑀢𑀻𑀦𑀁** 𑀲𑀭𑀽𑀧𑀯𑀺𑀪𑀸𑀯𑀦𑀁 𑀳𑁂𑀝𑁆𑀞𑀸 𑀆𑀕𑀢𑀫𑁂𑀯.
+
+𑀚𑀻𑀯𑀦𑁆𑀢𑀺 𑀢𑁂𑀦 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀥𑀫𑁆𑀫𑀸𑀢𑀺 𑀚𑀻𑀯𑀺𑀢𑀁, 𑀢𑀤𑁂𑀯 𑀲𑀳𑀚𑀸𑀢𑀸𑀦𑀼𑀧𑀸𑀮𑀦𑁂 𑀆𑀥𑀺𑀧𑀘𑁆𑀘𑀬𑁄𑀕𑁂𑀦 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀦𑁆𑀢𑀺 **𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁,** 𑀢𑀁 𑀅𑀦𑀼𑀧𑀸𑀮𑀦𑀮𑀓𑁆𑀔𑀡𑀁 𑀉𑀧𑁆𑀧𑀮𑀸𑀤𑀺𑀅𑀦𑀼𑀧𑀸𑀮𑀓𑀁 𑀉𑀤𑀓𑀁 𑀯𑀺𑀬. 𑀓𑀭𑀡𑀁 𑀓𑀸𑀭𑁄, 𑀫𑀦𑀲𑁆𑀫𑀺𑀁 𑀓𑀸𑀭𑁄 **𑀫𑀦𑀲𑀺𑀓𑀸𑀭𑁄,** 𑀲𑁄 𑀘𑁂𑀢𑀲𑁄 𑀆𑀭𑀫𑁆𑀫𑀡𑁂 𑀲𑀫𑀦𑁆𑀦𑀸𑀳𑀸𑀭𑀮𑀓𑁆𑀔𑀡𑁄. 𑀯𑀺𑀢𑀓𑁆𑀓𑁄 𑀳𑀺 𑀲𑀳𑀚𑀸𑀢𑀥𑀫𑁆𑀫𑀸𑀦𑀁 𑀆𑀭𑀫𑁆𑀫𑀡𑁂 𑀅𑀪𑀺𑀦𑀺𑀭𑁄𑀧𑀦𑀲𑀪𑀸𑀯𑀢𑁆𑀢𑀸 𑀢𑁂 𑀢𑀢𑁆𑀣 𑀧𑀓𑁆𑀔𑀺𑀧𑀦𑁆𑀢𑁄 𑀯𑀺𑀬 𑀳𑁄𑀢𑀺, 𑀘𑁂𑀢𑀦𑀸 𑀅𑀢𑁆𑀢𑀦𑀸 𑀆𑀭𑀫𑁆𑀫𑀡𑀕𑁆𑀕𑀳𑀡𑁂𑀦 𑀬𑀣𑀸𑀭𑀼𑀴𑁆𑀳𑁂 𑀥𑀫𑁆𑀫𑁂𑀧𑀺 𑀢𑀢𑁆𑀣 𑀢𑀢𑁆𑀣 𑀦𑀺𑀬𑁄𑀚𑁂𑀦𑁆𑀢𑀻 𑀩𑀮𑀦𑀸𑀬𑀓𑁄 𑀯𑀺𑀬 𑀳𑁄𑀢𑀺, 𑀫𑀦𑀲𑀺𑀓𑀸𑀭𑁄 𑀢𑁂 𑀆𑀭𑀫𑁆𑀫𑀡𑀸𑀪𑀺𑀫𑀼𑀔𑀁 𑀧𑀬𑁄𑀚𑀦𑀢𑁄 𑀆𑀚𑀸𑀦𑀻𑀬𑀸𑀦𑀁 𑀧𑀬𑁄𑀚𑀦𑀓𑀲𑀸𑀭𑀣𑀺 𑀯𑀺𑀬𑀸𑀢𑀺 𑀅𑀬𑀫𑁂𑀢𑁂𑀲𑀁 𑀯𑀺𑀲𑁂𑀲𑁄. 𑀥𑀫𑁆𑀫𑀸𑀦𑀜𑁆𑀳𑀺 𑀢𑀁 𑀢𑀁 𑀬𑀸𑀣𑀸𑀯𑀲𑀭𑀲𑀮𑀓𑁆𑀔𑀡𑀁 𑀲𑀪𑀸𑀯𑀢𑁄 𑀧𑀝𑀺𑀯𑀺𑀚𑁆𑀛𑀺𑀢𑁆𑀯𑀸 𑀪𑀕𑀯𑀢𑀸 𑀢𑁂 𑀢𑁂 𑀥𑀫𑁆𑀫𑀸 𑀯𑀺𑀪𑀢𑁆𑀢𑀸𑀢𑀺 𑀪𑀕𑀯𑀢𑀺 𑀲𑀤𑁆𑀥𑀸𑀬 ‘‘𑀏𑀯𑀁 𑀯𑀺𑀲𑁂𑀲𑀸 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸’’𑀢𑀺 𑀑𑀓𑀧𑁆𑀧𑁂𑀢𑁆𑀯𑀸 𑀉𑀕𑁆𑀕𑀳𑀡𑀧𑀭𑀺𑀧𑀼𑀘𑁆𑀙𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀢𑁂𑀲𑀁 𑀲𑀪𑀸𑀯𑀲𑀫𑀥𑀺𑀕𑀫𑀸𑀬 𑀬𑁄𑀕𑁄 𑀓𑀭𑀡𑀻𑀬𑁄, 𑀦 𑀧𑀦 𑀢𑀢𑁆𑀣 𑀢𑀢𑁆𑀣 𑀯𑀺𑀧𑁆𑀧𑀝𑀺𑀧𑀚𑁆𑀚𑀦𑁆𑀢𑁂𑀳𑀺 𑀲𑀫𑁆𑀫𑁄𑀳𑁄 𑀆𑀧𑀚𑁆𑀚𑀺𑀢𑀩𑁆𑀩𑁄𑀢𑀺 𑀅𑀬𑀫𑁂𑀢𑁆𑀣 𑀆𑀘𑀭𑀺𑀬𑀸𑀦𑀁 𑀅𑀦𑀼𑀲𑀸𑀲𑀦𑀻. 𑀲𑀩𑁆𑀩𑁂𑀲𑀫𑁆𑀧𑀺 𑀏𑀓𑀽𑀦𑀦𑀯𑀼𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀁 𑀲𑀸𑀥𑀸𑀭𑀡𑀸 𑀦𑀺𑀬𑀫𑀢𑁄 𑀢𑁂𑀲𑀼 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑀢𑁄𑀢𑀺 **𑀲𑀩𑁆𑀩𑀘𑀺𑀢𑁆𑀢𑀲𑀸𑀥𑀸𑀭𑀡𑀸** 𑀦𑀸𑀫.
+
+3\. 𑀅𑀥𑀺𑀫𑀼𑀘𑁆𑀘𑀦𑀁 **𑀅𑀥𑀺𑀫𑁄𑀓𑁆𑀔𑁄,** 𑀲𑁄 𑀲𑀦𑁆𑀦𑀺𑀝𑁆𑀞𑀸𑀦𑀮𑀓𑁆𑀔𑀡𑁄, 𑀆𑀭𑀫𑁆𑀫𑀡𑁂 𑀦𑀺𑀘𑁆𑀘𑀮𑀪𑀸𑀯𑁂𑀦 𑀇𑀦𑁆𑀤𑀔𑀻𑀮𑁄 𑀯𑀺𑀬 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑁄. 𑀯𑀻𑀭𑀸𑀦𑀁 𑀪𑀸𑀯𑁄, 𑀓𑀫𑁆𑀫𑀁, 𑀯𑀺𑀥𑀺𑀦𑀸 𑀈𑀭𑀬𑀺𑀢𑀩𑁆𑀩𑀁 𑀧𑀯𑀢𑁆𑀢𑁂𑀢𑀩𑁆𑀩𑀦𑁆𑀢𑀺 𑀯𑀸 **𑀯𑀻𑀭𑀺𑀬𑀁,** 𑀉𑀲𑁆𑀲𑀸𑀳𑁄, 𑀲𑁄 𑀲𑀳𑀚𑀸𑀢𑀸𑀦𑀁 𑀉𑀧𑀢𑁆𑀣𑀫𑁆𑀪𑀦𑀮𑀓𑁆𑀔𑀡𑁄. 𑀯𑀻𑀭𑀺𑀬𑀯𑀲𑁂𑀦 𑀳𑀺 𑀢𑁂𑀲𑀁 𑀑𑀮𑀻𑀦𑀯𑀼𑀢𑁆𑀢𑀺𑀢𑀸 𑀦 𑀳𑁄𑀢𑀺. 𑀏𑀯𑀜𑁆𑀘 𑀓𑀢𑁆𑀯𑀸 𑀇𑀫𑀲𑁆𑀲 𑀯𑀺𑀢𑀓𑁆𑀓𑀸𑀤𑀻𑀳𑀺 𑀯𑀺𑀲𑁂𑀲𑁄 𑀲𑀼𑀧𑀸𑀓𑀝𑁄 𑀳𑁄𑀢𑀺. 𑀙𑀦𑁆𑀤𑀦𑀁 **𑀙𑀦𑁆𑀤𑁄,** 𑀆𑀭𑀫𑁆𑀫𑀡𑁂𑀦 𑀅𑀢𑁆𑀣𑀺𑀓𑀢𑀸, 𑀲𑁄 𑀓𑀢𑁆𑀢𑀼𑀓𑀸𑀫𑀢𑀸𑀮𑀓𑁆𑀔𑀡𑁄. 𑀢𑀣𑀸 𑀳𑁂𑀲 ‘‘𑀆𑀭𑀫𑁆𑀫𑀡𑀕𑁆𑀕𑀳𑀡𑁂 𑀘𑁂𑀢𑀲𑁄 𑀳𑀢𑁆𑀣𑀧𑁆𑀧𑀲𑀸𑀭𑀡𑀁 𑀯𑀺𑀬𑀸’’𑀢𑀺 (𑀥. 𑀲. 𑀅𑀝𑁆𑀞. 1 𑀬𑁂𑀯𑀸𑀧𑀦𑀓𑀯𑀡𑁆𑀡𑀦𑀸) 𑀯𑀼𑀘𑁆𑀘𑀢𑀺. 𑀤𑀸𑀦𑀯𑀢𑁆𑀣𑀼𑀯𑀺𑀲𑁆𑀲𑀚𑁆𑀚𑀦𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀓𑀸𑀮𑁂𑀧𑀺 𑀘𑁂𑀲 𑀯𑀺𑀲𑁆𑀲𑀚𑁆𑀚𑀺𑀢𑀩𑁆𑀩𑁂𑀦 𑀢𑁂𑀦 𑀅𑀢𑁆𑀣𑀺𑀓𑁄𑀯 𑀔𑀺𑀧𑀺𑀢𑀩𑁆𑀩𑀉𑀲𑀽𑀦𑀁 𑀕𑀳𑀡𑁂 𑀅𑀢𑁆𑀣𑀺𑀓𑁄 𑀇𑀲𑁆𑀲𑀸𑀲𑁄 𑀯𑀺𑀬. 𑀲𑁄𑀪𑀦𑁂𑀲𑀼 𑀢𑀤𑀺𑀢𑀭𑁂𑀲𑀼 𑀘 𑀧𑀓𑀸𑀭𑁂𑀦 𑀓𑀺𑀡𑁆𑀡𑀸 𑀯𑀺𑀧𑁆𑀧𑀓𑀺𑀡𑁆𑀡𑀸𑀢𑀺 **𑀧𑀓𑀺𑀡𑁆𑀡𑀓𑀸**.
+
+4\. 𑀲𑁄𑀪𑀦𑀸𑀧𑁂𑀓𑁆𑀔𑀸𑀬 𑀇𑀢𑀭𑁂, 𑀇𑀢𑀭𑀸𑀧𑁂𑀓𑁆𑀔𑀸𑀬 𑀲𑁄𑀪𑀦𑀸 𑀘 𑀅𑀜𑁆𑀜𑁂 𑀦𑀸𑀫, 𑀢𑁂𑀲𑀁 𑀲𑀫𑀸𑀦𑀸 𑀦 𑀉𑀤𑁆𑀥𑀘𑁆𑀘𑀲𑀤𑁆𑀥𑀸𑀤𑀬𑁄 𑀯𑀺𑀬 𑀅𑀓𑀼𑀲𑀮𑀸𑀤𑀺𑀲𑀪𑀸𑀯𑀸𑀬𑁂𑀯𑀸𑀢𑀺 **𑀅𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑀸**.
+
+*𑀅𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑀘𑁂𑀢𑀲𑀺𑀓𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+#### 𑀅𑀓𑀼𑀲𑀮𑀘𑁂𑀢𑀲𑀺𑀓𑀯𑀡𑁆𑀡𑀦𑀸
+
+5\. 𑀏𑀯𑀁 𑀢𑀸𑀯 𑀲𑀩𑁆𑀩𑀘𑀺𑀢𑁆𑀢𑀲𑀸𑀥𑀸𑀭𑀡𑀯𑀲𑁂𑀦, 𑀧𑀓𑀺𑀡𑁆𑀡𑀓𑀯𑀲𑁂𑀦 𑀘 𑀲𑁄𑀪𑀦𑁂𑀢𑀭𑀲𑀪𑀸𑀯𑁂 𑀢𑁂𑀭𑀲 𑀥𑀫𑁆𑀫𑁂 𑀉𑀤𑁆𑀤𑀺𑀲𑀺𑀢𑁆𑀯𑀸 𑀇𑀤𑀸𑀦𑀺 𑀳𑁂𑀝𑁆𑀞𑀸 𑀘𑀺𑀢𑁆𑀢𑀯𑀺𑀪𑀸𑀕𑁂 𑀦𑀺𑀤𑁆𑀤𑀺𑀝𑁆𑀞𑀸𑀦𑀼𑀓𑁆𑀓𑀫𑁂𑀦 𑀅𑀓𑀼𑀲𑀮𑀥𑀫𑁆𑀫𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑁂 𑀧𑀞𑀫𑀁, 𑀢𑀢𑁄 𑀲𑁄𑀪𑀦𑀥𑀫𑁆𑀫𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑁂 𑀘 𑀤𑀲𑁆𑀲𑁂𑀢𑀼𑀁 **‘‘𑀫𑁄𑀳𑁄’’**𑀢𑁆𑀬𑀸𑀤𑀺 𑀯𑀼𑀢𑁆𑀢𑀁. 𑀅𑀳𑁂𑀢𑀼𑀓𑀸 𑀧𑀦 𑀆𑀯𑁂𑀡𑀺𑀓𑀥𑀫𑁆𑀫𑀸 𑀦𑀢𑁆𑀣𑀻𑀢𑀺 𑀦 𑀢𑁂 𑀯𑀺𑀲𑀼𑀁 𑀯𑀼𑀢𑁆𑀢𑀸. 𑀆𑀭𑀫𑁆𑀫𑀡𑁂 𑀫𑀼𑀬𑁆𑀳𑀢𑀻𑀢𑀺 **𑀫𑁄𑀳𑁄,** 𑀅𑀜𑁆𑀜𑀸𑀡𑀁, 𑀲𑁄 𑀆𑀭𑀫𑁆𑀫𑀡𑀲𑀪𑀸𑀯𑀘𑁆𑀙𑀸𑀤𑀦𑀮𑀓𑁆𑀔𑀡𑁄. 𑀆𑀭𑀫𑁆𑀫𑀡𑀕𑁆𑀕𑀳𑀡𑀯𑀲𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑁄𑀧𑀺 𑀳𑁂𑀲 𑀢𑀲𑁆𑀲 𑀬𑀣𑀸𑀲𑀪𑀸𑀯𑀧𑁆𑀧𑀝𑀺𑀘𑁆𑀙𑀸𑀤𑀦𑀸𑀓𑀆𑀭𑁂𑀦𑁂𑀯 𑀧𑀯𑀢𑁆𑀢𑀢𑀺. 𑀦 𑀳𑀺𑀭𑀻𑀬𑀢𑀺 𑀦 𑀮𑀚𑁆𑀚𑀢𑀻𑀢𑀺 𑀅𑀳𑀺𑀭𑀺𑀓𑁄, 𑀧𑀼𑀕𑁆𑀕𑀮𑁄, 𑀥𑀫𑁆𑀫𑀲𑀫𑀽𑀳𑁄 𑀯𑀸. 𑀅𑀳𑀺𑀭𑀺𑀓𑀲𑁆𑀲 𑀪𑀸𑀯𑁄 𑀅𑀳𑀺𑀭𑀺𑀓𑁆𑀓𑀁, 𑀢𑀤𑁂𑀯 **𑀅𑀳𑀺𑀭𑀺𑀓𑀁**. 𑀦 𑀑𑀢𑁆𑀢𑀧𑁆𑀧𑀢𑀻𑀢𑀺 **𑀅𑀦𑁄𑀢𑁆𑀢𑀧𑁆𑀧𑀁**. 𑀢𑀢𑁆𑀣 𑀕𑀽𑀣𑀢𑁄 𑀕𑀸𑀫𑀲𑀽𑀓𑀭𑁄 𑀯𑀺𑀬 𑀓𑀸𑀬𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀸𑀤𑀺𑀢𑁄 𑀅𑀚𑀺𑀕𑀼𑀘𑁆𑀙𑀦𑀮𑀓𑁆𑀔𑀡𑀁 𑀅𑀳𑀺𑀭𑀺𑀓𑀁, 𑀅𑀕𑁆𑀕𑀺𑀢𑁄 𑀲𑀮𑀪𑁄 𑀯𑀺𑀬 𑀢𑀢𑁄 𑀅𑀦𑀼𑀢𑁆𑀢𑀸𑀲𑀮𑀓𑁆𑀔𑀡𑀁 𑀅𑀦𑁄𑀢𑁆𑀢𑀧𑁆𑀧𑀁. 𑀢𑁂𑀦𑀸𑀳𑀼 𑀧𑁄𑀭𑀸𑀡𑀸 –
+
+‘‘𑀚𑀺𑀕𑀼𑀘𑁆𑀙𑀢𑀺 𑀦𑀸𑀳𑀺𑀭𑀺𑀓𑁄, 𑀧𑀸𑀧𑀸 𑀕𑀽𑀣𑀸𑀯 𑀲𑀽𑀓𑀭𑁄; 
+𑀦 𑀪𑀸𑀬𑀢𑀺 𑀅𑀦𑁄𑀢𑁆𑀢𑀧𑁆𑀧𑀻, 𑀲𑀮𑀪𑁄 𑀯𑀺𑀬 𑀧𑀸𑀯𑀓𑀸’’𑀢𑀺.
+
+𑀉𑀤𑁆𑀥𑀢𑀲𑁆𑀲 𑀪𑀸𑀯𑁄 **𑀉𑀤𑁆𑀥𑀘𑁆𑀘𑀁,** 𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀅𑀯𑀽𑀧𑀲𑀫𑀮𑀓𑁆𑀔𑀡𑀁 𑀧𑀸𑀲𑀸𑀡𑀸𑀪𑀺𑀖𑀸𑀢𑀲𑀫𑀼𑀤𑁆𑀥𑀢𑀪𑀲𑁆𑀫𑀁 𑀯𑀺𑀬. 𑀮𑀼𑀩𑁆𑀪𑀢𑀻𑀢𑀺 **𑀮𑁄𑀪𑁄,** 𑀲𑁄 𑀆𑀭𑀫𑁆𑀫𑀡𑁂 𑀅𑀪𑀺𑀲𑀗𑁆𑀕𑀮𑀓𑁆𑀔𑀡𑁄 𑀫𑀓𑁆𑀓𑀝𑀸𑀮𑁂𑀧𑁄 𑀯𑀺𑀬. 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀆𑀮𑀫𑁆𑀩𑀺𑀢𑀼𑀓𑀸𑀫𑀢𑀸𑀫𑀢𑁆𑀢𑀁 𑀙𑀦𑁆𑀤𑁄, 𑀮𑁄𑀪𑁄 𑀢𑀢𑁆𑀣 𑀅𑀪𑀺𑀕𑀺𑀚𑁆𑀛𑀦𑀦𑁆𑀢𑀺 𑀅𑀬𑀫𑁂𑀢𑁂𑀲𑀁 𑀯𑀺𑀲𑁂𑀲𑁄. ‘‘𑀇𑀤𑀫𑁂𑀯 𑀲𑀘𑁆𑀘𑀁, 𑀫𑁄𑀖𑀫𑀜𑁆𑀜’’𑀦𑁆𑀢𑀺 𑀫𑀺𑀘𑁆𑀙𑀸𑀪𑀺𑀦𑀺𑀯𑁂𑀲𑀮𑀓𑁆𑀔𑀡𑀸 𑀤𑀺𑀝𑁆𑀞𑀺. 𑀜𑀸𑀡𑀜𑁆𑀳𑀺 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 𑀬𑀣𑀸𑀲𑀪𑀸𑀯𑀢𑁄 𑀚𑀸𑀦𑀸𑀢𑀺, 𑀤𑀺𑀝𑁆𑀞𑀺 𑀬𑀣𑀸𑀲𑀪𑀸𑀯𑀁 𑀯𑀺𑀚𑀳𑀺𑀢𑁆𑀯𑀸 𑀅𑀬𑀸𑀣𑀸𑀯𑀢𑁄 𑀕𑀡𑁆𑀳𑀸𑀢𑀻𑀢𑀺 𑀅𑀬𑀫𑁂𑀢𑁂𑀲𑀁 𑀯𑀺𑀲𑁂𑀲𑁄. ‘‘𑀲𑁂𑀬𑁆𑀬𑁄𑀳𑀫𑀲𑁆𑀫𑀻’’𑀢𑁆𑀬𑀸𑀤𑀺𑀦𑀸 𑀫𑀜𑁆𑀜𑀢𑀻𑀢𑀺 **𑀫𑀸𑀦𑁄,** 𑀲𑁄 𑀉𑀡𑁆𑀡𑀢𑀺𑀮𑀓𑁆𑀔𑀡𑁄. 𑀢𑀣𑀸 𑀳𑁂𑀲 ‘‘𑀓𑁂𑀢𑀼𑀓𑀫𑁆𑀬𑀢𑀸𑀧𑀘𑁆𑀘𑀼𑀧𑀝𑁆𑀞𑀸𑀦𑁄’’𑀢𑀺 (𑀥. 𑀲. 𑀅𑀝𑁆𑀞. 400) 𑀯𑀼𑀢𑁆𑀢𑁄. 𑀤𑀼𑀲𑁆𑀲𑀢𑀻𑀢𑀺 **𑀤𑁄𑀲𑁄,** 𑀲𑁄 𑀘𑀡𑁆𑀟𑀺𑀓𑁆𑀓𑀮𑀓𑁆𑀔𑀡𑁄 𑀧𑀳𑀝𑀸𑀲𑀻𑀯𑀺𑀲𑁄 𑀯𑀺𑀬, 𑀇𑀲𑁆𑀲𑀢𑀻𑀢𑀺 **𑀇𑀲𑁆𑀲𑀸,** 𑀲𑀸 𑀧𑀭𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀺𑀉𑀲𑀽𑀬𑀦𑀮𑀓𑁆𑀔𑀡𑀸. 𑀫𑀘𑁆𑀙𑀭𑀲𑁆𑀲 𑀪𑀸𑀯𑁄 **𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁,** ‘‘𑀫𑀸 𑀇𑀤𑀁 𑀅𑀘𑁆𑀙𑀭𑀺𑀬𑀁 𑀅𑀜𑁆𑀜𑁂𑀲𑀁 𑀳𑁄𑀢𑀼, 𑀫𑀬𑁆𑀳𑀫𑁂𑀯 𑀳𑁄𑀢𑀽’’𑀢𑀺 𑀧𑀯𑀢𑁆𑀢𑀁 𑀯𑀸 **𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀁,** 𑀢𑀁 𑀅𑀢𑁆𑀢𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀺𑀦𑀺𑀕𑀽𑀳𑀦𑀮𑀓𑁆𑀔𑀡𑀁. 𑀓𑀼𑀘𑁆𑀙𑀺𑀢𑀁 𑀓𑀢𑀦𑁆𑀢𑀺 𑀓𑀼𑀓𑀢𑀁. 𑀓𑀢𑀸𑀓𑀢𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀲𑀼𑀘𑀭𑀺𑀢𑀁. 𑀅𑀓𑀢𑀫𑁆𑀧𑀺 𑀳𑀺 𑀓𑀼𑀓𑀢’’𑀦𑁆𑀢𑀺 𑀯𑁄𑀳𑀭𑀦𑁆𑀢𑀺 ‘‘𑀬𑀁 𑀫𑀬𑀸 𑀅𑀓𑀢𑀁. 𑀢𑀁 𑀓𑀼𑀓𑀢’’𑀦𑁆𑀢𑀺. 𑀇𑀥 𑀧𑀦 𑀓𑀢𑀸𑀓𑀢𑀁 𑀆𑀭𑀩𑁆𑀪 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑁄 𑀯𑀺𑀧𑁆𑀧𑀝𑀺𑀲𑀸𑀭𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑁄 𑀓𑀼𑀓𑀢𑀁, 𑀢𑀲𑁆𑀲 𑀪𑀸𑀯𑁄 **𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀁,** 𑀢𑀁 𑀓𑀢𑀸𑀓𑀢𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀲𑀼𑀘𑀭𑀺𑀢𑀸𑀦𑀼𑀲𑁄𑀘𑀦𑀮𑀓𑁆𑀔𑀡𑀁. 𑀣𑀺𑀦𑀦𑀁 **𑀣𑀺𑀦𑀁,** 𑀅𑀦𑀼𑀲𑁆𑀲𑀸𑀳𑀦𑀸𑀯𑀲𑀁𑀲𑀻𑀤𑀦𑀯𑀲𑁂𑀦 𑀲𑀁𑀳𑀢𑀪𑀸𑀯𑁄. 𑀫𑀺𑀤𑁆𑀥𑀦𑀁 **𑀫𑀺𑀤𑁆𑀥𑀁,** 𑀯𑀺𑀕𑀢𑀲𑀸𑀫𑀢𑁆𑀣𑀺𑀬𑀢𑀸, 𑀅𑀲𑀢𑁆𑀢𑀺𑀯𑀺𑀖𑀸𑀢𑁄 𑀯𑀸, 𑀢𑀢𑁆𑀣 𑀣𑀺𑀦𑀁 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀅𑀓𑀫𑁆𑀫𑀜𑁆𑀜𑀢𑀸𑀮𑀓𑁆𑀔𑀡𑀁, 𑀫𑀺𑀤𑁆𑀥𑀁 𑀯𑁂𑀤𑀦𑀸𑀤𑀺𑀓𑁆𑀔𑀦𑁆𑀥𑀢𑁆𑀢𑀬𑀲𑁆𑀲𑀸𑀢𑀺 𑀅𑀬𑀫𑁂𑀢𑁂𑀲𑀁 𑀯𑀺𑀲𑁂𑀲𑁄. 𑀢𑀣𑀸 𑀳𑀺 **𑀧𑀸𑀴𑀺𑀬𑀁** (𑀥. 𑀲. 1162-1163) ‘‘𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀣𑀺𑀦𑀁? 𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀅𑀓𑀮𑁆𑀮𑀢𑀸 𑀅𑀓𑀫𑁆𑀫𑀜𑁆𑀜𑀢𑀸. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀫𑀺𑀤𑁆𑀥𑀁? 𑀬𑀸 𑀓𑀸𑀬𑀲𑁆𑀲 𑀅𑀓𑀮𑁆𑀮𑀢𑀸 𑀅𑀓𑀫𑁆𑀫𑀜𑁆𑀜𑀢𑀸’’𑀢𑁆𑀬𑀸𑀤𑀺𑀦𑀸 𑀇𑀫𑁂𑀲𑀁 𑀦𑀺𑀤𑁆𑀤𑁂𑀲𑁄 𑀧𑀯𑀢𑁆𑀢𑁄. 𑀦𑀦𑀼 𑀘 ‘‘𑀓𑀸𑀬𑀲𑁆𑀲𑀸’’𑀢𑀺 𑀯𑀘𑀦𑀢𑁄 𑀭𑀽𑀧𑀓𑀸𑀬𑀲𑁆𑀲𑀧𑀺 𑀅𑀓𑀫𑁆𑀫𑀜𑁆𑀜𑀢𑀸 𑀫𑀺𑀤𑁆𑀥𑀦𑁆𑀢𑀺 𑀢𑀲𑁆𑀲 𑀭𑀽𑀧𑀪𑀸𑀯𑁄𑀧𑀺 𑀆𑀧𑀚𑁆𑀚𑀢𑀻𑀢𑀺? 𑀦𑀸𑀧𑀚𑁆𑀚𑀢𑀺, 𑀢𑀢𑁆𑀣 𑀢𑀢𑁆𑀣 𑀆𑀘𑀭𑀺𑀬𑁂𑀳𑀺 𑀆𑀦𑀻𑀢𑀓𑀸𑀭𑀡𑀯𑀲𑁂𑀦𑁂𑀯𑀲𑁆𑀲 𑀧𑀝𑀺𑀓𑁆𑀔𑀺𑀢𑁆𑀢𑀢𑁆𑀢𑀸. 𑀢𑀣𑀸 𑀳𑀺 𑀫𑀺𑀤𑁆𑀥𑀯𑀸𑀤𑀺𑀫𑀢𑀧𑁆𑀧𑀝𑀺𑀓𑁆𑀔𑁂𑀧𑀦𑀢𑁆𑀣𑀁 𑀢𑁂𑀲𑀁 𑀯𑀸𑀤𑀦𑀺𑀓𑁆𑀔𑁂𑀧𑀧𑀼𑀩𑁆𑀩𑀓𑀁 𑀅𑀝𑁆𑀞𑀓𑀣𑀸𑀤𑀻𑀲𑀼 𑀩𑀳𑀼𑀥𑀸 𑀯𑀺𑀢𑁆𑀣𑀸𑀭𑁂𑀦𑁆𑀢𑀺 𑀆𑀘𑀭𑀺𑀬𑀸. 𑀅𑀬𑀁 𑀧𑀦𑁂𑀢𑁆𑀣 𑀲𑀗𑁆𑀕𑀳𑁄 –
+
+‘‘𑀓𑁂𑀘𑀺 𑀫𑀺𑀤𑁆𑀥𑀫𑁆𑀧𑀺 𑀭𑀽𑀧𑀦𑁆𑀢𑀺, 𑀯𑀤𑀦𑁆𑀢𑁂𑀢𑀁 𑀦 𑀬𑀼𑀚𑁆𑀚𑀢𑀺; 
+𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑁂𑀲𑀼 𑀯𑀼𑀢𑁆𑀢𑀢𑁆𑀢𑀸, 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀸𑀤𑀬𑁄 𑀯𑀺𑀬.
+
+‘‘𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑁂𑀲𑀼 𑀅𑀓𑁆𑀔𑀸𑀢-𑀫𑁂𑀢𑀁 𑀦𑀻𑀯𑀭𑀡𑁂𑀲𑀼 𑀳𑀺; 
+𑀭𑀽𑀧𑀦𑁆𑀢𑀼 𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩-𑀫𑀓𑁆𑀔𑀸𑀢𑀁 𑀤𑀲𑁆𑀲𑀦𑀸𑀤𑀺𑀦𑀸.
+
+‘‘‘𑀦 𑀢𑀼𑀫𑁆𑀳𑀁 𑀪𑀺𑀓𑁆𑀔𑀯𑁂 𑀭𑀽𑀧𑀁, 𑀧𑀚𑀳𑁂𑀣𑀸’𑀢𑀺 𑀧𑀸𑀞𑀢𑁄; 
+𑀧𑀳𑁂𑀬𑁆𑀬𑀪𑀸𑀯𑀮𑁂𑀲𑁄𑀧𑀺, 𑀬𑀢𑁆𑀣 𑀭𑀽𑀧𑀲𑁆𑀲 𑀤𑀺𑀲𑁆𑀲𑀢𑀺.
+
+‘‘𑀢𑀢𑁆𑀣 𑀢𑀩𑁆𑀩𑀺𑀲𑀬𑀘𑁆𑀙𑀦𑁆𑀤-𑀭𑀸𑀕𑀳𑀸𑀦𑀺 𑀧𑀓𑀸𑀲𑀺𑀢𑀸; 
+𑀯𑀼𑀢𑁆𑀢𑀜𑁆𑀳𑀺 𑀢𑀢𑁆𑀣 𑀬𑁄 𑀙𑀦𑁆𑀤-𑀭𑀸𑀕𑀓𑁆𑀔𑁂𑀧𑁄𑀢𑀺𑀆𑀤𑀺𑀓𑀁.
+
+‘‘𑀭𑀽𑀧𑀸𑀭𑀽𑀧𑁂𑀲𑀼 𑀫𑀺𑀤𑁆𑀥𑁂𑀲𑀼, 𑀅𑀭𑀽𑀧𑀁 𑀢𑀢𑁆𑀣 𑀤𑁂𑀲𑀺𑀢𑀁; 
+𑀇𑀢𑀺 𑀘𑁂 𑀦𑀢𑁆𑀣𑀺 𑀢𑀁 𑀢𑀢𑁆𑀣, 𑀅𑀯𑀺𑀲𑁂𑀲𑁂𑀦 𑀧𑀸𑀞𑀢𑁄.
+
+‘‘𑀲𑀓𑁆𑀓𑀸 𑀳𑀺 𑀅𑀦𑀼𑀫𑀸𑀢𑀼𑀁 𑀬𑀁, 𑀫𑀺𑀤𑁆𑀥𑀁 𑀭𑀽𑀧𑀦𑁆𑀢𑀺 𑀘𑀺𑀦𑁆𑀢𑀺𑀢𑀁; 
+𑀢𑀫𑁆𑀧𑀺 𑀦𑀻𑀯𑀭𑀡𑀁 𑀫𑀺𑀤𑁆𑀥-𑀪𑀸𑀯𑀢𑁄 𑀇𑀢𑀭𑀁 𑀯𑀺𑀬.
+
+‘‘𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀸𑀪𑀺𑀥𑀸𑀦𑀸 𑀘, 𑀦 𑀢𑀁 𑀭𑀽𑀧𑀦𑁆𑀢𑀺 𑀦𑀺𑀘𑁆𑀙𑀬𑁄; 
+𑀅𑀭𑀽𑀧𑀻𑀦𑀜𑁆𑀳𑀺 𑀔𑀦𑁆𑀥𑀸𑀦𑀁, 𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑁄 𑀧𑀯𑀼𑀘𑁆𑀘𑀢𑀺.
+
+‘‘𑀢𑀣𑀸𑀭𑀼𑀧𑁆𑀧𑁂 𑀲𑀫𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀺, 𑀧𑀸𑀞𑀢𑁄 𑀦𑀢𑁆𑀣𑀺 𑀭𑀽𑀧𑀢𑀸; 
+𑀦𑀺𑀤𑁆𑀤𑀸 𑀔𑀻𑀡𑀸𑀲𑀯𑀸𑀦𑀦𑁆𑀢𑀼, 𑀓𑀸𑀬𑀕𑁂𑀮𑀜𑁆𑀜𑀢𑁄 𑀲𑀺𑀬𑀸’’𑀢𑀺.
+
+*𑀅𑀓𑀼𑀲𑀮𑀘𑁂𑀢𑀲𑀺𑀓𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+#### 𑀲𑁄𑀪𑀦𑀘𑁂𑀢𑀲𑀺𑀓𑀯𑀡𑁆𑀡𑀦𑀸
+
+6\. 𑀲𑀤𑁆𑀤𑀳𑀢𑀻𑀢𑀺 **𑀲𑀤𑁆𑀥𑀸,** 𑀩𑀼𑀤𑁆𑀥𑀸𑀤𑀻𑀲𑀼 𑀧𑀲𑀸𑀤𑁄, 𑀲𑀸 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀥𑀫𑁆𑀫𑀸𑀦𑀁 𑀧𑀲𑀸𑀤𑀦𑀮𑀓𑁆𑀔𑀡𑀸 𑀉𑀤𑀓𑀧𑁆𑀧𑀲𑀸𑀤𑀓𑀫𑀡𑀺 𑀯𑀺𑀬. 𑀲𑀭𑀡𑀁 **𑀲𑀢𑀺,** 𑀅𑀲𑀫𑁆𑀫𑁄𑀲𑁄, 𑀲𑀸 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀥𑀫𑁆𑀫𑀸𑀦𑀁 𑀲𑀸𑀭𑀡𑀮𑀓𑁆𑀔𑀡𑀸. 𑀳𑀺𑀭𑀻𑀬𑀢𑀺 𑀓𑀸𑀬𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀸𑀤𑀻𑀳𑀺 𑀚𑀺𑀕𑀼𑀘𑁆𑀙𑀢𑀻𑀢𑀺 **𑀳𑀺𑀭𑀻,** 𑀲𑀸 𑀧𑀸𑀧𑀢𑁄 𑀚𑀺𑀕𑀼𑀘𑁆𑀙𑀦𑀮𑀓𑁆𑀔𑀡𑀸. 𑀑𑀢𑁆𑀢𑀧𑁆𑀧𑀢𑀻𑀢𑀺 **𑀑𑀢𑁆𑀢𑀧𑁆𑀧𑀁,** 𑀢𑀁 𑀧𑀸𑀧𑀢𑁄 𑀉𑀢𑁆𑀢𑀸𑀲𑀮𑀓𑁆𑀔𑀡𑀁. 𑀅𑀢𑁆𑀢𑀕𑀸𑀭𑀯𑀯𑀲𑁂𑀦 𑀧𑀸𑀧𑀢𑁄 𑀚𑀺𑀕𑀼𑀘𑁆𑀙𑀦𑀢𑁄 𑀓𑀼𑀮𑀯𑀥𑀽 𑀯𑀺𑀬 𑀳𑀺𑀭𑀻, 𑀧𑀭𑀕𑀸𑀭𑀯𑀯𑀲𑁂𑀦 𑀧𑀸𑀧𑀢𑁄 𑀉𑀢𑁆𑀢𑀸𑀲𑀦𑀢𑁄 𑀯𑁂𑀲𑀺𑀬𑀸 𑀯𑀺𑀬 𑀑𑀢𑁆𑀢𑀧𑁆𑀧𑀁. 𑀮𑁄𑀪𑀧𑁆𑀧𑀝𑀺𑀧𑀓𑁆𑀔𑁄 **𑀅𑀮𑁄𑀪𑁄,** 𑀲𑁄 𑀆𑀭𑀫𑁆𑀫𑀡𑁂 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀅𑀮𑀕𑁆𑀕𑀢𑀸𑀮𑀓𑁆𑀔𑀡𑁄 𑀫𑀼𑀢𑁆𑀢𑀪𑀺𑀓𑁆𑀔𑀼 𑀯𑀺𑀬. 𑀤𑁄𑀲𑀧𑁆𑀧𑀝𑀺𑀧𑀓𑁆𑀔𑁄 **𑀅𑀤𑁄𑀲𑁄,** 𑀲𑁄 𑀅𑀘𑀡𑁆𑀟𑀺𑀓𑁆𑀓𑀮𑀓𑁆𑀔𑀡𑁄 𑀅𑀦𑀼𑀓𑀽𑀮𑀫𑀺𑀢𑁆𑀢𑁄 𑀯𑀺𑀬. 𑀢𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀫𑀚𑁆𑀛𑀢𑁆𑀢𑀢𑀸 **𑀢𑀢𑁆𑀭𑀫𑀚𑁆𑀛𑀢𑁆𑀢𑀢𑀸,** 𑀲𑀸 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸𑀦𑀁 𑀅𑀚𑁆𑀛𑀼𑀧𑁂𑀓𑁆𑀔𑀦𑀮𑀓𑁆𑀔𑀡𑀸 𑀲𑀫𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀸𑀦𑀁 𑀅𑀲𑁆𑀲𑀸𑀦𑀁 𑀅𑀚𑁆𑀛𑀼𑀧𑁂𑀓𑁆𑀔𑀓𑁄 𑀲𑀸𑀭𑀣𑀺 𑀯𑀺𑀬.
+
+𑀓𑀸𑀬𑀲𑁆𑀲 𑀧𑀲𑁆𑀲𑀫𑁆𑀪𑀦𑀁 **𑀓𑀸𑀬𑀧𑁆𑀧𑀲𑁆𑀲𑀤𑁆𑀥𑀺**. 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀧𑀲𑁆𑀲𑀫𑁆𑀪𑀦𑀁 **𑀘𑀺𑀢𑁆𑀢𑀧𑁆𑀧𑀲𑁆𑀲𑀤𑁆𑀥𑀺**. 𑀉𑀪𑁄𑀧𑀺 𑀘𑁂𑀢𑀸 𑀓𑀸𑀬𑀘𑀺𑀢𑁆𑀢𑀤𑀭𑀣𑀯𑀽𑀧𑀲𑀫𑀮𑀓𑁆𑀔𑀡𑀸. 𑀓𑀸𑀬𑀲𑁆𑀲 𑀮𑀳𑀼𑀪𑀸𑀯𑁄 **𑀓𑀸𑀬𑀮𑀳𑀼𑀢𑀸**. 𑀢𑀣𑀸 **𑀘𑀺𑀢𑁆𑀢𑀮𑀳𑀼𑀢𑀸**. 𑀢𑀸 𑀓𑀸𑀬𑀘𑀺𑀢𑁆𑀢𑀕𑀭𑀼𑀪𑀸𑀯𑀯𑀽𑀧𑀲𑀫𑀮𑀓𑁆𑀔𑀡𑀸. 𑀓𑀸𑀬𑀲𑁆𑀲 𑀫𑀼𑀤𑀼𑀪𑀸𑀯𑁄 **𑀓𑀸𑀬𑀫𑀼𑀤𑀼𑀢𑀸**. 𑀢𑀣𑀸 **𑀘𑀺𑀢𑁆𑀢𑀫𑀼𑀤𑀼𑀢𑀸**. 𑀢𑀸 𑀓𑀸𑀬𑀘𑀺𑀢𑁆𑀢𑀣𑀤𑁆𑀥𑀪𑀸𑀯𑀯𑀽𑀧𑀲𑀫𑀮𑀓𑁆𑀔𑀡𑀸. 𑀓𑀫𑁆𑀫𑀦𑀺 𑀲𑀸𑀥𑀼 𑀓𑀫𑁆𑀫𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀲 𑀪𑀸𑀯𑁄 𑀓𑀫𑁆𑀫𑀜𑁆𑀜𑀢𑀸, 𑀓𑀸𑀬𑀲𑁆𑀲 𑀓𑀫𑁆𑀫𑀜𑁆𑀜𑀢𑀸 **𑀓𑀸𑀬𑀓𑀫𑁆𑀫𑀜𑁆𑀜𑀢𑀸**. 𑀢𑀣𑀸 **𑀘𑀺𑀢𑁆𑀢𑀓𑀫𑁆𑀫𑀜𑁆𑀜𑀢𑀸**. 𑀢𑀸 𑀓𑀸𑀬𑀘𑀺𑀢𑁆𑀢𑀅𑀓𑀫𑁆𑀫𑀜𑁆𑀜𑀪𑀸𑀯𑀯𑀽𑀧𑀲𑀫𑀮𑀓𑁆𑀔𑀡𑀸. 𑀧𑀕𑀼𑀡𑀲𑁆𑀲 𑀪𑀸𑀯𑁄 𑀧𑀸𑀕𑀼𑀜𑁆𑀜𑀁, 𑀢𑀤𑁂𑀯 𑀧𑀸𑀕𑀼𑀜𑁆𑀜𑀢𑀸, 𑀓𑀸𑀬𑀲𑁆𑀲 𑀧𑀸𑀕𑀼𑀜𑁆𑀜𑀢𑀸 **𑀓𑀸𑀬𑀧𑀸𑀕𑀼𑀜𑁆𑀜𑀢𑀸**. 𑀢𑀣𑀸 **𑀘𑀺𑀢𑁆𑀢𑀧𑀸𑀕𑀼𑀜𑁆𑀜𑀢𑀸**. 𑀢𑀸 𑀓𑀸𑀬𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀁 𑀕𑁂𑀮𑀜𑁆𑀜𑀯𑀽𑀧𑀲𑀫𑀮𑀓𑁆𑀔𑀡𑀸. 𑀓𑀸𑀬𑀲𑁆𑀲 𑀉𑀚𑀼𑀓𑀪𑀸𑀯𑁄 **𑀓𑀸𑀬𑀼𑀚𑀼𑀓𑀢𑀸**. 𑀢𑀣𑀸 **𑀘𑀺𑀢𑁆𑀢𑀼𑀚𑀼𑀓𑀢𑀸**. 𑀢𑀸 𑀓𑀸𑀬𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀁 𑀅𑀚𑁆𑀚𑀯𑀮𑀓𑁆𑀔𑀡𑀸. 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁 𑀧𑀦𑁂𑀢𑀸 𑀓𑀸𑀬𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀁 𑀲𑀸𑀭𑀫𑁆𑀪𑀸𑀤𑀺𑀓𑀭𑀥𑀸𑀢𑀼𑀓𑁆𑀔𑁄𑀪𑀧𑀝𑀺𑀧𑀓𑁆𑀔𑀧𑀘𑁆𑀘𑀬𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸, **𑀓𑀸𑀬𑁄**𑀢𑀺 𑀘𑁂𑀢𑁆𑀣 𑀯𑁂𑀤𑀦𑀸𑀤𑀺𑀓𑁆𑀔𑀦𑁆𑀥𑀢𑁆𑀢𑀬𑀲𑁆𑀲 𑀕𑀳𑀡𑀁. 𑀬𑀲𑁆𑀫𑀸 𑀘𑁂𑀢𑁂 𑀤𑁆𑀯𑁂 𑀤𑁆𑀯𑁂 𑀥𑀫𑁆𑀫𑀸𑀯 𑀏𑀓𑀢𑁄 𑀳𑀼𑀢𑁆𑀯𑀸 𑀬𑀣𑀸𑀲𑀓𑀁 𑀧𑀝𑀺𑀧𑀓𑁆𑀔𑀥𑀫𑁆𑀫𑁂 𑀳𑀦𑀦𑁆𑀢𑀺, 𑀢𑀲𑁆𑀫𑀸 𑀇𑀥𑁂𑀯 𑀤𑀼𑀯𑀺𑀥𑀢𑀸 𑀯𑀼𑀢𑁆𑀢𑀸, 𑀦 𑀲𑀫𑀸𑀥𑀺𑀆𑀤𑀻𑀲𑀼. 𑀅𑀧𑀺𑀘 𑀘𑀺𑀢𑁆𑀢𑀧𑁆𑀧𑀲𑁆𑀲𑀤𑁆𑀥𑀺𑀆𑀤𑀻𑀳𑀺 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲𑁂𑀯 𑀧𑀲𑁆𑀲𑀤𑁆𑀥𑀸𑀤𑀺𑀪𑀸𑀯𑁄 𑀳𑁄𑀢𑀺, 𑀓𑀸𑀬𑀧𑁆𑀧𑀲𑁆𑀲𑀤𑁆𑀥𑀺𑀆𑀤𑀻𑀳𑀺 𑀧𑀦 𑀭𑀽𑀧𑀓𑀸𑀬𑀲𑁆𑀲𑀧𑀺 𑀢𑀁𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀧𑀡𑀻𑀢𑀭𑀽𑀧𑀨𑀭𑀡𑀯𑀲𑁂𑀦𑀸𑀢𑀺 𑀢𑀤𑀢𑁆𑀣𑀲𑀦𑁆𑀤𑀲𑁆𑀲𑀦𑀢𑁆𑀣𑀜𑁆𑀘𑁂𑀢𑁆𑀣 𑀤𑀼𑀯𑀺𑀥𑀢𑀸 𑀯𑀼𑀢𑁆𑀢𑀸. 𑀲𑁄𑀪𑀦𑀸𑀦𑀁 𑀲𑀩𑁆𑀩𑁂𑀲𑀫𑁆𑀧𑀺 𑀲𑀸𑀥𑀸𑀭𑀡𑀸 𑀦𑀺𑀬𑀫𑁂𑀦 𑀢𑁂𑀲𑀼 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑀢𑁄𑀢𑀺 **𑀲𑁄𑀪𑀦𑀲𑀸𑀥𑀸𑀭𑀡𑀸**.
+
+7\. 𑀲𑀫𑁆𑀫𑀸 𑀯𑀤𑀦𑁆𑀢𑀺 𑀏𑀢𑀸𑀬𑀸𑀢𑀺 **𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀘𑀸,** 𑀯𑀘𑀻𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀯𑀺𑀭𑀢𑀺. 𑀲𑀸 𑀘𑀢𑀼𑀩𑁆𑀩𑀺𑀥𑀸 𑀫𑀼𑀲𑀸𑀯𑀸𑀤𑀸 𑀯𑁂𑀭𑀫𑀡𑀺, 𑀧𑀺𑀲𑀼𑀡𑀯𑀸𑀘𑀸 𑀯𑁂𑀭𑀫𑀡𑀺, 𑀨𑀭𑀼𑀲𑀯𑀸𑀘𑀸 𑀯𑁂𑀭𑀫𑀡𑀺, 𑀲𑀫𑁆𑀨𑀧𑁆𑀧𑀮𑀸𑀧𑀸 𑀯𑁂𑀭𑀫𑀡𑀻𑀢𑀺. 𑀓𑀫𑁆𑀫𑀫𑁂𑀯 𑀓𑀫𑁆𑀫𑀦𑁆𑀢𑁄 𑀲𑀼𑀢𑁆𑀢𑀦𑁆𑀢𑀯𑀦𑀦𑁆𑀢𑀸𑀤𑀬𑁄 𑀯𑀺𑀬. 𑀲𑀫𑁆𑀫𑀸 𑀧𑀯𑀢𑁆𑀢𑁄 𑀓𑀫𑁆𑀫𑀦𑁆𑀢𑁄 **𑀲𑀫𑁆𑀫𑀸𑀓𑀫𑁆𑀫𑀦𑁆𑀢𑁄,** 𑀓𑀸𑀬𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀯𑀺𑀭𑀢𑀺. 𑀲𑀸 𑀢𑀺𑀯𑀺𑀥𑀸 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀺, 𑀅𑀤𑀺𑀦𑁆𑀦𑀸𑀤𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀺, 𑀓𑀸𑀫𑁂𑀲𑀼𑀫𑀺𑀘𑁆𑀙𑀸𑀘𑀸𑀭𑀸 𑀯𑁂𑀭𑀫𑀡𑀻𑀢𑀺. 𑀲𑀫𑁆𑀫𑀸 𑀆𑀚𑀻𑀯𑀦𑁆𑀢𑀺 𑀏𑀢𑁂𑀦𑀸𑀢𑀺 **𑀲𑀫𑁆𑀫𑀸𑀆𑀚𑀻𑀯𑁄,** 𑀫𑀺𑀘𑁆𑀙𑀸𑀚𑀻𑀯𑀯𑀺𑀭𑀢𑀺. 𑀲𑁄 𑀧𑀦 𑀆𑀚𑀻𑀯𑀳𑁂𑀢𑀼𑀓𑀓𑀸𑀬𑀯𑀘𑀻𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀢𑁄 𑀯𑀺𑀭𑀫𑀡𑀯𑀲𑁂𑀦 𑀲𑀢𑁆𑀢𑀯𑀺𑀥𑁄, 𑀓𑀼𑀳𑀦𑀮𑀧𑀦𑀸𑀤𑀺𑀫𑀺𑀘𑁆𑀙𑀸𑀚𑀻𑀯𑀯𑀺𑀭𑀫𑀡𑀯𑀲𑁂𑀦 𑀩𑀳𑀼𑀯𑀺𑀥𑁄 𑀯𑀸. 𑀢𑀺𑀯𑀺𑀥𑀸𑀧𑀺 𑀧𑀦𑁂𑀢𑀸 𑀧𑀘𑁆𑀘𑁂𑀓𑀁 𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀲𑀫𑀸𑀤𑀸𑀦𑀲𑀫𑀼𑀘𑁆𑀙𑁂𑀤𑀯𑀺𑀭𑀢𑀺𑀯𑀲𑁂𑀦 𑀢𑀺𑀯𑀺𑀥𑀸 **𑀯𑀺𑀭𑀢𑀺𑀬𑁄 𑀦𑀸𑀫** 𑀬𑀣𑀸𑀯𑀼𑀢𑁆𑀢𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑁂𑀳𑀺 𑀯𑀺𑀭𑀫𑀡𑀢𑁄.
+
+8\. 𑀓𑀭𑁄𑀢𑀺 𑀧𑀭𑀤𑀼𑀓𑁆𑀔𑁂 𑀲𑀢𑀺 𑀲𑀸𑀥𑀽𑀦𑀁 𑀳𑀤𑀬𑀔𑁂𑀤𑀁 𑀚𑀦𑁂𑀢𑀺, 𑀓𑀺𑀭𑀢𑀺 𑀯𑀸 𑀯𑀺𑀓𑁆𑀔𑀺𑀧𑀢𑀺 𑀧𑀭𑀤𑀼𑀓𑁆𑀔𑀁, 𑀓𑀺𑀡𑀸𑀢𑀺 𑀯𑀸 𑀢𑀁 𑀳𑀺𑀁𑀲𑀢𑀺, 𑀓𑀺𑀭𑀺𑀬𑀢𑀺 𑀯𑀸 𑀤𑀼𑀓𑁆𑀔𑀺𑀢𑁂𑀲𑀼 𑀧𑀲𑀸𑀭𑀺𑀬𑀢𑀻𑀢𑀺 **𑀓𑀭𑀼𑀡𑀸,** 𑀲𑀸 𑀧𑀭𑀤𑀼𑀓𑁆𑀔𑀸𑀧𑀦𑀬𑀦𑀓𑀸𑀫𑀢𑀸𑀮𑀓𑁆𑀔𑀡𑀸. 𑀢𑀸𑀬 𑀳𑀺 𑀧𑀭𑀤𑀼𑀓𑁆𑀔𑀁 𑀅𑀧𑀦𑀻𑀬𑀢𑀼 𑀯𑀸, 𑀫𑀸 𑀯𑀸, 𑀢𑀤𑀸𑀓𑀸𑀭𑁂𑀦𑁂𑀯 𑀲𑀸 𑀧𑀯𑀢𑁆𑀢𑀢𑀺. 𑀫𑁄𑀤𑀦𑁆𑀢𑀺 𑀏𑀢𑀸𑀬𑀸𑀢𑀺 **𑀫𑀼𑀤𑀺𑀢𑀸,** 𑀲𑀸 𑀧𑀭𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀺𑀅𑀦𑀼𑀫𑁄𑀤𑀦𑀮𑀓𑁆𑀔𑀡𑀸, 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀲𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀢𑁆𑀢𑀸 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀸, 𑀢𑀸 𑀏𑀯 **𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸**. 𑀦𑀦𑀼 𑀘 ‘‘𑀘𑀢𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸’’𑀢𑀺 𑀯𑀓𑁆𑀔𑀢𑀺, 𑀓𑀲𑁆𑀫𑀸 𑀧𑀦𑁂𑀢𑁆𑀣 𑀤𑁆𑀯𑁂𑀬𑁂𑀯 𑀯𑀼𑀢𑁆𑀢𑀸𑀢𑀺? 𑀅𑀤𑁄𑀲𑀢𑀢𑁆𑀭𑀫𑀚𑁆𑀛𑀢𑁆𑀢𑀢𑀸𑀳𑀺 𑀫𑁂𑀢𑁆𑀢𑀼𑀧𑁂𑀓𑁆𑀔𑀸𑀦𑀁 𑀕𑀳𑀺𑀢𑀢𑁆𑀢𑀸. 𑀅𑀤𑁄𑀲𑁄𑀬𑁂𑀯 𑀳𑀺 𑀲𑀢𑁆𑀢𑁂𑀲𑀼 𑀳𑀺𑀢𑀚𑁆𑀛𑀸𑀲𑀬𑀯𑀲𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑁄 **𑀫𑁂𑀢𑁆𑀢𑀸** 𑀦𑀸𑀫. 𑀢𑀢𑁆𑀭𑀫𑀚𑁆𑀛𑀢𑁆𑀢𑀢𑀸𑀬𑁂𑀯 𑀢𑁂𑀲𑀼 𑀧𑀝𑀺𑀖𑀸𑀦𑀼𑀦𑀬𑀯𑀽𑀧𑀲𑀫𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀸 **𑀉𑀧𑁂𑀓𑁆𑀔𑀸** 𑀦𑀸𑀫. 𑀢𑁂𑀦𑀸𑀳𑀼 𑀧𑁄𑀭𑀸𑀡𑀸 –
+
+‘‘𑀅𑀩𑁆𑀬𑀸𑀧𑀸𑀤𑁂𑀦 𑀫𑁂𑀢𑁆𑀢𑀸 𑀳𑀺, 𑀢𑀢𑁆𑀭𑀫𑀚𑁆𑀛𑀢𑁆𑀢𑀢𑀸𑀬 𑀘; 
+𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀕𑀳𑀺𑀢𑀸 𑀬𑀲𑁆𑀫𑀸, 𑀢𑀲𑁆𑀫𑀸 𑀦 𑀕𑀳𑀺𑀢𑀸 𑀉𑀪𑁄’’𑀢𑀺. (𑀅𑀪𑀺𑀥. 70);
+
+𑀧𑀓𑀸𑀭𑁂𑀦 𑀚𑀸𑀦𑀸𑀢𑀺 𑀅𑀦𑀺𑀘𑁆𑀘𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀅𑀯𑀩𑀼𑀚𑁆𑀛𑀢𑀻𑀢𑀺 𑀧𑀜𑁆𑀜𑀸, 𑀲𑀸 𑀏𑀯 𑀬𑀣𑀸𑀲𑀪𑀸𑀯𑀸𑀯𑀩𑁄𑀥𑀦𑁂 𑀆𑀥𑀺𑀧𑀘𑁆𑀘𑀬𑁄𑀕𑀢𑁄 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀦𑁆𑀢𑀺 **𑀧𑀜𑁆𑀜𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁**. 𑀅𑀣 𑀲𑀜𑁆𑀜𑀸𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀧𑀜𑁆𑀜𑀸𑀦𑀁 𑀓𑀺𑀁 𑀦𑀸𑀦𑀸𑀓𑀭𑀡𑀦𑁆𑀢𑀺? 𑀲𑀜𑁆𑀜𑀸 𑀢𑀸𑀯 𑀦𑀻𑀮𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀲𑀜𑁆𑀚𑀸𑀦𑀦𑀫𑀢𑁆𑀢𑀁 𑀓𑀭𑁄𑀢𑀺, 𑀮𑀓𑁆𑀔𑀡𑀧𑁆𑀧𑀝𑀺𑀯𑁂𑀥𑀁 𑀓𑀸𑀢𑀼𑀁 𑀦 𑀲𑀓𑁆𑀓𑁄𑀢𑀺. 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀁 𑀮𑀓𑁆𑀔𑀡𑀧𑁆𑀧𑀝𑀺𑀯𑁂𑀥𑀫𑁆𑀧𑀺 𑀲𑀸𑀥𑁂𑀢𑀺, 𑀉𑀲𑁆𑀲𑀓𑁆𑀓𑀺𑀢𑁆𑀯𑀸 𑀧𑀦 𑀫𑀕𑁆𑀕𑀁 𑀧𑀸𑀧𑁂𑀢𑀼𑀁 𑀦 𑀲𑀓𑁆𑀓𑁄𑀢𑀺. 𑀧𑀜𑁆𑀜𑀸 𑀧𑀦 𑀢𑀺𑀯𑀺𑀥𑀫𑁆𑀧𑀺 𑀓𑀭𑁄𑀢𑀺, 𑀩𑀸𑀮𑀕𑀸𑀫𑀺𑀓𑀳𑁂𑀭𑀜𑁆𑀜𑀺𑀓𑀸𑀦𑀁 𑀓𑀳𑀸𑀧𑀡𑀸𑀯𑀩𑁄𑀥𑀦𑀫𑁂𑀢𑁆𑀣 𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀦𑁆𑀢𑀺. 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀜𑁆𑀜𑀸𑀬 𑀘𑁂𑀢𑁆𑀣 𑀆𑀓𑀸𑀭𑀕𑁆𑀕𑀳𑀡𑀯𑀲𑁂𑀦 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑀓𑀸𑀮𑁂 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀁 𑀅𑀩𑁆𑀩𑁄𑀳𑀸𑀭𑀺𑀓𑀁, 𑀲𑁂𑀲𑀓𑀸𑀮𑁂 𑀩𑀮𑀯𑀁. 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀧𑀦 𑀉𑀪𑁄𑀧𑀺 𑀢𑀤𑀦𑀼𑀕𑀢𑀺𑀓𑀸 𑀳𑁄𑀦𑁆𑀢𑀺. 𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀺 𑀧𑀜𑁆𑀘𑀯𑀻𑀲𑀢𑀻𑀢𑀺 𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑁄.
+
+9\. **‘‘𑀢𑁂𑀭𑀲𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺 𑀢𑀻𑀳𑀺 𑀭𑀸𑀲𑀻𑀳𑀺 𑀯𑀼𑀢𑁆𑀢𑀸𑀦𑀁 𑀲𑀗𑁆𑀕𑀳𑁄.
+
+*𑀲𑁄𑀪𑀦𑀘𑁂𑀢𑀲𑀺𑀓𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+#### 𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸
+
+10\. 𑀘𑀺𑀢𑁆𑀢𑁂𑀦 𑀲𑀳 𑀅𑀯𑀺𑀬𑀼𑀢𑁆𑀢𑀸 **𑀘𑀺𑀢𑁆𑀢𑀸𑀯𑀺𑀬𑀼𑀢𑁆𑀢𑀸,** 𑀘𑁂𑀢𑀲𑀺𑀓𑀸𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁 𑀳𑁄𑀢𑀺. 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀢𑀻𑀢𑀺 𑀉𑀧𑁆𑀧𑀸𑀤𑁄, 𑀘𑀺𑀢𑁆𑀢𑀫𑁂𑀯 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 **𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑁄**. 𑀅𑀜𑁆𑀜𑀢𑁆𑀣 𑀧𑀦 𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑁄𑀢𑀺 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 ‘‘𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀢𑀺 𑀘𑀺𑀢𑁆𑀢𑀁 𑀏𑀢𑁂𑀦𑀸𑀢𑀺 𑀉𑀧𑁆𑀧𑀸𑀤𑁄, 𑀥𑀫𑁆𑀫𑀲𑀫𑀽𑀳𑁄, 𑀘𑀺𑀢𑁆𑀢𑀜𑁆𑀘 𑀢𑀁 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀘𑀸𑀢𑀺 𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑁄’’𑀢𑀺 𑀓𑀢𑁆𑀯𑀸. 𑀲𑀫𑀸𑀳𑀸𑀭𑀤𑁆𑀯𑀦𑁆𑀤𑁂𑀧𑀺 𑀳𑀺 𑀧𑀼𑀮𑁆𑀮𑀺𑀗𑁆𑀕𑀁 𑀓𑀢𑁆𑀣𑀘𑀺 𑀲𑀤𑁆𑀤𑀯𑀺𑀤𑀽 𑀇𑀘𑁆𑀙𑀦𑁆𑀢𑀺. 𑀢𑁂𑀲𑀁 𑀘𑀺𑀢𑁆𑀢𑀸𑀯𑀺𑀬𑀼𑀢𑁆𑀢𑀸𑀦𑀁 𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑁂𑀲𑀼 𑀧𑀘𑁆𑀘𑁂𑀓𑀁 𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑁄 𑀇𑀢𑁄 𑀧𑀭𑀁 𑀬𑀣𑀸𑀬𑁄𑀕𑀁 𑀧𑀯𑀼𑀘𑁆𑀘𑀢𑀻𑀢𑀺 𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑁄.
+
+#### 𑀅𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑀘𑁂𑀢𑀲𑀺𑀓𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸
+
+13\. 𑀲𑀪𑀸𑀯𑁂𑀦 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑀢𑁆𑀢𑀸 𑀤𑁆𑀯𑀺𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀦𑀺 𑀯𑀚𑁆𑀚𑀺𑀢𑀸𑀦𑀺 𑀏𑀢𑁂𑀳𑀺, 𑀢𑁂𑀳𑀺 𑀯𑀸 𑀏𑀢𑀸𑀦𑀺 𑀯𑀚𑁆𑀚𑀺𑀢𑀸𑀦𑀻𑀢𑀺 **𑀤𑁆𑀯𑀺𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀯𑀚𑁆𑀚𑀺𑀢𑀸𑀦𑀺,** 𑀘𑀢𑀼𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺. 𑀢𑁂𑀲𑀼 𑀘𑁂𑀯 𑀏𑀓𑀸𑀤𑀲𑀲𑀼 𑀧𑀞𑀫𑀚𑁆𑀛𑀸𑀦𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀘 𑀯𑀺𑀢𑀓𑁆𑀓𑁄 𑀚𑀸𑀬𑀢𑀺 𑀲𑁂𑀲𑀸𑀦𑀁 𑀪𑀸𑀯𑀦𑀸𑀩𑀮𑁂𑀦 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑀢𑁆𑀢𑀸𑀢𑀺 𑀅𑀥𑀺𑀧𑁆𑀧𑀸𑀬𑁄.
+
+14\. **𑀢𑁂𑀲𑀼 𑀘𑁂𑀯** 𑀧𑀜𑁆𑀘𑀧𑀜𑁆𑀜𑀸𑀲𑀲𑀯𑀺𑀢𑀓𑁆𑀓𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼, 𑀏𑀓𑀸𑀤𑀲𑀲𑀼 𑀤𑀼𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀘𑀸𑀢𑀺 𑀙𑀲𑀝𑁆𑀞𑀺𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀯𑀺𑀘𑀸𑀭𑁄 𑀚𑀸𑀬𑀢𑀺.
+
+15\. 𑀤𑁆𑀯𑀺𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑁂𑀳𑀺, 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑀸𑀢𑀺 𑀏𑀓𑀸𑀤𑀲𑀳𑀺 𑀯𑀚𑁆𑀚𑀺𑀢𑁂𑀲𑀼 𑀅𑀝𑁆𑀞𑀲𑀢𑁆𑀢𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀅𑀥𑀺𑀫𑁄𑀓𑁆𑀔𑁄 𑀚𑀸𑀬𑀢𑀺.
+
+16\. 𑀧𑀜𑁆𑀘𑀤𑁆𑀯𑀸𑀭𑀸𑀯𑀚𑁆𑀚𑀦𑁂𑀦, 𑀤𑁆𑀯𑀺𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑁂𑀳𑀺, 𑀲𑀫𑁆𑀧𑀝𑀺𑀘𑁆𑀙𑀦𑀤𑁆𑀯𑀬𑁂𑀦, 𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀢𑁆𑀢𑀬𑁂𑀦 𑀘𑀸𑀢𑀺 𑀲𑁄𑀴𑀲𑀳𑀺 𑀯𑀚𑁆𑀚𑀺𑀢𑁂𑀲𑀼 𑀢𑁂𑀲𑀢𑁆𑀢𑀢𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀯𑀻𑀭𑀺𑀬𑀁 𑀚𑀸𑀬𑀢𑀺.
+
+17\. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑁂𑀳𑀺𑀤𑁆𑀯𑀻𑀳𑀺, 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑁂𑀳𑀺 𑀧𑀜𑁆𑀘𑀧𑀜𑁆𑀜𑀸𑀲𑀘𑀺𑀢𑁆𑀢𑁂𑀳𑀺, 𑀓𑀸𑀬𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀤𑁆𑀯𑀬𑁂𑀦, 𑀏𑀓𑀸𑀤𑀲𑀳𑀺 𑀘𑀢𑀼𑀢𑁆𑀣𑀚𑁆𑀛𑀸𑀦𑁂𑀳𑀺 𑀘𑀸𑀢𑀺 𑀲𑀢𑁆𑀢𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑁂𑀳𑀺 𑀯𑀚𑁆𑀚𑀺𑀢𑁂𑀲𑀼 𑀏𑀓𑀧𑀜𑁆𑀜𑀸𑀲𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀧𑀻𑀢𑀺 𑀚𑀸𑀬𑀢𑀺.
+
+18\. 𑀅𑀳𑁂𑀢𑀼𑀓𑁂𑀳𑀺 𑀅𑀝𑁆𑀞𑀸𑀭𑀲𑀳𑀺, 𑀫𑁄𑀫𑀽𑀳𑁂𑀳𑀺 𑀤𑁆𑀯𑀻𑀳𑀺 𑀘𑀸𑀢𑀺 𑀯𑀻𑀲𑀢𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑁂𑀳𑀺 𑀯𑀚𑁆𑀚𑀺𑀢𑁂𑀲𑀼 𑀏𑀓𑀽𑀦𑀲𑀢𑁆𑀢𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀙𑀦𑁆𑀤𑁄 𑀚𑀸𑀬𑀢𑀺.
+
+19\. **𑀢𑁂 𑀧𑀦𑀸**𑀢𑀺 𑀧𑀓𑀺𑀡𑁆𑀡𑀓𑀯𑀺𑀯𑀚𑁆𑀚𑀺𑀢𑀸 𑀢𑀁𑀲𑀳𑀕𑀢𑀸 𑀘. **𑀬𑀣𑀸𑀓𑁆𑀓𑀫**𑀦𑁆𑀢𑀺 𑀯𑀺𑀢𑀓𑁆𑀓𑀸𑀤𑀺𑀙𑀧𑀓𑀺𑀡𑁆𑀡𑀓𑀯𑀚𑁆𑀚𑀺𑀢𑀢𑀁𑀲𑀳𑀺𑀢𑀓𑀫𑀸𑀦𑀼𑀭𑀽𑀧𑀢𑁄. **‘‘𑀙𑀲𑀝𑁆𑀞𑀺 𑀧𑀜𑁆𑀘𑀧𑀜𑁆𑀜𑀸𑀲𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺 𑀏𑀓𑀯𑀻𑀲𑀲𑀢𑀕𑀡𑀦𑀯𑀲𑁂𑀦, 𑀏𑀓𑀽𑀦𑀦𑀯𑀼𑀢𑀺𑀕𑀡𑀦𑀯𑀲𑁂𑀦 𑀘 𑀬𑀣𑀸𑀭𑀳𑀁 𑀬𑁄𑀚𑁂𑀢𑀩𑁆𑀩𑀁.
+
+*𑀅𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑀘𑁂𑀢𑀲𑀺𑀓𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+#### 𑀅𑀓𑀼𑀲𑀮𑀘𑁂𑀢𑀲𑀺𑀓𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸
+
+20\. ‘‘𑀲𑀩𑁆𑀩𑀸𑀓𑀼𑀲𑀮𑀲𑀸𑀥𑀸𑀭𑀡𑀸’’𑀢𑀺 𑀯𑀢𑁆𑀯𑀸 𑀢𑀤𑁂𑀯 𑀲𑀫𑀢𑁆𑀣𑁂𑀢𑀼𑀁 **‘‘𑀲𑀩𑁆𑀩𑁂𑀲𑀼𑀧𑀻’’**𑀢𑁆𑀬𑀸𑀤𑀺 𑀯𑀼𑀢𑁆𑀢𑀁. 𑀬𑁄 𑀳𑀺 𑀓𑁄𑀘𑀺 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸𑀤𑀻𑀲𑀼 𑀧𑀝𑀺𑀧𑀚𑁆𑀚𑀢𑀺, 𑀲𑁄 𑀲𑀩𑁆𑀩𑁄𑀧𑀺 𑀫𑁄𑀳𑁂𑀦 𑀢𑀢𑁆𑀣 𑀅𑀦𑀸𑀤𑀻𑀦𑀯𑀤𑀲𑁆𑀲𑀸𑀯𑀻 𑀅𑀳𑀺𑀭𑀺𑀓𑁂𑀦 𑀢𑀢𑁄 𑀅𑀚𑀺𑀕𑀼𑀘𑁆𑀙𑀦𑁆𑀢𑁄, 𑀅𑀦𑁄𑀢𑁆𑀢𑀧𑁆𑀧𑁂𑀦 𑀅𑀦𑁄𑀢𑁆𑀢𑀧𑁆𑀧𑀦𑁆𑀢𑁄, 𑀉𑀤𑁆𑀥𑀘𑁆𑀘𑁂𑀦 𑀅𑀯𑀽𑀧𑀲𑀦𑁆𑀢𑁄 𑀘 𑀳𑁄𑀢𑀺, 𑀢𑀲𑁆𑀫𑀸 𑀢𑁂 𑀲𑀩𑁆𑀩𑀸𑀓𑀼𑀲𑀮𑁂𑀲𑀼 𑀉𑀧𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀺.
+
+21\. **𑀮𑁄𑀪𑀲𑀳𑀕𑀢𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑁆𑀯𑁂𑀯𑀸**𑀢𑀺 **𑀏𑀯**-𑀓𑀸𑀭𑁄 𑀅𑀥𑀺𑀓𑀸𑀭𑀢𑁆𑀣𑀸𑀬𑀧𑀺 𑀳𑁄𑀢𑀻𑀢𑀺 ‘‘𑀤𑀺𑀝𑁆𑀞𑀺𑀲𑀳𑀕𑀢𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀽’’𑀢𑀺𑀆𑀤𑀻𑀲𑀼𑀧𑀺 𑀅𑀯𑀥𑀸𑀭𑀡𑀁 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀁. 𑀲𑀓𑁆𑀓𑀸𑀬𑀸𑀤𑀻𑀲𑀼 𑀳𑀺 𑀅𑀪𑀺𑀦𑀺𑀯𑀺𑀲𑀦𑁆𑀢𑀲𑁆𑀲 𑀢𑀢𑁆𑀣 𑀫𑀫𑀸𑀬𑀦𑀲𑀫𑁆𑀪𑀯𑀢𑁄 𑀤𑀺𑀝𑁆𑀞𑀺 𑀮𑁄𑀪𑀲𑀳𑀕𑀢𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑁆𑀯𑁂𑀯 𑀮𑀩𑁆𑀪𑀢𑀺. 𑀫𑀸𑀦𑁄𑀧𑀺 𑀅𑀳𑀁𑀫𑀸𑀦𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀦𑀢𑁄 𑀤𑀺𑀝𑁆𑀞𑀺𑀲𑀤𑀺𑀲𑁄𑀯 𑀧𑀯𑀢𑁆𑀢𑀢𑀻𑀢𑀺 𑀤𑀺𑀝𑁆𑀞𑀺𑀬𑀸 𑀲𑀳 𑀏𑀓𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀢𑀺 𑀓𑁂𑀲𑀭𑀲𑀻𑀳𑁄 𑀯𑀺𑀬 𑀅𑀧𑀭𑁂𑀦 𑀢𑀣𑀸𑀯𑀺𑀥𑁂𑀦 𑀲𑀳 𑀏𑀓𑀕𑀼𑀳𑀸𑀬𑀁, 𑀦 𑀘𑀸𑀧𑀺 𑀤𑁄𑀲𑀫𑀽𑀮𑀸𑀤𑀻𑀲𑀼 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀢𑀺 𑀅𑀢𑁆𑀢𑀲𑀺𑀦𑁂𑀳𑀲𑀦𑁆𑀦𑀺𑀲𑁆𑀲𑀬𑀪𑀸𑀯𑁂𑀦 𑀏𑀓𑀦𑁆𑀢𑀮𑁄𑀪𑀧𑀤𑀝𑁆𑀞𑀸𑀦𑀢𑁆𑀢𑀸𑀢𑀺 𑀲𑁄 𑀤𑀺𑀝𑁆𑀞𑀺𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑁂𑀲𑁆𑀯𑁂𑀯 𑀮𑀩𑁆𑀪𑀢𑀺.
+
+24\. 𑀢𑀣𑀸 𑀧𑀭𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀺𑀁 𑀉𑀲𑀽𑀬𑀦𑁆𑀢𑀲𑁆𑀲, 𑀅𑀢𑁆𑀢𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀘 𑀧𑀭𑁂𑀳𑀺 𑀲𑀸𑀥𑀸𑀭𑀡𑀪𑀸𑀯𑀁 𑀅𑀦𑀺𑀘𑁆𑀙𑀦𑁆𑀢𑀲𑁆𑀲, 𑀓𑀢𑀸𑀓𑀢𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀲𑀼𑀘𑀭𑀺𑀢𑁂 𑀅𑀦𑀼𑀲𑁄𑀘𑀦𑁆𑀢𑀲𑁆𑀲 𑀘 𑀢𑀢𑁆𑀣 𑀢𑀢𑁆𑀣 𑀧𑀝𑀺𑀳𑀦𑀦𑀯𑀲𑁂𑀦𑁂𑀯 𑀧𑀯𑀢𑁆𑀢𑀦𑀢𑁄 𑀇𑀲𑁆𑀲𑀸𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀸𑀦𑀺 𑀧𑀝𑀺𑀖𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑁆𑀯𑁂𑀯.
+
+25\. 𑀅𑀓𑀫𑁆𑀫𑀜𑁆𑀜𑀢𑀸𑀧𑀓𑀢𑀺𑀓𑀲𑁆𑀲 𑀢𑀣𑀸 𑀲𑀪𑀸𑀯𑀢𑀺𑀓𑁆𑀔𑁂𑀲𑀼 𑀅𑀲𑀗𑁆𑀔𑀸𑀭𑀺𑀓𑁂𑀲𑀼 𑀧𑀯𑀢𑁆𑀢𑀦𑀸𑀬𑁄𑀕𑀢𑁄 𑀣𑀺𑀦𑀫𑀺𑀤𑁆𑀥𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑀺𑀓𑁂𑀲𑁆𑀯𑁂𑀯 𑀮𑀩𑁆𑀪𑀢𑀺.
+
+27\. 𑀲𑀩𑁆𑀩𑀸𑀧𑀼𑀜𑁆𑀜𑁂𑀲𑁆𑀯𑁂𑀯 **𑀘𑀢𑁆𑀢𑀸𑀭𑁄** 𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀕𑀢𑀸, 𑀮𑁄𑀪𑀫𑀽𑀮𑁂𑀬𑁂𑀯 𑀬𑀣𑀸𑀲𑀫𑁆𑀪𑀯𑀁 𑀢𑀬𑁄 𑀕𑀢𑀸, 𑀤𑁄𑀲𑀫𑀽𑀮𑁂𑀲𑁆𑀯𑁂𑀯 𑀤𑁆𑀯𑀻𑀲𑀼 𑀘𑀢𑁆𑀢𑀸𑀭𑁄 𑀕𑀢𑀸, 𑀢𑀣𑀸 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀬𑁂𑀯 𑀤𑁆𑀯𑀬𑀦𑁆𑀢𑀺 𑀬𑁄𑀚𑀦𑀸. **𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀸**𑀢𑀺 **𑀘**-𑀲𑀤𑁆𑀤𑁄 𑀅𑀯𑀥𑀸𑀭𑀡𑁂. 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀘𑀺𑀢𑁆𑀢𑁂𑀬𑁂𑀯𑀸𑀢𑀺 𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑁄.
+
+*𑀅𑀓𑀼𑀲𑀮𑀘𑁂𑀢𑀲𑀺𑀓𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+#### 𑀲𑁄𑀪𑀦𑀘𑁂𑀢𑀲𑀺𑀓𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸
+
+29\. 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀧𑀸𑀤𑀓𑀚𑁆𑀛𑀸𑀦𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀓𑀤𑀸𑀘𑀺 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑀯𑀺𑀭𑀳𑁄 𑀲𑀺𑀬𑀸, 𑀦 𑀧𑀦 𑀯𑀺𑀭𑀢𑀻𑀦𑀁 𑀅𑀪𑀸𑀯𑁄 𑀫𑀕𑁆𑀕𑀲𑁆𑀲 𑀓𑀸𑀬𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀸𑀤𑀻𑀦𑀁 𑀲𑀫𑀼𑀘𑁆𑀙𑁂𑀤𑀯𑀲𑁂𑀦, 𑀨𑀮𑀲𑁆𑀲 𑀘 𑀢𑀤𑀦𑀼𑀓𑀽𑀮𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀦𑀢𑁄𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁 **‘‘𑀯𑀺𑀭𑀢𑀺𑀬𑁄 𑀧𑀦𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺. **𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀻**𑀢𑀺 𑀲𑀩𑁆𑀩𑁂𑀳𑀺𑀧𑀺 𑀢𑀁𑀢𑀁𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀤𑀼𑀭𑀸𑀚𑀻𑀯𑀸𑀦𑀁 𑀯𑀺𑀥𑀫𑀦𑀯𑀲𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑁂𑀳𑀺 𑀆𑀓𑀸𑀭𑁂𑀳𑀺. 𑀦 𑀳𑀺 𑀏𑀢𑀸𑀲𑀁 𑀮𑁄𑀓𑀺𑀬𑁂𑀲𑀼 𑀯𑀺𑀬 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑁂𑀲𑀼𑀧𑀺 𑀫𑀼𑀲𑀸𑀯𑀸𑀤𑀸𑀤𑀻𑀦𑀁 𑀯𑀺𑀲𑀼𑀁 𑀯𑀺𑀲𑀼𑀁 𑀧𑀳𑀸𑀦𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀺 𑀳𑁄𑀢𑀺 𑀲𑀩𑁆𑀩𑁂𑀲𑀫𑁂𑀯 𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀤𑀼𑀭𑀸𑀚𑀻𑀯𑀸𑀦𑀁 𑀢𑁂𑀦 𑀢𑁂𑀦 𑀫𑀕𑁆𑀕𑁂𑀦 𑀓𑁂𑀲𑀜𑁆𑀘𑀺 𑀲𑀩𑁆𑀩𑀲𑁄, 𑀓𑁂𑀲𑀜𑁆𑀘𑀺 𑀅𑀧𑀸𑀬𑀕𑀫𑀦𑀻𑀬𑀸𑀤𑀺𑀅𑀯𑀢𑁆𑀣𑀸𑀬 𑀧𑀳𑀸𑀦𑀯𑀲𑁂𑀦 𑀏𑀓𑀓𑁆𑀔𑀡𑁂 𑀲𑀫𑀼𑀘𑁆𑀙𑀺𑀦𑁆𑀤𑀦𑀢𑁄. 𑀦𑀦𑀼 𑀘𑀸𑀬𑀫𑀢𑁆𑀣𑁄 **‘‘𑀏𑀓𑀢𑁄𑀯𑀸’’**𑀢𑀺 𑀇𑀫𑀺𑀦𑀸𑀯 𑀲𑀺𑀤𑁆𑀥𑁄𑀢𑀺? 𑀢𑀁 𑀦, 𑀢𑀺𑀲𑁆𑀲𑀦𑁆𑀦𑀁 𑀏𑀓𑀢𑁄𑀯𑀼𑀢𑁆𑀢𑀺𑀧𑀭𑀺𑀤𑀻𑀧𑀦𑀫𑀢𑁆𑀢𑁂𑀦 𑀘𑀢𑀼𑀩𑁆𑀩𑀺𑀥𑀯𑀘𑀻𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀸𑀤𑀻𑀦𑀁 𑀧𑀝𑀺𑀧𑀓𑁆𑀔𑀸𑀓𑀸𑀭𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀸 𑀅𑀤𑀻𑀧𑀺𑀢𑀢𑁆𑀢𑀸. 𑀓𑁂𑀘𑀺 𑀧𑀦 𑀇𑀫𑀫𑀢𑁆𑀣𑀁 𑀅𑀲𑀮𑁆𑀮𑀓𑁆𑀔𑁂𑀢𑁆𑀯𑀸𑀯 ‘‘‘𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀻’𑀢𑀺 𑀇𑀤𑀁 𑀅𑀢𑀺𑀭𑀺𑀢𑁆𑀢’’𑀦𑁆𑀢𑀺 𑀯𑀤𑀦𑁆𑀢𑀺, 𑀢𑀢𑁆𑀣 𑀢𑁂𑀲𑀁 𑀅𑀜𑁆𑀜𑀸𑀡𑀫𑁂𑀯 𑀓𑀸𑀭𑀡𑀁. **‘‘𑀦𑀺𑀬𑀢𑀸’’**𑀢𑀺 𑀇𑀫𑀺𑀦𑀸𑀧𑀺 𑀮𑁄𑀓𑀺𑀬𑁂𑀲𑀼 𑀯𑀺𑀬 𑀓𑀤𑀸𑀘𑀺 𑀲𑀫𑁆𑀪𑀯𑀁 𑀦𑀺𑀯𑀸𑀭𑁂𑀢𑀺. 𑀢𑀣𑀸 𑀳𑁂𑀢𑀸 𑀮𑁄𑀓𑀺𑀬𑁂𑀲𑀼 𑀬𑁂𑀯𑀸𑀧𑀦𑀓𑀯𑀲𑁂𑀦 𑀤𑁂𑀲𑀺𑀢𑀸, 𑀇𑀥 𑀧𑀦 𑀲𑀭𑀽𑀧𑁂𑀦𑁂𑀯. **𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑁂𑀲𑁆𑀯𑁂𑀯𑀸**𑀢𑀺 𑀅𑀯𑀥𑀸𑀭𑀡𑁂𑀦 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀯𑀺𑀧𑀸𑀓𑀓𑀺𑀭𑀺𑀬𑁂𑀲𑀼 𑀫𑀳𑀕𑁆𑀕𑀢𑁂𑀲𑀼 𑀘 𑀲𑀫𑁆𑀪𑀯𑀁 𑀦𑀺𑀯𑀸𑀭𑁂𑀢𑀺. 𑀢𑀣𑀸 𑀘𑁂𑀯 𑀉𑀧𑀭𑀺 𑀯𑀓𑁆𑀔𑀢𑀺. **𑀓𑀤𑀸𑀘𑀻**𑀢𑀺 𑀫𑀼𑀲𑀸𑀯𑀸𑀤𑀸𑀤𑀺𑀏𑀓𑁂𑀓𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑁂𑀳𑀺 𑀧𑀝𑀺𑀯𑀺𑀭𑀫𑀡𑀓𑀸𑀮𑁂. 𑀓𑀤𑀸𑀘𑀺 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑁆𑀢𑀸𑀧𑀺 𑀦 𑀏𑀓𑀢𑁄 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑁆𑀢𑀺 𑀯𑀻𑀢𑀺𑀓𑁆𑀓𑀫𑀺𑀢𑀩𑁆𑀩𑀯𑀢𑁆𑀣𑀼𑀲𑀗𑁆𑀔𑀸𑀢𑀸𑀦𑀁 𑀅𑀢𑁆𑀢𑀦𑁄 𑀆𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀁 𑀲𑀫𑁆𑀪𑀯𑀸𑀧𑁂𑀓𑁆𑀔𑀢𑁆𑀢𑀸𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁 **‘‘𑀯𑀺𑀲𑀼𑀁 𑀯𑀺𑀲𑀼’’**𑀦𑁆𑀢𑀺.
+
+30\. 𑀅𑀧𑁆𑀧𑀦𑀸𑀧𑁆𑀧𑀢𑁆𑀢𑀸𑀦𑀁 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀦𑀁 𑀦 𑀓𑀤𑀸𑀘𑀺 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀭𑀳𑀺𑀢𑀸 𑀧𑀯𑀢𑁆𑀢𑀺 𑀅𑀢𑁆𑀣𑀻𑀢𑀺 **‘‘𑀧𑀜𑁆𑀘𑀫…𑀧𑁂… 𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀘𑀸’’**𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁. 𑀯𑀺𑀦𑀻𑀯𑀭𑀡𑀸𑀤𑀺𑀢𑀸𑀬 𑀫𑀳𑀢𑁆𑀢𑀁 𑀕𑀢𑀸𑀦𑀺, 𑀫𑀳𑀦𑁆𑀢𑁂𑀳𑀺 𑀯𑀸 𑀛𑀸𑀬𑀻𑀳𑀺 𑀕𑀢𑀸𑀦𑀺 𑀧𑀢𑁆𑀢𑀸𑀦𑀻𑀢𑀺 **𑀫𑀳𑀕𑁆𑀕𑀢𑀸𑀦𑀺. 𑀦𑀸𑀦𑀸 𑀳𑀼𑀢𑁆𑀯𑀸**𑀢𑀺 𑀪𑀺𑀦𑁆𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑀢𑁆𑀢𑀸 𑀅𑀢𑁆𑀢𑀦𑁄 𑀆𑀭𑀫𑁆𑀫𑀡𑀪𑀽𑀢𑀸𑀦𑀁 𑀤𑀼𑀓𑁆𑀔𑀺𑀢𑀲𑀼𑀔𑀺𑀢𑀲𑀢𑁆𑀢𑀸𑀦𑀁 𑀆𑀧𑀸𑀣𑀕𑀫𑀦𑀸𑀧𑁂𑀓𑁆𑀔𑀢𑀸𑀬 𑀯𑀺𑀲𑀼𑀁 𑀯𑀺𑀲𑀼𑀁 𑀳𑀼𑀢𑁆𑀯𑀸. **𑀏𑀢𑁆𑀣𑀸**𑀢𑀺 𑀇𑀫𑁂𑀲𑀼 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼, 𑀓𑀭𑀼𑀡𑀸𑀫𑀼𑀤𑀺𑀢𑀸𑀪𑀸𑀯𑀦𑀸𑀓𑀸𑀮𑁂 𑀅𑀧𑁆𑀧𑀦𑀸𑀯𑀻𑀣𑀺𑀢𑁄 𑀧𑀼𑀩𑁆𑀩𑁂 𑀧𑀭𑀺𑀘𑀬𑀯𑀲𑁂𑀦 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀘𑀺𑀢𑁆𑀢𑁂𑀳𑀺𑀧𑀺 𑀧𑀭𑀺𑀓𑀫𑁆𑀫𑀁 𑀳𑁄𑀢𑀺, 𑀬𑀣𑀸 𑀢𑀁 𑀧𑀕𑀼𑀡𑀕𑀦𑁆𑀣𑀁 𑀲𑀚𑁆𑀛𑀸𑀬𑀦𑁆𑀢𑀲𑁆𑀲 𑀓𑀤𑀸𑀘𑀺 𑀅𑀜𑁆𑀜𑀯𑀺𑀳𑀺𑀢𑀲𑁆𑀲𑀧𑀺 𑀲𑀚𑁆𑀛𑀸𑀬𑀦𑀁, 𑀬𑀣𑀸 𑀘 𑀧𑀕𑀼𑀡𑀯𑀺𑀧𑀲𑁆𑀲𑀦𑀸𑀬 𑀲𑀗𑁆𑀔𑀸𑀭𑁂 𑀲𑀫𑁆𑀫𑀲𑀦𑁆𑀢𑀲𑁆𑀲 𑀓𑀤𑀸𑀘𑀺 𑀧𑀭𑀺𑀘𑀬𑀩𑀮𑁂𑀦 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀘𑀺𑀢𑁆𑀢𑁂𑀳𑀺𑀧𑀺 𑀲𑀫𑁆𑀫𑀲𑀦𑀦𑁆𑀢𑀺 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑁂𑀲𑀼 𑀓𑀭𑀼𑀡𑀸𑀫𑀼𑀤𑀺𑀢𑀸𑀦𑀁 𑀅𑀲𑀫𑁆𑀪𑀯𑀯𑀸𑀤𑁄 𑀓𑁂𑀘𑀺𑀯𑀸𑀤𑁄 𑀓𑀢𑁄. 𑀅𑀧𑁆𑀧𑀦𑀸𑀯𑀻𑀣𑀺𑀬𑀁 𑀧𑀦 𑀢𑀸𑀲𑀁 𑀏𑀓𑀦𑁆𑀢𑀢𑁄 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑁂𑀲𑁆𑀯𑁂𑀯 𑀲𑀫𑁆𑀪𑀯𑁄 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑁄 𑀪𑀺𑀦𑁆𑀦𑀚𑀸𑀢𑀺𑀓𑀲𑁆𑀲 𑀯𑀺𑀬 𑀪𑀺𑀦𑁆𑀦𑀯𑁂𑀤𑀦𑀲𑁆𑀲𑀧𑀺 𑀆𑀲𑁂𑀯𑀦𑀧𑀘𑁆𑀘𑀬𑀸𑀪𑀸𑀯𑀢𑁄.
+
+32\. **𑀢𑀬𑁄 𑀲𑁄𑀴𑀲𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀽**𑀢𑀺 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀘𑀸𑀤𑀬𑁄 𑀢𑀬𑁄 𑀥𑀫𑁆𑀫𑀸 𑀅𑀝𑁆𑀞𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀯𑀲𑁂𑀦 𑀲𑁄𑀴𑀲𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀚𑀸𑀬𑀦𑁆𑀢𑀺.
+
+33\. 𑀏𑀯𑀁 𑀦𑀺𑀬𑀢𑀸𑀦𑀺𑀬𑀢𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀯𑀲𑁂𑀦 𑀯𑀼𑀢𑁆𑀢𑁂𑀲𑀼 𑀅𑀦𑀺𑀬𑀢𑀥𑀫𑁆𑀫𑁂 𑀏𑀓𑀢𑁄 𑀤𑀲𑁆𑀲𑁂𑀢𑁆𑀯𑀸 𑀲𑁂𑀲𑀸𑀦𑀁 𑀦𑀺𑀬𑀢𑀪𑀸𑀯𑀁 𑀤𑀻𑀧𑁂𑀢𑀼𑀁 **‘‘𑀇𑀲𑁆𑀲𑀸𑀫𑀘𑁆𑀙𑁂𑀭𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺 𑀯𑀼𑀢𑁆𑀢𑀁. 𑀇𑀲𑁆𑀲𑀸𑀫𑀘𑁆𑀙𑁂𑀭𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀯𑀺𑀭𑀢𑀺𑀓𑀭𑀼𑀡𑀸𑀤𑀬𑁄 𑀦𑀸𑀦𑀸 𑀓𑀤𑀸𑀘𑀺 𑀚𑀸𑀬𑀦𑁆𑀢𑀺, 𑀫𑀸𑀦𑁄 𑀘 𑀓𑀤𑀸𑀘𑀺 ‘‘𑀲𑁂𑀬𑁆𑀬𑁄𑀳𑀫𑀲𑁆𑀫𑀻’’𑀢𑁆𑀬𑀸𑀤𑀺𑀯𑀲𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁 𑀚𑀸𑀬𑀢𑀺. 𑀣𑀺𑀦𑀫𑀺𑀤𑁆𑀥𑀁 **𑀢𑀣𑀸** 𑀓𑀤𑀸𑀘𑀺 𑀅𑀓𑀫𑁆𑀫𑀜𑁆𑀜𑀢𑀸𑀯𑀲𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁 **𑀲𑀳** 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁 𑀅𑀯𑀺𑀧𑁆𑀧𑀬𑁄𑀕𑀺𑀯𑀲𑁂𑀦 𑀚𑀸𑀬𑀢𑀻𑀢𑀺 𑀬𑁄𑀚𑀦𑀸. 𑀅𑀣 𑀯𑀸 **𑀫𑀸𑀦𑁄 𑀘𑀸**𑀢𑀺 𑀏𑀢𑁆𑀣 **𑀘**-𑀲𑀤𑁆𑀤𑀁 ‘‘𑀲𑀳𑀸’’𑀢𑀺 𑀏𑀢𑁆𑀣𑀸𑀧𑀺 𑀬𑁄𑀚𑁂𑀢𑁆𑀯𑀸 𑀣𑀺𑀦𑀫𑀺𑀤𑁆𑀥𑀁 **𑀢𑀣𑀸 𑀓𑀤𑀸𑀘𑀺 𑀲𑀳** 𑀘 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑀺𑀓𑀧𑀝𑀺𑀖𑁂, 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑀺𑀓𑁂𑀲𑀼 𑀘 𑀇𑀲𑁆𑀲𑀸𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑁂𑀳𑀺, 𑀫𑀸𑀦𑁂𑀦 𑀘 𑀲𑀤𑁆𑀥𑀺𑀁, **𑀓𑀤𑀸𑀘𑀺** 𑀢𑀤𑀺𑀢𑀭𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀓𑀸𑀮𑁂, 𑀢𑀁𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀓𑀸𑀮𑁂𑀧𑀺 𑀯𑀸 **𑀦𑀸𑀦𑀸** 𑀘 𑀚𑀸𑀬𑀢𑀻𑀢𑀺 𑀬𑁄𑀚𑀦𑀸 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀸. 𑀅𑀧𑀭𑁂 𑀧𑀦 𑀆𑀘𑀭𑀺𑀬𑀸 ‘‘𑀫𑀸𑀦𑁄 𑀘 𑀣𑀺𑀦𑀫𑀺𑀤𑁆𑀥𑀜𑁆𑀘 𑀢𑀣𑀸 𑀓𑀤𑀸𑀘𑀺 𑀦𑀸𑀦𑀸 𑀓𑀤𑀸𑀘𑀺 𑀲𑀳 𑀘 𑀚𑀸𑀬𑀢𑀻’’𑀢𑀺 𑀏𑀢𑁆𑀢𑀓𑀫𑁂𑀯 𑀬𑁄𑀚𑁂𑀲𑀼𑀁.
+
+34\. **𑀲𑁂𑀲𑀸**𑀢𑀺 𑀬𑀣𑀸𑀯𑀼𑀢𑁆𑀢𑁂𑀳𑀺 𑀏𑀓𑀸𑀤𑀲𑀳𑀺 𑀅𑀦𑀺𑀬𑀢𑁂𑀳𑀺 𑀇𑀢𑀭𑁂 𑀏𑀓𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲. 𑀓𑁂𑀘𑀺 𑀧𑀦 ‘‘𑀬𑀣𑀸𑀯𑀼𑀢𑁆𑀢𑁂𑀳𑀺 𑀅𑀦𑀺𑀬𑀢𑀬𑁂𑀯𑀸𑀧𑀦𑀓𑁂𑀳𑀺 𑀲𑁂𑀲𑀸 𑀦𑀺𑀬𑀢𑀬𑁂𑀯𑀸𑀧𑀦𑀓𑀸’’𑀢𑀺 𑀯𑀡𑁆𑀡𑁂𑀦𑁆𑀢𑀺, 𑀢𑀁 𑀢𑁂𑀲𑀁 𑀫𑀢𑀺𑀫𑀢𑁆𑀢𑀁, 𑀇𑀥 𑀬𑁂𑀯𑀸𑀧𑀦𑀓𑀦𑀸𑀫𑁂𑀦 𑀓𑁂𑀲𑀜𑁆𑀘𑀺 𑀅𑀦𑀼𑀤𑁆𑀥𑀝𑀢𑁆𑀢𑀸. 𑀓𑁂𑀯𑀮𑀜𑁆𑀳𑁂𑀢𑁆𑀣 𑀦𑀺𑀬𑀢𑀸𑀦𑀺𑀬𑀢𑀯𑀲𑁂𑀦 𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑁂𑀲𑀼 𑀬𑀣𑀸𑀭𑀳𑀁 𑀮𑀩𑁆𑀪𑀫𑀸𑀦𑀘𑁂𑀢𑀲𑀺𑀓𑀫𑀢𑁆𑀢𑀲𑀦𑁆𑀤𑀲𑁆𑀲𑀦𑀁 𑀆𑀘𑀭𑀺𑀬𑁂𑀦 𑀓𑀢𑀁, 𑀦 𑀬𑁂𑀯𑀸𑀧𑀦𑀓𑀦𑀸𑀫𑁂𑀦 𑀓𑁂𑀘𑀺 𑀉𑀤𑁆𑀥𑀝𑀸𑀢𑀺.
+
+𑀏𑀯𑀁 𑀢𑀸𑀯 ‘‘𑀨𑀲𑁆𑀲𑀸𑀤𑀻𑀲𑀼 𑀅𑀬𑀁 𑀥𑀫𑁆𑀫𑁄 𑀏𑀢𑁆𑀢𑀓𑁂𑀲𑀼 𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀉𑀧𑀮𑀩𑁆𑀪𑀢𑀻’’𑀢𑀺 𑀘𑀺𑀢𑁆𑀢𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑀯𑀲𑁂𑀦 𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀁 𑀤𑀲𑁆𑀲𑁂𑀢𑁆𑀯𑀸 𑀇𑀤𑀸𑀦𑀺 ‘‘𑀇𑀫𑀲𑁆𑀫𑀺𑀁 𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑁂 𑀏𑀢𑁆𑀢𑀓𑀸 𑀘𑁂𑀢𑀲𑀺𑀓𑀸’’𑀢𑀺 𑀘𑁂𑀢𑀲𑀺𑀓𑀭𑀸𑀲𑀺𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑀯𑀲𑁂𑀦 𑀲𑀗𑁆𑀕𑀳𑀁 𑀤𑀲𑁆𑀲𑁂𑀢𑀼𑀁 **‘‘𑀲𑀗𑁆𑀕𑀳𑀜𑁆𑀘𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺 𑀯𑀼𑀢𑁆𑀢𑀁.
+
+*𑀲𑁄𑀪𑀦𑀘𑁂𑀢𑀲𑀺𑀓𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+*𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+#### 𑀲𑀗𑁆𑀕𑀳𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸
+
+35\. **‘‘𑀙𑀢𑁆𑀢𑀺𑀁𑀲𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺 𑀢𑀢𑁆𑀣 𑀢𑀢𑁆𑀣 𑀬𑀣𑀸𑀭𑀳𑀁 𑀮𑀩𑁆𑀪𑀫𑀸𑀦𑀓𑀥𑀫𑁆𑀫𑀯𑀲𑁂𑀦 𑀕𑀡𑀦𑀲𑀗𑁆𑀕𑀳𑁄.
+
+36\. 𑀧𑀞𑀫𑀚𑁆𑀛𑀸𑀦𑁂 𑀦𑀺𑀬𑀼𑀢𑁆𑀢𑀸𑀦𑀺 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺, 𑀢𑀁 𑀯𑀸 𑀏𑀢𑁂𑀲𑀁 𑀅𑀢𑁆𑀣𑀻𑀢𑀺 **𑀧𑀞𑀫𑀚𑁆𑀛𑀸𑀦𑀺𑀓𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀺**. 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀦𑀁 𑀲𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀢𑁆𑀢𑀸, 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀸𑀦𑀜𑁆𑀘 𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑀢𑁆𑀢𑀸 𑀯𑀼𑀢𑁆𑀢𑀁 **‘‘𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀯𑀚𑁆𑀚𑀺𑀢𑀸’’**𑀢𑀺. **‘‘𑀢𑀣𑀸’’**𑀢𑀺 𑀇𑀫𑀺𑀦𑀸 𑀅𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑀸, 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀯𑀚𑁆𑀚𑀺𑀢𑀸 𑀲𑁄𑀪𑀦𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀘 𑀲𑀗𑁆𑀕𑀳𑀁 𑀕𑀘𑁆𑀙𑀦𑁆𑀢𑀻𑀢𑀺 𑀆𑀓𑀟𑁆𑀠𑀢𑀺. **𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸**𑀢𑀺 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀧𑀻𑀢𑀺𑀲𑀼𑀔𑀯𑀚𑁆𑀚𑀸 𑀲𑀼𑀔𑀝𑁆𑀞𑀸𑀦𑀁 𑀧𑀯𑀺𑀝𑁆𑀞𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬 𑀲𑀳𑀕𑀢𑀸. **𑀧𑀜𑁆𑀘𑀓𑀚𑁆𑀛𑀸𑀦𑀯𑀲𑁂𑀦𑀸**𑀢𑀺 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑁂 𑀯𑀺𑀲𑀼𑀁 𑀯𑀺𑀲𑀼𑀁 𑀅𑀢𑀺𑀓𑁆𑀓𑀫𑀺𑀢𑁆𑀯𑀸 𑀪𑀸𑀯𑁂𑀦𑁆𑀢𑀲𑁆𑀲 𑀦𑀸𑀢𑀺𑀢𑀺𑀓𑁆𑀔𑀜𑀸𑀡𑀲𑁆𑀲 𑀯𑀲𑁂𑀦 𑀤𑁂𑀲𑀺𑀢𑀲𑁆𑀲 𑀛𑀸𑀦𑀧𑀜𑁆𑀘𑀓𑀲𑁆𑀲 𑀯𑀲𑁂𑀦. 𑀢𑁂 𑀧𑀦 𑀏𑀓𑀢𑁄 𑀅𑀢𑀺𑀓𑁆𑀓𑀫𑀺𑀢𑁆𑀯𑀸 𑀪𑀸𑀯𑁂𑀦𑁆𑀢𑀲𑁆𑀲 𑀢𑀺𑀓𑁆𑀔𑀜𑀸𑀡𑀲𑁆𑀲 𑀯𑀲𑁂𑀦 𑀤𑁂𑀲𑀺𑀢𑀘𑀢𑀼𑀓𑁆𑀓𑀚𑁆𑀛𑀸𑀦𑀯𑀲𑁂𑀦 𑀤𑀼𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀺𑀓𑁂𑀲𑀼 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀯𑀚𑁆𑀚𑀺𑀢𑀸𑀦𑀁 𑀲𑀫𑁆𑀪𑀯𑀢𑁄 𑀘𑀢𑀼𑀥𑀸 𑀏𑀯 𑀲𑀗𑁆𑀕𑀳𑁄 𑀳𑁄𑀢𑀻𑀢𑀺 𑀅𑀥𑀺𑀧𑁆𑀧𑀸𑀬𑁄.
+
+37\. **𑀢𑁂𑀢𑁆𑀢𑀺𑀁𑀲𑀤𑁆𑀯𑀬𑀁** 𑀘𑀢𑀼𑀢𑁆𑀣𑀧𑀜𑁆𑀘𑀫𑀚𑁆𑀛𑀸𑀦𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼.
+
+#### 𑀫𑀳𑀕𑁆𑀕𑀢𑀘𑀺𑀢𑁆𑀢𑀲𑀗𑁆𑀕𑀳𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸
+
+38\. **𑀢𑀻𑀲𑀽**𑀢𑀺 𑀓𑀼𑀲𑀮𑀯𑀺𑀧𑀸𑀓𑀓𑀺𑀭𑀺𑀬𑀯𑀲𑁂𑀦 𑀢𑀺𑀯𑀺𑀥𑁂𑀲𑀼 𑀲𑀻𑀮𑀯𑀺𑀲𑀼𑀤𑁆𑀥𑀺𑀯𑀲𑁂𑀦 𑀲𑀼𑀯𑀺𑀲𑁄𑀥𑀺𑀢𑀓𑀸𑀬𑀯𑀘𑀻𑀧𑀬𑁄𑀕𑀲𑁆𑀲 𑀓𑁂𑀯𑀮𑀁 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀸𑀥𑀸𑀦𑀫𑀢𑁆𑀢𑁂𑀦 𑀫𑀳𑀕𑁆𑀕𑀢𑀚𑁆𑀛𑀸𑀦𑀸𑀦𑀺 𑀧𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺, 𑀦 𑀧𑀦 𑀓𑀸𑀬𑀯𑀘𑀻𑀓𑀫𑁆𑀫𑀸𑀦𑀁 𑀯𑀺𑀲𑁄𑀥𑀦𑀯𑀲𑁂𑀦, 𑀦𑀸𑀧𑀺 𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀤𑀼𑀭𑀸𑀚𑀻𑀯𑀸𑀦𑀁 𑀲𑀫𑀼𑀘𑁆𑀙𑀺𑀦𑁆𑀤𑀦𑀧𑀝𑀺𑀧𑁆𑀧𑀲𑁆𑀲𑀫𑁆𑀪𑀦𑀯𑀲𑁂𑀦𑀸𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁 **‘‘𑀯𑀺𑀭𑀢𑀺𑀯𑀚𑁆𑀚𑀺𑀢𑀸’’**𑀢𑀺. **𑀧𑀘𑁆𑀘𑁂𑀓𑀫𑁂𑀯𑀸**𑀢𑀺 𑀯𑀺𑀲𑀼𑀁 𑀯𑀺𑀲𑀼𑀁𑀬𑁂𑀯. **𑀧𑀦𑁆𑀦𑀭𑀲𑀲𑀽**𑀢𑀺 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀯𑀲𑁂𑀦 𑀢𑀻𑀲𑀼, 𑀆𑀭𑀼𑀧𑁆𑀧𑀯𑀲𑁂𑀦 𑀤𑁆𑀯𑀸𑀤𑀲𑀲𑀽𑀢𑀺 𑀧𑀦𑁆𑀦𑀭𑀲𑀲𑀼. **𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀦 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀻**𑀢𑀺 𑀏𑀢𑁆𑀣 𑀓𑀸𑀭𑀡𑀁 𑀯𑀼𑀢𑁆𑀢𑀫𑁂𑀯.
+
+*𑀫𑀳𑀕𑁆𑀕𑀢𑀘𑀺𑀢𑁆𑀢𑀲𑀗𑁆𑀕𑀳𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+#### 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀲𑁄𑀪𑀦𑀘𑀺𑀢𑁆𑀢𑀲𑀗𑁆𑀕𑀳𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸
+
+40\. **𑀧𑀘𑁆𑀘𑁂𑀓𑀫𑁂𑀯𑀸**𑀢𑀺 𑀏𑀓𑁂𑀓𑀸𑀬𑁂𑀯. 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀦𑀁 𑀳𑀺 𑀲𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀢𑁆𑀢𑀸, 𑀯𑀺𑀭𑀢𑀻𑀦𑀜𑁆𑀘 𑀯𑀻𑀢𑀓𑁆𑀓𑀫𑀺𑀢𑀩𑁆𑀩𑀯𑀢𑁆𑀣𑀼𑀯𑀺𑀲𑀬𑀢𑁆𑀢𑀸 𑀦𑀢𑁆𑀣𑀺 𑀢𑀸𑀲𑀁 𑀏𑀓𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑁂 𑀲𑀫𑁆𑀪𑀯𑁄𑀢𑀺 𑀮𑁄𑀓𑀺𑀬𑀯𑀺𑀭𑀢𑀻𑀦𑀁 𑀏𑀓𑀦𑁆𑀢𑀓𑀼𑀲𑀮𑀲𑀪𑀸𑀯𑀢𑁆𑀢𑀸 𑀦𑀢𑁆𑀣𑀺 𑀅𑀩𑁆𑀬𑀸𑀓𑀢𑁂𑀲𑀼 𑀲𑀫𑁆𑀪𑀯𑁄𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁 **‘‘𑀯𑀺𑀭𑀢𑀺𑀯𑀚𑁆𑀚𑀺𑀢𑀸’’**𑀢𑀺. 𑀢𑁂𑀦𑀸𑀳 ‘‘𑀧𑀜𑁆𑀘 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀸 𑀓𑀼𑀲𑀮𑀸𑀬𑁂𑀯𑀸’’𑀢𑀺 (𑀯𑀺𑀪. 715). 𑀇𑀢𑀭𑀣𑀸 𑀲𑀤𑁆𑀥𑀸𑀲𑀢𑀺𑀆𑀤𑀬𑁄 𑀯𑀺𑀬 ‘‘𑀲𑀺𑀬𑀸 𑀓𑀼𑀲𑀮𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀩𑁆𑀬𑀸𑀓𑀢𑀸’’𑀢𑀺 𑀯𑀤𑁂𑀬𑁆𑀬. 𑀨𑀮𑀲𑁆𑀲 𑀧𑀦 𑀫𑀕𑁆𑀕𑀧𑀝𑀺𑀩𑀺𑀫𑁆𑀩𑀪𑀽𑀢𑀢𑁆𑀢𑀸, 𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀤𑀼𑀭𑀸𑀚𑀻𑀯𑀸𑀦𑀁 𑀧𑀝𑀺𑀧𑁆𑀧𑀲𑁆𑀲𑀫𑁆𑀪𑀦𑀢𑁄 𑀘 𑀦 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀯𑀺𑀭𑀢𑀻𑀦𑀁 𑀏𑀓𑀦𑁆𑀢𑀓𑀼𑀲𑀮𑀢𑀸 𑀬𑀼𑀢𑁆𑀢𑀸𑀢𑀺 𑀢𑀸𑀲𑀁 𑀢𑀢𑁆𑀣 𑀅𑀕𑁆𑀕𑀳𑀡𑀁. 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀫𑁆𑀧𑀺 𑀏𑀓𑀦𑁆𑀢𑀧𑀭𑀺𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀢𑁆𑀢𑀸, 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀦𑀜𑁆𑀘 𑀲𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀢𑁆𑀢𑀸, 𑀯𑀺𑀭𑀢𑀻𑀦𑀫𑁆𑀧𑀺 𑀏𑀓𑀦𑁆𑀢𑀓𑀼𑀲𑀮𑀢𑁆𑀢𑀸 𑀯𑀼𑀢𑁆𑀢𑀁 **‘‘𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀯𑀺𑀭𑀢𑀺𑀯𑀚𑁆𑀚𑀺𑀢𑀸’’**𑀢𑀺.
+
+𑀦𑀦𑀼 𑀘 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀸𑀤𑀺𑀆𑀭𑀫𑁆𑀫𑀡𑀫𑁆𑀧𑀺 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀁 𑀳𑁄𑀢𑀻𑀢𑀺 𑀢𑀲𑁆𑀲 𑀯𑀺𑀧𑀸𑀓𑁂𑀦𑀧𑀺 𑀓𑀼𑀲𑀮𑀲𑀤𑀺𑀲𑀸𑀭𑀫𑁆𑀫𑀡𑁂𑀦 𑀪𑀯𑀺𑀢𑀩𑁆𑀩𑀁 𑀬𑀣𑀸 𑀢𑀁 𑀫𑀳𑀕𑁆𑀕𑀢𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀯𑀺𑀧𑀸𑀓𑁂𑀳𑀻𑀢𑀺? 𑀦𑀬𑀺𑀤𑀫𑁂𑀯𑀁, 𑀓𑀸𑀫𑀢𑀡𑁆𑀳𑀸𑀥𑀻𑀦𑀲𑁆𑀲 𑀨𑀮𑀪𑀽𑀢𑀢𑁆𑀢𑀸. 𑀬𑀣𑀸 𑀳𑀺 𑀤𑀸𑀲𑀺𑀬𑀸 𑀧𑀼𑀢𑁆𑀢𑁄 𑀫𑀸𑀢𑀭𑀸 𑀇𑀘𑁆𑀙𑀺𑀢𑀁 𑀓𑀸𑀢𑀼𑀁 𑀅𑀲𑀓𑁆𑀓𑁄𑀦𑁆𑀢𑁄 𑀲𑀸𑀫𑀺𑀓𑁂𑀦𑁂𑀯 𑀇𑀘𑁆𑀙𑀺𑀢𑀺𑀘𑁆𑀙𑀺𑀢𑀁 𑀓𑀭𑁄𑀢𑀺, 𑀏𑀯𑀁 𑀓𑀸𑀫𑀢𑀡𑁆𑀳𑀸𑀬𑀢𑁆𑀢𑀢𑀸𑀬 𑀤𑀸𑀲𑀺𑀲𑀤𑀺𑀲𑀲𑁆𑀲 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀓𑀫𑁆𑀫𑀲𑁆𑀲 𑀯𑀺𑀧𑀸𑀓𑀪𑀽𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀢𑁂𑀦 𑀕𑀳𑀺𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀅𑀕𑁆𑀕𑀳𑁂𑀢𑁆𑀯𑀸 𑀓𑀸𑀫𑀢𑀡𑁆𑀳𑀸𑀭𑀫𑁆𑀫𑀡𑀫𑁂𑀯 𑀕𑀡𑁆𑀳𑀸𑀢𑀻𑀢𑀺. **𑀤𑁆𑀯𑀸𑀤𑀲𑀥𑀸**𑀢𑀺 𑀓𑀼𑀲𑀮𑀯𑀺𑀧𑀸𑀓𑀓𑀺𑀭𑀺𑀬𑀪𑁂𑀤𑁂𑀲𑀼 𑀧𑀘𑁆𑀘𑁂𑀓𑀁 𑀘𑀢𑁆𑀢𑀸𑀭𑁄 𑀘𑀢𑁆𑀢𑀸𑀭𑁄 𑀤𑀼𑀓𑀸𑀢𑀺 𑀓𑀢𑁆𑀯𑀸 𑀢𑀻𑀲𑀼 𑀤𑁆𑀯𑀸𑀤𑀲𑀥𑀸.
+
+42\. 𑀇𑀤𑀸𑀦𑀺 𑀇𑀫𑁂𑀲𑀼 𑀧𑀞𑀫𑀚𑁆𑀛𑀸𑀦𑀺𑀓𑀸𑀤𑀻𑀳𑀺 𑀤𑀼𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀺𑀓𑀸𑀤𑀻𑀦𑀁 𑀪𑁂𑀤𑀓𑀭𑀥𑀫𑁆𑀫𑁂 𑀤𑀲𑁆𑀲𑁂𑀢𑀼𑀁 **‘‘𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑁂 𑀛𑀸𑀦𑀥𑀫𑁆𑀫𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺 𑀯𑀼𑀢𑁆𑀢𑀁. **𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑁂** 𑀘𑀺𑀢𑁆𑀢𑁂 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀧𑀻𑀢𑀺𑀲𑀼𑀔𑀯𑀲𑁂𑀦 **𑀛𑀸𑀦𑀥𑀫𑁆𑀫𑀸 𑀯𑀺𑀲𑁂𑀲𑀓𑀸** 𑀪𑁂𑀤𑀓𑀸. **𑀫𑀚𑁆𑀛𑀺𑀫𑁂** 𑀫𑀳𑀕𑁆𑀕𑀢𑁂 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸, 𑀛𑀸𑀦𑀥𑀫𑁆𑀫𑀸 𑀘. **𑀧𑀭𑀺𑀢𑁆𑀢𑁂𑀲𑀼** 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑁂𑀲𑀼 𑀯𑀺𑀭𑀢𑀻, 𑀜𑀸𑀡𑀧𑀻𑀢𑀻 𑀘 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸 𑀘 𑀯𑀺𑀲𑁂𑀲𑀓𑀸, 𑀢𑀢𑁆𑀣 **𑀯𑀺𑀭𑀢𑀻** 𑀓𑀼𑀲𑀮𑁂𑀳𑀺 𑀯𑀺𑀧𑀸𑀓𑀓𑀺𑀭𑀺𑀬𑀸𑀦𑀁 𑀯𑀺𑀲𑁂𑀲𑀓𑀸, **𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸** 𑀓𑀼𑀲𑀮𑀓𑀺𑀭𑀺𑀬𑁂𑀳𑀺 𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀁, **𑀜𑀸𑀡𑀧𑀻𑀢𑀻** 𑀧𑀦 𑀢𑀻𑀲𑀼 𑀧𑀞𑀫𑀬𑀼𑀕𑀴𑀸𑀤𑀻𑀳𑀺 𑀤𑀼𑀢𑀺𑀬𑀬𑀼𑀕𑀴𑀸𑀤𑀻𑀦𑀦𑁆𑀢𑀺 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀁.
+
+*𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀲𑁄𑀪𑀦𑀘𑀺𑀢𑁆𑀢𑀲𑀗𑁆𑀕𑀳𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+#### 𑀅𑀓𑀼𑀲𑀮𑀘𑀺𑀢𑁆𑀢𑀲𑀗𑁆𑀕𑀳𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸
+
+44\. **𑀤𑀼𑀢𑀺𑀬𑁂 𑀅𑀲𑀗𑁆𑀔𑀸𑀭𑀺𑀓𑁂**𑀢𑀺 𑀤𑀺𑀝𑁆𑀞𑀺𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑁂 𑀅𑀲𑀗𑁆𑀔𑀸𑀭𑀺𑀓𑁂 𑀮𑁄𑀪𑀫𑀸𑀦𑁂𑀦 𑀢𑀣𑁂𑀯 𑀅𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑀸, 𑀅𑀓𑀼𑀲𑀮𑀲𑀸𑀥𑀸𑀭𑀡𑀸 𑀘 𑀏𑀓𑀽𑀦𑀯𑀻𑀲𑀢𑀺 𑀥𑀫𑁆𑀫𑀸𑀢𑀺 𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑁄.
+
+45\. **𑀢𑀢𑀺𑀬𑁂**𑀢𑀺 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀤𑀺𑀝𑁆𑀞𑀺𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑁂 𑀅𑀲𑀗𑁆𑀔𑀸𑀭𑀺𑀓𑁂.
+
+46\. **𑀘𑀢𑀼𑀢𑁆𑀣𑁂**𑀢𑀺 𑀤𑀺𑀝𑁆𑀞𑀺𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑁂 𑀅𑀲𑀗𑁆𑀔𑀸𑀭𑀺𑀓𑁂.
+
+47\. **𑀇𑀲𑁆𑀲𑀸𑀫𑀘𑁆𑀙𑀭𑀺𑀬𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀸𑀦𑀺 𑀧𑀦𑁂𑀢𑁆𑀣 𑀧𑀘𑁆𑀘𑁂𑀓𑀫𑁂𑀯 𑀬𑁄𑀚𑁂𑀢𑀩𑁆𑀩𑀸𑀦𑀺** 𑀪𑀺𑀦𑁆𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑀢𑁆𑀢𑀸𑀬𑁂𑀯𑀸𑀢𑀺 𑀅𑀥𑀺𑀧𑁆𑀧𑀸𑀬𑁄.
+
+50\. 𑀅𑀥𑀺𑀫𑁄𑀓𑁆𑀔𑀲𑁆𑀲 𑀦𑀺𑀘𑁆𑀙𑀬𑀸𑀓𑀸𑀭𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀢𑁄 𑀤𑁆𑀯𑁂𑀴𑁆𑀳𑀓𑀲𑀪𑀸𑀯𑁂 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀘𑀺𑀢𑁆𑀢𑁂 𑀲𑀫𑁆𑀪𑀯𑁄 𑀦𑀢𑁆𑀣𑀻𑀢𑀺 **‘‘𑀅𑀥𑀺𑀫𑁄𑀓𑁆𑀔𑀯𑀺𑀭𑀳𑀺𑀢𑀸’’**𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁.
+
+51\. 𑀏𑀓𑀽𑀦𑀯𑀻𑀲𑀢𑀺 𑀧𑀞𑀫𑀤𑀼𑀢𑀺𑀬𑀅𑀲𑀗𑁆𑀔𑀸𑀭𑀺𑀓𑁂𑀲𑀼, 𑀅𑀝𑁆𑀞𑀸𑀭𑀲 𑀢𑀢𑀺𑀬𑀘𑀢𑀼𑀢𑁆𑀣𑀅𑀲𑀗𑁆𑀔𑀸𑀭𑀺𑀓𑁂𑀲𑀼, 𑀯𑀻𑀲 𑀧𑀜𑁆𑀘𑀫𑁂 𑀅𑀲𑀗𑁆𑀔𑀸𑀭𑀺𑀓𑁂, 𑀏𑀓𑀯𑀻𑀲 𑀧𑀞𑀫𑀤𑀼𑀢𑀺𑀬𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑀺𑀓𑁂𑀲𑀼, 𑀯𑀻𑀲𑀢𑀺 𑀢𑀢𑀺𑀬𑀘𑀢𑀼𑀢𑁆𑀣𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑀺𑀓𑁂𑀲𑀼, 𑀤𑁆𑀯𑀸𑀯𑀻𑀲 𑀧𑀜𑁆𑀘𑀫𑁂 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑀺𑀓𑁂, 𑀧𑀦𑁆𑀦𑀭𑀲 𑀫𑁄𑀫𑀽𑀳𑀤𑁆𑀯𑀬𑁂𑀢𑀺 𑀏𑀯𑀁 𑀅𑀓𑀼𑀲𑀮𑁂 𑀲𑀢𑁆𑀢𑀥𑀸 𑀞𑀺𑀢𑀸𑀢𑀺 𑀬𑁄𑀚𑀦𑀸.
+
+52\. **𑀲𑀸𑀥𑀸𑀭𑀡𑀸**𑀢𑀺 𑀅𑀓𑀼𑀲𑀮𑀸𑀦𑀁 𑀲𑀩𑁆𑀩𑁂𑀲𑀫𑁂𑀯 𑀲𑀸𑀥𑀸𑀭𑀡𑀪𑀽𑀢𑀸 **𑀘𑀢𑁆𑀢𑀸𑀭𑁄 𑀲𑀫𑀸𑀦𑀸 𑀘** 𑀙𑀦𑁆𑀤𑀧𑀻𑀢𑀺𑀅𑀥𑀺𑀫𑁄𑀓𑁆𑀔𑀯𑀚𑁆𑀚𑀺𑀢𑀸 𑀅𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑀸 𑀅𑀧𑀭𑁂 𑀤𑀲𑀸𑀢𑀺 𑀏𑀢𑁂 𑀘𑀼𑀤𑁆𑀤𑀲 𑀥𑀫𑁆𑀫𑀸 𑀲𑀩𑁆𑀩𑀸𑀓𑀼𑀲𑀮𑀬𑁄𑀕𑀺𑀦𑁄𑀢𑀺 𑀧𑀯𑀼𑀘𑁆𑀘𑀦𑁆𑀢𑀻𑀢𑀺 𑀬𑁄𑀚𑀦𑀸.
+
+*𑀅𑀓𑀼𑀲𑀮𑀘𑀺𑀢𑁆𑀢𑀲𑀗𑁆𑀕𑀳𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+#### 𑀅𑀳𑁂𑀢𑀼𑀓𑀘𑀺𑀢𑁆𑀢𑀲𑀗𑁆𑀕𑀳𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸
+
+54\. **‘‘𑀢𑀣𑀸’’**𑀢𑀺 𑀇𑀫𑀺𑀦𑀸 𑀅𑀜𑁆𑀜𑀲𑀫𑀸𑀦𑁂 𑀧𑀘𑁆𑀘𑀸𑀫𑀲𑀢𑀺.
+
+56\. 𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼𑀬𑀸 𑀯𑀺𑀬 𑀯𑀺𑀲𑀺𑀝𑁆𑀞𑀫𑀦𑀦𑀓𑀺𑀘𑁆𑀘𑀸𑀬𑁄𑀕𑀢𑁄 𑀫𑀦𑀦𑀫𑀢𑁆𑀢𑀸 𑀥𑀸𑀢𑀽𑀢𑀺 **𑀫𑀦𑁄𑀥𑀸𑀢𑀼. 𑀅𑀳𑁂𑀢𑀼𑀓𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀼𑀕𑀴𑁂**𑀢𑀺 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀤𑁆𑀯𑀬𑁂.
+
+58\. 𑀤𑁆𑀯𑀸𑀤𑀲 𑀳𑀲𑀦𑀘𑀺𑀢𑁆𑀢𑁂, 𑀏𑀓𑀸𑀤𑀲 𑀯𑁄𑀝𑁆𑀞𑀩𑁆𑀩𑀦𑀲𑀼𑀔𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑁂𑀲𑀼, 𑀤𑀲 𑀫𑀦𑁄𑀥𑀸𑀢𑀼𑀢𑁆𑀢𑀺𑀓𑀸𑀳𑁂𑀢𑀼𑀓𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀼𑀕𑀴𑀯𑀲𑁂𑀦 𑀧𑀜𑁆𑀘𑀲𑀼, 𑀲𑀢𑁆𑀢 𑀤𑁆𑀯𑀺𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑁂𑀲𑀽𑀢𑀺 𑀅𑀝𑁆𑀞𑀸𑀭𑀲𑀸𑀳𑁂𑀢𑀼𑀓𑁂𑀲𑀼 𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑁂𑀲𑀼 𑀲𑀗𑁆𑀕𑀳𑁄 𑀘𑀢𑀼𑀩𑁆𑀩𑀺𑀥𑁄 𑀳𑁄𑀢𑀻𑀢𑀺 𑀬𑁄𑀚𑀦𑀸.
+
+59\. **𑀢𑁂𑀢𑁆𑀢𑀺𑀁𑀲𑀯𑀺𑀥𑀲𑀗𑁆𑀕𑀳𑁄**𑀢𑀺 𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑁂 𑀧𑀜𑁆𑀘, 𑀢𑀣𑀸 𑀫𑀳𑀕𑁆𑀕𑀢𑁂, 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀲𑁄𑀪𑀦𑁂 𑀤𑁆𑀯𑀸𑀤𑀲, 𑀅𑀓𑀼𑀲𑀮𑁂 𑀲𑀢𑁆𑀢, 𑀅𑀳𑁂𑀢𑀼𑀓𑁂 𑀘𑀢𑁆𑀢𑀸𑀭𑁄𑀢𑀺 𑀢𑁂𑀢𑁆𑀢𑀺𑀁𑀲𑀯𑀺𑀥𑀲𑀗𑁆𑀕𑀳𑁄.
+
+60\. **𑀇𑀢𑁆𑀣𑀁** 𑀬𑀣𑀸𑀯𑀼𑀢𑁆𑀢𑀦𑀬𑁂𑀦 **𑀘𑀺𑀢𑁆𑀢𑀸𑀯𑀺𑀬𑀼𑀢𑁆𑀢𑀸𑀦𑀁** 𑀘𑁂𑀢𑀲𑀺𑀓𑀸𑀦𑀁 𑀘𑀺𑀢𑁆𑀢𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑀯𑀲𑁂𑀦 𑀯𑀼𑀢𑁆𑀢𑀁 **𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀜𑁆𑀘** 𑀘𑁂𑀢𑀲𑀺𑀓𑀭𑀸𑀲𑀺𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑀯𑀲𑁂𑀦 𑀯𑀼𑀢𑁆𑀢𑀁 **𑀲𑀗𑁆𑀕𑀳𑀜𑁆𑀘** 𑀜𑀢𑁆𑀯𑀸 **𑀬𑀣𑀸𑀬𑁄𑀕𑀁 𑀘𑀺𑀢𑁆𑀢𑁂𑀦 𑀲𑀫𑀁 𑀪𑁂𑀤𑀁 𑀉𑀤𑁆𑀤𑀺𑀲𑁂** ‘‘𑀲𑀩𑁆𑀩𑀘𑀺𑀢𑁆𑀢𑀲𑀸𑀥𑀸𑀭𑀡𑀸 𑀢𑀸𑀯 𑀲𑀢𑁆𑀢 𑀏𑀓𑀽𑀦𑀦𑀯𑀼𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑀢𑁄 𑀧𑀘𑁆𑀘𑁂𑀓𑀁 𑀏𑀓𑀽𑀦𑀦𑀯𑀼𑀢𑀺𑀯𑀺𑀥𑀸, 𑀧𑀓𑀺𑀡𑁆𑀡𑀓𑁂𑀲𑀼 𑀯𑀺𑀢𑀓𑁆𑀓𑁄 𑀧𑀜𑁆𑀘𑀧𑀜𑁆𑀜𑀸𑀲𑀘𑀺𑀢𑁆𑀢𑁂𑀲𑀼 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑀢𑁄 𑀧𑀜𑁆𑀘𑀧𑀜𑁆𑀜𑀸𑀲𑀯𑀺𑀥𑁄’’𑀢𑁆𑀬𑀸𑀤𑀺𑀦𑀸 𑀓𑀣𑁂𑀬𑁆𑀬𑀸𑀢𑀺 𑀅𑀢𑁆𑀣𑁄.
+
+*𑀅𑀳𑁂𑀢𑀼𑀓𑀘𑀺𑀢𑁆𑀢𑀲𑀗𑁆𑀕𑀳𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+
+*𑀇𑀢𑀺 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀢𑁆𑀣𑀯𑀺𑀪𑀸𑀯𑀺𑀦𑀺𑀬𑀸 𑀦𑀸𑀫 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀢𑁆𑀣𑀲𑀗𑁆𑀕𑀳𑀯𑀡𑁆𑀡𑀦𑀸𑀬*
+
+*𑀘𑁂𑀢𑀲𑀺𑀓𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+</TabItem>
+</Tabs>
