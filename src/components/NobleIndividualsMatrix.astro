@@ -4,7 +4,7 @@ interface NobleRow {
   rank: number;
   pali: string;
   gloss: string;
-  group: 'self' | 'arahant' | 'trainee' | 'path';
+  group: 'self' | 'arahant' | 'learner' | 'path';
   awakening: string;
   vimokkha: string;
   asavas: string;
@@ -61,7 +61,7 @@ const NOBLES: NobleRow[] = [
     rank: 5,
     pali: 'Kāyasakkhī',
     gloss: 'Bodily witness',
-    group: 'trainee',
+    group: 'learner',
     awakening: 'Via a teacher',
     vimokkha: 'Touches 8 vimokkhas bodily',
     asavas: 'Some exhausted',
@@ -72,7 +72,7 @@ const NOBLES: NobleRow[] = [
     rank: 6,
     pali: 'Diṭṭhippatta',
     gloss: 'Attained to view',
-    group: 'trainee',
+    group: 'learner',
     awakening: 'Via a teacher',
     vimokkha: 'Does not touch 8 vimokkhas',
     asavas: 'Some exhausted (clear paññā)',
@@ -83,7 +83,7 @@ const NOBLES: NobleRow[] = [
     rank: 7,
     pali: 'Saddhāvimutta',
     gloss: 'Liberated by confidence',
-    group: 'trainee',
+    group: 'learner',
     awakening: 'Via a teacher',
     vimokkha: 'Does not touch 8 vimokkhas',
     asavas: 'Some exhausted (less than #6)',
@@ -182,6 +182,6 @@ const NOBLES: NobleRow[] = [
 .ni-matrix .ni-gloss { font-size: 0.68rem; color: var(--sl-color-gray-2); font-weight: 400; }
 .ni-matrix tr.ni-g-self td:first-child { background: color-mix(in srgb, #9333ea 18%, transparent); }
 .ni-matrix tr.ni-g-arahant td:first-child { background: color-mix(in srgb, #16a34a 18%, transparent); }
-.ni-matrix tr.ni-g-trainee td:first-child { background: color-mix(in srgb, #2563eb 16%, transparent); }
+.ni-matrix tr.ni-g-learner td:first-child { background: color-mix(in srgb, #2563eb 16%, transparent); }
 .ni-matrix tr.ni-g-path td:first-child { background: color-mix(in srgb, #d97706 16%, transparent); }
 </style>
