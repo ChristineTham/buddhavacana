@@ -6,6 +6,8 @@ sidebar:
   order: 200
 ---
 
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
 The **Abhidhamma** ("higher" or "systematic" analysis of `dhamma`) is the third `Piṭaka` ("basket", or "collection") of the Theravāda Pāḷi Tipiṭaka. Whereas the *Sutta Piṭaka* teaches through narrative, dialogue, and contextual simile, the Abhidhamma strips away narrative framing to map conscious experience into its observable `dhamma`s—phenomena, mental constructions, conceptual designations, and `nibbāna`—test their logical and causal relations, and classify human dispositions with taxonomic precision.
 
 This section presents complete translations of the classical primer and compendium — the ***Abhidhammatthasaṅgaha*** — followed by the **first four canonical books** of the seven-book Abhidhamma Piṭaka: the ***Dhammasaṅgaṇī***, ***Vibhaṅga***, ***Dhātukathā***, and ***Puggalapaññatti***.
@@ -26,15 +28,40 @@ flowchart TB
 
 ## Works in This Section
 
-| Work | Original Pāḷi | Scope | Core Focus |
-| --- | --- | --- | --- |
-| [**Abhidhammatthasaṅgaha**](sangaha/0-overview/) | *Abhidhammatthasaṅgaha* | 9 chapters + overview | Ācariya Anuruddha's compact compendium synthesising the entire Abhidhamma system: 89/121 `citta`s (minds), 52 `cetasika`s (mental factors), cognitive process (`vīthi`), 28 `rūpa`s (forms), 24 `paccaya`s (causes), and mental cultivation (`kammaṭṭhāna`). |
-| [**1. Dhammasaṅgaṇī**](dhammasangani/0-overview/) | *Dhammasaṅgaṇīpāḷi* (`29Dhs`) | 7 pages (164 *Mātikā* headings) | The first canonical book (*Enumeration of Dhamma*). Establishes the master analytical matrix (22 triads, 100 Abhidhamma dyads, 42 Suttanta dyads) and enumerates wholesome, unwholesome, and indeterminate moments of mind, mental constructions, and form. |
-| [**2. Vibhaṅga**](vibhanga/0-overview/) | *Vibhaṅgapāḷi* (`30Vbh`) | 19 pages (18 chapters, 8,525 units) | The second canonical book. Takes eighteen core doctrinal frameworks—from the 5 `khandha`s (collections) and 12 `āyatana`s (sense bases) to `paṭiccasamuppāda` (contingent coarising) and `jhāna`s (mental dispositions)—and examines each through Discourse Analysis, Abhidhamma Analysis, and Questioning. |
-| [**3. Dhātukathā**](dhatukatha/0-overview/) | *Dhātukathāpāḷi* (`31Dht`) | 16 pages (14 *Naya*s, 643 units) | The third canonical book. Functions as a formal relational calculus testing every internal and *Dhammasaṅgaṇī* category for taxonomic inclusion (`saṅgaha`) and mental association (`sampayoga`) across the 5 `khandha`s, 12 `āyatana`s, and 18 `dhātu`s (components). |
-| [**4. Puggalapaññatti**](puggalapannatti/0-overview/) | *Puggalapaññattipāḷi* (`31Pu`) | 12 pages (Ones to Tens, 550 units) | The fourth canonical book. Shifts from impersonal phenomena to conventional person-designations (`puggalapaññatti`), classifying character traits, ethical conduct, nature similes, and stages of awakening in ascending numerical order from Ones to Tens. |
+### Compendium Primer
 
-Together, these five works take the reader from a high-level schematic (*Abhidhammatthasaṅgaha*) into raw phenomenal enumeration (*Dhammasaṅgaṇī*), thematic dissection (*Vibhaṅga*), relational set theory (*Dhātukathā*), and applied human typology (*Puggalapaññatti*).
+<LinkCard
+  title="Abhidhammatthasaṅgaha"
+  description="9 chapters + overview — Ācariya Anuruddha's compact primer synthesising the entire Abhidhamma system: 89/121 cittas (minds), 52 cetasikas (mental factors), cognitive processes (vīthi), 28 rūpas (forms), 24 paccayas (causes), and mental cultivation (kammaṭṭhāna)."
+  href="/buddhavacana/abhidhamma/sangaha/0-overview/"
+/>
+
+### Canonical Abhidhamma Piṭaka Books
+
+<CardGrid>
+  <LinkCard
+    title="1. Dhammasaṅgaṇī (29Dhs)"
+    description="Enumeration of Dhamma · 7 pages (164 Mātikā headings) — Establishes the master analytical matrix (22 triads, 100 Abhidhamma dyads, 42 Suttanta dyads) and enumerates wholesome, unwholesome, and indeterminate minds, mental constructions, and form."
+    href="/buddhavacana/abhidhamma/dhammasangani/0-overview/"
+  />
+  <LinkCard
+    title="2. Vibhaṅga (30Vbh)"
+    description="Book of Analysis · 19 pages (18 chapters, 8,525 units) — Examines eighteen core frameworks (5 khandhas, 12 āyatanas, 18 dhātus, paṭiccasamuppāda, jhānas, etc.) through Discourse Analysis, Abhidhamma Analysis, and Questioning."
+    href="/buddhavacana/abhidhamma/vibhanga/0-overview/"
+  />
+  <LinkCard
+    title="3. Dhātukathā (31Dht)"
+    description="Discussion of Components · 16 pages (14 Nayas, 643 units) — A formal relational calculus testing every internal and Dhammasaṅgaṇī category for inclusion (saṅgaha) and mental association (sampayoga) across the 5 khandhas, 12 āyatanas, and 18 dhātus."
+    href="/buddhavacana/abhidhamma/dhatukatha/0-overview/"
+  />
+  <LinkCard
+    title="4. Puggalapaññatti (31Pu)"
+    description="Designation of Individuals · 12 pages (Ones to Tens, 550 units) — Shifts from impersonal dhammas to conventional person-designations (puggalapaññatti), classifying character traits, ethical conduct, nature similes, and stages of awakening."
+    href="/buddhavacana/abhidhamma/puggalapannatti/0-overview/"
+  />
+</CardGrid>
+
+Together, these five works take the reader from a high-level schematic (*Abhidhammatthasaṅgaha*) into systematic enumeration of `dhamma` (*Dhammasaṅgaṇī*), thematic dissection (*Vibhaṅga*), relational set theory (*Dhātukathā*), and applied human typology (*Puggalapaññatti*).
 
 ---
 
