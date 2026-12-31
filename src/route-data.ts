@@ -102,11 +102,40 @@ const ABHIDHAMMA_ORDER = [
 	"Patthana",
 ];
 
+/** Display names for Abhidhamma groups when qualifying generic "Overview" pagination labels. */
+const ABHIDHAMMA_DISPLAY: Record<string, string> = {
+	Abhidhamma: "Abhidhamma",
+	Sangaha: "Abhidhammatthasaṅgaha",
+	Dhammasangani: "Dhammasaṅgaṇī",
+	Vibhanga: "Vibhaṅga",
+	Dhatukatha: "Dhātukathā",
+	Puggalapannatti: "Puggalapaññatti",
+	Kathavatthu: "Kathāvatthu",
+	Yamaka: "Yamaka",
+	Patthana: "Paṭṭhāna",
+};
+
 type SidebarEntry = StarlightRouteData["sidebar"][number];
 type SidebarLink = Extract<SidebarEntry, { type: "link" }>;
 
-function flattenSidebarLinks(entries: SidebarEntry[]): SidebarLink[] {
-	return entries.flatMap((entry) => (entry.type === "group" ? flattenSidebarLinks(entry.entries) : [entry]));
+function flattenSidebarLinks(
+	entries: SidebarEntry[],
+	parentLabel?: string,
+): Array<{ link: SidebarLink; parentLabel?: string }> {
+	return entries.flatMap((entry) =>
+		entry.type === "group"
+			? flattenSidebarLinks(entry.entries, entry.label)
+			: [{ link: entry, parentLabel }],
+	);
+}
+
+function formatPaginationLink(item?: { link: SidebarLink; parentLabel?: string }): SidebarLink | undefined {
+	if (!item) return undefined;
+	const { link, parentLabel } = item;
+	if (link.label === "Overview" && parentLabel && parentLabel in ABHIDHAMMA_DISPLAY) {
+		return { ...link, label: `${ABHIDHAMMA_DISPLAY[parentLabel]} — Overview` };
+	}
+	return link;
 }
 
 function reorderAbhidhammaSidebar(route: StarlightRouteData) {
@@ -120,15 +149,15 @@ function reorderAbhidhammaSidebar(route: StarlightRouteData) {
 	abhidhamma.entries.sort((a, b) => rank(a) - rank(b) || a.label.localeCompare(b.label));
 
 	// Recompute prev/next pagination from the reordered sidebar, preserving any explicit frontmatter overrides.
-	const links = flattenSidebarLinks(route.sidebar);
-	const currentIndex = links.findIndex((link) => link.isCurrent);
+	const items = flattenSidebarLinks(route.sidebar);
+	const currentIndex = items.findIndex(({ link }) => link.isCurrent);
 	if (currentIndex === -1) return;
 	const { prev, next } = route.entry.data;
 	if (prev === undefined || prev === true) {
-		route.pagination.prev = links[currentIndex - 1];
+		route.pagination.prev = formatPaginationLink(items[currentIndex - 1]);
 	}
 	if (next === undefined || next === true) {
-		route.pagination.next = links[currentIndex + 1];
+		route.pagination.next = formatPaginationLink(items[currentIndex + 1]);
 	}
 }
 
