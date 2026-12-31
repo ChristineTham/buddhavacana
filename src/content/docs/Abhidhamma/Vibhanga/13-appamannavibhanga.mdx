@@ -12,68 +12,17 @@ Source text: [30Vbh/13 Appamaññāvibhaṅga](https://tipitaka2500.github.io/ti
 
 ## Overview of the *Appamaññāvibhaṅga*
 
-The *Appamaññāvibhaṅga* analyses the four `appamaññā`s (immeasurables): `mettā` (friendliness), `karuṇā` (compassion), `muditā` (sympathetic joy), and `upekkhā` (equanimity). The *Suttantabhājanīya* unpacks the directional suffusion formula word by word; the *Abhidhammabhājanīya* shows that friendliness, compassion, and sympathetic joy operate in the first three form-sphere dispositions (fourfold method) while equanimity operates in the fourth.
+The *Appamaññāvibhaṅga* analyses the four `appamaññā`s (immeasurables): `mettā` (friendliness), `karuṇā` (compassion), `muditā` (sympathetic joy), and `upekkhā` (equanimity). The *Suttantabhājanīya* unpacks the directional suffusion formula word by word across all four attitudes; the *Abhidhammabhājanīya* maps their occurrence across wholesome, resultant, and functional form-sphere `jhāna`s; and the *Pañhāpucchaka* tests them across the 22 Triads and 100 Dyads.
 
 ```mermaid
 flowchart LR
-    ROOT["13 Appamaññāvibhaṅga (Analysis of the Immeasurables)"]
-    S1["13.1 Suttantabhājanīya (Discourse Analysis) — 103 units"]
+    ROOT["13 Appamaññāvibhaṅga<br/>(61 units · 251 items)"]
+    S1["13.1 Suttantabhājanīya<br/>Discourse Analysis — Units 642–682"]
+    S2["13.2 Abhidhammabhājanīya<br/>Abhidhamma Analysis — Units 683–698"]
+    S3["13.3 Pañhāpucchaka<br/>Questioning — Units 699–702"]
     ROOT --> S1
-    S2["13.2 Abhidhammabhājanīya (Abhidhamma Analysis) — 102 units"]
     ROOT --> S2
-    S3["13.3 Pañhāpucchaka (Questioning) — 46 units"]
     ROOT --> S3
-```
-
-*Translated unit distribution across the sections of the Appamaññāvibhaṅga (251 units total):*
-
-```mermaid
----
-config:
-  sankey:
-    width: 900
-    height: 240
----
-sankey
-
-13 Appamannavibhanga (251 units),13.1 Suttantabhajaniya (Discourse Analysis),103
-13 Appamannavibhanga (251 units),13.2 Abhidhammabhajaniya (Abhidhamma Analysis),102
-13 Appamannavibhanga (251 units),13.3 Panhapucchaka (Questioning),46
-```
-
-### Section Breakdown
-
-| Section | Original Pāḷi | Units |
-| --- | --- | ---: |
-| 13.1 Suttantabhājanīya (Discourse Analysis) | *13.1 Suttantabhājanīya* | 103 |
-| 13.2 Abhidhammabhājanīya (Abhidhamma Analysis) | *13.2 Abhidhammabhājanīya* | 102 |
-| 13.3 Pañhāpucchaka (Questioning) | *13.3 Pañhāpucchaka* | 46 |
-| **Total** | | **251** |
-
-### The Four Immeasurables (`Appamaññā`) — `Jhāna` Reach & Ultimate Factors
-
-| Immeasurable | Ultimate `Cetasika` | Object | 4-Fold Sutta `Jhāna` | 5-Fold Abhidhamma `Jhāna` | Opposing Hindrance / Far Enemy |
-| :--- | :--- | :--- | :---: | :---: | :--- |
-| 1. `Mettā` (Friendliness) | `Adosa` (Non-hatred) | Living beings (wishing well-being) | 1st–3rd | 1st–4th | Ill will (`byāpāda`) |
-| 2. `Karuṇā` (Compassion) | `Karuṇā` (`#50`) | Suffering beings | 1st–3rd | 1st–4th | Cruelty (`vihiṁsā`) |
-| 3. `Muditā` (Sympathetic Joy) | `Muditā` (`#51`) | Prosperous beings | 1st–3rd | 1st–4th | Envy / discontent (`arati` / `issā`) |
-| 4. `Upekkhā` (Equanimity) | `Tatramajjhattatā` | Beings as heirs to their `kamma` | 4th only | 5th only | Passion & resentment (`rāga` / `paṭigha`) |
-
-```mermaid
-classDiagram
-class Appamanna["4 Appamaññā (Immeasurables)"] {
-  Directional suffusion to all beings
-}
-class FirstThree["Mettā · Karuṇā · Muditā"] {
-  Accompanied by Somanassa (Joy)
-  1st–3rd Sutta / 1st–4th Abhidhamma Jhāna
-}
-class Fourth["Upekkhā (Equanimity)"] {
-  Accompanied by neutral feeling
-  4th Sutta / 5th Abhidhamma Jhāna only
-}
-Appamanna <|-- FirstThree
-Appamanna <|-- Fourth
 ```
 
 ### Key Pāḷi–English Technical Terms
@@ -81,218 +30,112 @@ Appamanna <|-- Fourth
 | Original Pāḷi | English Gloss | Role in This Chapter |
 | --- | --- | --- |
 | `appamaññā` | immeasurable | Boundless pro-social mental cultivation pervading all directions |
-| `mettā` | friendliness | Active goodwill and absence of hostility toward beings |
-| `karuṇā` | compassion | Responsive wish for beings to be free from suffering |
-| `muditā` | sympathetic joy | Unenvious gladness in the well-being of others |
+| `mettā` | friendliness / goodwill | Active goodwill (`adosa` root) wishing well-being toward beings |
+| `karuṇā` | compassion | Responsive wish for distressed beings to be free from suffering |
+| `muditā` | sympathetic joy | Unenvious gladness in the well-being of beings |
 | `upekkhā` | equanimity | Impartial balance free from partiality or aversion |
+
+---
 
 ## 13.1 Suttantabhājanīya (Discourse Analysis)
 
+Each of the four immeasurables follows an identical **ten-unit word-by-word exposition** of the directional suffusion formula, differing only in the paradigmatic person that initiates the attitude:
+
+```mermaid
+flowchart LR
+    A4["Four Immeasurables<br/>(Unit 642 Formula)"] --> M["13.1.1 Mettā (643–652)<br/>Dear & agreeable person"]
+    A4 --> K["13.1.2 Karuṇā (653–662)<br/>Distressed & unfortunate person"]
+    A4 --> MU["13.1.3 Muditā (663–672)<br/>Dear & agreeable person"]
+    A4 --> U["13.1.4 Upekkhā (673–682)<br/>Neither agreeable nor disagreeable person"]
+```
+
+### 13.1.0 Opening Directional Suffusion Formula (Unit 642)
+
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(642.)
-
-Four `appamaññā`s (immeasurables): here a bhikkhu dwells pervading one direction with a mind accompanied by `mettā` (goodwill), likewise the second, likewise the third, likewise the fourth. Thus above, below, across, everywhere, to all as to oneself, they dwell pervading the entire world with a mind accompanied by `mettā`—abundant, lofty, `appamaññā`, without hostility, without ill will. They dwell pervading one direction with a mind accompanied by `karuṇā` (compassion), likewise the second, likewise the third, likewise the fourth. Thus above, below, across, everywhere, to all as to oneself, they dwell pervading the entire world with a mind accompanied by `karuṇā`—abundant, lofty, `appamaññā`, without hostility, without ill will. They dwell pervading one direction with a mind accompanied by `muditā` (happiness for others), likewise the second, likewise the third, likewise the fourth. Thus above, below, across, everywhere, to all as to oneself, they dwell pervading the entire world with a mind accompanied by `muditā`—abundant, lofty, `appamaññā`, without hostility, without ill will. They dwell pervading one direction with a mind accompanied by `upekkhā` (equanimity), likewise the second, likewise the third, likewise the fourth. Thus above, below, across, everywhere, to all as to oneself, they dwell pervading the entire world with a mind accompanied by `upekkhā`—abundant, lofty, `appamaññā`, without hostility, without ill will.
-
-#### 13.1.1 Mettā
-
-(643.)
-
-And how does a bhikkhu dwell pervading one direction with a mind accompanied by `mettā`? Just as one might feel `mettā` upon seeing a dear and agreeable person, even so one pervades all beings with `mettā`.
-
-Of these, what is `mettā`? Whatever `mettā` towards beings, acting with `mettā`, state of `mettā`, release of mind by `mettā`—this is called ‘`mettā`’.
-
-Of these, what is `citta` (mind)? Whatever is `viññāṇa` (consciousness), mentality, intellect, heart, bright core, `viññāṇa`, `viññāṇa` `āyatana` (sense base), `viññāṇa` `indriya` (faculty), `viññāṇa`, `viññāṇa` `khandha` (collection), the corresponding consciousness-consciousness `dhātu` (component)—this is called ‘`viññāṇa`’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this loving-kindness. Therefore it is said: ‘with a mind accompanied by `mettā`’.
-
-(644.)
-
-‘One direction’ means the eastern direction, or the western direction, or the northern direction, or the southern direction, or above, or below, or across, or an intermediate direction.
-
-(645.)
-
-‘Pervading’ means pervading and resolving upon.
-
-(646.)
-
-‘Dwells’ means comports oneself, proceeds, maintains, keeps going, carries on, lives, dwells. Therefore it is said: ‘dwells’.
-
-(647.)
-
-‘Likewise the second’ means just as the first direction, so the second direction, so the third direction, so the fourth direction, so above, so below, so across, so an intermediate direction.
-
-(648.)
-
-‘Everywhere, to all as to oneself, the entire world’ means altogether completely, in every way completely, without remainder, entirely. This is an all-inclusive phrase: ‘everywhere, to all as to oneself, the entire world’.
-
-(649.)
-
-As to ‘with a mind accompanied by `mettā`’, here what is `mettā`? Whatever `mettā` towards beings, acting with `mettā`, state of `mettā`, release of mind by `mettā`—this is called ‘`mettā`’.
-
-Of these, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this loving-kindness. Therefore it is said: ‘with a mind accompanied by `mettā`’.
-
-(650.)
-
-‘Abundant’ means what is abundant is lofty; what is lofty is `appamaññā`; what is `appamaññā` is without hostility; what is without hostility is without ill will.
-
-(651.)
-
-‘Pervading’ means pervading and resolving upon.
-
-(652.)
-
-‘Dwells’ … therefore it is said: ‘dwells’.
-
-#### 13.1.2 Karuṇā
-
-(653.)
-
-And how does a bhikkhu dwell pervading one direction with a mind accompanied by `karuṇā`? Just as one might feel `karuṇā` upon seeing a distressed and unfortunate person, even so one pervades all beings with `karuṇā`.
-
-Of these, what is `karuṇā`? Whatever `karuṇā` towards beings, acting with `karuṇā`, state of `karuṇā`, release of mind by `karuṇā`—this is called ‘`karuṇā`’.
-
-Of these, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this `karuṇā`. Therefore it is said: ‘with a mind accompanied by `karuṇā`’.
-
-(654.)
-
-‘One direction’ means the eastern direction, or the western direction, or the northern direction, or the southern direction, or above, or below, or across, or an intermediate direction.
-
-(655.)
-
-‘Pervading’ means pervading and resolving upon.
-
-(656.)
-
-‘Dwells’ means comports oneself, proceeds, maintains, keeps going, carries on, lives, dwells. Therefore it is said: ‘dwells’.
-
-(657.)
-
-‘Likewise the second’ means just as the first direction, so the second direction, so the third direction, so the fourth direction, so above, so below, so across, so an intermediate direction.
-
-(658.)
-
-‘Everywhere, to all as to oneself, the entire world’ means altogether completely, in every way completely, without remainder, entirely. This is an all-inclusive phrase: ‘everywhere, to all as to oneself, the entire world’.
-
-(659.)
-
-As to ‘with a mind accompanied by `karuṇā`’, here what is `karuṇā`? Whatever `karuṇā` towards beings, acting with `karuṇā`, state of `karuṇā`, release of mind by `karuṇā`—this is called ‘`karuṇā`’.
-
-Of these, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this `karuṇā`. Therefore it is said: ‘with a mind accompanied by `karuṇā`’.
-
-(660.)
-
-‘Abundant’ means what is abundant is lofty; what is lofty is `appamaññā`; what is `appamaññā` is without hostility; what is without hostility is without ill will.
-
-(661.)
-
-‘Pervading’ means pervading and resolving upon.
-
-(662.)
-
-‘Dwells’ … therefore it is said: ‘dwells’.
-
-#### 13.1.3 Muditā
-
-(663.)
-
-And how does a bhikkhu dwell pervading one direction with a mind accompanied by `muditā`? Just as one might feel `muditā` upon seeing a dear and agreeable person, even so one pervades all beings with `muditā`.
-
-Of these, what is `muditā`? Whatever `muditā` towards beings, acting with `muditā`, state of `muditā`, release of mind by `muditā`—this is called ‘`muditā`’.
-
-Of these, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this `muditā`. Therefore it is said: ‘with a mind accompanied by `muditā`’.
-
-(664.)
-
-‘One direction’ means the eastern direction, or the western direction, or the northern direction, or the southern direction, or above, or below, or across, or an intermediate direction.
-
-(665.)
-
-‘Pervading’ means pervading and resolving upon.
-
-(666.)
-
-‘Dwells’ … therefore it is said: ‘dwells’.
-
-(667.)
-
-‘Likewise the second’ means just as the first direction, so the second direction, so the third direction, so the fourth direction, so above, so below, so across, so an intermediate direction.
-
-(668.)
-
-‘Everywhere, to all as to oneself, the entire world’ means altogether completely, in every way completely, without remainder, entirely. This is an all-inclusive phrase: ‘everywhere, to all as to oneself, the entire world’.
-
-(669.)
-
-As to ‘with a mind accompanied by `muditā`’, here what is `muditā`? Whatever `muditā` towards beings, acting with `muditā`, state of `muditā`, release of mind by `muditā`—this is called ‘`muditā`’.
-
-Of these, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this `muditā`. Therefore it is said: ‘with a mind accompanied by `muditā`’.
-
-(670.)
-
-‘Abundant’ means what is abundant is lofty; what is lofty is `appamaññā`; what is `appamaññā` is without hostility; what is without hostility is without ill will.
-
-(671.)
-
-‘Pervading’ means pervading and resolving upon.
-
-(672.)
-
-‘Dwells’ … therefore it is said: ‘dwells’.
-
-#### 13.1.4 Upekkhā
-
-(673.)
-
-And how does a bhikkhu dwell pervading one direction with a mind accompanied by `upekkhā`? Just as one might feel `upekkhā` upon seeing a person who is neither agreeable nor disagreeable, even so one pervades all beings with `upekkhā`.
-
-Of these, what is `upekkhā`? Whatever `upekkhā` towards beings, acting with `upekkhā`, state of `upekkhā`, release of mind by `upekkhā`—this is called ‘`upekkhā`’.
-
-Of these, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this `upekkhā`. Therefore it is said: ‘with a mind accompanied by `upekkhā`’.
-
-(674.)
-
-‘One direction’ means the eastern direction, or the western direction, or the northern direction, or the southern direction, or above, or below, or across, or an intermediate direction.
-
-(675.)
-
-‘Pervading’ means pervading and resolving upon.
-
-(676.)
-
-‘Dwells’ … therefore it is said: ‘dwells’.
-
-(677.)
-
-‘Likewise the second’ means just as the first direction, so the second direction, so the third direction, so the fourth direction, so above, so below, so across, so an intermediate direction.
-
-(678.)
-
-‘Everywhere, to all as to oneself, the entire world’ means altogether completely, in every way completely, without remainder, entirely. This is an all-inclusive phrase: ‘everywhere, to all as to oneself, the entire world’.
-
-(679.)
-
-As to ‘with a mind accompanied by `upekkhā`’, here what is `upekkhā`? Whatever `upekkhā` towards beings, acting with `upekkhā`, state of `upekkhā`, release of mind by `upekkhā`—this is called ‘`upekkhā`’.
-
-Of these, what is mind? Whatever is mind, mentality, intellect … the corresponding mind-consciousness `dhātu`—this is called ‘mind’. This mind is accompanied by, co-arisen with, conjoined with, and associated with this `upekkhā`. Therefore it is said: ‘with a mind accompanied by `upekkhā`’.
-
-(680.)
-
-‘Abundant’ means what is abundant is lofty; what is lofty is `appamaññā`; what is `appamaññā` is without hostility; what is without hostility is without ill will.
-
-(681.)
-
-‘Pervading’ means pervading and resolving upon.
-
-(682.)
-
-‘Dwells’ … therefore it is said: ‘dwells’.
-
-The Discourse-Based Analysis.
+(642.) **The Four `Appamaññā`s (Immeasurables) — Complete Formula**:
+
+| # | Immeasurable | Canonical Directional Suffusion Formula |
+| :--- | :--- | :--- |
+| 1 | **`Mettā`** *(Goodwill)* | Pervades one direction with a mind accompanied by `mettā`, likewise the 2nd, 3rd, and 4th; thus above, below, across, everywhere, to all as to oneself, pervading the entire world — abundant, lofty, `appamaññā`, without hostility, without ill will |
+| 2 | **`Karuṇā`** *(Compassion)* | Same directional pervading of the entire world with a mind accompanied by `karuṇā` — abundant, lofty, `appamaññā`, without hostility, without ill will |
+| 3 | **`Muditā`** *(Sympathetic joy)* | Same directional pervading of the entire world with a mind accompanied by `muditā` — abundant, lofty, `appamaññā`, without hostility, without ill will |
+| 4 | **`Upekkhā`** *(Equanimity)* | Same directional pervading of the entire world with a mind accompanied by `upekkhā` — abundant, lofty, `appamaññā`, without hostility, without ill will |
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (642.)
 
 1936\. Catasso appamaññāyo— idha bhikkhu mettāsahagatena cetasā ekaṁ disaṁ pharitvā viharati, tathā dutiyaṁ, tathā tatiyaṁ, tathā catutthaṁ. Iti uddhamadho tiriyaṁ sabbadhi sabbattatāya sabbāvantaṁ lokaṁ mettāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati. Karuṇāsahagatena cetasā ekaṁ disaṁ pharitvā viharati, tathā dutiyaṁ, tathā tatiyaṁ, tathā catutthaṁ. Iti uddhamadho tiriyaṁ sabbadhi sabbattatāya sabbāvantaṁ lokaṁ karuṇāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati. Muditāsahagatena cetasā ekaṁ disaṁ pharitvā viharati, tathā dutiyaṁ, tathā tatiyaṁ, tathā catutthaṁ. Iti uddhamadho tiriyaṁ sabbadhi sabbattatāya sabbāvantaṁ lokaṁ muditāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati. Upekkhāsahagatena cetasā ekaṁ disaṁ pharitvā viharati, tathā dutiyaṁ, tathā tatiyaṁ, tathā catutthaṁ. Iti uddhamadho tiriyaṁ sabbadhi sabbattatāya sabbāvantaṁ lokaṁ upekkhāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+(642.)
 
+1936\. 𑀘𑀢𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄— 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀫𑁂𑀢𑁆𑀢𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀏𑀓𑀁 𑀤𑀺𑀲𑀁 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺, 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀁, 𑀢𑀣𑀸 𑀢𑀢𑀺𑀬𑀁, 𑀢𑀣𑀸 𑀘𑀢𑀼𑀢𑁆𑀣𑀁. 𑀇𑀢𑀺 𑀉𑀤𑁆𑀥𑀫𑀥𑁄 𑀢𑀺𑀭𑀺𑀬𑀁 𑀲𑀩𑁆𑀩𑀥𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀸𑀯𑀦𑁆𑀢𑀁 𑀮𑁄𑀓𑀁 𑀫𑁂𑀢𑁆𑀢𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀯𑀺𑀧𑀼𑀮𑁂𑀦 𑀫𑀳𑀕𑁆𑀕𑀢𑁂𑀦 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑁂𑀦 𑀅𑀯𑁂𑀭𑁂𑀦 𑀅𑀩𑁆𑀬𑀸𑀧𑀚𑁆𑀚𑁂𑀦 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺. 𑀓𑀭𑀼𑀡𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀏𑀓𑀁 𑀤𑀺𑀲𑀁 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺, 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀁, 𑀢𑀣𑀸 𑀢𑀢𑀺𑀬𑀁, 𑀢𑀣𑀸 𑀘𑀢𑀼𑀢𑁆𑀣𑀁. 𑀇𑀢𑀺 𑀉𑀤𑁆𑀥𑀫𑀥𑁄 𑀢𑀺𑀭𑀺𑀬𑀁 𑀲𑀩𑁆𑀩𑀥𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀸𑀯𑀦𑁆𑀢𑀁 𑀮𑁄𑀓𑀁 𑀓𑀭𑀼𑀡𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀯𑀺𑀧𑀼𑀮𑁂𑀦 𑀫𑀳𑀕𑁆𑀕𑀢𑁂𑀦 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑁂𑀦 𑀅𑀯𑁂𑀭𑁂𑀦 𑀅𑀩𑁆𑀬𑀸𑀧𑀚𑁆𑀚𑁂𑀦 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺. 𑀫𑀼𑀤𑀺𑀢𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀏𑀓𑀁 𑀤𑀺𑀲𑀁 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺, 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀁, 𑀢𑀣𑀸 𑀢𑀢𑀺𑀬𑀁, 𑀢𑀣𑀸 𑀘𑀢𑀼𑀢𑁆𑀣𑀁. 𑀇𑀢𑀺 𑀉𑀤𑁆𑀥𑀫𑀥𑁄 𑀢𑀺𑀭𑀺𑀬𑀁 𑀲𑀩𑁆𑀩𑀥𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀸𑀯𑀦𑁆𑀢𑀁 𑀮𑁄𑀓𑀁 𑀫𑀼𑀤𑀺𑀢𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀯𑀺𑀧𑀼𑀮𑁂𑀦 𑀫𑀳𑀕𑁆𑀕𑀢𑁂𑀦 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑁂𑀦 𑀅𑀯𑁂𑀭𑁂𑀦 𑀅𑀩𑁆𑀬𑀸𑀧𑀚𑁆𑀚𑁂𑀦 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺. 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀏𑀓𑀁 𑀤𑀺𑀲𑀁 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺, 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀁, 𑀢𑀣𑀸 𑀢𑀢𑀺𑀬𑀁, 𑀢𑀣𑀸 𑀘𑀢𑀼𑀢𑁆𑀣𑀁. 𑀇𑀢𑀺 𑀉𑀤𑁆𑀥𑀫𑀥𑁄 𑀢𑀺𑀭𑀺𑀬𑀁 𑀲𑀩𑁆𑀩𑀥𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀸𑀯𑀦𑁆𑀢𑀁 𑀮𑁄𑀓𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀯𑀺𑀧𑀼𑀮𑁂𑀦 𑀫𑀳𑀕𑁆𑀕𑀢𑁂𑀦 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑁂𑀦 𑀅𑀯𑁂𑀭𑁂𑀦 𑀅𑀩𑁆𑀬𑀸𑀧𑀚𑁆𑀚𑁂𑀦 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺.
+</TabItem>
+<TabItem label="Interlinear">
+(642.)
+
+1.1 Catasso appamaññāyo— idha bhikkhu mettāsahagatena cetasā ekaṁ disaṁ pharitvā viharati, tathā dutiyaṁ, tathā tatiyaṁ, tathā catutthaṁ.  
+🚺⨂①(catu) 🚺⨂①🆎(appamāṇa+yā) ⏏️(idha) 🚹⨀①(bhikkhu) 🚹⨀③🆎(mettā+sahagata) 🚹⨀③(cetas) *️⃣🤟🚻⨀①(eka) 🚻⨀①(disa) 🔽(tvā)(pharati) 🟢⨀🤟▶️(viharati) 🚺⨀①(tatha) 🚻⨀①(dutiya) 🚺⨀①(tatha) 🚻⨀①(tatiya) 🚺⨀①(tatha) 🚻⨀①(catuttha)  
+four | immeasurable | here | bhikkhu | accompanied by goodwill | with mind | a | like | having suffused | lives | true | second | true | third | true | fourth  
+Four `appamaññā`s (immeasurables): here a bhikkhu dwells pervading one direction with a mind accompanied by `mettā` (goodwill), likewise the second, likewise the third, likewise the fourth.
+
+1.2 Iti uddhamadho tiriyaṁ sabbadhi sabbattatāya sabbāvantaṁ lokaṁ mettāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati.  
+⏏️(iti) ⏏️(uddhamadho) 🚺⨀②(tiriyā) ⏏️(sabbadhi) ⏏️(sabbattatāya) 🚻⨀①(sabbāvant) 🚹⨀②(loka) 🚹⨀③🆎(mettā+sahagata) 🚹⨀③(cetas) 🚹⨀③(vipula) 🚹⨀③🆎(mahā+gata) 🚹⨀③🆎(na+pamāṇa) 🚹⨀③🆎(na+vera) 🚹⨀③🔽(ya)🆎(abyāpāda+ya) 🔽(tvā)(pharati) 🟢⨀🤟▶️(viharati)  
+thus | above and below | type of grass | everywhere | to all beings | entire | world | accompanied by goodwill | with mind | vast | enlarged | immeasurable | kind | without ill will | having suffused | lives  
+Thus above, below, across, everywhere, to all as to oneself, they dwell pervading the entire world with a mind accompanied by `mettā`—abundant, lofty, `appamaññā`, without hostility, without ill will.
+
+1.3 Karuṇāsahagatena cetasā ekaṁ disaṁ pharitvā viharati, tathā dutiyaṁ, tathā tatiyaṁ, tathā catutthaṁ.  
+🚹⨀③🆎(karuṇā+sahagata) 🚹⨀③(cetas) *️⃣🤟🚻⨀①(eka) 🚻⨀①(disa) 🔽(tvā)(pharati) 🟢⨀🤟▶️(viharati) 🚺⨀①(tatha) 🚻⨀①(dutiya) 🚺⨀①(tatha) 🚻⨀①(tatiya) 🚺⨀①(tatha) 🚻⨀①(catuttha)  
+accompanied by compassion | with mind | a | like | having suffused | lives | true | second | true | third | true | fourth  
+They dwell pervading one direction with a mind accompanied by `karuṇā` (compassion), likewise the second, likewise the third, likewise the fourth.
+
+1.4 Iti uddhamadho tiriyaṁ sabbadhi sabbattatāya sabbāvantaṁ lokaṁ karuṇāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati.  
+⏏️(iti) ⏏️(uddhamadho) 🚺⨀②(tiriyā) ⏏️(sabbadhi) ⏏️(sabbattatāya) 🚻⨀①(sabbāvant) 🚹⨀②(loka) 🚹⨀③🆎(karuṇā+sahagata) 🚹⨀③(cetas) 🚹⨀③(vipula) 🚹⨀③🆎(mahā+gata) 🚹⨀③🆎(na+pamāṇa) 🚹⨀③🆎(na+vera) 🚹⨀③🔽(ya)🆎(abyāpāda+ya) 🔽(tvā)(pharati) 🟢⨀🤟▶️(viharati)  
+thus | above and below | type of grass | everywhere | to all beings | entire | world | accompanied by compassion | with mind | vast | enlarged | immeasurable | kind | without ill will | having suffused | lives  
+Thus above, below, across, everywhere, to all as to oneself, they dwell pervading the entire world with a mind accompanied by `karuṇā`—abundant, lofty, `appamaññā`, without hostility, without ill will.
+
+1.5 Muditāsahagatena cetasā ekaṁ disaṁ pharitvā viharati, tathā dutiyaṁ, tathā tatiyaṁ, tathā catutthaṁ.  
+🚹⨀③🆎(muditā+sahagata) 🚹⨀③(cetas) *️⃣🤟🚻⨀①(eka) 🚻⨀①(disa) 🔽(tvā)(pharati) 🟢⨀🤟▶️(viharati) 🚺⨀①(tatha) 🚻⨀①(dutiya) 🚺⨀①(tatha) 🚻⨀①(tatiya) 🚺⨀①(tatha) 🚻⨀①(catuttha)  
+accompanied by joy | with mind | a | like | having suffused | lives | true | second | true | third | true | fourth  
+They dwell pervading one direction with a mind accompanied by `muditā` (happiness for others), likewise the second, likewise the third, likewise the fourth.
+
+1.6 Iti uddhamadho tiriyaṁ sabbadhi sabbattatāya sabbāvantaṁ lokaṁ muditāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati.  
+⏏️(iti) ⏏️(uddhamadho) 🚺⨀②(tiriyā) ⏏️(sabbadhi) ⏏️(sabbattatāya) 🚻⨀①(sabbāvant) 🚹⨀②(loka) 🚹⨀③🆎(muditā+sahagata) 🚹⨀③(cetas) 🚹⨀③(vipula) 🚹⨀③🆎(mahā+gata) 🚹⨀③🆎(na+pamāṇa) 🚹⨀③🆎(na+vera) 🚹⨀③🔽(ya)🆎(abyāpāda+ya) 🔽(tvā)(pharati) 🟢⨀🤟▶️(viharati)  
+thus | above and below | type of grass | everywhere | to all beings | entire | world | accompanied by joy | with mind | vast | enlarged | immeasurable | kind | without ill will | having suffused | lives  
+Thus above, below, across, everywhere, to all as to oneself, they dwell pervading the entire world with a mind accompanied by `muditā`—abundant, lofty, `appamaññā`, without hostility, without ill will.
+
+1.7 Upekkhāsahagatena cetasā ekaṁ disaṁ pharitvā viharati, tathā dutiyaṁ, tathā tatiyaṁ, tathā catutthaṁ.  
+🚹⨀③🆎(upekkhā+sahagata) 🚹⨀③(cetas) *️⃣🤟🚻⨀①(eka) 🚻⨀①(disa) 🔽(tvā)(pharati) 🟢⨀🤟▶️(viharati) 🚺⨀①(tatha) 🚻⨀①(dutiya) 🚺⨀①(tatha) 🚻⨀①(tatiya) 🚺⨀①(tatha) 🚻⨀①(catuttha)  
+accompanied by equanimity | with mind | a | like | having suffused | lives | true | second | true | third | true | fourth  
+They dwell pervading one direction with a mind accompanied by `upekkhā` (equanimity), likewise the second, likewise the third, likewise the fourth.
+
+1.8 Iti uddhamadho tiriyaṁ sabbadhi sabbattatāya sabbāvantaṁ lokaṁ upekkhāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati.  
+⏏️(iti) ⏏️(uddhamadho) 🚺⨀②(tiriyā) ⏏️(sabbadhi) ⏏️(sabbattatāya) 🚻⨀①(sabbāvant) 🚹⨀②(loka) 🚹⨀③🆎(upekkhā+sahagata) 🚹⨀③(cetas) 🚹⨀③(vipula) 🚹⨀③🆎(mahā+gata) 🚹⨀③🆎(na+pamāṇa) 🚹⨀③🆎(na+vera) 🚹⨀③🔽(ya)🆎(abyāpāda+ya) 🔽(tvā)(pharati) 🟢⨀🤟▶️(viharati)  
+thus | above and below | type of grass | everywhere | to all beings | entire | world | accompanied by equanimity | with mind | vast | enlarged | immeasurable | kind | without ill will | having suffused | lives  
+Thus above, below, across, everywhere, to all as to oneself, they dwell pervading the entire world with a mind accompanied by `upekkhā`—abundant, lofty, `appamaññā`, without hostility, without ill will.
+</TabItem>
+</Tabs>
+
+
+### 13.1.1 `Mettā` — Friendliness / Goodwill (Units 643–652)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+| Unit | Phrase Gloss | Word-by-Word Canonical Explanation |
+| :--- | :--- | :--- |
+| (643.) | **Simile, `mettā` & `Citta`** | As one feels `mettā` upon seeing a dear and agreeable person, so one pervades all beings. **`mettā`**: `mettā` towards beings, acting with `mettā`, state of `mettā`, release of mind by `mettā`. **`Citta`**: `Viññāṇa` (consciousness), mentality, intellect, heart, bright core, `viññāṇa` `āyatana`, `viññāṇa` `indriya`, `viññāṇa` `khandha`, the corresponding mind-consciousness `dhātu` — accompanied by, co-arisen with, conjoined with, and associated with this attitude |
+| (644.) | **‘One direction’** | Eastern, western, northern, or southern direction, or above, below, across, or an intermediate direction |
+| (645.) | **‘Pervading’** | Pervading and resolving upon |
+| (646.) | **‘Dwells’** | Comports oneself, proceeds, maintains, keeps going, carries on, lives, dwells |
+| (647.) | **‘Likewise the second’** | Just as the first direction, so the 2nd, 3rd, 4th, above, below, across, and intermediate directions |
+| (648.) | **‘Everywhere, to all as to oneself, entire world’** | Altogether completely, in every way completely, without remainder, entirely — an all-inclusive phrase |
+| (649.) | **‘With a mind accompanied by `mettā`’** | Repeats the definitions of `mettā` (towards beings, acting with, state of, release of mind by `mettā`) and mind (`mind, mentality, intellect … mind-consciousness dhātu`) as accompanied, co-arisen, conjoined, and associated |
+| (650.) | **‘Abundant’ … ‘without ill will’** | What is abundant is lofty; what is lofty is `appamaññā`; what is `appamaññā` is without hostility; what is without hostility is without ill will |
+| (651.) | **‘Pervading’** | Pervading and resolving upon |
+| (652.) | **‘Dwells’** | … therefore it is said: ‘dwells’ |
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
 #### 13.1.1 Mettā
 
 (643.)
@@ -340,158 +183,8 @@ The Discourse-Based Analysis.
 (652.)
 
 1949\. “Viharatī”ti…pe… tena vuccati “viharatī”ti.
-
-#### 13.1.2 Karuṇā
-
-(653.)
-
-1950\. Kathañca bhikkhu karuṇāsahagatena cetasā ekaṁ disaṁ pharitvā viharati? Seyyathāpi nāma ekaṁ puggalaṁ duggataṁ durūpetaṁ disvā karuṇāyeyya; evameva sabbe satte karuṇāya pharati.
-
-1951\. Tattha katamā karuṇā? Yā sattesu karuṇā karuṇāyanā karuṇāyitattaṁ karuṇācetovimutti— ayaṁ vuccati “karuṇā”.
-
-1952\. Tattha katamaṁ cittaṁ? Yaṁ cittaṁ mano mānasaṁ…pe… tajjāmanoviññāṇadhātu— idaṁ vuccati “cittaṁ”. Idaṁ cittaṁ imāya karuṇāya sahagataṁ hoti sahajātaṁ saṁsaṭṭhaṁ sampayuttaṁ. Tena vuccati “karuṇāsahagatena cetasā”ti.
-
-(654.)
-
-1953\. “Ekaṁ disan”ti puratthimaṁ vā disaṁ pacchimaṁ vā disaṁ uttaraṁ vā disaṁ dakkhiṇaṁ vā disaṁ uddhaṁ vā adho vā tiriyaṁ vā vidisaṁ vā.
-
-(655.)
-
-1954\. “Pharitvā”ti pharitvā adhimuccitvā.
-
-(656.)
-
-1955\. “Viharatī”ti iriyati vattati pāleti yapeti yāpeti carati viharati. Tena vuccati “viharatī”ti.
-
-(657.)
-
-1956\. “Tathā dutiyan”ti yatheva ekaṁ disaṁ tathā dutiyaṁ disaṁ tathā tatiyaṁ disaṁ tathā catutthaṁ disaṁ tathā uddhaṁ tathā adho tathā tiriyaṁ tathā vidisaṁ.
-
-(658.)
-
-1957\. “Sabbadhi sabbattatāya sabbāvantaṁ lokan”ti sabbena sabbaṁ sabbathā sabbaṁ asesaṁ nissesaṁ. Pariyādāyavacanametaṁ— “sabbadhi sabbattatāya sabbāvantaṁ lokan”ti.
-
-(659.)
-
-1958\. “Karuṇāsahagatena cetasā”ti tattha katamā karuṇā? Yā sattesu karuṇā karuṇāyanā karuṇāyitattaṁ karuṇācetovimutti— ayaṁ vuccati “karuṇā”.
-
-1959\. Tattha katamaṁ cittaṁ? Yaṁ cittaṁ mano mānasaṁ…pe… tajjāmanoviññāṇadhātu— idaṁ vuccati “cittaṁ”. Idaṁ cittaṁ imāya karuṇāya sahagataṁ hoti sahajātaṁ saṁsaṭṭhaṁ sampayuttaṁ. Tena vuccati “karuṇāsahagatena cetasā”ti.
-
-(660.)
-
-1960\. “Vipulenā”ti yaṁ vipulaṁ taṁ mahaggataṁ, yaṁ mahaggataṁ taṁ appamāṇaṁ, yaṁ appamāṇaṁ so avero, yo avero so abyāpajjo.
-
-(661.)
-
-1961\. “Pharitvā”ti pharitvā adhimuccitvā.
-
-(662.)
-
-1962\. “Viharatī”ti…pe… tena vuccati “viharatī”ti.
-
-#### 13.1.3 Muditā
-
-(663.)
-
-1963\. Kathañca bhikkhu muditāsahagatena cetasā ekaṁ disaṁ pharitvā viharati? Seyyathāpi nāma ekaṁ puggalaṁ piyaṁ manāpaṁ disvā mudito assa; evameva sabbe satte muditāya pharati.
-
-1964\. Tattha katamā muditā? Yā sattesu muditā muditāyanā muditāyitattaṁ muditācetovimutti— ayaṁ vuccati “muditā”.
-
-1965\. Tattha katamaṁ cittaṁ? Yaṁ cittaṁ mano mānasaṁ…pe… tajjāmanoviññāṇadhātu— idaṁ vuccati “cittaṁ”. Idaṁ cittaṁ imāya muditāya sahagataṁ hoti sahajātaṁ saṁsaṭṭhaṁ sampayuttaṁ. Tena vuccati “muditāsahagatena cetasā”ti.
-
-(664.)
-
-1966\. “Ekaṁ disan”ti puratthimaṁ vā disaṁ pacchimaṁ vā disaṁ uttaraṁ vā disaṁ dakkhiṇaṁ vā disaṁ uddhaṁ vā adho vā tiriyaṁ vā vidisaṁ vā.
-
-(665.)
-
-1967\. “Pharitvā”ti pharitvā adhimuccitvā.
-
-(666.)
-
-1968\. “Viharatī”ti…pe… tena vuccati “viharatī”ti.
-
-(667.)
-
-1969\. “Tathā dutiyan”ti yatheva ekaṁ disaṁ tathā dutiyaṁ disaṁ tathā tatiyaṁ disaṁ tathā catutthaṁ disaṁ tathā uddhaṁ tathā adho tathā tiriyaṁ tathā vidisaṁ.
-
-(668.)
-
-1970\. “Sabbadhi sabbattatāya sabbāvantaṁ lokan”ti sabbena sabbaṁ sabbathā sabbaṁ asesaṁ nissesaṁ. Pariyādāyavacanametaṁ— “sabbadhi sabbattatāya sabbāvantaṁ lokan”ti.
-
-(669.)
-
-1971\. “Muditāsahagatena cetasā”ti tattha katamā muditā? Yā sattesu muditā muditāyanā muditāyitattaṁ muditācetovimutti— ayaṁ vuccati “muditā”.
-
-1972\. Tattha katamaṁ cittaṁ? Yaṁ cittaṁ mano mānasaṁ…pe… tajjāmanoviññāṇadhātu— idaṁ vuccati “cittaṁ”. Idaṁ cittaṁ imāya muditāya sahagataṁ hoti sahajātaṁ saṁsaṭṭhaṁ sampayuttaṁ. Tena vuccati “muditāsahagatena cetasā”ti.
-
-(670.)
-
-1973\. “Vipulenā”ti yaṁ vipulaṁ taṁ mahaggataṁ, yaṁ mahaggataṁ taṁ appamāṇaṁ, yaṁ appamāṇaṁ so avero, yo avero so abyāpajjo.
-
-(671.)
-
-1974\. “Pharitvā”ti pharitvā adhimuccitvā.
-
-(672.)
-
-1975\. “Viharatī”ti…pe… tena vuccati “viharatī”ti.
-
-#### 13.1.4 Upekkhā
-
-(673.)
-
-1976\. Kathañca bhikkhu upekkhāsahagatena cetasā ekaṁ disaṁ pharitvā viharati? Seyyathāpi nāma ekaṁ puggalaṁ neva manāpaṁ na amanāpaṁ disvā upekkhako assa; evameva sabbe satte upekkhāya pharati.
-
-1977\. Tattha katamā upekkhā? Yā sattesu upekkhā upekkhāyanā upekkhāyitattaṁ upekkhācetovimutti— ayaṁ vuccati “upekkhā”.
-
-1978\. Tattha katamaṁ cittaṁ? Yaṁ cittaṁ mano mānasaṁ…pe… tajjāmanoviññāṇadhātu— idaṁ vuccati “cittaṁ”. Idaṁ cittaṁ imāya upekkhāya sahagataṁ hoti sahajātaṁ saṁsaṭṭhaṁ sampayuttaṁ. Tena vuccati “upekkhāsahagatena cetasā”ti.
-
-(674.)
-
-1979\. “Ekaṁ disan”ti puratthimaṁ vā disaṁ pacchimaṁ vā disaṁ uttaraṁ vā disaṁ dakkhiṇaṁ vā disaṁ uddhaṁ vā adho vā tiriyaṁ vā vidisaṁ vā.
-
-(675.)
-
-1980\. “Pharitvā”ti pharitvā adhimuccitvā.
-
-(676.)
-
-1981\. “Viharatī”ti…pe… tena vuccati “viharatī”ti.
-
-(677.)
-
-1982\. “Tathā dutiyan”ti yatheva ekaṁ disaṁ tathā dutiyaṁ disaṁ tathā tatiyaṁ disaṁ tathā catutthaṁ disaṁ tathā uddhaṁ tathā adho tathā tiriyaṁ tathā vidisaṁ.
-
-(678.)
-
-1983\. “Sabbadhi sabbattatāya sabbāvantaṁ lokan”ti sabbena sabbaṁ sabbathā sabbaṁ asesaṁ nissesaṁ. Pariyādāyavacanametaṁ— “sabbadhi sabbattatāya sabbāvantaṁ lokan”ti.
-
-(679.)
-
-1984\. “Upekkhāsahagatena cetasā”ti, tattha katamā upekkhā? Yā sattesu upekkhā upekkhāyanā upekkhāyitattaṁ upekkhācetovimutti— ayaṁ vuccati “upekkhā”.
-
-1985\. Tattha katamaṁ cittaṁ? Yaṁ cittaṁ mano mānasaṁ…pe… tajjāmanoviññāṇadhātu— idaṁ vuccati “cittaṁ”. Idaṁ cittaṁ imāya upekkhāya sahagataṁ hoti sahajātaṁ saṁsaṭṭhaṁ sampayuttaṁ. Tena vuccati “upekkhāsahagatena cetasā”ti.
-
-(680.)
-
-1986\. “Vipulenā”ti yaṁ vipulaṁ taṁ mahaggataṁ, yaṁ mahaggataṁ taṁ appamāṇaṁ, yaṁ appamāṇaṁ so avero, yo avero so abyāpajjo.
-
-(681.)
-
-1987\. “Pharitvā”ti pharitvā adhimuccitvā.
-
-(682.)
-
-1988\. “Viharatī”ti…pe… tena vuccati “viharatī”ti.
-
-1989\. Suttantabhājanīyaṁ.
 </TabItem>
 <TabItem label="Pāḷi (Brahmi)">
-(642.)
-
-1936\. 𑀘𑀢𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄— 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀫𑁂𑀢𑁆𑀢𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀏𑀓𑀁 𑀤𑀺𑀲𑀁 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺, 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀁, 𑀢𑀣𑀸 𑀢𑀢𑀺𑀬𑀁, 𑀢𑀣𑀸 𑀘𑀢𑀼𑀢𑁆𑀣𑀁. 𑀇𑀢𑀺 𑀉𑀤𑁆𑀥𑀫𑀥𑁄 𑀢𑀺𑀭𑀺𑀬𑀁 𑀲𑀩𑁆𑀩𑀥𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀸𑀯𑀦𑁆𑀢𑀁 𑀮𑁄𑀓𑀁 𑀫𑁂𑀢𑁆𑀢𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀯𑀺𑀧𑀼𑀮𑁂𑀦 𑀫𑀳𑀕𑁆𑀕𑀢𑁂𑀦 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑁂𑀦 𑀅𑀯𑁂𑀭𑁂𑀦 𑀅𑀩𑁆𑀬𑀸𑀧𑀚𑁆𑀚𑁂𑀦 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺. 𑀓𑀭𑀼𑀡𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀏𑀓𑀁 𑀤𑀺𑀲𑀁 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺, 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀁, 𑀢𑀣𑀸 𑀢𑀢𑀺𑀬𑀁, 𑀢𑀣𑀸 𑀘𑀢𑀼𑀢𑁆𑀣𑀁. 𑀇𑀢𑀺 𑀉𑀤𑁆𑀥𑀫𑀥𑁄 𑀢𑀺𑀭𑀺𑀬𑀁 𑀲𑀩𑁆𑀩𑀥𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀸𑀯𑀦𑁆𑀢𑀁 𑀮𑁄𑀓𑀁 𑀓𑀭𑀼𑀡𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀯𑀺𑀧𑀼𑀮𑁂𑀦 𑀫𑀳𑀕𑁆𑀕𑀢𑁂𑀦 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑁂𑀦 𑀅𑀯𑁂𑀭𑁂𑀦 𑀅𑀩𑁆𑀬𑀸𑀧𑀚𑁆𑀚𑁂𑀦 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺. 𑀫𑀼𑀤𑀺𑀢𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀏𑀓𑀁 𑀤𑀺𑀲𑀁 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺, 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀁, 𑀢𑀣𑀸 𑀢𑀢𑀺𑀬𑀁, 𑀢𑀣𑀸 𑀘𑀢𑀼𑀢𑁆𑀣𑀁. 𑀇𑀢𑀺 𑀉𑀤𑁆𑀥𑀫𑀥𑁄 𑀢𑀺𑀭𑀺𑀬𑀁 𑀲𑀩𑁆𑀩𑀥𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀸𑀯𑀦𑁆𑀢𑀁 𑀮𑁄𑀓𑀁 𑀫𑀼𑀤𑀺𑀢𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀯𑀺𑀧𑀼𑀮𑁂𑀦 𑀫𑀳𑀕𑁆𑀕𑀢𑁂𑀦 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑁂𑀦 𑀅𑀯𑁂𑀭𑁂𑀦 𑀅𑀩𑁆𑀬𑀸𑀧𑀚𑁆𑀚𑁂𑀦 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺. 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀏𑀓𑀁 𑀤𑀺𑀲𑀁 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺, 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀁, 𑀢𑀣𑀸 𑀢𑀢𑀺𑀬𑀁, 𑀢𑀣𑀸 𑀘𑀢𑀼𑀢𑁆𑀣𑀁. 𑀇𑀢𑀺 𑀉𑀤𑁆𑀥𑀫𑀥𑁄 𑀢𑀺𑀭𑀺𑀬𑀁 𑀲𑀩𑁆𑀩𑀥𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀸𑀯𑀦𑁆𑀢𑀁 𑀮𑁄𑀓𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀯𑀺𑀧𑀼𑀮𑁂𑀦 𑀫𑀳𑀕𑁆𑀕𑀢𑁂𑀦 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑁂𑀦 𑀅𑀯𑁂𑀭𑁂𑀦 𑀅𑀩𑁆𑀬𑀸𑀧𑀚𑁆𑀚𑁂𑀦 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺.
-
 #### 13.1.1 𑀫𑁂𑀢𑁆𑀢𑀸
 
 (643.)
@@ -539,196 +232,8 @@ The Discourse-Based Analysis.
 (652.)
 
 1949\. “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺…𑀧𑁂… 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺.
-
-#### 13.1.2 𑀓𑀭𑀼𑀡𑀸
-
-(653.)
-
-1950\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀓𑀭𑀼𑀡𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀏𑀓𑀁 𑀤𑀺𑀲𑀁 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀲𑁂𑀬𑁆𑀬𑀣𑀸𑀧𑀺 𑀦𑀸𑀫 𑀏𑀓𑀁 𑀧𑀼𑀕𑁆𑀕𑀮𑀁 𑀤𑀼𑀕𑁆𑀕𑀢𑀁 𑀤𑀼𑀭𑀽𑀧𑁂𑀢𑀁 𑀤𑀺𑀲𑁆𑀯𑀸 𑀓𑀭𑀼𑀡𑀸𑀬𑁂𑀬𑁆𑀬; 𑀏𑀯𑀫𑁂𑀯 𑀲𑀩𑁆𑀩𑁂 𑀲𑀢𑁆𑀢𑁂 𑀓𑀭𑀼𑀡𑀸𑀬 𑀨𑀭𑀢𑀺.
-
-1951\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀓𑀭𑀼𑀡𑀸? 𑀬𑀸 𑀲𑀢𑁆𑀢𑁂𑀲𑀼 𑀓𑀭𑀼𑀡𑀸 𑀓𑀭𑀼𑀡𑀸𑀬𑀦𑀸 𑀓𑀭𑀼𑀡𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀓𑀭𑀼𑀡𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀓𑀭𑀼𑀡𑀸”.
-
-1952\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀘𑀺𑀢𑁆𑀢𑀁? 𑀬𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀫𑀦𑁄 𑀫𑀸𑀦𑀲𑀁…𑀧𑁂… 𑀢𑀚𑁆𑀚𑀸𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀘𑀺𑀢𑁆𑀢𑀁”. 𑀇𑀤𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀇𑀫𑀸𑀬 𑀓𑀭𑀼𑀡𑀸𑀬 𑀲𑀳𑀕𑀢𑀁 𑀳𑁄𑀢𑀺 𑀲𑀳𑀚𑀸𑀢𑀁 𑀲𑀁𑀲𑀝𑁆𑀞𑀁 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀓𑀭𑀼𑀡𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸”𑀢𑀺.
-
-(654.)
-
-1953\. “𑀏𑀓𑀁 𑀤𑀺𑀲𑀦𑁆”𑀢𑀺 𑀧𑀼𑀭𑀢𑁆𑀣𑀺𑀫𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀧𑀘𑁆𑀙𑀺𑀫𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀉𑀢𑁆𑀢𑀭𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀤𑀓𑁆𑀔𑀺𑀡𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀉𑀤𑁆𑀥𑀁 𑀯𑀸 𑀅𑀥𑁄 𑀯𑀸 𑀢𑀺𑀭𑀺𑀬𑀁 𑀯𑀸 𑀯𑀺𑀤𑀺𑀲𑀁 𑀯𑀸.
-
-(655.)
-
-1954\. “𑀨𑀭𑀺𑀢𑁆𑀯𑀸”𑀢𑀺 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀅𑀥𑀺𑀫𑀼𑀘𑁆𑀘𑀺𑀢𑁆𑀯𑀸.
-
-(656.)
-
-1955\. “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺 𑀇𑀭𑀺𑀬𑀢𑀺 𑀯𑀢𑁆𑀢𑀢𑀺 𑀧𑀸𑀮𑁂𑀢𑀺 𑀬𑀧𑁂𑀢𑀺 𑀬𑀸𑀧𑁂𑀢𑀺 𑀘𑀭𑀢𑀺 𑀯𑀺𑀳𑀭𑀢𑀺. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺.
-
-(657.)
-
-1956\. “𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀦𑁆”𑀢𑀺 𑀬𑀣𑁂𑀯 𑀏𑀓𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀢𑀢𑀺𑀬𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀉𑀤𑁆𑀥𑀁 𑀢𑀣𑀸 𑀅𑀥𑁄 𑀢𑀣𑀸 𑀢𑀺𑀭𑀺𑀬𑀁 𑀢𑀣𑀸 𑀯𑀺𑀤𑀺𑀲𑀁.
-
-(658.)
-
-1957\. “𑀲𑀩𑁆𑀩𑀥𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀸𑀯𑀦𑁆𑀢𑀁 𑀮𑁄𑀓𑀦𑁆”𑀢𑀺 𑀲𑀩𑁆𑀩𑁂𑀦 𑀲𑀩𑁆𑀩𑀁 𑀲𑀩𑁆𑀩𑀣𑀸 𑀲𑀩𑁆𑀩𑀁 𑀅𑀲𑁂𑀲𑀁 𑀦𑀺𑀲𑁆𑀲𑁂𑀲𑀁. 𑀧𑀭𑀺𑀬𑀸𑀤𑀸𑀬𑀯𑀘𑀦𑀫𑁂𑀢𑀁— “𑀲𑀩𑁆𑀩𑀥𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀸𑀯𑀦𑁆𑀢𑀁 𑀮𑁄𑀓𑀦𑁆”𑀢𑀺.
-
-(659.)
-
-1958\. “𑀓𑀭𑀼𑀡𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸”𑀢𑀺 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀓𑀭𑀼𑀡𑀸? 𑀬𑀸 𑀲𑀢𑁆𑀢𑁂𑀲𑀼 𑀓𑀭𑀼𑀡𑀸 𑀓𑀭𑀼𑀡𑀸𑀬𑀦𑀸 𑀓𑀭𑀼𑀡𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀓𑀭𑀼𑀡𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀓𑀭𑀼𑀡𑀸”.
-
-1959\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀘𑀺𑀢𑁆𑀢𑀁? 𑀬𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀫𑀦𑁄 𑀫𑀸𑀦𑀲𑀁…𑀧𑁂… 𑀢𑀚𑁆𑀚𑀸𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀘𑀺𑀢𑁆𑀢𑀁”. 𑀇𑀤𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀇𑀫𑀸𑀬 𑀓𑀭𑀼𑀡𑀸𑀬 𑀲𑀳𑀕𑀢𑀁 𑀳𑁄𑀢𑀺 𑀲𑀳𑀚𑀸𑀢𑀁 𑀲𑀁𑀲𑀝𑁆𑀞𑀁 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀓𑀭𑀼𑀡𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸”𑀢𑀺.
-
-(660.)
-
-1960\. “𑀯𑀺𑀧𑀼𑀮𑁂𑀦𑀸”𑀢𑀺 𑀬𑀁 𑀯𑀺𑀧𑀼𑀮𑀁 𑀢𑀁 𑀫𑀳𑀕𑁆𑀕𑀢𑀁, 𑀬𑀁 𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀢𑀁 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀁, 𑀬𑀁 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀁 𑀲𑁄 𑀅𑀯𑁂𑀭𑁄, 𑀬𑁄 𑀅𑀯𑁂𑀭𑁄 𑀲𑁄 𑀅𑀩𑁆𑀬𑀸𑀧𑀚𑁆𑀚𑁄.
-
-(661.)
-
-1961\. “𑀨𑀭𑀺𑀢𑁆𑀯𑀸”𑀢𑀺 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀅𑀥𑀺𑀫𑀼𑀘𑁆𑀘𑀺𑀢𑁆𑀯𑀸.
-
-(662.)
-
-1962\. “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺…𑀧𑁂… 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺.
-
-#### 13.1.3 𑀫𑀼𑀤𑀺𑀢𑀸
-
-(663.)
-
-1963\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀫𑀼𑀤𑀺𑀢𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀏𑀓𑀁 𑀤𑀺𑀲𑀁 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀲𑁂𑀬𑁆𑀬𑀣𑀸𑀧𑀺 𑀦𑀸𑀫 𑀏𑀓𑀁 𑀧𑀼𑀕𑁆𑀕𑀮𑀁 𑀧𑀺𑀬𑀁 𑀫𑀦𑀸𑀧𑀁 𑀤𑀺𑀲𑁆𑀯𑀸 𑀫𑀼𑀤𑀺𑀢𑁄 𑀅𑀲𑁆𑀲; 𑀏𑀯𑀫𑁂𑀯 𑀲𑀩𑁆𑀩𑁂 𑀲𑀢𑁆𑀢𑁂 𑀫𑀼𑀤𑀺𑀢𑀸𑀬 𑀨𑀭𑀢𑀺.
-
-1964\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀫𑀼𑀤𑀺𑀢𑀸? 𑀬𑀸 𑀲𑀢𑁆𑀢𑁂𑀲𑀼 𑀫𑀼𑀤𑀺𑀢𑀸 𑀫𑀼𑀤𑀺𑀢𑀸𑀬𑀦𑀸 𑀫𑀼𑀤𑀺𑀢𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀫𑀼𑀤𑀺𑀢𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀫𑀼𑀤𑀺𑀢𑀸”.
-
-1965\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀘𑀺𑀢𑁆𑀢𑀁? 𑀬𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀫𑀦𑁄 𑀫𑀸𑀦𑀲𑀁…𑀧𑁂… 𑀢𑀚𑁆𑀚𑀸𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀘𑀺𑀢𑁆𑀢𑀁”. 𑀇𑀤𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀇𑀫𑀸𑀬 𑀫𑀼𑀤𑀺𑀢𑀸𑀬 𑀲𑀳𑀕𑀢𑀁 𑀳𑁄𑀢𑀺 𑀲𑀳𑀚𑀸𑀢𑀁 𑀲𑀁𑀲𑀝𑁆𑀞𑀁 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀫𑀼𑀤𑀺𑀢𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸”𑀢𑀺.
-
-(664.)
-
-1966\. “𑀏𑀓𑀁 𑀤𑀺𑀲𑀦𑁆”𑀢𑀺 𑀧𑀼𑀭𑀢𑁆𑀣𑀺𑀫𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀧𑀘𑁆𑀙𑀺𑀫𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀉𑀢𑁆𑀢𑀭𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀤𑀓𑁆𑀔𑀺𑀡𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀉𑀤𑁆𑀥𑀁 𑀯𑀸 𑀅𑀥𑁄 𑀯𑀸 𑀢𑀺𑀭𑀺𑀬𑀁 𑀯𑀸 𑀯𑀺𑀤𑀺𑀲𑀁 𑀯𑀸.
-
-(665.)
-
-1967\. “𑀨𑀭𑀺𑀢𑁆𑀯𑀸”𑀢𑀺 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀅𑀥𑀺𑀫𑀼𑀘𑁆𑀘𑀺𑀢𑁆𑀯𑀸.
-
-(666.)
-
-1968\. “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺…𑀧𑁂… 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺.
-
-(667.)
-
-1969\. “𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀦𑁆”𑀢𑀺 𑀬𑀣𑁂𑀯 𑀏𑀓𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀢𑀢𑀺𑀬𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀉𑀤𑁆𑀥𑀁 𑀢𑀣𑀸 𑀅𑀥𑁄 𑀢𑀣𑀸 𑀢𑀺𑀭𑀺𑀬𑀁 𑀢𑀣𑀸 𑀯𑀺𑀤𑀺𑀲𑀁.
-
-(668.)
-
-1970\. “𑀲𑀩𑁆𑀩𑀥𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀸𑀯𑀦𑁆𑀢𑀁 𑀮𑁄𑀓𑀦𑁆”𑀢𑀺 𑀲𑀩𑁆𑀩𑁂𑀦 𑀲𑀩𑁆𑀩𑀁 𑀲𑀩𑁆𑀩𑀣𑀸 𑀲𑀩𑁆𑀩𑀁 𑀅𑀲𑁂𑀲𑀁 𑀦𑀺𑀲𑁆𑀲𑁂𑀲𑀁. 𑀧𑀭𑀺𑀬𑀸𑀤𑀸𑀬𑀯𑀘𑀦𑀫𑁂𑀢𑀁— “𑀲𑀩𑁆𑀩𑀥𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀸𑀯𑀦𑁆𑀢𑀁 𑀮𑁄𑀓𑀦𑁆”𑀢𑀺.
-
-(669.)
-
-1971\. “𑀫𑀼𑀤𑀺𑀢𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸”𑀢𑀺 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀫𑀼𑀤𑀺𑀢𑀸? 𑀬𑀸 𑀲𑀢𑁆𑀢𑁂𑀲𑀼 𑀫𑀼𑀤𑀺𑀢𑀸 𑀫𑀼𑀤𑀺𑀢𑀸𑀬𑀦𑀸 𑀫𑀼𑀤𑀺𑀢𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀫𑀼𑀤𑀺𑀢𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀫𑀼𑀤𑀺𑀢𑀸”.
-
-1972\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀘𑀺𑀢𑁆𑀢𑀁? 𑀬𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀫𑀦𑁄 𑀫𑀸𑀦𑀲𑀁…𑀧𑁂… 𑀢𑀚𑁆𑀚𑀸𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀘𑀺𑀢𑁆𑀢𑀁”. 𑀇𑀤𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀇𑀫𑀸𑀬 𑀫𑀼𑀤𑀺𑀢𑀸𑀬 𑀲𑀳𑀕𑀢𑀁 𑀳𑁄𑀢𑀺 𑀲𑀳𑀚𑀸𑀢𑀁 𑀲𑀁𑀲𑀝𑁆𑀞𑀁 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀫𑀼𑀤𑀺𑀢𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸”𑀢𑀺.
-
-(670.)
-
-1973\. “𑀯𑀺𑀧𑀼𑀮𑁂𑀦𑀸”𑀢𑀺 𑀬𑀁 𑀯𑀺𑀧𑀼𑀮𑀁 𑀢𑀁 𑀫𑀳𑀕𑁆𑀕𑀢𑀁, 𑀬𑀁 𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀢𑀁 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀁, 𑀬𑀁 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀁 𑀲𑁄 𑀅𑀯𑁂𑀭𑁄, 𑀬𑁄 𑀅𑀯𑁂𑀭𑁄 𑀲𑁄 𑀅𑀩𑁆𑀬𑀸𑀧𑀚𑁆𑀚𑁄.
-
-(671.)
-
-1974\. “𑀨𑀭𑀺𑀢𑁆𑀯𑀸”𑀢𑀺 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀅𑀥𑀺𑀫𑀼𑀘𑁆𑀘𑀺𑀢𑁆𑀯𑀸.
-
-(672.)
-
-1975\. “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺…𑀧𑁂… 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺.
-
-#### 13.1.4 𑀉𑀧𑁂𑀓𑁆𑀔𑀸
-
-(673.)
-
-1976\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀏𑀓𑀁 𑀤𑀺𑀲𑀁 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀲𑁂𑀬𑁆𑀬𑀣𑀸𑀧𑀺 𑀦𑀸𑀫 𑀏𑀓𑀁 𑀧𑀼𑀕𑁆𑀕𑀮𑀁 𑀦𑁂𑀯 𑀫𑀦𑀸𑀧𑀁 𑀦 𑀅𑀫𑀦𑀸𑀧𑀁 𑀤𑀺𑀲𑁆𑀯𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀓𑁄 𑀅𑀲𑁆𑀲; 𑀏𑀯𑀫𑁂𑀯 𑀲𑀩𑁆𑀩𑁂 𑀲𑀢𑁆𑀢𑁂 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬 𑀨𑀭𑀢𑀺.
-
-1977\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸? 𑀬𑀸 𑀲𑀢𑁆𑀢𑁂𑀲𑀼 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬𑀦𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀉𑀧𑁂𑀓𑁆𑀔𑀸”.
-
-1978\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀘𑀺𑀢𑁆𑀢𑀁? 𑀬𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀫𑀦𑁄 𑀫𑀸𑀦𑀲𑀁…𑀧𑁂… 𑀢𑀚𑁆𑀚𑀸𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀘𑀺𑀢𑁆𑀢𑀁”. 𑀇𑀤𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀇𑀫𑀸𑀬 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬 𑀲𑀳𑀕𑀢𑀁 𑀳𑁄𑀢𑀺 𑀲𑀳𑀚𑀸𑀢𑀁 𑀲𑀁𑀲𑀝𑁆𑀞𑀁 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸”𑀢𑀺.
-
-(674.)
-
-1979\. “𑀏𑀓𑀁 𑀤𑀺𑀲𑀦𑁆”𑀢𑀺 𑀧𑀼𑀭𑀢𑁆𑀣𑀺𑀫𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀧𑀘𑁆𑀙𑀺𑀫𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀉𑀢𑁆𑀢𑀭𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀤𑀓𑁆𑀔𑀺𑀡𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀉𑀤𑁆𑀥𑀁 𑀯𑀸 𑀅𑀥𑁄 𑀯𑀸 𑀢𑀺𑀭𑀺𑀬𑀁 𑀯𑀸 𑀯𑀺𑀤𑀺𑀲𑀁 𑀯𑀸.
-
-(675.)
-
-1980\. “𑀨𑀭𑀺𑀢𑁆𑀯𑀸”𑀢𑀺 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀅𑀥𑀺𑀫𑀼𑀘𑁆𑀘𑀺𑀢𑁆𑀯𑀸.
-
-(676.)
-
-1981\. “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺…𑀧𑁂… 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺.
-
-(677.)
-
-1982\. “𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀦𑁆”𑀢𑀺 𑀬𑀣𑁂𑀯 𑀏𑀓𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀢𑀢𑀺𑀬𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀉𑀤𑁆𑀥𑀁 𑀢𑀣𑀸 𑀅𑀥𑁄 𑀢𑀣𑀸 𑀢𑀺𑀭𑀺𑀬𑀁 𑀢𑀣𑀸 𑀯𑀺𑀤𑀺𑀲𑀁.
-
-(678.)
-
-1983\. “𑀲𑀩𑁆𑀩𑀥𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀸𑀯𑀦𑁆𑀢𑀁 𑀮𑁄𑀓𑀦𑁆”𑀢𑀺 𑀲𑀩𑁆𑀩𑁂𑀦 𑀲𑀩𑁆𑀩𑀁 𑀲𑀩𑁆𑀩𑀣𑀸 𑀲𑀩𑁆𑀩𑀁 𑀅𑀲𑁂𑀲𑀁 𑀦𑀺𑀲𑁆𑀲𑁂𑀲𑀁. 𑀧𑀭𑀺𑀬𑀸𑀤𑀸𑀬𑀯𑀘𑀦𑀫𑁂𑀢𑀁— “𑀲𑀩𑁆𑀩𑀥𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀸𑀯𑀦𑁆𑀢𑀁 𑀮𑁄𑀓𑀦𑁆”𑀢𑀺.
-
-(679.)
-
-1984\. “𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸”𑀢𑀺, 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸? 𑀬𑀸 𑀲𑀢𑁆𑀢𑁂𑀲𑀼 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬𑀦𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀉𑀧𑁂𑀓𑁆𑀔𑀸”.
-
-1985\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀘𑀺𑀢𑁆𑀢𑀁? 𑀬𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀫𑀦𑁄 𑀫𑀸𑀦𑀲𑀁…𑀧𑁂… 𑀢𑀚𑁆𑀚𑀸𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀘𑀺𑀢𑁆𑀢𑀁”. 𑀇𑀤𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀇𑀫𑀸𑀬 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬 𑀲𑀳𑀕𑀢𑀁 𑀳𑁄𑀢𑀺 𑀲𑀳𑀚𑀸𑀢𑀁 𑀲𑀁𑀲𑀝𑁆𑀞𑀁 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸”𑀢𑀺.
-
-(680.)
-
-1986\. “𑀯𑀺𑀧𑀼𑀮𑁂𑀦𑀸”𑀢𑀺 𑀬𑀁 𑀯𑀺𑀧𑀼𑀮𑀁 𑀢𑀁 𑀫𑀳𑀕𑁆𑀕𑀢𑀁, 𑀬𑀁 𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀢𑀁 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀁, 𑀬𑀁 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀁 𑀲𑁄 𑀅𑀯𑁂𑀭𑁄, 𑀬𑁄 𑀅𑀯𑁂𑀭𑁄 𑀲𑁄 𑀅𑀩𑁆𑀬𑀸𑀧𑀚𑁆𑀚𑁄.
-
-(681.)
-
-1987\. “𑀨𑀭𑀺𑀢𑁆𑀯𑀸”𑀢𑀺 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀅𑀥𑀺𑀫𑀼𑀘𑁆𑀘𑀺𑀢𑁆𑀯𑀸.
-
-(682.)
-
-1988\. “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺…𑀧𑁂… 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺.
-
-1989\. 𑀲𑀼𑀢𑁆𑀢𑀦𑁆𑀢𑀪𑀸𑀚𑀦𑀻𑀬𑀁.
 </TabItem>
 <TabItem label="Interlinear">
-(642.)
-
-1.1 Catasso appamaññāyo— idha bhikkhu mettāsahagatena cetasā ekaṁ disaṁ pharitvā viharati, tathā dutiyaṁ, tathā tatiyaṁ, tathā catutthaṁ.  
-🚺⨂①(catu) 🚺⨂①🆎(appamāṇa+yā) ⏏️(idha) 🚹⨀①(bhikkhu) 🚹⨀③🆎(mettā+sahagata) 🚹⨀③(cetas) *️⃣🤟🚻⨀①(eka) 🚻⨀①(disa) 🔽(tvā)(pharati) 🟢⨀🤟▶️(viharati) 🚺⨀①(tatha) 🚻⨀①(dutiya) 🚺⨀①(tatha) 🚻⨀①(tatiya) 🚺⨀①(tatha) 🚻⨀①(catuttha)  
-four | immeasurable | here | bhikkhu | accompanied by goodwill | with mind | a | like | having suffused | lives | true | second | true | third | true | fourth  
-Four `appamaññā`s (immeasurables): here a bhikkhu dwells pervading one direction with a mind accompanied by `mettā` (goodwill), likewise the second, likewise the third, likewise the fourth.
-
-1.2 Iti uddhamadho tiriyaṁ sabbadhi sabbattatāya sabbāvantaṁ lokaṁ mettāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati.  
-⏏️(iti) ⏏️(uddhamadho) 🚺⨀②(tiriyā) ⏏️(sabbadhi) ⏏️(sabbattatāya) 🚻⨀①(sabbāvant) 🚹⨀②(loka) 🚹⨀③🆎(mettā+sahagata) 🚹⨀③(cetas) 🚹⨀③(vipula) 🚹⨀③🆎(mahā+gata) 🚹⨀③🆎(na+pamāṇa) 🚹⨀③🆎(na+vera) 🚹⨀③🔽(ya)🆎(abyāpāda+ya) 🔽(tvā)(pharati) 🟢⨀🤟▶️(viharati)  
-thus | above and below | type of grass | everywhere | to all beings | entire | world | accompanied by goodwill | with mind | vast | enlarged | immeasurable | kind | without ill will | having suffused | lives  
-Thus above, below, across, everywhere, to all as to oneself, they dwell pervading the entire world with a mind accompanied by `mettā`—abundant, lofty, `appamaññā`, without hostility, without ill will.
-
-1.3 Karuṇāsahagatena cetasā ekaṁ disaṁ pharitvā viharati, tathā dutiyaṁ, tathā tatiyaṁ, tathā catutthaṁ.  
-🚹⨀③🆎(karuṇā+sahagata) 🚹⨀③(cetas) *️⃣🤟🚻⨀①(eka) 🚻⨀①(disa) 🔽(tvā)(pharati) 🟢⨀🤟▶️(viharati) 🚺⨀①(tatha) 🚻⨀①(dutiya) 🚺⨀①(tatha) 🚻⨀①(tatiya) 🚺⨀①(tatha) 🚻⨀①(catuttha)  
-accompanied by compassion | with mind | a | like | having suffused | lives | true | second | true | third | true | fourth  
-They dwell pervading one direction with a mind accompanied by `karuṇā` (compassion), likewise the second, likewise the third, likewise the fourth.
-
-1.4 Iti uddhamadho tiriyaṁ sabbadhi sabbattatāya sabbāvantaṁ lokaṁ karuṇāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati.  
-⏏️(iti) ⏏️(uddhamadho) 🚺⨀②(tiriyā) ⏏️(sabbadhi) ⏏️(sabbattatāya) 🚻⨀①(sabbāvant) 🚹⨀②(loka) 🚹⨀③🆎(karuṇā+sahagata) 🚹⨀③(cetas) 🚹⨀③(vipula) 🚹⨀③🆎(mahā+gata) 🚹⨀③🆎(na+pamāṇa) 🚹⨀③🆎(na+vera) 🚹⨀③🔽(ya)🆎(abyāpāda+ya) 🔽(tvā)(pharati) 🟢⨀🤟▶️(viharati)  
-thus | above and below | type of grass | everywhere | to all beings | entire | world | accompanied by compassion | with mind | vast | enlarged | immeasurable | kind | without ill will | having suffused | lives  
-Thus above, below, across, everywhere, to all as to oneself, they dwell pervading the entire world with a mind accompanied by `karuṇā`—abundant, lofty, `appamaññā`, without hostility, without ill will.
-
-1.5 Muditāsahagatena cetasā ekaṁ disaṁ pharitvā viharati, tathā dutiyaṁ, tathā tatiyaṁ, tathā catutthaṁ.  
-🚹⨀③🆎(muditā+sahagata) 🚹⨀③(cetas) *️⃣🤟🚻⨀①(eka) 🚻⨀①(disa) 🔽(tvā)(pharati) 🟢⨀🤟▶️(viharati) 🚺⨀①(tatha) 🚻⨀①(dutiya) 🚺⨀①(tatha) 🚻⨀①(tatiya) 🚺⨀①(tatha) 🚻⨀①(catuttha)  
-accompanied by joy | with mind | a | like | having suffused | lives | true | second | true | third | true | fourth  
-They dwell pervading one direction with a mind accompanied by `muditā` (happiness for others), likewise the second, likewise the third, likewise the fourth.
-
-1.6 Iti uddhamadho tiriyaṁ sabbadhi sabbattatāya sabbāvantaṁ lokaṁ muditāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati.  
-⏏️(iti) ⏏️(uddhamadho) 🚺⨀②(tiriyā) ⏏️(sabbadhi) ⏏️(sabbattatāya) 🚻⨀①(sabbāvant) 🚹⨀②(loka) 🚹⨀③🆎(muditā+sahagata) 🚹⨀③(cetas) 🚹⨀③(vipula) 🚹⨀③🆎(mahā+gata) 🚹⨀③🆎(na+pamāṇa) 🚹⨀③🆎(na+vera) 🚹⨀③🔽(ya)🆎(abyāpāda+ya) 🔽(tvā)(pharati) 🟢⨀🤟▶️(viharati)  
-thus | above and below | type of grass | everywhere | to all beings | entire | world | accompanied by joy | with mind | vast | enlarged | immeasurable | kind | without ill will | having suffused | lives  
-Thus above, below, across, everywhere, to all as to oneself, they dwell pervading the entire world with a mind accompanied by `muditā`—abundant, lofty, `appamaññā`, without hostility, without ill will.
-
-1.7 Upekkhāsahagatena cetasā ekaṁ disaṁ pharitvā viharati, tathā dutiyaṁ, tathā tatiyaṁ, tathā catutthaṁ.  
-🚹⨀③🆎(upekkhā+sahagata) 🚹⨀③(cetas) *️⃣🤟🚻⨀①(eka) 🚻⨀①(disa) 🔽(tvā)(pharati) 🟢⨀🤟▶️(viharati) 🚺⨀①(tatha) 🚻⨀①(dutiya) 🚺⨀①(tatha) 🚻⨀①(tatiya) 🚺⨀①(tatha) 🚻⨀①(catuttha)  
-accompanied by equanimity | with mind | a | like | having suffused | lives | true | second | true | third | true | fourth  
-They dwell pervading one direction with a mind accompanied by `upekkhā` (equanimity), likewise the second, likewise the third, likewise the fourth.
-
-1.8 Iti uddhamadho tiriyaṁ sabbadhi sabbattatāya sabbāvantaṁ lokaṁ upekkhāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati.  
-⏏️(iti) ⏏️(uddhamadho) 🚺⨀②(tiriyā) ⏏️(sabbadhi) ⏏️(sabbattatāya) 🚻⨀①(sabbāvant) 🚹⨀②(loka) 🚹⨀③🆎(upekkhā+sahagata) 🚹⨀③(cetas) 🚹⨀③(vipula) 🚹⨀③🆎(mahā+gata) 🚹⨀③🆎(na+pamāṇa) 🚹⨀③🆎(na+vera) 🚹⨀③🔽(ya)🆎(abyāpāda+ya) 🔽(tvā)(pharati) 🟢⨀🤟▶️(viharati)  
-thus | above and below | type of grass | everywhere | to all beings | entire | world | accompanied by equanimity | with mind | vast | enlarged | immeasurable | kind | without ill will | having suffused | lives  
-Thus above, below, across, everywhere, to all as to oneself, they dwell pervading the entire world with a mind accompanied by `upekkhā`—abundant, lofty, `appamaññā`, without hostility, without ill will.
-
 #### 13.1.1 Mettā
 
 (643.)
@@ -870,7 +375,126 @@ having suffused | ' ' | having suffused | having focused
 🚺⨀①🔽(anta)(viharanta) ⏏️(iti) 🔵⨀👆▶️(pāti) *️⃣🤟🚹⨀③(ta) 🔴⨀🤟▶️(vacati) 🚺⨀①🔽(anta)(viharanta) ⏏️(iti)  
 living | ' ' | watches | with him | is said to be | living | ' '  
 ‘Dwells’ … therefore it is said: ‘dwells’.
+</TabItem>
+</Tabs>
 
+
+### 13.1.2 `Karuṇā` — Compassion (Units 653–662)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+| Unit | Phrase Gloss | Word-by-Word Canonical Explanation |
+| :--- | :--- | :--- |
+| (653.) | **Simile, `karuṇā` & `Citta`** | As one feels `karuṇā` upon seeing a distressed and unfortunate person, so one pervades all beings. **`karuṇā`**: `karuṇā` towards beings, acting with `karuṇā`, state of `karuṇā`, release of mind by `karuṇā`. **`Citta`**: Mind, mentality, intellect … the corresponding mind-consciousness `dhātu` — accompanied by, co-arisen with, conjoined with, and associated with this attitude |
+| (654.) | **‘One direction’** | Eastern, western, northern, or southern direction, or above, below, across, or an intermediate direction |
+| (655.) | **‘Pervading’** | Pervading and resolving upon |
+| (656.) | **‘Dwells’** | Comports oneself, proceeds, maintains, keeps going, carries on, lives, dwells |
+| (657.) | **‘Likewise the second’** | Just as the first direction, so the 2nd, 3rd, 4th, above, below, across, and intermediate directions |
+| (658.) | **‘Everywhere, to all as to oneself, entire world’** | Altogether completely, in every way completely, without remainder, entirely — an all-inclusive phrase |
+| (659.) | **‘With a mind accompanied by `karuṇā`’** | Repeats the definitions of `karuṇā` (towards beings, acting with, state of, release of mind by `karuṇā`) and mind (`mind, mentality, intellect … mind-consciousness dhātu`) as accompanied, co-arisen, conjoined, and associated |
+| (660.) | **‘Abundant’ … ‘without ill will’** | What is abundant is lofty; what is lofty is `appamaññā`; what is `appamaññā` is without hostility; what is without hostility is without ill will |
+| (661.) | **‘Pervading’** | Pervading and resolving upon |
+| (662.) | **‘Dwells’** | … therefore it is said: ‘dwells’ |
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### 13.1.2 Karuṇā
+
+(653.)
+
+1950\. Kathañca bhikkhu karuṇāsahagatena cetasā ekaṁ disaṁ pharitvā viharati? Seyyathāpi nāma ekaṁ puggalaṁ duggataṁ durūpetaṁ disvā karuṇāyeyya; evameva sabbe satte karuṇāya pharati.
+
+1951\. Tattha katamā karuṇā? Yā sattesu karuṇā karuṇāyanā karuṇāyitattaṁ karuṇācetovimutti— ayaṁ vuccati “karuṇā”.
+
+1952\. Tattha katamaṁ cittaṁ? Yaṁ cittaṁ mano mānasaṁ…pe… tajjāmanoviññāṇadhātu— idaṁ vuccati “cittaṁ”. Idaṁ cittaṁ imāya karuṇāya sahagataṁ hoti sahajātaṁ saṁsaṭṭhaṁ sampayuttaṁ. Tena vuccati “karuṇāsahagatena cetasā”ti.
+
+(654.)
+
+1953\. “Ekaṁ disan”ti puratthimaṁ vā disaṁ pacchimaṁ vā disaṁ uttaraṁ vā disaṁ dakkhiṇaṁ vā disaṁ uddhaṁ vā adho vā tiriyaṁ vā vidisaṁ vā.
+
+(655.)
+
+1954\. “Pharitvā”ti pharitvā adhimuccitvā.
+
+(656.)
+
+1955\. “Viharatī”ti iriyati vattati pāleti yapeti yāpeti carati viharati. Tena vuccati “viharatī”ti.
+
+(657.)
+
+1956\. “Tathā dutiyan”ti yatheva ekaṁ disaṁ tathā dutiyaṁ disaṁ tathā tatiyaṁ disaṁ tathā catutthaṁ disaṁ tathā uddhaṁ tathā adho tathā tiriyaṁ tathā vidisaṁ.
+
+(658.)
+
+1957\. “Sabbadhi sabbattatāya sabbāvantaṁ lokan”ti sabbena sabbaṁ sabbathā sabbaṁ asesaṁ nissesaṁ. Pariyādāyavacanametaṁ— “sabbadhi sabbattatāya sabbāvantaṁ lokan”ti.
+
+(659.)
+
+1958\. “Karuṇāsahagatena cetasā”ti tattha katamā karuṇā? Yā sattesu karuṇā karuṇāyanā karuṇāyitattaṁ karuṇācetovimutti— ayaṁ vuccati “karuṇā”.
+
+1959\. Tattha katamaṁ cittaṁ? Yaṁ cittaṁ mano mānasaṁ…pe… tajjāmanoviññāṇadhātu— idaṁ vuccati “cittaṁ”. Idaṁ cittaṁ imāya karuṇāya sahagataṁ hoti sahajātaṁ saṁsaṭṭhaṁ sampayuttaṁ. Tena vuccati “karuṇāsahagatena cetasā”ti.
+
+(660.)
+
+1960\. “Vipulenā”ti yaṁ vipulaṁ taṁ mahaggataṁ, yaṁ mahaggataṁ taṁ appamāṇaṁ, yaṁ appamāṇaṁ so avero, yo avero so abyāpajjo.
+
+(661.)
+
+1961\. “Pharitvā”ti pharitvā adhimuccitvā.
+
+(662.)
+
+1962\. “Viharatī”ti…pe… tena vuccati “viharatī”ti.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 13.1.2 𑀓𑀭𑀼𑀡𑀸
+
+(653.)
+
+1950\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀓𑀭𑀼𑀡𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀏𑀓𑀁 𑀤𑀺𑀲𑀁 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀲𑁂𑀬𑁆𑀬𑀣𑀸𑀧𑀺 𑀦𑀸𑀫 𑀏𑀓𑀁 𑀧𑀼𑀕𑁆𑀕𑀮𑀁 𑀤𑀼𑀕𑁆𑀕𑀢𑀁 𑀤𑀼𑀭𑀽𑀧𑁂𑀢𑀁 𑀤𑀺𑀲𑁆𑀯𑀸 𑀓𑀭𑀼𑀡𑀸𑀬𑁂𑀬𑁆𑀬; 𑀏𑀯𑀫𑁂𑀯 𑀲𑀩𑁆𑀩𑁂 𑀲𑀢𑁆𑀢𑁂 𑀓𑀭𑀼𑀡𑀸𑀬 𑀨𑀭𑀢𑀺.
+
+1951\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀓𑀭𑀼𑀡𑀸? 𑀬𑀸 𑀲𑀢𑁆𑀢𑁂𑀲𑀼 𑀓𑀭𑀼𑀡𑀸 𑀓𑀭𑀼𑀡𑀸𑀬𑀦𑀸 𑀓𑀭𑀼𑀡𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀓𑀭𑀼𑀡𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀓𑀭𑀼𑀡𑀸”.
+
+1952\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀘𑀺𑀢𑁆𑀢𑀁? 𑀬𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀫𑀦𑁄 𑀫𑀸𑀦𑀲𑀁…𑀧𑁂… 𑀢𑀚𑁆𑀚𑀸𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀘𑀺𑀢𑁆𑀢𑀁”. 𑀇𑀤𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀇𑀫𑀸𑀬 𑀓𑀭𑀼𑀡𑀸𑀬 𑀲𑀳𑀕𑀢𑀁 𑀳𑁄𑀢𑀺 𑀲𑀳𑀚𑀸𑀢𑀁 𑀲𑀁𑀲𑀝𑁆𑀞𑀁 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀓𑀭𑀼𑀡𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸”𑀢𑀺.
+
+(654.)
+
+1953\. “𑀏𑀓𑀁 𑀤𑀺𑀲𑀦𑁆”𑀢𑀺 𑀧𑀼𑀭𑀢𑁆𑀣𑀺𑀫𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀧𑀘𑁆𑀙𑀺𑀫𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀉𑀢𑁆𑀢𑀭𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀤𑀓𑁆𑀔𑀺𑀡𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀉𑀤𑁆𑀥𑀁 𑀯𑀸 𑀅𑀥𑁄 𑀯𑀸 𑀢𑀺𑀭𑀺𑀬𑀁 𑀯𑀸 𑀯𑀺𑀤𑀺𑀲𑀁 𑀯𑀸.
+
+(655.)
+
+1954\. “𑀨𑀭𑀺𑀢𑁆𑀯𑀸”𑀢𑀺 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀅𑀥𑀺𑀫𑀼𑀘𑁆𑀘𑀺𑀢𑁆𑀯𑀸.
+
+(656.)
+
+1955\. “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺 𑀇𑀭𑀺𑀬𑀢𑀺 𑀯𑀢𑁆𑀢𑀢𑀺 𑀧𑀸𑀮𑁂𑀢𑀺 𑀬𑀧𑁂𑀢𑀺 𑀬𑀸𑀧𑁂𑀢𑀺 𑀘𑀭𑀢𑀺 𑀯𑀺𑀳𑀭𑀢𑀺. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺.
+
+(657.)
+
+1956\. “𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀦𑁆”𑀢𑀺 𑀬𑀣𑁂𑀯 𑀏𑀓𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀢𑀢𑀺𑀬𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀉𑀤𑁆𑀥𑀁 𑀢𑀣𑀸 𑀅𑀥𑁄 𑀢𑀣𑀸 𑀢𑀺𑀭𑀺𑀬𑀁 𑀢𑀣𑀸 𑀯𑀺𑀤𑀺𑀲𑀁.
+
+(658.)
+
+1957\. “𑀲𑀩𑁆𑀩𑀥𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀸𑀯𑀦𑁆𑀢𑀁 𑀮𑁄𑀓𑀦𑁆”𑀢𑀺 𑀲𑀩𑁆𑀩𑁂𑀦 𑀲𑀩𑁆𑀩𑀁 𑀲𑀩𑁆𑀩𑀣𑀸 𑀲𑀩𑁆𑀩𑀁 𑀅𑀲𑁂𑀲𑀁 𑀦𑀺𑀲𑁆𑀲𑁂𑀲𑀁. 𑀧𑀭𑀺𑀬𑀸𑀤𑀸𑀬𑀯𑀘𑀦𑀫𑁂𑀢𑀁— “𑀲𑀩𑁆𑀩𑀥𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀸𑀯𑀦𑁆𑀢𑀁 𑀮𑁄𑀓𑀦𑁆”𑀢𑀺.
+
+(659.)
+
+1958\. “𑀓𑀭𑀼𑀡𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸”𑀢𑀺 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀓𑀭𑀼𑀡𑀸? 𑀬𑀸 𑀲𑀢𑁆𑀢𑁂𑀲𑀼 𑀓𑀭𑀼𑀡𑀸 𑀓𑀭𑀼𑀡𑀸𑀬𑀦𑀸 𑀓𑀭𑀼𑀡𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀓𑀭𑀼𑀡𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀓𑀭𑀼𑀡𑀸”.
+
+1959\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀘𑀺𑀢𑁆𑀢𑀁? 𑀬𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀫𑀦𑁄 𑀫𑀸𑀦𑀲𑀁…𑀧𑁂… 𑀢𑀚𑁆𑀚𑀸𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀘𑀺𑀢𑁆𑀢𑀁”. 𑀇𑀤𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀇𑀫𑀸𑀬 𑀓𑀭𑀼𑀡𑀸𑀬 𑀲𑀳𑀕𑀢𑀁 𑀳𑁄𑀢𑀺 𑀲𑀳𑀚𑀸𑀢𑀁 𑀲𑀁𑀲𑀝𑁆𑀞𑀁 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀓𑀭𑀼𑀡𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸”𑀢𑀺.
+
+(660.)
+
+1960\. “𑀯𑀺𑀧𑀼𑀮𑁂𑀦𑀸”𑀢𑀺 𑀬𑀁 𑀯𑀺𑀧𑀼𑀮𑀁 𑀢𑀁 𑀫𑀳𑀕𑁆𑀕𑀢𑀁, 𑀬𑀁 𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀢𑀁 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀁, 𑀬𑀁 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀁 𑀲𑁄 𑀅𑀯𑁂𑀭𑁄, 𑀬𑁄 𑀅𑀯𑁂𑀭𑁄 𑀲𑁄 𑀅𑀩𑁆𑀬𑀸𑀧𑀚𑁆𑀚𑁄.
+
+(661.)
+
+1961\. “𑀨𑀭𑀺𑀢𑁆𑀯𑀸”𑀢𑀺 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀅𑀥𑀺𑀫𑀼𑀘𑁆𑀘𑀺𑀢𑁆𑀯𑀸.
+
+(662.)
+
+1962\. “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺…𑀧𑁂… 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺.
+</TabItem>
+<TabItem label="Interlinear">
 #### 13.1.2 Karuṇā
 
 (653.)
@@ -1012,7 +636,126 @@ having suffused | ' ' | having suffused | having focused
 🚺⨀①🔽(anta)(viharanta) ⏏️(iti) 🔵⨀👆▶️(pāti) *️⃣🤟🚹⨀③(ta) 🔴⨀🤟▶️(vacati) 🚺⨀①🔽(anta)(viharanta) ⏏️(iti)  
 living | ' ' | watches | with him | is said to be | living | ' '  
 ‘Dwells’ … therefore it is said: ‘dwells’.
+</TabItem>
+</Tabs>
 
+
+### 13.1.3 `Muditā` — Sympathetic Joy (Units 663–672)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+| Unit | Phrase Gloss | Word-by-Word Canonical Explanation |
+| :--- | :--- | :--- |
+| (663.) | **Simile, `muditā` & `Citta`** | As one feels `muditā` upon seeing a dear and agreeable person, so one pervades all beings. **`muditā`**: `muditā` towards beings, acting with `muditā`, state of `muditā`, release of mind by `muditā`. **`Citta`**: Mind, mentality, intellect … the corresponding mind-consciousness `dhātu` — accompanied by, co-arisen with, conjoined with, and associated with this attitude |
+| (664.) | **‘One direction’** | Eastern, western, northern, or southern direction, or above, below, across, or an intermediate direction |
+| (665.) | **‘Pervading’** | Pervading and resolving upon |
+| (666.) | **‘Dwells’** | … therefore it is said: ‘dwells’ |
+| (667.) | **‘Likewise the second’** | Just as the first direction, so the 2nd, 3rd, 4th, above, below, across, and intermediate directions |
+| (668.) | **‘Everywhere, to all as to oneself, entire world’** | Altogether completely, in every way completely, without remainder, entirely — an all-inclusive phrase |
+| (669.) | **‘With a mind accompanied by `muditā`’** | Repeats the definitions of `muditā` (towards beings, acting with, state of, release of mind by `muditā`) and mind (`mind, mentality, intellect … mind-consciousness dhātu`) as accompanied, co-arisen, conjoined, and associated |
+| (670.) | **‘Abundant’ … ‘without ill will’** | What is abundant is lofty; what is lofty is `appamaññā`; what is `appamaññā` is without hostility; what is without hostility is without ill will |
+| (671.) | **‘Pervading’** | Pervading and resolving upon |
+| (672.) | **‘Dwells’** | … therefore it is said: ‘dwells’ |
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### 13.1.3 Muditā
+
+(663.)
+
+1963\. Kathañca bhikkhu muditāsahagatena cetasā ekaṁ disaṁ pharitvā viharati? Seyyathāpi nāma ekaṁ puggalaṁ piyaṁ manāpaṁ disvā mudito assa; evameva sabbe satte muditāya pharati.
+
+1964\. Tattha katamā muditā? Yā sattesu muditā muditāyanā muditāyitattaṁ muditācetovimutti— ayaṁ vuccati “muditā”.
+
+1965\. Tattha katamaṁ cittaṁ? Yaṁ cittaṁ mano mānasaṁ…pe… tajjāmanoviññāṇadhātu— idaṁ vuccati “cittaṁ”. Idaṁ cittaṁ imāya muditāya sahagataṁ hoti sahajātaṁ saṁsaṭṭhaṁ sampayuttaṁ. Tena vuccati “muditāsahagatena cetasā”ti.
+
+(664.)
+
+1966\. “Ekaṁ disan”ti puratthimaṁ vā disaṁ pacchimaṁ vā disaṁ uttaraṁ vā disaṁ dakkhiṇaṁ vā disaṁ uddhaṁ vā adho vā tiriyaṁ vā vidisaṁ vā.
+
+(665.)
+
+1967\. “Pharitvā”ti pharitvā adhimuccitvā.
+
+(666.)
+
+1968\. “Viharatī”ti…pe… tena vuccati “viharatī”ti.
+
+(667.)
+
+1969\. “Tathā dutiyan”ti yatheva ekaṁ disaṁ tathā dutiyaṁ disaṁ tathā tatiyaṁ disaṁ tathā catutthaṁ disaṁ tathā uddhaṁ tathā adho tathā tiriyaṁ tathā vidisaṁ.
+
+(668.)
+
+1970\. “Sabbadhi sabbattatāya sabbāvantaṁ lokan”ti sabbena sabbaṁ sabbathā sabbaṁ asesaṁ nissesaṁ. Pariyādāyavacanametaṁ— “sabbadhi sabbattatāya sabbāvantaṁ lokan”ti.
+
+(669.)
+
+1971\. “Muditāsahagatena cetasā”ti tattha katamā muditā? Yā sattesu muditā muditāyanā muditāyitattaṁ muditācetovimutti— ayaṁ vuccati “muditā”.
+
+1972\. Tattha katamaṁ cittaṁ? Yaṁ cittaṁ mano mānasaṁ…pe… tajjāmanoviññāṇadhātu— idaṁ vuccati “cittaṁ”. Idaṁ cittaṁ imāya muditāya sahagataṁ hoti sahajātaṁ saṁsaṭṭhaṁ sampayuttaṁ. Tena vuccati “muditāsahagatena cetasā”ti.
+
+(670.)
+
+1973\. “Vipulenā”ti yaṁ vipulaṁ taṁ mahaggataṁ, yaṁ mahaggataṁ taṁ appamāṇaṁ, yaṁ appamāṇaṁ so avero, yo avero so abyāpajjo.
+
+(671.)
+
+1974\. “Pharitvā”ti pharitvā adhimuccitvā.
+
+(672.)
+
+1975\. “Viharatī”ti…pe… tena vuccati “viharatī”ti.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 13.1.3 𑀫𑀼𑀤𑀺𑀢𑀸
+
+(663.)
+
+1963\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀫𑀼𑀤𑀺𑀢𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀏𑀓𑀁 𑀤𑀺𑀲𑀁 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀲𑁂𑀬𑁆𑀬𑀣𑀸𑀧𑀺 𑀦𑀸𑀫 𑀏𑀓𑀁 𑀧𑀼𑀕𑁆𑀕𑀮𑀁 𑀧𑀺𑀬𑀁 𑀫𑀦𑀸𑀧𑀁 𑀤𑀺𑀲𑁆𑀯𑀸 𑀫𑀼𑀤𑀺𑀢𑁄 𑀅𑀲𑁆𑀲; 𑀏𑀯𑀫𑁂𑀯 𑀲𑀩𑁆𑀩𑁂 𑀲𑀢𑁆𑀢𑁂 𑀫𑀼𑀤𑀺𑀢𑀸𑀬 𑀨𑀭𑀢𑀺.
+
+1964\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀫𑀼𑀤𑀺𑀢𑀸? 𑀬𑀸 𑀲𑀢𑁆𑀢𑁂𑀲𑀼 𑀫𑀼𑀤𑀺𑀢𑀸 𑀫𑀼𑀤𑀺𑀢𑀸𑀬𑀦𑀸 𑀫𑀼𑀤𑀺𑀢𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀫𑀼𑀤𑀺𑀢𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀫𑀼𑀤𑀺𑀢𑀸”.
+
+1965\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀘𑀺𑀢𑁆𑀢𑀁? 𑀬𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀫𑀦𑁄 𑀫𑀸𑀦𑀲𑀁…𑀧𑁂… 𑀢𑀚𑁆𑀚𑀸𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀘𑀺𑀢𑁆𑀢𑀁”. 𑀇𑀤𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀇𑀫𑀸𑀬 𑀫𑀼𑀤𑀺𑀢𑀸𑀬 𑀲𑀳𑀕𑀢𑀁 𑀳𑁄𑀢𑀺 𑀲𑀳𑀚𑀸𑀢𑀁 𑀲𑀁𑀲𑀝𑁆𑀞𑀁 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀫𑀼𑀤𑀺𑀢𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸”𑀢𑀺.
+
+(664.)
+
+1966\. “𑀏𑀓𑀁 𑀤𑀺𑀲𑀦𑁆”𑀢𑀺 𑀧𑀼𑀭𑀢𑁆𑀣𑀺𑀫𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀧𑀘𑁆𑀙𑀺𑀫𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀉𑀢𑁆𑀢𑀭𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀤𑀓𑁆𑀔𑀺𑀡𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀉𑀤𑁆𑀥𑀁 𑀯𑀸 𑀅𑀥𑁄 𑀯𑀸 𑀢𑀺𑀭𑀺𑀬𑀁 𑀯𑀸 𑀯𑀺𑀤𑀺𑀲𑀁 𑀯𑀸.
+
+(665.)
+
+1967\. “𑀨𑀭𑀺𑀢𑁆𑀯𑀸”𑀢𑀺 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀅𑀥𑀺𑀫𑀼𑀘𑁆𑀘𑀺𑀢𑁆𑀯𑀸.
+
+(666.)
+
+1968\. “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺…𑀧𑁂… 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺.
+
+(667.)
+
+1969\. “𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀦𑁆”𑀢𑀺 𑀬𑀣𑁂𑀯 𑀏𑀓𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀢𑀢𑀺𑀬𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀉𑀤𑁆𑀥𑀁 𑀢𑀣𑀸 𑀅𑀥𑁄 𑀢𑀣𑀸 𑀢𑀺𑀭𑀺𑀬𑀁 𑀢𑀣𑀸 𑀯𑀺𑀤𑀺𑀲𑀁.
+
+(668.)
+
+1970\. “𑀲𑀩𑁆𑀩𑀥𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀸𑀯𑀦𑁆𑀢𑀁 𑀮𑁄𑀓𑀦𑁆”𑀢𑀺 𑀲𑀩𑁆𑀩𑁂𑀦 𑀲𑀩𑁆𑀩𑀁 𑀲𑀩𑁆𑀩𑀣𑀸 𑀲𑀩𑁆𑀩𑀁 𑀅𑀲𑁂𑀲𑀁 𑀦𑀺𑀲𑁆𑀲𑁂𑀲𑀁. 𑀧𑀭𑀺𑀬𑀸𑀤𑀸𑀬𑀯𑀘𑀦𑀫𑁂𑀢𑀁— “𑀲𑀩𑁆𑀩𑀥𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀸𑀯𑀦𑁆𑀢𑀁 𑀮𑁄𑀓𑀦𑁆”𑀢𑀺.
+
+(669.)
+
+1971\. “𑀫𑀼𑀤𑀺𑀢𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸”𑀢𑀺 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀫𑀼𑀤𑀺𑀢𑀸? 𑀬𑀸 𑀲𑀢𑁆𑀢𑁂𑀲𑀼 𑀫𑀼𑀤𑀺𑀢𑀸 𑀫𑀼𑀤𑀺𑀢𑀸𑀬𑀦𑀸 𑀫𑀼𑀤𑀺𑀢𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀫𑀼𑀤𑀺𑀢𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀫𑀼𑀤𑀺𑀢𑀸”.
+
+1972\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀘𑀺𑀢𑁆𑀢𑀁? 𑀬𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀫𑀦𑁄 𑀫𑀸𑀦𑀲𑀁…𑀧𑁂… 𑀢𑀚𑁆𑀚𑀸𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀘𑀺𑀢𑁆𑀢𑀁”. 𑀇𑀤𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀇𑀫𑀸𑀬 𑀫𑀼𑀤𑀺𑀢𑀸𑀬 𑀲𑀳𑀕𑀢𑀁 𑀳𑁄𑀢𑀺 𑀲𑀳𑀚𑀸𑀢𑀁 𑀲𑀁𑀲𑀝𑁆𑀞𑀁 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀫𑀼𑀤𑀺𑀢𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸”𑀢𑀺.
+
+(670.)
+
+1973\. “𑀯𑀺𑀧𑀼𑀮𑁂𑀦𑀸”𑀢𑀺 𑀬𑀁 𑀯𑀺𑀧𑀼𑀮𑀁 𑀢𑀁 𑀫𑀳𑀕𑁆𑀕𑀢𑀁, 𑀬𑀁 𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀢𑀁 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀁, 𑀬𑀁 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀁 𑀲𑁄 𑀅𑀯𑁂𑀭𑁄, 𑀬𑁄 𑀅𑀯𑁂𑀭𑁄 𑀲𑁄 𑀅𑀩𑁆𑀬𑀸𑀧𑀚𑁆𑀚𑁄.
+
+(671.)
+
+1974\. “𑀨𑀭𑀺𑀢𑁆𑀯𑀸”𑀢𑀺 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀅𑀥𑀺𑀫𑀼𑀘𑁆𑀘𑀺𑀢𑁆𑀯𑀸.
+
+(672.)
+
+1975\. “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺…𑀧𑁂… 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺.
+</TabItem>
+<TabItem label="Interlinear">
 #### 13.1.3 Muditā
 
 (663.)
@@ -1149,7 +892,132 @@ having suffused | ' ' | having suffused | having focused
 🚺⨀①🔽(anta)(viharanta) ⏏️(iti) 🔵⨀👆▶️(pāti) *️⃣🤟🚹⨀③(ta) 🔴⨀🤟▶️(vacati) 🚺⨀①🔽(anta)(viharanta) ⏏️(iti)  
 living | ' ' | watches | with him | is said to be | living | ' '  
 ‘Dwells’ … therefore it is said: ‘dwells’.
+</TabItem>
+</Tabs>
 
+
+### 13.1.4 `Upekkhā` — Equanimity (Units 673–682)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+| Unit | Phrase Gloss | Word-by-Word Canonical Explanation |
+| :--- | :--- | :--- |
+| (673.) | **Simile, `upekkhā` & `Citta`** | As one feels `upekkhā` upon seeing a person who is neither agreeable nor disagreeable, so one pervades all beings. **`upekkhā`**: `upekkhā` towards beings, acting with `upekkhā`, state of `upekkhā`, release of mind by `upekkhā`. **`Citta`**: Mind, mentality, intellect … the corresponding mind-consciousness `dhātu` — accompanied by, co-arisen with, conjoined with, and associated with this attitude |
+| (674.) | **‘One direction’** | Eastern, western, northern, or southern direction, or above, below, across, or an intermediate direction |
+| (675.) | **‘Pervading’** | Pervading and resolving upon |
+| (676.) | **‘Dwells’** | … therefore it is said: ‘dwells’ |
+| (677.) | **‘Likewise the second’** | Just as the first direction, so the 2nd, 3rd, 4th, above, below, across, and intermediate directions |
+| (678.) | **‘Everywhere, to all as to oneself, entire world’** | Altogether completely, in every way completely, without remainder, entirely — an all-inclusive phrase |
+| (679.) | **‘With a mind accompanied by `upekkhā`’** | Repeats the definitions of `upekkhā` (towards beings, acting with, state of, release of mind by `upekkhā`) and mind (`mind, mentality, intellect … mind-consciousness dhātu`) as accompanied, co-arisen, conjoined, and associated |
+| (680.) | **‘Abundant’ … ‘without ill will’** | What is abundant is lofty; what is lofty is `appamaññā`; what is `appamaññā` is without hostility; what is without hostility is without ill will |
+| (681.) | **‘Pervading’** | Pervading and resolving upon |
+| (682.) | **‘Dwells’** | … therefore it is said: ‘dwells’ |
+
+*The Discourse-Based Analysis.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### 13.1.4 Upekkhā
+
+(673.)
+
+1976\. Kathañca bhikkhu upekkhāsahagatena cetasā ekaṁ disaṁ pharitvā viharati? Seyyathāpi nāma ekaṁ puggalaṁ neva manāpaṁ na amanāpaṁ disvā upekkhako assa; evameva sabbe satte upekkhāya pharati.
+
+1977\. Tattha katamā upekkhā? Yā sattesu upekkhā upekkhāyanā upekkhāyitattaṁ upekkhācetovimutti— ayaṁ vuccati “upekkhā”.
+
+1978\. Tattha katamaṁ cittaṁ? Yaṁ cittaṁ mano mānasaṁ…pe… tajjāmanoviññāṇadhātu— idaṁ vuccati “cittaṁ”. Idaṁ cittaṁ imāya upekkhāya sahagataṁ hoti sahajātaṁ saṁsaṭṭhaṁ sampayuttaṁ. Tena vuccati “upekkhāsahagatena cetasā”ti.
+
+(674.)
+
+1979\. “Ekaṁ disan”ti puratthimaṁ vā disaṁ pacchimaṁ vā disaṁ uttaraṁ vā disaṁ dakkhiṇaṁ vā disaṁ uddhaṁ vā adho vā tiriyaṁ vā vidisaṁ vā.
+
+(675.)
+
+1980\. “Pharitvā”ti pharitvā adhimuccitvā.
+
+(676.)
+
+1981\. “Viharatī”ti…pe… tena vuccati “viharatī”ti.
+
+(677.)
+
+1982\. “Tathā dutiyan”ti yatheva ekaṁ disaṁ tathā dutiyaṁ disaṁ tathā tatiyaṁ disaṁ tathā catutthaṁ disaṁ tathā uddhaṁ tathā adho tathā tiriyaṁ tathā vidisaṁ.
+
+(678.)
+
+1983\. “Sabbadhi sabbattatāya sabbāvantaṁ lokan”ti sabbena sabbaṁ sabbathā sabbaṁ asesaṁ nissesaṁ. Pariyādāyavacanametaṁ— “sabbadhi sabbattatāya sabbāvantaṁ lokan”ti.
+
+(679.)
+
+1984\. “Upekkhāsahagatena cetasā”ti, tattha katamā upekkhā? Yā sattesu upekkhā upekkhāyanā upekkhāyitattaṁ upekkhācetovimutti— ayaṁ vuccati “upekkhā”.
+
+1985\. Tattha katamaṁ cittaṁ? Yaṁ cittaṁ mano mānasaṁ…pe… tajjāmanoviññāṇadhātu— idaṁ vuccati “cittaṁ”. Idaṁ cittaṁ imāya upekkhāya sahagataṁ hoti sahajātaṁ saṁsaṭṭhaṁ sampayuttaṁ. Tena vuccati “upekkhāsahagatena cetasā”ti.
+
+(680.)
+
+1986\. “Vipulenā”ti yaṁ vipulaṁ taṁ mahaggataṁ, yaṁ mahaggataṁ taṁ appamāṇaṁ, yaṁ appamāṇaṁ so avero, yo avero so abyāpajjo.
+
+(681.)
+
+1987\. “Pharitvā”ti pharitvā adhimuccitvā.
+
+(682.)
+
+1988\. “Viharatī”ti…pe… tena vuccati “viharatī”ti.
+
+1989\. Suttantabhājanīyaṁ.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 13.1.4 𑀉𑀧𑁂𑀓𑁆𑀔𑀸
+
+(673.)
+
+1976\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸 𑀏𑀓𑀁 𑀤𑀺𑀲𑀁 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀲𑁂𑀬𑁆𑀬𑀣𑀸𑀧𑀺 𑀦𑀸𑀫 𑀏𑀓𑀁 𑀧𑀼𑀕𑁆𑀕𑀮𑀁 𑀦𑁂𑀯 𑀫𑀦𑀸𑀧𑀁 𑀦 𑀅𑀫𑀦𑀸𑀧𑀁 𑀤𑀺𑀲𑁆𑀯𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀓𑁄 𑀅𑀲𑁆𑀲; 𑀏𑀯𑀫𑁂𑀯 𑀲𑀩𑁆𑀩𑁂 𑀲𑀢𑁆𑀢𑁂 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬 𑀨𑀭𑀢𑀺.
+
+1977\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸? 𑀬𑀸 𑀲𑀢𑁆𑀢𑁂𑀲𑀼 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬𑀦𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀉𑀧𑁂𑀓𑁆𑀔𑀸”.
+
+1978\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀘𑀺𑀢𑁆𑀢𑀁? 𑀬𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀫𑀦𑁄 𑀫𑀸𑀦𑀲𑀁…𑀧𑁂… 𑀢𑀚𑁆𑀚𑀸𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀘𑀺𑀢𑁆𑀢𑀁”. 𑀇𑀤𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀇𑀫𑀸𑀬 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬 𑀲𑀳𑀕𑀢𑀁 𑀳𑁄𑀢𑀺 𑀲𑀳𑀚𑀸𑀢𑀁 𑀲𑀁𑀲𑀝𑁆𑀞𑀁 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸”𑀢𑀺.
+
+(674.)
+
+1979\. “𑀏𑀓𑀁 𑀤𑀺𑀲𑀦𑁆”𑀢𑀺 𑀧𑀼𑀭𑀢𑁆𑀣𑀺𑀫𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀧𑀘𑁆𑀙𑀺𑀫𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀉𑀢𑁆𑀢𑀭𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀤𑀓𑁆𑀔𑀺𑀡𑀁 𑀯𑀸 𑀤𑀺𑀲𑀁 𑀉𑀤𑁆𑀥𑀁 𑀯𑀸 𑀅𑀥𑁄 𑀯𑀸 𑀢𑀺𑀭𑀺𑀬𑀁 𑀯𑀸 𑀯𑀺𑀤𑀺𑀲𑀁 𑀯𑀸.
+
+(675.)
+
+1980\. “𑀨𑀭𑀺𑀢𑁆𑀯𑀸”𑀢𑀺 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀅𑀥𑀺𑀫𑀼𑀘𑁆𑀘𑀺𑀢𑁆𑀯𑀸.
+
+(676.)
+
+1981\. “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺…𑀧𑁂… 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺.
+
+(677.)
+
+1982\. “𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀦𑁆”𑀢𑀺 𑀬𑀣𑁂𑀯 𑀏𑀓𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀢𑀢𑀺𑀬𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀤𑀺𑀲𑀁 𑀢𑀣𑀸 𑀉𑀤𑁆𑀥𑀁 𑀢𑀣𑀸 𑀅𑀥𑁄 𑀢𑀣𑀸 𑀢𑀺𑀭𑀺𑀬𑀁 𑀢𑀣𑀸 𑀯𑀺𑀤𑀺𑀲𑀁.
+
+(678.)
+
+1983\. “𑀲𑀩𑁆𑀩𑀥𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀸𑀯𑀦𑁆𑀢𑀁 𑀮𑁄𑀓𑀦𑁆”𑀢𑀺 𑀲𑀩𑁆𑀩𑁂𑀦 𑀲𑀩𑁆𑀩𑀁 𑀲𑀩𑁆𑀩𑀣𑀸 𑀲𑀩𑁆𑀩𑀁 𑀅𑀲𑁂𑀲𑀁 𑀦𑀺𑀲𑁆𑀲𑁂𑀲𑀁. 𑀧𑀭𑀺𑀬𑀸𑀤𑀸𑀬𑀯𑀘𑀦𑀫𑁂𑀢𑀁— “𑀲𑀩𑁆𑀩𑀥𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀢𑀢𑀸𑀬 𑀲𑀩𑁆𑀩𑀸𑀯𑀦𑁆𑀢𑀁 𑀮𑁄𑀓𑀦𑁆”𑀢𑀺.
+
+(679.)
+
+1984\. “𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸”𑀢𑀺, 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸? 𑀬𑀸 𑀲𑀢𑁆𑀢𑁂𑀲𑀼 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬𑀦𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀉𑀧𑁂𑀓𑁆𑀔𑀸”.
+
+1985\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀘𑀺𑀢𑁆𑀢𑀁? 𑀬𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀫𑀦𑁄 𑀫𑀸𑀦𑀲𑀁…𑀧𑁂… 𑀢𑀚𑁆𑀚𑀸𑀫𑀦𑁄𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀼— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀘𑀺𑀢𑁆𑀢𑀁”. 𑀇𑀤𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀇𑀫𑀸𑀬 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬 𑀲𑀳𑀕𑀢𑀁 𑀳𑁄𑀢𑀺 𑀲𑀳𑀚𑀸𑀢𑀁 𑀲𑀁𑀲𑀝𑁆𑀞𑀁 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑁂𑀦 𑀘𑁂𑀢𑀲𑀸”𑀢𑀺.
+
+(680.)
+
+1986\. “𑀯𑀺𑀧𑀼𑀮𑁂𑀦𑀸”𑀢𑀺 𑀬𑀁 𑀯𑀺𑀧𑀼𑀮𑀁 𑀢𑀁 𑀫𑀳𑀕𑁆𑀕𑀢𑀁, 𑀬𑀁 𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀢𑀁 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀁, 𑀬𑀁 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀁 𑀲𑁄 𑀅𑀯𑁂𑀭𑁄, 𑀬𑁄 𑀅𑀯𑁂𑀭𑁄 𑀲𑁄 𑀅𑀩𑁆𑀬𑀸𑀧𑀚𑁆𑀚𑁄.
+
+(681.)
+
+1987\. “𑀨𑀭𑀺𑀢𑁆𑀯𑀸”𑀢𑀺 𑀨𑀭𑀺𑀢𑁆𑀯𑀸 𑀅𑀥𑀺𑀫𑀼𑀘𑁆𑀘𑀺𑀢𑁆𑀯𑀸.
+
+(682.)
+
+1988\. “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺…𑀧𑁂… 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺.
+
+1989\. 𑀲𑀼𑀢𑁆𑀢𑀦𑁆𑀢𑀪𑀸𑀚𑀦𑀻𑀬𑀁.
+</TabItem>
+<TabItem label="Interlinear">
 #### 13.1.4 Upekkhā
 
 (673.)
@@ -1294,119 +1162,40 @@ The Discourse-Based Analysis.
 </TabItem>
 </Tabs>
 
+
+---
+
 ## 13.2 Abhidhammabhājanīya (Abhidhamma Analysis)
+
+In the Abhidhamma Analysis, all four immeasurables belong strictly to the **form sphere (`rūpāvacara`)**, analysed across **wholesome (`13.2.1`)**, **resultant (`13.2.2`)**, and **functional (`13.2.3`)** states. Because `mettā`, `karuṇā`, and `muditā` are accompanied by pleasant feeling, they reach the **1st–3rd Sutta (1st–4th Abhidhamma) `jhāna`s**, whereas `upekkhā` belongs exclusively to the **4th Sutta (5th Abhidhamma) `jhāna`**.
+
+```mermaid
+flowchart LR
+    AB["Form-Sphere Appamaññā<br/>(Kusala · Vipāka · Kiriyā)"] --> F3["Mettā · Karuṇā · Muditā<br/>Pleasant vedanā<br/>1st–3rd (4-fold) / 1st–4th (5-fold) Jhāna"]
+    AB --> F4["Upekkhā<br/>Neutral vedanā<br/>4th (4-fold) / 5th (5-fold) Jhāna only"]
+```
+
+| Immeasurable | Ultimate `Cetasika` | 4-Fold / 5-Fold `Jhāna` Reach | Opposing Factor |
+| :--- | :--- | :--- | :--- |
+| **`Mettā`** | `Adosa` (non-hatred root) | 1st–3rd / 1st–4th | Ill will (`byāpāda`) |
+| **`Karuṇā`** | `Karuṇā` | 1st–3rd / 1st–4th | Cruelty (`vihiṁsā`) |
+| **`Muditā`** | `Muditā` | 1st–3rd / 1st–4th | Discontent / envy (`arati` / `issā`) |
+| **`Upekkhā`** | `Tatramajjhattatā` | 4th / 5th only | Passion & resentment (`rāga` / `paṭigha`) |
+
+### 13.2.1 `Kusala` — Form-Sphere Wholesome Immeasurables (Units 683–690)
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-#### 13.2.1 Kusala
+(683.) Four `appamaññā`s: `mettā`, `karuṇā`, `muditā`, `upekkhā`.
 
-(683.)
+**Context**: Cultivating the `magga` (path) for rebirth in the `rūpa` (form) realm, entering and dwelling in each `jhāna` accompanied by the respective `appamaññā`. In every case, the remaining `dhamma`s are associated with that `appamaññā`.
 
-Four `appamaññā`s: `mettā`, `karuṇā`, `muditā`, `upekkhā`.
-
-(684.)
-
-Of these, what is `mettā`? Here, at a time when a bhikkhu mentally cultivates the `magga` (path) for rebirth in the `rūpa` (form) realm, quite secluded from sense desires … enters and dwells in the first `jhāna` (mental disposition), accompanied by `mettā`: whatever at that time is `mettā`, acting with `mettā`, the state of `mettā`, release of the mind through `mettā`: this is called “`mettā`”. The remaining `dhamma`s (phenomena / mental constructions) are associated with friendliness.
-
-Of these, what is `mettā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the subsiding of applied thought and sustained thought … enters and dwells in the second `jhāna`, accompanied by `mettā`: whatever at that time is `mettā`, acting with `mettā`, the state of `mettā`, release of the mind through `mettā`: this is called “`mettā`”. The remaining `dhamma`s are associated with friendliness.
-
-Of these, what is `mettā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the fading away of joy … enters and dwells in the third `jhāna`, accompanied by `mettā`: whatever at that time is `mettā`, acting with `mettā`, the state of `mettā`, release of the mind through `mettā`: this is called “`mettā`”. The remaining `dhamma`s are associated with friendliness.
-
-(685.)
-
-Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, quite secluded from sense desires … enters and dwells in the first `jhāna`, accompanied by `mettā`: whatever at that time is `mettā`, acting with `mettā`, the state of `mettā`, release of the mind through `mettā`: this is called “`mettā`”. The remaining `dhamma`s are associated with friendliness.
-
-Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, quite secluded from sense desires, secluded from unwholesome `dhamma`s, without applied thought and with sustained thought only, with joy and pleasure born of seclusion, enters and dwells in the second `jhāna`, accompanied by `mettā`: whatever at that time is `mettā`, acting with `mettā`, the state of `mettā`, release of the mind through `mettā`: this is called “`mettā`”. The remaining `dhamma`s are associated with friendliness.
-
-Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the subsiding of applied thought and sustained thought … enters and dwells in the third `jhāna`, accompanied by `mettā`: whatever at that time is `mettā`, acting with `mettā`, the state of `mettā`, release of the mind through `mettā`: this is called “`mettā`”. The remaining `dhamma`s are associated with friendliness.
-
-Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the fading away of joy … enters and dwells in the fourth `jhāna`, accompanied by `mettā`: whatever at that time is `mettā`, acting with `mettā`, the state of `mettā`, release of the mind through `mettā`: this is called “`mettā`”. The remaining `dhamma`s are associated with friendliness.
-
-(686.)
-
-Of these, what is `karuṇā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, quite secluded from sense desires … enters and dwells in the first `jhāna`, accompanied by `karuṇā`: whatever at that time is `karuṇā`, acting with `karuṇā`, the state of `karuṇā`, release of the mind through `karuṇā`: this is called “`karuṇā`”. The remaining `dhamma`s are associated with `karuṇā`.
-
-Of these, what is `karuṇā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the fading away of joy … enters and dwells in the second `jhāna`, accompanied by `karuṇā`: whatever at that time is `karuṇā`, acting with `karuṇā`, the state of `karuṇā`, release of the mind through `karuṇā`: this is called “`karuṇā`”. The remaining `dhamma`s are associated with `karuṇā`.
-
-Of these, what is `karuṇā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the fading away of joy … enters and dwells in the third `jhāna`, accompanied by `karuṇā`: whatever at that time is `karuṇā`, acting with `karuṇā`, the state of `karuṇā`, release of the mind through `karuṇā`: this is called “`karuṇā`”. The remaining `dhamma`s are associated with `karuṇā`.
-
-(687.)
-
-Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, quite secluded from sense desires … enters and dwells in the first `jhāna`, accompanied by `karuṇā`: whatever at that time is `karuṇā`, acting with `karuṇā`, the state of `karuṇā`, release of the mind through `karuṇā`: this is called “`karuṇā`”. The remaining `dhamma`s are associated with `karuṇā`.
-
-Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, quite secluded from sense desires, secluded from unwholesome `dhamma`s, without applied thought and with sustained thought only, with joy and pleasure born of seclusion, enters and dwells in the second `jhāna`, accompanied by `karuṇā`: whatever at that time is `karuṇā`, acting with `karuṇā`, the state of `karuṇā`, release of the mind through `karuṇā`: this is called “`karuṇā`”. The remaining `dhamma`s are associated with `karuṇā`.
-
-Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the subsiding of applied thought and sustained thought … enters and dwells in the third `jhāna`, accompanied by `karuṇā`: whatever at that time is `karuṇā`, acting with `karuṇā`, the state of `karuṇā`, release of the mind through `karuṇā`: this is called “`karuṇā`”. The remaining `dhamma`s are associated with `karuṇā`.
-
-Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the fading away of joy … enters and dwells in the fourth `jhāna`, accompanied by `karuṇā`: whatever at that time is `karuṇā`, acting with `karuṇā`, the state of `karuṇā`, release of the mind through `karuṇā`: this is called “`karuṇā`”. The remaining `dhamma`s are associated with `karuṇā`.
-
-(688.)
-
-Of these, what is appreciative joy? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, quite secluded from sense desires … enters and dwells in the first `jhāna`, accompanied by appreciative joy: whatever at that time is appreciative joy, acting with appreciative joy, the state of appreciative joy, release of the mind through appreciative joy: this is called “appreciative joy”. The remaining `dhamma`s are associated with appreciative joy.
-
-Of these, what is appreciative joy? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the subsiding of applied thought and sustained thought … enters and dwells in the second `jhāna`, accompanied by appreciative joy: whatever at that time is appreciative joy, acting with appreciative joy, the state of appreciative joy, release of the mind through appreciative joy: this is called “appreciative joy”. The remaining `dhamma`s are associated with appreciative joy.
-
-Of these, what is appreciative joy? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the fading away of joy … enters and dwells in the third `jhāna`, accompanied by appreciative joy: whatever at that time is appreciative joy, acting with appreciative joy, the state of appreciative joy, release of the mind through appreciative joy: this is called “appreciative joy”. The remaining `dhamma`s are associated with appreciative joy.
-
-(689.)
-
-Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, quite secluded from sense desires … enters and dwells in the first `jhāna`, accompanied by appreciative joy: whatever at that time is appreciative joy, acting with appreciative joy, the state of appreciative joy, release of the mind through appreciative joy: this is called “appreciative joy”. The remaining `dhamma`s are associated with appreciative joy.
-
-Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, quite secluded from sense desires, secluded from unwholesome `dhamma`s, without applied thought and with sustained thought only, with joy and pleasure born of seclusion, enters and dwells in the second `jhāna`, accompanied by appreciative joy: whatever at that time is appreciative joy, acting with appreciative joy, the state of appreciative joy, release of the mind through appreciative joy: this is called “appreciative joy”. The remaining `dhamma`s are associated with appreciative joy.
-
-Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the subsiding of applied thought and sustained thought … enters and dwells in the third `jhāna`, accompanied by appreciative joy: whatever at that time is appreciative joy, acting with appreciative joy, the state of appreciative joy, release of the mind through appreciative joy: this is called “appreciative joy”. The remaining `dhamma`s are associated with appreciative joy.
-
-Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the fading away of joy … enters and dwells in the fourth `jhāna`, accompanied by appreciative joy: whatever at that time is appreciative joy, acting with appreciative joy, the state of appreciative joy, release of the mind through appreciative joy: this is called “appreciative joy”. The remaining `dhamma`s are associated with appreciative joy.
-
-(690.)
-
-Of these, what is `upekkhā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the abandoning of pleasure … enters and dwells in the fourth `jhāna`, accompanied by `upekkhā`: whatever at that time is `upekkhā`, acting with `upekkhā`, the state of `upekkhā`, release of the mind through `upekkhā`: this is called “`upekkhā`”. The remaining `dhamma`s are associated with `upekkhā`.
-
-#### 13.2.2 Vipāka
-
-(691.)
-
-The four `appamaññā`s: `mettā`, `karuṇā`, appreciative joy, and `upekkhā`.
-
-(692.)
-
-Of these, what is `mettā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, quite secluded from sense desires … enters and dwells in the first `jhāna`, accompanied by `mettā`, at that time there is `phassa` (contact) … there is non-distraction. These `dhamma`s are wholesome. As the resultant of having done and accumulated that very form-sphere wholesome `kamma` (action), quite secluded from sense desires … he enters and dwells in the first `jhāna`, accompanied by `mettā`: whatever at that time is `mettā`, acting with `mettā`, the state of `mettā`, release of the mind through `mettā`: this is called “`mettā`”. The remaining `dhamma`s are associated with friendliness.
-
-Of these, what is `mettā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the subsiding of applied thought and sustained thought … enters and dwells in the second `jhāna`, accompanied by `mettā`, at that time there is `phassa` … there is non-distraction. These `dhamma`s are wholesome. As the resultant of having done and accumulated that very form-sphere wholesome action, with the subsiding of applied thought and sustained thought … enters and dwells in the second `jhāna` … third `jhāna` … first `jhāna` … second `jhāna` … third `jhāna` … fourth `jhāna`, accompanied by `mettā`: whatever at that time is `mettā`, acting with `mettā`, the state of `mettā`, release of the mind through `mettā`: this is called “`mettā`”. The remaining `dhamma`s are associated with friendliness.
-
-(693.)
-
-Of these, what is `karuṇā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, quite secluded from sense desires … enters and dwells in the first `jhāna`, accompanied by `karuṇā`, at that time there is `phassa` … there is non-distraction. These `dhamma`s are wholesome. As the resultant of having done and accumulated that very form-sphere wholesome `karuṇā`, quite secluded from sense desires … he enters and dwells in the first `jhāna`, accompanied by `karuṇā`: whatever at that time is `karuṇā`, acting with `karuṇā`, the state of `karuṇā`, release of the mind through `karuṇā`: this is called “`karuṇā`”. The remaining `dhamma`s are associated with `karuṇā`.
-
-Of these, what is `karuṇā`? Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in the form realm, with the subsiding of applied thought and sustained thought … enters and dwells in the second `jhāna`, accompanied by `karuṇā`, at that time there is `phassa` … there is non-distraction. These `dhamma`s are wholesome. Because that very form-sphere wholesome kamma has been done and accumulated, as a result, from the subsiding of directed thought and sustained thought… the second `jhāna`… the third `jhāna`… the first `jhāna`… the second `jhāna`… the third `jhāna`… entering and dwelling in the fourth `jhāna` accompanied by `karuṇā`—whatever `karuṇā`, being compassionate, state of `karuṇā`, release of mind through `karuṇā` there is on that occasion, this is called “`karuṇā`”. The remaining `dhamma`s are associated with `karuṇā`.
-
-(694.)
-
-Of these, what is `muditā`? Here, on an occasion when a bhikkhu cultivates the `magga` for rebirth in the form sphere, secluded from sensual desires… enters and dwells in the first `jhāna` accompanied by `muditā`—on that occasion there is `phassa`… non-distraction. These `dhamma`s are wholesome. Because that very form-sphere wholesome kamma has been done and accumulated, as a result, secluded from sensual desires… entering and dwelling in the first `jhāna` accompanied by `muditā`—whatever `muditā`, rejoicing with, state of `muditā`, release of mind through `muditā` there is on that occasion, this is called “`muditā`”. The remaining `dhamma`s are associated with `muditā`.
-
-Of these, what is `muditā`? Here, on an occasion when a bhikkhu cultivates the `magga` for rebirth in the form sphere, from the subsiding of directed thought and sustained thought… enters and dwells in the second `jhāna` accompanied by `muditā`—on that occasion there is `phassa`… non-distraction. These `dhamma`s are wholesome. Because that very form-sphere wholesome kamma has been done and accumulated, as a result, from the subsiding of directed thought and sustained thought… the second `jhāna`… the third `jhāna`… the first `jhāna`… the second `jhāna`… the third `jhāna`… entering and dwelling in the fourth `jhāna` accompanied by `muditā`—whatever `muditā`, rejoicing with, state of `muditā`, release of mind through `muditā` there is on that occasion, this is called “`muditā`”. The remaining `dhamma`s are associated with `muditā`.
-
-(695.)
-
-Of these, what is `upekkhā`? Here, on an occasion when a bhikkhu cultivates the `magga` for rebirth in the form sphere, with the abandoning of pleasure… enters and dwells in the fourth `jhāna` accompanied by `upekkhā`—on that occasion there is `phassa`… non-distraction. These `dhamma`s are wholesome. Because that very form-sphere wholesome kamma has been done and accumulated, as a result, with the abandoning of pleasure and the abandoning of `dukkha` (suffering)… entering and dwelling in the fourth `jhāna` accompanied by `upekkhā`—whatever `upekkhā`, `upekkhā` evenly, state of `upekkhā`, release of mind through `upekkhā` there is on that occasion, this is called “`upekkhā`”. The remaining `dhamma`s are associated with `upekkhā`.
-
-#### Functional
-
-(696.)
-
-Four `appamaññā`s—`mettā`, `karuṇā`, `muditā`, `upekkhā`.
-
-(697.)
-
-Of these, what is `mettā`? Here, on an occasion when a bhikkhu cultivates a form-sphere `jhāna` that is functional, neither wholesome nor unwholesome nor a result of kamma, a pleasant dwelling in this present life, secluded from sensual desires… enters and dwells in the first `jhāna` accompanied by `mettā`—whatever `mettā`, being kindly, state of `mettā`, release of mind through `mettā` there is on that occasion, this is called “`mettā`”. The remaining `dhamma`s are associated with loving-kindness.
-
-Of these, what is `mettā`? Here, on an occasion when a bhikkhu cultivates a form-sphere `jhāna` that is functional, neither wholesome nor unwholesome nor a result of kamma, a pleasant dwelling in this present life, from the subsiding of directed thought and sustained thought… the second `jhāna`… the third `jhāna`… the first `jhāna`… the second `jhāna`… the third `jhāna`… enters and dwells in the fourth `jhāna` accompanied by `mettā`—whatever `mettā`, being kindly, state of `mettā`, release of mind through `mettā` there is on that occasion, this is called “`mettā`”. The remaining `dhamma`s are associated with loving-kindness.
-
-(698.)
-
-Of these, what is `karuṇā`… here, what is `muditā`… here, what is `upekkhā`? Here, on an occasion when a bhikkhu cultivates a form-sphere `jhāna` that is functional, neither wholesome nor unwholesome nor a result of kamma, a pleasant dwelling in this present life, with the abandoning of pleasure and the abandoning of `dukkha`… enters and dwells in the fourth `jhāna` accompanied by `upekkhā`—whatever `upekkhā`, `upekkhā` evenly, state of `upekkhā`, release of mind through `upekkhā` there is on that occasion, this is called “`upekkhā`”. The remaining `dhamma`s are associated with `upekkhā`.
-
-The Abhidhamma analysis section.
+| Units | Immeasurable | 4-Fold Method (`Jhāna`s) | 5-Fold Method (`Jhāna`s) & Gloss |
+| :--- | :--- | :--- | :--- |
+| (684.–685.) | **`Mettā`** | **1st, 2nd, 3rd `jhāna`** (`684.`) | **1st, 2nd** *(without applied thought, sustained only)*, **3rd, 4th `jhāna`** (`685.`). Gloss: `mettā`, acting with `mettā`, state of `mettā`, release of mind through `mettā` |
+| (686.–687.) | **`Karuṇā`** | **1st, 2nd, 3rd `jhāna`** (`686.`) | **1st, 2nd** *(without applied thought, sustained only)*, **3rd, 4th `jhāna`** (`687.`). Gloss: `karuṇā`, acting with `karuṇā`, state of `karuṇā`, release of mind through `karuṇā` |
+| (688.–689.) | **`Muditā`** *(Appreciative joy)* | **1st, 2nd, 3rd `jhāna`** (`688.`) | **1st, 2nd** *(without applied thought, sustained only)*, **3rd, 4th `jhāna`** (`689.`). Gloss: appreciative joy, acting with appreciative joy, state of appreciative joy, release of mind through appreciative joy |
+| (690.) | **`Upekkhā`** | **4th `jhāna` only** *(with abandoning of pleasure)* | **4th/5th `jhāna` only**. Gloss: `upekkhā`, acting with `upekkhā`, state of `upekkhā`, release of mind through `upekkhā` |
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 #### 13.2.1 Kusala
@@ -1472,52 +1261,6 @@ The Abhidhamma analysis section.
 (690.)
 
 2012\. Tattha katamā upekkhā? Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti sukhassa ca pahānā…pe… catutthaṁ jhānaṁ upasampajja viharati upekkhāsahagataṁ, yā tasmiṁ samaye upekkhā upekkhāyanā upekkhāyitattaṁ upekkhācetovimutti— ayaṁ vuccati “upekkhā”. Avasesā dhammā upekkhāya sampayuttā.
-
-#### 13.2.2 Vipāka
-
-(691.)
-
-2013\. Catasso appamaññāyo— mettā, karuṇā, muditā, upekkhā.
-
-(692.)
-
-2014\. Tattha katamā mettā? Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati mettāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva rūpāvacarassa kusalassa kammassa katattā upacitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati mettāsahagataṁ, yā tasmiṁ samaye metti mettāyanā mettāyitattaṁ mettācetovimutti— ayaṁ vuccati “mettā”. Avasesā dhammā mettāya sampayuttā.
-
-2015\. Tattha katamā mettā? Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vitakkavicārānaṁ vūpasamā…pe… dutiyaṁ jhānaṁ upasampajja viharati mettāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva rūpāvacarassa kusalassa kammassa katattā upacitattā vipākaṁ vitakkavicārānaṁ vūpasamā…pe… dutiyaṁ jhānaṁ…pe… tatiyaṁ jhānaṁ…pe… paṭhamaṁ jhānaṁ…pe… dutiyaṁ jhānaṁ…pe… tatiyaṁ jhānaṁ…pe… catutthaṁ jhānaṁ upasampajja viharati mettāsahagataṁ, yā tasmiṁ samaye metti mettāyanā mettāyitattaṁ mettācetovimutti— ayaṁ vuccati “mettā”. Avasesā dhammā mettāya sampayuttā.
-
-(693.)
-
-2016\. Tattha katamā karuṇā? Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati karuṇāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva rūpāvacarassa kusalassa kammassa katattā upacitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati karuṇāsahagataṁ, yā tasmiṁ samaye karuṇā karuṇāyanā karuṇāyitattaṁ karuṇācetovimutti— ayaṁ vuccati “karuṇā”. Avasesā dhammā karuṇāya sampayuttā.
-
-2017\. Tattha katamā karuṇā? Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vitakkavicārānaṁ vūpasamā…pe… dutiyaṁ jhānaṁ upasampajja viharati karuṇāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva rūpāvacarassa kusalassa kammassa katattā upacitattā vipākaṁ vitakkavicārānaṁ vūpasamā…pe… dutiyaṁ jhānaṁ…pe… tatiyaṁ jhānaṁ…pe… paṭhamaṁ jhānaṁ…pe… dutiyaṁ jhānaṁ…pe… tatiyaṁ jhānaṁ…pe… catutthaṁ jhānaṁ upasampajja viharati karuṇāsahagataṁ, yā tasmiṁ samaye karuṇā karuṇāyanā karuṇāyitattaṁ karuṇācetovimutti— ayaṁ vuccati “karuṇā”. Avasesā dhammā karuṇāya sampayuttā.
-
-(694.)
-
-2018\. Tattha katamā muditā? Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati muditāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva rūpāvacarassa kusalassa kammassa katattā upacitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati muditāsahagataṁ, yā tasmiṁ samaye muditā muditāyanā muditāyitattaṁ muditācetovimutti— ayaṁ vuccati “muditā”. Avasesā dhammā muditāya sampayuttā.
-
-2019\. Tattha katamā muditā? Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vitakkavicārānaṁ vūpasamā…pe… dutiyaṁ jhānaṁ upasampajja viharati muditāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva rūpāvacarassa kusalassa kammassa katattā upacitattā vipākaṁ vitakkavicārānaṁ vūpasamā…pe… dutiyaṁ jhānaṁ…pe… tatiyaṁ jhānaṁ…pe… paṭhamaṁ jhānaṁ…pe… dutiyaṁ jhānaṁ…pe… tatiyaṁ jhānaṁ…pe… catutthaṁ jhānaṁ upasampajja viharati muditāsahagataṁ, yā tasmiṁ samaye muditā muditāyanā muditāyitattaṁ muditācetovimutti— ayaṁ vuccati “muditā”. Avasesā dhammā muditāya sampayuttā.
-
-(695.)
-
-2020\. Tattha katamā upekkhā? Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti sukhassa ca pahānā…pe… catutthaṁ jhānaṁ upasampajja viharati upekkhāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva rūpāvacarassa kusalassa kammassa katattā upacitattā vipākaṁ sukhassa ca pahānā dukkhassa ca pahānā…pe… catutthaṁ jhānaṁ upasampajja viharati upekkhāsahagataṁ, yā tasmiṁ samaye upekkhā upekkhāyanā upekkhāyitattaṁ upekkhācetovimutti— ayaṁ vuccati “upekkhā”. Avasesā dhammā upekkhāya sampayuttā.
-
-#### 13.2.3 Kiriyā
-
-(696.)
-
-2021\. Catasso appamaññāyo— mettā, karuṇā, muditā, upekkhā.
-
-(697.)
-
-2022\. Tattha katamā mettā? Idha bhikkhu yasmiṁ samaye rūpāvacaraṁ jhānaṁ bhāveti kiriyaṁ neva kusalaṁ nākusalaṁ na ca kammavipākaṁ diṭṭhadhammasukhavihāraṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati mettāsahagataṁ, yā tasmiṁ samaye metti mettāyanā mettāyitattaṁ mettācetovimutti— ayaṁ vuccati “mettā”. Avasesā dhammā mettāya sampayuttā.
-
-2023\. Tattha katamā mettā? Idha bhikkhu yasmiṁ samaye rūpāvacaraṁ jhānaṁ bhāveti kiriyaṁ neva kusalaṁ nākusalaṁ na ca kammavipākaṁ diṭṭhadhammasukhavihāraṁ vitakkavicārānaṁ vūpasamā…pe… dutiyaṁ jhānaṁ…pe… tatiyaṁ jhānaṁ…pe… paṭhamaṁ jhānaṁ…pe… dutiyaṁ jhānaṁ…pe… tatiyaṁ jhānaṁ…pe… catutthaṁ jhānaṁ upasampajja viharati mettāsahagataṁ, yā tasmiṁ samaye metti mettāyanā mettāyitattaṁ mettācetovimutti— ayaṁ vuccati “mettā”. Avasesā dhammā mettāya sampayuttā.
-
-(698.)
-
-2024\. Tattha katamā karuṇā…pe… tattha katamā muditā…pe… tattha katamā upekkhā? Idha bhikkhu yasmiṁ samaye rūpāvacaraṁ jhānaṁ bhāveti kiriyaṁ neva kusalaṁ nākusalaṁ na ca kammavipākaṁ diṭṭhadhammasukhavihāraṁ sukhassa ca pahānā dukkhassa ca pahānā…pe… catutthaṁ jhānaṁ upasampajja viharati upekkhāsahagataṁ, yā tasmiṁ samaye upekkhā upekkhāyanā upekkhāyitattaṁ upekkhācetovimutti— ayaṁ vuccati “upekkhā”. Avasesā dhammā upekkhāya sampayuttā.
-
-2025\. Abhidhammabhājanīyaṁ.
 </TabItem>
 <TabItem label="Pāḷi (Brahmi)">
 #### 13.2.1 𑀓𑀼𑀲𑀮
@@ -1583,52 +1326,6 @@ The Abhidhamma analysis section.
 (690.)
 
 2012\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀽𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀲𑀼𑀔𑀲𑁆𑀲 𑀘 𑀧𑀳𑀸𑀦𑀸…𑀧𑁂… 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬𑀦𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀉𑀧𑁂𑀓𑁆𑀔𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-#### 13.2.2 𑀯𑀺𑀧𑀸𑀓
-
-(691.)
-
-2013\. 𑀘𑀢𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄— 𑀫𑁂𑀢𑁆𑀢𑀸, 𑀓𑀭𑀼𑀡𑀸, 𑀫𑀼𑀤𑀺𑀢𑀸, 𑀉𑀧𑁂𑀓𑁆𑀔𑀸.
-
-(692.)
-
-2014\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀫𑁂𑀢𑁆𑀢𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀽𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀫𑁂𑀢𑁆𑀢𑀸𑀲𑀳𑀕𑀢𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀓𑀫𑁆𑀫𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀉𑀧𑀘𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀫𑁂𑀢𑁆𑀢𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀫𑁂𑀢𑁆𑀢𑀺 𑀫𑁂𑀢𑁆𑀢𑀸𑀬𑀦𑀸 𑀫𑁂𑀢𑁆𑀢𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀫𑁂𑀢𑁆𑀢𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀫𑁂𑀢𑁆𑀢𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀫𑁂𑀢𑁆𑀢𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-2015\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀫𑁂𑀢𑁆𑀢𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀽𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀸𑀦𑀁 𑀯𑀽𑀧𑀲𑀫𑀸…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀫𑁂𑀢𑁆𑀢𑀸𑀲𑀳𑀕𑀢𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀓𑀫𑁆𑀫𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀉𑀧𑀘𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀸𑀦𑀁 𑀯𑀽𑀧𑀲𑀫𑀸…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀢𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀢𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀫𑁂𑀢𑁆𑀢𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀫𑁂𑀢𑁆𑀢𑀺 𑀫𑁂𑀢𑁆𑀢𑀸𑀬𑀦𑀸 𑀫𑁂𑀢𑁆𑀢𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀫𑁂𑀢𑁆𑀢𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀫𑁂𑀢𑁆𑀢𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀫𑁂𑀢𑁆𑀢𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-(693.)
-
-2016\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀓𑀭𑀼𑀡𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀽𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀓𑀭𑀼𑀡𑀸𑀲𑀳𑀕𑀢𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀓𑀫𑁆𑀫𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀉𑀧𑀘𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀓𑀭𑀼𑀡𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀭𑀼𑀡𑀸 𑀓𑀭𑀼𑀡𑀸𑀬𑀦𑀸 𑀓𑀭𑀼𑀡𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀓𑀭𑀼𑀡𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀓𑀭𑀼𑀡𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀓𑀭𑀼𑀡𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-2017\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀓𑀭𑀼𑀡𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀽𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀸𑀦𑀁 𑀯𑀽𑀧𑀲𑀫𑀸…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀓𑀭𑀼𑀡𑀸𑀲𑀳𑀕𑀢𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀓𑀫𑁆𑀫𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀉𑀧𑀘𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀸𑀦𑀁 𑀯𑀽𑀧𑀲𑀫𑀸…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀢𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀢𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀓𑀭𑀼𑀡𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀭𑀼𑀡𑀸 𑀓𑀭𑀼𑀡𑀸𑀬𑀦𑀸 𑀓𑀭𑀼𑀡𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀓𑀭𑀼𑀡𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀓𑀭𑀼𑀡𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀓𑀭𑀼𑀡𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-(694.)
-
-2018\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀫𑀼𑀤𑀺𑀢𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀽𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀫𑀼𑀤𑀺𑀢𑀸𑀲𑀳𑀕𑀢𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀓𑀫𑁆𑀫𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀉𑀧𑀘𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀫𑀼𑀤𑀺𑀢𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀫𑀼𑀤𑀺𑀢𑀸 𑀫𑀼𑀤𑀺𑀢𑀸𑀬𑀦𑀸 𑀫𑀼𑀤𑀺𑀢𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀫𑀼𑀤𑀺𑀢𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀫𑀼𑀤𑀺𑀢𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀫𑀼𑀤𑀺𑀢𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-2019\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀫𑀼𑀤𑀺𑀢𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀽𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀸𑀦𑀁 𑀯𑀽𑀧𑀲𑀫𑀸…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀫𑀼𑀤𑀺𑀢𑀸𑀲𑀳𑀕𑀢𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀓𑀫𑁆𑀫𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀉𑀧𑀘𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀸𑀦𑀁 𑀯𑀽𑀧𑀲𑀫𑀸…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀢𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀢𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀫𑀼𑀤𑀺𑀢𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀫𑀼𑀤𑀺𑀢𑀸 𑀫𑀼𑀤𑀺𑀢𑀸𑀬𑀦𑀸 𑀫𑀼𑀤𑀺𑀢𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀫𑀼𑀤𑀺𑀢𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀫𑀼𑀤𑀺𑀢𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀫𑀼𑀤𑀺𑀢𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-(695.)
-
-2020\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀽𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀲𑀼𑀔𑀲𑁆𑀲 𑀘 𑀧𑀳𑀸𑀦𑀸…𑀧𑁂… 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀓𑀫𑁆𑀫𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀉𑀧𑀘𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀲𑀼𑀔𑀲𑁆𑀲 𑀘 𑀧𑀳𑀸𑀦𑀸 𑀤𑀼𑀓𑁆𑀔𑀲𑁆𑀲 𑀘 𑀧𑀳𑀸𑀦𑀸…𑀧𑁂… 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬𑀦𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀉𑀧𑁂𑀓𑁆𑀔𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-#### 13.2.3 𑀓𑀺𑀭𑀺𑀬𑀸
-
-(696.)
-
-2021\. 𑀘𑀢𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄— 𑀫𑁂𑀢𑁆𑀢𑀸, 𑀓𑀭𑀼𑀡𑀸, 𑀫𑀼𑀤𑀺𑀢𑀸, 𑀉𑀧𑁂𑀓𑁆𑀔𑀸.
-
-(697.)
-
-2022\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀫𑁂𑀢𑁆𑀢𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀓𑀺𑀭𑀺𑀬𑀁 𑀦𑁂𑀯 𑀓𑀼𑀲𑀮𑀁 𑀦𑀸𑀓𑀼𑀲𑀮𑀁 𑀦 𑀘 𑀓𑀫𑁆𑀫𑀯𑀺𑀧𑀸𑀓𑀁 𑀤𑀺𑀝𑁆𑀞𑀥𑀫𑁆𑀫𑀲𑀼𑀔𑀯𑀺𑀳𑀸𑀭𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀫𑁂𑀢𑁆𑀢𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀫𑁂𑀢𑁆𑀢𑀺 𑀫𑁂𑀢𑁆𑀢𑀸𑀬𑀦𑀸 𑀫𑁂𑀢𑁆𑀢𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀫𑁂𑀢𑁆𑀢𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀫𑁂𑀢𑁆𑀢𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀫𑁂𑀢𑁆𑀢𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-2023\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀫𑁂𑀢𑁆𑀢𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀓𑀺𑀭𑀺𑀬𑀁 𑀦𑁂𑀯 𑀓𑀼𑀲𑀮𑀁 𑀦𑀸𑀓𑀼𑀲𑀮𑀁 𑀦 𑀘 𑀓𑀫𑁆𑀫𑀯𑀺𑀧𑀸𑀓𑀁 𑀤𑀺𑀝𑁆𑀞𑀥𑀫𑁆𑀫𑀲𑀼𑀔𑀯𑀺𑀳𑀸𑀭𑀁 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀸𑀦𑀁 𑀯𑀽𑀧𑀲𑀫𑀸…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀢𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀢𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀫𑁂𑀢𑁆𑀢𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀫𑁂𑀢𑁆𑀢𑀺 𑀫𑁂𑀢𑁆𑀢𑀸𑀬𑀦𑀸 𑀫𑁂𑀢𑁆𑀢𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀫𑁂𑀢𑁆𑀢𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀫𑁂𑀢𑁆𑀢𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀫𑁂𑀢𑁆𑀢𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-(698.)
-
-2024\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀓𑀭𑀼𑀡𑀸…𑀧𑁂… 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀫𑀼𑀤𑀺𑀢𑀸…𑀧𑁂… 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀓𑀺𑀭𑀺𑀬𑀁 𑀦𑁂𑀯 𑀓𑀼𑀲𑀮𑀁 𑀦𑀸𑀓𑀼𑀲𑀮𑀁 𑀦 𑀘 𑀓𑀫𑁆𑀫𑀯𑀺𑀧𑀸𑀓𑀁 𑀤𑀺𑀝𑁆𑀞𑀥𑀫𑁆𑀫𑀲𑀼𑀔𑀯𑀺𑀳𑀸𑀭𑀁 𑀲𑀼𑀔𑀲𑁆𑀲 𑀘 𑀧𑀳𑀸𑀦𑀸 𑀤𑀼𑀓𑁆𑀔𑀲𑁆𑀲 𑀘 𑀧𑀳𑀸𑀦𑀸…𑀧𑁂… 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬𑀦𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀉𑀧𑁂𑀓𑁆𑀔𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-2025\. 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀪𑀸𑀚𑀦𑀻𑀬𑀁.
 </TabItem>
 <TabItem label="Interlinear">
 #### 13.2.1 Kusala
@@ -1923,7 +1620,84 @@ Here, at a time when a bhikkhu mentally cultivates the `magga` for rebirth in th
 🚹⨂①(avasesa) 🚹⨂①(dhamma) 🚹⨀④(upekkha) 🚹⨂①🔽(ta)(sampayutta)  
 remaining | phenomenon | equanimous | associated  
 The remaining `dhamma`s are associated with `upekkhā`.
+</TabItem>
+</Tabs>
 
+
+### 13.2.2 `Vipāka` — Form-Sphere Resultant Immeasurables (Units 691–695)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+(691.) The four `appamaññā`s: `mettā`, `karuṇā`, appreciative joy (`muditā`), and `upekkhā`.
+
+**Resultant Pattern**: Because that very form-sphere wholesome `kamma` (having `phassa` … non-distraction) has been done and accumulated, as its resultant one enters and dwells in the corresponding form-sphere `jhāna` accompanied by each immeasurable; the remaining `dhamma`s are associated with it.
+
+| Unit | Immeasurable | Resultant `Jhāna` Scope | Abhidhamma Gloss |
+| :--- | :--- | :--- | :--- |
+| (692.) | **`Mettā`** | 1st `jhāna`; then 2nd … 3rd (4-fold) and 1st … 2nd … 3rd … 4th (5-fold) | `Mettā`, acting with `mettā`, state of `mettā`, release of mind through `mettā` |
+| (693.) | **`Karuṇā`** | 1st `jhāna`; then 2nd … 3rd (4-fold) and 1st … 2nd … 3rd … 4th (5-fold) | `Karuṇā`, being compassionate, state of `karuṇā`, release of mind through `karuṇā` |
+| (694.) | **`Muditā`** | 1st `jhāna`; then 2nd … 3rd (4-fold) and 1st … 2nd … 3rd … 4th (5-fold) | `Muditā`, rejoicing with, state of `muditā`, release of mind through `muditā` |
+| (695.) | **`Upekkhā`** | 4th `jhāna` *(abandoning pleasure and `dukkha`)* | `Upekkhā`, equanimity evenly, state of `upekkhā`, release of mind through `upekkhā` |
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### 13.2.2 Vipāka
+
+(691.)
+
+2013\. Catasso appamaññāyo— mettā, karuṇā, muditā, upekkhā.
+
+(692.)
+
+2014\. Tattha katamā mettā? Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati mettāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva rūpāvacarassa kusalassa kammassa katattā upacitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati mettāsahagataṁ, yā tasmiṁ samaye metti mettāyanā mettāyitattaṁ mettācetovimutti— ayaṁ vuccati “mettā”. Avasesā dhammā mettāya sampayuttā.
+
+2015\. Tattha katamā mettā? Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vitakkavicārānaṁ vūpasamā…pe… dutiyaṁ jhānaṁ upasampajja viharati mettāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva rūpāvacarassa kusalassa kammassa katattā upacitattā vipākaṁ vitakkavicārānaṁ vūpasamā…pe… dutiyaṁ jhānaṁ…pe… tatiyaṁ jhānaṁ…pe… paṭhamaṁ jhānaṁ…pe… dutiyaṁ jhānaṁ…pe… tatiyaṁ jhānaṁ…pe… catutthaṁ jhānaṁ upasampajja viharati mettāsahagataṁ, yā tasmiṁ samaye metti mettāyanā mettāyitattaṁ mettācetovimutti— ayaṁ vuccati “mettā”. Avasesā dhammā mettāya sampayuttā.
+
+(693.)
+
+2016\. Tattha katamā karuṇā? Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati karuṇāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva rūpāvacarassa kusalassa kammassa katattā upacitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati karuṇāsahagataṁ, yā tasmiṁ samaye karuṇā karuṇāyanā karuṇāyitattaṁ karuṇācetovimutti— ayaṁ vuccati “karuṇā”. Avasesā dhammā karuṇāya sampayuttā.
+
+2017\. Tattha katamā karuṇā? Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vitakkavicārānaṁ vūpasamā…pe… dutiyaṁ jhānaṁ upasampajja viharati karuṇāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva rūpāvacarassa kusalassa kammassa katattā upacitattā vipākaṁ vitakkavicārānaṁ vūpasamā…pe… dutiyaṁ jhānaṁ…pe… tatiyaṁ jhānaṁ…pe… paṭhamaṁ jhānaṁ…pe… dutiyaṁ jhānaṁ…pe… tatiyaṁ jhānaṁ…pe… catutthaṁ jhānaṁ upasampajja viharati karuṇāsahagataṁ, yā tasmiṁ samaye karuṇā karuṇāyanā karuṇāyitattaṁ karuṇācetovimutti— ayaṁ vuccati “karuṇā”. Avasesā dhammā karuṇāya sampayuttā.
+
+(694.)
+
+2018\. Tattha katamā muditā? Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati muditāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva rūpāvacarassa kusalassa kammassa katattā upacitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati muditāsahagataṁ, yā tasmiṁ samaye muditā muditāyanā muditāyitattaṁ muditācetovimutti— ayaṁ vuccati “muditā”. Avasesā dhammā muditāya sampayuttā.
+
+2019\. Tattha katamā muditā? Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti vitakkavicārānaṁ vūpasamā…pe… dutiyaṁ jhānaṁ upasampajja viharati muditāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva rūpāvacarassa kusalassa kammassa katattā upacitattā vipākaṁ vitakkavicārānaṁ vūpasamā…pe… dutiyaṁ jhānaṁ…pe… tatiyaṁ jhānaṁ…pe… paṭhamaṁ jhānaṁ…pe… dutiyaṁ jhānaṁ…pe… tatiyaṁ jhānaṁ…pe… catutthaṁ jhānaṁ upasampajja viharati muditāsahagataṁ, yā tasmiṁ samaye muditā muditāyanā muditāyitattaṁ muditācetovimutti— ayaṁ vuccati “muditā”. Avasesā dhammā muditāya sampayuttā.
+
+(695.)
+
+2020\. Tattha katamā upekkhā? Idha bhikkhu yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti sukhassa ca pahānā…pe… catutthaṁ jhānaṁ upasampajja viharati upekkhāsahagataṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva rūpāvacarassa kusalassa kammassa katattā upacitattā vipākaṁ sukhassa ca pahānā dukkhassa ca pahānā…pe… catutthaṁ jhānaṁ upasampajja viharati upekkhāsahagataṁ, yā tasmiṁ samaye upekkhā upekkhāyanā upekkhāyitattaṁ upekkhācetovimutti— ayaṁ vuccati “upekkhā”. Avasesā dhammā upekkhāya sampayuttā.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 13.2.2 𑀯𑀺𑀧𑀸𑀓
+
+(691.)
+
+2013\. 𑀘𑀢𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄— 𑀫𑁂𑀢𑁆𑀢𑀸, 𑀓𑀭𑀼𑀡𑀸, 𑀫𑀼𑀤𑀺𑀢𑀸, 𑀉𑀧𑁂𑀓𑁆𑀔𑀸.
+
+(692.)
+
+2014\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀫𑁂𑀢𑁆𑀢𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀽𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀫𑁂𑀢𑁆𑀢𑀸𑀲𑀳𑀕𑀢𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀓𑀫𑁆𑀫𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀉𑀧𑀘𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀫𑁂𑀢𑁆𑀢𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀫𑁂𑀢𑁆𑀢𑀺 𑀫𑁂𑀢𑁆𑀢𑀸𑀬𑀦𑀸 𑀫𑁂𑀢𑁆𑀢𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀫𑁂𑀢𑁆𑀢𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀫𑁂𑀢𑁆𑀢𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀫𑁂𑀢𑁆𑀢𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+
+2015\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀫𑁂𑀢𑁆𑀢𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀽𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀸𑀦𑀁 𑀯𑀽𑀧𑀲𑀫𑀸…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀫𑁂𑀢𑁆𑀢𑀸𑀲𑀳𑀕𑀢𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀓𑀫𑁆𑀫𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀉𑀧𑀘𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀸𑀦𑀁 𑀯𑀽𑀧𑀲𑀫𑀸…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀢𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀢𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀫𑁂𑀢𑁆𑀢𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀫𑁂𑀢𑁆𑀢𑀺 𑀫𑁂𑀢𑁆𑀢𑀸𑀬𑀦𑀸 𑀫𑁂𑀢𑁆𑀢𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀫𑁂𑀢𑁆𑀢𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀫𑁂𑀢𑁆𑀢𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀫𑁂𑀢𑁆𑀢𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+
+(693.)
+
+2016\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀓𑀭𑀼𑀡𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀽𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀓𑀭𑀼𑀡𑀸𑀲𑀳𑀕𑀢𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀓𑀫𑁆𑀫𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀉𑀧𑀘𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀓𑀭𑀼𑀡𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀭𑀼𑀡𑀸 𑀓𑀭𑀼𑀡𑀸𑀬𑀦𑀸 𑀓𑀭𑀼𑀡𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀓𑀭𑀼𑀡𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀓𑀭𑀼𑀡𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀓𑀭𑀼𑀡𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+
+2017\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀓𑀭𑀼𑀡𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀽𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀸𑀦𑀁 𑀯𑀽𑀧𑀲𑀫𑀸…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀓𑀭𑀼𑀡𑀸𑀲𑀳𑀕𑀢𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀓𑀫𑁆𑀫𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀉𑀧𑀘𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀸𑀦𑀁 𑀯𑀽𑀧𑀲𑀫𑀸…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀢𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀢𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀓𑀭𑀼𑀡𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀭𑀼𑀡𑀸 𑀓𑀭𑀼𑀡𑀸𑀬𑀦𑀸 𑀓𑀭𑀼𑀡𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀓𑀭𑀼𑀡𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀓𑀭𑀼𑀡𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀓𑀭𑀼𑀡𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+
+(694.)
+
+2018\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀫𑀼𑀤𑀺𑀢𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀽𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀫𑀼𑀤𑀺𑀢𑀸𑀲𑀳𑀕𑀢𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀓𑀫𑁆𑀫𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀉𑀧𑀘𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀫𑀼𑀤𑀺𑀢𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀫𑀼𑀤𑀺𑀢𑀸 𑀫𑀼𑀤𑀺𑀢𑀸𑀬𑀦𑀸 𑀫𑀼𑀤𑀺𑀢𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀫𑀼𑀤𑀺𑀢𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀫𑀼𑀤𑀺𑀢𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀫𑀼𑀤𑀺𑀢𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+
+2019\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀫𑀼𑀤𑀺𑀢𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀽𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀸𑀦𑀁 𑀯𑀽𑀧𑀲𑀫𑀸…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀫𑀼𑀤𑀺𑀢𑀸𑀲𑀳𑀕𑀢𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀓𑀫𑁆𑀫𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀉𑀧𑀘𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀸𑀦𑀁 𑀯𑀽𑀧𑀲𑀫𑀸…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀢𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀢𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀫𑀼𑀤𑀺𑀢𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀫𑀼𑀤𑀺𑀢𑀸 𑀫𑀼𑀤𑀺𑀢𑀸𑀬𑀦𑀸 𑀫𑀼𑀤𑀺𑀢𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀫𑀼𑀤𑀺𑀢𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀫𑀼𑀤𑀺𑀢𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀫𑀼𑀤𑀺𑀢𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+
+(695.)
+
+2020\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀽𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀲𑀼𑀔𑀲𑁆𑀲 𑀘 𑀧𑀳𑀸𑀦𑀸…𑀧𑁂… 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀓𑀫𑁆𑀫𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀉𑀧𑀘𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀲𑀼𑀔𑀲𑁆𑀲 𑀘 𑀧𑀳𑀸𑀦𑀸 𑀤𑀼𑀓𑁆𑀔𑀲𑁆𑀲 𑀘 𑀧𑀳𑀸𑀦𑀸…𑀧𑁂… 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬𑀦𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀉𑀧𑁂𑀓𑁆𑀔𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+</TabItem>
+<TabItem label="Interlinear">
 #### 13.2.2 Vipāka
 
 (691.)
@@ -2115,7 +1889,64 @@ Because that very form-sphere wholesome kamma has been done and accumulated, as 
 🚹⨂①(avasesa) 🚹⨂①(dhamma) 🚹⨀④(upekkha) 🚹⨂①🔽(ta)(sampayutta)  
 remaining | phenomenon | equanimous | associated  
 The remaining `dhamma`s are associated with `upekkhā`.
+</TabItem>
+</Tabs>
 
+
+### 13.2.3 `Kiriyā` — Form-Sphere Functional Immeasurables (Units 696–698)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+(696.) Four `appamaññā`s: `mettā`, `karuṇā`, `muditā`, `upekkhā`.
+
+**Functional Context**: Cultivating a form-sphere `jhāna` that is functional — neither wholesome nor unwholesome nor a result of `kamma` — a pleasant dwelling in this present life.
+
+| Unit | Immeasurable | Functional `Jhāna` Scope | Abhidhamma Gloss & Associated `Dhamma`s |
+| :--- | :--- | :--- | :--- |
+| (697.) | **`Mettā`** | 1st `jhāna`; then 2nd … 3rd (4-fold) and 1st … 2nd … 3rd … 4th (5-fold) | `Mettā`, being kindly, state of `mettā`, release of mind through `mettā`; remaining `dhamma`s associated |
+| (698.) | **`Karuṇā` · `Muditā` · `Upekkhā`** | `Karuṇā` & `muditā` *(abbreviated as `mettā`)*; `upekkhā` in the **4th `jhāna`** *(abandoning pleasure and `dukkha`)* | `Upekkhā`, equanimity evenly, state of `upekkhā`, release of mind through `upekkhā`; remaining `dhamma`s associated |
+
+*The Abhidhamma analysis section.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### 13.2.3 Kiriyā
+
+(696.)
+
+2021\. Catasso appamaññāyo— mettā, karuṇā, muditā, upekkhā.
+
+(697.)
+
+2022\. Tattha katamā mettā? Idha bhikkhu yasmiṁ samaye rūpāvacaraṁ jhānaṁ bhāveti kiriyaṁ neva kusalaṁ nākusalaṁ na ca kammavipākaṁ diṭṭhadhammasukhavihāraṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati mettāsahagataṁ, yā tasmiṁ samaye metti mettāyanā mettāyitattaṁ mettācetovimutti— ayaṁ vuccati “mettā”. Avasesā dhammā mettāya sampayuttā.
+
+2023\. Tattha katamā mettā? Idha bhikkhu yasmiṁ samaye rūpāvacaraṁ jhānaṁ bhāveti kiriyaṁ neva kusalaṁ nākusalaṁ na ca kammavipākaṁ diṭṭhadhammasukhavihāraṁ vitakkavicārānaṁ vūpasamā…pe… dutiyaṁ jhānaṁ…pe… tatiyaṁ jhānaṁ…pe… paṭhamaṁ jhānaṁ…pe… dutiyaṁ jhānaṁ…pe… tatiyaṁ jhānaṁ…pe… catutthaṁ jhānaṁ upasampajja viharati mettāsahagataṁ, yā tasmiṁ samaye metti mettāyanā mettāyitattaṁ mettācetovimutti— ayaṁ vuccati “mettā”. Avasesā dhammā mettāya sampayuttā.
+
+(698.)
+
+2024\. Tattha katamā karuṇā…pe… tattha katamā muditā…pe… tattha katamā upekkhā? Idha bhikkhu yasmiṁ samaye rūpāvacaraṁ jhānaṁ bhāveti kiriyaṁ neva kusalaṁ nākusalaṁ na ca kammavipākaṁ diṭṭhadhammasukhavihāraṁ sukhassa ca pahānā dukkhassa ca pahānā…pe… catutthaṁ jhānaṁ upasampajja viharati upekkhāsahagataṁ, yā tasmiṁ samaye upekkhā upekkhāyanā upekkhāyitattaṁ upekkhācetovimutti— ayaṁ vuccati “upekkhā”. Avasesā dhammā upekkhāya sampayuttā.
+
+2025\. Abhidhammabhājanīyaṁ.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 13.2.3 𑀓𑀺𑀭𑀺𑀬𑀸
+
+(696.)
+
+2021\. 𑀘𑀢𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄— 𑀫𑁂𑀢𑁆𑀢𑀸, 𑀓𑀭𑀼𑀡𑀸, 𑀫𑀼𑀤𑀺𑀢𑀸, 𑀉𑀧𑁂𑀓𑁆𑀔𑀸.
+
+(697.)
+
+2022\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀫𑁂𑀢𑁆𑀢𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀓𑀺𑀭𑀺𑀬𑀁 𑀦𑁂𑀯 𑀓𑀼𑀲𑀮𑀁 𑀦𑀸𑀓𑀼𑀲𑀮𑀁 𑀦 𑀘 𑀓𑀫𑁆𑀫𑀯𑀺𑀧𑀸𑀓𑀁 𑀤𑀺𑀝𑁆𑀞𑀥𑀫𑁆𑀫𑀲𑀼𑀔𑀯𑀺𑀳𑀸𑀭𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀫𑁂𑀢𑁆𑀢𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀫𑁂𑀢𑁆𑀢𑀺 𑀫𑁂𑀢𑁆𑀢𑀸𑀬𑀦𑀸 𑀫𑁂𑀢𑁆𑀢𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀫𑁂𑀢𑁆𑀢𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀫𑁂𑀢𑁆𑀢𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀫𑁂𑀢𑁆𑀢𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+
+2023\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀫𑁂𑀢𑁆𑀢𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀓𑀺𑀭𑀺𑀬𑀁 𑀦𑁂𑀯 𑀓𑀼𑀲𑀮𑀁 𑀦𑀸𑀓𑀼𑀲𑀮𑀁 𑀦 𑀘 𑀓𑀫𑁆𑀫𑀯𑀺𑀧𑀸𑀓𑀁 𑀤𑀺𑀝𑁆𑀞𑀥𑀫𑁆𑀫𑀲𑀼𑀔𑀯𑀺𑀳𑀸𑀭𑀁 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀸𑀦𑀁 𑀯𑀽𑀧𑀲𑀫𑀸…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀢𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀢𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁…𑀧𑁂… 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀫𑁂𑀢𑁆𑀢𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀫𑁂𑀢𑁆𑀢𑀺 𑀫𑁂𑀢𑁆𑀢𑀸𑀬𑀦𑀸 𑀫𑁂𑀢𑁆𑀢𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀫𑁂𑀢𑁆𑀢𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀫𑁂𑀢𑁆𑀢𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀫𑁂𑀢𑁆𑀢𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+
+(698.)
+
+2024\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀓𑀭𑀼𑀡𑀸…𑀧𑁂… 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀫𑀼𑀤𑀺𑀢𑀸…𑀧𑁂… 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀓𑀺𑀭𑀺𑀬𑀁 𑀦𑁂𑀯 𑀓𑀼𑀲𑀮𑀁 𑀦𑀸𑀓𑀼𑀲𑀮𑀁 𑀦 𑀘 𑀓𑀫𑁆𑀫𑀯𑀺𑀧𑀸𑀓𑀁 𑀤𑀺𑀝𑁆𑀞𑀥𑀫𑁆𑀫𑀲𑀼𑀔𑀯𑀺𑀳𑀸𑀭𑀁 𑀲𑀼𑀔𑀲𑁆𑀲 𑀘 𑀧𑀳𑀸𑀦𑀸 𑀤𑀼𑀓𑁆𑀔𑀲𑁆𑀲 𑀘 𑀧𑀳𑀸𑀦𑀸…𑀧𑁂… 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬𑀦𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬𑀺𑀢𑀢𑁆𑀢𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀉𑀧𑁂𑀓𑁆𑀔𑀸”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+
+2025\. 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀪𑀸𑀚𑀦𑀻𑀬𑀁.
+</TabItem>
+<TabItem label="Interlinear">
 #### Functional
 
 (696.)
@@ -2181,105 +2012,55 @@ The Abhidhamma analysis section.
 </TabItem>
 </Tabs>
 
+
+---
+
 ## 13.3 Pañhāpucchaka (Questioning)
+
+Because the four immeasurables take living beings (a concept) as their object in form-sphere `jhāna`s, their object triads (`#13`, `#16`, `#19`) are **N/A** (`na vattabba`), and they are strictly `lokiya` (of the world), expanded, middling, and unfixed.
+
+### 13.3.1 Tika — The Four Immeasurables Across All 22 Triads (Units 699–701)
+
+```mermaid
+flowchart LR
+    T22["22 Triads<br/>(4 Appamaññā)"] --> U["19 Uniform Triads<br/>Form-sphere · expanded · middling · unfixed<br/>Object triads #13, #16, #19 = N/A"]
+    T22 --> D["3 Divergent Triads (#2, #6, #7)<br/>Mettā/Karuṇā/Muditā (1st–3rd jhāna, pleasant)<br/>vs Upekkhā (4th jhāna, neutral, no vitakka/vicāra)"]
+```
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(699.)
+(699.) The four `appamaññā`s: pervading one direction … the entire world with a mind imbued with `mettā`, `karuṇā`, `muditā`, and `upekkhā` — vast, expanded, `appamaññā`, without hostility, without ill will.
 
-Four `appamaññā`s—.
+(700.) **Opening Question**: Of the four `appamaññā`s, how many are wholesome, how many are unwholesome, how many are indeterminate … how many are with conflict, how many are free from conflict?
 
-Here, a bhikkhu dwells pervading one direction with a mind imbued with `mettā`, likewise the second, likewise the third, likewise the fourth; thus above, below, across, everywhere, identifying with all, he dwells pervading the entire world with a mind imbued with `mettā`, vast, expanded, `appamaññā`, without hostility, without ill will.
+#### (701.) Complete 22-Triad × 4-Immeasurable Matrix
 
-He dwells pervading one direction with a mind imbued with `karuṇā`, likewise the second, likewise the third, likewise the fourth; thus above, below, across, everywhere, identifying with all, he dwells pervading the entire world with a mind imbued with `karuṇā`, vast, expanded, `appamaññā`, without hostility, without ill will.
+*Abbreviation: **N/A** = `na vattabba` (“indeterminable / not to be spoken of as”).*
 
-He dwells pervading one direction with a mind imbued with `muditā`, likewise the second, likewise the third, likewise the fourth; thus above, below, across, everywhere, identifying with all, he dwells pervading the entire world with a mind imbued with `muditā`, vast, expanded, `appamaññā`, without hostility, without ill will.
-
-He dwells pervading one direction with a mind imbued with `upekkhā`, likewise the second, likewise the third, likewise the fourth; thus above, below, across, everywhere, identifying with all, he dwells pervading the entire world with a mind imbued with `upekkhā`, vast, expanded, `appamaññā`, without hostility, without ill will.
-
-(700.)
-
-Of the four `appamaññā`s, how many are wholesome, how many are unwholesome, how many are indeterminate… how many are with conflict, how many are free from conflict?
-
-#### Triads
-
-(701.)
-
-They may be wholesome or may be indeterminate.
-
-Three `appamaññā`s are associated with pleasant `vedanā` (feeling); `upekkhā` is associated with neither-suffering-nor-pleasant `vedanā`.
-
-They may be resultant, may be of a nature to have a result, or may be neither resultant nor of a nature to have a result.
-
-They may be fuelled and liable to `upādāna` (fuel), or may be not fuelled and liable to `upādāna`.
-
-They are not mentally corrupted yet subject to mental corruption.
-
-Three `appamaññā`s may be with directed thought and sustained thought, may be without directed thought and with only sustained thought, or may be without directed thought and without sustained thought; `upekkhā` is without directed thought and without sustained thought.
-
-Three `appamaññā`s may be accompanied by joy, may be accompanied by pleasantness, are not accompanied by `upekkhā`, and may be indeterminable as “accompanied by joy”; `upekkhā` is accompanied by `upekkhā`.
-
-They are to be abandoned neither by seeing nor by `bhāvanā` (mental cultivation).
-
-They have roots to be abandoned neither by seeing nor by `bhāvanā`.
-
-They may lead to accumulation or may lead neither to accumulation nor to dispersal.
-
-They belong neither to a learner nor to one beyond learning.
-
-They are expanded.
-
-They are indeterminable as “having a limited object”, as “having an expanded object”, or as “having an `appamaññā` object”.
-
-They are middling.
-
-They are unfixed.
-
-They are indeterminable as “having the `magga` as object”, as “having the `magga` as root”, or as “having the `magga` as dominant”.
-
-They may be arisen, may be unarisen, or may be bound to arise.
-
-They may be past, may be future, or may be present.
-
-They are indeterminable as “having a past object”, as “having a future object”, or as “having a present object”.
-
-They may be internal, may be external, or may be both `atta` (self) and external.
-
-They have an external object.
-
-They are invisible and non-resistant.
-
-#### Dyads
-
-##### 13.3.2.1 Hetugocchaka
-
-(702.)
-
-`mettā` is a root; three `appamaññā`s are not roots, have a root, and are associated with roots. `mettā` is both a root and having a root; three `appamaññā`s are not to be described as “both roots and having a root”; they have a root yet are not roots. `mettā` is both a root and associated with roots; three `appamaññā`s are not to be described as “both roots and associated with roots”; they are associated with roots yet are not roots. Three `appamaññā`s are not roots yet have a root; `mettā` is indeterminable as “not a root yet having a root” or as “not a root and without a root”.
-
-##### Short Intermediate Dyads
-
-They are with a cause, `saṅkhata` (mental construction), invisible, non-resistant, non-form, worldly, cognisable by some, not cognisable by others.
-
-##### Cluster on Mental Outflows
-
-They are not mental `āsava`s (defilements), are subject to mental defilements, are dissociated from mental defilements, are not to be described as “both mental defilements and subject to mental defilements”, are subject to mental defilements yet not mental defilements, and are indeterminable as “both mental defilements and associated with mental defilements” or as “associated with mental defilements yet not mental defilements”. They are dissociated from mental defilements and subject to mental defilements.
-
-##### Clusters on Bonds and so on
-
-They are not `saññojana`s (bonds)… not ties… not `ogha`s (floods)… not `yoga`s (yokes)… not `nīvaraṇa`s (hindrances)… not `parāmāsa`s (misapprehensions)….
-
-##### 13.3.2.10 Mahantaraduka
-
-They have an object, are not mind, are `cetasika`s (mental factors), are associated with mind, are conjoined with mind, are originated by mind, co-exist with mind, revolve in accordance with mind, are conjoined with and originated by mind, are conjoined with, originated by, and co-existing with mind, are conjoined with, originated by, and revolving in accordance with mind, are external, are not derived, may be fuelled, or may be not fuelled.
-
-##### Clusters on Fuel and so on
-
-They are not `upādāna`… not mental corruptions… not to be abandoned by seeing, not to be abandoned by `bhāvanā`, do not have roots to be abandoned by seeing, do not have roots to be abandoned by `bhāvanā`. Three `appamaññā`s may be with directed thought or may be without directed thought; `upekkhā` is without directed thought. Three `appamaññā`s may be with sustained thought or may be without sustained thought; `upekkhā` is without sustained thought. Three `appamaññā`s may be accompanied by joy or may be without joy; `upekkhā` is without joy. Three `appamaññā`s may be accompanied by joy or may not be accompanied by joy; `upekkhā` is not accompanied by joy. Three `appamaññā`s are accompanied by pleasantness; `upekkhā` is not accompanied by pleasantness. `upekkhā` is accompanied by `upekkhā`; three `appamaññā`s are not accompanied by `upekkhā`, are not of the sense sphere, are of the `rūpa` sphere, are not of the formless sphere, are included, are not leading out, are unfixed, are surpassed, and are free from conflict.
-
-The catechism section.
-
-The Analysis of `appamaññā`s is concluded.
+| Triad (`Tika`) | `Mettā`, `Karuṇā`, `Muditā` (First 3) | `Upekkhā` (4th) |
+| :--- | :--- | :--- |
+| **1. `Kusalattika`** *(Wholesome)* | Wholesome or indeterminate | Same *(all 4)* |
+| **2. `Vedanāttika`** *(Feeling)* | **Associated with pleasant `vedanā`** | **Associated with neither-suffering-nor-pleasant `vedanā`** |
+| **3. `Vipākattika`** *(Resultant)* | Resultant, having resultant nature, or neither | Same *(all 4)* |
+| **4. `Upādinnattika`** *(Fuel-derived)* | Fuelled & liable to `upādāna`, or not fuelled & liable | Same *(all 4)* |
+| **5. `Saṃkiliṭṭhattika`** *(Defiled)* | Not corrupted yet subject to corruption | Same *(all 4)* |
+| **6. `Vitakkattika`** *(Thought)* | **With both, sustained only, or without both** | **Without directed thought & without sustained thought** |
+| **7. `Pītittika`** *(`Pīti` / Joy)* | **With joy, with pleasantness, not with `upekkhā`, or N/A for joy** | **Accompanied by `upekkhā`** |
+| **8. `Dassanenapahātabba`** *(Abandonment)* | Abandoned neither by seeing nor `bhāvanā` | Same *(all 4)* |
+| **9. `Dassanenapahātabbahetuka`** *(Roots)* | Roots abandoned neither by seeing nor `bhāvanā` | Same *(all 4)* |
+| **10. `Ācayagāmittika`** *(Accumulation)* | Leads to accumulation or neither | Same *(all 4)* |
+| **11. `Sekkhattika`** *(Learner)* | Neither learner nor one beyond learning | Same *(all 4)* |
+| **12. `Parittattika`** *(Limited)* | Expanded | Same *(all 4)* |
+| **13. `Parittārammaṇattika`** *(Limited obj.)* | **N/A** (limited, expanded, or `appamāṇa` object) | Same *(all 4)* |
+| **14. `Hīnattika`** *(Inferior)* | Middling | Same *(all 4)* |
+| **15. `Micchattaniyatattika`** *(Fixedness)* | Unfixed | Same *(all 4)* |
+| **16. `Maggārammaṇattika`** *(Path obj.)* | **N/A** (path as object, root, or dominant) | Same *(all 4)* |
+| **17. `Uppannattika`** *(Arisen)* | Arisen, unarisen, or bound to arise | Same *(all 4)* |
+| **18. `Atītattika`** *(Past)* | Past, future, or present | Same *(all 4)* |
+| **19. `Atītārammaṇattika`** *(Past obj.)* | **N/A** (past, future, or present object) | Same *(all 4)* |
+| **20. `Ajjhattattika`** *(Internal)* | Internal, external, or both `atta` and external | Same *(all 4)* |
+| **21. `Ajjhattārammaṇattika`** *(Internal obj.)* | External object | Same *(all 4)* |
+| **22. `Sanidassanattika`** *(Visible/Resist.)* | Invisible and non-resistant | Same *(all 4)* |
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (699.)
@@ -2345,38 +2126,6 @@ The Analysis of `appamaññā`s is concluded.
 2052\. Bahiddhārammaṇā. (21)
 
 2053\. Anidassanaappaṭighā. (22)
-
-#### 13.3.2 Duka
-
-##### 13.3.2.1 Hetugocchaka
-
-(702.)
-
-2054\. Mettā hetu, tisso appamaññāyo na hetū, sahetukā, hetusampayuttā. Mettā hetu ceva sahetukā ca; tisso appamaññāyo na vattabbā “hetū ceva sahetukā cā”ti, sahetukā ceva na ca hetū. Mettā hetu ceva hetusampayuttā ca; tisso appamaññāyo na vattabbā “hetū ceva hetusampayuttā cā”ti, hetusampayuttā ceva na ca hetū. Tisso appamaññāyo na hetū sahetukā; mettā na vattabbā “na hetu sahetukā”tipi, “na hetu ahetukā”tipi.
-
-##### 13.3.2.2 Cūḷantaraduka
-
-2055\. Sappaccayā, saṅkhatā, anidassanā, appaṭighā, arūpā, lokiyā, kenaci viññeyyā, kenaci na viññeyyā.
-
-##### 13.3.2.3 Āsavagocchaka
-
-2056\. No āsavā, sāsavā, āsavavippayuttā, na vattabbā “āsavā ceva sāsavā cā”ti, sāsavā ceva no ca āsavā, na vattabbā āsavā ceva “āsavasampayuttā cā”tipi, “āsavasampayuttā ceva no ca āsavā”tipi. Āsavavippayuttā sāsavā.
-
-##### 13.3.2.4--9 Saṃyojanagocchakādi
-
-2057\. No saṁyojanā…pe… no ganthā…pe… no oghā…pe… no yogā…pe… no nīvaraṇā…pe… no parāmāsā…pe… .
-
-##### 13.3.2.10 Mahantaraduka
-
-2058\. Sārammaṇā, no cittā, cetasikā, cittasampayuttā, cittasaṁsaṭṭhā, cittasamuṭṭhānā, cittasahabhuno, cittānuparivattino, cittasaṁsaṭṭhasamuṭṭhānā, cittasaṁsaṭṭhasamuṭṭhānasahabhuno, cittasaṁsaṭṭhasamuṭṭhānānuparivattino, bāhirā, no upādā, siyā upādinnā, siyā anupādinnā.
-
-##### 13.3.2.11--13 Upādānagocchakādi
-
-2059\. No upādānā…pe… no kilesā…pe… na dassanena pahātabbā, na bhāvanāya pahātabbā, na dassanena pahātabbahetukā, na bhāvanāya pahātabbahetukā. Tisso appamaññāyo siyā savitakkā, siyā avitakkā; upekkhā avitakkā. Tisso appamaññāyo siyā savicārā, siyā avicārā; upekkhā avicārā. Tisso appamaññāyo siyā sappītikā, siyā appītikā; upekkhā appītikā. Tisso appamaññāyo siyā pītisahagatā, siyā na pītisahagatā; upekkhā na pītisahagatā. Tisso appamaññāyo sukhasahagatā, upekkhā na sukhasahagatā. Upekkhā upekkhāsahagatā, tisso appamaññāyo na upekkhāsahagatā, na kāmāvacarā, rūpāvacarā, na arūpāvacarā, pariyāpannā, aniyyānikā, aniyatā, sauttarā, araṇāti.
-
-2060\. Pañhāpucchakaṁ.
-
-2061\. Appamaññāvibhaṅgo niṭṭhito.
 </TabItem>
 <TabItem label="Pāḷi (Brahmi)">
 (699.)
@@ -2442,38 +2191,6 @@ The Analysis of `appamaññā`s is concluded.
 2052\. 𑀩𑀳𑀺𑀤𑁆𑀥𑀸𑀭𑀫𑁆𑀫𑀡𑀸. (21)
 
 2053\. 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀅𑀧𑁆𑀧𑀝𑀺𑀖𑀸. (22)
-
-#### 13.3.2 𑀤𑀼𑀓
-
-##### 13.3.2.1 𑀳𑁂𑀢𑀼𑀕𑁄𑀘𑁆𑀙𑀓
-
-(702.)
-
-2054\. 𑀫𑁂𑀢𑁆𑀢𑀸 𑀳𑁂𑀢𑀼, 𑀢𑀺𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀦 𑀳𑁂𑀢𑀽, 𑀲𑀳𑁂𑀢𑀼𑀓𑀸, 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀫𑁂𑀢𑁆𑀢𑀸 𑀳𑁂𑀢𑀼 𑀘𑁂𑀯 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘; 𑀢𑀺𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽. 𑀫𑁂𑀢𑁆𑀢𑀸 𑀳𑁂𑀢𑀼 𑀘𑁂𑀯 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘; 𑀢𑀺𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽. 𑀢𑀺𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀦 𑀳𑁂𑀢𑀽 𑀲𑀳𑁂𑀢𑀼𑀓𑀸; 𑀫𑁂𑀢𑁆𑀢𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀦 𑀳𑁂𑀢𑀼 𑀲𑀳𑁂𑀢𑀼𑀓𑀸”𑀢𑀺𑀧𑀺, “𑀦 𑀳𑁂𑀢𑀼 𑀅𑀳𑁂𑀢𑀼𑀓𑀸”𑀢𑀺𑀧𑀺.
-
-##### 13.3.2.2 𑀘𑀽𑀴𑀦𑁆𑀢𑀭𑀤𑀼𑀓
-
-2055\. 𑀲𑀧𑁆𑀧𑀘𑁆𑀘𑀬𑀸, 𑀲𑀗𑁆𑀔𑀢𑀸, 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀸, 𑀅𑀧𑁆𑀧𑀝𑀺𑀖𑀸, 𑀅𑀭𑀽𑀧𑀸, 𑀮𑁄𑀓𑀺𑀬𑀸, 𑀓𑁂𑀦𑀘𑀺 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸, 𑀓𑁂𑀦𑀘𑀺 𑀦 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸.
-
-##### 13.3.2.3 𑀆𑀲𑀯𑀕𑁄𑀘𑁆𑀙𑀓
-
-2056\. 𑀦𑁄 𑀆𑀲𑀯𑀸, 𑀲𑀸𑀲𑀯𑀸, 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀲𑀸𑀲𑀯𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀸𑀲𑀯𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸, 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 “𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸”𑀢𑀺𑀧𑀺. 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀲𑀸𑀲𑀯𑀸.
-
-##### 13.3.2.4--9 𑀲𑀁𑀬𑁄𑀚𑀦𑀕𑁄𑀘𑁆𑀙𑀓𑀸𑀤𑀺
-
-2057\. 𑀦𑁄 𑀲𑀁𑀬𑁄𑀚𑀦𑀸…𑀧𑁂… 𑀦𑁄 𑀕𑀦𑁆𑀣𑀸…𑀧𑁂… 𑀦𑁄 𑀑𑀖𑀸…𑀧𑁂… 𑀦𑁄 𑀬𑁄𑀕𑀸…𑀧𑁂… 𑀦𑁄 𑀦𑀻𑀯𑀭𑀡𑀸…𑀧𑁂… 𑀦𑁄 𑀧𑀭𑀸𑀫𑀸𑀲𑀸…𑀧𑁂… .
-
-##### 13.3.2.10 𑀫𑀳𑀦𑁆𑀢𑀭𑀤𑀼𑀓
-
-2058\. 𑀲𑀸𑀭𑀫𑁆𑀫𑀡𑀸, 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀸, 𑀘𑁂𑀢𑀲𑀺𑀓𑀸, 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀸, 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸, 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀼𑀦𑁄, 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄, 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸, 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀼𑀦𑁄, 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄, 𑀩𑀸𑀳𑀺𑀭𑀸, 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸, 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀼𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸.
-
-##### 13.3.2.11--13 𑀉𑀧𑀸𑀤𑀸𑀦𑀕𑁄𑀘𑁆𑀙𑀓𑀸𑀤𑀺
-
-2059\. 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸𑀦𑀸…𑀧𑁂… 𑀦𑁄 𑀓𑀺𑀮𑁂𑀲𑀸…𑀧𑁂… 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸, 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸, 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸, 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸. 𑀢𑀺𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀲𑀺𑀬𑀸 𑀲𑀯𑀺𑀢𑀓𑁆𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑀸; 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑀸. 𑀢𑀺𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀲𑀺𑀬𑀸 𑀲𑀯𑀺𑀘𑀸𑀭𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀯𑀺𑀘𑀸𑀭𑀸; 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀅𑀯𑀺𑀘𑀸𑀭𑀸. 𑀢𑀺𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀲𑀺𑀬𑀸 𑀲𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸; 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀅𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸. 𑀢𑀺𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀲𑀺𑀬𑀸 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸; 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀦 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸. 𑀢𑀺𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸, 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀦 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸. 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸, 𑀢𑀺𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀦 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸, 𑀦 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸, 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸, 𑀦 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸, 𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸, 𑀅𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸, 𑀅𑀦𑀺𑀬𑀢𑀸, 𑀲𑀉𑀢𑁆𑀢𑀭𑀸, 𑀅𑀭𑀡𑀸𑀢𑀺.
-
-2060\. 𑀧𑀜𑁆𑀳𑀸𑀧𑀼𑀘𑁆𑀙𑀓𑀁.
-
-2061\. 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀯𑀺𑀪𑀗𑁆𑀕𑁄 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑁄.
 </TabItem>
 <TabItem label="Interlinear">
 (699.)
@@ -2623,7 +2340,124 @@ They have an external object.
 🚹⨂①🆎(anidassana+appaṭigha)  
 invisible and intangible  
 They are invisible and non-resistant.
+</TabItem>
+</Tabs>
 
+
+### 13.3.2 Duka — The Four Immeasurables Across All 100 Abhidhamma Dyads (Unit 702)
+
+```mermaid
+flowchart LR
+    D100["100 Dyads<br/>(4 Appamaññā)"] --> H["13.3.2.1 Hetugocchaka<br/>Mettā = root (adosa)<br/>Karuṇā · Muditā · Upekkhā = not roots"]
+    D100 --> MID["Clusters 2–12 (Uniform)<br/>Worldly · subject to outflows<br/>Form-sphere cetasikas"]
+    D100 --> PIT["13.3.2.13 Piṭṭhiduka<br/>First 3 vs Upekkhā diverge on<br/>vitakka, vicāra, pīti, sukha, upekkhā"]
+```
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+#### (702.) Complete 100-Dyad × 4-Immeasurable Matrices
+
+##### 13.3.2.1 `Hetugocchaka` — Root Cluster (6 Dyads)
+
+| Dyad | `Mettā` (`Adosa` Root) | `Karuṇā`, `Muditā`, `Upekkhā` (Other 3) |
+| :--- | :--- | :--- |
+| Root / not a root | **Root** | Not roots |
+| With roots / associated with roots | With roots & associated | With roots & associated |
+| Both root & with roots / with roots & not root | **Both root & with roots** | **N/A** (both); with roots yet not roots |
+| Both root & associated / associated & not root | **Both root & associated** | **N/A** (both); associated yet not roots |
+| Not a root & with / without roots | **N/A** (not a root & with or without) | Not roots yet with roots |
+
+##### 13.3.2.2–12 Uniform Clusters (`Cūḷantaraduka`, Defilement Clusters & `Mahantaraduka`)
+
+| Cluster | Uniform Classification Across All 4 Immeasurables |
+| :--- | :--- |
+| **`Cūḷantaraduka`** *(7 Dyads)* | With cause, `saṅkhata` (mental construction), invisible, non-resistant, non-form, `lokiya` (of the world), cognisable by some and not by others |
+| **`Āsavagocchaka`** *(6 Dyads)* | Not `āsava`s, subject to `āsava`s, dissociated from `āsava`s; **N/A** for both `āsava` & subject (are subject yet not `āsava`s); **N/A** for both `āsava` & associated or associated yet not `āsava`s; dissociated & subject to `āsava`s |
+| **`Saṃyojana`–`Parāmāsa`** *(Clusters 4–9)* | Same uniform pattern: not `saññojana`s, not ties, not `ogha`s, not `yoga`s, not `nīvaraṇa`s, not `parāmāsa`s … |
+| **`Mahantaraduka`** *(14 Dyads)* | With object, not mind, `cetasika`s, associated, conjoined, originated by, co-existing with, and revolving with mind (and all 3 compound mind dyads), external, not derived, fuelled or not fuelled |
+| **`Upādāna` & `Kilesa`** *(Clusters 11–12)* | Not `upādāna` (fuel), not mental corruptions (`kilesa`) … |
+
+##### 13.3.2.13 `Piṭṭhiduka` — Final Dyads (18 Dyads)
+
+| Dyad | `Mettā`, `Karuṇā`, `Muditā` (First 3) | `Upekkhā` (4th) |
+| :--- | :--- | :--- |
+| Abandonment (4 dyads) | Not abandoned by seeing or `bhāvanā`; no roots so abandoned | Same *(all 4)* |
+| Directed thought (`vitakka`) | May be with or without | **Without directed thought** |
+| Sustained thought (`vicāra`) | May be with or without | **Without sustained thought** |
+| With joy / accompanied by joy (2 dyads) | May be with/accompanied by joy or not | **Without / not accompanied by joy** |
+| Accompanied by pleasantness / not | **Accompanied by pleasantness** | **Not accompanied by pleasantness** |
+| Accompanied by `upekkhā` / not | **Not accompanied by `upekkhā`** | **Accompanied by `upekkhā`** |
+| Realms & Final Attributes | Not sense-sphere, **of the `rūpa` sphere**, not formless-sphere, included, not leading out, unfixed, surpassed, free from conflict | Same *(all 4)* |
+
+*The catechism section. The Analysis of `appamaññā`s is concluded.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### 13.3.2 Duka
+
+##### 13.3.2.1 Hetugocchaka
+
+(702.)
+
+2054\. Mettā hetu, tisso appamaññāyo na hetū, sahetukā, hetusampayuttā. Mettā hetu ceva sahetukā ca; tisso appamaññāyo na vattabbā “hetū ceva sahetukā cā”ti, sahetukā ceva na ca hetū. Mettā hetu ceva hetusampayuttā ca; tisso appamaññāyo na vattabbā “hetū ceva hetusampayuttā cā”ti, hetusampayuttā ceva na ca hetū. Tisso appamaññāyo na hetū sahetukā; mettā na vattabbā “na hetu sahetukā”tipi, “na hetu ahetukā”tipi.
+
+##### 13.3.2.2 Cūḷantaraduka
+
+2055\. Sappaccayā, saṅkhatā, anidassanā, appaṭighā, arūpā, lokiyā, kenaci viññeyyā, kenaci na viññeyyā.
+
+##### 13.3.2.3 Āsavagocchaka
+
+2056\. No āsavā, sāsavā, āsavavippayuttā, na vattabbā “āsavā ceva sāsavā cā”ti, sāsavā ceva no ca āsavā, na vattabbā āsavā ceva “āsavasampayuttā cā”tipi, “āsavasampayuttā ceva no ca āsavā”tipi. Āsavavippayuttā sāsavā.
+
+##### 13.3.2.4--9 Saṃyojanagocchakādi
+
+2057\. No saṁyojanā…pe… no ganthā…pe… no oghā…pe… no yogā…pe… no nīvaraṇā…pe… no parāmāsā…pe… .
+
+##### 13.3.2.10 Mahantaraduka
+
+2058\. Sārammaṇā, no cittā, cetasikā, cittasampayuttā, cittasaṁsaṭṭhā, cittasamuṭṭhānā, cittasahabhuno, cittānuparivattino, cittasaṁsaṭṭhasamuṭṭhānā, cittasaṁsaṭṭhasamuṭṭhānasahabhuno, cittasaṁsaṭṭhasamuṭṭhānānuparivattino, bāhirā, no upādā, siyā upādinnā, siyā anupādinnā.
+
+##### 13.3.2.11--13 Upādānagocchakādi
+
+2059\. No upādānā…pe… no kilesā…pe… na dassanena pahātabbā, na bhāvanāya pahātabbā, na dassanena pahātabbahetukā, na bhāvanāya pahātabbahetukā. Tisso appamaññāyo siyā savitakkā, siyā avitakkā; upekkhā avitakkā. Tisso appamaññāyo siyā savicārā, siyā avicārā; upekkhā avicārā. Tisso appamaññāyo siyā sappītikā, siyā appītikā; upekkhā appītikā. Tisso appamaññāyo siyā pītisahagatā, siyā na pītisahagatā; upekkhā na pītisahagatā. Tisso appamaññāyo sukhasahagatā, upekkhā na sukhasahagatā. Upekkhā upekkhāsahagatā, tisso appamaññāyo na upekkhāsahagatā, na kāmāvacarā, rūpāvacarā, na arūpāvacarā, pariyāpannā, aniyyānikā, aniyatā, sauttarā, araṇāti.
+
+2060\. Pañhāpucchakaṁ.
+
+2061\. Appamaññāvibhaṅgo niṭṭhito.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 13.3.2 𑀤𑀼𑀓
+
+##### 13.3.2.1 𑀳𑁂𑀢𑀼𑀕𑁄𑀘𑁆𑀙𑀓
+
+(702.)
+
+2054\. 𑀫𑁂𑀢𑁆𑀢𑀸 𑀳𑁂𑀢𑀼, 𑀢𑀺𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀦 𑀳𑁂𑀢𑀽, 𑀲𑀳𑁂𑀢𑀼𑀓𑀸, 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀫𑁂𑀢𑁆𑀢𑀸 𑀳𑁂𑀢𑀼 𑀘𑁂𑀯 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘; 𑀢𑀺𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽. 𑀫𑁂𑀢𑁆𑀢𑀸 𑀳𑁂𑀢𑀼 𑀘𑁂𑀯 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘; 𑀢𑀺𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽. 𑀢𑀺𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀦 𑀳𑁂𑀢𑀽 𑀲𑀳𑁂𑀢𑀼𑀓𑀸; 𑀫𑁂𑀢𑁆𑀢𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀦 𑀳𑁂𑀢𑀼 𑀲𑀳𑁂𑀢𑀼𑀓𑀸”𑀢𑀺𑀧𑀺, “𑀦 𑀳𑁂𑀢𑀼 𑀅𑀳𑁂𑀢𑀼𑀓𑀸”𑀢𑀺𑀧𑀺.
+
+##### 13.3.2.2 𑀘𑀽𑀴𑀦𑁆𑀢𑀭𑀤𑀼𑀓
+
+2055\. 𑀲𑀧𑁆𑀧𑀘𑁆𑀘𑀬𑀸, 𑀲𑀗𑁆𑀔𑀢𑀸, 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀸, 𑀅𑀧𑁆𑀧𑀝𑀺𑀖𑀸, 𑀅𑀭𑀽𑀧𑀸, 𑀮𑁄𑀓𑀺𑀬𑀸, 𑀓𑁂𑀦𑀘𑀺 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸, 𑀓𑁂𑀦𑀘𑀺 𑀦 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸.
+
+##### 13.3.2.3 𑀆𑀲𑀯𑀕𑁄𑀘𑁆𑀙𑀓
+
+2056\. 𑀦𑁄 𑀆𑀲𑀯𑀸, 𑀲𑀸𑀲𑀯𑀸, 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀲𑀸𑀲𑀯𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀸𑀲𑀯𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸, 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 “𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸”𑀢𑀺𑀧𑀺. 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀲𑀸𑀲𑀯𑀸.
+
+##### 13.3.2.4--9 𑀲𑀁𑀬𑁄𑀚𑀦𑀕𑁄𑀘𑁆𑀙𑀓𑀸𑀤𑀺
+
+2057\. 𑀦𑁄 𑀲𑀁𑀬𑁄𑀚𑀦𑀸…𑀧𑁂… 𑀦𑁄 𑀕𑀦𑁆𑀣𑀸…𑀧𑁂… 𑀦𑁄 𑀑𑀖𑀸…𑀧𑁂… 𑀦𑁄 𑀬𑁄𑀕𑀸…𑀧𑁂… 𑀦𑁄 𑀦𑀻𑀯𑀭𑀡𑀸…𑀧𑁂… 𑀦𑁄 𑀧𑀭𑀸𑀫𑀸𑀲𑀸…𑀧𑁂… .
+
+##### 13.3.2.10 𑀫𑀳𑀦𑁆𑀢𑀭𑀤𑀼𑀓
+
+2058\. 𑀲𑀸𑀭𑀫𑁆𑀫𑀡𑀸, 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀸, 𑀘𑁂𑀢𑀲𑀺𑀓𑀸, 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀸, 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸, 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀼𑀦𑁄, 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄, 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸, 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀼𑀦𑁄, 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄, 𑀩𑀸𑀳𑀺𑀭𑀸, 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸, 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀼𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸.
+
+##### 13.3.2.11--13 𑀉𑀧𑀸𑀤𑀸𑀦𑀕𑁄𑀘𑁆𑀙𑀓𑀸𑀤𑀺
+
+2059\. 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸𑀦𑀸…𑀧𑁂… 𑀦𑁄 𑀓𑀺𑀮𑁂𑀲𑀸…𑀧𑁂… 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸, 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸, 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸, 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸. 𑀢𑀺𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀲𑀺𑀬𑀸 𑀲𑀯𑀺𑀢𑀓𑁆𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑀸; 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑀸. 𑀢𑀺𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀲𑀺𑀬𑀸 𑀲𑀯𑀺𑀘𑀸𑀭𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀯𑀺𑀘𑀸𑀭𑀸; 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀅𑀯𑀺𑀘𑀸𑀭𑀸. 𑀢𑀺𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀲𑀺𑀬𑀸 𑀲𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸; 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀅𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸. 𑀢𑀺𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀲𑀺𑀬𑀸 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸; 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀦 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸. 𑀢𑀺𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸, 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀦 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸. 𑀉𑀧𑁂𑀓𑁆𑀔𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸, 𑀢𑀺𑀲𑁆𑀲𑁄 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀬𑁄 𑀦 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸, 𑀦 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸, 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸, 𑀦 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸, 𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸, 𑀅𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸, 𑀅𑀦𑀺𑀬𑀢𑀸, 𑀲𑀉𑀢𑁆𑀢𑀭𑀸, 𑀅𑀭𑀡𑀸𑀢𑀺.
+
+2060\. 𑀧𑀜𑁆𑀳𑀸𑀧𑀼𑀘𑁆𑀙𑀓𑀁.
+
+2061\. 𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸𑀯𑀺𑀪𑀗𑁆𑀕𑁄 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑁄.
+</TabItem>
+<TabItem label="Interlinear">
 #### Dyads
 
 ##### 13.3.2.1 Hetugocchaka

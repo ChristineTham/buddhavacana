@@ -12,141 +12,70 @@ Source text: [30Vbh/5 Indriyavibhaṅga](https://tipitaka2500.github.io/tipitaka
 
 ## Overview of the *Indriyavibhaṅga*
 
-The *Indriyavibhaṅga* omits a separate discourse section and moves directly into the *Abhidhammabhājanīya* and *Pañhāpucchaka* for the twenty-two `indriya`s (faculties): six sense faculties, femininity, masculinity, vitality, five affective faculties (pleasure, pain, joy, distress, equanimity), five cultivation faculties (confidence, energy, awareness, focus, understanding), and three beyond the world knowledge faculties (`anaññātaññassāmītindriya`, `aññindriya`, `aññātāvindriya`).
+The *Indriyavibhaṅga* omits a separate discourse section and moves directly into the *Abhidhammabhājanīya* and *Pañhāpucchaka* for the twenty-two `indriya`s (controlling faculties). In each section below, `My Translation` presents the definitions and classification matrices in clean tables paired with diagrams between sections, while the complete verbatim text remains intact in the `Pāḷi (Roman IAST)`, `Pāḷi (Brahmi)`, and `Interlinear` tabs.
 
 ```mermaid
 flowchart LR
-    ROOT["5 Indriyavibhaṅga (Analysis of the Faculties)"]
-    S1["5.1 Abhidhammabhājanīya (Abhidhamma Analysis) — 60 units"]
+    ROOT["5 Indriyavibhaṅga<br/>(390 units)"]
+    S1["5.1 Abhidhammabhājanīya<br/>Abhidhamma Analysis — 60 units"]
+    S2["5.2 Pañhāpucchaka<br/>Questioning — 330 units"]
     ROOT --> S1
-    S2["5.2 Pañhāpucchaka (Questioning) — 330 units"]
     ROOT --> S2
 ```
-
-*Translated unit distribution across the sections of the Indriyavibhaṅga (390 units total):*
-
-```mermaid
----
-config:
-  sankey:
-    width: 900
-    height: 240
----
-sankey
-
-5 Indriyavibhanga (390 units),5.1 Abhidhammabhajaniya (Abhidhamma Analysis),60
-5 Indriyavibhanga (390 units),5.2 Panhapucchaka (Questioning),330
-```
-
-### Section Breakdown
-
-| Section | Original Pāḷi | Units |
-| --- | --- | ---: |
-| 5.1 Abhidhammabhājanīya (Abhidhamma Analysis) | *5.1 Abhidhammabhājanīya* | 60 |
-| 5.2 Pañhāpucchaka (Questioning) | *5.2 Pañhāpucchaka* | 330 |
-| **Total** | | **390** |
-
-### Complete Taxonomy of the Twenty-Two Faculties (`Bāvīsatindriya`)
-
-```mermaid
-treemap-beta
-"22 Indriyas (Controlling Faculties)"
-  "6 Sense Faculties"
-    "5 Physical (Cakkhu, Sota, Ghāna, Jivhā, Kāya)": 5
-    "Manindriya (Mind — 89 Cittas)": 1
-  "3 Physical/Vital Faculties"
-    "Itthindriya & Purisindriya (Sex)": 2
-    "Jīvitindriya (Life — Form & Mind)": 1
-  "5 Feeling Faculties"
-    "Sukha, Dukkha, Somanassa, Domanassa, Upekkhā": 5
-  "5 Cultivation Faculties"
-    "Saddhā, Viriya, Sati, Samādhi, Paññā": 5
-  "3 Beyond-the-World Knowledge Faculties"
-    "Anaññātaññassāmītindriya (1st Path)": 1
-    "Aññindriya (6 Middle Paths/Fruits)": 1
-    "Aññātāvindriya (Arahant Fruit)": 1
-```
-
-| Group | Count | Member Faculties | Domain & Ethical Scope |
-| :--- | :---: | :--- | :--- |
-| Physical Sense & Sex (`Rūpindriya`) | **7** | `Cakkhu`, `sota`, `ghāna`, `jivhā`, `kāya`, `itthi`, `purisa` | Strictly indeterminate (`abyākata`), `kamma`-born form |
-| Vitality (`Jīvitindriya`) | **1** | Material life faculty + mental life faculty | Twofold: `rūpa` (`abyākata`) and `nāma` (all 89 `citta`s) |
-| Mind (`Manindriya`) | **1** | All 89 `citta`s | Wholesome, unwholesome, and indeterminate |
-| Five Feeling Faculties | **5** | `Sukha`, `dukkha`, `somanassa`, `domanassa`, `upekkhā` | Affective tone across bodily and mental experience |
-| Five Cultivation Faculties | **5** | `Saddhā`, `viriya`, `sati`, `samādhi`, `paññā` | `lokiya` (of the world) wholesome/indeterminate & beyond-the-world |
-| Three `Lokuttara` Faculties | **3** | `Anaññātaññassāmītindriya` (Stream-Entry Path), `Aññindriya` (6 intermediate paths/fruits), `Aññātāvindriya` (Arahant Fruit) | Exclusively beyond the world (`lokuttara` understanding) |
 
 ### Key Pāḷi–English Technical Terms
 
 | Original Pāḷi | English Gloss | Role in This Chapter |
 | --- | --- | --- |
 | `indriya` | faculty | Controlling principle exercising predominance in its domain |
-| `jīvitindriya` | life faculty | Both physical and mental vitality sustaining co-arisen `dhamma`s |
+| `jīvitindriya` | life faculty | Dual physical (`rūpa`) and mental (`nāma`) vitality sustaining co-arisen `dhamma`s |
 | `saddhā` / `viriya` / `sati` | confidence / energy / awareness | Core ethical-cognitive faculties developed on the path |
 | `samādhi` / `paññā` | focus / understanding | Stabilising and discerning faculties |
 | `aññindriya` | faculty of final knowledge | `Lokuttara` (beyond the world) understanding of the intermediate paths and fruits |
 
+---
+
 ## 5.1 Abhidhammabhājanīya (Abhidhamma Analysis)
+
+The twenty-two faculties span physical sensitivity, biological vitality, affective tone, mental cultivation, and `lokuttara` realisation:
+
+```mermaid
+flowchart TD
+    I22["22 Indriyas (219–220)"] --> G1["6 Sense Faculties<br/>5 Physical (Cakkhu–Kāya) + Manindriya"]
+    I22 --> G2["3 Vital & Sex Faculties<br/>Itthi · Purisa · Jīvitindriya (Rūpa & Nāma)"]
+    I22 --> G3["5 Feeling Faculties<br/>Sukha · Dukkha · Somanassa · Domanassa · Upekkhā"]
+    I22 --> G4["5 Cultivation Faculties<br/>Saddhā · Viriya · Sati · Samādhi · Paññā"]
+    I22 --> G5["3 Lokuttara Knowledge Faculties<br/>#20 First Path · #21 Middle 6 · #22 Arahant Fruit"]
+```
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(219.)
+(219.) **The Twenty-Two `Indriya`s (Faculties)**: six sense faculties (eye, ear, nose, tongue, body, mind), femininity, masculinity, life, five feeling faculties (pleasure, `dukkha`, gladness, `domanassa`, `upekkhā`), five cultivation faculties (`saddhā`, `viriya`, `sati`, `samādhi`, `paññā`), and three `lokuttara` knowledge faculties (*‘I will come to know the unknown’*, *final knowledge*, and *one who has final knowledge*).
 
-Twenty-two `indriya`s (faculties)—the eye `indriya`, the ear `indriya`, the nose `indriya`, the tongue `indriya`, the body `indriya`, the mind `indriya`, the female `indriya`, the male `indriya`, the life `indriya`, the pleasure `indriya`, the `dukkha` (suffering) `indriya`, the gladness `indriya`, the `domanassa` (displeasure) `indriya`, the `upekkhā` (equanimity) `indriya`, the `saddhā` (confidence) `indriya`, the `viriya` (energy) `indriya`, the `sati` (awareness) `indriya`, the `samādhi` (focus) `indriya`, the `paññā` (understanding) `indriya`, the `indriya` of 'I will come to know the unknown', the `indriya` of final knowledge, the `indriya` of one who has final knowledge.
+#### (220.) Abhidhamma Definitions of All Twenty-Two Faculties
 
-(220.)
+| # | Faculty (`Indriya`) | Canonical Definition in Unit (220.) |
+| :--- | :--- | :--- |
+| **1–5** | **Eye, Ear, Nose, Tongue, Body** | Sensitivity (`pasāda`) derived from the four `mahābhūta`s … even this empty village |
+| **6** | **Mind** (`manindriya`) | 1-fold: associated with `phassa`; 2-fold: with/without root; 3-fold: wholesome/unwholesome/indeterminate; 4-fold: sense/form/formless/unincluded; 5-fold: associated with the 5 feeling `indriya`s; 6-fold: 6 sense-consciousnesses; 7-fold: 5 sense-consc. + `manodhātu` + `manoviññāṇadhātu`; 8-fold: splitting body-consc. pleasant/painful; 9-fold: splitting `manoviññāṇadhātu` ethically; 10-fold: both splits combined … manifold |
+| **7** | **Female** (`itthindriya`) | Female characteristic, sign, deportment, appearance, femaleness, female state belonging to a woman |
+| **8** | **Male** (`purisindriya`) | Male characteristic, sign, deportment, appearance, maleness, male state belonging to a man |
+| **9** | **Life** (`jīvitindriya`) | Twofold: **`rūpa` life `indriya`** (lifespan, persistence, maintenance, continuation, protection of `rūpa` `dhamma`s) and **non-form life `indriya`** (same for non-form `dhamma`s) |
+| **10** | **Pleasure** (`sukhindriya`) | Bodily comfort, bodily pleasure, pleasant felt experience & `vedanā` born of bodily `phassa` |
+| **11** | **`Dukkha`** (`dukkhindriya`) | Bodily discomfort, bodily `dukkha`, painful felt experience & `vedanā` born of bodily `phassa` |
+| **12** | **Gladness** (`somanassindriya`) | `Cetasika` (mental) comfort, mental pleasure, pleasant felt experience & `vedanā` born of mental `phassa` |
+| **13** | **`Domanassa`** (`domanassindriya`) | Mental discomfort, mental `dukkha`, painful felt experience & `vedanā` born of mental `phassa` |
+| **14** | **`Upekkhā`** (`upekkhindriya`) | Mental state neither comfortable nor uncomfortable; neither-suffering-nor-pleasant `vedanā` born of mental `phassa` |
+| **15** | **`Saddhā`** (Confidence) | `Saddhā`, trusting, placing reliance, serene clarity, `saddhā` `indriya`, `saddhā` power |
+| **16** | **`Viriya`** (Energy) | Mental arousing of `viriya`, exertion, striving, endeavour, effort, zeal, ardour, stamina, steadiness, unfaltering striving, not throwing down desire/burden, taking up the burden, `viriya` `indriya`, `viriya` power |
+| **17** | **`Sati`** (Awareness) | `Sati`, recollecting, bearing in mind, non-superficiality, non-forgetfulness, `sati` `indriya`, `sati` power, `sammāsati` |
+| **18** | **`Samādhi`** (Focus) | Stability of mind, steadfastness, firmness, non-distraction, non-scattering, undistractedness, calm, `samādhi` `indriya`, `samādhi` power, `sammāsamādhi` |
+| **19** | **`Paññā`** (Understanding) | `Paññā` … non-delusion, investigation of `dhamma`s, `sammādiṭṭhi` (right view) |
+| **20** | **‘I will come to know the unknown’** (`anaññātaññassāmītindriya`) | `Paññā` … investigation of `dhamma`s, `sammādiṭṭhi`, `bojjhaṅga`, `magga` factor, for direct realisation of `dhamma`s **unknown, unseen, unattained, uncomprehended, unrealised** |
+| **21** | **Final knowledge** (`aññindriya`) | Same `paññā` … `maggaṅga`, for direct realisation of `dhamma`s **known, seen, attained, comprehended, realised** |
+| **22** | **One who has final knowledge** (`aññātāvindriya`) | Same `paññā` … `maggaṅga`, for direct realisation of `dhamma`s **completely known, seen, attained, comprehended, realised** |
 
-Of these, what is the eye `indriya`? That eye which is sensitivity derived from the four `mahābhūta`s (great components)… even this empty village—this is called “the eye `indriya`”.
-
-Of these, what is the ear `indriya`… the nose `indriya`… the tongue `indriya`… the body `indriya`? That body which is sensitivity derived from the four `mahābhūta`s… even this empty village—this is called “the body `indriya`”.
-
-Of these, what is the mind `indriya`? In one way, the mind `indriya`—associated with `phassa` (contact). In two ways, the mind `indriya`—there is that with a root, there is that without a root. In three ways, the mind `indriya`—there is that which is wholesome, there is that which is unwholesome, there is that which is indeterminate. In four ways, the mind `indriya`—there is that of the sense sphere, there is that of the `rūpa` (form) sphere, there is that of the formless sphere, there is that which is unincluded. In five ways, the mind `indriya`—there is that associated with the pleasure `indriya`, there is that associated with the `dukkha` `indriya`, there is that associated with the gladness `indriya`, there is that associated with the `domanassa` `indriya`, there is that associated with the `upekkhā` `indriya`. In six ways, the mind `indriya`—eye `viññāṇa` (consciousness)… mind `viññāṇa`. Thus, in six ways, is the mind `indriya`.
-
-In seven ways, the mind `indriya`—eye `viññāṇa`… body `viññāṇa`, the mind `dhātu` (component), the mind-consciousness `dhātu`. Thus, in seven ways, is the mind `indriya`.
-
-In eight ways, the mind `indriya`—eye `viññāṇa`… body `viññāṇa` that is accompanied by pleasantness and that is accompanied by `dukkha`, the mind `dhātu`, the mind-consciousness `dhātu`. Thus, in eight ways, is the mind `indriya`.
-
-In nine ways, the mind `indriya`—eye `viññāṇa`… body `viññāṇa`, the mind `dhātu`, the mind-consciousness `dhātu` that is wholesome, that is unwholesome, that is indeterminate. Thus, in nine ways, is the mind `indriya`.
-
-In ten ways, the mind `indriya`—eye `viññāṇa`… body `viññāṇa` that is accompanied by pleasantness and that is accompanied by `dukkha`, the mind `dhātu`, the mind-consciousness `dhātu` that is wholesome, that is unwholesome, that is indeterminate. Thus, in ten ways, is the mind `indriya`… thus, in many ways, is the mind `indriya`. This is called “the mind `indriya`”.
-
-Of these, what is the female `indriya`? That female characteristic, female sign, female deportment, female appearance, femaleness, female state belonging to a woman—this is called “the female `indriya`”.
-
-Of these, what is the male `indriya`? That male characteristic, male sign, male deportment, male appearance, maleness, male state belonging to a man—this is called “the male `indriya`”.
-
-Of these, what is the life `indriya`? The life `indriya` is in two ways—there is the `rūpa` life `indriya`, there is the non-form life `indriya`.
-
-Of these, what is the `rūpa` life `indriya`? That lifespan, persistence, maintenance, keeping going, carriage, continuation, protection, life, life `indriya` of those `dhamma`s (phenomena / mental constructions) consisting in `rūpa`—this is called “the `rūpa` life `indriya`”.
-
-Of these, what is the non-form life `indriya`? That lifespan, persistence, maintenance, keeping going, carriage, continuation, protection, life, life `indriya` of those non-form `dhamma`s—this is called “the non-form life `indriya`”. This is called “the life `indriya`”.
-
-Of these, what is the pleasure `indriya`? That bodily comfort, bodily pleasure, comfortable and pleasant experience born of bodily `phassa`, comfortable and pleasant `vedanā` (feeling) born of bodily `phassa`—this is called “the pleasure `indriya`”.
-
-Of these, what is the `dukkha` `indriya`? That bodily discomfort, bodily `dukkha`, `dukkha` and `dukkha` experience born of bodily `phassa`, `dukkha` and `dukkha` `vedanā` born of bodily `phassa`—this is called “the `dukkha` `indriya`”.
-
-Of these, what is the gladness `indriya`? That `cetasika` (mental) comfort, mental pleasure, comfortable and pleasant experience born of mental `phassa`, comfortable and pleasant `vedanā` born of mental `phassa`—this is called “the gladness `indriya`”.
-
-Of these, what is the `domanassa` `indriya`? That mental discomfort, mental `dukkha`, `dukkha` and `dukkha` experience born of mental `phassa`, `dukkha` and `dukkha` `vedanā` born of mental `phassa`—this is called “the `domanassa` `indriya`”.
-
-Of these, what is the `upekkhā` `indriya`? That mental state which is neither comfortable nor uncomfortable, neither-suffering-nor-pleasant experience born of mental `phassa`, neither-suffering-nor-pleasant `vedanā` born of mental `phassa`—this is called “the `upekkhā` `indriya`”.
-
-Of these, what is the `saddhā` `indriya`? That `saddhā`, trusting, placing reliance, serene clarity, `saddhā`, `saddhā` `indriya`, `saddhā` power—this is called “the `saddhā` `indriya`”.
-
-Of these, what is the `viriya` `indriya`? That mental arousing of `viriya`, exertion, striving, endeavour, effort, zeal, ardour, stamina, steadiness, unfaltering striving, not throwing down the desire, not throwing down the burden, taking up the burden, `viriya`, `viriya` `indriya`, `viriya` power—this is called “the `viriya` `indriya`”.
-
-Of these, what is the `sati` `indriya`? That `sati`, `sati`, recollecting, `sati`, `sati`, bearing in mind, non-superficiality, non-forgetfulness, `sati`, `sati` `indriya`, `sati` power, `sammāsati` (right awareness)—this is called “the `sati` `indriya`”.
-
-Of these, what is the `samādhi` `indriya`? That stability of `citta` (mind), steadfastness, firmness, non-distraction, non-scattering, undistractedness of mind, calm, `samādhi` `indriya`, `samādhi` power, `sammāsamādhi` (right focus)—this is called “the `samādhi` `indriya`”.
-
-Of these, what is the `paññā` `indriya`? That `paññā`, `paññā`… non-delusion, investigation of `dhamma`s, `sammādiṭṭhi` (right view)—this is called “the `paññā` `indriya`”.
-
-Of these, what is the `indriya` of 'I will come to know the unknown'? That `paññā`, `paññā`… non-delusion, investigation of `dhamma`s, `sammādiṭṭhi`, `bojjhaṅga` (factor of awakening) of investigation of `dhamma`s, `magga` (path) factor, included in the path, for the direct realisation of those `dhamma`s that are unknown, unseen, unattained, uncomprehended, unrealised—this is called “the `indriya` of 'I will come to know the unknown'”.
-
-Of these, what is the `indriya` of final knowledge? That `paññā`, `paññā`… non-delusion, investigation of `dhamma`s, `sammādiṭṭhi`, `bojjhaṅga` of investigation of `dhamma`s, `maggaṅga` (path factor), included in the path, for the direct realisation of those `dhamma`s that are known, seen, attained, comprehended, realised—this is called “the `indriya` of final `paññā`”.
-
-Of these, what is the `indriya` of one who has final knowledge? That `paññā`, `paññā`… non-delusion, investigation of `dhamma`s, `sammādiṭṭhi`, `bojjhaṅga` of investigation of `dhamma`s, `maggaṅga`, included in the path, for the direct realisation of those `dhamma`s that are completely known, seen, attained, comprehended, realised—this is called “the `indriya` of one who has final `paññā`”.
-
-The Abhidhamma analysis section.
+*The Abhidhamma analysis section.*
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (219.)
@@ -573,153 +502,56 @@ The Abhidhamma analysis section.
 </TabItem>
 </Tabs>
 
+---
+
 ## 5.2 Pañhāpucchaka (Questioning)
+
+### 5.2.1 Tika — The Twenty-Two Faculties Across All 22 Triads (Units 221–223)
+
+Five standout faculties drive the distinctive splits across the 22 Triads:
+
+```mermaid
+flowchart LR
+    T22["22 Triads (223)"] --> DM["Domanassa (1)<br/>Only strictly unwholesome faculty"]
+    T22 --> JV["Jīvitindriya (1)<br/>Only dual Rūpa + Nāma faculty"]
+    T22 --> L3["3 Lokuttara Faculties<br/>#20 Wholesome/Learner · #21 Path/Fruit<br/>#22 Beyond Learning (Arahant)"]
+    T22 --> R7["7 Physical Indriyas<br/>Strictly indeterminate & objectless"]
+```
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(221.)
-
-Twenty-two `indriya`s (faculty)—the eye `indriya`, the ear `indriya`, the nose `indriya`, the tongue `indriya`, the body `indriya`, the mind `indriya`, the female `indriya`, the male `indriya`, the life `indriya`, the pleasure `indriya`, the `dukkha` `indriya`, the gladness `indriya`, the `domanassa` `indriya`, the `upekkhā` `indriya`, the `saddhā` `indriya`, the `viriya` `indriya`, the `sati` `indriya`, the `samādhi` `indriya`, the `paññā` `indriya`, the `indriya` of 'I will come to know the unknown', the `indriya` of final knowledge, the `indriya` of one who has final knowledge.
-
-(222.)
-
-Of the twenty-two `indriya`s, how many are wholesome, how many are unwholesome, how many are indeterminate… how many are with conflict, how many are without conflict?
-
-#### Triads
-
-(223.)
-
-Ten `indriya`s are indeterminate. The `domanassa` `indriya` is unwholesome. The `indriya` of 'I will come to know the unknown' is wholesome. Four `indriya`s may be wholesome or may be indeterminate. Six `indriya`s may be wholesome, may be unwholesome, or may be indeterminate.
-
-Twelve `indriya`s are indeterminable as “associated with pleasant `vedanā`”, as “associated with `dukkha` `vedanā`”, or as “associated with neither-suffering-nor-pleasant `vedanā`”. Six `indriya`s may be associated with pleasant `vedanā` or may be associated with neither-suffering-nor-pleasant `vedanā`. Three `indriya`s may be associated with pleasant `vedanā`, may be associated with `dukkha` `vedanā`, or may be associated with neither-suffering-nor-pleasant `vedanā`. The life `indriya` may be associated with pleasant `vedanā`, may be associated with `dukkha` `vedanā`, may be associated with neither-suffering-nor-pleasant `vedanā`, or may be indeterminable as “associated with pleasant `vedanā`”, as “associated with `dukkha` `vedanā`”, or as “associated with neither-suffering-nor-pleasant `vedanā`”.
-
-Seven `indriya`s are neither resultant nor of a nature to have a result. Three `indriya`s are resultant. Two `indriya`s are of a nature to have a result. The `indriya` of final knowledge may be resultant or may be of a nature to have a result. Nine `indriya`s may be resultant, may be of a nature to have a result, or may be neither resultant nor of a nature to have a result.
-
-Nine `indriya`s are fuel-taken and subject to `upādāna` (fuel). The `domanassa` `indriya` is not fuel-taken and subject to `upādāna`. Three `indriya`s are neither fuel-taken nor subject to `upādāna`. Nine `indriya`s may be fuel-taken and subject to `upādāna`, may be not fuel-taken and subject to `upādāna`, or may be neither fuel-taken nor subject to `upādāna`.
-
-Nine `indriya`s are not polluted yet subject to pollution. The `domanassa` `indriya` is polluted and subject to pollution. Three `indriya`s are not polluted and not subject to pollution. Three `indriya`s may be not polluted yet subject to pollution, or may be not polluted and not subject to pollution. Six `indriya`s may be polluted and subject to pollution, may be not polluted yet subject to pollution, or may be not polluted and not subject to pollution.
-
-Nine `indriya`s are without directed thought and without sustained thought. The `domanassa` `indriya` is with directed thought and sustained thought. The `upekkhā` `indriya` may be with directed thought and sustained thought, or may be without directed thought and without sustained thought. Eleven `indriya`s may be with directed thought and sustained thought, may be without directed thought and with only sustained thought, or may be without directed thought and without sustained thought.
-
-Eleven `indriya`s are indeterminable as “accompanied by joy”, as “accompanied by pleasantness”, or as “accompanied by `upekkhā`”. The gladness `indriya` may be accompanied by joy, not accompanied by pleasantness, not accompanied by `upekkhā`, or may be indeterminable as “accompanied by joy”. Six `indriya`s may be accompanied by joy, may be accompanied by pleasantness, or may be accompanied by `upekkhā`. Four `indriya`s may be accompanied by joy, may be accompanied by pleasantness, may be accompanied by `upekkhā`, or may be indeterminable as “accompanied by joy”, as “accompanied by pleasantness”, or as “accompanied by `upekkhā`”.
-
-Fifteen `indriya`s are to be abandoned neither by seeing nor by cultivation. The `indriya` of `domanassa` may be to be abandoned by seeing, or may be to be abandoned by cultivation. Six `indriya`s may be to be abandoned by seeing, may be to be abandoned by cultivation, or may be to be abandoned neither by seeing nor by cultivation.
-
-Fifteen `indriya`s have roots to be abandoned neither by seeing nor by cultivation. The `indriya` of `domanassa` may have roots to be abandoned by seeing, or may have roots to be abandoned by cultivation. Six `indriya`s may have roots to be abandoned by seeing, may have roots to be abandoned by cultivation, or may have roots to be abandoned neither by seeing nor by cultivation.
-
-Ten `indriya`s lead neither to accumulation nor to dispersal. The `indriya` of `domanassa` leads to accumulation. The `indriya` of knowing what was unknown leads to dispersal. The `indriya` of final knowledge may lead to dispersal, or may lead neither to accumulation nor to dispersal. Nine `indriya`s may lead to accumulation, may lead to dispersal, or may lead neither to accumulation nor to dispersal.
-
-Ten `indriya`s are neither of a learner nor of one beyond learning. Two `indriya`s are of a learner. The `indriya` of one who has final knowledge is of one beyond learning. Nine `indriya`s may be of a learner, may be of one beyond learning, or may be neither of a learner nor of one beyond learning.
-
-Ten `indriya`s are limited. Three `indriya`s are `appamāṇa` (measureless). Nine `indriya`s may be limited, may be exalted, or may be `appamāṇa`.
-
-Seven `indriya`s are without an object. Two `indriya`s have a limited object. Three `indriya`s have an `appamāṇa` object. The `indriya` of `domanassa` may have a limited object, may have an exalted object, does not have an `appamāṇa` object, or should not be called “having a limited object” or “having an exalted object”. Nine `indriya`s may have a limited object, may have an exalted object, may have an `appamāṇa` object, or should not be called “having a limited object”, “having an exalted object”, or “having an `appamāṇa` object”.
-
-Nine `indriya`s are medium. The `indriya` of `domanassa` is inferior. Three `indriya`s are superior. Three `indriya`s may be medium, or may be superior. Six `indriya`s may be inferior, may be medium, or may be superior.
-
-Ten `indriya`s are not fixed. The `indriya` of knowing what was unknown is fixed in the right way. Four `indriya`s may be fixed in the right way, or may not be fixed. The `indriya` of `domanassa` may be fixed in the wrong way, or may not be fixed. Six `indriya`s may be fixed in the wrong way, may be fixed in the right way, or may not be fixed.
-
-Seven `indriya`s are without an object. Four `indriya`s should not be called “having the `magga` as object”, “having the `magga` as root”, or “having the `magga` as predominant factor”. The `indriya` of knowing what was unknown does not have the `magga` as object, may have the `magga` as root, may have the `magga` as predominant factor, or should not be called “having the `magga` as root” or “having the `magga` as predominant factor”. The `indriya` of final knowledge does not have the `magga` as object, may have the `magga` as root, may have the `magga` as predominant factor, or should not be called “having the `magga` as root” or “having the `magga` as predominant factor”. Nine `indriya`s may have the `magga` as object, may have the `magga` as root, may have the `magga` as predominant factor, or should not be called “having the `magga` as object”, “having the `magga` as root”, or “having the `magga` as predominant factor”.
-
-Ten `indriya`s may be arisen, may be bound to arise, and should not be called “unarisen”. Two `indriya`s may be arisen, may be unarisen, and should not be called “bound to arise”. Ten `indriya`s may be arisen, may be unarisen, or may be bound to arise.
-
-They may be past, may be future, or may be present.
-
-Seven `indriya`s are without an object. Two `indriya`s have a present object. Three `indriya`s should not be called “having a past object”, “having a future object”, or “having a present object”. Ten `indriya`s may have a past object, may have a future object, may have a present object, or should not be called “having a past object”, “having a future object”, or “having a present object”.
-
-They may be internal, may be external, or may be `atta` (self) and external.
-
-Seven `indriya`s are without an object. Three `indriya`s have an external object. Four `indriya`s may have a self object, may have an external object, or may have a self and external object; eight `indriya`s may have a self object, may have an external object, may have a self and external object, or should not be called “having a self object”, “having an external object”, or “having a self and external object”.
-
-Five `indriya`s are invisible and resistant. Seventeen `indriya`s are invisible and non-resistant.
-
-#### Dyads
-
-##### 5.2.2.1 Hetugocchaka
-
-(224.)
-
-Four `indriya`s are roots. Eighteen `indriya`s are not roots. Seven `indriya`s are with roots. Nine `indriya`s are without roots. Six `indriya`s may be with roots, or may be without roots. Seven `indriya`s are associated with roots. Nine `indriya`s are dissociated from roots. Six `indriya`s may be associated with roots, or may be dissociated from roots. Four `indriya`s are both roots and with roots. Nine `indriya`s should not be called “both roots and with roots” or “with roots and not roots”. Three `indriya`s should not be called “both roots and with roots”. They are with roots and not roots. Six `indriya`s should not be called “both roots and with roots”; they may be with roots and not roots, or should not be called “with roots and not roots”.
-
-Four `indriya`s are both roots and associated with roots. Nine `indriya`s should not be called “both roots and associated with roots” or “associated with roots and not roots”. Three `indriya`s should not be called “both roots and associated with roots”; they are associated with roots and not roots. Six `indriya`s should not be called “both roots and associated with roots”; they may be associated with roots and not roots, or should not be called “associated with roots and not roots”.
-
-Nine `indriya`s are not roots and without roots. Three `indriya`s are not roots and with roots. Four `indriya`s should not be called “not roots and with roots” or “not roots and without roots”. Six `indriya`s may be not roots and with roots, or may be not roots and without roots.
-
-##### Lesser intermediate dyads
-
-They are caused. They are `saṅkhata` (mental construction). They are invisible. Five `indriya`s are resistant. Seventeen `indriya`s are non-resistant. Seven `indriya`s are `rūpa`. Fourteen `indriya`s are formless. The life `indriya` may be `rūpa`, or may be formless. Ten `indriya`s are `lokiya` (of the world). Three `indriya`s are `lokuttara` (beyond the world). Nine `indriya`s may be `lokiya`, or may be `lokuttara`; they are cognisable in one way, and not cognisable in another way.
-
-##### Defilement cluster
-
-They are not `āsava`s (defilements). Ten `indriya`s are subject to defilements. Three `indriya`s are not subject to defilements. Nine `indriya`s may be subject to defilements, or may be not subject to defilements. Fifteen `indriya`s are dissociated from defilements. The `indriya` of `domanassa` is associated with defilements. Six `indriya`s may be associated with defilements, or may be dissociated from defilements. Ten `indriya`s should not be called “both defilements and subject to defilements”; they are subject to defilements and not defilements. Three `indriya`s should not be called “both defilements and subject to defilements” or “subject to defilements and not defilements”. Nine `indriya`s should not be called “both defilements and subject to defilements”; they may be subject to defilements and not defilements, or should not be called “subject to defilements and not defilements”.
-
-Fifteen `indriya`s should not be called “both defilements and associated with defilements” or “associated with defilements and not defilements”. The `indriya` of `domanassa` should not be called “both a defilement and associated with defilements”; it is associated with defilements and not a defilement. Six `indriya`s should not be called “both defilements and associated with defilements”; they may be associated with defilements and not defilements, or should not be called “associated with defilements and not defilements”. Nine `indriya`s are dissociated from defilements and subject to defilements. Three `indriya`s are dissociated from defilements and not subject to defilements. The `indriya` of `domanassa` should not be called “dissociated from defilements and subject to defilements” or “dissociated from defilements and not subject to defilements”. Three `indriya`s may be dissociated from defilements and subject to defilements, or may be dissociated from defilements and not subject to defilements. Six `indriya`s may be dissociated from defilements and subject to defilements, may be dissociated from defilements and not subject to defilements, or should not be called “dissociated from defilements and subject to defilements” or “dissociated from defilements and not subject to defilements”.
-
-##### Bond cluster
-
-They are not `saññojana`s (bonds). Ten `indriya`s are subject to `saññojana`s. Three `indriya`s are not subject to `saññojana`s. Nine `indriya`s may be subject to `saññojana`s, or may be not subject to `saññojana`s. Fifteen `indriya`s are dissociated from `saññojana`s. The `indriya` of `domanassa` is associated with `saññojana`s. Six `indriya`s may be associated with `saññojana`s, or may be dissociated from `saññojana`s. Ten `indriya`s should not be called “both `saññojana`s and subject to `saññojana`s”; they are subject to `saññojana`s and not `saññojana`s. Three `indriya`s should not be called “both `saññojana`s and subject to `saññojana`s” or “subject to `saññojana`s and not `saññojana`s”. Nine `indriya`s should not be called “both `saññojana`s and subject to `saññojana`s”; they may be subject to `saññojana`s and not `saññojana`s, or should not be called “subject to `saññojana`s and not `saññojana`s”.
-
-Fifteen `indriya`s should not be called “both `saññojana`s and associated with `saññojana`s” or “associated with `saññojana`s and not `saññojana`s”. The `indriya` of `domanassa` should not be called “both a `saññojana` and associated with `saññojana`s”; it is associated with `saññojana`s and not a `saññojana`. Six `indriya`s should not be called “both `saññojana`s and associated with `saññojana`s”; they may be associated with `saññojana`s and not `saññojana`s, or should not be called “associated with `saññojana`s and not `saññojana`s”.
-
-Nine `indriya`s are dissociated from `saññojana`s and subject to `saññojana`s. Three `indriya`s are dissociated from `saññojana`s and not subject to `saññojana`s. The `indriya` of `domanassa` should not be spoken of either as “dissociated from `saññojana`s and subject to `saññojana`s” or as “dissociated from `saññojana`s and not subject to `saññojana`s”. Three `indriya`s may be dissociated from `saññojana`s and subject to `saññojana`s, or dissociated from `saññojana`s and not subject to `saññojana`s. Six `indriya`s may be dissociated from `saññojana`s and subject to `saññojana`s, or dissociated from `saññojana`s and not subject to `saññojana`s, or they should not be spoken of either as “dissociated from `saññojana`s and subject to `saññojana`s” or as “dissociated from `saññojana`s and not subject to `saññojana`s”.
-
-##### 5.2.2.5 Ganthagocchaka
-
-None are knots. Ten `indriya`s are subject to knots. Three `indriya`s are not subject to knots. Nine `indriya`s may be subject to knots or not subject to knots. Fifteen `indriya`s are dissociated from knots. The `indriya` of `domanassa` is associated with knots. Six `indriya`s may be associated with knots or dissociated from knots. Ten `indriya`s should not be spoken of as “both knots and subject to knots”, but are subject to knots and not knots. Three `indriya`s should not be spoken of either as “both knots and subject to knots” or as “subject to knots and not knots”. Nine `indriya`s should not be spoken of as “both knots and subject to knots”; they may be subject to knots and not knots, or they should not be spoken of as “subject to knots and not knots”.
-
-Fifteen `indriya`s should not be spoken of either as “both knots and associated with knots” or as “associated with knots and not knots”. The `indriya` of `domanassa` should not be spoken of as “both a knot and associated with knots”, but is associated with knots and not a knot. Six `indriya`s should not be spoken of as “both knots and associated with knots”; they may be associated with knots and not knots, or they should not be spoken of as “associated with knots and not knots”.
-
-Nine `indriya`s are dissociated from knots and subject to knots. Three `indriya`s are dissociated from knots and not subject to knots. The `indriya` of `domanassa` should not be spoken of either as “dissociated from knots and subject to knots” or as “dissociated from knots and not subject to knots”. Three `indriya`s may be dissociated from knots and subject to knots, or dissociated from knots and not subject to knots. Six `indriya`s may be dissociated from knots and subject to knots, or dissociated from knots and not subject to knots, or they should not be spoken of either as “dissociated from knots and subject to knots” or as “dissociated from knots and not subject to knots”.
-
-##### Flood, Yoke, and Hindrance Clusters
-
-None are `ogha`s (floods) … none are `yoga`s (yokes) … none are `nīvaraṇa`s (hindrances). Ten `indriya`s are subject to `nīvaraṇa`s. Three `indriya`s are not subject to `nīvaraṇa`s. Nine `indriya`s may be subject to `nīvaraṇa`s or not subject to `nīvaraṇa`s. Fifteen `indriya`s are dissociated from `nīvaraṇa`s. The `indriya` of `domanassa` is associated with `nīvaraṇa`s. Six `indriya`s may be associated with `nīvaraṇa`s or dissociated from `nīvaraṇa`s. Ten `indriya`s should not be spoken of as “both `nīvaraṇa`s and subject to `nīvaraṇa`s”, but are subject to `nīvaraṇa`s and not `nīvaraṇa`s. Three `indriya`s should not be spoken of either as “both `nīvaraṇa`s and subject to `nīvaraṇa`s” or as “subject to `nīvaraṇa`s and not `nīvaraṇa`s”. Nine `indriya`s should not be spoken of as “both `nīvaraṇa`s and subject to `nīvaraṇa`s”; they may be subject to `nīvaraṇa`s and not `nīvaraṇa`s, or they should not be spoken of as “subject to `nīvaraṇa`s and not `nīvaraṇa`s”.
-
-Fifteen `indriya`s should not be spoken of either as “both `nīvaraṇa`s and associated with `nīvaraṇa`s” or as “associated with `nīvaraṇa`s and not `nīvaraṇa`s”. The `indriya` of `domanassa` should not be spoken of as “both a `nīvaraṇa` and associated with `nīvaraṇa`s”, but is associated with `nīvaraṇa`s and not a `nīvaraṇa`. Six `indriya`s should not be spoken of as “both `nīvaraṇa`s and associated with `nīvaraṇa`s”; they may be associated with `nīvaraṇa`s and not `nīvaraṇa`s, or they should not be spoken of as “associated with `nīvaraṇa`s and not `nīvaraṇa`s”.
-
-Nine `indriya`s are dissociated from `nīvaraṇa`s and subject to `nīvaraṇa`s. Three `indriya`s are dissociated from `nīvaraṇa`s and not subject to `nīvaraṇa`s. The `indriya` of `domanassa` should not be spoken of either as “dissociated from `nīvaraṇa`s and subject to `nīvaraṇa`s” or as “dissociated from `nīvaraṇa`s and not subject to `nīvaraṇa`s”. Three `indriya`s may be dissociated from `nīvaraṇa`s and subject to `nīvaraṇa`s, or dissociated from `nīvaraṇa`s and not subject to `nīvaraṇa`s. Six `indriya`s may be dissociated from `nīvaraṇa`s and subject to `nīvaraṇa`s, or dissociated from `nīvaraṇa`s and not subject to `nīvaraṇa`s, or they should not be spoken of either as “dissociated from `nīvaraṇa`s and subject to `nīvaraṇa`s” or as “dissociated from `nīvaraṇa`s and not subject to `nīvaraṇa`s”.
-
-##### Misapprehension Cluster
-
-None are `parāmāsa`s (misapprehensions). Ten `indriya`s are subject to `parāmāsa`. Three `indriya`s are not subject to `parāmāsa`. Nine `indriya`s may be subject to `parāmāsa` or not subject to `parāmāsa`. Sixteen `indriya`s are dissociated from `parāmāsa`s. Six `indriya`s may be associated with `parāmāsa`s or dissociated from `parāmāsa`s. Ten `indriya`s should not be spoken of as “both `parāmāsa`s and subject to `parāmāsa`”, but are subject to `parāmāsa` and not `parāmāsa`s. Three `indriya`s should not be spoken of either as “both `parāmāsa`s and subject to `parāmāsa`” or as “subject to `parāmāsa` and not `parāmāsa`s”. Nine `indriya`s should not be spoken of as “both `parāmāsa`s and subject to `parāmāsa`”; they may be subject to `parāmāsa` and not `parāmāsa`s, or they should not be spoken of as “subject to `parāmāsa` and not `parāmāsa`s”. Ten `indriya`s are dissociated from `parāmāsa`s and subject to `parāmāsa`. Three `indriya`s are dissociated from `parāmāsa`s and not subject to `parāmāsa`. Three `indriya`s may be dissociated from `parāmāsa`s and subject to `parāmāsa`, or dissociated from `parāmāsa`s and not subject to `parāmāsa`. Six `indriya`s may be dissociated from `parāmāsa`s and subject to `parāmāsa`, or dissociated from `parāmāsa`s and not subject to `parāmāsa`, or they should not be spoken of either as “dissociated from `parāmāsa`s and subject to `parāmāsa`” or as “dissociated from `parāmāsa`s and not subject to `parāmāsa`”.
-
-##### 5.2.2.10 Mahantaraduka
-
-Seven `indriya`s are without an object. Fourteen `indriya`s are with an object. The life `indriya` may be with an object or without an object. Twenty-one `indriya`s are not mind. The mind `indriya` is mind. Thirteen `indriya`s are `cetasika`s. Eight `indriya`s are not `cetasika`s. The life `indriya` may be a `cetasika` or not a `cetasika`. Thirteen `indriya`s are associated with mind. Seven `indriya`s are dissociated from mind. The life `indriya` may be associated with mind or dissociated from mind. The mind `indriya` should not be spoken of either as “associated with mind” or as “dissociated from mind”.
-
-Thirteen `indriya`s are connected with mind. Seven `indriya`s are disconnected from mind. The life `indriya` may be connected with mind or disconnected from mind. The mind `indriya` should not be spoken of either as “connected with mind” or as “disconnected from mind”. Thirteen `indriya`s are originated by mind. Eight `indriya`s are not originated by mind. The life `indriya` may be originated by mind or not originated by mind.
-
-Thirteen `indriya`s arise together with mind. Eight `indriya`s do not arise together with mind. The life `indriya` may arise together with mind or not arise together with mind. Thirteen `indriya`s follow along with mind. Eight `indriya`s do not follow along with mind. The life `indriya` may follow along with mind or not follow along with mind.
-
-Thirteen `indriya`s are connected with and originated by mind. Eight `indriya`s are not connected with and originated by mind. The life `indriya` may be connected with and originated by mind, or not connected with and originated by mind. Thirteen `indriya`s are connected with, originated by, and arising together with mind. Eight `indriya`s are not connected with, originated by, and arising together with mind. The life `indriya` may be connected with, originated by, and arising together with mind, or not connected with, originated by, and arising together with mind. Thirteen `indriya`s are connected with, originated by, and following along with mind. Eight `indriya`s are not connected with, originated by, and following along with mind. The life `indriya` may be connected with, originated by, and following along with mind, or not connected with, originated by, and following along with mind.
-
-##### Fuel Cluster
-
-Six `indriya`s are internal. Sixteen `indriya`s are external. Seven `indriya`s are derived. Fourteen `indriya`s are not derived. The life `indriya` may be derived or not derived. Nine `indriya`s are fuel-taken. Four `indriya`s are not fuel-taken. Nine `indriya`s may be fuel-taken or not fuel-taken.
-
-##### 5.2.2.12 Kilesagocchaka
-
-None are `upādāna`. Ten `indriya`s are subject to `upādāna`. Three `indriya`s are not subject to `upādāna`. Nine `indriya`s may be subject to `upādāna` or not subject to `upādāna`. Sixteen `indriya`s are dissociated from `upādāna`. Six `indriya`s may be associated with `upādāna` or dissociated from `upādāna`. Ten `indriya`s should not be spoken of as “both `upādāna` and subject to `upādāna`”, but are subject to `upādāna` and not `upādāna`. Three `indriya`s should not be spoken of either as “both `upādāna` and subject to `upādāna`” or as “subject to `upādāna` and not `upādāna`”. Nine `indriya`s should not be spoken of as “both `upādāna` and subject to `upādāna`”; they may be subject to `upādāna` and not `upādāna`. Ten `indriya`s may be subject to `upādāna` and not `upādāna`, or they should not be spoken of as “subject to `upādāna` and not `upādāna`”.
-
-Sixteen `indriya`s should not be spoken of either as “both `upādāna` and associated with `upādāna`” or as “associated with `upādāna` and not `upādāna`”. Six `indriya`s should not be spoken of as “both `upādāna` and associated with `upādāna`”; they may be associated with `upādāna` and not `upādāna`, or they should not be spoken of as “associated with `upādāna` and not `upādāna`”. Ten `indriya`s are dissociated from `upādāna` and subject to `upādāna`. Three `indriya`s are dissociated from `upādāna` and not subject to `upādāna`. Three `indriya`s may be dissociated from `upādāna` and subject to `upādāna`, or dissociated from `upādāna` and not subject to `upādāna`. Six `indriya`s may be dissociated from `upādāna` and subject to `upādāna`, or dissociated from `upādāna` and not subject to `upādāna`, or they should not be spoken of either as “dissociated from `upādāna` and subject to `upādāna`” or as “dissociated from `upādāna` and not subject to `upādāna`”.
-
-##### Final Dyads
-
-None are pollutions. Ten `indriya`s are subject to pollution. Three `indriya`s are not subject to pollution. Nine `indriya`s may be subject to pollution or not subject to pollution. Fifteen `indriya`s are unpolluted. The `indriya` of `domanassa` is polluted. Six `indriya`s may be polluted, or they may be unpolluted. Fifteen `indriya`s are dissociated from pollution. The `indriya` of distress is associated with pollution. Six `indriya`s may be associated with pollution, or they may be dissociated from pollution. Ten `indriya`s should not be called “both pollution and subject to pollution”; they are subject to pollution but not pollution. Three `indriya`s should not be called either “both pollution and subject to pollution” or “subject to pollution but not pollution”. Nine `indriya`s should not be called “both pollution and subject to pollution”; they may be subject to pollution but not pollution, or they should not be called “subject to pollution but not pollution”.
-
-Fifteen `indriya`s should not be called either “both pollution and polluted” or “polluted but not pollution”. The `indriya` of distress should not be called “both pollution and polluted”; it is polluted but not pollution. Six `indriya`s should not be called “both pollution and polluted”; they may be polluted but not pollution, or they should not be called “polluted but not pollution”.
-
-Fifteen `indriya`s should not be called either “both pollution and associated with pollution” or “associated with pollution but not pollution”. The `indriya` of distress should not be called “both pollution and associated with pollution”; it is associated with pollution but not pollution. Six `indriya`s should not be called “both pollution and associated with pollution”; they may be associated with pollution but not pollution, or they should not be called “associated with pollution but not pollution”. Nine `indriya`s are dissociated from pollution and subject to pollution. Three `indriya`s are dissociated from pollution and not subject to pollution. The `indriya` of distress should not be called either “dissociated from pollution and subject to pollution” or “dissociated from pollution and not subject to pollution”. Three `indriya`s may be dissociated from pollution and subject to pollution, or dissociated from pollution and not subject to pollution. Six `indriya`s may be dissociated from pollution and subject to pollution, or dissociated from pollution and not subject to pollution, or they should not be called either “dissociated from pollution and subject to pollution” or “dissociated from pollution and not subject to pollution”.
-
-Fifteen `indriya`s are not to be abandoned by seeing. Seven `indriya`s may be to be abandoned by seeing, or they may be not to be abandoned by seeing. Fifteen `indriya`s are not to be abandoned by cultivation. Seven `indriya`s may be to be abandoned by cultivation, or they may be not to be abandoned by cultivation. Fifteen `indriya`s do not have a root to be abandoned by seeing. Seven `indriya`s may have a root to be abandoned by seeing, or they may not have a root to be abandoned by seeing. Fifteen `indriya`s do not have a root to be abandoned by cultivation. Seven `indriya`s may have a root to be abandoned by cultivation, or they may not have a root to be abandoned by cultivation.
-
-Nine `indriya`s are without initial application. The `indriya` of distress is with initial application. Twelve `indriya`s may be with initial application, or they may be without initial application. Nine `indriya`s are without sustained application. The `indriya` of distress is with sustained application. Twelve `indriya`s may be with sustained application, or they may be without sustained application. Eleven `indriya`s are without joy. Eleven `indriya`s may be with joy, or they may be without joy. Eleven `indriya`s are not accompanied by joy. Eleven `indriya`s may be accompanied by joy, or they may not be accompanied by joy. Twelve `indriya`s are not accompanied by pleasure. Ten `indriya`s may be accompanied by pleasure, or they may not be accompanied by pleasure. Twelve `indriya`s are not accompanied by `upekkhā`. Ten `indriya`s may be accompanied by `upekkhā`, or they may not be accompanied by `upekkhā`.
-
-Ten `indriya`s are sensory-sphere. Three `indriya`s are not sensory-sphere. Nine `indriya`s may be sensory-sphere, or they may not be sensory-sphere. Thirteen `indriya`s are not form-sphere. Nine `indriya`s may be form-sphere, or they may not be form-sphere. Fourteen `indriya`s are not formless-sphere. Eight `indriya`s may be formless-sphere, or they may not be formless-sphere. Ten `indriya`s are included. Three `indriya`s are unincluded. Nine `indriya`s may be included, or they may be unincluded. Eleven `indriya`s are not leading out. The `indriya` of “I shall know the unknown” is leading out. Ten `indriya`s may be leading out, or they may not be leading out. Ten `indriya`s are unfixed. The `indriya` of “I shall know the unknown” is fixed. Eleven `indriya`s may be fixed, or they may be unfixed. Ten `indriya`s are surpassed. Three `indriya`s are unsurpassed. Nine `indriya`s may be surpassed, or they may be unsurpassed. Fifteen `indriya`s are without conflict. The `indriya` of distress is with conflict. Six `indriya`s may be with conflict, or they may be without conflict.
-
-Section of Questions.
-
-The Analysis of the `indriya`s is concluded.
+(221.) Twenty-two `indriya`s: eye through the `indriya` of one who has final knowledge.
+
+(222.) **Opening Question**: Of the twenty-two `indriya`s, how many are wholesome, how many unwholesome, how many indeterminate … how many with conflict, how many without conflict?
+
+#### (223.) Complete 22-Triad × 22-Faculty Matrix
+
+*Abbreviation: **N/A** = `na vattabba` (“indeterminable / should not be called”). Every row sums to all 22 faculties.*
+
+| Triad (`Tika`) | Fixed / Univalent Faculties | Variable & **N/A** Faculties |
+| :--- | :--- | :--- |
+| **1. `Kusala`** | **10** indeterminate; **`Domanassa`** unwholesome; **#20** *(I-will-know)* wholesome | **4** wholesome or indeterminate; **6** wholesome, unwholesome, or indeterminate |
+| **2. `Vedanā`** | **12** **N/A** (all 3) *(7 `rūpa` + 5 feelings)* | **6** pleasant or neutral; **3** all 3; **`Jīvitindriya`** all 3 **or N/A** (all 3) |
+| **3. `Vipāka`** | **7** neither; **3** resultant; **2** result-producing | **#21** *(final knowledge)* resultant or result-producing; **9** all 3 |
+| **4. `Upādinna`** | **9** fuel-taken & liable; **`Domanassa`** not fuel-taken & liable; **3** neither | **9** fuel-taken & liable, not fuel-taken & liable, or neither |
+| **5. `Saṁkiliṭṭha`** | **9** unpolluted & liable; **`Domanassa`** polluted & liable; **3** unpolluted & not liable | **3** unpolluted & liable or neither; **6** all 3 |
+| **6. `Vitakka`** | **9** without both; **`Domanassa`** with both | **`Upekkhā`** with both or without both; **11** all 3 modes |
+| **7. `Pīti`** | **11** **N/A** (all 3) | **Gladness** joy, not pleasure, not `upekkhā`, or **N/A** (joy); **6** all 3; **4** all 3 **or N/A** (all 3) |
+| **8. `Dassana`** | **15** neither by seeing nor cultivation | **`Domanassa`** by seeing or cultivation; **6** seeing, cultivation, or neither |
+| **9. `Dassanahetuka`** | **15** roots neither by seeing nor cultivation | **`Domanassa`** roots by seeing or cultivation; **6** all 3 |
+| **10. `Ācayagāmi`** | **10** neither; **`Domanassa`** accumulation; **#20** dispersal | **#21** dispersal or neither; **9** all 3 |
+| **11. `Sekkha`** | **10** neither; **2** learner; **#22** *(one who has final knowledge)* one beyond learning | **9** learner, one beyond learning, or neither |
+| **12. `Paritta`** | **10** limited; **3** `appamāṇa` (measureless) | **9** limited, exalted, or `appamāṇa` |
+| **13. `Parittārammaṇa`** | **7** objectless; **2** limited obj.; **3** `appamāṇa` obj. | **`Domanassa`** limited, exalted (not `appamāṇa`), or **N/A** (2); **9** all 3 **or N/A** (3) |
+| **14. `Hīna`** | **9** medium; **`Domanassa`** inferior; **3** superior | **3** medium or superior; **6** inferior, medium, or superior |
+| **15. `Micchatta`** | **10** unfixed; **#20** fixed in rightness | **4** fixed in rightness or unfixed; **`Domanassa`** fixed in wrongness or unfixed; **6** all 3 |
+| **16. `Maggārammaṇa`** | **7** objectless; **4** **N/A** (all 3) | **#20 & #21** *(each)*: not object; `magga`-root, `magga`-dominant, or **N/A** (root/dominant); **9** all 3 **or N/A** (3) |
+| **17. `Uppanna`** | **10** arisen or bound to arise (**N/A** unarisen); **2** arisen or unarisen (**N/A** bound) | **10** arisen, unarisen, or bound to arise |
+| **18. `Atīta`** | All **22**: past, future, or present | — |
+| **19. `Atītārammaṇa`** | **7** objectless; **2** present object; **3** **N/A** (all 3) | **10** past, future, present object, **or N/A** (3) |
+| **20. `Ajjhatta`** | All **22**: internal, external, or both | — |
+| **21. `Ajjhattārammaṇa`** | **7** objectless; **3** external object | **4** self, external, or both object; **8** all 3 **or N/A** (3) |
+| **22. `Sanidassana`** | **5** invisible & resistant; **17** invisible & non-resistant | — |
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (221.)
@@ -777,94 +609,6 @@ The Analysis of the `indriya`s is concluded.
 908\. Sattindriyā anārammaṇā. Tīṇindriyā bahiddhārammaṇā. Cattārindriyā siyā ajjhattārammaṇā, siyā bahiddhārammaṇā, siyā ajjhattabahiddhārammaṇā, aṭṭhindriyā siyā ajjhattārammaṇā, siyā bahiddhārammaṇā, siyā ajjhattabahiddhārammaṇā, siyā na vattabbā— “ajjhattārammaṇā”tipi, “bahiddhārammaṇā”tipi, “ajjhattabahiddhārammaṇā”tipi. (21)
 
 909\. Pañcindriyā anidassanasappaṭighā. Sattarasindriyā anidassanaappaṭighā. (22)
-
-#### 5.2.2 Duka
-
-##### 5.2.2.1 Hetugocchaka
-
-(224.)
-
-910\. Cattārindriyā hetū. Aṭṭhārasindriyā na hetū. Sattindriyā sahetukā. Navindriyā ahetukā. Cha indriyā siyā sahetukā, siyā ahetukā. Sattindriyā hetusampayuttā. Navindriyā hetuvippayuttā. Cha indriyā siyā hetusampayuttā, siyā hetuvippayuttā. Cattārindriyā hetū ceva sahetukā ca. Navindriyā na vattabbā— “hetū ceva sahetukā cā”tipi, “sahetukā ceva na ca hetū”tipi. Tīṇindriyā na vattabbā— “hetū ceva sahetukā cā”ti. Sahetukā ceva na ca hetū. Cha indriyā na vattabbā— “hetū ceva sahetukā cā”ti, siyā sahetukā ceva na ca hetū, siyā na vattabbā— “sahetukā ceva na ca hetū”ti.
-
-911\. Cattārindriyā hetū ceva hetusampayuttā ca. Navindriyā na vattabbā— “hetū ceva hetusampayuttā cā”tipi, “hetusampayuttā ceva na ca hetū”tipi. Tīṇindriyā na vattabbā— “hetū ceva hetusampayuttā cā”ti, hetusampayuttā ceva na ca hetū. Cha indriyā na vattabbā— “hetū ceva hetusampayuttā cā”ti, siyā hetusampayuttā ceva na ca hetū, siyā na vattabbā— “hetusampayuttā ceva na ca hetū”ti.
-
-912\. Navindriyā na hetū ahetukā. Tīṇindriyā na hetū sahetukā. Cattārindriyā na vattabbā— “na hetū sahetukā”tipi, “na hetū ahetukā”tipi. Cha indriyā siyā na hetū sahetukā, siyā na hetū ahetukā.
-
-##### 5.2.2.2 Cūḷantaraduka
-
-913\. Sappaccayā. Saṅkhatā. Anidassanā. Pañcindriyā sappaṭighā. Sattarasindriyā appaṭighā. Sattindriyā rūpā. Cuddasindriyā arūpā. Jīvitindriyaṁ siyā rūpaṁ, siyā arūpaṁ. Dasindriyā lokiyā. Tīṇindriyā lokuttarā. Navindriyā siyā lokiyā, siyā lokuttarā; kenaci viññeyyā, kenaci na viññeyyā.
-
-##### 5.2.2.3 Āsavagocchaka
-
-914\. No āsavā. Dasindriyā sāsavā. Tīṇindriyā anāsavā. Navindriyā siyā sāsavā, siyā anāsavā. Pannarasindriyā āsavavippayuttā. Domanassindriyaṁ āsavasampayuttaṁ. Cha indriyā siyā āsavasampayuttā, siyā āsavavippayuttā. Dasindriyā na vattabbā— “āsavā ceva sāsavā cā”ti, sāsavā ceva no ca āsavā. Tīṇindriyā na vattabbā— “āsavā ceva sāsavā cā”tipi, “sāsavā ceva no ca āsavā”tipi. Navindriyā na vattabbā— “āsavā ceva sāsavā cā”ti, siyā sāsavā ceva no ca āsavā, siyā na vattabbā— “sāsavā ceva no ca āsavā”ti.
-
-915\. Pannarasindriyā na vattabbā— “āsavā ceva āsavasampayuttā cā”tipi, “āsavasampayuttā ceva no ca āsavā”tipi. Domanassindriyaṁ na vattabbaṁ— “āsavo ceva āsavasampayuttañcā”ti, āsavasampayuttañceva no ca āsavo. Cha indriyā na vattabbā— “āsavā ceva āsavasampayuttā cā”ti, siyā āsavasampayuttā ceva no ca āsavā, siyā na vattabbā— “āsavasampayuttā ceva no ca āsavā”ti. Navindriyā āsavavippayuttasāsavā. Tīṇindriyā āsavavippayuttaanāsavā. Domanassindriyaṁ na vattabbaṁ— “āsavavippayuttasāsavan”tipi, “āsavavippayuttaanāsavan”tipi. Tīṇindriyā siyā āsavavippayuttasāsavā, siyā āsavavippayuttaanāsavā. Cha indriyā siyā āsavavippayuttasāsavā, siyā āsavavippayuttaanāsavā, siyā na vattabbā— “āsavavippayuttasāsavā”tipi, “āsavavippayuttaanāsavā”tipi.
-
-##### 5.2.2.4 Saṃyojanagocchaka
-
-916\. No saṁyojanā. Dasindriyā saṁyojaniyā. Tīṇindriyā asaṁyojaniyā. Navindriyā siyā saṁyojaniyā, siyā asaṁyojaniyā. Pannarasindriyā saṁyojanavippayuttā. Domanassindriyaṁ saṁyojanasampayuttaṁ. Cha indriyā siyā saṁyojanasampayuttā, siyā saṁyojanavippayuttā. Dasindriyā na vattabbā— “saṁyojanā ceva saṁyojaniyā cā”ti, saṁyojaniyā ceva no ca saṁyojanā. Tīṇindriyā na vattabbā— “saṁyojanā ceva saṁyojaniyā cā”tipi, “saṁyojaniyā ceva no ca saṁyojanā”tipi. Navindriyā na vattabbā— “saṁyojanā ceva saṁyojaniyā cā”ti, siyā saṁyojaniyā ceva no ca saṁyojanā, siyā na vattabbā— “saṁyojaniyā ceva no ca saṁyojanā”ti.
-
-917\. Pannarasindriyā na vattabbā— “saṁyojanā ceva saṁyojanasampayuttā cā”tipi, “saṁyojanasampayuttā ceva no ca saṁyojanā”tipi. Domanassindriyaṁ na vattabbaṁ— “saṁyojanañceva saṁyojanasampayuttañcā”ti, saṁyojanasampayuttañceva no ca saṁyojanaṁ. Cha indriyā na vattabbā— “saṁyojanā ceva saṁyojanasampayuttā cā”ti, siyā saṁyojanasampayuttā ceva no ca saṁyojanā, siyā na vattabbā— “saṁyojanasampayuttā ceva no ca saṁyojanā”ti.
-
-918\. Navindriyā saṁyojanavippayuttasaṁyojaniyā. Tīṇindriyā saṁyojanavippayuttaasaṁyojaniyā. Domanassindriyaṁ na vattabbaṁ— “saṁyojanavippayuttasaṁyojaniyan”tipi, “saṁyojanavippayuttaasaṁyojaniyan”tipi. Tīṇindriyā siyā saṁyojanavippayuttasaṁyojaniyā, siyā saṁyojanavippayuttaasaṁyojaniyā. Cha indriyā siyā saṁyojanavippayuttasaṁyojaniyā, siyā saṁyojanavippayuttaasaṁyojaniyā, siyā na vattabbā— “saṁyojanavippayuttasaṁyojaniyā”tipi, “saṁyojanavippayuttaasaṁyojaniyā”tipi.
-
-##### 5.2.2.5 Ganthagocchaka
-
-919\. No ganthā. Dasindriyā ganthaniyā. Tīṇindriyā aganthaniyā. Navindriyā siyā ganthaniyā, siyā aganthaniyā. Pannarasindriyā ganthavippayuttā. Domanassindriyaṁ ganthasampayuttaṁ. Cha indriyā siyā ganthasampayuttā, siyā ganthavippayuttā. Dasindriyā na vattabbā— “ganthā ceva ganthaniyā cā”ti, ganthaniyā ceva no ca ganthā. Tīṇindriyā na vattabbā— “ganthā ceva ganthaniyā cā”tipi, “ganthaniyā ceva no ca ganthā”tipi. Navindriyā na vattabbā— “ganthā ceva ganthaniyā cā”ti, siyā ganthaniyā ceva no ca ganthā, siyā na vattabbā— “ganthaniyā ceva no ca ganthā”ti.
-
-920\. Pannarasindriyā na vattabbā— “ganthā ceva ganthasampayuttā cā”tipi, “ganthasampayuttā ceva no ca ganthā”tipi. Domanassindriyaṁ na vattabbaṁ— “gantho ceva ganthasampayuttañcā”ti, ganthasampayuttañceva no ca gantho. Cha indriyā na vattabbā— “ganthā ceva ganthasampayuttā cā”ti, siyā ganthasampayuttā ceva no ca ganthā, siyā na vattabbā— “ganthasampayuttā ceva no ca ganthā”ti.
-
-921\. Navindriyā ganthavippayuttaganthaniyā. Tīṇindriyā ganthavippayuttaaganthaniyā. Domanassindriyaṁ na vattabbaṁ— “ganthavippayuttaganthaniyan”tipi, “ganthavippayuttaaganthaniyan”tipi. Tīṇindriyā siyā ganthavippayuttaganthaniyā, siyā ganthavippayuttaaganthaniyā. Cha indriyā siyā ganthavippayuttaganthaniyā, siyā ganthavippayuttaaganthaniyā, siyā na vattabbā— “ganthavippayuttaganthaniyā”tipi, “ganthavippayuttaaganthaniyā”tipi.
-
-##### 5.2.2.6--8 Oghayoganīvaraṇagocchaka
-
-922\. No oghā…pe… no yogā…pe… no nīvaraṇā. Dasindriyā nīvaraṇiyā. Tīṇindriyā anīvaraṇiyā. Navindriyā siyā nīvaraṇiyā, siyā anīvaraṇiyā. Pannarasindriyā nīvaraṇavippayuttā. Domanassindriyaṁ nīvaraṇasampayuttaṁ. Cha indriyā siyā nīvaraṇasampayuttā, siyā nīvaraṇavippayuttā. Dasindriyā na vattabbā— “nīvaraṇā ceva nīvaraṇiyā cā”ti, nīvaraṇiyā ceva no ca nīvaraṇā. Tīṇindriyā na vattabbā— “nīvaraṇā ceva nīvaraṇiyā cā”tipi, “nīvaraṇiyā ceva no ca nīvaraṇā”tipi. Navindriyā na vattabbā— “nīvaraṇā ceva nīvaraṇiyā cā”ti, siyā nīvaraṇiyā ceva no ca nīvaraṇā, siyā na vattabbā— “nīvaraṇiyā ceva no ca nīvaraṇā”ti.
-
-923\. Pannarasindriyā na vattabbā— “nīvaraṇā ceva nīvaraṇasampayuttā cā”tipi, “nīvaraṇasampayuttā ceva no ca nīvaraṇā”tipi. Domanassindriyaṁ na vattabbaṁ— “nīvaraṇañceva nīvaraṇasampayuttañcā”ti, nīvaraṇasampayuttañceva no ca nīvaraṇaṁ. Cha indriyā na vattabbā— “nīvaraṇā ceva nīvaraṇasampayuttā cā”ti, siyā nīvaraṇasampayuttā ceva no ca nīvaraṇā, siyā na vattabbā— “nīvaraṇasampayuttā ceva no ca nīvaraṇā”ti.
-
-924\. Navindriyā nīvaraṇavippayuttanīvaraṇiyā. Tīṇindriyā nīvaraṇavippayuttaanīvaraṇiyā. Domanassindriyaṁ na vattabbaṁ— “nīvaraṇavippayuttanīvaraṇiyan”tipi, “nīvaraṇavippayuttaanīvaraṇiyan”tipi. Tīṇindriyā siyā nīvaraṇavippayuttanīvaraṇiyā, siyā nīvaraṇavippayuttaanīvaraṇiyā. Cha indriyā siyā nīvaraṇavippayuttanīvaraṇiyā, siyā nīvaraṇavippayuttaanīvaraṇiyā, siyā na vattabbā— “nīvaraṇavippayuttanīvaraṇiyā”tipi, “nīvaraṇavippayuttaanīvaraṇiyā”tipi.
-
-##### 5.2.2.9 Parāmāsagocchaka
-
-925\. No parāmāsā. Dasindriyā parāmaṭṭhā. Tīṇindriyā aparāmaṭṭhā. Navindriyā siyā parāmaṭṭhā, siyā aparāmaṭṭhā. Soḷasindriyā parāmāsavippayuttā. Cha indriyā siyā parāmāsasampayuttā, siyā parāmāsavippayuttā. Dasindriyā na vattabbā— “parāmāsā ceva parāmaṭṭhā cā”ti, parāmaṭṭhā ceva no ca parāmāsā. Tīṇindriyā na vattabbā— “parāmāsā ceva parāmaṭṭhā cā”tipi, “parāmaṭṭhā ceva no ca parāmāsā”tipi. Navindriyā na vattabbā— “parāmāsā ceva parāmaṭṭhā cā”ti, siyā parāmaṭṭhā ceva no ca parāmāsā, siyā na vattabbā— “parāmaṭṭhā ceva no ca parāmāsā”ti. Dasindriyā parāmāsavippayuttaparāmaṭṭhā. Tīṇindriyā parāmāsavippayuttaaparāmaṭṭhā. Tīṇindriyā siyā parāmāsavippayuttaparāmaṭṭhā, siyā parāmāsavippayuttaaparāmaṭṭhā. Cha indriyā siyā parāmāsavippayuttaparāmaṭṭhā, siyā parāmāsavippayuttaaparāmaṭṭhā, siyā na vattabbā— “parāmāsavippayuttaparāmaṭṭhā”tipi, “parāmāsavippayuttaaparāmaṭṭhā”tipi.
-
-##### 5.2.2.10 Mahantaraduka
-
-926\. Sattindriyā anārammaṇā. Cuddasindriyā sārammaṇā. Jīvitindriyā siyā sārammaṇaṁ, siyā anārammaṇaṁ. Ekavīsatindriyā no cittā. Manindriyaṁ cittaṁ. Terasindriyā cetasikā. Aṭṭhindriyā acetasikā. Jīvitindriyaṁ siyā cetasikaṁ, siyā acetasikaṁ. Terasindriyā cittasampayuttā. Sattindriyā cittavippayuttā. Jīvitindriyaṁ siyā cittasampayuttaṁ, siyā cittavippayuttaṁ. Manindriyaṁ na vattabbaṁ— “cittena sampayuttan”tipi, “cittena vippayuttan”tipi.
-
-927\. Terasindriyā cittasaṁsaṭṭhā. Sattindriyā cittavisaṁsaṭṭhā. Jīvitindriyaṁ siyā cittasaṁsaṭṭhaṁ, siyā cittavisaṁsaṭṭhaṁ. Manindriyaṁ na vattabbaṁ— “cittena saṁsaṭṭhan”tipi, “cittena visaṁsaṭṭhan”tipi. Terasindriyā cittasamuṭṭhānā. Aṭṭhindriyā no cittasamuṭṭhānā. Jīvitindriyaṁ siyā cittasamuṭṭhānaṁ, siyā no cittasamuṭṭhānaṁ.
-
-928\. Terasindriyā cittasahabhuno. Aṭṭhindriyā no cittasahabhuno. Jīvitindriyaṁ siyā cittasahabhū, siyā no cittasahabhū. Terasindriyā cittānuparivattino. Aṭṭhindriyā no cittānuparivattino. Jīvitindriyaṁ siyā cittānuparivatti, siyā no cittānuparivatti.
-
-929\. Terasindriyā cittasaṁsaṭṭhasamuṭṭhānā. Aṭṭhindriyā no cittasaṁsaṭṭhasamuṭṭhānā. Jīvitindriyaṁ siyā cittasaṁsaṭṭhasamuṭṭhānaṁ, siyā no cittasaṁsaṭṭhasamuṭṭhānaṁ. Terasindriyā cittasaṁsaṭṭhasamuṭṭhānasahabhuno. Aṭṭhindriyā no cittasaṁsaṭṭhasamuṭṭhānasahabhuno. Jīvitindriyaṁ siyā cittasaṁsaṭṭhasamuṭṭhānasahabhū, siyā no cittasaṁsaṭṭhasamuṭṭhānasahabhū. Terasindriyā cittasaṁsaṭṭhasamuṭṭhānānuparivattino. Aṭṭhindriyā no cittasaṁsaṭṭhasamuṭṭhānānuparivattino. Jīvitindriyaṁ siyā cittasaṁsaṭṭhasamuṭṭhānānuparivatti, siyā no cittasaṁsaṭṭhasamuṭṭhānānuparivatti.
-
-##### 5.2.2.11 Upādānagocchaka
-
-930\. Cha indriyā ajjhattikā. Soḷasindriyā bāhirā. Sattindriyā upādā. Cuddasindriyā no upādā. Jīvitindriyaṁ siyā upādā, siyā no upādā. Navindriyā upādinnā. Cattārindriyā anupādinnā. Navindriyā siyā upādinnā, siyā anupādinnā.
-
-##### 5.2.2.12 Kilesagocchaka
-
-931\. No upādānā. Dasindriyā upādāniyā. Tīṇindriyā anupādāniyā. Navindriyā siyā upādāniyā, siyā anupādāniyā. Soḷasindriyā upādānavippayuttā. Cha indriyā siyā upādānasampayuttā, siyā upādānavippayuttā. Dasindriyā na vattabbā— “upādānā ceva upādāniyā cā”ti, upādāniyā ceva no ca upādānā. Tīṇindriyā na vattabbā— “upādānā ceva upādāniyā cā”tipi, “upādāniyā ceva no ca upādānā”tipi. Navindriyā na vattabbā— “upādānā ceva upādāniyā cā”ti, siyā upādāniyā ceva no ca upādānā. Dasindriyā siyā upādāniyā ceva no ca upādānā, siyā na vattabbā— “upādāniyā ceva no ca upādānā”ti.
-
-932\. Soḷasindriyā na vattabbā— “upādānā ceva upādānasampayuttā cā”tipi, “upādānasampayuttā ceva no ca upādānā”tipi. Cha indriyā na vattabbā— “upādānā ceva upādānasampayuttā cā”ti, siyā upādānasampayuttā ceva no ca upādānā, siyā na vattabbā— “upādānasampayuttā ceva no ca upādānā”ti. Dasindriyā upādānavippayuttaupādāniyā. Tīṇindriyā upādānavippayuttaanupādāniyā. Tīṇindriyā siyā upādānavippayuttaupādāniyā, siyā upādānavippayuttaanupādāniyā. Cha indriyā siyā upādānavippayuttaupādāniyā, siyā upādānavippayuttaanupādāniyā, siyā na vattabbā— “upādānavippayuttaupādāniyā”tipi, “upādānavippayuttaanupādāniyā”tipi.
-
-##### 5.2.2.13 Piṭṭhiduka
-
-933\. No kilesā. Dasindriyā saṁkilesikā. Tīṇindriyā asaṁkilesikā. Navindriyā siyā saṁkilesikā, siyā asaṁkilesikā. Pannarasindriyā asaṁkiliṭṭhā. Domanassindriyaṁ saṁkiliṭṭhaṁ. Cha indriyā siyā saṁkiliṭṭhā, siyā asaṁkiliṭṭhā. Pannarasindriyā kilesavippayuttā. Domanassindriyaṁ kilesasampayuttaṁ. Cha indriyā siyā kilesasampayuttā, siyā kilesavippayuttā. Dasindriyā na vattabbā— “kilesā ceva saṁkilesikā cā”ti, saṁkilesikā ceva no ca kilesā. Tīṇindriyā na vattabbā— “kilesā ceva saṁkilesikā cā”tipi, “saṁkilesikā ceva no ca kilesā”tipi. Navindriyā na vattabbā— “kilesā ceva saṁkilesikā cā”ti, siyā saṁkilesikā ceva no ca kilesā, siyā na vattabbā— “saṁkilesikā ceva no ca kilesā”ti.
-
-934\. Pannarasindriyā na vattabbā— “kilesā ceva saṁkiliṭṭhā cā”tipi, “saṁkiliṭṭhā ceva no ca kilesā”tipi. Domanassindriyaṁ na vattabbaṁ— “kileso ceva saṁkiliṭṭhañcā”ti, saṁkiliṭṭhañceva no ca kileso. Cha indriyā na vattabbā— “kilesā ceva saṁkiliṭṭhā cā”ti, siyā saṁkiliṭṭhā ceva no ca kilesā, siyā na vattabbā— “saṁkiliṭṭhā ceva no ca kilesā”ti.
-
-935\. Pannarasindriyā na vattabbā— “kilesā ceva kilesasampayuttā cā”tipi, “kilesasampayuttā ceva no ca kilesā”tipi. Domanassindriyaṁ na vattabbaṁ— “kileso ceva kilesasampayuttañcā”ti, kilesasampayuttañceva no ca kileso. Cha indriyā na vattabbā— “kilesā ceva kilesasampayuttā cā”ti, siyā kilesasampayuttā ceva no ca kilesā, siyā na vattabbā— “kilesasampayuttā ceva no ca kilesā”ti. Navindriyā kilesavippayuttasaṁkilesikā. Tīṇindriyā kilesavippayuttaasaṁkilesikā. Domanassindriyaṁ na vattabbaṁ— “kilesavippayuttasaṁkilesikan”tipi, “kilesavippayuttaasaṁkilesikan”tipi. Tīṇindriyā siyā kilesavippayuttasaṁkilesikā, siyā kilesavippayuttaasaṁkilesikā. Cha indriyā siyā kilesavippayuttasaṁkilesikā, siyā kilesavippayuttaasaṁkilesikā, siyā na vattabbā— “kilesavippayuttasaṁkilesikā”tipi, “kilesavippayuttaasaṁkilesikā”tipi. (12)
-
-936\. Pannarasindriyā na dassanena pahātabbā. Sattindriyā siyā dassanena pahātabbā, siyā na dassanena pahātabbā. Pannarasindriyā na bhāvanāya pahātabbā. Sattindriyā siyā bhāvanāya pahātabbā, siyā na bhāvanāya pahātabbā. Pannarasindriyā na dassanena pahātabbahetukā. Sattindriyā siyā dassanena pahātabbahetukā, siyā na dassanena pahātabbahetukā. Pannarasindriyā na bhāvanāya pahātabbahetukā. Sattindriyā siyā bhāvanāya pahātabbahetukā, siyā na bhāvanāya pahātabbahetukā.
-
-937\. Navindriyā avitakkā. Domanassindriyaṁ savitakkaṁ. Dvādasindriyā siyā savitakkā, siyā avitakkā. Navindriyā avicārā. Domanassindriyaṁ savicāraṁ. Dvādasindriyā siyā savicārā, siyā avicārā. Ekādasindriyā appītikā. Ekādasindriyā siyā sappītikā, siyā appītikā. Ekādasindriyā na pītisahagatā. Ekādasindriyā siyā pītisahagatā, siyā na pītisahagatā. Dvādasindriyā na sukhasahagatā. Dasindriyā siyā sukhasahagatā, siyā na sukhasahagatā. Dvādasindriyā na upekkhāsahagatā. Dasindriyā siyā upekkhāsahagatā, siyā na upekkhāsahagatā.
-
-938\. Dasindriyā kāmāvacarā. Tīṇindriyā na kāmāvacarā. Navindriyā siyā kāmāvacarā, siyā na kāmāvacarā. Terasindriyā na rūpāvacarā. Navindriyā siyā rūpāvacarā, siyā na rūpāvacarā. Cuddasindriyā na arūpāvacarā. Aṭṭhindriyā siyā arūpāvacarā, siyā na arūpāvacarā. Dasindriyā pariyāpannā. Tīṇindriyā apariyāpannā. Navindriyā siyā pariyāpannā, siyā apariyāpannā. Ekādasindriyā aniyyānikā. Anaññātaññassāmītindriyaṁ niyyānikaṁ. Dasindriyā siyā niyyānikā, siyā aniyyānikā. Dasindriyā aniyatā. Anaññātaññassāmītindriyaṁ niyataṁ. Ekādasindriyā siyā niyatā, siyā aniyatā. Dasindriyā sauttarā. Tīṇindriyā anuttarā. Navindriyā siyā sauttarā, siyā anuttarā. Pannarasindriyā araṇā. Domanassindriyaṁ saraṇaṁ. Cha indriyā siyā saraṇā, siyā araṇāti. (13)
-
-939\. Pañhāpucchakaṁ.
-
-940\. Indriyavibhaṅgo niṭṭhito.
 </TabItem>
 <TabItem label="Pāḷi (Brahmi)">
 (221.)
@@ -922,94 +666,6 @@ The Analysis of the `indriya`s is concluded.
 908\. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀩𑀳𑀺𑀤𑁆𑀥𑀸𑀭𑀫𑁆𑀫𑀡𑀸. 𑀘𑀢𑁆𑀢𑀸𑀭𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸, 𑀲𑀺𑀬𑀸 𑀩𑀳𑀺𑀤𑁆𑀥𑀸𑀭𑀫𑁆𑀫𑀡𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸𑀭𑀫𑁆𑀫𑀡𑀸, 𑀅𑀝𑁆𑀞𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸, 𑀲𑀺𑀬𑀸 𑀩𑀳𑀺𑀤𑁆𑀥𑀸𑀭𑀫𑁆𑀫𑀡𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸𑀭𑀫𑁆𑀫𑀡𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸”𑀢𑀺𑀧𑀺, “𑀩𑀳𑀺𑀤𑁆𑀥𑀸𑀭𑀫𑁆𑀫𑀡𑀸”𑀢𑀺𑀧𑀺, “𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸𑀭𑀫𑁆𑀫𑀡𑀸”𑀢𑀺𑀧𑀺. (21)
 
 909\. 𑀧𑀜𑁆𑀘𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀲𑀧𑁆𑀧𑀝𑀺𑀖𑀸. 𑀲𑀢𑁆𑀢𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀅𑀧𑁆𑀧𑀝𑀺𑀖𑀸. (22)
-
-#### 5.2.2 𑀤𑀼𑀓
-
-##### 5.2.2.1 𑀳𑁂𑀢𑀼𑀕𑁄𑀘𑁆𑀙𑀓
-
-(224.)
-
-910\. 𑀘𑀢𑁆𑀢𑀸𑀭𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀳𑁂𑀢𑀽. 𑀅𑀝𑁆𑀞𑀸𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀳𑁂𑀢𑀽. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀳𑁂𑀢𑀼𑀓𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀳𑁂𑀢𑀼𑀓𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀳𑁂𑀢𑀼𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀳𑁂𑀢𑀼𑀓𑀸. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀳𑁂𑀢𑀼𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀳𑁂𑀢𑀼𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀘𑀢𑁆𑀢𑀸𑀭𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽”𑀢𑀺𑀧𑀺. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑀸”𑀢𑀺. 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽”𑀢𑀺.
-
-911\. 𑀘𑀢𑁆𑀢𑀸𑀭𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽”𑀢𑀺𑀧𑀺. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽”𑀢𑀺.
-
-912\. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀳𑁂𑀢𑀽 𑀅𑀳𑁂𑀢𑀼𑀓𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀳𑁂𑀢𑀽 𑀲𑀳𑁂𑀢𑀼𑀓𑀸. 𑀘𑀢𑁆𑀢𑀸𑀭𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀦 𑀳𑁂𑀢𑀽 𑀲𑀳𑁂𑀢𑀼𑀓𑀸”𑀢𑀺𑀧𑀺, “𑀦 𑀳𑁂𑀢𑀽 𑀅𑀳𑁂𑀢𑀼𑀓𑀸”𑀢𑀺𑀧𑀺. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀦 𑀳𑁂𑀢𑀽 𑀲𑀳𑁂𑀢𑀼𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀳𑁂𑀢𑀽 𑀅𑀳𑁂𑀢𑀼𑀓𑀸.
-
-##### 5.2.2.2 𑀘𑀽𑀴𑀦𑁆𑀢𑀭𑀤𑀼𑀓
-
-913\. 𑀲𑀧𑁆𑀧𑀘𑁆𑀘𑀬𑀸. 𑀲𑀗𑁆𑀔𑀢𑀸. 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀸. 𑀧𑀜𑁆𑀘𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀧𑁆𑀧𑀝𑀺𑀖𑀸. 𑀲𑀢𑁆𑀢𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀧𑁆𑀧𑀝𑀺𑀖𑀸. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀭𑀽𑀧𑀸. 𑀘𑀼𑀤𑁆𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀭𑀽𑀧𑀸. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀭𑀽𑀧𑀁, 𑀲𑀺𑀬𑀸 𑀅𑀭𑀽𑀧𑀁. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀮𑁄𑀓𑀺𑀬𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀮𑁄𑀓𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀸; 𑀓𑁂𑀦𑀘𑀺 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸, 𑀓𑁂𑀦𑀘𑀺 𑀦 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸.
-
-##### 5.2.2.3 𑀆𑀲𑀯𑀕𑁄𑀘𑁆𑀙𑀓
-
-914\. 𑀦𑁄 𑀆𑀲𑀯𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀸𑀲𑀯𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀦𑀸𑀲𑀯𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀸𑀲𑀯𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀸𑀲𑀯𑀸. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀲𑀸𑀲𑀯𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀸𑀲𑀯𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀲𑀸𑀲𑀯𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀲𑀸𑀲𑀯𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸”𑀢𑀺𑀧𑀺. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀲𑀸𑀲𑀯𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀲𑀸𑀲𑀯𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀸𑀲𑀯𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸”𑀢𑀺.
-
-915\. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸”𑀢𑀺𑀧𑀺. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀆𑀲𑀯𑁄 𑀘𑁂𑀯 𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀜𑁆𑀘𑀸”𑀢𑀺, 𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀜𑁆𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑁄. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸”𑀢𑀺. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀸𑀲𑀯𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀸𑀲𑀯𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀸𑀲𑀯𑀦𑁆”𑀢𑀺𑀧𑀺, “𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀸𑀲𑀯𑀦𑁆”𑀢𑀺𑀧𑀺. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀸𑀲𑀯𑀸, 𑀲𑀺𑀬𑀸 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀸𑀲𑀯𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀸𑀲𑀯𑀸, 𑀲𑀺𑀬𑀸 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀸𑀲𑀯𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀸𑀲𑀯𑀸”𑀢𑀺𑀧𑀺, “𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀸𑀲𑀯𑀸”𑀢𑀺𑀧𑀺.
-
-##### 5.2.2.4 𑀲𑀁𑀬𑁄𑀚𑀦𑀕𑁄𑀘𑁆𑀙𑀓
-
-916\. 𑀦𑁄 𑀲𑀁𑀬𑁄𑀚𑀦𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀁𑀬𑁄𑀚𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀁𑀬𑁄𑀚𑀦𑀸 𑀘𑁂𑀯 𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀲𑀁𑀬𑁄𑀚𑀦𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀁𑀬𑁄𑀚𑀦𑀸 𑀘𑁂𑀯 𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀲𑀁𑀬𑁄𑀚𑀦𑀸”𑀢𑀺𑀧𑀺. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀁𑀬𑁄𑀚𑀦𑀸 𑀘𑁂𑀯 𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀲𑀁𑀬𑁄𑀚𑀦𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀲𑀁𑀬𑁄𑀚𑀦𑀸”𑀢𑀺.
-
-917\. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀁𑀬𑁄𑀚𑀦𑀸 𑀘𑁂𑀯 𑀲𑀁𑀬𑁄𑀚𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀲𑀁𑀬𑁄𑀚𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀲𑀁𑀬𑁄𑀚𑀦𑀸”𑀢𑀺𑀧𑀺. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀲𑀁𑀬𑁄𑀚𑀦𑀜𑁆𑀘𑁂𑀯 𑀲𑀁𑀬𑁄𑀚𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀜𑁆𑀘𑀸”𑀢𑀺, 𑀲𑀁𑀬𑁄𑀚𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀜𑁆𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀲𑀁𑀬𑁄𑀚𑀦𑀁. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀁𑀬𑁄𑀚𑀦𑀸 𑀘𑁂𑀯 𑀲𑀁𑀬𑁄𑀚𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀲𑀁𑀬𑁄𑀚𑀦𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀁𑀬𑁄𑀚𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀲𑀁𑀬𑁄𑀚𑀦𑀸”𑀢𑀺.
-
-918\. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀦𑁆”𑀢𑀺𑀧𑀺, “𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀦𑁆”𑀢𑀺𑀧𑀺. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸”𑀢𑀺𑀧𑀺, “𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸”𑀢𑀺𑀧𑀺.
-
-##### 5.2.2.5 𑀕𑀦𑁆𑀣𑀕𑁄𑀘𑁆𑀙𑀓
-
-919\. 𑀦𑁄 𑀕𑀦𑁆𑀣𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀕𑀦𑁆𑀣𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀕𑀦𑁆𑀣𑀸 𑀘𑁂𑀯 𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺, 𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀕𑀦𑁆𑀣𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀕𑀦𑁆𑀣𑀸 𑀘𑁂𑀯 𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀕𑀦𑁆𑀣𑀸”𑀢𑀺𑀧𑀺. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀕𑀦𑁆𑀣𑀸 𑀘𑁂𑀯 𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀕𑀦𑁆𑀣𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀕𑀦𑁆𑀣𑀸”𑀢𑀺.
-
-920\. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀕𑀦𑁆𑀣𑀸 𑀘𑁂𑀯 𑀕𑀦𑁆𑀣𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀕𑀦𑁆𑀣𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀕𑀦𑁆𑀣𑀸”𑀢𑀺𑀧𑀺. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀕𑀦𑁆𑀣𑁄 𑀘𑁂𑀯 𑀕𑀦𑁆𑀣𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀜𑁆𑀘𑀸”𑀢𑀺, 𑀕𑀦𑁆𑀣𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀜𑁆𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀕𑀦𑁆𑀣𑁄. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀕𑀦𑁆𑀣𑀸 𑀘𑁂𑀯 𑀕𑀦𑁆𑀣𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀕𑀦𑁆𑀣𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀕𑀦𑁆𑀣𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀕𑀦𑁆𑀣𑀸”𑀢𑀺.
-
-921\. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀦𑁆”𑀢𑀺𑀧𑀺, “𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀦𑁆”𑀢𑀺𑀧𑀺. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸”𑀢𑀺𑀧𑀺, “𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸”𑀢𑀺𑀧𑀺.
-
-##### 5.2.2.6--8 𑀑𑀖𑀬𑁄𑀕𑀦𑀻𑀯𑀭𑀡𑀕𑁄𑀘𑁆𑀙𑀓
-
-922\. 𑀦𑁄 𑀑𑀖𑀸…𑀧𑁂… 𑀦𑁄 𑀬𑁄𑀕𑀸…𑀧𑁂… 𑀦𑁄 𑀦𑀻𑀯𑀭𑀡𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀦𑀻𑀯𑀭𑀡𑀸 𑀘𑁂𑀯 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺, 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀦𑀻𑀯𑀭𑀡𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀦𑀻𑀯𑀭𑀡𑀸 𑀘𑁂𑀯 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀦𑀻𑀯𑀭𑀡𑀸”𑀢𑀺𑀧𑀺. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀦𑀻𑀯𑀭𑀡𑀸 𑀘𑁂𑀯 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀦𑀻𑀯𑀭𑀡𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀦𑀻𑀯𑀭𑀡𑀸”𑀢𑀺.
-
-923\. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀦𑀻𑀯𑀭𑀡𑀸 𑀘𑁂𑀯 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀦𑀻𑀯𑀭𑀡𑀸”𑀢𑀺𑀧𑀺. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀦𑀻𑀯𑀭𑀡𑀜𑁆𑀘𑁂𑀯 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀜𑁆𑀘𑀸”𑀢𑀺, 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀜𑁆𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀦𑀻𑀯𑀭𑀡𑀁. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀦𑀻𑀯𑀭𑀡𑀸 𑀘𑁂𑀯 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀦𑀻𑀯𑀭𑀡𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀦𑀻𑀯𑀭𑀡𑀸”𑀢𑀺.
-
-924\. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀦𑁆”𑀢𑀺𑀧𑀺, “𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀦𑁆”𑀢𑀺𑀧𑀺. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸”𑀢𑀺𑀧𑀺, “𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸”𑀢𑀺𑀧𑀺.
-
-##### 5.2.2.9 𑀧𑀭𑀸𑀫𑀸𑀲𑀕𑁄𑀘𑁆𑀙𑀓
-
-925\. 𑀦𑁄 𑀧𑀭𑀸𑀫𑀸𑀲𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸. 𑀲𑁄𑀴𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀸𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀧𑀭𑀸𑀫𑀸𑀲𑀸 𑀘𑁂𑀯 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀘𑀸”𑀢𑀺, 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀧𑀭𑀸𑀫𑀸𑀲𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀧𑀭𑀸𑀫𑀸𑀲𑀸 𑀘𑁂𑀯 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀧𑀭𑀸𑀫𑀸𑀲𑀸”𑀢𑀺𑀧𑀺. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀧𑀭𑀸𑀫𑀸𑀲𑀸 𑀘𑁂𑀯 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀧𑀭𑀸𑀫𑀸𑀲𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀧𑀭𑀸𑀫𑀸𑀲𑀸”𑀢𑀺. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸, 𑀲𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸, 𑀲𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸”𑀢𑀺𑀧𑀺, “𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸”𑀢𑀺𑀧𑀺.
-
-##### 5.2.2.10 𑀫𑀳𑀦𑁆𑀢𑀭𑀤𑀼𑀓
-
-926\. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑀸. 𑀘𑀼𑀤𑁆𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀸𑀭𑀫𑁆𑀫𑀡𑀸. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀸𑀭𑀫𑁆𑀫𑀡𑀁, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑀁. 𑀏𑀓𑀯𑀻𑀲𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀸. 𑀫𑀦𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀘𑀺𑀢𑁆𑀢𑀁. 𑀢𑁂𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑁂𑀢𑀲𑀺𑀓𑀸. 𑀅𑀝𑁆𑀞𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀘𑁂𑀢𑀲𑀺𑀓𑀸. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀘𑁂𑀢𑀲𑀺𑀓𑀁, 𑀲𑀺𑀬𑀸 𑀅𑀘𑁂𑀢𑀲𑀺𑀓𑀁. 𑀢𑁂𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁, 𑀲𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀫𑀦𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀘𑀺𑀢𑁆𑀢𑁂𑀦 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀦𑁆”𑀢𑀺𑀧𑀺, “𑀘𑀺𑀢𑁆𑀢𑁂𑀦 𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀦𑁆”𑀢𑀺𑀧𑀺.
-
-927\. 𑀢𑁂𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀸. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀯𑀺𑀲𑀁𑀲𑀝𑁆𑀞𑀸. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀁, 𑀲𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀯𑀺𑀲𑀁𑀲𑀝𑁆𑀞𑀁. 𑀫𑀦𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀘𑀺𑀢𑁆𑀢𑁂𑀦 𑀲𑀁𑀲𑀝𑁆𑀞𑀦𑁆”𑀢𑀺𑀧𑀺, “𑀘𑀺𑀢𑁆𑀢𑁂𑀦 𑀯𑀺𑀲𑀁𑀲𑀝𑁆𑀞𑀦𑁆”𑀢𑀺𑀧𑀺. 𑀢𑁂𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸. 𑀅𑀝𑁆𑀞𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀁, 𑀲𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀁.
-
-928\. 𑀢𑁂𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀼𑀦𑁄. 𑀅𑀝𑁆𑀞𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀼𑀦𑁄. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀽, 𑀲𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀽. 𑀢𑁂𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄. 𑀅𑀝𑁆𑀞𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺.
-
-929\. 𑀢𑁂𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸. 𑀅𑀝𑁆𑀞𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀁, 𑀲𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀁. 𑀢𑁂𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀼𑀦𑁄. 𑀅𑀝𑁆𑀞𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀼𑀦𑁄. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀽, 𑀲𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀽. 𑀢𑁂𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄. 𑀅𑀝𑁆𑀞𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺.
-
-##### 5.2.2.11 𑀉𑀧𑀸𑀤𑀸𑀦𑀕𑁄𑀘𑁆𑀙𑀓
-
-930\. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀺𑀓𑀸. 𑀲𑁄𑀴𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀩𑀸𑀳𑀺𑀭𑀸. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸. 𑀘𑀼𑀤𑁆𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸, 𑀲𑀺𑀬𑀸 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸. 𑀘𑀢𑁆𑀢𑀸𑀭𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀦𑀼𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀼𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸.
-
-##### 5.2.2.12 𑀓𑀺𑀮𑁂𑀲𑀕𑁄𑀘𑁆𑀙𑀓
-
-931\. 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸𑀦𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀦𑀼𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀼𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸. 𑀲𑁄𑀴𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀉𑀧𑀸𑀤𑀸𑀦𑀸 𑀘𑁂𑀯 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺, 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀉𑀧𑀸𑀤𑀸𑀦𑀸 𑀘𑁂𑀯 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀸”𑀢𑀺𑀧𑀺. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀉𑀧𑀸𑀤𑀸𑀦𑀸 𑀘𑁂𑀯 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀸”𑀢𑀺.
-
-932\. 𑀲𑁄𑀴𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀉𑀧𑀸𑀤𑀸𑀦𑀸 𑀘𑁂𑀯 𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀸”𑀢𑀺𑀧𑀺. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀉𑀧𑀸𑀤𑀸𑀦𑀸 𑀘𑁂𑀯 𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀸”𑀢𑀺. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀼𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀼𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀼𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸”𑀢𑀺𑀧𑀺, “𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀼𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸”𑀢𑀺𑀧𑀺.
-
-##### 5.2.2.13 𑀧𑀺𑀝𑁆𑀞𑀺𑀤𑀼𑀓
-
-933\. 𑀦𑁄 𑀓𑀺𑀮𑁂𑀲𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀁. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀓𑀺𑀮𑁂𑀲𑀸 𑀘𑁂𑀯 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀓𑀺𑀮𑁂𑀲𑀸 𑀘𑁂𑀯 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸”𑀢𑀺𑀧𑀺. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀓𑀺𑀮𑁂𑀲𑀸 𑀘𑁂𑀯 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸”𑀢𑀺.
-
-934\. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀓𑀺𑀮𑁂𑀲𑀸 𑀘𑁂𑀯 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸”𑀢𑀺𑀧𑀺. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀓𑀺𑀮𑁂𑀲𑁄 𑀘𑁂𑀯 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀜𑁆𑀘𑀸”𑀢𑀺, 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀜𑁆𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑁄. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀓𑀺𑀮𑁂𑀲𑀸 𑀘𑁂𑀯 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸”𑀢𑀺.
-
-935\. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀓𑀺𑀮𑁂𑀲𑀸 𑀘𑁂𑀯 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸”𑀢𑀺𑀧𑀺. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀓𑀺𑀮𑁂𑀲𑁄 𑀘𑁂𑀯 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀜𑁆𑀘𑀸”𑀢𑀺, 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀜𑁆𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑁄. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀓𑀺𑀮𑁂𑀲𑀸 𑀘𑁂𑀯 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸”𑀢𑀺. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀦𑁆”𑀢𑀺𑀧𑀺, “𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀦𑁆”𑀢𑀺𑀧𑀺. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸”𑀢𑀺𑀧𑀺, “𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸”𑀢𑀺𑀧𑀺. (12)
-
-936\. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸.
-
-937\. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀯𑀺𑀢𑀓𑁆𑀓𑀁. 𑀤𑁆𑀯𑀸𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀯𑀺𑀢𑀓𑁆𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀯𑀺𑀘𑀸𑀭𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀯𑀺𑀘𑀸𑀭𑀁. 𑀤𑁆𑀯𑀸𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀯𑀺𑀘𑀸𑀭𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀯𑀺𑀘𑀸𑀭𑀸. 𑀏𑀓𑀸𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸. 𑀏𑀓𑀸𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸. 𑀏𑀓𑀸𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸. 𑀏𑀓𑀸𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸. 𑀤𑁆𑀯𑀸𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸. 𑀤𑁆𑀯𑀸𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸.
-
-938\. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸. 𑀢𑁂𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸. 𑀘𑀼𑀤𑁆𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸. 𑀅𑀝𑁆𑀞𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸. 𑀏𑀓𑀸𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸. 𑀅𑀦𑀜𑁆𑀜𑀸𑀢𑀜𑁆𑀜𑀲𑁆𑀲𑀸𑀫𑀻𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀦𑀺𑀬𑀢𑀸. 𑀅𑀦𑀜𑁆𑀜𑀸𑀢𑀜𑁆𑀜𑀲𑁆𑀲𑀸𑀫𑀻𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦𑀺𑀬𑀢𑀁. 𑀏𑀓𑀸𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀦𑀺𑀬𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀺𑀬𑀢𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀉𑀢𑁆𑀢𑀭𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀉𑀢𑁆𑀢𑀭𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀸. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀭𑀡𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀭𑀡𑀁. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀭𑀡𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀭𑀡𑀸𑀢𑀺. (13)
-
-939\. 𑀧𑀜𑁆𑀳𑀸𑀧𑀼𑀘𑁆𑀙𑀓𑀁.
-
-940\. 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀯𑀺𑀪𑀗𑁆𑀕𑁄 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑁄.
 </TabItem>
 <TabItem label="Interlinear">
 (221.)
@@ -1444,7 +1100,280 @@ Five `indriya`s are invisible and resistant.
 ⚧⨂①🆎(satta+dasa) 🚻⨂①(indriya) 🚻⨂①🆎(anidassana+appaṭigha)  
 seventeen | faculty | invisible and intangible  
 Seventeen `indriya`s are invisible and non-resistant.
+</TabItem>
+</Tabs>
 
+### 5.2.2 Duka — The Twenty-Two Faculties Across All 100 Dyads (Unit 224)
+
+```mermaid
+flowchart LR
+    D100["100 Dyads (224)"] --> H["Hetugocchaka (1)<br/>4 Understanding Faculties ARE Roots"]
+    D100 --> DEF["Defilement Clusters (3–9, 11–12)<br/>None ARE defilements;<br/>Domanassa assoc. (except Parāmāsa/Upādāna)"]
+    D100 --> MH["Mahantaraduka (10)<br/>13 Cetasikas · 1 Mind · 7 Rūpa<br/>Jīvitindriya spans both"]
+```
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+#### (224.) Complete 100-Dyad × 22-Faculty Matrices
+
+*Abbreviation: **N/A** = `na vattabba` (“should not be called / spoken of as”).*
+
+##### 5.2.2.1 `Hetugocchaka` — Root Cluster (6 Dyads)
+
+| Dyad | 4 Understanding `Indriya`s *(Roots)* | 9 Rootless `Indriya`s | 3 Fixed-With-Root & 6 Variable |
+| :--- | :--- | :--- | :--- |
+| Root / not root | **Roots (4)** | Not roots | Not roots *(18 total)* |
+| With root / without | With roots *(part of 7)* | Without roots (9) | **3** with roots; **6** with or without |
+| Assoc. / dissoc. with root | Associated *(part of 7)* | Dissociated (9) | **3** associated; **6** assoc. or dissoc. |
+| Both root & with / with & not root | **Both (4)** | **N/A** (both) (9) | **3** **N/A** (both), are with & not; **6** **N/A** (both), with & not, or **N/A** |
+| Both root & assoc. / assoc. & not root | **Both (4)** | **N/A** (both) (9) | **3** **N/A** (both), are assoc. & not; **6** **N/A** (both), assoc. & not, or **N/A** |
+| Not root & with / without | **N/A** (both) (4) | Not root & without (9) | **3** not root & with; **6** not & with or not & without |
+
+##### 5.2.2.2 `Cūḷantaraduka` — Lesser Intermediate Dyads (7 Dyads)
+
+| Dyad | Classification of All 22 `Indriya`s |
+| :--- | :--- |
+| **Caused / `Saṅkhata` / Invisible (×3)** | All **22**: caused · `saṅkhata` · invisible |
+| **Resistant / non-resistant** | **5** resistant; **17** non-resistant |
+| **`Rūpa` / formless** | **7** `rūpa`; **14** formless; **`Jīvitindriya`** `rūpa` or formless |
+| **`Lokiya` / `lokuttara`** | **10** `lokiya`; **3** `lokuttara`; **9** `lokiya` or `lokuttara` |
+| **Cognisable / not by some** | All **22**: cognisable in one way, not in another |
+
+##### 5.2.2.3–8 Uniform Defilement Clusters: `Āsava`, `Saṁyojana`, `Gantha`, `Ogha`, `Yoga`, `Nīvaraṇa` (6 Dyads Each)
+
+None of the 22 faculties ARE any of these defilements (**X** = *defilement, bond, knot, flood, yoke,* or *hindrance*):
+
+| Dyad Pattern (for **X**) | Fixed Faculties | `Domanassa` & Variable Faculties |
+| :--- | :--- | :--- |
+| Is **X** / not **X** | All **22** not **X** | — |
+| Subject to **X** / not | **10** subject; **3** not subject | **9** subject or not subject |
+| Assoc. / dissoc. with **X** | **15** dissociated | **`Domanassa`** associated; **6** assoc. or dissoc. |
+| Both **X** & subject / subject & not **X** | **10** **N/A** (both), subject & not **X**; **3** **N/A** (both) | **9** **N/A** (both); subject & not **X**, or **N/A** |
+| Both **X** & assoc. / assoc. & not **X** | **15** **N/A** (both) | **`Domanassa`** **N/A** (both), assoc. & not **X**; **6** **N/A** (both), assoc. & not **X**, or **N/A** |
+| Dissoc. & subject / dissoc. & not | **9** dissoc. & subject; **3** dissoc. & not | **`Domanassa`** **N/A** (both); **3** dissoc. & subj. or not; **6** dissoc. & subj., not, or **N/A** (both) |
+
+##### 5.2.2.9 `Parāmāsagocchaka` & 5.2.2.11 `Upādānagocchaka` — Misapprehension (5 Dyads) & Fuel (6 Dyads)
+
+Because `Domanassa` (aversion) is dissociated from `parāmāsa` and `upādāna`, `Domanassa` shifts into the dissociated group:
+- **Is X / not X**: All **22** not **X**. **Subject / not**: **10** subject, **3** not, **9** may be or not.
+- **Associated / dissociated**: **16** dissociated *(incl. `Domanassa`)*; **6** associated or dissociated.
+- **Both X & subject**: **10** **N/A** (both), subject & not; **3** **N/A** (both); **9** **N/A** (both), subject & not, or **N/A**.
+- **Both X & associated** *(`Upādāna` only)*: **16** **N/A** (both); **6** **N/A** (both), assoc. & not, or **N/A**.
+- **Dissociated & subject / not**: **10** dissoc. & subject; **3** dissoc. & not; **3** dissoc. & subj. or not; **6** dissoc. & subj., not, or **N/A** (both).
+
+##### 5.2.2.10 `Mahantaraduka` — Greater Intermediate Dyads (14 Dyads)
+
+| Dyad | Fixed `Indriya`s | `Manindriya` & `Jīvitindriya` |
+| :--- | :--- | :--- |
+| With / without object | **7** without; **14** with *(incl. Mind)* | **`Jīvitindriya`**: with or without |
+| Mind / not mind | **21** not mind | **`Manindriya`**: **Mind** |
+| `Cetasika` / not | **13** `cetasika`s; **8** not *(incl. Mind)* | **`Jīvitindriya`**: `cetasika` or not |
+| Associated / connected with mind (×2) | **13** assoc./conn.; **7** dissoc./disconn. | **`Manindriya`**: **N/A** (both); **`Jīvitindriya`**: yes or no |
+| Originated / co-arising / following / compound (×6) | **13** yes; **8** no *(incl. Mind)* | **`Jīvitindriya`**: yes or no |
+| Internal / external | **6** internal; **16** external | — |
+| Derived / not derived | **7** derived; **14** not derived | **`Jīvitindriya`**: derived or not |
+| Fuel-taken / not | **9** fuel-taken; **4** not; **9** may be or not | — |
+
+##### 5.2.2.12 `Kilesagocchaka` — Pollution Cluster (8 Dyads)
+
+Follows the 6-row Uniform Defilement Cluster matrix (with `Domanassa` associated & **N/A** on dissoc.), **plus 2 extra dyads**:
+- **Polluted / unpolluted**: **15** unpolluted; **`Domanassa`** polluted; **6** polluted or unpolluted.
+- **Both pollution & polluted / polluted & not**: **15** **N/A** (both); **`Domanassa`** **N/A** (both), polluted & not; **6** **N/A** (both), polluted & not, or **N/A**.
+
+##### 5.2.2.13 `Piṭṭhiduka` — Final Dyads (18 Dyads)
+
+| Dyad Group | Fixed `Indriya`s | Varying `Indriya`s |
+| :--- | :--- | :--- |
+| **Abandoned by seeing / cultivation & roots (×4)** | **15** not | **7** may be or not |
+| **Initial & sustained application (×2)** | **9** without; **`Domanassa`** with | **12** with or without |
+| **With joy & accompanied by joy (×2)** | **11** without / not | **11** with / accompanied or not |
+| **Accompanied by pleasure / `upekkhā` (×2)** | **12** not | **10** accompanied or not |
+| **Sensory-sphere / Included / Surpassed (×3)** | **10** yes; **3** no | **9** yes or no |
+| **Form-sphere / Formless-sphere (×2)** | **13** not form-sphere; **14** not formless-sphere | **9** form-sphere or not; **8** formless-sphere or not |
+| **Leading out / Fixed (×2)** | **11** not leading out (**10** unfixed); **#20** *(I-will-know)* leading out & fixed | **10** leading out or not; **11** fixed or unfixed |
+| **With / without conflict** | **15** without; **`Domanassa`** with conflict | **6** with or without conflict |
+
+*Section of Questions. The Analysis of the `indriya`s is concluded.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### 5.2.2 Duka
+
+##### 5.2.2.1 Hetugocchaka
+
+(224.)
+
+910\. Cattārindriyā hetū. Aṭṭhārasindriyā na hetū. Sattindriyā sahetukā. Navindriyā ahetukā. Cha indriyā siyā sahetukā, siyā ahetukā. Sattindriyā hetusampayuttā. Navindriyā hetuvippayuttā. Cha indriyā siyā hetusampayuttā, siyā hetuvippayuttā. Cattārindriyā hetū ceva sahetukā ca. Navindriyā na vattabbā— “hetū ceva sahetukā cā”tipi, “sahetukā ceva na ca hetū”tipi. Tīṇindriyā na vattabbā— “hetū ceva sahetukā cā”ti. Sahetukā ceva na ca hetū. Cha indriyā na vattabbā— “hetū ceva sahetukā cā”ti, siyā sahetukā ceva na ca hetū, siyā na vattabbā— “sahetukā ceva na ca hetū”ti.
+
+911\. Cattārindriyā hetū ceva hetusampayuttā ca. Navindriyā na vattabbā— “hetū ceva hetusampayuttā cā”tipi, “hetusampayuttā ceva na ca hetū”tipi. Tīṇindriyā na vattabbā— “hetū ceva hetusampayuttā cā”ti, hetusampayuttā ceva na ca hetū. Cha indriyā na vattabbā— “hetū ceva hetusampayuttā cā”ti, siyā hetusampayuttā ceva na ca hetū, siyā na vattabbā— “hetusampayuttā ceva na ca hetū”ti.
+
+912\. Navindriyā na hetū ahetukā. Tīṇindriyā na hetū sahetukā. Cattārindriyā na vattabbā— “na hetū sahetukā”tipi, “na hetū ahetukā”tipi. Cha indriyā siyā na hetū sahetukā, siyā na hetū ahetukā.
+
+##### 5.2.2.2 Cūḷantaraduka
+
+913\. Sappaccayā. Saṅkhatā. Anidassanā. Pañcindriyā sappaṭighā. Sattarasindriyā appaṭighā. Sattindriyā rūpā. Cuddasindriyā arūpā. Jīvitindriyaṁ siyā rūpaṁ, siyā arūpaṁ. Dasindriyā lokiyā. Tīṇindriyā lokuttarā. Navindriyā siyā lokiyā, siyā lokuttarā; kenaci viññeyyā, kenaci na viññeyyā.
+
+##### 5.2.2.3 Āsavagocchaka
+
+914\. No āsavā. Dasindriyā sāsavā. Tīṇindriyā anāsavā. Navindriyā siyā sāsavā, siyā anāsavā. Pannarasindriyā āsavavippayuttā. Domanassindriyaṁ āsavasampayuttaṁ. Cha indriyā siyā āsavasampayuttā, siyā āsavavippayuttā. Dasindriyā na vattabbā— “āsavā ceva sāsavā cā”ti, sāsavā ceva no ca āsavā. Tīṇindriyā na vattabbā— “āsavā ceva sāsavā cā”tipi, “sāsavā ceva no ca āsavā”tipi. Navindriyā na vattabbā— “āsavā ceva sāsavā cā”ti, siyā sāsavā ceva no ca āsavā, siyā na vattabbā— “sāsavā ceva no ca āsavā”ti.
+
+915\. Pannarasindriyā na vattabbā— “āsavā ceva āsavasampayuttā cā”tipi, “āsavasampayuttā ceva no ca āsavā”tipi. Domanassindriyaṁ na vattabbaṁ— “āsavo ceva āsavasampayuttañcā”ti, āsavasampayuttañceva no ca āsavo. Cha indriyā na vattabbā— “āsavā ceva āsavasampayuttā cā”ti, siyā āsavasampayuttā ceva no ca āsavā, siyā na vattabbā— “āsavasampayuttā ceva no ca āsavā”ti. Navindriyā āsavavippayuttasāsavā. Tīṇindriyā āsavavippayuttaanāsavā. Domanassindriyaṁ na vattabbaṁ— “āsavavippayuttasāsavan”tipi, “āsavavippayuttaanāsavan”tipi. Tīṇindriyā siyā āsavavippayuttasāsavā, siyā āsavavippayuttaanāsavā. Cha indriyā siyā āsavavippayuttasāsavā, siyā āsavavippayuttaanāsavā, siyā na vattabbā— “āsavavippayuttasāsavā”tipi, “āsavavippayuttaanāsavā”tipi.
+
+##### 5.2.2.4 Saṃyojanagocchaka
+
+916\. No saṁyojanā. Dasindriyā saṁyojaniyā. Tīṇindriyā asaṁyojaniyā. Navindriyā siyā saṁyojaniyā, siyā asaṁyojaniyā. Pannarasindriyā saṁyojanavippayuttā. Domanassindriyaṁ saṁyojanasampayuttaṁ. Cha indriyā siyā saṁyojanasampayuttā, siyā saṁyojanavippayuttā. Dasindriyā na vattabbā— “saṁyojanā ceva saṁyojaniyā cā”ti, saṁyojaniyā ceva no ca saṁyojanā. Tīṇindriyā na vattabbā— “saṁyojanā ceva saṁyojaniyā cā”tipi, “saṁyojaniyā ceva no ca saṁyojanā”tipi. Navindriyā na vattabbā— “saṁyojanā ceva saṁyojaniyā cā”ti, siyā saṁyojaniyā ceva no ca saṁyojanā, siyā na vattabbā— “saṁyojaniyā ceva no ca saṁyojanā”ti.
+
+917\. Pannarasindriyā na vattabbā— “saṁyojanā ceva saṁyojanasampayuttā cā”tipi, “saṁyojanasampayuttā ceva no ca saṁyojanā”tipi. Domanassindriyaṁ na vattabbaṁ— “saṁyojanañceva saṁyojanasampayuttañcā”ti, saṁyojanasampayuttañceva no ca saṁyojanaṁ. Cha indriyā na vattabbā— “saṁyojanā ceva saṁyojanasampayuttā cā”ti, siyā saṁyojanasampayuttā ceva no ca saṁyojanā, siyā na vattabbā— “saṁyojanasampayuttā ceva no ca saṁyojanā”ti.
+
+918\. Navindriyā saṁyojanavippayuttasaṁyojaniyā. Tīṇindriyā saṁyojanavippayuttaasaṁyojaniyā. Domanassindriyaṁ na vattabbaṁ— “saṁyojanavippayuttasaṁyojaniyan”tipi, “saṁyojanavippayuttaasaṁyojaniyan”tipi. Tīṇindriyā siyā saṁyojanavippayuttasaṁyojaniyā, siyā saṁyojanavippayuttaasaṁyojaniyā. Cha indriyā siyā saṁyojanavippayuttasaṁyojaniyā, siyā saṁyojanavippayuttaasaṁyojaniyā, siyā na vattabbā— “saṁyojanavippayuttasaṁyojaniyā”tipi, “saṁyojanavippayuttaasaṁyojaniyā”tipi.
+
+##### 5.2.2.5 Ganthagocchaka
+
+919\. No ganthā. Dasindriyā ganthaniyā. Tīṇindriyā aganthaniyā. Navindriyā siyā ganthaniyā, siyā aganthaniyā. Pannarasindriyā ganthavippayuttā. Domanassindriyaṁ ganthasampayuttaṁ. Cha indriyā siyā ganthasampayuttā, siyā ganthavippayuttā. Dasindriyā na vattabbā— “ganthā ceva ganthaniyā cā”ti, ganthaniyā ceva no ca ganthā. Tīṇindriyā na vattabbā— “ganthā ceva ganthaniyā cā”tipi, “ganthaniyā ceva no ca ganthā”tipi. Navindriyā na vattabbā— “ganthā ceva ganthaniyā cā”ti, siyā ganthaniyā ceva no ca ganthā, siyā na vattabbā— “ganthaniyā ceva no ca ganthā”ti.
+
+920\. Pannarasindriyā na vattabbā— “ganthā ceva ganthasampayuttā cā”tipi, “ganthasampayuttā ceva no ca ganthā”tipi. Domanassindriyaṁ na vattabbaṁ— “gantho ceva ganthasampayuttañcā”ti, ganthasampayuttañceva no ca gantho. Cha indriyā na vattabbā— “ganthā ceva ganthasampayuttā cā”ti, siyā ganthasampayuttā ceva no ca ganthā, siyā na vattabbā— “ganthasampayuttā ceva no ca ganthā”ti.
+
+921\. Navindriyā ganthavippayuttaganthaniyā. Tīṇindriyā ganthavippayuttaaganthaniyā. Domanassindriyaṁ na vattabbaṁ— “ganthavippayuttaganthaniyan”tipi, “ganthavippayuttaaganthaniyan”tipi. Tīṇindriyā siyā ganthavippayuttaganthaniyā, siyā ganthavippayuttaaganthaniyā. Cha indriyā siyā ganthavippayuttaganthaniyā, siyā ganthavippayuttaaganthaniyā, siyā na vattabbā— “ganthavippayuttaganthaniyā”tipi, “ganthavippayuttaaganthaniyā”tipi.
+
+##### 5.2.2.6--8 Oghayoganīvaraṇagocchaka
+
+922\. No oghā…pe… no yogā…pe… no nīvaraṇā. Dasindriyā nīvaraṇiyā. Tīṇindriyā anīvaraṇiyā. Navindriyā siyā nīvaraṇiyā, siyā anīvaraṇiyā. Pannarasindriyā nīvaraṇavippayuttā. Domanassindriyaṁ nīvaraṇasampayuttaṁ. Cha indriyā siyā nīvaraṇasampayuttā, siyā nīvaraṇavippayuttā. Dasindriyā na vattabbā— “nīvaraṇā ceva nīvaraṇiyā cā”ti, nīvaraṇiyā ceva no ca nīvaraṇā. Tīṇindriyā na vattabbā— “nīvaraṇā ceva nīvaraṇiyā cā”tipi, “nīvaraṇiyā ceva no ca nīvaraṇā”tipi. Navindriyā na vattabbā— “nīvaraṇā ceva nīvaraṇiyā cā”ti, siyā nīvaraṇiyā ceva no ca nīvaraṇā, siyā na vattabbā— “nīvaraṇiyā ceva no ca nīvaraṇā”ti.
+
+923\. Pannarasindriyā na vattabbā— “nīvaraṇā ceva nīvaraṇasampayuttā cā”tipi, “nīvaraṇasampayuttā ceva no ca nīvaraṇā”tipi. Domanassindriyaṁ na vattabbaṁ— “nīvaraṇañceva nīvaraṇasampayuttañcā”ti, nīvaraṇasampayuttañceva no ca nīvaraṇaṁ. Cha indriyā na vattabbā— “nīvaraṇā ceva nīvaraṇasampayuttā cā”ti, siyā nīvaraṇasampayuttā ceva no ca nīvaraṇā, siyā na vattabbā— “nīvaraṇasampayuttā ceva no ca nīvaraṇā”ti.
+
+924\. Navindriyā nīvaraṇavippayuttanīvaraṇiyā. Tīṇindriyā nīvaraṇavippayuttaanīvaraṇiyā. Domanassindriyaṁ na vattabbaṁ— “nīvaraṇavippayuttanīvaraṇiyan”tipi, “nīvaraṇavippayuttaanīvaraṇiyan”tipi. Tīṇindriyā siyā nīvaraṇavippayuttanīvaraṇiyā, siyā nīvaraṇavippayuttaanīvaraṇiyā. Cha indriyā siyā nīvaraṇavippayuttanīvaraṇiyā, siyā nīvaraṇavippayuttaanīvaraṇiyā, siyā na vattabbā— “nīvaraṇavippayuttanīvaraṇiyā”tipi, “nīvaraṇavippayuttaanīvaraṇiyā”tipi.
+
+##### 5.2.2.9 Parāmāsagocchaka
+
+925\. No parāmāsā. Dasindriyā parāmaṭṭhā. Tīṇindriyā aparāmaṭṭhā. Navindriyā siyā parāmaṭṭhā, siyā aparāmaṭṭhā. Soḷasindriyā parāmāsavippayuttā. Cha indriyā siyā parāmāsasampayuttā, siyā parāmāsavippayuttā. Dasindriyā na vattabbā— “parāmāsā ceva parāmaṭṭhā cā”ti, parāmaṭṭhā ceva no ca parāmāsā. Tīṇindriyā na vattabbā— “parāmāsā ceva parāmaṭṭhā cā”tipi, “parāmaṭṭhā ceva no ca parāmāsā”tipi. Navindriyā na vattabbā— “parāmāsā ceva parāmaṭṭhā cā”ti, siyā parāmaṭṭhā ceva no ca parāmāsā, siyā na vattabbā— “parāmaṭṭhā ceva no ca parāmāsā”ti. Dasindriyā parāmāsavippayuttaparāmaṭṭhā. Tīṇindriyā parāmāsavippayuttaaparāmaṭṭhā. Tīṇindriyā siyā parāmāsavippayuttaparāmaṭṭhā, siyā parāmāsavippayuttaaparāmaṭṭhā. Cha indriyā siyā parāmāsavippayuttaparāmaṭṭhā, siyā parāmāsavippayuttaaparāmaṭṭhā, siyā na vattabbā— “parāmāsavippayuttaparāmaṭṭhā”tipi, “parāmāsavippayuttaaparāmaṭṭhā”tipi.
+
+##### 5.2.2.10 Mahantaraduka
+
+926\. Sattindriyā anārammaṇā. Cuddasindriyā sārammaṇā. Jīvitindriyā siyā sārammaṇaṁ, siyā anārammaṇaṁ. Ekavīsatindriyā no cittā. Manindriyaṁ cittaṁ. Terasindriyā cetasikā. Aṭṭhindriyā acetasikā. Jīvitindriyaṁ siyā cetasikaṁ, siyā acetasikaṁ. Terasindriyā cittasampayuttā. Sattindriyā cittavippayuttā. Jīvitindriyaṁ siyā cittasampayuttaṁ, siyā cittavippayuttaṁ. Manindriyaṁ na vattabbaṁ— “cittena sampayuttan”tipi, “cittena vippayuttan”tipi.
+
+927\. Terasindriyā cittasaṁsaṭṭhā. Sattindriyā cittavisaṁsaṭṭhā. Jīvitindriyaṁ siyā cittasaṁsaṭṭhaṁ, siyā cittavisaṁsaṭṭhaṁ. Manindriyaṁ na vattabbaṁ— “cittena saṁsaṭṭhan”tipi, “cittena visaṁsaṭṭhan”tipi. Terasindriyā cittasamuṭṭhānā. Aṭṭhindriyā no cittasamuṭṭhānā. Jīvitindriyaṁ siyā cittasamuṭṭhānaṁ, siyā no cittasamuṭṭhānaṁ.
+
+928\. Terasindriyā cittasahabhuno. Aṭṭhindriyā no cittasahabhuno. Jīvitindriyaṁ siyā cittasahabhū, siyā no cittasahabhū. Terasindriyā cittānuparivattino. Aṭṭhindriyā no cittānuparivattino. Jīvitindriyaṁ siyā cittānuparivatti, siyā no cittānuparivatti.
+
+929\. Terasindriyā cittasaṁsaṭṭhasamuṭṭhānā. Aṭṭhindriyā no cittasaṁsaṭṭhasamuṭṭhānā. Jīvitindriyaṁ siyā cittasaṁsaṭṭhasamuṭṭhānaṁ, siyā no cittasaṁsaṭṭhasamuṭṭhānaṁ. Terasindriyā cittasaṁsaṭṭhasamuṭṭhānasahabhuno. Aṭṭhindriyā no cittasaṁsaṭṭhasamuṭṭhānasahabhuno. Jīvitindriyaṁ siyā cittasaṁsaṭṭhasamuṭṭhānasahabhū, siyā no cittasaṁsaṭṭhasamuṭṭhānasahabhū. Terasindriyā cittasaṁsaṭṭhasamuṭṭhānānuparivattino. Aṭṭhindriyā no cittasaṁsaṭṭhasamuṭṭhānānuparivattino. Jīvitindriyaṁ siyā cittasaṁsaṭṭhasamuṭṭhānānuparivatti, siyā no cittasaṁsaṭṭhasamuṭṭhānānuparivatti.
+
+##### 5.2.2.11 Upādānagocchaka
+
+930\. Cha indriyā ajjhattikā. Soḷasindriyā bāhirā. Sattindriyā upādā. Cuddasindriyā no upādā. Jīvitindriyaṁ siyā upādā, siyā no upādā. Navindriyā upādinnā. Cattārindriyā anupādinnā. Navindriyā siyā upādinnā, siyā anupādinnā.
+
+##### 5.2.2.12 Kilesagocchaka
+
+931\. No upādānā. Dasindriyā upādāniyā. Tīṇindriyā anupādāniyā. Navindriyā siyā upādāniyā, siyā anupādāniyā. Soḷasindriyā upādānavippayuttā. Cha indriyā siyā upādānasampayuttā, siyā upādānavippayuttā. Dasindriyā na vattabbā— “upādānā ceva upādāniyā cā”ti, upādāniyā ceva no ca upādānā. Tīṇindriyā na vattabbā— “upādānā ceva upādāniyā cā”tipi, “upādāniyā ceva no ca upādānā”tipi. Navindriyā na vattabbā— “upādānā ceva upādāniyā cā”ti, siyā upādāniyā ceva no ca upādānā. Dasindriyā siyā upādāniyā ceva no ca upādānā, siyā na vattabbā— “upādāniyā ceva no ca upādānā”ti.
+
+932\. Soḷasindriyā na vattabbā— “upādānā ceva upādānasampayuttā cā”tipi, “upādānasampayuttā ceva no ca upādānā”tipi. Cha indriyā na vattabbā— “upādānā ceva upādānasampayuttā cā”ti, siyā upādānasampayuttā ceva no ca upādānā, siyā na vattabbā— “upādānasampayuttā ceva no ca upādānā”ti. Dasindriyā upādānavippayuttaupādāniyā. Tīṇindriyā upādānavippayuttaanupādāniyā. Tīṇindriyā siyā upādānavippayuttaupādāniyā, siyā upādānavippayuttaanupādāniyā. Cha indriyā siyā upādānavippayuttaupādāniyā, siyā upādānavippayuttaanupādāniyā, siyā na vattabbā— “upādānavippayuttaupādāniyā”tipi, “upādānavippayuttaanupādāniyā”tipi.
+
+##### 5.2.2.13 Piṭṭhiduka
+
+933\. No kilesā. Dasindriyā saṁkilesikā. Tīṇindriyā asaṁkilesikā. Navindriyā siyā saṁkilesikā, siyā asaṁkilesikā. Pannarasindriyā asaṁkiliṭṭhā. Domanassindriyaṁ saṁkiliṭṭhaṁ. Cha indriyā siyā saṁkiliṭṭhā, siyā asaṁkiliṭṭhā. Pannarasindriyā kilesavippayuttā. Domanassindriyaṁ kilesasampayuttaṁ. Cha indriyā siyā kilesasampayuttā, siyā kilesavippayuttā. Dasindriyā na vattabbā— “kilesā ceva saṁkilesikā cā”ti, saṁkilesikā ceva no ca kilesā. Tīṇindriyā na vattabbā— “kilesā ceva saṁkilesikā cā”tipi, “saṁkilesikā ceva no ca kilesā”tipi. Navindriyā na vattabbā— “kilesā ceva saṁkilesikā cā”ti, siyā saṁkilesikā ceva no ca kilesā, siyā na vattabbā— “saṁkilesikā ceva no ca kilesā”ti.
+
+934\. Pannarasindriyā na vattabbā— “kilesā ceva saṁkiliṭṭhā cā”tipi, “saṁkiliṭṭhā ceva no ca kilesā”tipi. Domanassindriyaṁ na vattabbaṁ— “kileso ceva saṁkiliṭṭhañcā”ti, saṁkiliṭṭhañceva no ca kileso. Cha indriyā na vattabbā— “kilesā ceva saṁkiliṭṭhā cā”ti, siyā saṁkiliṭṭhā ceva no ca kilesā, siyā na vattabbā— “saṁkiliṭṭhā ceva no ca kilesā”ti.
+
+935\. Pannarasindriyā na vattabbā— “kilesā ceva kilesasampayuttā cā”tipi, “kilesasampayuttā ceva no ca kilesā”tipi. Domanassindriyaṁ na vattabbaṁ— “kileso ceva kilesasampayuttañcā”ti, kilesasampayuttañceva no ca kileso. Cha indriyā na vattabbā— “kilesā ceva kilesasampayuttā cā”ti, siyā kilesasampayuttā ceva no ca kilesā, siyā na vattabbā— “kilesasampayuttā ceva no ca kilesā”ti. Navindriyā kilesavippayuttasaṁkilesikā. Tīṇindriyā kilesavippayuttaasaṁkilesikā. Domanassindriyaṁ na vattabbaṁ— “kilesavippayuttasaṁkilesikan”tipi, “kilesavippayuttaasaṁkilesikan”tipi. Tīṇindriyā siyā kilesavippayuttasaṁkilesikā, siyā kilesavippayuttaasaṁkilesikā. Cha indriyā siyā kilesavippayuttasaṁkilesikā, siyā kilesavippayuttaasaṁkilesikā, siyā na vattabbā— “kilesavippayuttasaṁkilesikā”tipi, “kilesavippayuttaasaṁkilesikā”tipi. (12)
+
+936\. Pannarasindriyā na dassanena pahātabbā. Sattindriyā siyā dassanena pahātabbā, siyā na dassanena pahātabbā. Pannarasindriyā na bhāvanāya pahātabbā. Sattindriyā siyā bhāvanāya pahātabbā, siyā na bhāvanāya pahātabbā. Pannarasindriyā na dassanena pahātabbahetukā. Sattindriyā siyā dassanena pahātabbahetukā, siyā na dassanena pahātabbahetukā. Pannarasindriyā na bhāvanāya pahātabbahetukā. Sattindriyā siyā bhāvanāya pahātabbahetukā, siyā na bhāvanāya pahātabbahetukā.
+
+937\. Navindriyā avitakkā. Domanassindriyaṁ savitakkaṁ. Dvādasindriyā siyā savitakkā, siyā avitakkā. Navindriyā avicārā. Domanassindriyaṁ savicāraṁ. Dvādasindriyā siyā savicārā, siyā avicārā. Ekādasindriyā appītikā. Ekādasindriyā siyā sappītikā, siyā appītikā. Ekādasindriyā na pītisahagatā. Ekādasindriyā siyā pītisahagatā, siyā na pītisahagatā. Dvādasindriyā na sukhasahagatā. Dasindriyā siyā sukhasahagatā, siyā na sukhasahagatā. Dvādasindriyā na upekkhāsahagatā. Dasindriyā siyā upekkhāsahagatā, siyā na upekkhāsahagatā.
+
+938\. Dasindriyā kāmāvacarā. Tīṇindriyā na kāmāvacarā. Navindriyā siyā kāmāvacarā, siyā na kāmāvacarā. Terasindriyā na rūpāvacarā. Navindriyā siyā rūpāvacarā, siyā na rūpāvacarā. Cuddasindriyā na arūpāvacarā. Aṭṭhindriyā siyā arūpāvacarā, siyā na arūpāvacarā. Dasindriyā pariyāpannā. Tīṇindriyā apariyāpannā. Navindriyā siyā pariyāpannā, siyā apariyāpannā. Ekādasindriyā aniyyānikā. Anaññātaññassāmītindriyaṁ niyyānikaṁ. Dasindriyā siyā niyyānikā, siyā aniyyānikā. Dasindriyā aniyatā. Anaññātaññassāmītindriyaṁ niyataṁ. Ekādasindriyā siyā niyatā, siyā aniyatā. Dasindriyā sauttarā. Tīṇindriyā anuttarā. Navindriyā siyā sauttarā, siyā anuttarā. Pannarasindriyā araṇā. Domanassindriyaṁ saraṇaṁ. Cha indriyā siyā saraṇā, siyā araṇāti. (13)
+
+939\. Pañhāpucchakaṁ.
+
+940\. Indriyavibhaṅgo niṭṭhito.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 5.2.2 𑀤𑀼𑀓
+
+##### 5.2.2.1 𑀳𑁂𑀢𑀼𑀕𑁄𑀘𑁆𑀙𑀓
+
+(224.)
+
+910\. 𑀘𑀢𑁆𑀢𑀸𑀭𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀳𑁂𑀢𑀽. 𑀅𑀝𑁆𑀞𑀸𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀳𑁂𑀢𑀽. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀳𑁂𑀢𑀼𑀓𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀳𑁂𑀢𑀼𑀓𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀳𑁂𑀢𑀼𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀳𑁂𑀢𑀼𑀓𑀸. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀳𑁂𑀢𑀼𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀳𑁂𑀢𑀼𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀘𑀢𑁆𑀢𑀸𑀭𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽”𑀢𑀺𑀧𑀺. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑀸”𑀢𑀺. 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽”𑀢𑀺.
+
+911\. 𑀘𑀢𑁆𑀢𑀸𑀭𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽”𑀢𑀺𑀧𑀺. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽”𑀢𑀺.
+
+912\. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀳𑁂𑀢𑀽 𑀅𑀳𑁂𑀢𑀼𑀓𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀳𑁂𑀢𑀽 𑀲𑀳𑁂𑀢𑀼𑀓𑀸. 𑀘𑀢𑁆𑀢𑀸𑀭𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀦 𑀳𑁂𑀢𑀽 𑀲𑀳𑁂𑀢𑀼𑀓𑀸”𑀢𑀺𑀧𑀺, “𑀦 𑀳𑁂𑀢𑀽 𑀅𑀳𑁂𑀢𑀼𑀓𑀸”𑀢𑀺𑀧𑀺. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀦 𑀳𑁂𑀢𑀽 𑀲𑀳𑁂𑀢𑀼𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀳𑁂𑀢𑀽 𑀅𑀳𑁂𑀢𑀼𑀓𑀸.
+
+##### 5.2.2.2 𑀘𑀽𑀴𑀦𑁆𑀢𑀭𑀤𑀼𑀓
+
+913\. 𑀲𑀧𑁆𑀧𑀘𑁆𑀘𑀬𑀸. 𑀲𑀗𑁆𑀔𑀢𑀸. 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀸. 𑀧𑀜𑁆𑀘𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀧𑁆𑀧𑀝𑀺𑀖𑀸. 𑀲𑀢𑁆𑀢𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀧𑁆𑀧𑀝𑀺𑀖𑀸. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀭𑀽𑀧𑀸. 𑀘𑀼𑀤𑁆𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀭𑀽𑀧𑀸. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀭𑀽𑀧𑀁, 𑀲𑀺𑀬𑀸 𑀅𑀭𑀽𑀧𑀁. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀮𑁄𑀓𑀺𑀬𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀮𑁄𑀓𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀸; 𑀓𑁂𑀦𑀘𑀺 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸, 𑀓𑁂𑀦𑀘𑀺 𑀦 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸.
+
+##### 5.2.2.3 𑀆𑀲𑀯𑀕𑁄𑀘𑁆𑀙𑀓
+
+914\. 𑀦𑁄 𑀆𑀲𑀯𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀸𑀲𑀯𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀦𑀸𑀲𑀯𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀸𑀲𑀯𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀸𑀲𑀯𑀸. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀲𑀸𑀲𑀯𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀸𑀲𑀯𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀲𑀸𑀲𑀯𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀲𑀸𑀲𑀯𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸”𑀢𑀺𑀧𑀺. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀲𑀸𑀲𑀯𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀲𑀸𑀲𑀯𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀸𑀲𑀯𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸”𑀢𑀺.
+
+915\. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸”𑀢𑀺𑀧𑀺. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀆𑀲𑀯𑁄 𑀘𑁂𑀯 𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀜𑁆𑀘𑀸”𑀢𑀺, 𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀜𑁆𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑁄. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸”𑀢𑀺. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀸𑀲𑀯𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀸𑀲𑀯𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀸𑀲𑀯𑀦𑁆”𑀢𑀺𑀧𑀺, “𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀸𑀲𑀯𑀦𑁆”𑀢𑀺𑀧𑀺. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀸𑀲𑀯𑀸, 𑀲𑀺𑀬𑀸 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀸𑀲𑀯𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀸𑀲𑀯𑀸, 𑀲𑀺𑀬𑀸 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀸𑀲𑀯𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀸𑀲𑀯𑀸”𑀢𑀺𑀧𑀺, “𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀸𑀲𑀯𑀸”𑀢𑀺𑀧𑀺.
+
+##### 5.2.2.4 𑀲𑀁𑀬𑁄𑀚𑀦𑀕𑁄𑀘𑁆𑀙𑀓
+
+916\. 𑀦𑁄 𑀲𑀁𑀬𑁄𑀚𑀦𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀁𑀬𑁄𑀚𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀁𑀬𑁄𑀚𑀦𑀸 𑀘𑁂𑀯 𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀲𑀁𑀬𑁄𑀚𑀦𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀁𑀬𑁄𑀚𑀦𑀸 𑀘𑁂𑀯 𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀲𑀁𑀬𑁄𑀚𑀦𑀸”𑀢𑀺𑀧𑀺. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀁𑀬𑁄𑀚𑀦𑀸 𑀘𑁂𑀯 𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀲𑀁𑀬𑁄𑀚𑀦𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀲𑀁𑀬𑁄𑀚𑀦𑀸”𑀢𑀺.
+
+917\. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀁𑀬𑁄𑀚𑀦𑀸 𑀘𑁂𑀯 𑀲𑀁𑀬𑁄𑀚𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀲𑀁𑀬𑁄𑀚𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀲𑀁𑀬𑁄𑀚𑀦𑀸”𑀢𑀺𑀧𑀺. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀲𑀁𑀬𑁄𑀚𑀦𑀜𑁆𑀘𑁂𑀯 𑀲𑀁𑀬𑁄𑀚𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀜𑁆𑀘𑀸”𑀢𑀺, 𑀲𑀁𑀬𑁄𑀚𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀜𑁆𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀲𑀁𑀬𑁄𑀚𑀦𑀁. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀁𑀬𑁄𑀚𑀦𑀸 𑀘𑁂𑀯 𑀲𑀁𑀬𑁄𑀚𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀲𑀁𑀬𑁄𑀚𑀦𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀁𑀬𑁄𑀚𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀲𑀁𑀬𑁄𑀚𑀦𑀸”𑀢𑀺.
+
+918\. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀦𑁆”𑀢𑀺𑀧𑀺, “𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀦𑁆”𑀢𑀺𑀧𑀺. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸”𑀢𑀺𑀧𑀺, “𑀲𑀁𑀬𑁄𑀚𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀲𑀁𑀬𑁄𑀚𑀦𑀺𑀬𑀸”𑀢𑀺𑀧𑀺.
+
+##### 5.2.2.5 𑀕𑀦𑁆𑀣𑀕𑁄𑀘𑁆𑀙𑀓
+
+919\. 𑀦𑁄 𑀕𑀦𑁆𑀣𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀕𑀦𑁆𑀣𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀕𑀦𑁆𑀣𑀸 𑀘𑁂𑀯 𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺, 𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀕𑀦𑁆𑀣𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀕𑀦𑁆𑀣𑀸 𑀘𑁂𑀯 𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀕𑀦𑁆𑀣𑀸”𑀢𑀺𑀧𑀺. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀕𑀦𑁆𑀣𑀸 𑀘𑁂𑀯 𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀕𑀦𑁆𑀣𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀕𑀦𑁆𑀣𑀸”𑀢𑀺.
+
+920\. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀕𑀦𑁆𑀣𑀸 𑀘𑁂𑀯 𑀕𑀦𑁆𑀣𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀕𑀦𑁆𑀣𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀕𑀦𑁆𑀣𑀸”𑀢𑀺𑀧𑀺. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀕𑀦𑁆𑀣𑁄 𑀘𑁂𑀯 𑀕𑀦𑁆𑀣𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀜𑁆𑀘𑀸”𑀢𑀺, 𑀕𑀦𑁆𑀣𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀜𑁆𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀕𑀦𑁆𑀣𑁄. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀕𑀦𑁆𑀣𑀸 𑀘𑁂𑀯 𑀕𑀦𑁆𑀣𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀕𑀦𑁆𑀣𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀕𑀦𑁆𑀣𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀕𑀦𑁆𑀣𑀸”𑀢𑀺.
+
+921\. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀦𑁆”𑀢𑀺𑀧𑀺, “𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀦𑁆”𑀢𑀺𑀧𑀺. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸”𑀢𑀺𑀧𑀺, “𑀕𑀦𑁆𑀣𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀕𑀦𑁆𑀣𑀦𑀺𑀬𑀸”𑀢𑀺𑀧𑀺.
+
+##### 5.2.2.6--8 𑀑𑀖𑀬𑁄𑀕𑀦𑀻𑀯𑀭𑀡𑀕𑁄𑀘𑁆𑀙𑀓
+
+922\. 𑀦𑁄 𑀑𑀖𑀸…𑀧𑁂… 𑀦𑁄 𑀬𑁄𑀕𑀸…𑀧𑁂… 𑀦𑁄 𑀦𑀻𑀯𑀭𑀡𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀦𑀻𑀯𑀭𑀡𑀸 𑀘𑁂𑀯 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺, 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀦𑀻𑀯𑀭𑀡𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀦𑀻𑀯𑀭𑀡𑀸 𑀘𑁂𑀯 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀦𑀻𑀯𑀭𑀡𑀸”𑀢𑀺𑀧𑀺. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀦𑀻𑀯𑀭𑀡𑀸 𑀘𑁂𑀯 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀦𑀻𑀯𑀭𑀡𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀦𑀻𑀯𑀭𑀡𑀸”𑀢𑀺.
+
+923\. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀦𑀻𑀯𑀭𑀡𑀸 𑀘𑁂𑀯 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀦𑀻𑀯𑀭𑀡𑀸”𑀢𑀺𑀧𑀺. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀦𑀻𑀯𑀭𑀡𑀜𑁆𑀘𑁂𑀯 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀜𑁆𑀘𑀸”𑀢𑀺, 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀜𑁆𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀦𑀻𑀯𑀭𑀡𑀁. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀦𑀻𑀯𑀭𑀡𑀸 𑀘𑁂𑀯 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀦𑀻𑀯𑀭𑀡𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀦𑀻𑀯𑀭𑀡𑀸”𑀢𑀺.
+
+924\. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀦𑁆”𑀢𑀺𑀧𑀺, “𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀦𑁆”𑀢𑀺𑀧𑀺. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸”𑀢𑀺𑀧𑀺, “𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸”𑀢𑀺𑀧𑀺.
+
+##### 5.2.2.9 𑀧𑀭𑀸𑀫𑀸𑀲𑀕𑁄𑀘𑁆𑀙𑀓
+
+925\. 𑀦𑁄 𑀧𑀭𑀸𑀫𑀸𑀲𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸. 𑀲𑁄𑀴𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀸𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀧𑀭𑀸𑀫𑀸𑀲𑀸 𑀘𑁂𑀯 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀘𑀸”𑀢𑀺, 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀧𑀭𑀸𑀫𑀸𑀲𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀧𑀭𑀸𑀫𑀸𑀲𑀸 𑀘𑁂𑀯 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀧𑀭𑀸𑀫𑀸𑀲𑀸”𑀢𑀺𑀧𑀺. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀧𑀭𑀸𑀫𑀸𑀲𑀸 𑀘𑁂𑀯 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀧𑀭𑀸𑀫𑀸𑀲𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀧𑀭𑀸𑀫𑀸𑀲𑀸”𑀢𑀺. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸, 𑀲𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸, 𑀲𑀺𑀬𑀸 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸”𑀢𑀺𑀧𑀺, “𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸”𑀢𑀺𑀧𑀺.
+
+##### 5.2.2.10 𑀫𑀳𑀦𑁆𑀢𑀭𑀤𑀼𑀓
+
+926\. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑀸. 𑀘𑀼𑀤𑁆𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀸𑀭𑀫𑁆𑀫𑀡𑀸. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀸𑀭𑀫𑁆𑀫𑀡𑀁, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑀁. 𑀏𑀓𑀯𑀻𑀲𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀸. 𑀫𑀦𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀘𑀺𑀢𑁆𑀢𑀁. 𑀢𑁂𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑁂𑀢𑀲𑀺𑀓𑀸. 𑀅𑀝𑁆𑀞𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀘𑁂𑀢𑀲𑀺𑀓𑀸. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀘𑁂𑀢𑀲𑀺𑀓𑀁, 𑀲𑀺𑀬𑀸 𑀅𑀘𑁂𑀢𑀲𑀺𑀓𑀁. 𑀢𑁂𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁, 𑀲𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀫𑀦𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀘𑀺𑀢𑁆𑀢𑁂𑀦 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀦𑁆”𑀢𑀺𑀧𑀺, “𑀘𑀺𑀢𑁆𑀢𑁂𑀦 𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀦𑁆”𑀢𑀺𑀧𑀺.
+
+927\. 𑀢𑁂𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀸. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀯𑀺𑀲𑀁𑀲𑀝𑁆𑀞𑀸. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀁, 𑀲𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀯𑀺𑀲𑀁𑀲𑀝𑁆𑀞𑀁. 𑀫𑀦𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀘𑀺𑀢𑁆𑀢𑁂𑀦 𑀲𑀁𑀲𑀝𑁆𑀞𑀦𑁆”𑀢𑀺𑀧𑀺, “𑀘𑀺𑀢𑁆𑀢𑁂𑀦 𑀯𑀺𑀲𑀁𑀲𑀝𑁆𑀞𑀦𑁆”𑀢𑀺𑀧𑀺. 𑀢𑁂𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸. 𑀅𑀝𑁆𑀞𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀁, 𑀲𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀁.
+
+928\. 𑀢𑁂𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀼𑀦𑁄. 𑀅𑀝𑁆𑀞𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀼𑀦𑁄. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀽, 𑀲𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀽. 𑀢𑁂𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄. 𑀅𑀝𑁆𑀞𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺.
+
+929\. 𑀢𑁂𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸. 𑀅𑀝𑁆𑀞𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀁, 𑀲𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀁. 𑀢𑁂𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀼𑀦𑁄. 𑀅𑀝𑁆𑀞𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀼𑀦𑁄. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀽, 𑀲𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀽. 𑀢𑁂𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄. 𑀅𑀝𑁆𑀞𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺.
+
+##### 5.2.2.11 𑀉𑀧𑀸𑀤𑀸𑀦𑀕𑁄𑀘𑁆𑀙𑀓
+
+930\. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀺𑀓𑀸. 𑀲𑁄𑀴𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀩𑀸𑀳𑀺𑀭𑀸. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸. 𑀘𑀼𑀤𑁆𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸. 𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸, 𑀲𑀺𑀬𑀸 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸. 𑀘𑀢𑁆𑀢𑀸𑀭𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀦𑀼𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀼𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸.
+
+##### 5.2.2.12 𑀓𑀺𑀮𑁂𑀲𑀕𑁄𑀘𑁆𑀙𑀓
+
+931\. 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸𑀦𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀦𑀼𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀼𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸. 𑀲𑁄𑀴𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀉𑀧𑀸𑀤𑀸𑀦𑀸 𑀘𑁂𑀯 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺, 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀉𑀧𑀸𑀤𑀸𑀦𑀸 𑀘𑁂𑀯 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀸”𑀢𑀺𑀧𑀺. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀉𑀧𑀸𑀤𑀸𑀦𑀸 𑀘𑁂𑀯 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀸”𑀢𑀺.
+
+932\. 𑀲𑁄𑀴𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀉𑀧𑀸𑀤𑀸𑀦𑀸 𑀘𑁂𑀯 𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀸”𑀢𑀺𑀧𑀺. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀉𑀧𑀸𑀤𑀸𑀦𑀸 𑀘𑁂𑀯 𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀸”𑀢𑀺. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀼𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀼𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀼𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸”𑀢𑀺𑀧𑀺, “𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀦𑀼𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸”𑀢𑀺𑀧𑀺.
+
+##### 5.2.2.13 𑀧𑀺𑀝𑁆𑀞𑀺𑀤𑀼𑀓
+
+933\. 𑀦𑁄 𑀓𑀺𑀮𑁂𑀲𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀁. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀓𑀺𑀮𑁂𑀲𑀸 𑀘𑁂𑀯 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀓𑀺𑀮𑁂𑀲𑀸 𑀘𑁂𑀯 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸”𑀢𑀺𑀧𑀺. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀓𑀺𑀮𑁂𑀲𑀸 𑀘𑁂𑀯 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸”𑀢𑀺.
+
+934\. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀓𑀺𑀮𑁂𑀲𑀸 𑀘𑁂𑀯 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸”𑀢𑀺𑀧𑀺. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀓𑀺𑀮𑁂𑀲𑁄 𑀘𑁂𑀯 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀜𑁆𑀘𑀸”𑀢𑀺, 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀜𑁆𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑁄. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀓𑀺𑀮𑁂𑀲𑀸 𑀘𑁂𑀯 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸”𑀢𑀺.
+
+935\. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀓𑀺𑀮𑁂𑀲𑀸 𑀘𑁂𑀯 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸”𑀢𑀺𑀧𑀺. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀓𑀺𑀮𑁂𑀲𑁄 𑀘𑁂𑀯 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀜𑁆𑀘𑀸”𑀢𑀺, 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀜𑁆𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑁄. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀓𑀺𑀮𑁂𑀲𑀸 𑀘𑁂𑀯 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀺𑀬𑀸 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸”𑀢𑀺. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀁— “𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀦𑁆”𑀢𑀺𑀧𑀺, “𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀦𑁆”𑀢𑀺𑀧𑀺. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸— “𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸”𑀢𑀺𑀧𑀺, “𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸”𑀢𑀺𑀧𑀺. (12)
+
+936\. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸. 𑀲𑀢𑁆𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸.
+
+937\. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀯𑀺𑀢𑀓𑁆𑀓𑀁. 𑀤𑁆𑀯𑀸𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀯𑀺𑀢𑀓𑁆𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀯𑀺𑀘𑀸𑀭𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀯𑀺𑀘𑀸𑀭𑀁. 𑀤𑁆𑀯𑀸𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀯𑀺𑀘𑀸𑀭𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀯𑀺𑀘𑀸𑀭𑀸. 𑀏𑀓𑀸𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸. 𑀏𑀓𑀸𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸. 𑀏𑀓𑀸𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸. 𑀏𑀓𑀸𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸. 𑀤𑁆𑀯𑀸𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸. 𑀤𑁆𑀯𑀸𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸.
+
+938\. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸. 𑀢𑁂𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸. 𑀘𑀼𑀤𑁆𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀦 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸. 𑀅𑀝𑁆𑀞𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸. 𑀏𑀓𑀸𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸. 𑀅𑀦𑀜𑁆𑀜𑀸𑀢𑀜𑁆𑀜𑀲𑁆𑀲𑀸𑀫𑀻𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀦𑀺𑀬𑀢𑀸. 𑀅𑀦𑀜𑁆𑀜𑀸𑀢𑀜𑁆𑀜𑀲𑁆𑀲𑀸𑀫𑀻𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀦𑀺𑀬𑀢𑀁. 𑀏𑀓𑀸𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀦𑀺𑀬𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀺𑀬𑀢𑀸. 𑀤𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀉𑀢𑁆𑀢𑀭𑀸. 𑀢𑀻𑀡𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀸. 𑀦𑀯𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀉𑀢𑁆𑀢𑀭𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀸. 𑀧𑀦𑁆𑀦𑀭𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀅𑀭𑀡𑀸. 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀭𑀡𑀁. 𑀙 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀺𑀬𑀸 𑀲𑀭𑀡𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀭𑀡𑀸𑀢𑀺. (13)
+
+939\. 𑀧𑀜𑁆𑀳𑀸𑀧𑀼𑀘𑁆𑀙𑀓𑀁.
+
+940\. 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀯𑀺𑀪𑀗𑁆𑀕𑁄 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑁄.
+</TabItem>
+<TabItem label="Interlinear">
 #### Dyads
 
 ##### 5.2.2.1 Hetugocchaka

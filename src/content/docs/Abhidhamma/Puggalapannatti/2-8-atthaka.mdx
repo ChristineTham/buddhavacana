@@ -14,54 +14,28 @@ Source text: *31Pu/2/2.8* (*World Tipiṭaka Edition*).
 
 Concisely enumerates the eight liberated individuals (*aṭṭha ariyapuggalā*): the four individuals possessing the liberated `magga` (path) and the four individuals possessing its corresponding `phala` (fruit).
 
-```mermaid
-flowchart TB
-    subgraph S12["Lower Stages (1–2)"]
-        direction LR
-        P1["Stream-entry Path"] --> F1["Stream-enterer (Sotāpanna)"] --> P2["Once-returning Path"] --> F2["Once-returner (Sakadāgāmī)"]
-    end
-    subgraph S34["Higher Stages (3–4)"]
-        direction LR
-        P3["Non-returning Path"] --> F3["Non-returner (Anāgāmī)"] --> P4["Liberation Path"] --> F4["Liberated One (Arahant)"]
-    end
-    F2 --> P3
-```
+### The Four Path–Fruit Pairs (Unit 207)
 
 ```mermaid
-classDiagram
-    class FourPathPossessors_Maggasamangi {
-        +1 Sotapatti-magga : abandoning first 3 bonds
-        +2 Sakadagami-magga : thinning passion, aversion & delusion
-        +3 Anagami-magga : abandoning sensual passion & ill will
-        +4 Arahatta-magga : abandoning 5 higher bonds
-    }
-    class FourFruitPossessors_Phalasamangi {
-        +5 Sotapanna : 3 bonds exhausted, Sekkha
-        +6 Sakadagami : returns once only, Sekkha
-        +7 Anagami : 5 lower bonds exhausted, Sekkha
-        +8 Arahant : all 10 bonds & asavas exhausted, Asekkha
-    }
-    FourPathPossessors_Maggasamangi --> FourFruitPossessors_Phalasamangi : immediate fruition
+flowchart TD
+    S1["1. Stream-Entry Path (Sekkha)"] --> F1["Stream-Enterer — Sotāpanna (3 Lower Bonds)"]
+    F1 --> S2["2. Once-Returning Path (Sekkha)"] --> F2["Once-Returner — Sakadāgāmī (Thinned Passion & Ill Will)"]
+    F2 --> S3["3. Non-Returning Path (Sekkha)"] --> F3["Non-Returner — Anāgāmī (5 Lower Bonds)"]
+    F3 --> S4["4. Liberation Path (Sekkha)"] --> F4["Liberated One — Arahant (Asekkha · All Āsavas Exhausted)"]
 ```
-
-### The Four Pairs (Eight Liberated Individuals, Unit 534)
-
-| Stage | Possessing the Path (`maggasamaṅgī`) | Possessing the Fruit (`phalasamaṅgī`) | Bonds (`Saññojana`) Overcome | Learning Status |
-| --- | --- | --- | --- | --- |
-| 1. Stream-entry | Practising for realising the fruit of stream-entry | `sotāpanna` | 3 lower bonds (identity view, doubt, ritual clinging) | `sekkha` (Learner) |
-| 2. Once-returning | Practising for realising the fruit of once-returning | `sakadāgāmī` | Attenuation of sensual passion & ill will | `sekkha` (Learner) |
-| 3. Non-returning | Practising for realising the fruit of non-returning | `anāgāmī` | Remaining 2 lower bonds (5 lower bonds total) | `sekkha` (Learner) |
-| 4. Liberation | Practising for realising the fruit of liberation | `arahant` | 5 higher bonds (form/formless passion, conceit, restlessness, ignorance) | Path: `sekkha` · Fruit: `asekkha` |
-
-## Translated Text
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(207.)
+(207.) **534\.** Therein, who are the four `puggala`s (individuals) possessing the `magga` (path) and the four `puggala`s possessing the fruit? The `sotāpanna` (stream-enterer) and one practising for realising the fruit of stream-entry; the `sakadāgāmī` (once-returner) and one practising for realising the fruit of once-returning; the `anāgāmī` (non-returner) and one practising for realising the fruit of non-returning; the `arahant` (liberated one) and one practising for realising the fruit of liberation; these are the four individuals possessing the `magga`, and these are the four individuals possessing the fruit.
 
-534\. Therein, who are the four `puggala`s (individuals) possessing the `magga` (path) and the four `puggala`s possessing the fruit? The `sotāpanna` (stream-enterer) and one practising for realising the fruit of stream-entry; the `sakadāgāmī` (once-returner) and one practising for realising the fruit of once-returning; the `anāgāmī` (non-returner) and one practising for realising the fruit of non-returning; the `arahant` (liberated one) and one practising for realising the fruit of liberation; these are the four individuals possessing the `magga`, and these are the four individuals possessing the fruit.
+| Stage | Possessing the Path | Possessing the Fruit | Bonds Overcome |
+| :--- | :--- | :--- | :--- |
+| 1. Stream-entry | Practising for realising the fruit of stream-entry | `sotāpanna` (stream-enterer) | 3 lower bonds |
+| 2. Once-returning | Practising for realising the fruit of once-returning | `sakadāgāmī` (once-returner) | Attenuation of passion & ill will |
+| 3. Non-returning | Practising for realising the fruit of non-returning | `anāgāmī` (non-returner) | 5 lower bonds |
+| 4. Liberation | Practising for realising the fruit of liberation | `arahant` (liberated one) | 5 higher bonds & all `āsava`s |
 
-535\. Exposition of the Group of Eights.
+*535\. Exposition of the Group of Eights.*
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (207.)
@@ -96,4 +70,3 @@ octad + analytical description
 Exposition of the Group of Eights.
 </TabItem>
 </Tabs>
-

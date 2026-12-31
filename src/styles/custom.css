@@ -128,3 +128,8 @@
     padding-inline-start: 2em;
     text-indent: -2em;
 }
+
+/* Allow long Pāḷi compound terms inside standard Markdown tables to wrap cleanly within the content column. */
+.sl-markdown-content table:not([class]) code {
+    overflow-wrap: anywhere;
+}

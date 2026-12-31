@@ -12,112 +12,60 @@ Source text: [30Vbh/11 Maggaṅgavibhaṅga](https://tipitaka2500.github.io/tipi
 
 ## Overview of the *Maggaṅgavibhaṅga*
 
-The *Maggaṅgavibhaṅga* analyses the eight `maggaṅga`s (path factors): right view, right intention, right speech, right action, right livelihood, right effort, right awareness, and right focus. The *Suttantabhājanīya* defines each factor in its ethical and `samaṇa` scope; the *Abhidhammabhājanīya* maps both the eightfold and fivefold path sets within beyond the world consciousness across all four mental dispositions (`jhāna`) and emptiness/signless/wishless modes.
+The *Maggaṅgavibhaṅga* analyses the eight `maggaṅga`s (path factors): right view, right intention, right speech, right action, right livelihood, right effort, right awareness, and right focus. The *Suttantabhājanīya* defines each factor in its ethical and `samaṇa` scope; the *Abhidhammabhājanīya* maps both the eightfold and fivefold path sets within `lokuttara` (beyond the world) wholesome paths and resultant fruits of emptiness; and the *Pañhāpucchaka* classifies all eight factors across the 22 Triads and 100 Dyads.
 
 ```mermaid
 flowchart LR
-    ROOT["11 Maggaṅgavibhaṅga (Analysis of the Path Factors)"]
-    S1["11.1 Suttantabhājanīya (Discourse Analysis) — 21 units"]
+    ROOT["11 Maggaṅgavibhaṅga<br/>(22 units · 167 items)"]
+    S1["11.1 Suttantabhājanīya<br/>Discourse Analysis — Units 486–489"]
+    S2["11.2 Abhidhammabhājanīya<br/>Abhidhamma Analysis — Units 490–503"]
+    S3["11.3 Pañhāpucchaka<br/>Questioning — Units 504–507"]
     ROOT --> S1
-    S2["11.2 Abhidhammabhājanīya (Abhidhamma Analysis) — 69 units"]
     ROOT --> S2
-    S3["11.3 Pañhāpucchaka (Questioning) — 77 units"]
     ROOT --> S3
 ```
-
-*Translated unit distribution across the sections of the Maggaṅgavibhaṅga (167 units total):*
-
-```mermaid
----
-config:
-  sankey:
-    width: 900
-    height: 240
----
-sankey
-
-11 Maggangavibhanga (167 units),11.1 Suttantabhajaniya (Discourse Analysis),21
-11 Maggangavibhanga (167 units),11.2 Abhidhammabhajaniya (Abhidhamma Analysis),69
-11 Maggangavibhanga (167 units),11.3 Panhapucchaka (Questioning),77
-```
-
-### Section Breakdown
-
-| Section | Original Pāḷi | Units |
-| --- | --- | ---: |
-| 11.1 Suttantabhājanīya (Discourse Analysis) | *11.1 Suttantabhājanīya* | 21 |
-| 11.2 Abhidhammabhājanīya (Abhidhamma Analysis) | *11.2 Abhidhammabhājanīya* | 69 |
-| 11.3 Pañhāpucchaka (Questioning) | *11.3 Pañhāpucchaka* | 77 |
-| **Total** | | **167** |
-
-### The Liberated Eightfold Path (`Aṭṭhaṅgiko Maggo`) — Threefold Learning & Fivefold Abhidhamma Reduction
-
-```mermaid
-treemap-beta
-"8 Liberated Path Factors (Threefold Learning)"
-  "Paññā — Understanding (2)"
-    "1. Sammādiṭṭhi (Right View)": 1
-    "2. Sammāsaṅkappa (Right Intention)": 1
-  "Sīla — Ethical Conduct (3)"
-    "3. Sammāvācā (Right Speech)": 1
-    "4. Sammākammanta (Right Action)": 1
-    "5. Sammā-ājīva (Right Livelihood)": 1
-  "Samādhi — Mental Focus (3)"
-    "6. Sammāvāyāma (Right Effort)": 1
-    "7. Sammāsati (Right Awareness)": 1
-    "8. Sammāsamādhi (Right Focus)": 1
-```
-
-| Path Set | Factors Included | Context in `11.2 Abhidhammabhājanīya` |
-| :--- | :--- | :--- |
-| **Eightfold Path (`Aṭṭhaṅgika`)** | All 8 factors (including 3 `virati`s) | Full `lokuttara` path consciousness |
-| **Fivefold Path (`Pañcaṅgika`)** | `Sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvāyāma`, `sammāsati`, `sammāsamādhi` | `Lokuttara` path/fruit when the 3 `virati` abstinences are treated separately or in higher `jhāna`s (dropping `sammāsaṅkappa` = `vitakka` from 2nd `jhāna` onward) |
 
 ### Key Pāḷi–English Technical Terms
 
 | Original Pāḷi | English Gloss | Role in This Chapter |
 | --- | --- | --- |
 | `maggaṅga` | path factor | Constituents of the liberated eightfold path |
-| `sammādiṭṭhi` | right view | Knowledge of suffering, its origin, its cessation, and the path |
-| `sammāsaṅkappa` | right intention | Renunciation, non-ill-will, and non-cruelty |
-| `sammāvācā` / `kammanta` / `ājīva` | right speech / action / livelihood | Abstinence from verbal, bodily, and occupational harm |
+| `sammādiṭṭhi` | right view | Understanding (`paññā`) of suffering, origin, cessation, and path |
+| `sammāsaṅkappa` | right resolve / intention | Renunciation, non-ill-will, harmlessness; `vitakka` in Abhidhamma |
+| `sammāvācā` / `kammanta` / `ājīva` | right speech / action / livelihood | Three `virati` abstinences from verbal, bodily, and livelihood harm |
 | `sammāsamādhi` | right focus | Mental stability and unification integrated with understanding |
+
+---
 
 ## 11.1 Suttantabhājanīya (Discourse Analysis)
 
+The Discourse Analysis presents the eight path factors under two complementary frames: analytic definitions of each factor (`486–487`) and cultivation supported by seclusion, dispassion, cessation, and relinquishment (`488–489`).
+
+```mermaid
+flowchart LR
+    M8["Eightfold Path<br/>(Aṭṭhaṅgiko Maggo)"] --> P["Paññā (2)<br/>Right View · Right Resolve"]
+    M8 --> S["Sīla (3)<br/>Right Speech · Action · Livelihood"]
+    M8 --> SM["Samādhi (3)<br/>Right Effort · Awareness · Focus"]
+```
+
+### 11.1.1 Standard Discourse Definitions of the Eight Path Factors (Units 486–487)
+
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(486.)
+(486.) The `ariya` (liberated) eightfold `magga` (path): `sammādiṭṭhi` (right view), `sammāsaṅkappa` (right resolve), `sammāvācā` (right speech), `sammākammanta` (right action), `sammāājīva` (right livelihood), `sammāvāyāma` (right effort), `sammāsati` (right awareness), and `sammāsamādhi` (right focus).
 
-The `ariya` (liberated) eightfold `magga` (path), namely: `sammādiṭṭhi` (right view), `sammāsaṅkappa` (right resolve), `sammāvācā` (right speech), `sammākammanta` (right action), `sammāājīva` (right livelihood), `sammāvāyāma` (right effort), `sammāsati` (right awareness), and `sammāsamādhi` (right focus).
+(487.) **Discourse Definitions of Each Path Factor**:
 
-(487.)
-
-Of these, what is `sammādiṭṭhi`? Knowledge of `dukkha` (suffering), knowledge of the arising of `dukkha`, knowledge of the `nirodha` (cessation) of `dukkha`, knowledge of the `magga` leading to the `nirodha` of `dukkha`: this is called “`sammādiṭṭhi`”.
-
-Of these, what is `sammāsaṅkappa`? The intention of renunciation, the intention of non-ill-will, the intention of harmlessness: this is called “`sammāsaṅkappa`”.
-
-Of these, what is `sammāvācā`? Abstaining from false speech, abstaining from divisive speech, abstaining from harsh speech, abstaining from idle chatter: this is called “`sammāvācā`”.
-
-Of these, what is `sammākammanta`? Abstaining from killing living beings, abstaining from taking what is not given, abstaining from sexual misconduct: this is called “`sammākammanta`”.
-
-Of these, what is `sammāājīva`? Here an `ariyasāvaka` (disciple of the liberated), having abandoned wrong livelihood, makes a living by `sammāājīva`: this is called “`sammāājīva`”.
-
-Of these, what is `sammāvāyāma`? Here a bhikkhu generates desire, strives, arouses `viriya` (energy), exerts the `citta` (mind), and endeavours for the non-arising of unarisen harmful unwholesome `dhamma`s (phenomena / mental constructions); generates desire, strives, arouses `viriya`, exerts the mind, and endeavours for the abandoning of arisen harmful unwholesome `dhamma`s; generates desire, strives, arouses `viriya`, exerts the mind, and endeavours for the arising of unarisen wholesome `dhamma`s; generates desire, strives, arouses `viriya`, exerts the mind, and endeavours for the persistence, non-confusion, increase, abundance, `bhāvanā` (mental cultivation), and fulfilment of arisen wholesome `dhamma`s: this is called “`sammāvāyāma`”.
-
-Of these, what is `sammāsati`? Here a bhikkhu dwells observing the body in the body, ardent, clearly comprehending, possessing `sati` (awareness), having removed longing and `domanassa` (displeasure) towards the world; dwells observing `vedanā`s (feelings) in `vedanā`s, ardent, clearly comprehending, possessing `sati`, having removed longing and `domanassa` towards the world; dwells observing the `citta` in the mind, ardent, clearly comprehending, possessing `sati`, having removed longing and `domanassa` towards the world; dwells observing `dhamma`s in `dhamma`s, ardent, clearly comprehending, possessing `sati`, having removed longing and `domanassa` towards the world: this is called “`sammāsati`”.
-
-Of these, what is `sammāsamādhi`? Here a bhikkhu, quite secluded from sense desires, secluded from unwholesome `dhamma`s, enters and dwells in the first `jhāna` (mental disposition), accompanied by applied thought and sustained thought, with joy and pleasure born of seclusion; with the subsiding of applied thought and sustained thought, enters and dwells in the second `jhāna`, with internal clarity and singleness of mind, without applied thought and sustained thought, with joy and pleasure born of `samādhi` (focus); with the fading away of joy, dwells `upekkhā` (equanimity), aware, and clearly comprehending, and experiences pleasure with the body, entering and dwelling in the third `jhāna`, of which the liberated ones declare, “`upekkhā`, aware, one who dwells pleasantly”; with the abandoning of pleasure and the abandoning of pain, and with the earlier disappearance of gladness and `domanassa`, enters and dwells in the fourth `jhāna`, neither-painful-nor-pleasant, purified in `upekkhā` and `sati`: this is called “`sammāsamādhi`”.
-
-(488.)
-
-The liberated eightfold `magga`, namely: `sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvācā`, `sammākammanta`, `sammāājīva`, `sammāvāyāma`, `sammāsati`, and `sammāsamādhi`.
-
-(489.)
-
-Of these, what is `sammādiṭṭhi`? Here a bhikkhu mentally cultivates `sammādiṭṭhi` supported by seclusion, supported by dispassion, supported by `nirodha`, maturing in relinquishment; mentally cultivates `sammāsaṅkappa` … mentally cultivates `sammāvācā` … mentally cultivates `sammākammanta` … mentally cultivates `sammāājīva` … mentally cultivates `sammāvāyāma` … mentally cultivates `sammāsati` … mentally cultivates `sammāsamādhi` supported by seclusion, supported by dispassion, supported by `nirodha`, maturing in relinquishment.
-
-End of the Suttanta classification.
+| # | Path Factor | Canonical Discourse Definition |
+| :--- | :--- | :--- |
+| 1 | **`Sammādiṭṭhi`** *(Right view)* | Knowledge of `dukkha` (suffering), knowledge of the arising of `dukkha`, knowledge of the `nirodha` (cessation) of `dukkha`, and knowledge of the `magga` leading to the `nirodha` of `dukkha` |
+| 2 | **`Sammāsaṅkappa`** *(Right resolve)* | Intention of renunciation, intention of non-ill-will, and intention of harmlessness |
+| 3 | **`Sammāvācā`** *(Right speech)* | Abstaining from false speech, divisive speech, harsh speech, and idle chatter |
+| 4 | **`Sammākammanta`** *(Right action)* | Abstaining from killing living beings, taking what is not given, and sexual misconduct |
+| 5 | **`Sammāājīva`** *(Right livelihood)* | An `ariyasāvaka` (disciple of the liberated), having abandoned wrong livelihood, makes a living by `sammāājīva` |
+| 6 | **`Sammāvāyāma`** *(Right effort)* | Generating desire, striving, arousing `viriya` (energy), exerting the `citta` (mind), and endeavouring for: (a) non-arising of unarisen harmful unwholesome `dhamma`s; (b) abandoning of arisen harmful unwholesome `dhamma`s; (c) arising of unarisen wholesome `dhamma`s; (d) persistence, non-confusion, increase, abundance, `bhāvanā` (mental cultivation), and fulfilment of arisen wholesome `dhamma`s |
+| 7 | **`Sammāsati`** *(Right awareness)* | Dwelling observing body in body, `vedanā`s (feelings) in `vedanā`s, `citta` in `citta`, and `dhamma`s in `dhamma`s — ardent, clearly comprehending, possessing `sati` (awareness), having removed longing and `domanassa` (displeasure) towards the world |
+| 8 | **`Sammāsamādhi`** *(Right focus)* | Entering and dwelling in the **1st `jhāna`** (secluded from sense desires and unwholesome `dhamma`s, with applied and sustained thought, joy and pleasure born of seclusion); **2nd `jhāna`** (stilling applied and sustained thought, internal clarity and singleness of mind, joy and pleasure born of `samādhi`); **3rd `jhāna`** (fading away of joy, `upekkhā`, aware, clearly comprehending, experiencing pleasure with the body, declared by the liberated ones as “`upekkhā`, aware, one who dwells pleasantly”); **4th `jhāna`** (abandoning pleasure and pain, earlier disappearance of gladness and `domanassa`, neither-painful-nor-pleasant, purified in `upekkhā` and `sati`) |
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (486.)
@@ -141,16 +89,6 @@ End of the Suttanta classification.
 1634\. Tattha katamā sammāsati? Idha bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ, vedanāsu vedanānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ, citte cittānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ, dhammesu dhammānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ— ayaṁ vuccati “sammāsati”. (7)
 
 1635\. Tattha katamo sammāsamādhi? Idha bhikkhu vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṁ savicāraṁ vivekajaṁ pītisukhaṁ paṭhamaṁ jhānaṁ upasampajja viharati; vitakkavicārānaṁ vūpasamā ajjhattaṁ sampasādanaṁ cetaso ekodibhāvaṁ avitakkaṁ avicāraṁ samādhijaṁ pītisukhaṁ dutiyaṁ jhānaṁ upasampajja viharati; pītiyā ca virāgā upekkhako ca viharati sato ca sampajāno sukhañca kāyena paṭisaṁvedeti, yaṁ taṁ ariyā ācikkhanti “upekkhako satimā sukhavihārī”ti tatiyaṁ jhānaṁ upasampajja viharati; sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṁ atthaṅgamā adukkhamasukhaṁ upekkhāsatipārisuddhiṁ catutthaṁ jhānaṁ upasampajja viharati— ayaṁ vuccati “sammāsamādhi”. (8)
-
-(488.)
-
-1636\. Ariyo aṭṭhaṅgiko maggo, seyyathidaṁ— sammādiṭṭhi, sammāsaṅkappo, sammāvācā, sammākammanto, sammāājīvo, sammāvāyāmo, sammāsati, sammāsamādhi.
-
-(489.)
-
-1637\. Tattha katamā sammādiṭṭhi? Idha bhikkhu sammādiṭṭhiṁ bhāveti vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ, sammāsaṅkappaṁ bhāveti…pe… sammāvācaṁ bhāveti…pe… sammākammantaṁ bhāveti…pe… sammāājīvaṁ bhāveti…pe… sammāvāyāmaṁ bhāveti…pe… sammāsatiṁ bhāveti…pe… sammāsamādhiṁ bhāveti vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ.
-
-1638\. Suttantabhājanīyaṁ.
 </TabItem>
 <TabItem label="Pāḷi (Brahmi)">
 (486.)
@@ -174,16 +112,6 @@ End of the Suttanta classification.
 1634\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀓𑀸𑀬𑁂 𑀓𑀸𑀬𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺 𑀆𑀢𑀸𑀧𑀻 𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄 𑀲𑀢𑀺𑀫𑀸 𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁, 𑀯𑁂𑀤𑀦𑀸𑀲𑀼 𑀯𑁂𑀤𑀦𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺 𑀆𑀢𑀸𑀧𑀻 𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄 𑀲𑀢𑀺𑀫𑀸 𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁, 𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺 𑀆𑀢𑀸𑀧𑀻 𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄 𑀲𑀢𑀺𑀫𑀸 𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁, 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺 𑀆𑀢𑀸𑀧𑀻 𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄 𑀲𑀢𑀺𑀫𑀸 𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺”. (7)
 
 1635\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺 𑀯𑀺𑀯𑀺𑀘𑁆𑀘 𑀅𑀓𑀼𑀲𑀮𑁂𑀳𑀺 𑀥𑀫𑁆𑀫𑁂𑀳𑀺 𑀲𑀯𑀺𑀢𑀓𑁆𑀓𑀁 𑀲𑀯𑀺𑀘𑀸𑀭𑀁 𑀯𑀺𑀯𑁂𑀓𑀚𑀁 𑀧𑀻𑀢𑀺𑀲𑀼𑀔𑀁 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺; 𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀸𑀦𑀁 𑀯𑀽𑀧𑀲𑀫𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀲𑀫𑁆𑀧𑀲𑀸𑀤𑀦𑀁 𑀘𑁂𑀢𑀲𑁄 𑀏𑀓𑁄𑀤𑀺𑀪𑀸𑀯𑀁 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑀁 𑀅𑀯𑀺𑀘𑀸𑀭𑀁 𑀲𑀫𑀸𑀥𑀺𑀚𑀁 𑀧𑀻𑀢𑀺𑀲𑀼𑀔𑀁 𑀤𑀼𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺; 𑀧𑀻𑀢𑀺𑀬𑀸 𑀘 𑀯𑀺𑀭𑀸𑀕𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀓𑁄 𑀘 𑀯𑀺𑀳𑀭𑀢𑀺 𑀲𑀢𑁄 𑀘 𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄 𑀲𑀼𑀔𑀜𑁆𑀘 𑀓𑀸𑀬𑁂𑀦 𑀧𑀝𑀺𑀲𑀁𑀯𑁂𑀤𑁂𑀢𑀺, 𑀬𑀁 𑀢𑀁 𑀅𑀭𑀺𑀬𑀸 𑀆𑀘𑀺𑀓𑁆𑀔𑀦𑁆𑀢𑀺 “𑀉𑀧𑁂𑀓𑁆𑀔𑀓𑁄 𑀲𑀢𑀺𑀫𑀸 𑀲𑀼𑀔𑀯𑀺𑀳𑀸𑀭𑀻”𑀢𑀺 𑀢𑀢𑀺𑀬𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺; 𑀲𑀼𑀔𑀲𑁆𑀲 𑀘 𑀧𑀳𑀸𑀦𑀸 𑀤𑀼𑀓𑁆𑀔𑀲𑁆𑀲 𑀘 𑀧𑀳𑀸𑀦𑀸 𑀧𑀼𑀩𑁆𑀩𑁂𑀯 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀸𑀦𑀁 𑀅𑀢𑁆𑀣𑀗𑁆𑀕𑀫𑀸 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀢𑀺𑀧𑀸𑀭𑀺𑀲𑀼𑀤𑁆𑀥𑀺𑀁 𑀘𑀢𑀼𑀢𑁆𑀣𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺”. (8)
-
-(488.)
-
-1636\. 𑀅𑀭𑀺𑀬𑁄 𑀅𑀝𑁆𑀞𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄, 𑀲𑁂𑀬𑁆𑀬𑀣𑀺𑀤𑀁— 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺, 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁄, 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀘𑀸, 𑀲𑀫𑁆𑀫𑀸𑀓𑀫𑁆𑀫𑀦𑁆𑀢𑁄, 𑀲𑀫𑁆𑀫𑀸𑀆𑀚𑀻𑀯𑁄, 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀬𑀸𑀫𑁄, 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺, 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺.
-
-(489.)
-
-1637\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀯𑀺𑀯𑁂𑀓𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀁 𑀯𑀺𑀭𑀸𑀕𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀁 𑀦𑀺𑀭𑁄𑀥𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀁 𑀯𑁄𑀲𑁆𑀲𑀕𑁆𑀕𑀧𑀭𑀺𑀡𑀸𑀫𑀺𑀁, 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑀁 𑀪𑀸𑀯𑁂𑀢𑀺…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀘𑀁 𑀪𑀸𑀯𑁂𑀢𑀺…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀓𑀫𑁆𑀫𑀦𑁆𑀢𑀁 𑀪𑀸𑀯𑁂𑀢𑀺…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀆𑀚𑀻𑀯𑀁 𑀪𑀸𑀯𑁂𑀢𑀺…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀬𑀸𑀫𑀁 𑀪𑀸𑀯𑁂𑀢𑀺…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺𑀁 𑀪𑀸𑀯𑁂𑀢𑀺…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀯𑀺𑀯𑁂𑀓𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀁 𑀯𑀺𑀭𑀸𑀕𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀁 𑀦𑀺𑀭𑁄𑀥𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀁 𑀯𑁄𑀲𑁆𑀲𑀕𑁆𑀕𑀧𑀭𑀺𑀡𑀸𑀫𑀺𑀁.
-
-1638\. 𑀲𑀼𑀢𑁆𑀢𑀦𑁆𑀢𑀪𑀸𑀚𑀦𑀻𑀬𑀁.
 </TabItem>
 <TabItem label="Interlinear">
 (486.)
@@ -274,7 +202,47 @@ Of these, what is `sammāsamādhi`?
 ⏏️(idha) 🚹⨀①(bhikkhu) 🔴⨀🤘⏹(viviccati) ⏏️(eva) 🚹⨂③(kāma) 🔴⨀🤘⏹(viviccati) 🚹⨂③🆎(na+kusala) 🚹⨂③(dhamma) 🚻⨀①(savitakka) 🚻⨀①(savicāra) 🚻⨀①🆎(viveka+ja) 🚻⨀①🆎(pīti+sukha) 🚻⨀①(paṭhama) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚹⨂④🆎(vitakkā+vicāra) 🚹⨂①(vūpasama) 🚻⨀①(ajjhatta) 🚻⨀①(sampasādana) 🚹⨀①🆎(cetas+a) 🚹⨀②🆎(ekodi+bhāva) 🚹⨀②🆎(na+vitakka) 🚹⨀②🆎(na+vicāra) 🚹⨀②🆎(samādhi+ja) 🚹⨀②🆎(pīti+sukha) 🚹⨀②(dutiya) 🚹⨀②(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚺⨀③(pīti) ⏏️(ca) 🚺⨀①(virāga) 🚹⨀①🔽(ka)(upekkhaka) ⏏️(ca) 🟢⨀🤟▶️(viharati) 🚹⨀①🔽(ta)(sata) ⏏️(ca) 🚹⨀①(sampajāna) 🚹⨀②(sukha) 🚹⨀③(kāya) 🟢⨀🤟▶️(paṭisaṁvedeti) *️⃣🤟🚻⨀①(ya) *️⃣🤟🚻⨀①(ta) 🚺⨀①(ariya) 🟢⨂🤟▶️(ācikkhati) 🚹⨀①🔽(ka)(upekkhaka) 🚹⨀①(satimant) 🚹⨀①🆎(sukha+vihārī) ⏏️(iti) 🚻⨀①(tatiya) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚻⨀④(sukha) ⏏️(ca) 🚻⨂①(pahāna) 🚻⨀④(dukkha) ⏏️(ca) 🚻⨂①(pahāna) *️⃣🤟🚻⨂②(pubba) ⏏️(eva) 🚻⨂④🆎(somanassa+domanassa) 🚹⨂①🆎(atthaṁ+gama) 🚻⨀①🆎(adukkhaṁ+asukha) 🚻⨀①🆎(upekkhā+sati+pārisuddhi) 🚻⨀①(catuttha) 🚻⨀①(jhāna) 🟢⨀🤘⏹(upasampajjati) 🟢⨀🤟▶️(viharati) 🚻⨀①(aya) 🔴⨀🤟▶️(vacati) 🚻⨀①🆎(sammā+samādhi)  
 here | bhikkhu | is separate | only | sensuality | is separate | unwholesome | phenomenon | with thinking | with management | born from seclusion | delight and ease | first | mental disposition | becomes fully ordained | lives | thinking and investigating | peace | self | calming | with mind | singleness | free from thinking | free from discursive thought | born from stable mind | having delight and ease | second | mental disposition | becomes fully ordained | lives | joy | and | multi-coloured | equanimity | and | lives | mindful | and | clearly aware | pleasure | body | personally experiences | which | it | liberated | informs | equanimity | awareness | who lives at ease | ' ' | third | mental disposition | becomes fully ordained | lives | pleasure | and | giving up | suffering | and | giving up | previous | only | pleasure and displeasure | disappearance | neutral | which possesses purification of awareness by | fourth | mental disposition | becomes fully ordained | lives | good luck | is said to be | right focus  
 Here a bhikkhu, quite secluded from sense desires, secluded from unwholesome `dhamma`s, enters and dwells in the first `jhāna` (mental disposition), accompanied by applied thought and sustained thought, with joy and pleasure born of seclusion; with the subsiding of applied thought and sustained thought, enters and dwells in the second `jhāna`, with internal clarity and singleness of mind, without applied thought and sustained thought, with joy and pleasure born of `samādhi` (focus); with the fading away of joy, dwells `upekkhā` (equanimity), aware, and clearly comprehending, and experiences pleasure with the body, entering and dwelling in the third `jhāna`, of which the liberated ones declare, “`upekkhā`, aware, one who dwells pleasantly”; with the abandoning of pleasure and the abandoning of pain, and with the earlier disappearance of gladness and `domanassa`, enters and dwells in the fourth `jhāna`, neither-painful-nor-pleasant, purified in `upekkhā` and `sati`: this is called “`sammāsamādhi`”.
+</TabItem>
+</Tabs>
 
+
+### 11.1.2 Cultivation Supported by Seclusion and Relinquishment (Units 488–489)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+(488.) The liberated eightfold `magga`: `sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvācā`, `sammākammanta`, `sammāājīva`, `sammāvāyāma`, `sammāsati`, and `sammāsamādhi`.
+
+(489.) **Relinquishment-Oriented Cultivation**:
+
+| Unit | Path Factors | Mode of Mental Cultivation (`Bhāvanā`) |
+| :--- | :--- | :--- |
+| (489.) | `Sammādiṭṭhi` · `Sammāsaṅkappa` · `Sammāvācā` · `Sammākammanta` · `Sammāājīva` · `Sammāvāyāma` · `Sammāsati` · `Sammāsamādhi` | A bhikkhu mentally cultivates each of the eight factors **supported by seclusion, supported by dispassion, supported by `nirodha` (cessation), maturing in relinquishment** |
+
+*End of the Suttanta classification.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+(488.)
+
+1636\. Ariyo aṭṭhaṅgiko maggo, seyyathidaṁ— sammādiṭṭhi, sammāsaṅkappo, sammāvācā, sammākammanto, sammāājīvo, sammāvāyāmo, sammāsati, sammāsamādhi.
+
+(489.)
+
+1637\. Tattha katamā sammādiṭṭhi? Idha bhikkhu sammādiṭṭhiṁ bhāveti vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ, sammāsaṅkappaṁ bhāveti…pe… sammāvācaṁ bhāveti…pe… sammākammantaṁ bhāveti…pe… sammāājīvaṁ bhāveti…pe… sammāvāyāmaṁ bhāveti…pe… sammāsatiṁ bhāveti…pe… sammāsamādhiṁ bhāveti vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ.
+
+1638\. Suttantabhājanīyaṁ.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+(488.)
+
+1636\. 𑀅𑀭𑀺𑀬𑁄 𑀅𑀝𑁆𑀞𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄, 𑀲𑁂𑀬𑁆𑀬𑀣𑀺𑀤𑀁— 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺, 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁄, 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀘𑀸, 𑀲𑀫𑁆𑀫𑀸𑀓𑀫𑁆𑀫𑀦𑁆𑀢𑁄, 𑀲𑀫𑁆𑀫𑀸𑀆𑀚𑀻𑀯𑁄, 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀬𑀸𑀫𑁄, 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺, 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺.
+
+(489.)
+
+1637\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀯𑀺𑀯𑁂𑀓𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀁 𑀯𑀺𑀭𑀸𑀕𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀁 𑀦𑀺𑀭𑁄𑀥𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀁 𑀯𑁄𑀲𑁆𑀲𑀕𑁆𑀕𑀧𑀭𑀺𑀡𑀸𑀫𑀺𑀁, 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑀁 𑀪𑀸𑀯𑁂𑀢𑀺…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀘𑀁 𑀪𑀸𑀯𑁂𑀢𑀺…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀓𑀫𑁆𑀫𑀦𑁆𑀢𑀁 𑀪𑀸𑀯𑁂𑀢𑀺…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀆𑀚𑀻𑀯𑀁 𑀪𑀸𑀯𑁂𑀢𑀺…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀬𑀸𑀫𑀁 𑀪𑀸𑀯𑁂𑀢𑀺…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺𑀁 𑀪𑀸𑀯𑁂𑀢𑀺…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀯𑀺𑀯𑁂𑀓𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀁 𑀯𑀺𑀭𑀸𑀕𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀁 𑀦𑀺𑀭𑁄𑀥𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀁 𑀯𑁄𑀲𑁆𑀲𑀕𑁆𑀕𑀧𑀭𑀺𑀡𑀸𑀫𑀺𑀁.
+
+1638\. 𑀲𑀼𑀢𑁆𑀢𑀦𑁆𑀢𑀪𑀸𑀚𑀦𑀻𑀬𑀁.
+</TabItem>
+<TabItem label="Interlinear">
 (488.)
 
 10.1 Ariyo aṭṭhaṅgiko maggo, seyyathidaṁ— sammādiṭṭhi, sammāsaṅkappo, sammāvācā, sammākammanto, sammāājīvo, sammāvāyāmo, sammāsati, sammāsamādhi.  
@@ -301,93 +269,60 @@ End of the Suttanta classification.
 </TabItem>
 </Tabs>
 
+
+---
+
 ## 11.2 Abhidhammabhājanīya (Abhidhamma Analysis)
+
+The Abhidhamma Analysis maps the path factors exclusively inside **`lokuttara` (beyond the world) consciousness** — first as **wholesome path** (`490–497`) and then as **resultant fruit of emptiness** (`498–503`) — showing three configurations in each: the full **eightfold path**, the **fivefold reduction** (omitting the three `virati` ethical abstinences), and **factor-by-factor isolation**.
+
+```mermaid
+flowchart TD
+    LOK["Lokuttara Jhāna<br/>(Leading Out · To Dispersal · First Stage)"]
+    LOK --> K["11.2.1 Wholesome Path<br/>(Units 490–497)"]
+    LOK --> V["11.2.2 Resultant Fruit of Emptiness<br/>(Units 498–503)"]
+    K --> K8["8-Fold Path (490–492)<br/>All 8 factors incl. 3 viratis"]
+    K --> K5["5-Fold Path (493–495)<br/>View · Resolve · Effort · Awareness · Focus"]
+    K --> K1["Single-Factor Isolation (496–497)<br/>Each of the 5 factors isolated"]
+    V --> V8["8-Fold Fruit (498–499)"]
+    V --> V5["5-Fold Fruit (500–501)"]
+    V --> V1["Single-Factor Isolation (502–503)"]
+```
+
+| Path Configuration | Active Path Factors | Omitted Factors & Reason |
+| :--- | :--- | :--- |
+| **Eightfold (`Aṭṭhaṅgika`)** | View, Resolve, Speech, Action, Livelihood, Effort, Awareness, Focus | None — all 8 path factors co-arise in full `lokuttara` path/fruit |
+| **Fivefold (`Pañcaṅgika`)** | View, Resolve, Effort, Awareness, Focus | The 3 `virati`s (`sammāvācā`, `sammākammanta`, `sammāājīva`) treated separately |
+
+### 11.2.1 `Lokuttara` Wholesome Path — Eightfold, Fivefold & Single-Factor Modes (Units 490–497)
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(490.)
+**Context (`491.`, `494.`, `497.`)**: A bhikkhu mentally cultivates the `lokuttara` (beyond the world) `jhāna` that is leading out, leading to dispersal, for the abandoning of speculative `diṭṭhi`s (views), for attaining the first stage, quite secluded from sense desires … entering and dwelling in the first `jhāna`, which has painful progress and slow direct knowledge.
 
-The eightfold `magga`: `sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvācā`, `sammākammanta`, `sammāājīva`, `sammāvāyāma`, `sammāsati`, and `sammāsamādhi`.
+#### Eightfold Wholesome Path (Units 490–492)
 
-(491.)
+(490.) The eightfold `magga`: `sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvācā`, `sammākammanta`, `sammāājīva`, `sammāvāyāma`, `sammāsati`, and `sammāsamādhi`.
 
-Of these, what is the eightfold `magga`? Here, at a time when a bhikkhu mentally cultivates the `lokuttara` (beyond the world) `jhāna` that is leading out, leading to dispersal, for the abandoning of speculative `diṭṭhi`s (views), for attaining the first stage, quite secluded from sense desires … enters and dwells in the first `jhāna`, which has painful progress and slow direct knowledge, at that time there is the eightfold `magga`: `sammādiṭṭhi` … `sammāsamādhi`.
+(491.) At the time of cultivating the `lokuttara` first `jhāna` (painful progress, slow direct knowledge), the eightfold `magga` arises.
 
-(492.)
+| Unit | Path Factor | Abhidhamma Synonym Set & Role |
+| :--- | :--- | :--- |
+| (492.) | **`Sammādiṭṭhi`** | `Paññā` (understanding) … non-delusion, investigation of `dhamma`s, `sammādiṭṭhi`, `bojjhaṅga` (factor of awakening) of investigation of `dhamma`s, `maggaṅga` included in the path |
+| (492.) | **`Sammāsaṅkappa`** | Reasoning, applied thought, intention, focused application (`appanā` [settled focus]), application, fixing of the mind, `sammāsaṅkappa`, `maggaṅga` included in the path |
+| (492.) | **`Sammāvācā`** | Abstaining, desisting, refraining, restraint, non-doing, non-performance, non-transgression, non-overstepping of boundaries, breaking down the bridge of the **four kinds of verbal misconduct**, `sammāvācā`, `maggaṅga` included in the path |
+| (492.) | **`Sammākammanta`** | Abstaining, desisting, refraining, restraint, non-doing, non-performance, non-transgression, non-overstepping of boundaries, breaking down the bridge of the **three kinds of bodily misconduct**, `sammākammanta`, `maggaṅga` included in the path |
+| (492.) | **`Sammāājīva`** | Abstaining, desisting, refraining, restraint, non-doing, non-performance, non-transgression, non-overstepping of boundaries, breaking down the bridge of **wrong livelihood**, `sammāājīva`, `maggaṅga` included in the path |
+| (492.) | **`Sammāvāyāma`** | `Cetasika` (mental) arousal of `viriya` … `sammāvāyāma`, `bojjhaṅga` of `viriya`, `maggaṅga` included in the path |
+| (492.) | **`Sammāsati`** | `Sati` … `sammāsati`, `bojjhaṅga` of `sati`, `maggaṅga` included in the path |
+| (492.) | **`Sammāsamādhi`** | Stability of mind … `sammāsamādhi`, `bojjhaṅga` of `samādhi`, `maggaṅga` included in the path. *The remaining `dhamma`s are associated with the eightfold `magga`.* |
 
-Of these, what is `sammādiṭṭhi`? Whatever is `paññā` (understanding), `paññā` … non-delusion, investigation of `dhamma`s (phenomena / mental constructions), `sammādiṭṭhi`, the `bojjhaṅga` (factor of awakening) of investigation of `dhamma`s, a `maggaṅga` (path factor) included in the path: this is called “`sammādiṭṭhi`”.
+#### Fivefold Wholesome Path & Single-Factor Isolation (Units 493–497)
 
-Of these, what is `sammāsaṅkappa`? Whatever is reasoning, applied thought, intention, focused application (`appanā` (settled focus)), application, fixing of the mind, `sammāsaṅkappa`, a `maggaṅga` included in the path: this is called “`sammāsaṅkappa`”.
-
-Of these, what is `sammāvācā`? Whatever is abstaining, desisting, refraining, restraint, non-doing, non-performance, non-transgression, non-overstepping of boundaries, breaking down the bridge of the four kinds of verbal misconduct, `sammāvācā`, a `maggaṅga` included in the path: this is called “`sammāvācā`”.
-
-Of these, what is `sammākammanta`? Whatever is abstaining, desisting, refraining, restraint, non-doing, non-performance, non-transgression, non-overstepping of boundaries, breaking down the bridge of the three kinds of bodily misconduct, `sammākammanta`, a `maggaṅga` included in the path: this is called “`sammākammanta`”.
-
-Of these, what is `sammāājīva`? Whatever is abstaining, desisting, refraining, restraint, non-doing, non-performance, non-transgression, non-overstepping of boundaries, breaking down the bridge of wrong livelihood, `sammāājīva`, a `maggaṅga` included in the path: this is called “`sammāājīva`”.
-
-Of these, what is `sammāvāyāma`? Whatever is `cetasika` (mental) arousal of `viriya` … `sammāvāyāma`, the `bojjhaṅga` of `viriya`, a `maggaṅga` included in the path: this is called “`sammāvāyāma`”.
-
-Of these, what is `sammāsati`? Whatever is `sati`, `sati` … `sammāsati`, the `bojjhaṅga` of `sati`, a `maggaṅga` included in the path: this is called “`sammāsati`”.
-
-Of these, what is `sammāsamādhi`? Whatever is stability of mind … `sammāsamādhi`, the `bojjhaṅga` of `samādhi`, a `maggaṅga` included in the path: this is called “`sammāsamādhi`”. This is called “the eightfold `magga`”. The remaining `dhamma`s are associated with the eightfold `magga`.
-
-(493.)
-
-The fivefold `magga`: `sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvāyāma`, `sammāsati`, and `sammāsamādhi`.
-
-(494.)
-
-Of these, what is the fivefold `magga`? Here, at a time when a bhikkhu mentally cultivates the `lokuttara` `jhāna` that is leading out, leading to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, quite secluded from sense desires … enters and dwells in the first `jhāna`, which has painful progress and slow direct knowledge, at that time there is the fivefold `magga`: `sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvāyāma`, `sammāsati`, and `sammāsamādhi`.
-
-(495.)
-
-Of these, what is `sammādiṭṭhi`? Whatever is `paññā`, `paññā` … non-delusion, investigation of `dhamma`s, `sammādiṭṭhi`, the `bojjhaṅga` of investigation of `dhamma`s, a `maggaṅga` included in the path: this is called “`sammādiṭṭhi`”.
-
-Of these, what is `sammāsaṅkappa`? Whatever is reasoning, applied thought … `sammāsaṅkappa`, a `maggaṅga` included in the path: this is called “`sammāsaṅkappa`”.
-
-Of these, what is `sammāvāyāma`? Whatever is mental arousal of `viriya` … `sammāvāyāma`, the `bojjhaṅga` of `viriya`, a `maggaṅga` included in the path: this is called “`sammāvāyāma`”.
-
-Of these, what is `sammāsati`? Whatever is `sati`, `sati` … `sammāsati`, the `bojjhaṅga` of `sati`, a `maggaṅga` included in the path: this is called “`sammāsati`”.
-
-Of these, what is `sammāsamādhi`? Whatever is stability of mind … `sammāsamādhi`, the `bojjhaṅga` of `samādhi`, a `maggaṅga` included in the path: this is called “`sammāsamādhi`”. This is called “the fivefold `magga`”. The remaining `dhamma`s are associated with the fivefold `magga`.
-
-(496.)
-
-The fivefold `magga`: `sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvāyāma`, `sammāsati`, and `sammāsamādhi`.
-
-(497.)
-
-Of these, what is `sammādiṭṭhi`? Here, at a time when a bhikkhu mentally cultivates the `lokuttara` `jhāna` that is leading out, leading to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, quite secluded from sense desires … enters and dwells in the first `jhāna`, which has painful progress and slow direct `paññā`: whatever at that time is `paññā`, `paññā` … non-delusion, investigation of `dhamma`s, `sammādiṭṭhi`, the `bojjhaṅga` of investigation of `dhamma`s, a `maggaṅga` included in the path: this is called “`sammādiṭṭhi`”. The remaining `dhamma`s are associated with `sammādiṭṭhi` … the remaining `dhamma`s are associated with `sammāsaṅkappa` … the remaining `dhamma`s are associated with `sammāvāyāma` … the remaining `dhamma`s are associated with `sammāsati`.
-
-Of these, what is `sammāsamādhi`? Here, at a time when a bhikkhu mentally cultivates the `lokuttara` `jhāna` that is leading out, leading to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, quite secluded from sense desires … enters and dwells in the first `jhāna`, which has painful progress and slow direct knowledge: whatever at that time is stability of mind … `sammāsamādhi`, the `bojjhaṅga` of `samādhi`, a `maggaṅga` included in the path: this is called “`sammāsamādhi`”. The remaining `dhamma`s are associated with `sammāsamādhi`.
-
-(498.)
-
-The eightfold `magga`: `sammādiṭṭhi` … `sammāsamādhi`.
-
-(499.)
-
-Of these, what is the eightfold `magga`? Here, at a time when a bhikkhu mentally cultivates the `lokuttara` `jhāna` that is leading out, leading to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, quite secluded from sense desires … enters and dwells in the first `jhāna`, which has painful progress and slow direct knowledge, at that time there is `phassa` (contact) … there is non-distraction. These `dhamma`s are wholesome. As the result of having done and mentally cultivated that very `lokuttara` wholesome `jhāna`, quite secluded from sense desires … he enters and dwells in the first `jhāna`, which has painful progress and slow direct knowledge, of emptiness; at that time there is the eightfold `magga`: `sammādiṭṭhi` … `sammāsamādhi`. This is called “the eightfold `magga`”. The remaining `dhamma`s are associated with the eightfold `magga`.
-
-(500.)
-
-The fivefold `magga`: `sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvāyāma`, `sammāsati`, and `sammāsamādhi`.
-
-(501.)
-
-Of these, what is the fivefold `magga`? Here, on an occasion when a bhikkhu develops the `lokuttara` `jhāna` that leads out, leads to dispersal, for the abandoning of `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna`, whose practice is painful and whose direct knowledge is slow—on that occasion there is `phassa`… non-distraction. These `dhamma`s are wholesome. Because that very `lokuttara` wholesome `jhāna` has been done and mentally cultivated, as a result, secluded from sensual desires… entering and dwelling in the first `jhāna`, whose practice is painful and whose direct knowledge is slow, characterised by emptiness—on that occasion there is a five-factored `magga`: `sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvāyāma`, `sammāsati`, `sammāsamādhi`. This is called “the five-factored `magga`”. The remaining `dhamma`s are associated with the five-factored `magga`.
-
-(502.)
-
-The five-factored `magga`—`sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvāyāma`, `sammāsati`, `sammāsamādhi`.
-
-(503.)
-
-Of these, what is `sammādiṭṭhi`? Here, on an occasion when a bhikkhu develops the `lokuttara` `jhāna` that leads out, leads to dispersal, for the abandoning of `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna`, whose practice is painful and whose direct knowledge is slow—on that occasion there is `phassa`… non-distraction. These `dhamma`s are wholesome. Because that very `lokuttara` wholesome `jhāna` has been done and mentally cultivated, as a result, secluded from sensual desires… entering and dwelling in the first `jhāna`, whose practice is painful and whose direct `paññā` is slow, characterised by emptiness—whatever `paññā`, `paññā`… non-delusion, investigation of `dhamma`s, `sammādiṭṭhi`, `bojjhaṅga` of investigation of `dhamma`s, `maggaṅga`, included in the path there is on that occasion, this is called “`sammādiṭṭhi`”. The remaining `dhamma`s are associated with `sammādiṭṭhi`… the remaining `dhamma`s are associated with `sammāsaṅkappa`… the remaining `dhamma`s are associated with `sammāvāyāma`… the remaining `dhamma`s are associated with `sammāsati`.
-
-Of these, what is `sammāsamādhi`? Here, on an occasion when a bhikkhu develops the `lokuttara` `jhāna` that leads out, leads to dispersal, for the abandoning of `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna`, whose practice is painful and whose direct knowledge is slow—on that occasion there is `phassa`… non-distraction. These `dhamma`s are wholesome. Because that very `lokuttara` wholesome `jhāna` has been done and mentally cultivated, as a result, secluded from sensual desires… entering and dwelling in the first `jhāna`, whose practice is painful and whose direct knowledge is slow, characterised by emptiness—whatever stability of mind, steadfastness, firmness, non-distraction, non-scattering, undistractedness of mind, calm, `samādhi` `indriya` (faculty), `samādhi` power, `sammāsamādhi`, `bojjhaṅga` of `samādhi`, `maggaṅga`, included in the path there is on that occasion, this is called “`sammāsamādhi`”. The remaining `dhamma`s are associated with `sammāsamādhi`.
-
-The Abhidhamma analysis section.
+| Units | Analytical Mode | Path Factors Included | Associated `Dhamma`s |
+| :--- | :--- | :--- | :--- |
+| (493.–495.) | **Fivefold wholesome `magga`** | `Sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvāyāma`, `sammāsati`, `sammāsamādhi` (defined by the same Abhidhamma synonym sets as in `492.`) | Remaining `dhamma`s are associated with the fivefold `magga` |
+| (496.–497.) | **Single-factor isolation** | Each of the five factors defined individually in the same `lokuttara` first `jhāna` (`sammādiṭṭhi` … `sammāsaṅkappa` … `sammāvāyāma` … `sammāsati` … `sammāsamādhi`) | Remaining `dhamma`s are associated with each respective individual path factor |
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (490.)
@@ -445,34 +380,6 @@ The Abhidhamma analysis section.
 1657\. Tattha katamā sammādiṭṭhi? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, yā tasmiṁ samaye paññā pajānanā…pe… amoho dhammavicayo sammādiṭṭhi dhammavicayasambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— ayaṁ vuccati “sammādiṭṭhi”. Avasesā dhammā sammādiṭṭhiyā sampayuttā…pe… avasesā dhammā sammāsaṅkappena sampayuttā…pe… avasesā dhammā sammāvāyāmena sampayuttā…pe… avasesā dhammā sammāsatiyā sampayuttā.
 
 1658\. Tattha katamo sammāsamādhi? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, yā tasmiṁ samaye cittassa ṭhiti…pe… sammāsamādhi samādhisambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— ayaṁ vuccati “sammāsamādhi”. Avasesā dhammā sammāsamādhinā sampayuttā.
-
-(498.)
-
-1659\. Aṭṭhaṅgiko maggo— sammādiṭṭhi…pe… sammāsamādhi.
-
-(499.)
-
-1660\. Tattha katamo aṭṭhaṅgiko maggo? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ suññataṁ, tasmiṁ samaye aṭṭhaṅgiko maggo hoti— sammādiṭṭhi…pe… sammāsamādhi. Ayaṁ vuccati “aṭṭhaṅgiko maggo”. Avasesā dhammā aṭṭhaṅgikena maggena sampayuttā.
-
-(500.)
-
-1661\. Pañcaṅgiko maggo— sammādiṭṭhi, sammāsaṅkappo, sammāvāyāmo, sammāsati, sammāsamādhi.
-
-(501.)
-
-1662\. Tattha katamo pañcaṅgiko maggo? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ suññataṁ, tasmiṁ samaye pañcaṅgiko maggo hoti— sammādiṭṭhi, sammāsaṅkappo, sammāvāyāmo, sammāsati, sammāsamādhi. Ayaṁ vuccati “pañcaṅgiko maggo”. Avasesā dhammā pañcaṅgikena maggena sampayuttā.
-
-(502.)
-
-1663\. Pañcaṅgiko maggo— sammādiṭṭhi, sammāsaṅkappo, sammāvāyāmo, sammāsati, sammāsamādhi.
-
-(503.)
-
-1664\. Tattha katamā sammādiṭṭhi? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ suññataṁ, yā tasmiṁ samaye paññā pajānanā…pe… amoho dhammavicayo sammādiṭṭhi dhammavicayasambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— ayaṁ vuccati “sammādiṭṭhi”. Avasesā dhammā sammādiṭṭhiyā sampayuttā…pe… avasesā dhammā sammāsaṅkappena sampayuttā…pe… avasesā dhammā sammāvāyāmena sampayuttā…pe… avasesā dhammā sammāsatiyā sampayuttā.
-
-1665\. Tattha katamo sammāsamādhi? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ suññataṁ, yā tasmiṁ samaye cittassa ṭhiti saṇṭhiti avaṭṭhiti avisāhāro avikkhepo avisāhaṭamānasatā samatho samādhindriyaṁ samādhibalaṁ sammāsamādhi samādhisambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— ayaṁ vuccati “sammāsamādhi”. Avasesā dhammā sammāsamādhinā sampayuttā.
-
-1666\. Abhidhammabhājanīyaṁ.
 </TabItem>
 <TabItem label="Pāḷi (Brahmi)">
 (490.)
@@ -530,34 +437,6 @@ The Abhidhamma analysis section.
 1657\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀧𑀜𑁆𑀜𑀸 𑀧𑀚𑀸𑀦𑀦𑀸…𑀧𑁂… 𑀅𑀫𑁄𑀳𑁄 𑀥𑀫𑁆𑀫𑀯𑀺𑀘𑀬𑁄 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺 𑀥𑀫𑁆𑀫𑀯𑀺𑀘𑀬𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀁 𑀫𑀕𑁆𑀕𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀁— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺𑀬𑀸 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁂𑀦 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀬𑀸𑀫𑁂𑀦 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺𑀬𑀸 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
 
 1658\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀞𑀺𑀢𑀺…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺 𑀲𑀫𑀸𑀥𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀁 𑀫𑀕𑁆𑀕𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀁— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺𑀦𑀸 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-(498.)
-
-1659\. 𑀅𑀝𑁆𑀞𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄— 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺.
-
-(499.)
-
-1660\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀅𑀝𑁆𑀞𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀛𑀸𑀦𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀪𑀸𑀯𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁 𑀲𑀼𑀜𑁆𑀜𑀢𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀅𑀝𑁆𑀞𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄 𑀳𑁄𑀢𑀺— 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺. 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀅𑀝𑁆𑀞𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀅𑀝𑁆𑀞𑀗𑁆𑀕𑀺𑀓𑁂𑀦 𑀫𑀕𑁆𑀕𑁂𑀦 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-(500.)
-
-1661\. 𑀧𑀜𑁆𑀘𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄— 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺, 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁄, 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀬𑀸𑀫𑁄, 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺, 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺.
-
-(501.)
-
-1662\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀧𑀜𑁆𑀘𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀛𑀸𑀦𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀪𑀸𑀯𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁 𑀲𑀼𑀜𑁆𑀜𑀢𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀧𑀜𑁆𑀘𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄 𑀳𑁄𑀢𑀺— 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺, 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁄, 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀬𑀸𑀫𑁄, 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺, 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺. 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀧𑀜𑁆𑀘𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀧𑀜𑁆𑀘𑀗𑁆𑀕𑀺𑀓𑁂𑀦 𑀫𑀕𑁆𑀕𑁂𑀦 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-(502.)
-
-1663\. 𑀧𑀜𑁆𑀘𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄— 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺, 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁄, 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀬𑀸𑀫𑁄, 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺, 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺.
-
-(503.)
-
-1664\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀛𑀸𑀦𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀪𑀸𑀯𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁 𑀲𑀼𑀜𑁆𑀜𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀧𑀜𑁆𑀜𑀸 𑀧𑀚𑀸𑀦𑀦𑀸…𑀧𑁂… 𑀅𑀫𑁄𑀳𑁄 𑀥𑀫𑁆𑀫𑀯𑀺𑀘𑀬𑁄 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺 𑀥𑀫𑁆𑀫𑀯𑀺𑀘𑀬𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀁 𑀫𑀕𑁆𑀕𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀁— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺𑀬𑀸 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁂𑀦 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀬𑀸𑀫𑁂𑀦 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺𑀬𑀸 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-1665\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀛𑀸𑀦𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀪𑀸𑀯𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁 𑀲𑀼𑀜𑁆𑀜𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀞𑀺𑀢𑀺 𑀲𑀡𑁆𑀞𑀺𑀢𑀺 𑀅𑀯𑀝𑁆𑀞𑀺𑀢𑀺 𑀅𑀯𑀺𑀲𑀸𑀳𑀸𑀭𑁄 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀅𑀯𑀺𑀲𑀸𑀳𑀝𑀫𑀸𑀦𑀲𑀢𑀸 𑀲𑀫𑀣𑁄 𑀲𑀫𑀸𑀥𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀫𑀸𑀥𑀺𑀩𑀮𑀁 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺 𑀲𑀫𑀸𑀥𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀁 𑀫𑀕𑁆𑀕𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀁— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺𑀦𑀸 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-1666\. 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀪𑀸𑀚𑀦𑀻𑀬𑀁.
 </TabItem>
 <TabItem label="Interlinear">
 (490.)
@@ -790,7 +669,83 @@ Here, at a time when a bhikkhu mentally cultivates the `lokuttara` `jhāna` that
 🚹⨂①(avasesa) 🚹⨂①(dhamma) 🚹⨀③🆎(sammā+samādhi) 🚹⨂①🔽(ta)(sampayutta)  
 remaining | phenomenon | right focus | associated  
 The remaining `dhamma`s are associated with `sammāsamādhi`.
+</TabItem>
+</Tabs>
 
+
+### 11.2.2 `Lokuttara` Resultant Fruit of Emptiness — Eightfold, Fivefold & Single-Factor Modes (Units 498–503)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+**Resultant Context (`499.`, `501.`, `503.`)**: Because that very `lokuttara` wholesome `jhāna` (having `phassa` … non-distraction) has been done and mentally cultivated, as its **resultant**, the bhikkhu enters and dwells in the first `jhāna` (painful practice, slow direct knowledge), **characterised by emptiness (`suññata`)**.
+
+| Units | Resultant Mode | Path Factors & Key Definitions | Associated `Dhamma`s |
+| :--- | :--- | :--- | :--- |
+| (498.–499.) | **Eightfold resultant `magga`** | `Sammādiṭṭhi` … `sammāsamādhi` arising in the resultant `lokuttara` first `jhāna` of emptiness | Remaining `dhamma`s are associated with the eightfold `magga` |
+| (500.–501.) | **Fivefold resultant `magga`** | `Sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvāyāma`, `sammāsati`, `sammāsamādhi` arising in the resultant `lokuttara` first `jhāna` of emptiness | Remaining `dhamma`s are associated with the fivefold `magga` |
+| (502.–503.) | **Single-factor resultant isolation** | `Sammādiṭṭhi` (`paññā` … non-delusion, investigation of `dhamma`s, `bojjhaṅga` of investigation, `maggaṅga`) … `sammāsaṅkappa` … `sammāvāyāma` … `sammāsati` … `sammāsamādhi` (stability of mind, steadfastness, firmness, non-distraction, non-scattering, undistractedness of mind, calm, `samādhi` `indriya`, `samādhi` power, `sammāsamādhi`, `bojjhaṅga` of `samādhi`, `maggaṅga`, included in the path) | Remaining `dhamma`s are associated with each respective individual path factor |
+
+*The Abhidhamma analysis section.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+(498.)
+
+1659\. Aṭṭhaṅgiko maggo— sammādiṭṭhi…pe… sammāsamādhi.
+
+(499.)
+
+1660\. Tattha katamo aṭṭhaṅgiko maggo? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ suññataṁ, tasmiṁ samaye aṭṭhaṅgiko maggo hoti— sammādiṭṭhi…pe… sammāsamādhi. Ayaṁ vuccati “aṭṭhaṅgiko maggo”. Avasesā dhammā aṭṭhaṅgikena maggena sampayuttā.
+
+(500.)
+
+1661\. Pañcaṅgiko maggo— sammādiṭṭhi, sammāsaṅkappo, sammāvāyāmo, sammāsati, sammāsamādhi.
+
+(501.)
+
+1662\. Tattha katamo pañcaṅgiko maggo? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ suññataṁ, tasmiṁ samaye pañcaṅgiko maggo hoti— sammādiṭṭhi, sammāsaṅkappo, sammāvāyāmo, sammāsati, sammāsamādhi. Ayaṁ vuccati “pañcaṅgiko maggo”. Avasesā dhammā pañcaṅgikena maggena sampayuttā.
+
+(502.)
+
+1663\. Pañcaṅgiko maggo— sammādiṭṭhi, sammāsaṅkappo, sammāvāyāmo, sammāsati, sammāsamādhi.
+
+(503.)
+
+1664\. Tattha katamā sammādiṭṭhi? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ suññataṁ, yā tasmiṁ samaye paññā pajānanā…pe… amoho dhammavicayo sammādiṭṭhi dhammavicayasambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— ayaṁ vuccati “sammādiṭṭhi”. Avasesā dhammā sammādiṭṭhiyā sampayuttā…pe… avasesā dhammā sammāsaṅkappena sampayuttā…pe… avasesā dhammā sammāvāyāmena sampayuttā…pe… avasesā dhammā sammāsatiyā sampayuttā.
+
+1665\. Tattha katamo sammāsamādhi? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ suññataṁ, yā tasmiṁ samaye cittassa ṭhiti saṇṭhiti avaṭṭhiti avisāhāro avikkhepo avisāhaṭamānasatā samatho samādhindriyaṁ samādhibalaṁ sammāsamādhi samādhisambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— ayaṁ vuccati “sammāsamādhi”. Avasesā dhammā sammāsamādhinā sampayuttā.
+
+1666\. Abhidhammabhājanīyaṁ.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+(498.)
+
+1659\. 𑀅𑀝𑁆𑀞𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄— 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺.
+
+(499.)
+
+1660\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀅𑀝𑁆𑀞𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀛𑀸𑀦𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀪𑀸𑀯𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁 𑀲𑀼𑀜𑁆𑀜𑀢𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀅𑀝𑁆𑀞𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄 𑀳𑁄𑀢𑀺— 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺. 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀅𑀝𑁆𑀞𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀅𑀝𑁆𑀞𑀗𑁆𑀕𑀺𑀓𑁂𑀦 𑀫𑀕𑁆𑀕𑁂𑀦 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+
+(500.)
+
+1661\. 𑀧𑀜𑁆𑀘𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄— 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺, 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁄, 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀬𑀸𑀫𑁄, 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺, 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺.
+
+(501.)
+
+1662\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀧𑀜𑁆𑀘𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀛𑀸𑀦𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀪𑀸𑀯𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁 𑀲𑀼𑀜𑁆𑀜𑀢𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀧𑀜𑁆𑀘𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄 𑀳𑁄𑀢𑀺— 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺, 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁄, 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀬𑀸𑀫𑁄, 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺, 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺. 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀧𑀜𑁆𑀘𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀧𑀜𑁆𑀘𑀗𑁆𑀕𑀺𑀓𑁂𑀦 𑀫𑀕𑁆𑀕𑁂𑀦 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+
+(502.)
+
+1663\. 𑀧𑀜𑁆𑀘𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄— 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺, 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁄, 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀬𑀸𑀫𑁄, 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺, 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺.
+
+(503.)
+
+1664\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀛𑀸𑀦𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀪𑀸𑀯𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁 𑀲𑀼𑀜𑁆𑀜𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀧𑀜𑁆𑀜𑀸 𑀧𑀚𑀸𑀦𑀦𑀸…𑀧𑁂… 𑀅𑀫𑁄𑀳𑁄 𑀥𑀫𑁆𑀫𑀯𑀺𑀘𑀬𑁄 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺 𑀥𑀫𑁆𑀫𑀯𑀺𑀘𑀬𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀁 𑀫𑀕𑁆𑀕𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀁— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺𑀬𑀸 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁂𑀦 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀬𑀸𑀫𑁂𑀦 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺𑀬𑀸 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+
+1665\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀛𑀸𑀦𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀪𑀸𑀯𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁 𑀲𑀼𑀜𑁆𑀜𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀞𑀺𑀢𑀺 𑀲𑀡𑁆𑀞𑀺𑀢𑀺 𑀅𑀯𑀝𑁆𑀞𑀺𑀢𑀺 𑀅𑀯𑀺𑀲𑀸𑀳𑀸𑀭𑁄 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀅𑀯𑀺𑀲𑀸𑀳𑀝𑀫𑀸𑀦𑀲𑀢𑀸 𑀲𑀫𑀣𑁄 𑀲𑀫𑀸𑀥𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀲𑀫𑀸𑀥𑀺𑀩𑀮𑀁 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺 𑀲𑀫𑀸𑀥𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀁 𑀫𑀕𑁆𑀕𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀁— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺𑀦𑀸 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+
+1666\. 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀪𑀸𑀚𑀦𑀻𑀬𑀁.
+</TabItem>
+<TabItem label="Interlinear">
 (498.)
 
 33.1 Aṭṭhaṅgiko maggo— sammādiṭṭhi…pe… sammāsamādhi.  
@@ -935,97 +890,55 @@ The Abhidhamma analysis section.
 </TabItem>
 </Tabs>
 
+
+---
+
 ## 11.3 Pañhāpucchaka (Questioning)
+
+Because the *Maggaṅgavibhaṅga* treats all eight path factors strictly in their **`lokuttara` (beyond the world)** occurrence, they are uniformly measureless, superior, without outflows, and unincluded. Only two factors ever diverge from the rest: **`sammāsaṅkappa`** (identical with `vitakka`, which ceases after the 1st `jhāna`) and **`sammādiṭṭhi`** (the sole root factor `paññā` / `amoha`).
+
+### 11.3.1 Tika — The Eight Path Factors Across All 22 Triads (Units 504–506)
+
+```mermaid
+flowchart LR
+    T22["22 Triads<br/>(8 Lokuttara Path Factors)"] --> U["19 Uniform Triads<br/>All 8 factors share identical values<br/>(wholesome/indeterminate, measureless, superior)"]
+    T22 --> D["3 Divergent Triads (#2, #6, #7)<br/>Sammāsaṅkappa (= vitakka, 1st jhāna only)<br/>diverges from the other 7 factors"]
+```
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(504.)
+(504.) The liberated eight-factored `magga`: `sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvācā`, `sammākammanta`, `sammāājīva`, `sammāvāyāma`, `sammāsati`, `sammāsamādhi`.
 
-The liberated eight-factored `magga`, namely—`sammādiṭṭhi`, `sammāsaṅkappa`, `sammāvācā`, `sammākammanta`, `sammāājīva`, `sammāvāyāma`, `sammāsati`, `sammāsamādhi`.
+(505.) **Opening Question**: Of the eight `maggaṅga`s, how many are wholesome, how many are unwholesome, how many are indeterminate … how many are with conflict, how many are free from conflict?
 
-(505.)
+#### (506.) Complete 22-Triad × 8-Path-Factor Matrix
 
-Of the eight `maggaṅga`s, how many are wholesome, how many are unwholesome, how many are indeterminate… how many are with conflict, how many are free from conflict?
+*Abbreviation: **N/A** = `na vattabba` (“indeterminable / not to be spoken of as”).*
 
-#### Triads
-
-(506.)
-
-They may be wholesome or may be indeterminate.
-
-`sammāsaṅkappa` is associated with pleasant `vedanā`; seven `maggaṅga`s may be associated with pleasant `vedanā` or may be associated with neither-suffering-nor-pleasant `vedanā`.
-
-They may be resultant or may be of a nature to have a result.
-
-They are neither fuelled nor liable to `upādāna` (fuel).
-
-They are not mentally corrupted and not subject to mental corruption.
-
-`sammāsaṅkappa` is without directed thought and with only sustained thought; seven `maggaṅga`s may be with directed thought and sustained thought, may be without directed thought and with only sustained thought, or may be without directed thought and without sustained thought.
-
-`sammāsaṅkappa` is accompanied by joy, accompanied by pleasantness, and not accompanied by `upekkhā`; seven `maggaṅga`s may be accompanied by joy, may be accompanied by pleasantness, or may be accompanied by `upekkhā`.
-
-They are to be abandoned neither by seeing nor by `bhāvanā`.
-
-They have roots to be abandoned neither by seeing nor by `bhāvanā`.
-
-They may lead to dispersal or may lead neither to accumulation nor to dispersal.
-
-They may belong to a learner or may belong to one beyond learning.
-
-They are `appamāṇa` (measureless).
-
-They have an `appamāṇa` object.
-
-They are superior.
-
-They may be fixed in rightness or may be unfixed.
-
-They do not have the `magga` as object; they may have the `magga` as root, may have the `magga` as dominant, or may be indeterminable as “having the `magga` as root” or as “having the `magga` as dominant”.
-
-They may be arisen, may be unarisen, or may be bound to arise.
-
-They may be past, may be future, or may be present.
-
-They are indeterminable as “having a past object”, as “having a future object”, or as “having a present object”.
-
-They may be `atta` (self), may be external, or may be both self and external.
-
-They have an external object.
-
-They are invisible and non-resistant.
-
-#### Dyads
-
-##### 11.3.2.1 Hetugocchaka
-
-(507.)
-
-`sammādiṭṭhi` is a root; seven `maggaṅga`s are not roots, have a root, and are associated with roots. `sammādiṭṭhi` is both a root and having a root; seven `maggaṅga`s are not to be described as “both roots and having a root”; they have a root yet are not roots. `sammādiṭṭhi` is both a root and associated with roots; seven `maggaṅga`s are not to be described as “both roots and associated with roots”; they are associated with roots yet are not roots. Seven `maggaṅga`s are not roots yet have a root; `sammādiṭṭhi` is indeterminable as “not a root yet having a root” or as “not a root and without a root”.
-
-##### Short Intermediate Dyads
-
-They are with a cause. They are `saṅkhata` (mental construction). They are invisible. They are non-resistant. They are non-form. They are `lokuttara` (beyond the world). They are cognisable by some, not cognisable by others.
-
-##### Cluster on Mental Outflows
-
-They are not mental `āsava`s (defilements). They are free from mental defilements. They are dissociated from mental defilements. They are indeterminable as “both mental defilements and subject to mental defilements” or as “subject to mental defilements yet not mental defilements”. They are indeterminable as “both mental defilements and associated with mental defilements” or as “associated with mental defilements yet not mental defilements”. They are dissociated from mental defilements. They are free from mental defilements.
-
-##### Clusters on Bonds and so on
-
-They are not `saññojana`s (bonds)… not ties… not `ogha`s (floods)… not `yoga`s (yokes)… not `nīvaraṇa`s (hindrances)… not `parāmāsa`s (misapprehensions)….
-
-##### 11.3.2.10 Mahantaraduka
-
-They have an object. They are not mind. They are `cetasika`s. They are associated with mind. They are conjoined with mind. They are originated by mind. They co-exist with mind. They revolve in accordance with mind. They are conjoined with and originated by mind. They are conjoined with, originated by, and co-existing with mind. They are conjoined with, originated by, and revolving in accordance with mind. They are external. They are not derived. They are not fuelled.
-
-##### Clusters on Fuel and so on
-
-They are not `upādāna`… not mental corruptions… not to be abandoned by seeing. They are not to be abandoned by `bhāvanā`. They do not have roots to be abandoned by seeing. They do not have roots to be abandoned by `bhāvanā`. `sammāsaṅkappa` is without directed thought; seven `maggaṅga`s may be with directed thought or may be without directed thought. `sammāsaṅkappa` is with sustained thought; seven `maggaṅga`s may be with sustained thought or may be without sustained thought. `sammāsaṅkappa` is accompanied by joy; seven `maggaṅga`s may be accompanied by joy or may be without joy. `sammāsaṅkappa` is accompanied by joy; seven `maggaṅga`s may be accompanied by joy or may not be accompanied by joy. `sammāsaṅkappa` is accompanied by pleasantness; seven `maggaṅga`s may be accompanied by pleasantness or may not be accompanied by pleasantness. `sammāsaṅkappa` is not accompanied by `upekkhā`; seven `maggaṅga`s may be accompanied by `upekkhā` or may not be accompanied by `upekkhā`. They are not of the sense sphere. They are not of the `rūpa` (form) sphere. They are not of the formless sphere. They are unincluded. They may be leading out or may not be leading out. They may be fixed or may be unfixed. They are unsurpassed. They are free from conflict.
-
-The catechism section.
-
-The Analysis of `maggaṅga`s is concluded.
+| Triad (`Tika`) | `Sammāsaṅkappa` (Right Resolve) | Other 7 Path Factors |
+| :--- | :--- | :--- |
+| **1. `Kusalattika`** *(Wholesome)* | Wholesome or indeterminate | Same *(all 8)* |
+| **2. `Vedanāttika`** *(Feeling)* | **Associated with pleasant `vedanā` only** | Pleasant or neither-suffering-nor-pleasant `vedanā` |
+| **3. `Vipākattika`** *(Resultant)* | Resultant or of a nature to have a result | Same *(all 8)* |
+| **4. `Upādinnattika`** *(Fuel-derived)* | Neither fuelled nor liable to `upādāna` | Same *(all 8)* |
+| **5. `Saṃkiliṭṭhattika`** *(Defiled)* | Not corrupted and not subject to corruption | Same *(all 8)* |
+| **6. `Vitakkattika`** *(Thought)* | **Without directed thought & with only sustained thought** *(is `vitakka` itself)* | With both, sustained only, or without both |
+| **7. `Pītittika`** *(`Pīti` / Joy)* | **Accompanied by joy & pleasantness; not by `upekkhā`** | Accompanied by joy, pleasantness, or `upekkhā` |
+| **8. `Dassanenapahātabba`** *(Abandonment)* | Abandoned neither by seeing nor `bhāvanā` | Same *(all 8)* |
+| **9. `Dassanenapahātabbahetuka`** *(Roots)* | Roots abandoned neither by seeing nor `bhāvanā` | Same *(all 8)* |
+| **10. `Ācayagāmittika`** *(Accumulation)* | Leads to dispersal or to neither | Same *(all 8)* |
+| **11. `Sekkhattika`** *(Learner)* | Belongs to a learner or one beyond learning | Same *(all 8)* |
+| **12. `Parittattika`** *(Limited)* | `Appamāṇa` (measureless) | Same *(all 8)* |
+| **13. `Parittārammaṇattika`** *(Limited obj.)* | Has an `appamāṇa` object | Same *(all 8)* |
+| **14. `Hīnattika`** *(Inferior)* | Superior | Same *(all 8)* |
+| **15. `Micchattaniyatattika`** *(Fixedness)* | Fixed in rightness or unfixed | Same *(all 8)* |
+| **16. `Maggārammaṇattika`** *(Path obj.)* | Not path as object; path as root, dominant, or **N/A** (root/dominant) | Same *(all 8)* |
+| **17. `Uppannattika`** *(Arisen)* | Arisen, unarisen, or bound to arise | Same *(all 8)* |
+| **18. `Atītattika`** *(Past)* | Past, future, or present | Same *(all 8)* |
+| **19. `Atītārammaṇattika`** *(Past obj.)* | **N/A** (past, future, or present object) | Same *(all 8)* |
+| **20. `Ajjhattattika`** *(Internal)* | Internal (`atta`), external, or both | Same *(all 8)* |
+| **21. `Ajjhattārammaṇattika`** *(Internal obj.)* | External object | Same *(all 8)* |
+| **22. `Sanidassanattika`** *(Visible/Resist.)* | Invisible and non-resistant | Same *(all 8)* |
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (504.)
@@ -1083,38 +996,6 @@ The Analysis of `maggaṅga`s is concluded.
 1689\. Bahiddhārammaṇā. (21)
 
 1690\. Anidassanaappaṭighā. (22)
-
-#### 11.3.2 Duka
-
-##### 11.3.2.1 Hetugocchaka
-
-(507.)
-
-1691\. Sammādiṭṭhi hetu, satta maggaṅgā na hetū, sahetukā, hetusampayuttā. Sammādiṭṭhi hetu ceva sahetukā ca, satta maggaṅgā na vattabbā “hetū ceva sahetukā cā”ti, sahetukā ceva na ca hetū. Sammādiṭṭhi hetu ceva hetusampayuttā ca, satta maggaṅgā na vattabbā “hetū ceva hetusampayuttā cā”ti, hetusampayuttā ceva na ca hetū. Satta maggaṅgā na hetū sahetukā, sammādiṭṭhi na vattabbā “na hetu sahetukā”tipi, “na hetu ahetukā”tipi.
-
-##### 11.3.2.2 Cūḷantaraduka
-
-1692\. Sappaccayā. Saṅkhatā. Anidassanā. Appaṭighā. Arūpā. Lokuttarā. Kenaci viññeyyā, kenaci na viññeyyā.
-
-##### 11.3.2.3 Āsavagocchaka
-
-1693\. No āsavā. Anāsavā. Āsavavippayuttā. Na vattabbā “āsavā ceva sāsavā cā”tipi, “sāsavā ceva no ca āsavā”tipi. Na vattabbā “āsavā ceva āsavasampayuttā cā”tipi, “āsavasampayuttā ceva no ca āsavā”tipi. Āsavavippayuttā. Anāsavā.
-
-##### 11.3.2.4--9 Saṃyojanagocchakādi
-
-1694\. No saṁyojanā…pe… no ganthā…pe… no oghā…pe… no yogā…pe… no nīvaraṇā…pe… no parāmāsā…pe… .
-
-##### 11.3.2.10 Mahantaraduka
-
-1695\. Sārammaṇā. No cittā. Cetasikā. Cittasampayuttā. Cittasaṁsaṭṭhā. Cittasamuṭṭhānā. Cittasahabhuno. Cittānuparivattino. Cittasaṁsaṭṭhasamuṭṭhānā. Cittasaṁsaṭṭhasamuṭṭhānasahabhuno. Cittasaṁsaṭṭhasamuṭṭhānānuparivattino. Bāhirā. No upādā. Anupādinnā.
-
-##### 11.3.2.11--13 Upādānagocchakādi
-
-1696\. No upādānā…pe… no kilesā…pe… na dassanena pahātabbā. Na bhāvanāya pahātabbā. Na dassanena pahātabbahetukā. Na bhāvanāya pahātabbahetukā. Sammāsaṅkappo avitakko, satta maggaṅgā siyā savitakkā, siyā avitakkā. Sammāsaṅkappo savicāro, satta maggaṅgā siyā savicārā, siyā avicārā. Sammāsaṅkappo sappītiko, satta maggaṅgā siyā sappītikā, siyā appītikā. Sammāsaṅkappo pītisahagato, satta maggaṅgā siyā pītisahagatā, siyā na pītisahagatā. Sammāsaṅkappo sukhasahagato, satta maggaṅgā siyā sukhasahagatā, siyā na sukhasahagatā. Sammāsaṅkappo na upekkhāsahagato, satta maggaṅgā siyā upekkhāsahagatā, siyā na upekkhāsahagatā. Na kāmāvacarā. Na rūpāvacarā. Na arūpāvacarā. Apariyāpannā. Siyā niyyānikā, siyā aniyyānikā. Siyā niyatā, siyā aniyatā. Anuttarā. Araṇāti.
-
-1697\. Pañhāpucchakaṁ.
-
-1698\. Maggaṅgavibhaṅgo niṭṭhito.
 </TabItem>
 <TabItem label="Pāḷi (Brahmi)">
 (504.)
@@ -1172,38 +1053,6 @@ The Analysis of `maggaṅga`s is concluded.
 1689\. 𑀩𑀳𑀺𑀤𑁆𑀥𑀸𑀭𑀫𑁆𑀫𑀡𑀸. (21)
 
 1690\. 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀅𑀧𑁆𑀧𑀝𑀺𑀖𑀸. (22)
-
-#### 11.3.2 𑀤𑀼𑀓
-
-##### 11.3.2.1 𑀳𑁂𑀢𑀼𑀕𑁄𑀘𑁆𑀙𑀓
-
-(507.)
-
-1691\. 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺 𑀳𑁂𑀢𑀼, 𑀲𑀢𑁆𑀢 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸 𑀦 𑀳𑁂𑀢𑀽, 𑀲𑀳𑁂𑀢𑀼𑀓𑀸, 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺 𑀳𑁂𑀢𑀼 𑀘𑁂𑀯 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘, 𑀲𑀢𑁆𑀢 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽. 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺 𑀳𑁂𑀢𑀼 𑀘𑁂𑀯 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘, 𑀲𑀢𑁆𑀢 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽. 𑀲𑀢𑁆𑀢 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸 𑀦 𑀳𑁂𑀢𑀽 𑀲𑀳𑁂𑀢𑀼𑀓𑀸, 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀦 𑀳𑁂𑀢𑀼 𑀲𑀳𑁂𑀢𑀼𑀓𑀸”𑀢𑀺𑀧𑀺, “𑀦 𑀳𑁂𑀢𑀼 𑀅𑀳𑁂𑀢𑀼𑀓𑀸”𑀢𑀺𑀧𑀺.
-
-##### 11.3.2.2 𑀘𑀽𑀴𑀦𑁆𑀢𑀭𑀤𑀼𑀓
-
-1692\. 𑀲𑀧𑁆𑀧𑀘𑁆𑀘𑀬𑀸. 𑀲𑀗𑁆𑀔𑀢𑀸. 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀸. 𑀅𑀧𑁆𑀧𑀝𑀺𑀖𑀸. 𑀅𑀭𑀽𑀧𑀸. 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀸. 𑀓𑁂𑀦𑀘𑀺 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸, 𑀓𑁂𑀦𑀘𑀺 𑀦 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸.
-
-##### 11.3.2.3 𑀆𑀲𑀯𑀕𑁄𑀘𑁆𑀙𑀓
-
-1693\. 𑀦𑁄 𑀆𑀲𑀯𑀸. 𑀅𑀦𑀸𑀲𑀯𑀸. 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀲𑀸𑀲𑀯𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀲𑀸𑀲𑀯𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸”𑀢𑀺𑀧𑀺. 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸”𑀢𑀺𑀧𑀺. 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀅𑀦𑀸𑀲𑀯𑀸.
-
-##### 11.3.2.4--9 𑀲𑀁𑀬𑁄𑀚𑀦𑀕𑁄𑀘𑁆𑀙𑀓𑀸𑀤𑀺
-
-1694\. 𑀦𑁄 𑀲𑀁𑀬𑁄𑀚𑀦𑀸…𑀧𑁂… 𑀦𑁄 𑀕𑀦𑁆𑀣𑀸…𑀧𑁂… 𑀦𑁄 𑀑𑀖𑀸…𑀧𑁂… 𑀦𑁄 𑀬𑁄𑀕𑀸…𑀧𑁂… 𑀦𑁄 𑀦𑀻𑀯𑀭𑀡𑀸…𑀧𑁂… 𑀦𑁄 𑀧𑀭𑀸𑀫𑀸𑀲𑀸…𑀧𑁂… .
-
-##### 11.3.2.10 𑀫𑀳𑀦𑁆𑀢𑀭𑀤𑀼𑀓
-
-1695\. 𑀲𑀸𑀭𑀫𑁆𑀫𑀡𑀸. 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀸. 𑀘𑁂𑀢𑀲𑀺𑀓𑀸. 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀸. 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸. 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀼𑀦𑁄. 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀼𑀦𑁄. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄. 𑀩𑀸𑀳𑀺𑀭𑀸. 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸. 𑀅𑀦𑀼𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸.
-
-##### 11.3.2.11--13 𑀉𑀧𑀸𑀤𑀸𑀦𑀕𑁄𑀘𑁆𑀙𑀓𑀸𑀤𑀺
-
-1696\. 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸𑀦𑀸…𑀧𑁂… 𑀦𑁄 𑀓𑀺𑀮𑁂𑀲𑀸…𑀧𑁂… 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸. 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸. 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸. 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸. 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁄 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑁄, 𑀲𑀢𑁆𑀢 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸 𑀲𑀺𑀬𑀸 𑀲𑀯𑀺𑀢𑀓𑁆𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑀸. 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁄 𑀲𑀯𑀺𑀘𑀸𑀭𑁄, 𑀲𑀢𑁆𑀢 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸 𑀲𑀺𑀬𑀸 𑀲𑀯𑀺𑀘𑀸𑀭𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀯𑀺𑀘𑀸𑀭𑀸. 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁄 𑀲𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑁄, 𑀲𑀢𑁆𑀢 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸 𑀲𑀺𑀬𑀸 𑀲𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸. 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁄 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑁄, 𑀲𑀢𑁆𑀢 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸 𑀲𑀺𑀬𑀸 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸. 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁄 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑁄, 𑀲𑀢𑁆𑀢 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸 𑀲𑀺𑀬𑀸 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸. 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁄 𑀦 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑁄, 𑀲𑀢𑁆𑀢 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸 𑀲𑀺𑀬𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸. 𑀦 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸. 𑀦 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸. 𑀦 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸. 𑀅𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸. 𑀲𑀺𑀬𑀸 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸. 𑀲𑀺𑀬𑀸 𑀦𑀺𑀬𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀺𑀬𑀢𑀸. 𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀸. 𑀅𑀭𑀡𑀸𑀢𑀺.
-
-1697\. 𑀧𑀜𑁆𑀳𑀸𑀧𑀼𑀘𑁆𑀙𑀓𑀁.
-
-1698\. 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀯𑀺𑀪𑀗𑁆𑀕𑁄 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑁄.
 </TabItem>
 <TabItem label="Interlinear">
 (504.)
@@ -1333,7 +1182,127 @@ They have an external object.
 🚹⨂①🆎(anidassana+appaṭigha)  
 invisible and intangible  
 They are invisible and non-resistant.
+</TabItem>
+</Tabs>
 
+
+### 11.3.2 Duka — The Eight Path Factors Across All 100 Abhidhamma Dyads (Unit 507)
+
+```mermaid
+flowchart LR
+    D100["100 Dyads<br/>(8 Path Factors)"] --> H["11.3.2.1 Hetugocchaka<br/>Sammādiṭṭhi = root (amoha)<br/>Other 7 = not roots, with roots"]
+    D100 --> MID["Clusters 2–12 (Uniform)<br/>Lokuttara · free from defilements<br/>Cetasikas · unincluded"]
+    D100 --> PIT["11.3.2.13 Piṭṭhiduka<br/>Sammāsaṅkappa diverges on<br/>vitakka, vicāra, pīti, sukha, upekkhā"]
+```
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+#### (507.) Complete 100-Dyad × 8-Path-Factor Matrices
+
+##### 11.3.2.1 `Hetugocchaka` — Root Cluster (6 Dyads)
+
+| Dyad | `Sammādiṭṭhi` (Right View) | Other 7 Path Factors |
+| :--- | :--- | :--- |
+| Root / not a root | **Root** | Not roots |
+| With roots / without roots | With roots | With roots |
+| Associated / dissociated with roots | Associated with roots | Associated with roots |
+| Both root & with roots / with roots & not root | **Both root & with roots** | **N/A** (both); with roots yet not roots |
+| Both root & associated / associated & not root | **Both root & associated** | **N/A** (both); associated yet not roots |
+| Not a root & with / without roots | **N/A** (not a root & with or without) | Not roots yet with roots |
+
+##### 11.3.2.2–12 Uniform Clusters (`Cūḷantaraduka`, Defilement Clusters & `Mahantaraduka`)
+
+| Cluster | Uniform Classification Across All 8 Path Factors |
+| :--- | :--- |
+| **`Cūḷantaraduka`** *(7 Dyads)* | With cause, `saṅkhata` (mental construction), invisible, non-resistant, non-form, `lokuttara` (beyond the world), cognisable by some and not by others |
+| **`Āsavagocchaka`** *(6 Dyads)* | Not `āsava`s, free from `āsava`s, dissociated from `āsava`s; **N/A** for both `āsava` & subject/associated (and for subject/associated yet not `āsava`); dissociated & free from `āsava`s |
+| **`Saṃyojana`–`Parāmāsa`** *(Clusters 4–9)* | Same uniform pattern: not `saññojana`s (bonds), not ties, not `ogha`s (floods), not `yoga`s (yokes), not `nīvaraṇa`s (hindrances), not `parāmāsa`s (misapprehensions) … |
+| **`Mahantaraduka`** *(14 Dyads)* | With object, not mind, `cetasika`s, associated with mind, conjoined with mind, originated by mind, co-existing with mind, revolving with mind, conjoined & originated, conjoined/originated/co-existing, conjoined/originated/revolving, external, not derived, not fuelled |
+| **`Upādāna` & `Kilesa`** *(Clusters 11–12)* | Not `upādāna` (fuel), not mental corruptions (`kilesa`) … |
+
+##### 11.3.2.13 `Piṭṭhiduka` — Final Dyads (18 Dyads)
+
+| Dyad | `Sammāsaṅkappa` (Right Resolve) | Other 7 Path Factors |
+| :--- | :--- | :--- |
+| Abandonment (4 dyads: seeing / `bhāvanā` / roots) | Not abandoned by seeing or `bhāvanā`; no roots so abandoned | Same *(all 8)* |
+| With / without directed thought (`vitakka`) | **Without directed thought** *(is `vitakka` itself)* | May be with or without |
+| With / without sustained thought (`vicāra`) | **With sustained thought** | May be with or without |
+| With / without joy (`pīti`) | **Accompanied by joy** | May be with or without |
+| Accompanied by joy / not | **Accompanied by joy** | May be accompanied or not |
+| Accompanied by pleasantness / not | **Accompanied by pleasantness** | May be accompanied or not |
+| Accompanied by `upekkhā` / not | **Not accompanied by `upekkhā`** | May be accompanied or not |
+| Realms (sense / form / formless / included) | Not sense-, form-, or formless-sphere; **unincluded** | Same *(all 8)* |
+| Leading out / fixed / unsurpassed / conflict | May lead out or not; fixed or unfixed; **unsurpassed**; **free from conflict** | Same *(all 8)* |
+
+*The catechism section. The Analysis of `maggaṅga`s is concluded.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### 11.3.2 Duka
+
+##### 11.3.2.1 Hetugocchaka
+
+(507.)
+
+1691\. Sammādiṭṭhi hetu, satta maggaṅgā na hetū, sahetukā, hetusampayuttā. Sammādiṭṭhi hetu ceva sahetukā ca, satta maggaṅgā na vattabbā “hetū ceva sahetukā cā”ti, sahetukā ceva na ca hetū. Sammādiṭṭhi hetu ceva hetusampayuttā ca, satta maggaṅgā na vattabbā “hetū ceva hetusampayuttā cā”ti, hetusampayuttā ceva na ca hetū. Satta maggaṅgā na hetū sahetukā, sammādiṭṭhi na vattabbā “na hetu sahetukā”tipi, “na hetu ahetukā”tipi.
+
+##### 11.3.2.2 Cūḷantaraduka
+
+1692\. Sappaccayā. Saṅkhatā. Anidassanā. Appaṭighā. Arūpā. Lokuttarā. Kenaci viññeyyā, kenaci na viññeyyā.
+
+##### 11.3.2.3 Āsavagocchaka
+
+1693\. No āsavā. Anāsavā. Āsavavippayuttā. Na vattabbā “āsavā ceva sāsavā cā”tipi, “sāsavā ceva no ca āsavā”tipi. Na vattabbā “āsavā ceva āsavasampayuttā cā”tipi, “āsavasampayuttā ceva no ca āsavā”tipi. Āsavavippayuttā. Anāsavā.
+
+##### 11.3.2.4--9 Saṃyojanagocchakādi
+
+1694\. No saṁyojanā…pe… no ganthā…pe… no oghā…pe… no yogā…pe… no nīvaraṇā…pe… no parāmāsā…pe… .
+
+##### 11.3.2.10 Mahantaraduka
+
+1695\. Sārammaṇā. No cittā. Cetasikā. Cittasampayuttā. Cittasaṁsaṭṭhā. Cittasamuṭṭhānā. Cittasahabhuno. Cittānuparivattino. Cittasaṁsaṭṭhasamuṭṭhānā. Cittasaṁsaṭṭhasamuṭṭhānasahabhuno. Cittasaṁsaṭṭhasamuṭṭhānānuparivattino. Bāhirā. No upādā. Anupādinnā.
+
+##### 11.3.2.11--13 Upādānagocchakādi
+
+1696\. No upādānā…pe… no kilesā…pe… na dassanena pahātabbā. Na bhāvanāya pahātabbā. Na dassanena pahātabbahetukā. Na bhāvanāya pahātabbahetukā. Sammāsaṅkappo avitakko, satta maggaṅgā siyā savitakkā, siyā avitakkā. Sammāsaṅkappo savicāro, satta maggaṅgā siyā savicārā, siyā avicārā. Sammāsaṅkappo sappītiko, satta maggaṅgā siyā sappītikā, siyā appītikā. Sammāsaṅkappo pītisahagato, satta maggaṅgā siyā pītisahagatā, siyā na pītisahagatā. Sammāsaṅkappo sukhasahagato, satta maggaṅgā siyā sukhasahagatā, siyā na sukhasahagatā. Sammāsaṅkappo na upekkhāsahagato, satta maggaṅgā siyā upekkhāsahagatā, siyā na upekkhāsahagatā. Na kāmāvacarā. Na rūpāvacarā. Na arūpāvacarā. Apariyāpannā. Siyā niyyānikā, siyā aniyyānikā. Siyā niyatā, siyā aniyatā. Anuttarā. Araṇāti.
+
+1697\. Pañhāpucchakaṁ.
+
+1698\. Maggaṅgavibhaṅgo niṭṭhito.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 11.3.2 𑀤𑀼𑀓
+
+##### 11.3.2.1 𑀳𑁂𑀢𑀼𑀕𑁄𑀘𑁆𑀙𑀓
+
+(507.)
+
+1691\. 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺 𑀳𑁂𑀢𑀼, 𑀲𑀢𑁆𑀢 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸 𑀦 𑀳𑁂𑀢𑀽, 𑀲𑀳𑁂𑀢𑀼𑀓𑀸, 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺 𑀳𑁂𑀢𑀼 𑀘𑁂𑀯 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘, 𑀲𑀢𑁆𑀢 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽. 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺 𑀳𑁂𑀢𑀼 𑀘𑁂𑀯 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘, 𑀲𑀢𑁆𑀢 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽. 𑀲𑀢𑁆𑀢 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸 𑀦 𑀳𑁂𑀢𑀽 𑀲𑀳𑁂𑀢𑀼𑀓𑀸, 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀦 𑀳𑁂𑀢𑀼 𑀲𑀳𑁂𑀢𑀼𑀓𑀸”𑀢𑀺𑀧𑀺, “𑀦 𑀳𑁂𑀢𑀼 𑀅𑀳𑁂𑀢𑀼𑀓𑀸”𑀢𑀺𑀧𑀺.
+
+##### 11.3.2.2 𑀘𑀽𑀴𑀦𑁆𑀢𑀭𑀤𑀼𑀓
+
+1692\. 𑀲𑀧𑁆𑀧𑀘𑁆𑀘𑀬𑀸. 𑀲𑀗𑁆𑀔𑀢𑀸. 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀸. 𑀅𑀧𑁆𑀧𑀝𑀺𑀖𑀸. 𑀅𑀭𑀽𑀧𑀸. 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀸. 𑀓𑁂𑀦𑀘𑀺 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸, 𑀓𑁂𑀦𑀘𑀺 𑀦 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸.
+
+##### 11.3.2.3 𑀆𑀲𑀯𑀕𑁄𑀘𑁆𑀙𑀓
+
+1693\. 𑀦𑁄 𑀆𑀲𑀯𑀸. 𑀅𑀦𑀸𑀲𑀯𑀸. 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀲𑀸𑀲𑀯𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀲𑀸𑀲𑀯𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸”𑀢𑀺𑀧𑀺. 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸”𑀢𑀺𑀧𑀺. 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀅𑀦𑀸𑀲𑀯𑀸.
+
+##### 11.3.2.4--9 𑀲𑀁𑀬𑁄𑀚𑀦𑀕𑁄𑀘𑁆𑀙𑀓𑀸𑀤𑀺
+
+1694\. 𑀦𑁄 𑀲𑀁𑀬𑁄𑀚𑀦𑀸…𑀧𑁂… 𑀦𑁄 𑀕𑀦𑁆𑀣𑀸…𑀧𑁂… 𑀦𑁄 𑀑𑀖𑀸…𑀧𑁂… 𑀦𑁄 𑀬𑁄𑀕𑀸…𑀧𑁂… 𑀦𑁄 𑀦𑀻𑀯𑀭𑀡𑀸…𑀧𑁂… 𑀦𑁄 𑀧𑀭𑀸𑀫𑀸𑀲𑀸…𑀧𑁂… .
+
+##### 11.3.2.10 𑀫𑀳𑀦𑁆𑀢𑀭𑀤𑀼𑀓
+
+1695\. 𑀲𑀸𑀭𑀫𑁆𑀫𑀡𑀸. 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀸. 𑀘𑁂𑀢𑀲𑀺𑀓𑀸. 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀸. 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸. 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀼𑀦𑁄. 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀼𑀦𑁄. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄. 𑀩𑀸𑀳𑀺𑀭𑀸. 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸. 𑀅𑀦𑀼𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸.
+
+##### 11.3.2.11--13 𑀉𑀧𑀸𑀤𑀸𑀦𑀕𑁄𑀘𑁆𑀙𑀓𑀸𑀤𑀺
+
+1696\. 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸𑀦𑀸…𑀧𑁂… 𑀦𑁄 𑀓𑀺𑀮𑁂𑀲𑀸…𑀧𑁂… 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸. 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸. 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸. 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸. 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁄 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑁄, 𑀲𑀢𑁆𑀢 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸 𑀲𑀺𑀬𑀸 𑀲𑀯𑀺𑀢𑀓𑁆𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑀸. 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁄 𑀲𑀯𑀺𑀘𑀸𑀭𑁄, 𑀲𑀢𑁆𑀢 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸 𑀲𑀺𑀬𑀸 𑀲𑀯𑀺𑀘𑀸𑀭𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀯𑀺𑀘𑀸𑀭𑀸. 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁄 𑀲𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑁄, 𑀲𑀢𑁆𑀢 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸 𑀲𑀺𑀬𑀸 𑀲𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸. 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁄 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑁄, 𑀲𑀢𑁆𑀢 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸 𑀲𑀺𑀬𑀸 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸. 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁄 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑁄, 𑀲𑀢𑁆𑀢 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸 𑀲𑀺𑀬𑀸 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸. 𑀲𑀫𑁆𑀫𑀸𑀲𑀗𑁆𑀓𑀧𑁆𑀧𑁄 𑀦 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑁄, 𑀲𑀢𑁆𑀢 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸 𑀲𑀺𑀬𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸. 𑀦 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸. 𑀦 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸. 𑀦 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸. 𑀅𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸. 𑀲𑀺𑀬𑀸 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸. 𑀲𑀺𑀬𑀸 𑀦𑀺𑀬𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀺𑀬𑀢𑀸. 𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀸. 𑀅𑀭𑀡𑀸𑀢𑀺.
+
+1697\. 𑀧𑀜𑁆𑀳𑀸𑀧𑀼𑀘𑁆𑀙𑀓𑀁.
+
+1698\. 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀯𑀺𑀪𑀗𑁆𑀕𑁄 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑁄.
+</TabItem>
+<TabItem label="Interlinear">
 #### Dyads
 
 ##### 11.3.2.1 Hetugocchaka

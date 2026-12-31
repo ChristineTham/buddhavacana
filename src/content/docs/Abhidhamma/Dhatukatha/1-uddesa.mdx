@@ -89,35 +89,24 @@ treemap-beta
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(1.)
+*The 14 analytical methods (`Nayamātikā`) structured across three operational families.*
 
-2\. Inclusion and non-inclusion. (1)
-
-3\. Unincluded by the included. (2)
-
-4\. Included by the unincluded. (3)
-
-5\. Included by the included. (4)
-
-6\. Unincluded by the unincluded. (5)
-
-7\. Association and dissociation. (6)
-
-8\. Dissociated from the associated. (7)
-
-9\. Associated with the dissociated. (8)
-
-10\. Associated with the associated. (9)
-
-11\. Dissociated from the dissociated. (10)
-
-12\. Associated with and dissociated from the included. (11)
-
-13\. Included and unincluded by the associated. (12)
-
-14\. Associated with and dissociated from the unincluded. (13)
-
-15\. Included and unincluded by the dissociated. (14)
+| Unit | # | Analytical Method | Family |
+| :--- | :--- | :--- | :--- |
+| (1.) 2 | (1) | Inclusion and non-inclusion | Inclusion (1–5) |
+| 3 | (2) | Unincluded by the included | Inclusion (1–5) |
+| 4 | (3) | Included by the unincluded | Inclusion (1–5) |
+| 5 | (4) | Included by the included | Inclusion (1–5) |
+| 6 | (5) | Unincluded by the unincluded | Inclusion (1–5) |
+| 7 | (6) | Association and dissociation | Association (6–10) |
+| 8 | (7) | Dissociated from the associated | Association (6–10) |
+| 9 | (8) | Associated with the dissociated | Association (6–10) |
+| 10 | (9) | Associated with the associated | Association (6–10) |
+| 11 | (10) | Dissociated from the dissociated | Association (6–10) |
+| 12 | (11) | Associated with and dissociated from the included | Bridge (11–14) |
+| 13 | (12) | Included and unincluded by the associated | Bridge (11–14) |
+| 14 | (13) | Associated with and dissociated from the unincluded | Bridge (11–14) |
+| 15 | (14) | Included and unincluded by the dissociated | Bridge (11–14) |
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (1.)
@@ -256,43 +245,37 @@ Included and unincluded by the dissociated. (14)
 </TabItem>
 </Tabs>
 
+```mermaid
+flowchart LR
+    M1["Nayas 1–5<br/>Inclusion & Non-Inclusion"] --> INT["1.2 Abbhantaramātikā<br/>105 Internal Matrix Items"]
+    M2["Nayas 6–10<br/>Association & Dissociation"] --> INT
+    M3["Nayas 11–14<br/>Cross-Domain Bridges"] --> INT
+```
+
 ## 1.2 Abbhantaramātikā
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(2.)
+*The 105 Internal Matrix items (`Abbhantaramātikā`) grouped under 22 canonical headings.*
 
-16\. The five `khandha`s (collections). (1)
-
-17\. The twelve `āyatana`s (sense bases). (2)
-
-18\. The eighteen `dhātu`s (components). (3)
-
-19\. The four `sacca`s (realisations). (4)
-
-20\. The twenty-two `indriya`s (faculties). (5)
-
-21\. `paṭiccasamuppāda` (contingent coarising). (6)
-
-22\. The four `satipaṭṭhāna`s (establishment of awarenesses). (7)
-
-23\. The four `sammappadhāna`s (right exertions). (8)
-
-24\. The four `iddhipāda`s (bases of accomplishment). (9)
-
-25\. The four `jhāna`s (mental dispositions). (10)
-
-26\. The four `appamaññā`s (immeasurables). (11)
-
-27\. The five `indriya`s. (12)
-
-28\. The five powers. (13)
-
-29\. The seven `bojjhaṅga`s (awakening factors). (14)
-
-30\. The liberated eightfold `magga` (path). (15)
-
-31\. `phassa` (contact), `vedanā` (feeling), `saññā` (apperception), `cetanā` (intention), `citta` (mind), `adhimokkha` (resolve), and `manasikāra` (attention). (16–22)
+| Unit | # | Internal Matrix Category |
+| :--- | :--- | :--- |
+| (2.) 16 | (1) | The five `khandha`s (collections) |
+| 17 | (2) | The twelve `āyatana`s (sense bases) |
+| 18 | (3) | The eighteen `dhātu`s (components) |
+| 19 | (4) | The four `sacca`s (realisations) |
+| 20 | (5) | The twenty-two `indriya`s (faculties) |
+| 21 | (6) | `Paṭiccasamuppāda` (contingent coarising) |
+| 22 | (7) | The four `satipaṭṭhāna`s (establishment of awarenesses) |
+| 23 | (8) | The four `sammappadhāna`s (right exertions) |
+| 24 | (9) | The four `iddhipāda`s (bases of accomplishment) |
+| 25 | (10) | The four `jhāna`s (mental dispositions) |
+| 26 | (11) | The four `appamaññā`s (immeasurables) |
+| 27 | (12) | The five `indriya`s |
+| 28 | (13) | The five powers |
+| 29 | (14) | The seven `bojjhaṅga`s (awakening factors) |
+| 30 | (15) | The liberated eightfold `magga` (path) |
+| 31 | (16–22) | `Phassa` (contact), `vedanā` (feeling), `saññā` (apperception), `cetanā` (intention), `citta` (mind), `adhimokkha` (resolve), and `manasikāra` (attention) |
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (2.)
@@ -449,13 +432,24 @@ sense contact | felt experience | apperception | intending | decorated | intenti
 </TabItem>
 </Tabs>
 
+```mermaid
+flowchart LR
+    INT["105 Internal Items"] --> INC["Inclusion & Non-Inclusion<br/>3 Frameworks (K · Ā · Dh)"]
+    INT --> ASS["Association & Dissociation<br/>4 Mental Khandhas"]
+```
+
 ## 1.3 Nayamukhamātikā
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(3.)
+*The four Method Doors (`Nayamukhamātikā`) defining the counting bases of inclusion and association.*
 
-32\. Inclusion by three, non-inclusion by three, association by four, and dissociation by four. (4)
+| Unit | Door | Canonical Statement | Counting Scope |
+| :--- | :--- | :--- | :--- |
+| (3.) 32 | 1 of (4) | Inclusion by three | `Khandha` · `Āyatana` · `Dhātu` |
+| 32 | 2 of (4) | Non-inclusion by three | `Khandha` · `Āyatana` · `Dhātu` |
+| 32 | 3 of (4) | Association by four | Four mental `khandha`s |
+| 32 | 4 of (4) | Dissociation by four | Four mental `khandha`s |
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (3.)
@@ -477,13 +471,22 @@ Inclusion by three, non-inclusion by three, association by four, and dissociatio
 </TabItem>
 </Tabs>
 
+```mermaid
+flowchart LR
+    D["Four Method Doors<br/>(Nayamukha)"] --> S["Sabhāga<br/>Like-Category Inclusion"]
+    D --> V["Visabhāga<br/>Unlike-Category Exclusion"]
+```
+
 ## 1.4 Lakkhaṇamātikā
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(4.)
+*The two Characteristic Categories (`Lakkhaṇamātikā`) governing taxonomic grouping.*
 
-33\. Like-category and unlike-category. (2)
+| Unit | # | Characteristic Category | Analytical Role |
+| :--- | :--- | :--- | :--- |
+| (4.) 33 | 1 of (2) | Like-category (`sabhāga`) | Shared nature within a framework |
+| 33 | 2 of (2) | Unlike-category (`visabhāga`) | Distinct nature across frameworks |
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (4.)
@@ -505,13 +508,23 @@ Like-category and unlike-category. (2)
 </TabItem>
 </Tabs>
 
+```mermaid
+flowchart LR
+    CORE["14 Methods × 105 Internal Items"] --> EXT["1.5 Bāhiramātikā<br/>Entire Dhammasaṅgaṇī"]
+    EXT --> T["22 Triads (Tika)"]
+    EXT --> AD["100 Abhidhamma Dyads"]
+    EXT --> SD["42 Suttanta Dyads"]
+```
+
 ## 1.5 Bāhiramātikā
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(5.)
+*The External Matrix (`Bāhiramātikā`) importing the full *Dhammasaṅgaṇī* classification.*
 
-34\. The entire *Dhammasaṅgaṇī* is the `mātikā` (matrix) for the *Dhātukathā*.
+| Unit | External Matrix Scope | Canonical Statement |
+| :--- | :--- | :--- |
+| (5.) 34 | 22 Triads · 100 Abhidhamma Dyads · 42 Suttanta Dyads | The entire *Dhammasaṅgaṇī* is the `mātikā` (matrix) for the *Dhātukathā*. |
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (5.)

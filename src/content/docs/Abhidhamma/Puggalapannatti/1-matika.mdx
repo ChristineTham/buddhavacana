@@ -15,65 +15,35 @@ Source text: *31Pu/1 Mātikā* (*World Tipiṭaka Edition*).
 The *Mātikā* ("Matrix") establishes the conceptual frame of the entire treatise. It first situates `puggalapaññatti` (designation of individuals) alongside the five classical Abhidhamma frameworks—the 5 `khandha`s (collections), 12 `āyatana`s (sense bases), 18 `dhātu`s (components), 4 `sacca`s (realisations), and 22 `indriya`s (faculties)—and then lists every person type in ascending numerical order from the Group of Ones (*Ekakauddesa*) to the Group of Tens (*Dasakauddesa*).
 
 ```mermaid
-mindmap
-  root((1 Mātikā — 6 Paññattis & 10 Uddesas))
-    Six Designations
-      5 Khandhas
-      12 Āyatanas
-      18 Dhātus
-      4 Saccas
-      22 Indriyas
-      Puggalas (1s to 10s)
-    Numerical Summary Tables
-      1.1 Ekakauddesa (54 single types)
-      1.2 Dukauddesa (26 pairs)
-      1.3 Tikauddesa (17 triads)
-      1.4 Catukkauddesa (30 tetrads)
-      1.5 Pañcakauddesa (14 pentads)
-      1.6–1.10 Chakka to Dasaka (6s–10s)
+flowchart TD
+    ROOT["1 Mātikā — Six Foundational Designations (Cha Paññattiyo)"]
+    F5["Five Impersonal Frameworks (Units 2–6)<br/>5 Khandhas · 12 Āyatanas · 18 Dhātus · 4 Saccas · 22 Indriyas"]
+    P6["6. Puggalapaññatti — 147 Sets Across 10 Groups (Units 7–16)"]
+    G1["1.1–1.3 Lower Groups<br/>Ekaka (54) · Duka (26) · Tika (17)"]
+    G2["1.4–1.5 Mid Groups<br/>Catukka (30) · Pañcaka (14)"]
+    G3["1.6–1.10 Higher Liberated Groups<br/>Chakka (1) · Sattaka (2) · Aṭṭhaka (1) · Navaka (1) · Dasaka (1)"]
+    ROOT --> F5
+    ROOT --> P6
+    P6 --> G1
+    P6 --> G2
+    P6 --> G3
 ```
 
-```mermaid
-treeView
-    "1 Mātikā — 6 Foundational Designations (Paññatti)"
-        "1. Khandhapaññatti (5 Collections)"
-            "Rūpa · Vedanā · Saññā · Saṅkhāra · Viññāṇa"
-        "2. Āyatanapaññatti (12 Sense Bases)"
-            "6 Internal Doors × 6 External Objects"
-        "3. Dhātupaññatti (18 Components)"
-            "6 Doors × 6 Objects × 6 Consciousnesses"
-        "4. Saccapaññatti (4 Realisations of the Liberated)"
-            "Dukkha · Samudaya · Nirodha · Magga"
-        "5. Indriyapaññatti (22 Faculties)"
-            "6 Sense · 3 Vital/Sex · 5 Feeling · 5 Cultivation · 3 Lokuttara"
-        "6. Puggalapaññatti (147 Groups, 1s–10s)"
-            "1.1 Ekaka (54) · 1.2 Duka (26) · 1.3 Tika (17) · 1.4 Catukka (30) · 1.5 Pañcaka (14)"
-            "1.6 Chakka (1) · 1.7 Sattaka (2) · 1.8 Aṭṭhaka (1) · 1.9 Navaka (1) · 1.10 Dasaka (1)"
-```
-
-```mermaid
-xychart-beta horizontal
-    title "Units Across the Ten Mātikā Sections"
-    x-axis ["1.1 Ekaka (1s)", "1.2 Duka (2s)", "1.3 Tika (3s)", "1.4 Catukka (4s)", "1.5 Pancaka (5s)", "1.6 Chakka (6s)", "1.7 Sattaka (7s)", "1.8 Atthaka (8s)", "1.9 Navaka (9s)", "1.10 Dasaka (10s)"]
-    y-axis "Units" 0 --> 66
-    bar [62, 28, 19, 32, 16, 3, 4, 3, 3, 4]
-```
-
-### The Six Foundational Designations (*Cha Paññattiyo*, Units 2–8)
+### The Six Foundational Designations (*Cha Paññattiyo*, Units 1–6)
 
 | # | Designation | Count | Abhidhamma Counterpart |
-| ---: | --- | ---: | --- |
+| ---: | :--- | ---: | :--- |
 | 1 | `khandhapaññatti` (Collections) | 5 | *Vibhaṅga* Ch. 1 |
 | 2 | `āyatanapaññatti` (Sense bases) | 12 | *Vibhaṅga* Ch. 2 |
 | 3 | `dhātupaññatti` (Components) | 18 | *Vibhaṅga* Ch. 3 |
 | 4 | `saccapaññatti` (Realisations) | 4 | *Vibhaṅga* Ch. 4 |
 | 5 | `indriyapaññatti` (Faculties) | 22 | *Vibhaṅga* Ch. 5 |
-| 6 | `puggalapaññatti` (Individuals) | 147 groups (1s–10s) | Expanded in *Puggalapaññatti* 2.1–2.10 |
+| 6 | `puggalapaññatti` (Individuals) | 147 sets (1s–10s) | Expanded in *Puggalapaññatti* 2.1–2.10 |
 
 ### Section Breakdown
 
 | Section | Enumerated Sets | Mātikā Units | Niddesa Units |
-| --- | ---: | ---: | ---: |
+| :--- | ---: | ---: | ---: |
 | 1.1 Ekakauddesa | 54 single types (+ 6 `paññatti`s) | 62 | 45 |
 | 1.2 Dukauddesa | 26 pairs | 28 | 47 |
 | 1.3 Tikauddesa | 17 triads | 19 | 56 |
@@ -86,147 +56,95 @@ xychart-beta horizontal
 | 1.10 Dasakauddesa | 1 decad (5 here + 5 beyond) | 4 | 5 |
 | **Total** | **147 sets** | **174** | **375** |
 
-## 1.1 Ekakauddesa
+---
+
+## 1.1 Ekakauddesa — Group of Ones (Units 1–7)
+
+```mermaid
+flowchart TD
+    E["54 Single Individual Types (Unit 7)"]
+    E --> C1["1–8: Attainment Stability<br/>Samayavimutta → Anurakkhaṇābhabba"]
+    E --> C2["9–25: Threshold & Destiny<br/>Puthujjana → Gotrabhū · Sekkha / Asekkha"]
+    E --> C3["26–36: Awakening & 7 Disciples<br/>Tevijja · Buddhas · Ubhatobhāgavimutta → Saddhānusārī"]
+    E --> C4["37–46: Rebirth Trajectories<br/>3 Sotāpannas · Sakadāgāmī · 5 Anāgāmīs"]
+    E --> C5["47–54: Four Path–Fruit Pairs<br/>Sotāpanna through Arahant"]
+```
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(1.)
-
-2\. Six `paññatti`s (designations)—designation of `khandha`s (collections), designation of `āyatana`s (sense bases), designation of `dhātu`s (components), designation of `sacca`s (realisations), designation of `indriya`s (faculties), and designation of `puggala`s (individuals).
-
-(2.)
-
-3\. To what extent is there designation of `khandha`s? To the extent of the five `khandha`s—the `rūpa` (form) `khandha`, the `vedanā` (feeling) `khandha`, the `saññā` (apperception) `khandha`, the `saṅkhāra` (mental construction) `khandha`, and the `viññāṇa` (consciousness) `khandha`; to that extent is there designation of `khandha`s.
-
-(3.)
-
-4\. To what extent is there designation of `āyatana`s? To the extent of the twelve `āyatana`s—the eye `āyatana`, the visible-`rūpa` `āyatana`, the ear `āyatana`, the sound `āyatana`, the nose `āyatana`, the odour `āyatana`, the tongue `āyatana`, the flavour `āyatana`, the body `āyatana`, the tangible `āyatana`, the mind `āyatana`, and the `dhamma` (phenomenon / mental construction) `āyatana`; to that extent is there designation of `āyatana`s.
-
-(4.)
-
-5\. To what extent is there designation of `dhātu`s? To the extent of the eighteen `dhātu`s—the eye `dhātu`, the visible-`rūpa` `dhātu`, the eye-`viññāṇa` `dhātu`, the ear `dhātu`, the sound `dhātu`, the ear-`viññāṇa` `dhātu`, the nose `dhātu`, the odour `dhātu`, the nose-`viññāṇa` `dhātu`, the tongue `dhātu`, the flavour `dhātu`, the tongue-`viññāṇa` `dhātu`, the body `dhātu`, the tangible `dhātu`, the body-`viññāṇa` `dhātu`, the mind `dhātu`, the `dhamma` `dhātu`, and the mind-`viññāṇa` `dhātu`; to that extent is there designation of `dhātu`s.
-
-(5.)
-
-6\. To what extent is there designation of `sacca`s? To the extent of the four `sacca`s—the `dukkha` (suffering) `sacca`, the origin `sacca`, the `nirodha` (cessation) `sacca`, and the `magga` (path) `sacca`; to that extent is there designation of `sacca`s.
-
-(6.)
-
-7\. To what extent is there designation of `indriya`s? To the extent of the twenty-two `indriya`s—the eye `indriya`, the ear `indriya`, the nose `indriya`, the tongue `indriya`, the body `indriya`, the mind `indriya`, the femininity `indriya`, the masculinity `indriya`, the life `indriya`, the pleasure `indriya`, the pain `indriya`, the gladness `indriya`, the distress `indriya`, the `upekkhā` (equanimity) `indriya`, the `saddhā` (confidence) `indriya`, the `viriya` (energy) `indriya`, the `sati` (awareness) `indriya`, the `samādhi` (focus) `indriya`, the `paññā` (understanding) `indriya`, the “I shall know the unknown” `indriya`, the final-knowledge `indriya`, and the one-who-has-known `indriya`; to that extent is there designation of `indriya`s.
-
-(7.)
-
-8\. To what extent is there designation of `puggala`s?
-
-9\. One temporarily liberated. (1)
-
-10\. One not temporarily liberated. (2)
-
-11\. One liable to disturbance. (3)
-
-12\. One not liable to disturbance. (4)
-
-13\. One liable to decline. (5)
-
-14\. One not liable to decline. (6)
-
-15\. One capable of intention. (7)
-
-16\. One capable of guarding. (8)
-
-17\. An `puthujjana` (ordinary person). (9)
-
-18\. One of the lineage-crossing (`gotrabhū`). (10)
-
-19\. One restrained out of fear. (11)
-
-20\. One not restrained out of fear. (12)
-
-21\. One capable of progress. (13)
-
-22\. One incapable of progress. (14)
-
-23\. One fixed in destiny. (15)
-
-24\. One unfixed in destiny. (16)
-
-25\. One practising the `magga`. (17)
-
-26\. One standing in the fruit. (18)
-
-27\. One of simultaneous ending. (19)
-
-28\. One enduring for an aeon. (20)
-
-29\. A liberated one. (21)
-
-30\. A unliberated one. (22)
-
-31\. A `sekkha` (learner). (23)
-
-32\. A `asekkha` (one beyond learning). (24)
-
-33\. One neither learner nor beyond learning. (25)
-
-34\. One with the three knowledges. (26)
-
-35\. One with the six direct knowledges. (27)
-
-36\. A `sammāsambuddha` (perfectly awakened one). (28)
-
-37\. A `paccekasambuddha` (solitary awakened one). (29)
-
-38\. One liberated in both ways. (30)
-
-39\. One liberated by `paññā`. (31)
-
-40\. A bodily witness. (32)
-
-41\. One attained to view. (33)
-
-42\. One liberated by `saddhā`. (34)
-
-43\. A follower of `dhamma`. (35)
-
-44\. A follower by `saddhā`. (36)
-
-45\. One with seven lives at most. (37)
-
-46\. One going from family to family. (38)
-
-47\. A single-seeder. (39)
-
-48\. A `sakadāgāmī` (once-returner). (40)
-
-49\. A `anāgāmī` (non-returner). (41)
-
-50\. One attaining final extinguishment in between. (42)
-
-51\. One attaining final extinguishment upon landing. (43)
-
-52\. One attaining final extinguishment without exertion. (44)
-
-53\. One attaining final extinguishment with exertion. (45)
-
-54\. One going upstream to the Highest-Deva realm. (46)
-
-55\. A `sotāpanna` (stream-enterer). (47)
-
-56\. One practising for realising the fruit of stream-entry. (48)
-
-57\. A once-returner. (49)
-
-58\. One practising for realising the fruit of once-returning. (50)
-
-59\. A non-returner. (51)
-
-60\. One practising for realising the fruit of non-returning. (52)
-
-61\. A `arahant` (liberated one). (53)
-
-62\. One practising for realising the fruit of liberation. (54)
-
-63\. The Group of Ones.
+### The Six Foundational Designations (Units 1–6)
+
+| Unit | Designation | Enumerated Scope |
+| :--- | :--- | :--- |
+| (1.) 2. | **Six `paññatti`s** | Six `paññatti`s (designations)—designation of `khandha`s (collections), designation of `āyatana`s (sense bases), designation of `dhātu`s (components), designation of `sacca`s (realisations), designation of `indriya`s (faculties), and designation of `puggala`s (individuals). |
+| (2.) 3. | **Designation of `khandha`s** | To the extent of the five `khandha`s—the `rūpa` (form) `khandha`, the `vedanā` (feeling) `khandha`, the `saññā` (apperception) `khandha`, the `saṅkhāra` (mental construction) `khandha`, and the `viññāṇa` (consciousness) `khandha`; to that extent is there designation of `khandha`s. |
+| (3.) 4. | **Designation of `āyatana`s** | To the extent of the twelve `āyatana`s—the eye `āyatana`, the visible-`rūpa` `āyatana`, the ear `āyatana`, the sound `āyatana`, the nose `āyatana`, the odour `āyatana`, the tongue `āyatana`, the flavour `āyatana`, the body `āyatana`, the tangible `āyatana`, the mind `āyatana`, and the `dhamma` (phenomenon / mental construction) `āyatana`; to that extent is there designation of `āyatana`s. |
+| (4.) 5. | **Designation of `dhātu`s** | To the extent of the eighteen `dhātu`s—the eye `dhātu`, the visible-`rūpa` `dhātu`, the eye-`viññāṇa` `dhātu`, the ear `dhātu`, the sound `dhātu`, the ear-`viññāṇa` `dhātu`, the nose `dhātu`, the odour `dhātu`, the nose-`viññāṇa` `dhātu`, the tongue `dhātu`, the flavour `dhātu`, the tongue-`viññāṇa` `dhātu`, the body `dhātu`, the tangible `dhātu`, the body-`viññāṇa` `dhātu`, the mind `dhātu`, the `dhamma` `dhātu`, and the mind-`viññāṇa` `dhātu`; to that extent is there designation of `dhātu`s. |
+| (5.) 6. | **Designation of `sacca`s** | To the extent of the four `sacca`s—the `dukkha` (suffering) `sacca`, the origin `sacca`, the `nirodha` (cessation) `sacca`, and the `magga` (path) `sacca`; to that extent is there designation of `sacca`s. |
+| (6.) 7. | **Designation of `indriya`s** | To the extent of the twenty-two `indriya`s—the eye `indriya`, the ear `indriya`, the nose `indriya`, the tongue `indriya`, the body `indriya`, the mind `indriya`, the femininity `indriya`, the masculinity `indriya`, the life `indriya`, the pleasure `indriya`, the pain `indriya`, the gladness `indriya`, the distress `indriya`, the `upekkhā` (equanimity) `indriya`, the `saddhā` (confidence) `indriya`, the `viriya` (energy) `indriya`, the `sati` (awareness) `indriya`, the `samādhi` (focus) `indriya`, the `paññā` (understanding) `indriya`, the “I shall know the unknown” `indriya`, the final-knowledge `indriya`, and the one-who-has-known `indriya`; to that extent is there designation of `indriya`s. |
+
+### Fifty-Four Single Individual Types (Unit 7)
+
+(7.) **8\. To what extent is there designation of `puggala`s?**
+
+| # | Para | Single Individual Type |
+| ---: | ---: | :--- |
+| 1 | 9. | One temporarily liberated. |
+| 2 | 10. | One not temporarily liberated. |
+| 3 | 11. | One liable to disturbance. |
+| 4 | 12. | One not liable to disturbance. |
+| 5 | 13. | One liable to decline. |
+| 6 | 14. | One not liable to decline. |
+| 7 | 15. | One capable of intention. |
+| 8 | 16. | One capable of guarding. |
+| 9 | 17. | A `puthujjana` (ordinary person). |
+| 10 | 18. | One of the lineage-crossing (`gotrabhū`). |
+| 11 | 19. | One restrained out of fear. |
+| 12 | 20. | One not restrained out of fear. |
+| 13 | 21. | One capable of progress. |
+| 14 | 22. | One incapable of progress. |
+| 15 | 23. | One fixed in destiny. |
+| 16 | 24. | One unfixed in destiny. |
+| 17 | 25. | One practising the `magga`. |
+| 18 | 26. | One standing in the fruit. |
+| 19 | 27. | One of simultaneous ending. |
+| 20 | 28. | One enduring for an aeon. |
+| 21 | 29. | A liberated one. |
+| 22 | 30. | An unliberated one. |
+| 23 | 31. | A `sekkha` (learner). |
+| 24 | 32. | An `asekkha` (one beyond learning). |
+| 25 | 33. | One neither learner nor beyond learning. |
+| 26 | 34. | One with the three knowledges. |
+| 27 | 35. | One with the six direct knowledges. |
+| 28 | 36. | A `sammāsambuddha` (perfectly awakened one). |
+| 29 | 37. | A `paccekasambuddha` (solitary awakened one). |
+| 30 | 38. | One liberated in both ways. |
+| 31 | 39. | One liberated by `paññā`. |
+| 32 | 40. | A bodily witness. |
+| 33 | 41. | One attained to view. |
+| 34 | 42. | One liberated by `saddhā`. |
+| 35 | 43. | A follower of `dhamma`. |
+| 36 | 44. | A follower by `saddhā`. |
+| 37 | 45. | One with seven lives at most. |
+| 38 | 46. | One going from family to family. |
+| 39 | 47. | A single-seeder. |
+| 40 | 48. | A `sakadāgāmī` (once-returner). |
+| 41 | 49. | An `anāgāmī` (non-returner). |
+| 42 | 50. | One attaining final extinguishment in between. |
+| 43 | 51. | One attaining final extinguishment upon landing. |
+| 44 | 52. | One attaining final extinguishment without exertion. |
+| 45 | 53. | One attaining final extinguishment with exertion. |
+| 46 | 54. | One going upstream to the Highest-Deva realm. |
+| 47 | 55. | A `sotāpanna` (stream-enterer). |
+| 48 | 56. | One practising for realising the fruit of stream-entry. |
+| 49 | 57. | A once-returner. |
+| 50 | 58. | One practising for realising the fruit of once-returning. |
+| 51 | 59. | A non-returner. |
+| 52 | 60. | One practising for realising the fruit of non-returning. |
+| 53 | 61. | An `arahant` (liberated one). |
+| 54 | 62. | One practising for realising the fruit of liberation. |
+
+*63\. The Group of Ones.*
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (1.)
@@ -858,67 +776,49 @@ The Group of Ones.
 </TabItem>
 </Tabs>
 
-## 1.2 Dukauddesa
+---
+
+## 1.2 Dukauddesa — Group of Twos (Unit 8)
+
+```mermaid
+flowchart LR
+    U["Pairs 1–9<br/>Unwholesome Character & Conduct"] --> B["Pair 10<br/>Internal & External Bonds"] --> W["Pairs 11–19<br/>Wholesome Counterparts"] --> R["Pairs 20–26<br/>Relational & Liberated Dyads"]
+```
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(8.)
+(8.) **64\. Two `puggala`s—**
 
-64\. Two `puggala`s—
+| # | Para | Pair of Individuals |
+| ---: | ---: | :--- |
+| 1 | 65. | An angry person and a grudge-bearing person. |
+| 2 | 66. | A disparaging person and a domineering person. |
+| 3 | 67. | An envious person and a stingy person. |
+| 4 | 68. | A fraudulent person and a deceitful person. |
+| 5 | 69. | A shameless person and a reckless person. |
+| 6 | 70. | An obstinate person and a person with bad friends. |
+| 7 | 71. | One unguarded in the sense doors and one immoderate in eating. |
+| 8 | 72. | One of muddled `sati` and one lacking clear comprehension. |
+| 9 | 73. | One failing in `sīla` (ethical conduct) and one failing in view. |
+| 10 | 74. | One with internal `saññojana`s (bonds) and one with external `saññojana`s. |
+| 11 | 75. | An angerless person and a non-grudge-bearing person. |
+| 12 | 76. | A non-disparaging person and a non-domineering person. |
+| 13 | 77. | An unenvying person and an unstingy person. |
+| 14 | 78. | An unfraudulent person and an undeceitful person. |
+| 15 | 79. | A conscientious person and a scrupulous person. |
+| 16 | 80. | An amenable person and a person with good friends. |
+| 17 | 81. | One guarded in the sense doors and one moderate in eating. |
+| 18 | 82. | One with established `sati` and one clearly comprehending. |
+| 19 | 83. | One accomplished in `sīla` and one accomplished in view. |
+| 20 | 84. | Two `puggala`s who are rare in the world. |
+| 21 | 85. | Two `puggala`s who are hard to satisfy. |
+| 22 | 86. | Two `puggala`s who are easy to satisfy. |
+| 23 | 87. | Two `puggala`s whose `āsava`s (defilements) increase. |
+| 24 | 88. | Two `puggala`s whose `āsava`s do not increase. |
+| 25 | 89. | One of inferior inclination and one of superior inclination. |
+| 26 | 90. | One who is satisfied and one who satisfies others. |
 
-65\. An angry person and a grudge-bearing person. (1)
-
-66\. A disparaging person and a domineering person. (2)
-
-67\. An envious person and a stingy person. (3)
-
-68\. A fraudulent person and a deceitful person. (4)
-
-69\. A shameless person and a reckless person. (5)
-
-70\. An obstinate person and a person with bad friends. (6)
-
-71\. One unguarded in the sense doors and one immoderate in eating. (7)
-
-72\. One of muddled `sati` and one lacking clear comprehension. (8)
-
-73\. One failing in `sīla` (ethical conduct) and one failing in view. (9)
-
-74\. One with internal `saññojana`s (bonds) and one with external `saññojana`s. (10)
-
-75\. An angerless person and a non-grudge-bearing person. (11)
-
-76\. A non-disparaging person and a non-domineering person. (12)
-
-77\. An unenvying person and an unstingy person. (13)
-
-78\. An unfraudulent person and an undeceitful person. (14)
-
-79\. A conscientious person and a scrupulous person. (15)
-
-80\. An amenable person and a person with good friends. (16)
-
-81\. One guarded in the sense doors and one moderate in eating. (17)
-
-82\. One with established `sati` and one clearly comprehending. (18)
-
-83\. One accomplished in `sīla` and one accomplished in view. (19)
-
-84\. Two `puggala`s who are rare in the world. (20)
-
-85\. Two `puggala`s who are hard to satisfy. (21)
-
-86\. Two `puggala`s who are easy to satisfy. (22)
-
-87\. Two `puggala`s whose `āsava`s (defilements) increase. (23)
-
-88\. Two `puggala`s whose `āsava`s do not increase. (24)
-
-89\. One of inferior inclination and one of superior inclination. (25)
-
-90\. One who is satisfied and one who satisfies others. (26)
-
-91\. The Group of Twos.
+*91\. The Group of Twos.*
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (8.)
@@ -1183,49 +1083,35 @@ The Group of Twos.
 </TabItem>
 </Tabs>
 
-## 1.3 Tikauddesa
+---
+
+## 1.3 Tikauddesa — Group of Threes (Unit 9)
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(9.)
+(9.) **92\. Three `puggala`s—**
 
-92\. Three `puggala`s—
+| # | Para | Triad of Individuals |
+| ---: | ---: | :--- |
+| 1 | 93. | One without hope, one with hope, and one beyond hope. |
+| 2 | 94. | Three `puggala`s compared to sick patients. |
+| 3 | 95. | The bodily witness, the one attained to view, and the one liberated by `saddhā`. |
+| 4 | 96. | The dung-speaker, the flower-speaker, and the honey-speaker. |
+| 5 | 97. | The person with a mind like an open sore, the person with a mind like lightning, and the person with a mind like a diamond. |
+| 6 | 98. | The blind person, the one-eyed person, and the two-eyed person. |
+| 7 | 99. | The person with upturned-pot `paññā`, the person with lap-held `paññā`, and the person with wide `paññā`. |
+| 8 | 100. | One person is not free from passion for sensual pleasures or existences; one person is free from passion for sensual pleasures but not for existences; and one person is free from passion for both sensual pleasures and existences. |
+| 9 | 101. | The person like a line carved in rock, the person like a line drawn in earth, and the person like a line drawn in water. |
+| 10 | 102. | Three `puggala`s compared to hemp cloth. |
+| 11 | 103. | Three `puggala`s compared to Kāsi cloth. |
+| 12 | 104. | One easy to measure, one hard to measure, and one immeasurable. |
+| 13 | 105. | One person is not to be associated with, frequented, or waited upon; one person is to be associated with, frequented, and waited upon; and one person is to be associated with, frequented, and waited upon with honour and respect. |
+| 14 | 106. | One person is to be shunned with disgust and not associated with, frequented, or waited upon; one person is to be viewed with equanimity and not associated with, frequented, or waited upon; and one person is to be associated with, frequented, and waited upon. |
+| 15 | 107. | One person fulfils `sīla` in full while practising `samādhi` and `paññā` to a moderate degree; one person fulfils both `sīla` and `samādhi` in full while practising `paññā` to a moderate degree; and one person fulfils `sīla`, `samādhi`, and `paññā` in full. |
+| 16 | 108. | Three teachers. |
+| 17 | 109. | Another three teachers. |
 
-93\. One without hope, one with hope, and one beyond hope. (1)
-
-94\. Three `puggala`s compared to sick patients. (2)
-
-95\. The bodily witness, the one attained to view, and the one liberated by `saddhā`. (3)
-
-96\. The dung-speaker, the flower-speaker, and the honey-speaker. (4)
-
-97\. The person with a mind like an open sore, the person with a mind like lightning, and the person with a mind like a diamond. (5)
-
-98\. The blind person, the one-eyed person, and the two-eyed person. (6)
-
-99\. The person with upturned-pot `paññā`, the person with lap-held `paññā`, and the person with wide `paññā`. (7)
-
-100\. One person is not free from passion for sensual pleasures or existences; one person is free from passion for sensual pleasures but not for existences; and one person is free from passion for both sensual pleasures and existences. (8)
-
-101\. The person like a line carved in rock, the person like a line drawn in earth, and the person like a line drawn in water. (9)
-
-102\. Three `puggala`s compared to hemp cloth. (10)
-
-103\. Three `puggala`s compared to Kāsi cloth. (11)
-
-104\. One easy to measure, one hard to measure, and one immeasurable. (12)
-
-105\. One person is not to be associated with, frequented, or waited upon; one person is to be associated with, frequented, and waited upon; and one person is to be associated with, frequented, and waited upon with honour and respect. (13)
-
-106\. One person is to be shunned with disgust and not associated with, frequented, or waited upon; one person is to be viewed with equanimity and not associated with, frequented, or waited upon; and one person is to be associated with, frequented, and waited upon. (14)
-
-107\. One person fulfils `sīla` in full while practising `samādhi` and `paññā` to a moderate degree; one person fulfils both `sīla` and `samādhi` in full while practising `paññā` to a moderate degree; and one person fulfils `sīla`, `samādhi`, and `paññā` in full. (15)
-
-108\. Three teachers. (16)
-
-109\. Another three teachers. (17)
-
-110\. The Group of Threes.
+*110\. The Group of Threes.*
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (9.)
@@ -1409,75 +1295,58 @@ The Group of Threes.
 </TabItem>
 </Tabs>
 
-## 1.4 Catukkauddesa
+---
+
+## 1.4 Catukkauddesa — Group of Fours (Unit 10)
+
+```mermaid
+flowchart TD
+    C["30 Tetrads (Unit 10)"]
+    C --> A["Tetrads 1–7: Ethics, Faults, Comprehension & Eloquence"]
+    C --> B["Tetrads 8–14 & 21: Eight Nature & Object Similes"]
+    C --> D["Tetrads 15–20 & 22–24: Judgement, Destiny, Confidence & Welfare"]
+    C --> E["Tetrad 25: Four Tormentors & Complete Gradual Path"]
+    C --> F["Tetrads 26–30: Defilements, Samatha/Vipassanā, Stream & Lotuses"]
+```
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(10.)
+(10.) **111\. Four `puggala`s—**
 
-111\. Four `puggala`s—
+| # | Para | Tetrad of Individuals |
+| ---: | ---: | :--- |
+| 1 | 112. | An untrue person, one worse than an untrue person, a true person, and one better than a true person. |
+| 2 | 113. | A bad person, one worse than a bad person, a good person, and one better than a good person. |
+| 3 | 114. | One of bad character, one worse in bad character, one of good character, and one better in good character. |
+| 4 | 115. | One with faults, one full of faults, one with few faults, and one faultless. |
+| 5 | 116. | One who understands from a brief statement, one who understands when elaborated, one who can be guided, and one for whom the word is the limit. |
+| 6 | 117. | One with apt eloquence but not fluent eloquence; one with fluent eloquence but not apt eloquence; one with both apt and fluent eloquence; and one with neither apt nor fluent eloquence. |
+| 7 | 118. | Four speakers on `dhamma` (phenomenon / mental construction). |
+| 8 | 119. | Four `puggala`s compared to rainclouds. |
+| 9 | 120. | Four `puggala`s compared to mice. |
+| 10 | 121. | Four `puggala`s compared to mangoes. |
+| 11 | 122. | Four `puggala`s compared to pots. |
+| 12 | 123. | Four `puggala`s compared to pools of water. |
+| 13 | 124. | Four `puggala`s compared to oxen. |
+| 14 | 125. | Four `puggala`s compared to venomous snakes. |
+| 15 | 126. | One person, without investigating or examining, speaks praise of one deserving blame; one person, without investigating or examining, speaks blame of one deserving praise; one person, without investigating or examining, displays confidence in what does not merit confidence; and one person, without investigating or examining, displays lack of confidence in what merits confidence. |
+| 16 | 127. | One person, after investigating and examining, speaks blame of one deserving blame; one person, after investigating and examining, speaks praise of one deserving praise; one person, after investigating and examining, displays lack of confidence in what does not merit confidence; and one person, after investigating and examining, displays confidence in what merits confidence. |
+| 17 | 128. | One person speaks timely, factual, truthful blame of one deserving blame, but not timely, factual, truthful praise of one deserving praise; one person speaks timely, factual, truthful praise of one deserving praise, but not timely, factual, truthful blame of one deserving blame; one person speaks both timely, factual, truthful blame of one deserving blame and timely, factual, truthful praise of one deserving praise; and one person speaks neither timely, factual, truthful blame of one deserving blame nor timely, factual, truthful praise of one deserving praise. |
+| 18 | 129. | One living on the fruit of effort but not the fruit of `puñña` (beneficial action); one living on the fruit of `puñña` but not the fruit of effort; one living on both the fruit of effort and the fruit of `puñña`; and one living on neither the fruit of effort nor the fruit of `puñña`. |
+| 19 | 130. | One in darkness bound for darkness; one in darkness bound for light; one in light bound for darkness; and one in light bound for light. |
+| 20 | 131. | One low going lower; one low going higher; one high going lower; and one high going higher. |
+| 21 | 132. | Four `puggala`s compared to trees. |
+| 22 | 133. | One who measures by appearance and gains confidence in appearance; one who measures by reputation and gains confidence in reputation. |
+| 23 | 134. | One who measures by austerity and gains confidence in austerity; one who measures by `dhamma` and gains confidence in `dhamma`. |
+| 24 | 135. | One person practises for their own welfare but not for another's welfare; one person practises for another's welfare but not for their own welfare; one person practises for both their own welfare and another's welfare; and one person practises for neither their own welfare nor another's welfare. |
+| 25 | 136. | One person torments themselves, devoted to self-torment; one person torments others, devoted to tormenting others; one person torments both themselves and others, devoted to tormenting both; and one person torments neither themselves nor others, devoted to neither. Neither tormenting themselves nor tormenting others, in this very life they dwell unhungering, extinguished, cooled, experiencing ease, with themselves become supreme. |
+| 26 | 137. | One with passion, one with aversion, one with delusion, and one with conceit. |
+| 27 | 138. | One person gains internal tranquillity of mind but not higher-`paññā` insight into `dhamma`s; one person gains higher-`paññā` insight into `dhamma`s but not internal tranquillity of mind; one person gains both internal tranquillity of mind and higher-`paññā` insight into `dhamma`s; and one person gains neither internal tranquillity of mind nor higher-`paññā` insight into `dhamma`s. |
+| 28 | 139. | One going with the stream, one going against the stream, one standing firm, and the brahmin who has crossed over, reached the far shore, and stands on dry ground. |
+| 29 | 140. | One of little learning who does not live by what they heard; one of little learning who lives by what they heard; one of great learning who does not live by what they heard; and one of great learning who lives by what they heard. |
+| 30 | 141. | The unshakable `samaṇa` (wanderer), the red-lotus `samaṇa`, the white-lotus `samaṇa`, and the refined `samaṇa` among `samaṇa`s. |
 
-112\. An untrue person, one worse than an untrue person, a true person, and one better than a true person. (1)
-
-113\. A bad person, one worse than a bad person, a good person, and one better than a good person. (2)
-
-114\. One of bad character, one worse in bad character, one of good character, and one better in good character. (3)
-
-115\. One with faults, one full of faults, one with few faults, and one faultless. (4)
-
-116\. One who understands from a brief statement, one who understands when elaborated, one who can be guided, and one for whom the word is the limit. (5)
-
-117\. One with apt eloquence but not fluent eloquence; one with fluent eloquence but not apt eloquence; one with both apt and fluent eloquence; and one with neither apt nor fluent eloquence. (6)
-
-118\. Four speakers on `dhamma` (phenomenon / mental construction). (7)
-
-119\. Four `puggala`s compared to rainclouds. (8)
-
-120\. Four `puggala`s compared to mice. (9)
-
-121\. Four `puggala`s compared to mangoes. (10)
-
-122\. Four `puggala`s compared to pots. (11)
-
-123\. Four `puggala`s compared to pools of water. (12)
-
-124\. Four `puggala`s compared to oxen. (13)
-
-125\. Four `puggala`s compared to venomous snakes. (14)
-
-126\. One person, without investigating or examining, speaks praise of one deserving blame; one person, without investigating or examining, speaks blame of one deserving praise; one person, without investigating or examining, displays confidence in what does not merit confidence; and one person, without investigating or examining, displays lack of confidence in what merits confidence. (15)
-
-127\. One person, after investigating and examining, speaks blame of one deserving blame; one person, after investigating and examining, speaks praise of one deserving praise; one person, after investigating and examining, displays lack of confidence in what does not merit confidence; and one person, after investigating and examining, displays confidence in what merits confidence. (16)
-
-128\. One person speaks timely, factual, truthful blame of one deserving blame, but not timely, factual, truthful praise of one deserving praise; one person speaks timely, factual, truthful praise of one deserving praise, but not timely, factual, truthful blame of one deserving blame; one person speaks both timely, factual, truthful blame of one deserving blame and timely, factual, truthful praise of one deserving praise; and one person speaks neither timely, factual, truthful blame of one deserving blame nor timely, factual, truthful praise of one deserving praise. (17)
-
-129\. One living on the fruit of effort but not the fruit of `puñña` (beneficial action); one living on the fruit of `puñña` but not the fruit of effort; one living on both the fruit of effort and the fruit of `puñña`; and one living on neither the fruit of effort nor the fruit of `puñña`. (18)
-
-130\. One in darkness bound for darkness; one in darkness bound for light; one in light bound for darkness; and one in light bound for light. (19)
-
-131\. One low going lower; one low going higher; one high going lower; and one high going higher. (20)
-
-132\. Four `puggala`s compared to trees. (21)
-
-133\. One who measures by appearance and gains confidence in appearance; one who measures by reputation and gains confidence in reputation. (22)
-
-134\. One who measures by austerity and gains confidence in austerity; one who measures by `dhamma` and gains confidence in `dhamma`. (23)
-
-135\. One person practises for their own welfare but not for another's welfare; one person practises for another's welfare but not for their own welfare; one person practises for both their own welfare and another's welfare; and one person practises for neither their own welfare nor another's welfare. (24)
-
-136\. One person torments themselves, devoted to self-torment; one person torments others, devoted to tormenting others; one person torments both themselves and others, devoted to tormenting both; and one person torments neither themselves nor others, devoted to neither. Neither tormenting themselves nor tormenting others, in this very life they dwell unhungering, extinguished, cooled, experiencing ease, with themselves become supreme. (25)
-
-137\. One with passion, one with aversion, one with delusion, and one with conceit. (26)
-
-138\. One person gains internal tranquillity of mind but not higher-`paññā` insight into `dhamma`s; one person gains higher-`paññā` insight into `dhamma`s but not internal tranquillity of mind; one person gains both internal tranquillity of mind and higher-`paññā` insight into `dhamma`s; and one person gains neither internal tranquillity of mind nor higher-`paññā` insight into `dhamma`s. (27)
-
-139\. One going with the stream, one going against the stream, one standing firm, and the brahmin who has crossed over, reached the far shore, and stands on dry ground. (28)
-
-140\. One of little learning who does not live by what they heard; one of little learning who lives by what they heard; one of great learning who does not live by what they heard; and one of great learning who lives by what they heard. (29)
-
-141\. The unshakable `samaṇa` (wanderer), the red-lotus `samaṇa`, the white-lotus `samaṇa`, and the refined `samaṇa` among `samaṇa`s. (30)
-
-142\. The Group of Fours.
+*142\. The Group of Fours.*
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (10.)
@@ -1783,43 +1652,32 @@ The Group of Fours.
 </TabItem>
 </Tabs>
 
-## 1.5 Pañcakauddesa
+---
+
+## 1.5 Pañcakauddesa — Group of Fives (Unit 11)
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(11.)
+(11.) **143\. Five `puggala`s—**
 
-143\. Five `puggala`s—
+| # | Para | Pentad of Individuals |
+| ---: | ---: | :--- |
+| 1 | 144. | One person commits wrong and feels remorse, and does not understand as it actually is that liberation of mind and liberation by `paññā` where those arisen bad, unwholesome `dhamma`s (phenomena / mental constructions) cease without remainder. One person commits wrong and feels no remorse, and does not understand as it actually is that liberation of mind and liberation by `paññā` where those arisen bad, unwholesome `dhamma`s cease without remainder. One person does not commit wrong yet feels remorse, and does not understand as it actually is that liberation of mind and liberation by `paññā` where those arisen bad, unwholesome `dhamma`s cease without remainder. One person neither commits wrong nor feels remorse, yet does not understand as it actually is that liberation of mind and liberation by `paññā` where those arisen bad, unwholesome `dhamma`s cease without remainder. One person neither commits wrong nor feels remorse, and understands as it actually is that liberation of mind and liberation by `paññā` where those arisen bad, unwholesome `dhamma`s cease without remainder. |
+| 2 | 145. | One who despises after giving; one who despises through living together; one who is gullible; one who is fickle; and one who is dull and thoroughly confused. |
+| 3 | 146. | Five `puggala`s compared to warriors. |
+| 4 | 147. | Five alms-food eaters. |
+| 5 | 148. | Five refusers of later food. |
+| 6 | 149. | Five one-session eaters. |
+| 7 | 150. | Five rag-robe wearers. |
+| 8 | 151. | Five triple-robe wearers. |
+| 9 | 152. | Five forest-dwellers. |
+| 10 | 153. | Five tree-root dwellers. |
+| 11 | 154. | Five open-air dwellers. |
+| 12 | 155. | Five continuous sitters. |
+| 13 | 156. | Five takers-of-whatever-seat-is-assigned. |
+| 14 | 157. | Five charnel-ground dwellers. |
 
-144\. One person commits wrong and feels remorse, and does not understand as it actually is that liberation of mind and liberation by `paññā` where those arisen bad, unwholesome `dhamma`s (phenomena / mental constructions) cease without remainder. One person commits wrong and feels no remorse, and does not understand as it actually is that liberation of mind and liberation by `paññā` where those arisen bad, unwholesome `dhamma`s cease without remainder. One person does not commit wrong yet feels remorse, and does not understand as it actually is that liberation of mind and liberation by `paññā` where those arisen bad, unwholesome `dhamma`s cease without remainder. One person neither commits wrong nor feels remorse, yet does not understand as it actually is that liberation of mind and liberation by `paññā` where those arisen bad, unwholesome `dhamma`s cease without remainder. One person neither commits wrong nor feels remorse, and understands as it actually is that liberation of mind and liberation by `paññā` where those arisen bad, unwholesome `dhamma`s cease without remainder. (1)
-
-145\. One who despises after giving; one who despises through living together; one who is gullible; one who is fickle; and one who is dull and thoroughly confused. (2)
-
-146\. Five `puggala`s compared to warriors. (3)
-
-147\. Five alms-food eaters. (4)
-
-148\. Five refusers of later food. (5)
-
-149\. Five one-session eaters. (6)
-
-150\. Five rag-robe wearers. (7)
-
-151\. Five triple-robe wearers. (8)
-
-152\. Five forest-dwellers. (9)
-
-153\. Five tree-root dwellers. (10)
-
-154\. Five open-air dwellers. (11)
-
-155\. Five continuous sitters. (12)
-
-156\. Five takers-of-whatever-seat-is-assigned. (13)
-
-157\. Five charnel-ground dwellers. (14)
-
-158\. The Group of Fives.
+*158\. The Group of Fives.*
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (11.)
@@ -1996,17 +1854,31 @@ The Group of Fives.
 </TabItem>
 </Tabs>
 
-## 1.6 Chakkauddesa
+---
+
+## 1.6–1.10 Higher Liberated Typologies (Units 12–16)
+
+```mermaid
+flowchart LR
+    C6["1.6 Chakka (6)<br/>6 Awakened Archetypes"] --> C7["1.7 Sattaka (7)<br/>Water Simile & 7 Disciples"] --> C8["1.8 Aṭṭhaka (8)<br/>4 Path + 4 Fruit"] --> C9["1.9 Navaka (9)<br/>2 Buddhas + 7 Disciples"] --> C10["1.10 Dasaka (10)<br/>5 Here + 5 Beyond"]
+```
+
+### 1.6 Chakkauddesa — Group of Sixes (Unit 12)
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(12.)
+(12.) **159\. Six `puggala`s—**
 
-159\. Six `puggala`s—
+| # | Para | Sixfold Individual Specification |
+| ---: | ---: | :--- |
+| 1 | 160. | One person awakens by themselves to the `sacca`s in `dhamma`s (phenomena / mental constructions) never heard before, and therein attains omniscience and mastery over the powers. |
+| 2 | 160. | One person awakens by themselves to the `sacca`s in `dhamma`s never heard before, yet therein attains neither omniscience nor mastery over the powers. |
+| 3 | 160. | One person does not awaken by themselves to the `sacca`s in `dhamma`s never heard before, yet makes an end of `dukkha` in this very life and attains the perfection of a disciple. |
+| 4 | 160. | One person does not awaken by themselves to the `sacca`s in `dhamma`s never heard before, yet makes an end of `dukkha` in this very life without attaining the perfection of a disciple. |
+| 5 | 160. | One person does not awaken by themselves to the `sacca`s in `dhamma`s never heard before, and does not make an end of `dukkha` in this very life, being a non-returner who does not come back to this state. |
+| 6 | 160. | One person does not awaken by themselves to the `sacca`s in `dhamma`s never heard before, and does not make an end of `dukkha` in this very life, being a returner who comes back to this state. |
 
-160\. One person awakens by themselves to the `sacca`s in `dhamma`s (phenomena / mental constructions) never heard before, and therein attains omniscience and mastery over the powers. One person awakens by themselves to the `sacca`s in `dhamma`s never heard before, yet therein attains neither omniscience nor mastery over the powers. One person does not awaken by themselves to the `sacca`s in `dhamma`s never heard before, yet makes an end of `dukkha` in this very life and attains the perfection of a disciple. One person does not awaken by themselves to the `sacca`s in `dhamma`s never heard before, yet makes an end of `dukkha` in this very life without attaining the perfection of a disciple. One person does not awaken by themselves to the `sacca`s in `dhamma`s never heard before, and does not make an end of `dukkha` in this very life, being a non-returner who does not come back to this state. One person does not awaken by themselves to the `sacca`s in `dhamma`s never heard before, and does not make an end of `dukkha` in this very life, being a returner who comes back to this state.
-
-161\. The Group of Sixes.
+*161\. The Group of Sixes.*
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (12.)
@@ -2071,19 +1943,18 @@ The Group of Sixes.
 </TabItem>
 </Tabs>
 
-## 1.7 Sattakauddesa
+### 1.7 Sattakauddesa — Group of Sevens (Unit 13)
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(13.)
+(13.) **162\. Seven `puggala`s—**
 
-162\. Seven `puggala`s—
+| # | Para | Heptad of Individuals |
+| ---: | ---: | :--- |
+| 1 | 163. | Seven `puggala`s compared to people in water: one who sinks once and stays sunk; one who surfaces and sinks again; one who surfaces and stays put; one who surfaces and looks around; one who surfaces and swims across; one who surfaces and finds a foothold; and one who surfaces, crosses over, reaches the far shore, and stands on dry ground—a brahmin. |
+| 2 | 164. | The one liberated in both ways, the one liberated by `paññā`, the bodily witness, the one attained to view, the one liberated by `saddhā`, the follower of `dhamma` (phenomenon / mental construction), and the follower by `saddhā`. |
 
-163\. Seven `puggala`s compared to people in water: one who sinks once and stays sunk; one who surfaces and sinks again; one who surfaces and stays put; one who surfaces and looks around; one who surfaces and swims across; one who surfaces and finds a foothold; and one who surfaces, crosses over, reaches the far shore, and stands on dry ground—a brahmin. (1)
-
-164\. The one liberated in both ways, the one liberated by `paññā`, the bodily witness, the one attained to view, the one liberated by `saddhā`, the follower of `dhamma` (phenomenon / mental construction), and the follower by `saddhā`. (2)
-
-165\. The Group of Sevens.
+*165\. The Group of Sevens.*
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (13.)
@@ -2132,17 +2003,17 @@ The Group of Sevens.
 </TabItem>
 </Tabs>
 
-## 1.8 Aṭṭhakauddesa
+### 1.8 Aṭṭhakauddesa — Group of Eights (Unit 14)
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(14.)
+(14.) **166\. Eight `puggala`s—**
 
-166\. Eight `puggala`s—
+| Para | Eightfold Group | Specification |
+| ---: | :--- | :--- |
+| 167. | **4 Path + 4 Fruit** | Four `puggala`s possessing the `magga` and four `puggala`s possessing the fruit. |
 
-167\. Four `puggala`s possessing the `magga` and four `puggala`s possessing the fruit.
-
-168\. The Group of Eights.
+*168\. The Group of Eights.*
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (14.)
@@ -2182,17 +2053,25 @@ The Group of Eights.
 </TabItem>
 </Tabs>
 
-## 1.9 Navakauddesa
+### 1.9 Navakauddesa — Group of Nines (Unit 15)
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(15.)
+(15.) **169\. Nine `puggala`s—**
 
-169\. Nine `puggala`s—
+| # | Para | Liberated Individual |
+| ---: | ---: | :--- |
+| 1 | 170. | The perfectly awakened one |
+| 2 | 170. | The solitary awakened one |
+| 3 | 170. | The one liberated in both ways |
+| 4 | 170. | The one liberated by `paññā` |
+| 5 | 170. | The bodily witness |
+| 6 | 170. | The one attained to view |
+| 7 | 170. | The one liberated by `saddhā` |
+| 8 | 170. | The follower of `dhamma` (phenomenon / mental construction) |
+| 9 | 170. | The follower by `saddhā` |
 
-170\. The perfectly awakened one, the solitary awakened one, the one liberated in both ways, the one liberated by `paññā`, the bodily witness, the one attained to view, the one liberated by `saddhā`, the follower of `dhamma` (phenomenon / mental construction), and the follower by `saddhā`.
-
-171\. The Group of Nines.
+*171\. The Group of Nines.*
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (15.)
@@ -2232,19 +2111,19 @@ The Group of Nines.
 </TabItem>
 </Tabs>
 
-## 1.10 Dasakauddesa
+### 1.10 Dasakauddesa — Group of Tens (Unit 16)
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(16.)
+(16.) **172\. Ten `puggala`s—**
 
-172\. Ten `puggala`s—
+| Group | Para | Fivefold Completion |
+| :--- | ---: | :--- |
+| **Completing Here (1–5)** | 173. | Five whose completion is here (`idha niṭṭhā`) |
+| **Completing Beyond (6–10)** | 173. | Five whose completion is after leaving here (`idha vihāya niṭṭhā`) |
 
-173\. Five whose completion is here, and five whose completion is after leaving here.
-
-174\. The Group of Tens.
-
-175\. The *Puggalapaññatti* `mātikā` (matrix) is concluded.
+*174\. The Group of Tens.*  
+*175\. The *Puggalapaññatti* `mātikā` (matrix) is concluded.*
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (16.)
@@ -2292,4 +2171,3 @@ designation of individuals + name for an early stage of the Abhidhamma in the su
 The *Puggalapaññatti* `mātikā` (matrix) is concluded.
 </TabItem>
 </Tabs>
-

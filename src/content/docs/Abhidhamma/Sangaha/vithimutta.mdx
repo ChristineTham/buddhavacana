@@ -28,6 +28,21 @@ flowchart TB
     T4 --> P4["Lifespan Expiry · Kamma Expiry · Both · Destructive Kamma"]
 ```
 
+### Summary of the Four Tetrads
+
+| Tetrad | Fourfold Classification | Key Abhidhamma Details |
+| :--- | :--- | :--- |
+| 1. `Bhūmicatukka` (Planes — 31 realms) | `apāya` (4), `kāmasugati` (7), `rūpāvacara` (16), `arūpāvacara` (4) | Maps every realm, relinking mind, permitted individuals, and canonical lifespan |
+| 2. `Paṭisandhicatukka` (Relinking) | 1 woeful, 9 sensuous blissful, 5 form (+1 `rūpa`-only), 4 formless | 19 `vipāka` minds + 1 non-appercipient `rūpa` link one lifespan to the next |
+| 3. `Kammacatukka` (Actions — 16 kinds) | 4 by Function, 4 by Priority, 4 by Timing, 4 by Place | Explains how intentional actions generate, sustain, obstruct, or cut off results |
+| 4. `Cutipaṭisandhikkama` (Death & Relinking) | Lifespan expiry, action expiry, both, destructive action | Traces death-proximate `javana` (`5` moments) directly into the next `paṭisandhi` |
+
+---
+
+## Root Text (*Abhidhammatthasaṅgaha*)
+
+### 5.1 `Bhūmicatukkaṃ` — The Tetrad of Planes (`31` Realms)
+
 ```mermaid
 sankey
 31 Realms of Existence,11 Kamavacara (Sense-Sphere),11
@@ -46,394 +61,48 @@ sankey
 4 Arupavacara (Formless-Sphere),4 Formless Base Realms,4
 ```
 
-### Summary of the Four Tetrads
+#### Complete Reference Table of the 31 Realms (`Bhūmicatukka` & Lifespans)
 
-| Tetrad | Fourfold Classification | Key Abhidhamma Details |
-| :--- | :--- | :--- |
-| `Bhūmicatukka` (Planes — 31 realms) | `apāya` (4), `kāmasugati` (7), `rūpāvacara` (16), `arūpāvacara` (4) | Maps every realm of existence, its relinking mind, permitted individuals, and canonical lifespan |
-| `Paṭisandhicatukka` (Relinking) | 1 woeful, 9 sensuous blissful, 5 form-sphere (+1 `rūpa`-only), 4 formless-sphere (19 `vipāka` minds + 1 non-appercipient `rūpa`) | Links one lifespan to the next based on the death-proximate `javana` object (`kamma`, `kammanimitta`, or `gatinimitta`) |
-| `Kammacatukka` (Actions — 16 kinds) | 4 by **Function**, 4 by **Order of Ripening**, 4 by **Time of Ripening**, 4 by **Place of Ripening** | Explains how intentional actions generate, sustain, obstruct, or cut off results across lifetimes |
-| `Cutipaṭisandhikkama` (Death & Relinking) | `āyukkhaya` (lifespan expiry), `kammakkhaya` (action expiry), `ubhayakkhaya` (both), `upacchedakakamma` (destructive action) | Traces the death-proximate cognitive process (`maraṇāsannavīthi`) into the next `paṭisandhi` without gap |
+> *Note on `jhāna` numbering:* The 16 form-sphere realms follow the **4-fold Sutta `jhāna` plane names**; their corresponding **5-fold Abhidhamma `vipāka` relinking minds** are shown alongside (`2nd Sutta = 2nd–3rd Abh.`, `3rd Sutta = 4th Abh.`, `4th Sutta = 5th Abh.`).
 
-### Complete Reference Table of the 31 Realms (`Bhūmicatukka` & Lifespans)
-
-> *Note on `jhāna` numbering:* In `Bhūmicatukka`, the 16 form-sphere realms follow the **4-fold Sutta `jhāna` plane names**; their corresponding **5-fold Abhidhamma `vipāka` relinking minds** are listed alongside each tier (`2nd Sutta = 2nd–3rd Abhidhamma`, `3rd Sutta = 4th Abhidhamma`, `4th Sutta = 5th Abhidhamma`).
-
-| Plane Group | # | Realm (`Bhūmi`) | Relinking (`Paṭisandhi`) | Canonical Lifespan | Permitted Individuals |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| **1. `Apāya`** (4 Woeful) | 1–4 | `Niraya` (Hell), `Tiracchānayoni` (Animals), `Pettivisaya` (Ghosts), `Asurakāya` (Asuras) | 1 unwh.-resultant `upekkhā-santīraṇa` | No fixed limit | Ordinary persons only (no `ariya`s) |
-| **2. `Kāmasugati`** (7 Blissful Sense) | 5 | `Manussa` (Human realm) | 1 wh.-resultant `upekkhā-santīraṇa` or 8 `mahāvipāka` | No fixed limit | Ordinary persons & `ariya`s |
-| | 6 | `Cātummahārājika` (Four Great Kings) | 8 `mahāvipāka` *(+1 for fallen earth-asuras)* | 500 divine yrs (**9 million** human yrs) | Ordinary persons & `ariya`s |
-| | 7 | `Tāvatiṁsa` (Thirty-Three) | 8 `mahāvipāka` | 1,000 divine yrs (**36 million** yrs) | Ordinary persons & `ariya`s |
-| | 8 | `Yāma` | 8 `mahāvipāka` | 2,000 divine yrs (**144 million** yrs) | Ordinary persons & `ariya`s |
-| | 9 | `Tusita` (Contented) | 8 `mahāvipāka` | 4,000 divine yrs (**576 million** yrs) | Ordinary persons & `ariya`s |
-| | 10 | `Nimmānaratī` (Delighting in Creation) | 8 `mahāvipāka` | 8,000 divine yrs (**2.304 billion** yrs) | Ordinary persons & `ariya`s |
-| | 11 | `Paranimmitavasavattī` (Wielding Power) | 8 `mahāvipāka` | 16,000 divine yrs (**9.216 billion** yrs) | Ordinary persons & `ariya`s |
-| **3. `Rūpāvacara`** — 1st `Jhāna` (3) | 12 | `Brahmapārisajja` (Brahmā's Retinue) | 1st `jhāna vipāka` | ⅓ aeon (`kappa`) | Ordinary persons & `ariya`s |
-| | 13 | `Brahmapurohita` (Brahmā's Ministers) | 1st `jhāna vipāka` | ½ aeon | Ordinary persons & `ariya`s |
-| | 14 | `Mahābrahmā` (Great Brahmās) | 1st `jhāna vipāka` | 1 aeon | Ordinary persons & `ariya`s |
-| **3. `Rūpāvacara`** — 2nd Sutta / 2nd–3rd Abh. (3) | 15 | `Parittābha` (Limited Radiance) | 2nd / 3rd `jhāna vipāka` | 2 aeons | Ordinary persons & `ariya`s |
-| | 16 | `Appamāṇābha` (Immeasurable Radiance) | 2nd / 3rd `jhāna vipāka` | 4 aeons | Ordinary persons & `ariya`s |
-| | 17 | `Ābhassara` (Streaming Radiance) | 2nd / 3rd `jhāna vipāka` | 8 aeons | Ordinary persons & `ariya`s |
-| **3. `Rūpāvacara`** — 3rd Sutta / 4th Abh. (3) | 18 | `Parittasubha` (Limited Glory) | 4th `jhāna vipāka` | 16 aeons | Ordinary persons & `ariya`s |
-| | 19 | `Appamāṇasubha` (Immeasurable Glory) | 4th `jhāna vipāka` | 32 aeons | Ordinary persons & `ariya`s |
-| | 20 | `Subhakiṇha` (Refulgent Glory) | 4th `jhāna vipāka` | 64 aeons | Ordinary persons & `ariya`s |
-| **3. `Rūpāvacara`** — 4th Sutta / 5th Abh. General (2) | 21 | `Vehapphala` (Great Fruit) | 5th `jhāna vipāka` | 500 aeons | Ordinary persons & `ariya`s |
-| | 22 | `Asaññasatta` (Non-Appercipient Beings) | **`Rūpa`-only** (`jīvitanavaka`, no `citta`) | 500 aeons | Ordinary persons only (no `ariya`s) |
-| **3. `Rūpāvacara`** — `Suddhāvāsa` Pure Abodes (5) | 23 | `Aviha` (Durable) | 5th `jhāna vipāka` | 1,000 aeons | Non-returners & Arahants only |
-| | 24 | `Atappa` (Serene) | 5th `jhāna vipāka` | 2,000 aeons | Non-returners & Arahants only |
-| | 25 | `Sudassa` (Beautiful) | 5th `jhāna vipāka` | 4,000 aeons | Non-returners & Arahants only |
-| | 26 | `Sudassī` (Clear-Sighted) | 5th `jhāna vipāka` | 8,000 aeons | Non-returners & Arahants only |
-| | 27 | `Akaniṭṭha` (Peerless / Highest) | 5th `jhāna vipāka` | 16,000 aeons | Non-returners & Arahants only |
-| **4. `Arūpāvacara`** (4 Formless) | 28 | `Ākāsānañcāyatana` (Boundless Space) | 1st formless `vipāka` | 20,000 aeons | Ordinary persons & `ariya`s |
-| | 29 | `Viññāṇañcāyatana` (Boundless Consciousness) | 2nd formless `vipāka` | 40,000 aeons | Ordinary persons & `ariya`s |
-| | 30 | `Ākiñcaññāyatana` (Nothingness) | 3rd formless `vipāka` | 60,000 aeons | Ordinary persons & `ariya`s |
-| | 31 | `Nevasaññānāsaññāyatana` (Neither Apperception nor Non-Apperception) | 4th formless `vipāka` | 84,000 aeons | Ordinary persons & `ariya`s |
-
-### Sixteenfold Classification of Action (`Kammacatukka` — 4 × 4 Matrix)
-
-| Axis | 1 | 2 | 3 | 4 |
-| :--- | :--- | :--- | :--- | :--- |
-| **1. By Function (`Kicca`)** | `Janaka` (Productive — generates `paṭisandhi` & `vipāka`) | `Upatthambhaka` (Supportive — sustains results) | `Upapīḷaka` (Obstructive — counteracts & weakens) | `Upaghātaka` (Destructive — cuts off other `kamma`) |
-| **2. By Priority (`Pākadānapariyāya`)** | `Garuka` (Weighty — 5 heinous acts / `jhāna`) | `Āsanna` (Death-proximate — near death) | `Āciṇṇa` (Habitual — repeatedly performed) | `Kaṭattā` (Reserve — residual past action) |
-| **3. By Timing (`Pākakāla`)** | `Diṭṭhadhammavedanīya` (This life — 1st `javana`) | `Upapajjavedanīya` (Next life — 7th `javana`) | `Aparāpariyavedanīya` (Indefinite — middle 5 `javana`s) | `Ahosikamma` (Defunct — opportunity elapsed) |
-| **4. By Place (`Pākaṭṭhāna`)** | `Akusala` (10 unwh. courses → 4 woeful planes) | `Kāmāvacarakusala` (→ 7 blissful sense planes) | `Rūpāvacarakusala` (5 `jhāna`s → 16 form planes) | `Arūpāvacarakusala` (4 formless → 4 formless planes) |
-
-```mermaid
-kanban
-  fn["1. By Function (Kicca)"]
-    k1["Janakakamma — Productive (generates relinking & resultants)"]
-    k2["Upatthambhakakamma — Supportive (sustains existing results)"]
-    k3["Upapīḷakakamma — Obstructive (counteracts & weakens results)"]
-    k4["Upaghātakakamma — Destructive (cuts off other kamma's results)"]
-  ord["2. By Order of Ripening (Pākadānapariyāya)"]
-    k5["Garukakamma — Weighty (5 heinous acts / jhāna)"]
-    k6["Āsannakamma — Death-proximate (remembered/done near death)"]
-    k7["Āciṇṇakamma — Habitual (repeatedly performed)"]
-    k8["Kaṭattākamma — Reserve (residual past action)"]
-  tim["3. By Time of Ripening (Pākakāla)"]
-    k9["Diṭṭhadhammavedanīya — Immediately effective (1st javana, this life)"]
-    k10["Upapajjavedanīya — Subsequently effective (7th javana, next life)"]
-    k11["Aparāpariyavedanīya — Indefinitely effective (middle 5 javanas)"]
-    k12["Ahosikamma — Defunct (opportunity elapsed)"]
-  plc["4. By Place of Ripening (Pākaṭṭhāna)"]
-    k13["Akusalakamma — Unwholesome (10 courses → 4 woeful planes)"]
-    k14["Kāmāvacarakusala — Sense-sphere wholesome (→ 7 happy sense planes)"]
-    k15["Rūpāvacarakusala — Form-sphere wholesome (5 jhānas → 16 form planes)"]
-    k16["Arūpāvacarakusala — Formless-sphere wholesome (4 jhānas → 4 formless planes)"]
-```
-
-### Cycle of Passing Away and Relinking (`Cutipaṭisandhikkama`)
-
-```mermaid
-stateDiagram-v2
-    direction TB
-    state "Four Causes of Death" as DeathCauses {
-        ayukkhaya: Āyukkhaya (Exhaustion of lifespan)
-        kammakkhaya: Kammakkhaya (Exhaustion of kamma)
-        ubhayakkhaya: Ubhayakkhaya (Exhaustion of both)
-        upacchedaka: Upacchedakakamma (Destructive kamma)
-    }
-    state "Deathbed Object / Sign (Nimitta)" as Sign {
-        kamma: Kamma (Past action)
-        kammanimitta: Kammanimitta (Sign of action)
-        gatinimitta: Gatinimitta (Sign of destination)
-    }
-    DeathCauses --> Sign
-    Sign --> MaranasannaJavana: 5 weak javana moments
-    MaranasannaJavana --> Tadarammana: Optional ×2 (sense-sphere)
-    MaranasannaJavana --> Cuti: Direct to passing away
-    Tadarammana --> Cuti: Passing-away mind
-    Cuti --> Patisandhi: Immediate relinking (no gap)
-    Patisandhi --> Bhavanga: New life-continuum
-    Bhavanga --> DeathCauses: Lifespan unfolds
-```
-
-### The 31 Planes of Existence (`Bhūmicatukka`)
-
-```mermaid
-treeView
-"31 Planes of Existence (Bhūmicatukka)"
-  "1. Woeful Sense-Sphere (Apāyabhūmi — 4 planes; 1 unwholesome-resultant relinking)"
-    "1. Niraya (Hell)"
-    "2. Tiracchānayoni (Animal realm)"
-    "3. Pettivisaya (Hungry ghost realm)"
-    "4. Asurakāya (Host of asuras)"
-  "2. Blissful Sense-Sphere (Kāmasugatibhūmi — 7 planes; 9 wholesome-resultant relinkings)"
-    "5. Manussa (Human realm)"
-    "6. Cātummahārājika (Four Great Kings)"
-    "7. Tāvatiṁsa (Thirty-Three)"
-    "8. Yāma"
-    "9. Tusita"
-    "10. Nimmānaratī"
-    "11. Paranimmitavasavattī"
-  "3. Form-Sphere (Rūpāvacarabhūmi — 16 planes; 5 rūpāvacara vipāka + 1 rūpa-only relinking)"
-    "1st Sutta / 1st Abhidhamma Jhāna (3): Brahmapārisajja, Brahmapurohita, Mahābrahmā"
-    "2nd Sutta / 2nd–3rd Abhidhamma Jhāna (3): Parittābha, Appamāṇābha, Ābhassara"
-    "3rd Sutta / 4th Abhidhamma Jhāna (3): Parittasubha, Appamāṇasubha, Subhakiṇha"
-    "4th Sutta / 5th Abhidhamma Jhāna — General (2): Vehapphala, Asaññasatta (rūpa-only, no citta)"
-    "4th Sutta / 5th Abhidhamma Jhāna — Pure Abodes (5 Suddhāvāsa, non-returners+): Aviha, Atappa, Sudassa, Sudassī, Akaniṭṭha"
-  "4. Formless-Sphere (Arūpāvacarabhūmi — 4 planes; 4 arūpāvacara vipāka relinkings)"
-    "28. Ākāsānañcāyatana (Base of boundless space)"
-    "29. Viññāṇañcāyatana (Base of boundless consciousness)"
-    "30. Ākiñcaññāyatana (Base of nothingness)"
-    "31. Nevasaññānāsaññāyatana (Base of neither apperception nor non-apperception)"
-```
-
-## Root Text (*Abhidhammatthasaṅgaha*)
+| # & Realm (`Bhūmi`) | Plane Group & Relinking | Canonical Lifespan | Permitted Individuals |
+| :--- | :--- | :--- | :--- |
+| **1–4.** `Niraya`, `Tiracchānayoni`, `Pettivisaya`, `Asurakāya` | `Apāya` (4 Woeful) · 1 unwh. `upekkhā-santīraṇa` | No fixed limit | Ordinary persons only |
+| **5.** `Manussa` (Human realm) | `Kāmasugati` (7 Blissful) · 1 wh. `santīraṇa` or 8 `mahāvipāka` | No fixed limit | Ordinary persons & `ariya`s |
+| **6.** `Cātummahārājika` (Four Great Kings) | `Kāmasugati` · 8 `mahāvipāka` *(+1 fallen asuras)* | 500 divine yrs (**9M** human yrs) | Ordinary persons & `ariya`s |
+| **7.** `Tāvatiṁsa` (Thirty-Three) | `Kāmasugati` · 8 `mahāvipāka` | 1,000 divine yrs (**36M** yrs) | Ordinary persons & `ariya`s |
+| **8.** `Yāma` | `Kāmasugati` · 8 `mahāvipāka` | 2,000 divine yrs (**144M** yrs) | Ordinary persons & `ariya`s |
+| **9.** `Tusita` (Contented) | `Kāmasugati` · 8 `mahāvipāka` | 4,000 divine yrs (**576M** yrs) | Ordinary persons & `ariya`s |
+| **10.** `Nimmānaratī` (Delighting in Creation) | `Kāmasugati` · 8 `mahāvipāka` | 8,000 divine yrs (**2.304B** yrs) | Ordinary persons & `ariya`s |
+| **11.** `Paranimmitavasavattī` (Wielding Power) | `Kāmasugati` · 8 `mahāvipāka` | 16,000 divine yrs (**9.216B** yrs) | Ordinary persons & `ariya`s |
+| **12–14.** `Brahmapārisajja`, `Brahmapurohita`, `Mahābrahmā` | `Rūpāvacara` 1st `Jhāna` · 1st `jhāna vipāka` | ⅓ · ½ · 1 aeon (`kappa`) | Ordinary persons & `ariya`s |
+| **15–17.** `Parittābha`, `Appamāṇābha`, `Ābhassara` | `Rūpāvacara` 2nd Sutta · 2nd/3rd Abh. `vipāka` | 2 · 4 · 8 aeons | Ordinary persons & `ariya`s |
+| **18–20.** `Parittasubha`, `Appamāṇasubha`, `Subhakiṇha` | `Rūpāvacara` 3rd Sutta · 4th Abh. `vipāka` | 16 · 32 · 64 aeons | Ordinary persons & `ariya`s |
+| **21.** `Vehapphala` (Great Fruit) | `Rūpāvacara` 4th Sutta · 5th Abh. `vipāka` | 500 aeons | Ordinary persons & `ariya`s |
+| **22.** `Asaññasatta` (Non-Appercipient) | `Rūpāvacara` 4th Sutta · `Rūpa`-only (`jīvitanavaka`) | 500 aeons | Ordinary persons only |
+| **23–27.** `Aviha`, `Atappa`, `Sudassa`, `Sudassī`, `Akaniṭṭha` | `Suddhāvāsa` (5 Pure Abodes) · 5th Abh. `vipāka` | 1k · 2k · 4k · 8k · 16k aeons | Non-returners & Arahants only |
+| **28–31.** `Ākāsānañca`, `Viññāṇañca`, `Ākiñcañña`, `Nevasaññā` | `Arūpāvacara` (4 Formless) · 1st–4th formless `vipāka` | 20k · 40k · 60k · 84k aeons | Ordinary persons & `ariya`s |
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
 Having thus declared the compendium of occurrence in ongoing existence by way of process `citta` (minds), it is now stated in `paṭisandhi` (relinking).
 
-Story compendium by name (gram) (gram) sandhi this now is said to be.
-
-Four planes, fourfold relinking, four `kamma` (actions), and fourfold arising of death—these four tetrads should be understood in the compendium of the process-freed.
+> Four planes, fourfold relinking, four `kamma` (actions), and fourfold arising of death—these four tetrads should be understood in the compendium of the process-freed.
 
 #### `Bhūmicatukkaṃ` (The Tetrad of Planes)
 
-There, the four planes are the plane of misery, the sense-happy plane, the `rūpāvacara` (form-sphere) plane, and the `arūpāvacara` (formless-sphere) plane.
-
-Among these, the plane of misery is fourfold: hell, the animal origin, the sphere of ghosts, and the host of asuras.
-
-The sense-happy plane is sevenfold: humans, the Four Great Kings, the Thirty-Three, the Yāmas, the Contented, those Delighting in Creation, and those Wielding Power over Others' Creations.
-
-All eleven of these together are reckoned as the `kāmāvacara` (sense-sphere) plane.
-
-The form-sphere plane is sixteenfold: the plane of the first `jhāna` (mental disposition) (Brahmā's retinue, Brahmā's ministers, Great Brahmās), the plane of the second `jhāna` (limited radiance, `appamāṇābhā` (measureless radiance), streaming radiance), the plane of the third `jhāna` (limited glory, `appamāṇasubhā` (measureless glory), refulgent glory), and the plane of the fourth `jhāna` (great fruit, non-apperceptive beings, and pure abodes).
-
-The plane of pure abodes is fivefold: durable, serene, beautiful, clear-sighted, and peerless.
-
-The formless plane is fourfold: the plane of the base of infinite space, the plane of the base of infinite `viññāṇa` (consciousness), the plane of the base of nothingness, and the plane of the base of neither-apperception-nor-non-apperception.
-
-10\. `Vehapphalā` (Great Fruit), `Asaññasattā` (Non-Appercipient Beings), and `Suddhāvāsā` (Pure Abodes) constitute the fourth `jhāna` plane; thus the `rūpāvacarabhūmi` (form-sphere plane) is sixteenfold.
-
-11\. `Avihā` (Not Falling Away), `Atappā` (Untroubled), `Sudassā` (Clearly Visible), `Sudassī` (Clear-Sighted), and `Akaniṭṭhā` (Highest) constitute the fivefold `suddhāvāsabhūmi` (Pure Abodes plane).
-
-12\. The `ākāsānañcāyatanabhūmi` (plane of the base of infinite space), `viññāṇañcāyatanabhūmi` (plane of the base of infinite consciousness), `ākiñcaññāyatanabhūmi` (plane of the base of nothingness), and `nevasaññānāsaññāyatanabhūmi` (plane of the base of neither apperception nor non-apperception) constitute the fourfold `arūpabhūmi` (formless plane).
-
-Ordinary persons are never found in the pure abodes.
-
-Nor are `sotāpannā` (stream-enterers) and once-returners.
-
-`Ariyā` (Liberated) persons are not found in the non-apperceptive and misery planes.
-
-In the remaining places both liberated and non-liberated are found.
-
-This here is the tetrad of planes.
-
-#### `Paṭisandhicatukkaṃ` (The Tetrad of Relinking)
-
-`paṭisandhi` is fourfold: misery relinking, sense-happy relinking, `rūpāvacara` relinking, and `arūpāvacara` relinking.
-
-There, unwholesome-resultant investigating accompanied by `upekkhā` (equanimity) becomes relinking at the moment of descent into the plane of misery, thereafter `bhavaṅga` (life-continuum), and at the end ceases as `cuti` (passing away); this is the one misery relinking.
-
-Wholesome-resultant investigating accompanied by `upekkhā` occurs as relinking, life-continuum, and passing away in the sense-happy plane for humans who are blind from birth and the like, and for earth-bound fallen asuras.
-
-The eight great resultants occur everywhere in the sense-happy plane as relinking, life-continuum, and passing away.
-
-These are the nine sense-happy relinkings.
-
-All ten of these together are reckoned as `kāmāvacara` relinking.
-
-Among these, there is no fixed limit in the reckoning of lifespan for the four realms of misery, humans, and fallen asuras.
-
-For the devas of the Four Great deva, however, the lifespan is five hundred divine years, which by human reckoning amounts to nine million years; four times that for the Thirty-Three; four times that for the Yāmas; four times that for the Contented; four times that for those Delighting in Creation; and four times that for those Wielding Power over Others' Creations.
-
-Nine hundred and twenty-one crores of years, and.
-
-Sixty hundred thousand years, in the realm of Wielding Power.
-
-The first-mental-disposition `vipāka` (resultant) occurs as relinking, life-continuum, and passing away in the plane of the first `jhāna`.
-
-Likewise the second-mental-disposition resultant and third-mental-disposition resultant in the plane of the second `jhāna`.
-
-The fourth-mental-disposition resultant in the plane of the third `jhāna`.
-
-The fifth-mental-disposition resultant in the plane of the fourth `jhāna`.
-
-For non-apperceptive beings, however, `rūpa` (form) alone is relinking; likewise thereafter in ongoing existence and at the time of passing away, `rūpa` alone occurs and ceases: these are the six form-sphere relinkings.
-
-Among these, the lifespan of the devas of Brahmā's retinue is a third of an aeon.
-
-Of Brahmā's ministers, half an aeon.
-
-Of Great Brahmās, one aeon.
-
-Of those of limited radiance, two aeons.
-
-Of those appamāṇābha, four aeons.
-
-Of those of streaming radiance, eight aeons.
-
-Of those of limited glory, sixteen aeons.
-
-Of those of `appamāṇasubhā` (measureless glory), thirty-two aeons.
-
-Of those of refulgent glory, sixty-four aeons.
-
-Of those of great fruit and non-apperceptive beings, five hundred aeons.
-
-Of the durable, one thousand aeons.
-
-Of the serene, two thousand aeons.
-
-Of the beautiful, four thousand aeons.
-
-Of the clear-sighted, eight thousand aeons.
-
-Of the peerless, sixteen thousand aeons.
-
-The resultants beginning with the first formless occur respectively as relinking, life-continuum, and passing away in the planes beginning with the first formless: these are the four formless relinkings.
-
-Among these, the lifespan of the devas reborn in the base of infinite space is twenty thousand aeons.
-
-Of the devas reborn in the base of infinite `viññāṇa`, forty thousand aeons.
-
-Of the devas reborn in the base of nothingness, sixty thousand aeons.
-
-Of the devas reborn in the base of neither-apperception-nor-non-apperception, eighty-four thousand aeons.
-
-Relinking, life-continuum, and likewise the passing-away mind.
-
-Are one and the same and have one and the same object in a single birth.
-
-This here is the tetrad of relinking.
-
-#### `Kammacatukkaṃ` (The Tetrad of Actions)
-
-By way of function: productive, supportive, obstructive, and destructive.
-
-By way of order of ripening: weighty, death-proximate, habitual, and reserve `kamma`.
-
-By way of time of ripening: to be experienced in this very life, to be experienced on next rebirth, to be experienced in some subsequent existence, and defunct action—these are the four actions.
-
-Likewise by way of place of ripening: `akusala` (unwholesome), `kāmāvacara` `kusala` (wholesome), `rūpāvacara` wholesome, and `arūpāvacara` wholesome.
-
-There, the unwholesome is threefold by way of action-door: bodily action, verbal action, and mental action.
-
-How? Killing living beings, taking what is not given, and sexual misconduct are called bodily action from occurring predominantly at the body-door reckoned as bodily intimation.
-
-False speech, divisive speech, harsh speech, and frivolous talk are called verbal action from occurring predominantly at the speech-door reckoned as vocal intimation.
-
-Longing, ill-will, and `diṭṭhi` (wrong view) are called mental action from occurring predominantly in the mind alone even without intimation.
-
-Among these, killing living beings, harsh speech, and `dosa` (ill-will) arise with the root of hatred.
-
-Sexual misconduct, longing, and wrong `diṭṭhi` with the root of `lobha` (greed).
-
-The remaining four arise from two roots.
-
-By way of mind-arising, however, this unwholesome is in all ways twelvefold.
-
-Sense-sphere wholesome too is threefold by way of action-door: bodily action occurring at the body-door, verbal action occurring at the speech-door, and mental action occurring at the mind-door.
-
-Likewise by way of generosity, ethics, and cultivation.
-
-By way of mind-arising, however, it is eightfold.
-
-By way of generosity, ethics, cultivation, reverence, service, sharing merit, rejoicing in merit, listening to the Dhamma, teaching the Dhamma, and straightening one's `diṭṭhi`, it is tenfold.
-
-All twenty of these together are reckoned as sense-sphere action.
-
-Form-sphere wholesome, however, is solely mental action, consisting of cultivation, having reached `appanā` (settled focus), and fivefold by division of mental-disposition factors.
-
-Likewise formless-sphere wholesome is mental action, also consisting of cultivation and having reached `appanā`; it is fourfold by division of object.
-
-Here, unwholesome action excluding `uddhacca` (restlessness) produces `paṭisandhi` in the plane of misery; in ongoing existence, however, all twelve kinds ripen into the seven unwholesome resultants appropriately everywhere in the sense-world and form-world.
-
-Sense-sphere wholesome too produces relinking solely in the sense-happy plane, and likewise great resultants in ongoing existence; all eight `ahetuka` (rootless) resultants, however, ripen appropriately everywhere in the sense-world and form-world.
-
-Among those too, superior three-rooted wholesome gives three-rooted relinking and ripens into sixteen resultants in ongoing existence.
-
-Inferior three-rooted and superior two-rooted wholesome give two-rooted relinking and ripen into twelve resultants excluding the three-rooted in ongoing existence.
-
-Inferior two-rooted wholesome, however, gives solely rootless relinking and ripens solely into rootless resultants in ongoing existence. Some say.
-
-`asaṅkhārika` (unprompted) does not ripen into `sasaṅkhāra` (mental construction) resultants.
-
-Nor `saṅkhāra` (mental construction) into unprompted resultants.
-
-For them, twelve, ten, and eight resultants respectively  
-should be specified as possible according to what has been stated.
-
-As for form-sphere wholesome: having cultivated the first `jhāna` to an inferior degree, one arises among Brahmā's retinue.
-
-Having cultivated that same to a medium degree, among Brahmā's ministers.
-
-Having cultivated it to a superior degree, among Great Brahmās.
-
-Likewise, having cultivated the second `jhāna` and third `jhāna` to an inferior degree, among those of limited radiance.
-
-To a medium degree, among those appamāṇābha.
-
-To a superior degree, among those of streaming radiance.
-
-Having cultivated the fourth `jhāna` to an inferior degree, among those of limited glory.
-
-To a medium degree, among those of `appamāṇasubhā` (measureless glory).
-
-To a superior degree, among those of refulgent glory.
-
-Having cultivated the fifth `jhāna`, among those of great fruit.
-
-Having cultivated that same with dispassion for `saññā` (apperception), among non-apperceptive beings.
-
-Non-returners, however, arise in the pure abodes.
-
-And having cultivated formless-sphere wholesome respectively, they arise in the formless realms.
-
-Thus exalted merit, established according to plane.
-
-Produces a similar `vipāka` in relinking and ongoing existence.
-
-This here is the tetrad of actions.
-
-#### `Cutipaṭisandhikkamo` (The Sequence of Passing Away and Relinking)
-
-Arising of death is fourfold: through exhaustion of lifespan, exhaustion of action, exhaustion of both, and destructive action.
-
-For those dying thus, at the time of death, through the force of action, there presents itself at one of the six doors appropriately either an action capable of producing `paṭisandhi` in the next `bhava` (existence) that has become present, or a sign of action—visible `rūpa` and the like previously obtained as an instrument at the time of performing that action—or a sign of destiny to be obtained and experienced in the immediately next arising existence. Thereafter, regarding that very object thus presented, the mental continuum—purified or defiled in accordance with the action that is ripening, inclined as it were towards the existence to be obtained—frequently occurs for the most part, or else that very productive action comes to the door by way of renewal.
-
-For one close to death, at the end of the cognitive-process minds or upon the exhaustion of `bhavaṅga`, the passing-away mind—marking the end of the present existence by way of falling away—arises and ceases. Immediately upon its ceasing, taking that very grasped object, with a base or without a base as appropriate, generated by a `saṅkhāra` rooted in the latent tendency to `taṇhā` (craving) and surrounded by the latent tendency to `avijjā` (ignorance), supported by its associates, serving as forerunner by being the locus of co-arisen `dhamma`s (phenomena / mental constructions), the mind termed relinking—by way of linking up the next existence—arises and establishes itself in the next existence.
-
-Here, in the death-proximate `vīthi` (cognitive process), five sluggishly occurring `javana`s (pulses of perception) alone are to be expected; therefore, if death occurs while present objects that have come into range (`āpātha`) still endure, then relinking and life-continuum too can have a present object. Hence for `kāmāvacara` relinking, a sign of action or sign of destiny grasped at the six doors is found as a present or past object, while action is solely past and grasped at the mind-door; all of these objects are solely limited `dhamma`s.
-
-For `rūpāvacara` relinking, however, the object is solely a sign of action that is an `paññatti` (informational concept).
-
-Likewise for formless relinking, the object is solely a sign of action that is exalted or an `paññatti` appropriately.
-
-For non-apperceptive beings, however, the life-nonad alone establishes itself as relinking; therefore they are called form-relinkers.
-
-Formless beings are formless-relinkers.
-
-The rest are form-and-immaterial relinkers.
-
-After `cuti` from the formless, there occur higher formless relinkings excluding lower formless ones, and likewise three-rooted sense-sphere relinkings.
-
-Next (world) formless (gram) (gram) sandhi and likewise `kāma` (sense desire) having three causes.
-
-After passing away from the form-sphere, all excluding the `ahetuka`;  
-after three-rooted sense-sphere, all; after the rest, solely in the sense-sphere.
-
-This here is the sequence of passing away and relinking.
-
-For those who have thus taken relinking, starting immediately after the `nirodha` (cessation) of relinking, that very same mind taking that very same object—so long as there is no arising of a cognitive-process mind—occurs uninterruptedly like the stream of a river as the continuum of life-continuum, being a factor of existence, right up to the arising of the passing-away mind.
-
-And at the end, ceasing as the passing-away mind by way of falling away, it ceases.
-
-Thereafter relinking and the rest revolve and proceed in sequence like a chariot wheel.
-
-Relinking, life-continuum, cognitive processes, and passing away here—and likewise in the next existence.
-
-Relinking and life-continuum again: thus this mental continuum revolves.
-
-Having reflected on this impermanence, wise ones of good conduct, having attained the deathless state and thoroughly severed the `saññojana`s (bonds) of affection, will go to peace for long.  
-Thus in the Abhidhammatthasaṅgaha.
-
-Thus details of the Dhamma meaning support cognitive process released support (gram) classification by name.
-
-Ends the fifth chapter, entitled the Analysis of the Compendium of the Process-Freed.
+| Plane (`4`) | Count | Member Realms (`31` Total) |
+| :--- | :---: | :--- |
+| 1. Plane of misery (`apāya`) | **4** | Hell, animal origin, sphere of ghosts, host of asuras |
+| 2. Sense-happy plane (`kāmasugati`) | **7** | Humans, Four Great Kings, Thirty-Three, Yāmas, Contented, Delighting in Creation, Wielding Power over Others' Creations *(11 `kāmāvacara` total)* |
+| 3. Form-sphere plane (`rūpāvacara`) | **16** | 1st `jhāna` (3: Brahmā's retinue, ministers, Great Brahmās); 2nd `jhāna` (3: limited, measureless, streaming radiance); 3rd `jhāna` (3: limited, measureless, refulgent glory); 4th `jhāna` (2: Great Fruit, Non-Appercipient) + 5 Pure Abodes (`Avihā`, `Atappā`, `Sudassā`, `Sudassī`, `Akaniṭṭhā`) |
+| 4. Formless plane (`arūpāvacara`) | **4** | Base of infinite space, infinite `viññāṇa`, nothingness, neither-apperception-nor-non-apperception |
+
+> Ordinary persons are never found in the pure abodes, nor are `sotāpannā` (stream-enterers) and once-returners.  
+> `Ariyā` (Liberated) persons are not found in the non-apperceptive and misery planes;  
+> In the remaining places both liberated and non-liberated are found.
+
+*This here is the tetrad of planes.*
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 1\. Vīthicittavasenevaṃ, pavattiyamudīrito.
@@ -473,219 +142,6 @@ Sotāpannā ca sakadāgāmino cāpi puggalā.
 Sesaṭṭhānesu labbhanti, ariyānariyāpi ca.
 
 *Idamettha bhūmicatukkaṃ.*
-
-#### Paṭisandhicatukkaṃ
-
-15\. Apāyapaṭisandhi kāmasugatipaṭisandhi rūpāvacarapaṭisandhi arūpāvacarapaṭisandhi ceti **catubbidhā paṭisandhi** nāma.
-
-16\. Tattha akusalavipākopekkhāsahagatasantīraṇaṃ apāyabhūmiyaṃ okkantikkhaṇe paṭisandhi hutvā tato paraṃ bhavaṅgaṃ pariyosāne cavanaṃ hutvā vocchijjati, **ayamekāpāyapaṭisandhi** nāma.
-
-17\. Kusalavipākopekkhāsahagatasantīraṇaṃ pana kāmasugatiyaṃ manussānañceva jaccandhādīnaṃ bhummassitānañca vinipātikāsurānaṃ paṭisandhibhavaṅgacutivasena pavattati.
-
-18\. Mahāvipākāni pana aṭṭha sabbatthāpi kāmasugatiyaṃ paṭisandhibhavaṅgacutivasena pavattanti.
-
-19\. Imā nava kāmasugatipaṭisandhiyo nāma.
-
-20\. Sā panāyaṃ dasavidhāpi kāmāvacarapaṭisandhicceva saṅkhaṃ gacchati.
-
-21\. Tesu catunnaṃ apāyānaṃ manussānaṃ vinipātikāsurānañca āyuppamāṇagaṇanāya niyamo natthi.
-
-22\. Cātumahārājikānaṃ pana devānaṃ dibbāni pañcavassasatāni āyuppamāṇaṃ, manussagaṇanāya navutivassasatasahassappamāṇaṃ hoti, tato catugguṇaṃ tāvatiṃsānaṃ, tato catugguṇaṃ yāmānaṃ, tato catugguṇaṃ tusitānaṃ, tato catugguṇaṃ nimmānaratīnaṃ, tato catugguṇaṃ paranimmitavasavattīnaṃ.
-
-23\. Navasatañcekavīsa-vassānaṃ koṭiyo tathā.
-
-Vassasatasahassāni, saṭṭhi ca vasavattisu.
-
-24\. Paṭhamajjhānavipākaṃ paṭhamajjhānabhūmiyaṃ paṭisandhibhavaṅgacutivasena pavattati.
-
-25\. Tathā dutiyajjhānavipākaṃ tatiyajjhānavipākañca dutiyajjhānabhūmiyaṃ.
-
-26\. Catutthajjhānavipākaṃ tatiyajjhānabhūmiyaṃ.
-
-27\. Pañcamajjhānavipākaṃ catutthajjhānabhūmiyaṃ.
-
-28\. Asaññasattānaṃ pana rūpameva paṭisandhi hoti. Tathā tato paraṃ pavattiyaṃ cavanakāle ca rūpameva pavattitvā nirujjhati, imā **cha rūpāvacarapaṭisandhiyo** nāma.
-
-29\. Tesu brahmapārisajjānaṃ devānaṃ kappassa tatiyo bhāgo āyuppamāṇaṃ.
-
-30\. Brahmapurohitānaṃ upaḍḍhakappo.
-
-31\. Mahābrahmānaṃ eko kappo.
-
-32\. Parittābhānaṃ dve kappāni.
-
-33\. Appamāṇābhānaṃ cattārikappāni.
-
-34\. Ābhassarānaṃ aṭṭha kappāni.
-
-35\. Parittasubhānaṃ soḷasa kappāni.
-
-36\. Appamāṇasubhānaṃ dvattiṃsa kappāni.
-
-37\. Subhakiṇhānaṃ catusaṭṭhi kappāni.
-
-38\. Vehapphalānaṃ asaññasattānañca pañcakappasatāni.
-
-39\. Avihānaṃ kappasahassāni.
-
-40\. Atappānaṃ dve kappasahassāni.
-
-41\. Sudassānaṃ cattāri kappasahassāni.
-
-42\. Sudassīnaṃ aṭṭha kappasahassāni.
-
-43\. Akaniṭṭhānaṃ soḷasa kappasahassāni.
-
-44\. Paṭhamāruppādivipākāni paṭhamāruppādibhūmīsu yathākkamaṃ paṭisandhibhavaṅgacutivasena pavattanti. Imā **catasso arūpapaṭisandhiyo** nāma.
-
-45\. Tesu pana ākāsānañcāyatanūpagānaṃ devānaṃ vīsatikappasahassāni āyuppamāṇaṃ.
-
-46\. Viññāṇañcāyatanūpagānaṃ devānaṃ cattālīsakappasahassāni.
-
-47\. Ākiñcaññāyatanūpagānaṃ devānaṃ saṭṭhikappasahassāni.
-
-48\. Nevasaññānāsaññāyatanūpagānaṃ devānaṃ caturāsītikappasahassāni.
-
-49\. Paṭisandhi bhavaṅgañca, tathā cavanamānasaṃ.
-
-Ekameva tathevekavisayañcekajātiyaṃ.
-
-*Idamettha paṭisandhicatukkaṃ.*
-
-#### Kammacatukkaṃ
-
-50\. Janakaṃ upatthambhakaṃ upapīḷakaṃ upaghātakañceti **kiccavasena**.
-
-51\. Garukaṃ āsannaṃ āciṇṇaṃ kaṭattākammañceti **pākadānapariyāyena**.
-
-52\. Diṭṭhadhammavedanīyaṃ upapajjavedanīyaṃ aparāpariyavedanīyaṃ ahosikammañceti **pākakālavasena** cattāri kammāni nāma.
-
-53\. Tathā akusalaṃ kāmāvacarakusalaṃ rūpāvacarakusalaṃ arūpāvacarakusalañceti **pākaṭhānavasena**.
-
-54\. Tattha akusalaṃ kāyakammaṃ vacīkammaṃ manokammañceti kammadvāravasena tividhaṃ hoti.
-
-55\. Kathaṃ? Pāṇātipāto adinnādānaṃ kāmesumicchācāro ceti kāyaviññattisaṅkhāte kāyadvāre bāhullavuttito **kāyakammaṃ** nāma.
-
-56\. Musāvādo pisuṇavācā pharusavācā samphappalāpo ceti vacīviññattisaṅkhāte vacīdvāre bāhullavuttito **vacīkammaṃ** nāma.
-
-57\. Abhijjhā byāpādo micchādiṭṭhi ceti aññatrāpi viññattiyā manasmiṃyeva bāhullavuttito **manokammaṃ** nāma.
-
-58\. Tesu pāṇātipāto pharusavācā byāpādo ca dosamūlena jāyanti.
-
-59\. Kāmesumicchācāro abhijjhā micchādiṭṭhi ca lobhamūlena.
-
-60\. Sesāni cattāripi dvīhi mūlehi sambhavanti.
-
-61\. Cittuppādavasena panetaṃ akusalaṃ sabbathāpi dvādasavidhaṃ hoti.
-
-62\. Kāmāvacarakusalampi kāyadvāre pavattaṃ kāyakammaṃ, vacīdvāre pavattaṃ vacīkammaṃ, manodvāre pavattaṃ manokammañceti kammadvāravasena tividhaṃ hoti.
-
-63\. Tathā dānasīlabhāvanāvasena.
-
-64\. Cittuppādavasena panetaṃ aṭṭhavidhaṃ hoti.
-
-65\. Dānasīlabhāvanāpacāyanaveyyāvaccapattidānapattānumodanadhammassavanadhammadesanā diṭṭhijukammavasena dasavidhaṃ hoti.
-
-66\. Taṃ panetaṃ vīsatividhampi kāmāvacarakammamicceva saṅkhaṃ gacchati.
-
-67\. Rūpāvacarakusalaṃ pana manokammameva, tañca bhāvanāmayaṃ appanāppattaṃ, jhānaṅgabhedena pañcavidhaṃ hoti.
-
-68\. Tathā arūpāvacarakusalañca manokammaṃ, tampi bhāvanāmayaṃ appanāppattaṃ. Ārammaṇabhedena catubbidhaṃ hoti.
-
-69\. Etthākusalakammamuddhaccarahitaṃ apāyabhūmiyaṃ paṭisandhiṃ janeti, pavattiyaṃ pana sabbampi dvādasavidhaṃ sattākusalapākāni sabbatthāpi kāmaloke rūpaloke ca yathārahaṃ vipaccati.
-
-70\. Kāmāvacarakusalampi kāmasugatiyameva paṭisandhiṃ janeti, tathā pavattiyañca mahāvipākāni, ahetukavipākāni pana aṭṭhapi sabbatthāpi kāmaloke rūpaloke ca yathārahaṃ vipaccati.
-
-71\. Tatthāpi tihetukamukkaṭṭhaṃ kusalaṃ tihetukaṃ paṭisandhiṃ datvā pavatte soḷasa vipākāni vipaccati.
-
-72\. Tihetukamomakaṃ dvihetukamukkaṭṭhañca kusalaṃ dvihetukaṃ paṭisandhiṃ datvā pavatte tihetukarahitāni dvādasa vipākāni vipaccati.
-
-73\. Dvihetukamomakaṃ pana kusalaṃ ahetukameva paṭisandhiṃ deti, pavatte ca ahetukavipākāneva vipaccati.
-
-74\. Asaṅkhāraṃ sasaṅkhāra-vipākāni na paccati.
-
-Sasaṅkhāramasaṅkhāra-vipākānīti kecana.
-
-Tesaṃ dvādasa pākāni, dasāṭṭha ca yathākkamaṃ; 
-Yathāvuttānusārena yathāsambhavamuddise.
-
-75\. Rūpāvacarakusalaṃ pana paṭhamajjhānaṃ parittaṃ bhāvetvā brahmapārisajjesu uppajjati.
-
-76\. Tadeva majjhimaṃ bhāvetvā brahmapurohitesu.
-
-77\. Paṇītaṃ bhāvetvā mahābrahmesu.
-
-78\. Tathā dutiyajjhānaṃ tatiyajjhānañca parittaṃ bhāvetvā parittābhesu.
-
-79\. Majjhimaṃ bhāvetvā appamāṇābhesu.
-
-80\. Paṇītaṃ bhāvetvā ābhassaresu.
-
-81\. Catutthajjhānaṃ parittaṃ bhāvetvā parittasubhesu.
-
-82\. Majjhimaṃ bhāvetvā appamāṇasubhesu.
-
-83\. Paṇītaṃ bhāvetvā subhakiṇhesu.
-
-84\. Pañcamajjhānaṃ bhāvetvā vehapphalesu.
-
-85\. Tadeva saññāvirāgaṃ bhāvetvā asaññasattesu.
-
-86\. Anāgāmino pana suddhāvāsesu uppajjanti.
-
-87\. Arūpāvacarakusalañca yathākkamaṃ bhāvetvā āruppesu uppajjantīti.
-
-88\. Itthaṃ mahaggataṃ puññaṃ, yathābhūmivavatthitaṃ.
-
-Janeti sadisaṃ pākaṃ, paṭisandhipavattiyaṃ.
-
-*Idamettha kammacatukkaṃ.*
-
-#### Cutipaṭisandhikkamo
-
-89\. Āyukkhayena kammakkhayena ubhayakkhayena upacchedakakammunā ceti **catudhā maraṇuppatti** nāma.
-
-90\. Tathā ca marantānaṃ pana maraṇakāle yathārahaṃ abhimukhībhūtaṃ bhavantare paṭisandhijanakaṃ kammaṃ vā, taṃkammakaraṇakāle rūpādikamupaladdhapubbamupakaraṇabhūtañca kammanimittaṃ vā, anantaramuppajjamānabhave upalabhitabbamupabhogabhūtañca gatinimittaṃ vā kammabalena channaṃ dvārānaṃ aññatarasmiṃ paccupaṭṭhāti, tato paraṃ tameva tathopaṭṭhitaṃ ārammaṇaṃ ārabbha vipaccamānakakammānurūpaṃ parisuddhaṃ upakkiliṭṭhaṃ vā upalabhitabbabhavānurūpaṃ tatthoṇataṃva cittasantānaṃ abhiṇhaṃ pavattati bāhullena, tameva vā pana janakabhūtaṃ kammaṃ abhinavakaraṇavasena dvārappattaṃ hoti.
-
-91\. Paccāsannamaraṇassa tassa vīthicittāvasāne bhavaṅgakkhaye vā cavanavasena paccuppannabhavapariyosānabhūtaṃ cuticittaṃ uppajjitvā nirujjhati, tasmiṃ niruddhāvasāne tassānantarameva tathāgahitaṃ ārammaṇaṃ ārabbha savatthukaṃ avatthukameva vā yathārahaṃ avijjānusayaparikkhittena taṇhānusayamūlakena saṅkhārena janiyamānaṃ sampayuttehi pariggayhamānaṃ sahajātānamadhiṭṭhānabhāvena pubbaṅgamabhūtaṃ bhavantarapaṭisandhānavasena paṭisandhisaṅkhātaṃ mānasaṃ uppajjamānameva patiṭṭhāti bhavantare.
-
-92\. Maraṇāsannavīthiyaṃ panettha mandappavattāni pañceva javanāni pāṭikaṅkhitabbāni, tasmā yadi paccuppannārammaṇesu āpāthagatesu dharantesveva maraṇaṃ hoti, tadā paṭisandhibhavaṅgānampi paccuppannārammaṇatā labbhatīti katvā kāmāvacarapaṭisandhiyā chadvāraggahitaṃ kammanimittaṃ gatinimittañca paccuppannamatītārammaṇaṃ upalabbhati, kammaṃ pana atītameva, tañca manodvāraggahitaṃ, tāni pana sabbānipi parittadhammabhūtānevārammaṇāni.
-
-93\. Rūpāvacarapaṭisandhiyā pana paññattibhūtaṃ kammanimittamevārammaṇaṃ hoti.
-
-94\. Tathā arūpapaṭisandhiyā ca mahaggatabhūtaṃ paññattibhūtañca kammanimittameva yathārahamārammaṇaṃ hoti.
-
-95\. Asaññasattānaṃ pana jīvitanavakameva paṭisandhibhāvena patiṭṭhāti, tasmā te rūpapaṭisandhikā nāma.
-
-96\. Arūpā arūpapaṭisandhikā.
-
-97\. Sesā rūpārūpapaṭisandhikā.
-
-98\. Āruppacutiyā honti, heṭṭhimāruppavajjitā.
-
-Paramāruppasandhī ca, tathā kāmatihetukā.
-
-Rūpāvacaracutiyā, aheturahitā siyuṃ; 
-Sabbā kāmatihetumhā, kāmesveva panetarā.
-
-*Ayamettha cutipaṭisandhikkamo.*
-
-99\. Iccevaṃ gahitapaṭisandhikānaṃ pana paṭisandhinirodhānantarato pabhuti tamevārammaṇamārabbha tadeva cittaṃ yāva cuticittuppādā asati vīthicittuppāde bhavassa aṅgabhāvena bhavaṅgasantatisaṅkhātaṃ mānasaṃ abbocchinnaṃ nadīsoto viya pavattati.
-
-100\. Pariyosāne ca cavanavasena cuticittaṃ hutvā nirujjhati.
-
-101\. Tato parañca paṭisandhādayo rathacakkamiva yathākkamaṃ eva parivattantā pavattanti.
-
-102\. Paṭisandhibhavaṅgavīthiyo, cuticeha tathā bhavantare.
-
-Puna sandhi bhavaṅgamiccayaṃ, parivattati cittasantati.
-
-Paṭisaṅkhāyapanetamaddhuvaṃ, adhigantvā padamaccutaṃ budhā; 
-Susamucchinnasinehabandhanā, samamessanti cirāya subbatā.
-
-*Iti abhidhammatthasaṅgahe vīthimuttasaṅgahavibhāgo nāma*
-
-*Pañcamo paricchedo.*
 </TabItem>
 <TabItem label="Pāḷi (Brahmi)">
 1\. 𑀯𑀻𑀣𑀺𑀘𑀺𑀢𑁆𑀢𑀯𑀲𑁂𑀦𑁂𑀯𑀁, 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀫𑀼𑀤𑀻𑀭𑀺𑀢𑁄.
@@ -725,219 +181,6 @@ Susamucchinnasinehabandhanā, samamessanti cirāya subbatā.
 𑀲𑁂𑀲𑀝𑁆𑀞𑀸𑀦𑁂𑀲𑀼 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀺, 𑀅𑀭𑀺𑀬𑀸𑀦𑀭𑀺𑀬𑀸𑀧𑀺 𑀘.
 
 *𑀇𑀤𑀫𑁂𑀢𑁆𑀣 𑀪𑀽𑀫𑀺𑀘𑀢𑀼𑀓𑁆𑀓𑀁.*
-
-#### 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀘𑀢𑀼𑀓𑁆𑀓𑀁
-
-15\. 𑀅𑀧𑀸𑀬𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺 𑀓𑀸𑀫𑀲𑀼𑀕𑀢𑀺𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺 𑀘𑁂𑀢𑀺 **𑀘𑀢𑀼𑀩𑁆𑀩𑀺𑀥𑀸 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺** 𑀦𑀸𑀫.
-
-16\. 𑀢𑀢𑁆𑀣 𑀅𑀓𑀼𑀲𑀮𑀯𑀺𑀧𑀸𑀓𑁄𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀁 𑀅𑀧𑀸𑀬𑀪𑀽𑀫𑀺𑀬𑀁 𑀑𑀓𑁆𑀓𑀦𑁆𑀢𑀺𑀓𑁆𑀔𑀡𑁂 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺 𑀳𑀼𑀢𑁆𑀯𑀸 𑀢𑀢𑁄 𑀧𑀭𑀁 𑀪𑀯𑀗𑁆𑀕𑀁 𑀧𑀭𑀺𑀬𑁄𑀲𑀸𑀦𑁂 𑀘𑀯𑀦𑀁 𑀳𑀼𑀢𑁆𑀯𑀸 𑀯𑁄𑀘𑁆𑀙𑀺𑀚𑁆𑀚𑀢𑀺, **𑀅𑀬𑀫𑁂𑀓𑀸𑀧𑀸𑀬𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺** 𑀦𑀸𑀫.
-
-17\. 𑀓𑀼𑀲𑀮𑀯𑀺𑀧𑀸𑀓𑁄𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀁 𑀧𑀦 𑀓𑀸𑀫𑀲𑀼𑀕𑀢𑀺𑀬𑀁 𑀫𑀦𑀼𑀲𑁆𑀲𑀸𑀦𑀜𑁆𑀘𑁂𑀯 𑀚𑀘𑁆𑀘𑀦𑁆𑀥𑀸𑀤𑀻𑀦𑀁 𑀪𑀼𑀫𑁆𑀫𑀲𑁆𑀲𑀺𑀢𑀸𑀦𑀜𑁆𑀘 𑀯𑀺𑀦𑀺𑀧𑀸𑀢𑀺𑀓𑀸𑀲𑀼𑀭𑀸𑀦𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀘𑀼𑀢𑀺𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀢𑀺.
-
-18\. 𑀫𑀳𑀸𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀧𑀦 𑀅𑀝𑁆𑀞 𑀲𑀩𑁆𑀩𑀢𑁆𑀣𑀸𑀧𑀺 𑀓𑀸𑀫𑀲𑀼𑀕𑀢𑀺𑀬𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀘𑀼𑀢𑀺𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺.
-
-19\. 𑀇𑀫𑀸 𑀦𑀯 𑀓𑀸𑀫𑀲𑀼𑀕𑀢𑀺𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑁄 𑀦𑀸𑀫.
-
-20\. 𑀲𑀸 𑀧𑀦𑀸𑀬𑀁 𑀤𑀲𑀯𑀺𑀥𑀸𑀧𑀺 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀘𑁆𑀘𑁂𑀯 𑀲𑀗𑁆𑀔𑀁 𑀕𑀘𑁆𑀙𑀢𑀺.
-
-21\. 𑀢𑁂𑀲𑀼 𑀘𑀢𑀼𑀦𑁆𑀦𑀁 𑀅𑀧𑀸𑀬𑀸𑀦𑀁 𑀫𑀦𑀼𑀲𑁆𑀲𑀸𑀦𑀁 𑀯𑀺𑀦𑀺𑀧𑀸𑀢𑀺𑀓𑀸𑀲𑀼𑀭𑀸𑀦𑀜𑁆𑀘 𑀆𑀬𑀼𑀧𑁆𑀧𑀫𑀸𑀡𑀕𑀡𑀦𑀸𑀬 𑀦𑀺𑀬𑀫𑁄 𑀦𑀢𑁆𑀣𑀺.
-
-22\. 𑀘𑀸𑀢𑀼𑀫𑀳𑀸𑀭𑀸𑀚𑀺𑀓𑀸𑀦𑀁 𑀧𑀦 𑀤𑁂𑀯𑀸𑀦𑀁 𑀤𑀺𑀩𑁆𑀩𑀸𑀦𑀺 𑀧𑀜𑁆𑀘𑀯𑀲𑁆𑀲𑀲𑀢𑀸𑀦𑀺 𑀆𑀬𑀼𑀧𑁆𑀧𑀫𑀸𑀡𑀁, 𑀫𑀦𑀼𑀲𑁆𑀲𑀕𑀡𑀦𑀸𑀬 𑀦𑀯𑀼𑀢𑀺𑀯𑀲𑁆𑀲𑀲𑀢𑀲𑀳𑀲𑁆𑀲𑀧𑁆𑀧𑀫𑀸𑀡𑀁 𑀳𑁄𑀢𑀺, 𑀢𑀢𑁄 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁 𑀢𑀸𑀯𑀢𑀺𑀁𑀲𑀸𑀦𑀁, 𑀢𑀢𑁄 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁 𑀬𑀸𑀫𑀸𑀦𑀁, 𑀢𑀢𑁄 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁 𑀢𑀼𑀲𑀺𑀢𑀸𑀦𑀁, 𑀢𑀢𑁄 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁 𑀦𑀺𑀫𑁆𑀫𑀸𑀦𑀭𑀢𑀻𑀦𑀁, 𑀢𑀢𑁄 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁 𑀧𑀭𑀦𑀺𑀫𑁆𑀫𑀺𑀢𑀯𑀲𑀯𑀢𑁆𑀢𑀻𑀦𑀁.
-
-23\. 𑀦𑀯𑀲𑀢𑀜𑁆𑀘𑁂𑀓𑀯𑀻𑀲-𑀯𑀲𑁆𑀲𑀸𑀦𑀁 𑀓𑁄𑀝𑀺𑀬𑁄 𑀢𑀣𑀸.
-
-𑀯𑀲𑁆𑀲𑀲𑀢𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺, 𑀲𑀝𑁆𑀞𑀺 𑀘 𑀯𑀲𑀯𑀢𑁆𑀢𑀺𑀲𑀼.
-
-24\. 𑀧𑀞𑀫𑀚𑁆𑀛𑀸𑀦𑀯𑀺𑀧𑀸𑀓𑀁 𑀧𑀞𑀫𑀚𑁆𑀛𑀸𑀦𑀪𑀽𑀫𑀺𑀬𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀘𑀼𑀢𑀺𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀢𑀺.
-
-25\. 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀯𑀺𑀧𑀸𑀓𑀁 𑀢𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀯𑀺𑀧𑀸𑀓𑀜𑁆𑀘 𑀤𑀼𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀪𑀽𑀫𑀺𑀬𑀁.
-
-26\. 𑀘𑀢𑀼𑀢𑁆𑀣𑀚𑁆𑀛𑀸𑀦𑀯𑀺𑀧𑀸𑀓𑀁 𑀢𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀪𑀽𑀫𑀺𑀬𑀁.
-
-27\. 𑀧𑀜𑁆𑀘𑀫𑀚𑁆𑀛𑀸𑀦𑀯𑀺𑀧𑀸𑀓𑀁 𑀘𑀢𑀼𑀢𑁆𑀣𑀚𑁆𑀛𑀸𑀦𑀪𑀽𑀫𑀺𑀬𑀁.
-
-28\. 𑀅𑀲𑀜𑁆𑀜𑀲𑀢𑁆𑀢𑀸𑀦𑀁 𑀧𑀦 𑀭𑀽𑀧𑀫𑁂𑀯 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺 𑀳𑁄𑀢𑀺. 𑀢𑀣𑀸 𑀢𑀢𑁄 𑀧𑀭𑀁 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁 𑀘𑀯𑀦𑀓𑀸𑀮𑁂 𑀘 𑀭𑀽𑀧𑀫𑁂𑀯 𑀧𑀯𑀢𑁆𑀢𑀺𑀢𑁆𑀯𑀸 𑀦𑀺𑀭𑀼𑀚𑁆𑀛𑀢𑀺, 𑀇𑀫𑀸 **𑀙 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑁄** 𑀦𑀸𑀫.
-
-29\. 𑀢𑁂𑀲𑀼 𑀩𑁆𑀭𑀳𑁆𑀫𑀧𑀸𑀭𑀺𑀲𑀚𑁆𑀚𑀸𑀦𑀁 𑀤𑁂𑀯𑀸𑀦𑀁 𑀓𑀧𑁆𑀧𑀲𑁆𑀲 𑀢𑀢𑀺𑀬𑁄 𑀪𑀸𑀕𑁄 𑀆𑀬𑀼𑀧𑁆𑀧𑀫𑀸𑀡𑀁.
-
-30\. 𑀩𑁆𑀭𑀳𑁆𑀫𑀧𑀼𑀭𑁄𑀳𑀺𑀢𑀸𑀦𑀁 𑀉𑀧𑀟𑁆𑀠𑀓𑀧𑁆𑀧𑁄.
-
-31\. 𑀫𑀳𑀸𑀩𑁆𑀭𑀳𑁆𑀫𑀸𑀦𑀁 𑀏𑀓𑁄 𑀓𑀧𑁆𑀧𑁄.
-
-32\. 𑀧𑀭𑀺𑀢𑁆𑀢𑀸𑀪𑀸𑀦𑀁 𑀤𑁆𑀯𑁂 𑀓𑀧𑁆𑀧𑀸𑀦𑀺.
-
-33\. 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀸𑀪𑀸𑀦𑀁 𑀘𑀢𑁆𑀢𑀸𑀭𑀺𑀓𑀧𑁆𑀧𑀸𑀦𑀺.
-
-34\. 𑀆𑀪𑀲𑁆𑀲𑀭𑀸𑀦𑀁 𑀅𑀝𑁆𑀞 𑀓𑀧𑁆𑀧𑀸𑀦𑀺.
-
-35\. 𑀧𑀭𑀺𑀢𑁆𑀢𑀲𑀼𑀪𑀸𑀦𑀁 𑀲𑁄𑀴𑀲 𑀓𑀧𑁆𑀧𑀸𑀦𑀺.
-
-36\. 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀲𑀼𑀪𑀸𑀦𑀁 𑀤𑁆𑀯𑀢𑁆𑀢𑀺𑀁𑀲 𑀓𑀧𑁆𑀧𑀸𑀦𑀺.
-
-37\. 𑀲𑀼𑀪𑀓𑀺𑀡𑁆𑀳𑀸𑀦𑀁 𑀘𑀢𑀼𑀲𑀝𑁆𑀞𑀺 𑀓𑀧𑁆𑀧𑀸𑀦𑀺.
-
-38\. 𑀯𑁂𑀳𑀧𑁆𑀨𑀮𑀸𑀦𑀁 𑀅𑀲𑀜𑁆𑀜𑀲𑀢𑁆𑀢𑀸𑀦𑀜𑁆𑀘 𑀧𑀜𑁆𑀘𑀓𑀧𑁆𑀧𑀲𑀢𑀸𑀦𑀺.
-
-39\. 𑀅𑀯𑀺𑀳𑀸𑀦𑀁 𑀓𑀧𑁆𑀧𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺.
-
-40\. 𑀅𑀢𑀧𑁆𑀧𑀸𑀦𑀁 𑀤𑁆𑀯𑁂 𑀓𑀧𑁆𑀧𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺.
-
-41\. 𑀲𑀼𑀤𑀲𑁆𑀲𑀸𑀦𑀁 𑀘𑀢𑁆𑀢𑀸𑀭𑀺 𑀓𑀧𑁆𑀧𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺.
-
-42\. 𑀲𑀼𑀤𑀲𑁆𑀲𑀻𑀦𑀁 𑀅𑀝𑁆𑀞 𑀓𑀧𑁆𑀧𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺.
-
-43\. 𑀅𑀓𑀦𑀺𑀝𑁆𑀞𑀸𑀦𑀁 𑀲𑁄𑀴𑀲 𑀓𑀧𑁆𑀧𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺.
-
-44\. 𑀧𑀞𑀫𑀸𑀭𑀼𑀧𑁆𑀧𑀸𑀤𑀺𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀧𑀞𑀫𑀸𑀭𑀼𑀧𑁆𑀧𑀸𑀤𑀺𑀪𑀽𑀫𑀻𑀲𑀼 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀘𑀼𑀢𑀺𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺. 𑀇𑀫𑀸 **𑀘𑀢𑀲𑁆𑀲𑁄 𑀅𑀭𑀽𑀧𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑁄** 𑀦𑀸𑀫.
-
-45\. 𑀢𑁂𑀲𑀼 𑀧𑀦 𑀆𑀓𑀸𑀲𑀸𑀦𑀜𑁆𑀘𑀸𑀬𑀢𑀦𑀽𑀧𑀕𑀸𑀦𑀁 𑀤𑁂𑀯𑀸𑀦𑀁 𑀯𑀻𑀲𑀢𑀺𑀓𑀧𑁆𑀧𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺 𑀆𑀬𑀼𑀧𑁆𑀧𑀫𑀸𑀡𑀁.
-
-46\. 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀜𑁆𑀘𑀸𑀬𑀢𑀦𑀽𑀧𑀕𑀸𑀦𑀁 𑀤𑁂𑀯𑀸𑀦𑀁 𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲𑀓𑀧𑁆𑀧𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺.
-
-47\. 𑀆𑀓𑀺𑀜𑁆𑀘𑀜𑁆𑀜𑀸𑀬𑀢𑀦𑀽𑀧𑀕𑀸𑀦𑀁 𑀤𑁂𑀯𑀸𑀦𑀁 𑀲𑀝𑁆𑀞𑀺𑀓𑀧𑁆𑀧𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺.
-
-48\. 𑀦𑁂𑀯𑀲𑀜𑁆𑀜𑀸𑀦𑀸𑀲𑀜𑁆𑀜𑀸𑀬𑀢𑀦𑀽𑀧𑀕𑀸𑀦𑀁 𑀤𑁂𑀯𑀸𑀦𑀁 𑀘𑀢𑀼𑀭𑀸𑀲𑀻𑀢𑀺𑀓𑀧𑁆𑀧𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺.
-
-49\. 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺 𑀪𑀯𑀗𑁆𑀕𑀜𑁆𑀘, 𑀢𑀣𑀸 𑀘𑀯𑀦𑀫𑀸𑀦𑀲𑀁.
-
-𑀏𑀓𑀫𑁂𑀯 𑀢𑀣𑁂𑀯𑁂𑀓𑀯𑀺𑀲𑀬𑀜𑁆𑀘𑁂𑀓𑀚𑀸𑀢𑀺𑀬𑀁.
-
-*𑀇𑀤𑀫𑁂𑀢𑁆𑀣 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀘𑀢𑀼𑀓𑁆𑀓𑀁.*
-
-#### 𑀓𑀫𑁆𑀫𑀘𑀢𑀼𑀓𑁆𑀓𑀁
-
-50\. 𑀚𑀦𑀓𑀁 𑀉𑀧𑀢𑁆𑀣𑀫𑁆𑀪𑀓𑀁 𑀉𑀧𑀧𑀻𑀴𑀓𑀁 𑀉𑀧𑀖𑀸𑀢𑀓𑀜𑁆𑀘𑁂𑀢𑀺 **𑀓𑀺𑀘𑁆𑀘𑀯𑀲𑁂𑀦**.
-
-51\. 𑀕𑀭𑀼𑀓𑀁 𑀆𑀲𑀦𑁆𑀦𑀁 𑀆𑀘𑀺𑀡𑁆𑀡𑀁 𑀓𑀝𑀢𑁆𑀢𑀸𑀓𑀫𑁆𑀫𑀜𑁆𑀘𑁂𑀢𑀺 **𑀧𑀸𑀓𑀤𑀸𑀦𑀧𑀭𑀺𑀬𑀸𑀬𑁂𑀦**.
-
-52\. 𑀤𑀺𑀝𑁆𑀞𑀥𑀫𑁆𑀫𑀯𑁂𑀤𑀦𑀻𑀬𑀁 𑀉𑀧𑀧𑀚𑁆𑀚𑀯𑁂𑀤𑀦𑀻𑀬𑀁 𑀅𑀧𑀭𑀸𑀧𑀭𑀺𑀬𑀯𑁂𑀤𑀦𑀻𑀬𑀁 𑀅𑀳𑁄𑀲𑀺𑀓𑀫𑁆𑀫𑀜𑁆𑀘𑁂𑀢𑀺 **𑀧𑀸𑀓𑀓𑀸𑀮𑀯𑀲𑁂𑀦** 𑀘𑀢𑁆𑀢𑀸𑀭𑀺 𑀓𑀫𑁆𑀫𑀸𑀦𑀺 𑀦𑀸𑀫.
-
-53\. 𑀢𑀣𑀸 𑀅𑀓𑀼𑀲𑀮𑀁 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀁 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀁 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀜𑁆𑀘𑁂𑀢𑀺 **𑀧𑀸𑀓𑀞𑀸𑀦𑀯𑀲𑁂𑀦**.
-
-54\. 𑀢𑀢𑁆𑀣 𑀅𑀓𑀼𑀲𑀮𑀁 𑀓𑀸𑀬𑀓𑀫𑁆𑀫𑀁 𑀯𑀘𑀻𑀓𑀫𑁆𑀫𑀁 𑀫𑀦𑁄𑀓𑀫𑁆𑀫𑀜𑁆𑀘𑁂𑀢𑀺 𑀓𑀫𑁆𑀫𑀤𑁆𑀯𑀸𑀭𑀯𑀲𑁂𑀦 𑀢𑀺𑀯𑀺𑀥𑀁 𑀳𑁄𑀢𑀺.
-
-55\. 𑀓𑀣𑀁? 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑁄 𑀅𑀤𑀺𑀦𑁆𑀦𑀸𑀤𑀸𑀦𑀁 𑀓𑀸𑀫𑁂𑀲𑀼𑀫𑀺𑀘𑁆𑀙𑀸𑀘𑀸𑀭𑁄 𑀘𑁂𑀢𑀺 𑀓𑀸𑀬𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀲𑀗𑁆𑀔𑀸𑀢𑁂 𑀓𑀸𑀬𑀤𑁆𑀯𑀸𑀭𑁂 𑀩𑀸𑀳𑀼𑀮𑁆𑀮𑀯𑀼𑀢𑁆𑀢𑀺𑀢𑁄 **𑀓𑀸𑀬𑀓𑀫𑁆𑀫𑀁** 𑀦𑀸𑀫.
-
-56\. 𑀫𑀼𑀲𑀸𑀯𑀸𑀤𑁄 𑀧𑀺𑀲𑀼𑀡𑀯𑀸𑀘𑀸 𑀨𑀭𑀼𑀲𑀯𑀸𑀘𑀸 𑀲𑀫𑁆𑀨𑀧𑁆𑀧𑀮𑀸𑀧𑁄 𑀘𑁂𑀢𑀺 𑀯𑀘𑀻𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀲𑀗𑁆𑀔𑀸𑀢𑁂 𑀯𑀘𑀻𑀤𑁆𑀯𑀸𑀭𑁂 𑀩𑀸𑀳𑀼𑀮𑁆𑀮𑀯𑀼𑀢𑁆𑀢𑀺𑀢𑁄 **𑀯𑀘𑀻𑀓𑀫𑁆𑀫𑀁** 𑀦𑀸𑀫.
-
-57\. 𑀅𑀪𑀺𑀚𑁆𑀛𑀸 𑀩𑁆𑀬𑀸𑀧𑀸𑀤𑁄 𑀫𑀺𑀘𑁆𑀙𑀸𑀤𑀺𑀝𑁆𑀞𑀺 𑀘𑁂𑀢𑀺 𑀅𑀜𑁆𑀜𑀢𑁆𑀭𑀸𑀧𑀺 𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀦𑀲𑁆𑀫𑀺𑀁𑀬𑁂𑀯 𑀩𑀸𑀳𑀼𑀮𑁆𑀮𑀯𑀼𑀢𑁆𑀢𑀺𑀢𑁄 **𑀫𑀦𑁄𑀓𑀫𑁆𑀫𑀁** 𑀦𑀸𑀫.
-
-58\. 𑀢𑁂𑀲𑀼 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑁄 𑀨𑀭𑀼𑀲𑀯𑀸𑀘𑀸 𑀩𑁆𑀬𑀸𑀧𑀸𑀤𑁄 𑀘 𑀤𑁄𑀲𑀫𑀽𑀮𑁂𑀦 𑀚𑀸𑀬𑀦𑁆𑀢𑀺.
-
-59\. 𑀓𑀸𑀫𑁂𑀲𑀼𑀫𑀺𑀘𑁆𑀙𑀸𑀘𑀸𑀭𑁄 𑀅𑀪𑀺𑀚𑁆𑀛𑀸 𑀫𑀺𑀘𑁆𑀙𑀸𑀤𑀺𑀝𑁆𑀞𑀺 𑀘 𑀮𑁄𑀪𑀫𑀽𑀮𑁂𑀦.
-
-60\. 𑀲𑁂𑀲𑀸𑀦𑀺 𑀘𑀢𑁆𑀢𑀸𑀭𑀺𑀧𑀺 𑀤𑁆𑀯𑀻𑀳𑀺 𑀫𑀽𑀮𑁂𑀳𑀺 𑀲𑀫𑁆𑀪𑀯𑀦𑁆𑀢𑀺.
-
-61\. 𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀯𑀲𑁂𑀦 𑀧𑀦𑁂𑀢𑀁 𑀅𑀓𑀼𑀲𑀮𑀁 𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀺 𑀤𑁆𑀯𑀸𑀤𑀲𑀯𑀺𑀥𑀁 𑀳𑁄𑀢𑀺.
-
-62\. 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀫𑁆𑀧𑀺 𑀓𑀸𑀬𑀤𑁆𑀯𑀸𑀭𑁂 𑀧𑀯𑀢𑁆𑀢𑀁 𑀓𑀸𑀬𑀓𑀫𑁆𑀫𑀁, 𑀯𑀘𑀻𑀤𑁆𑀯𑀸𑀭𑁂 𑀧𑀯𑀢𑁆𑀢𑀁 𑀯𑀘𑀻𑀓𑀫𑁆𑀫𑀁, 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑁂 𑀧𑀯𑀢𑁆𑀢𑀁 𑀫𑀦𑁄𑀓𑀫𑁆𑀫𑀜𑁆𑀘𑁂𑀢𑀺 𑀓𑀫𑁆𑀫𑀤𑁆𑀯𑀸𑀭𑀯𑀲𑁂𑀦 𑀢𑀺𑀯𑀺𑀥𑀁 𑀳𑁄𑀢𑀺.
-
-63\. 𑀢𑀣𑀸 𑀤𑀸𑀦𑀲𑀻𑀮𑀪𑀸𑀯𑀦𑀸𑀯𑀲𑁂𑀦.
-
-64\. 𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀯𑀲𑁂𑀦 𑀧𑀦𑁂𑀢𑀁 𑀅𑀝𑁆𑀞𑀯𑀺𑀥𑀁 𑀳𑁄𑀢𑀺.
-
-65\. 𑀤𑀸𑀦𑀲𑀻𑀮𑀪𑀸𑀯𑀦𑀸𑀧𑀘𑀸𑀬𑀦𑀯𑁂𑀬𑁆𑀬𑀸𑀯𑀘𑁆𑀘𑀧𑀢𑁆𑀢𑀺𑀤𑀸𑀦𑀧𑀢𑁆𑀢𑀸𑀦𑀼𑀫𑁄𑀤𑀦𑀥𑀫𑁆𑀫𑀲𑁆𑀲𑀯𑀦𑀥𑀫𑁆𑀫𑀤𑁂𑀲𑀦𑀸 𑀤𑀺𑀝𑁆𑀞𑀺𑀚𑀼𑀓𑀫𑁆𑀫𑀯𑀲𑁂𑀦 𑀤𑀲𑀯𑀺𑀥𑀁 𑀳𑁄𑀢𑀺.
-
-66\. 𑀢𑀁 𑀧𑀦𑁂𑀢𑀁 𑀯𑀻𑀲𑀢𑀺𑀯𑀺𑀥𑀫𑁆𑀧𑀺 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀓𑀫𑁆𑀫𑀫𑀺𑀘𑁆𑀘𑁂𑀯 𑀲𑀗𑁆𑀔𑀁 𑀕𑀘𑁆𑀙𑀢𑀺.
-
-67\. 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀁 𑀧𑀦 𑀫𑀦𑁄𑀓𑀫𑁆𑀫𑀫𑁂𑀯, 𑀢𑀜𑁆𑀘 𑀪𑀸𑀯𑀦𑀸𑀫𑀬𑀁 𑀅𑀧𑁆𑀧𑀦𑀸𑀧𑁆𑀧𑀢𑁆𑀢𑀁, 𑀛𑀸𑀦𑀗𑁆𑀕𑀪𑁂𑀤𑁂𑀦 𑀧𑀜𑁆𑀘𑀯𑀺𑀥𑀁 𑀳𑁄𑀢𑀺.
-
-68\. 𑀢𑀣𑀸 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀜𑁆𑀘 𑀫𑀦𑁄𑀓𑀫𑁆𑀫𑀁, 𑀢𑀫𑁆𑀧𑀺 𑀪𑀸𑀯𑀦𑀸𑀫𑀬𑀁 𑀅𑀧𑁆𑀧𑀦𑀸𑀧𑁆𑀧𑀢𑁆𑀢𑀁. 𑀆𑀭𑀫𑁆𑀫𑀡𑀪𑁂𑀤𑁂𑀦 𑀘𑀢𑀼𑀩𑁆𑀩𑀺𑀥𑀁 𑀳𑁄𑀢𑀺.
-
-69\. 𑀏𑀢𑁆𑀣𑀸𑀓𑀼𑀲𑀮𑀓𑀫𑁆𑀫𑀫𑀼𑀤𑁆𑀥𑀘𑁆𑀘𑀭𑀳𑀺𑀢𑀁 𑀅𑀧𑀸𑀬𑀪𑀽𑀫𑀺𑀬𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀁 𑀚𑀦𑁂𑀢𑀺, 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁 𑀧𑀦 𑀲𑀩𑁆𑀩𑀫𑁆𑀧𑀺 𑀤𑁆𑀯𑀸𑀤𑀲𑀯𑀺𑀥𑀁 𑀲𑀢𑁆𑀢𑀸𑀓𑀼𑀲𑀮𑀧𑀸𑀓𑀸𑀦𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀣𑀸𑀧𑀺 𑀓𑀸𑀫𑀮𑁄𑀓𑁂 𑀭𑀽𑀧𑀮𑁄𑀓𑁂 𑀘 𑀬𑀣𑀸𑀭𑀳𑀁 𑀯𑀺𑀧𑀘𑁆𑀘𑀢𑀺.
-
-70\. 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀫𑁆𑀧𑀺 𑀓𑀸𑀫𑀲𑀼𑀕𑀢𑀺𑀬𑀫𑁂𑀯 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀁 𑀚𑀦𑁂𑀢𑀺, 𑀢𑀣𑀸 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀜𑁆𑀘 𑀫𑀳𑀸𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺, 𑀅𑀳𑁂𑀢𑀼𑀓𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀧𑀦 𑀅𑀝𑁆𑀞𑀧𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀣𑀸𑀧𑀺 𑀓𑀸𑀫𑀮𑁄𑀓𑁂 𑀭𑀽𑀧𑀮𑁄𑀓𑁂 𑀘 𑀬𑀣𑀸𑀭𑀳𑀁 𑀯𑀺𑀧𑀘𑁆𑀘𑀢𑀺.
-
-71\. 𑀢𑀢𑁆𑀣𑀸𑀧𑀺 𑀢𑀺𑀳𑁂𑀢𑀼𑀓𑀫𑀼𑀓𑁆𑀓𑀝𑁆𑀞𑀁 𑀓𑀼𑀲𑀮𑀁 𑀢𑀺𑀳𑁂𑀢𑀼𑀓𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀁 𑀤𑀢𑁆𑀯𑀸 𑀧𑀯𑀢𑁆𑀢𑁂 𑀲𑁄𑀴𑀲 𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀯𑀺𑀧𑀘𑁆𑀘𑀢𑀺.
-
-72\. 𑀢𑀺𑀳𑁂𑀢𑀼𑀓𑀫𑁄𑀫𑀓𑀁 𑀤𑁆𑀯𑀺𑀳𑁂𑀢𑀼𑀓𑀫𑀼𑀓𑁆𑀓𑀝𑁆𑀞𑀜𑁆𑀘 𑀓𑀼𑀲𑀮𑀁 𑀤𑁆𑀯𑀺𑀳𑁂𑀢𑀼𑀓𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀁 𑀤𑀢𑁆𑀯𑀸 𑀧𑀯𑀢𑁆𑀢𑁂 𑀢𑀺𑀳𑁂𑀢𑀼𑀓𑀭𑀳𑀺𑀢𑀸𑀦𑀺 𑀤𑁆𑀯𑀸𑀤𑀲 𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀯𑀺𑀧𑀘𑁆𑀘𑀢𑀺.
-
-73\. 𑀤𑁆𑀯𑀺𑀳𑁂𑀢𑀼𑀓𑀫𑁄𑀫𑀓𑀁 𑀧𑀦 𑀓𑀼𑀲𑀮𑀁 𑀅𑀳𑁂𑀢𑀼𑀓𑀫𑁂𑀯 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀁 𑀤𑁂𑀢𑀺, 𑀧𑀯𑀢𑁆𑀢𑁂 𑀘 𑀅𑀳𑁂𑀢𑀼𑀓𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑁂𑀯 𑀯𑀺𑀧𑀘𑁆𑀘𑀢𑀺.
-
-74\. 𑀅𑀲𑀗𑁆𑀔𑀸𑀭𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭-𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀦 𑀧𑀘𑁆𑀘𑀢𑀺.
-
-𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑀫𑀲𑀗𑁆𑀔𑀸𑀭-𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀻𑀢𑀺 𑀓𑁂𑀘𑀦.
-
-𑀢𑁂𑀲𑀁 𑀤𑁆𑀯𑀸𑀤𑀲 𑀧𑀸𑀓𑀸𑀦𑀺, 𑀤𑀲𑀸𑀝𑁆𑀞 𑀘 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁; 
-𑀬𑀣𑀸𑀯𑀼𑀢𑁆𑀢𑀸𑀦𑀼𑀲𑀸𑀭𑁂𑀦 𑀬𑀣𑀸𑀲𑀫𑁆𑀪𑀯𑀫𑀼𑀤𑁆𑀤𑀺𑀲𑁂.
-
-75\. 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀁 𑀧𑀦 𑀧𑀞𑀫𑀚𑁆𑀛𑀸𑀦𑀁 𑀧𑀭𑀺𑀢𑁆𑀢𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀩𑁆𑀭𑀳𑁆𑀫𑀧𑀸𑀭𑀺𑀲𑀚𑁆𑀚𑁂𑀲𑀼 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀢𑀺.
-
-76\. 𑀢𑀤𑁂𑀯 𑀫𑀚𑁆𑀛𑀺𑀫𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀩𑁆𑀭𑀳𑁆𑀫𑀧𑀼𑀭𑁄𑀳𑀺𑀢𑁂𑀲𑀼.
-
-77\. 𑀧𑀡𑀻𑀢𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀫𑀳𑀸𑀩𑁆𑀭𑀳𑁆𑀫𑁂𑀲𑀼.
-
-78\. 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀁 𑀢𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀜𑁆𑀘 𑀧𑀭𑀺𑀢𑁆𑀢𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀧𑀭𑀺𑀢𑁆𑀢𑀸𑀪𑁂𑀲𑀼.
-
-79\. 𑀫𑀚𑁆𑀛𑀺𑀫𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀸𑀪𑁂𑀲𑀼.
-
-80\. 𑀧𑀡𑀻𑀢𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀆𑀪𑀲𑁆𑀲𑀭𑁂𑀲𑀼.
-
-81\. 𑀘𑀢𑀼𑀢𑁆𑀣𑀚𑁆𑀛𑀸𑀦𑀁 𑀧𑀭𑀺𑀢𑁆𑀢𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀧𑀭𑀺𑀢𑁆𑀢𑀲𑀼𑀪𑁂𑀲𑀼.
-
-82\. 𑀫𑀚𑁆𑀛𑀺𑀫𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀲𑀼𑀪𑁂𑀲𑀼.
-
-83\. 𑀧𑀡𑀻𑀢𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀲𑀼𑀪𑀓𑀺𑀡𑁆𑀳𑁂𑀲𑀼.
-
-84\. 𑀧𑀜𑁆𑀘𑀫𑀚𑁆𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀯𑁂𑀳𑀧𑁆𑀨𑀮𑁂𑀲𑀼.
-
-85\. 𑀢𑀤𑁂𑀯 𑀲𑀜𑁆𑀜𑀸𑀯𑀺𑀭𑀸𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀅𑀲𑀜𑁆𑀜𑀲𑀢𑁆𑀢𑁂𑀲𑀼.
-
-86\. 𑀅𑀦𑀸𑀕𑀸𑀫𑀺𑀦𑁄 𑀧𑀦 𑀲𑀼𑀤𑁆𑀥𑀸𑀯𑀸𑀲𑁂𑀲𑀼 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑁆𑀢𑀺.
-
-87\. 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀜𑁆𑀘 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀆𑀭𑀼𑀧𑁆𑀧𑁂𑀲𑀼 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑁆𑀢𑀻𑀢𑀺.
-
-88\. 𑀇𑀢𑁆𑀣𑀁 𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀧𑀼𑀜𑁆𑀜𑀁, 𑀬𑀣𑀸𑀪𑀽𑀫𑀺𑀯𑀯𑀢𑁆𑀣𑀺𑀢𑀁.
-
-𑀚𑀦𑁂𑀢𑀺 𑀲𑀤𑀺𑀲𑀁 𑀧𑀸𑀓𑀁, 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁.
-
-*𑀇𑀤𑀫𑁂𑀢𑁆𑀣 𑀓𑀫𑁆𑀫𑀘𑀢𑀼𑀓𑁆𑀓𑀁.*
-
-#### 𑀘𑀼𑀢𑀺𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑁆𑀓𑀫𑁄
-
-89\. 𑀆𑀬𑀼𑀓𑁆𑀔𑀬𑁂𑀦 𑀓𑀫𑁆𑀫𑀓𑁆𑀔𑀬𑁂𑀦 𑀉𑀪𑀬𑀓𑁆𑀔𑀬𑁂𑀦 𑀉𑀧𑀘𑁆𑀙𑁂𑀤𑀓𑀓𑀫𑁆𑀫𑀼𑀦𑀸 𑀘𑁂𑀢𑀺 **𑀘𑀢𑀼𑀥𑀸 𑀫𑀭𑀡𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀺** 𑀦𑀸𑀫.
-
-90\. 𑀢𑀣𑀸 𑀘 𑀫𑀭𑀦𑁆𑀢𑀸𑀦𑀁 𑀧𑀦 𑀫𑀭𑀡𑀓𑀸𑀮𑁂 𑀬𑀣𑀸𑀭𑀳𑀁 𑀅𑀪𑀺𑀫𑀼𑀔𑀻𑀪𑀽𑀢𑀁 𑀪𑀯𑀦𑁆𑀢𑀭𑁂 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀚𑀦𑀓𑀁 𑀓𑀫𑁆𑀫𑀁 𑀯𑀸, 𑀢𑀁𑀓𑀫𑁆𑀫𑀓𑀭𑀡𑀓𑀸𑀮𑁂 𑀭𑀽𑀧𑀸𑀤𑀺𑀓𑀫𑀼𑀧𑀮𑀤𑁆𑀥𑀧𑀼𑀩𑁆𑀩𑀫𑀼𑀧𑀓𑀭𑀡𑀪𑀽𑀢𑀜𑁆𑀘 𑀓𑀫𑁆𑀫𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀯𑀸, 𑀅𑀦𑀦𑁆𑀢𑀭𑀫𑀼𑀧𑁆𑀧𑀚𑁆𑀚𑀫𑀸𑀦𑀪𑀯𑁂 𑀉𑀧𑀮𑀪𑀺𑀢𑀩𑁆𑀩𑀫𑀼𑀧𑀪𑁄𑀕𑀪𑀽𑀢𑀜𑁆𑀘 𑀕𑀢𑀺𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀯𑀸 𑀓𑀫𑁆𑀫𑀩𑀮𑁂𑀦 𑀙𑀦𑁆𑀦𑀁 𑀤𑁆𑀯𑀸𑀭𑀸𑀦𑀁 𑀅𑀜𑁆𑀜𑀢𑀭𑀲𑁆𑀫𑀺𑀁 𑀧𑀘𑁆𑀘𑀼𑀧𑀝𑁆𑀞𑀸𑀢𑀺, 𑀢𑀢𑁄 𑀧𑀭𑀁 𑀢𑀫𑁂𑀯 𑀢𑀣𑁄𑀧𑀝𑁆𑀞𑀺𑀢𑀁 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 𑀆𑀭𑀩𑁆𑀪 𑀯𑀺𑀧𑀘𑁆𑀘𑀫𑀸𑀦𑀓𑀓𑀫𑁆𑀫𑀸𑀦𑀼𑀭𑀽𑀧𑀁 𑀧𑀭𑀺𑀲𑀼𑀤𑁆𑀥𑀁 𑀉𑀧𑀓𑁆𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀁 𑀯𑀸 𑀉𑀧𑀮𑀪𑀺𑀢𑀩𑁆𑀩𑀪𑀯𑀸𑀦𑀼𑀭𑀽𑀧𑀁 𑀢𑀢𑁆𑀣𑁄𑀡𑀢𑀁𑀯 𑀘𑀺𑀢𑁆𑀢𑀲𑀦𑁆𑀢𑀸𑀦𑀁 𑀅𑀪𑀺𑀡𑁆𑀳𑀁 𑀧𑀯𑀢𑁆𑀢𑀢𑀺 𑀩𑀸𑀳𑀼𑀮𑁆𑀮𑁂𑀦, 𑀢𑀫𑁂𑀯 𑀯𑀸 𑀧𑀦 𑀚𑀦𑀓𑀪𑀽𑀢𑀁 𑀓𑀫𑁆𑀫𑀁 𑀅𑀪𑀺𑀦𑀯𑀓𑀭𑀡𑀯𑀲𑁂𑀦 𑀤𑁆𑀯𑀸𑀭𑀧𑁆𑀧𑀢𑁆𑀢𑀁 𑀳𑁄𑀢𑀺.
-
-91\. 𑀧𑀘𑁆𑀘𑀸𑀲𑀦𑁆𑀦𑀫𑀭𑀡𑀲𑁆𑀲 𑀢𑀲𑁆𑀲 𑀯𑀻𑀣𑀺𑀘𑀺𑀢𑁆𑀢𑀸𑀯𑀲𑀸𑀦𑁂 𑀪𑀯𑀗𑁆𑀕𑀓𑁆𑀔𑀬𑁂 𑀯𑀸 𑀘𑀯𑀦𑀯𑀲𑁂𑀦 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀪𑀯𑀧𑀭𑀺𑀬𑁄𑀲𑀸𑀦𑀪𑀽𑀢𑀁 𑀘𑀼𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀺𑀢𑁆𑀯𑀸 𑀦𑀺𑀭𑀼𑀚𑁆𑀛𑀢𑀺, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀦𑀺𑀭𑀼𑀤𑁆𑀥𑀸𑀯𑀲𑀸𑀦𑁂 𑀢𑀲𑁆𑀲𑀸𑀦𑀦𑁆𑀢𑀭𑀫𑁂𑀯 𑀢𑀣𑀸𑀕𑀳𑀺𑀢𑀁 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 𑀆𑀭𑀩𑁆𑀪 𑀲𑀯𑀢𑁆𑀣𑀼𑀓𑀁 𑀅𑀯𑀢𑁆𑀣𑀼𑀓𑀫𑁂𑀯 𑀯𑀸 𑀬𑀣𑀸𑀭𑀳𑀁 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀦𑀼𑀲𑀬𑀧𑀭𑀺𑀓𑁆𑀔𑀺𑀢𑁆𑀢𑁂𑀦 𑀢𑀡𑁆𑀳𑀸𑀦𑀼𑀲𑀬𑀫𑀽𑀮𑀓𑁂𑀦 𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦 𑀚𑀦𑀺𑀬𑀫𑀸𑀦𑀁 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑁂𑀳𑀺 𑀧𑀭𑀺𑀕𑁆𑀕𑀬𑁆𑀳𑀫𑀸𑀦𑀁 𑀲𑀳𑀚𑀸𑀢𑀸𑀦𑀫𑀥𑀺𑀝𑁆𑀞𑀸𑀦𑀪𑀸𑀯𑁂𑀦 𑀧𑀼𑀩𑁆𑀩𑀗𑁆𑀕𑀫𑀪𑀽𑀢𑀁 𑀪𑀯𑀦𑁆𑀢𑀭𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀸𑀦𑀯𑀲𑁂𑀦 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀲𑀗𑁆𑀔𑀸𑀢𑀁 𑀫𑀸𑀦𑀲𑀁 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀫𑀸𑀦𑀫𑁂𑀯 𑀧𑀢𑀺𑀝𑁆𑀞𑀸𑀢𑀺 𑀪𑀯𑀦𑁆𑀢𑀭𑁂.
-
-92\. 𑀫𑀭𑀡𑀸𑀲𑀦𑁆𑀦𑀯𑀻𑀣𑀺𑀬𑀁 𑀧𑀦𑁂𑀢𑁆𑀣 𑀫𑀦𑁆𑀤𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀸𑀦𑀺 𑀧𑀜𑁆𑀘𑁂𑀯 𑀚𑀯𑀦𑀸𑀦𑀺 𑀧𑀸𑀝𑀺𑀓𑀗𑁆𑀔𑀺𑀢𑀩𑁆𑀩𑀸𑀦𑀺, 𑀢𑀲𑁆𑀫𑀸 𑀬𑀤𑀺 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑁂𑀲𑀼 𑀆𑀧𑀸𑀣𑀕𑀢𑁂𑀲𑀼 𑀥𑀭𑀦𑁆𑀢𑁂𑀲𑁆𑀯𑁂𑀯 𑀫𑀭𑀡𑀁 𑀳𑁄𑀢𑀺, 𑀢𑀤𑀸 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀸𑀦𑀫𑁆𑀧𑀺 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑀢𑀸 𑀮𑀩𑁆𑀪𑀢𑀻𑀢𑀺 𑀓𑀢𑁆𑀯𑀸 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀸 𑀙𑀤𑁆𑀯𑀸𑀭𑀕𑁆𑀕𑀳𑀺𑀢𑀁 𑀓𑀫𑁆𑀫𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀕𑀢𑀺𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀜𑁆𑀘 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀫𑀢𑀻𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀉𑀧𑀮𑀩𑁆𑀪𑀢𑀺, 𑀓𑀫𑁆𑀫𑀁 𑀧𑀦 𑀅𑀢𑀻𑀢𑀫𑁂𑀯, 𑀢𑀜𑁆𑀘 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀕𑁆𑀕𑀳𑀺𑀢𑀁, 𑀢𑀸𑀦𑀺 𑀧𑀦 𑀲𑀩𑁆𑀩𑀸𑀦𑀺𑀧𑀺 𑀧𑀭𑀺𑀢𑁆𑀢𑀥𑀫𑁆𑀫𑀪𑀽𑀢𑀸𑀦𑁂𑀯𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀺.
-
-93\. 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀸 𑀧𑀦 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀪𑀽𑀢𑀁 𑀓𑀫𑁆𑀫𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀫𑁂𑀯𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀳𑁄𑀢𑀺.
-
-94\. 𑀢𑀣𑀸 𑀅𑀭𑀽𑀧𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀸 𑀘 𑀫𑀳𑀕𑁆𑀕𑀢𑀪𑀽𑀢𑀁 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀪𑀽𑀢𑀜𑁆𑀘 𑀓𑀫𑁆𑀫𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀫𑁂𑀯 𑀬𑀣𑀸𑀭𑀳𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀳𑁄𑀢𑀺.
-
-95\. 𑀅𑀲𑀜𑁆𑀜𑀲𑀢𑁆𑀢𑀸𑀦𑀁 𑀧𑀦 𑀚𑀻𑀯𑀺𑀢𑀦𑀯𑀓𑀫𑁂𑀯 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀸𑀯𑁂𑀦 𑀧𑀢𑀺𑀝𑁆𑀞𑀸𑀢𑀺, 𑀢𑀲𑁆𑀫𑀸 𑀢𑁂 𑀭𑀽𑀧𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑀸 𑀦𑀸𑀫.
-
-96\. 𑀅𑀭𑀽𑀧𑀸 𑀅𑀭𑀽𑀧𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑀸.
-
-97\. 𑀲𑁂𑀲𑀸 𑀭𑀽𑀧𑀸𑀭𑀽𑀧𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑀸.
-
-98\. 𑀆𑀭𑀼𑀧𑁆𑀧𑀘𑀼𑀢𑀺𑀬𑀸 𑀳𑁄𑀦𑁆𑀢𑀺, 𑀳𑁂𑀝𑁆𑀞𑀺𑀫𑀸𑀭𑀼𑀧𑁆𑀧𑀯𑀚𑁆𑀚𑀺𑀢𑀸.
-
-𑀧𑀭𑀫𑀸𑀭𑀼𑀧𑁆𑀧𑀲𑀦𑁆𑀥𑀻 𑀘, 𑀢𑀣𑀸 𑀓𑀸𑀫𑀢𑀺𑀳𑁂𑀢𑀼𑀓𑀸.
-
-𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀘𑀼𑀢𑀺𑀬𑀸, 𑀅𑀳𑁂𑀢𑀼𑀭𑀳𑀺𑀢𑀸 𑀲𑀺𑀬𑀼𑀁; 
-𑀲𑀩𑁆𑀩𑀸 𑀓𑀸𑀫𑀢𑀺𑀳𑁂𑀢𑀼𑀫𑁆𑀳𑀸, 𑀓𑀸𑀫𑁂𑀲𑁆𑀯𑁂𑀯 𑀧𑀦𑁂𑀢𑀭𑀸.
-
-*𑀅𑀬𑀫𑁂𑀢𑁆𑀣 𑀘𑀼𑀢𑀺𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑁆𑀓𑀫𑁄.*
-
-99\. 𑀇𑀘𑁆𑀘𑁂𑀯𑀁 𑀕𑀳𑀺𑀢𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑀸𑀦𑀁 𑀧𑀦 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀦𑀺𑀭𑁄𑀥𑀸𑀦𑀦𑁆𑀢𑀭𑀢𑁄 𑀧𑀪𑀼𑀢𑀺 𑀢𑀫𑁂𑀯𑀸𑀭𑀫𑁆𑀫𑀡𑀫𑀸𑀭𑀩𑁆𑀪 𑀢𑀤𑁂𑀯 𑀘𑀺𑀢𑁆𑀢𑀁 𑀬𑀸𑀯 𑀘𑀼𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀸 𑀅𑀲𑀢𑀺 𑀯𑀻𑀣𑀺𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑁂 𑀪𑀯𑀲𑁆𑀲 𑀅𑀗𑁆𑀕𑀪𑀸𑀯𑁂𑀦 𑀪𑀯𑀗𑁆𑀕𑀲𑀦𑁆𑀢𑀢𑀺𑀲𑀗𑁆𑀔𑀸𑀢𑀁 𑀫𑀸𑀦𑀲𑀁 𑀅𑀩𑁆𑀩𑁄𑀘𑁆𑀙𑀺𑀦𑁆𑀦𑀁 𑀦𑀤𑀻𑀲𑁄𑀢𑁄 𑀯𑀺𑀬 𑀧𑀯𑀢𑁆𑀢𑀢𑀺.
-
-100\. 𑀧𑀭𑀺𑀬𑁄𑀲𑀸𑀦𑁂 𑀘 𑀘𑀯𑀦𑀯𑀲𑁂𑀦 𑀘𑀼𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑀁 𑀳𑀼𑀢𑁆𑀯𑀸 𑀦𑀺𑀭𑀼𑀚𑁆𑀛𑀢𑀺.
-
-101\. 𑀢𑀢𑁄 𑀧𑀭𑀜𑁆𑀘 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀸𑀤𑀬𑁄 𑀭𑀣𑀘𑀓𑁆𑀓𑀫𑀺𑀯 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁 𑀏𑀯 𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀸 𑀧𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺.
-
-102\. 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀯𑀻𑀣𑀺𑀬𑁄, 𑀘𑀼𑀢𑀺𑀘𑁂𑀳 𑀢𑀣𑀸 𑀪𑀯𑀦𑁆𑀢𑀭𑁂.
-
-𑀧𑀼𑀦 𑀲𑀦𑁆𑀥𑀺 𑀪𑀯𑀗𑁆𑀕𑀫𑀺𑀘𑁆𑀘𑀬𑀁, 𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀢𑀺 𑀘𑀺𑀢𑁆𑀢𑀲𑀦𑁆𑀢𑀢𑀺.
-
-𑀧𑀝𑀺𑀲𑀗𑁆𑀔𑀸𑀬𑀧𑀦𑁂𑀢𑀫𑀤𑁆𑀥𑀼𑀯𑀁, 𑀅𑀥𑀺𑀕𑀦𑁆𑀢𑁆𑀯𑀸 𑀧𑀤𑀫𑀘𑁆𑀘𑀼𑀢𑀁 𑀩𑀼𑀥𑀸; 
-𑀲𑀼𑀲𑀫𑀼𑀘𑁆𑀙𑀺𑀦𑁆𑀦𑀲𑀺𑀦𑁂𑀳𑀩𑀦𑁆𑀥𑀦𑀸, 𑀲𑀫𑀫𑁂𑀲𑁆𑀲𑀦𑁆𑀢𑀺 𑀘𑀺𑀭𑀸𑀬 𑀲𑀼𑀩𑁆𑀩𑀢𑀸.
-
-*𑀇𑀢𑀺 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀢𑁆𑀣𑀲𑀗𑁆𑀕𑀳𑁂 𑀯𑀻𑀣𑀺𑀫𑀼𑀢𑁆𑀢𑀲𑀗𑁆𑀕𑀳𑀯𑀺𑀪𑀸𑀕𑁄 𑀦𑀸𑀫*
-
-*𑀧𑀜𑁆𑀘𑀫𑁄 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁄.*
 </TabItem>
 <TabItem label="Interlinear">
 1.1 Vīthicittavasenevaṁ, pavattiyamudīrito.  
@@ -1031,7 +274,226 @@ In the remaining places both liberated and non-liberated are found.
 *️⃣🤟🚻⨀①(ima) ⏏️(ettha) 🚺⨀①(bhūmi) 🚻⨀①🔽(ka)(catukka)  
 this | here | plane | four-fold  
 This here is the tetrad of planes.
+</TabItem>
+</Tabs>
 
+```mermaid
+treeView
+"31 Planes of Existence (Bhūmicatukka)"
+  "1. Woeful Sense-Sphere (Apāyabhūmi — 4 planes; 1 unwholesome-resultant relinking)"
+    "1. Niraya (Hell)"
+    "2. Tiracchānayoni (Animal realm)"
+    "3. Pettivisaya (Hungry ghost realm)"
+    "4. Asurakāya (Host of asuras)"
+  "2. Blissful Sense-Sphere (Kāmasugatibhūmi — 7 planes; 9 wholesome-resultant relinkings)"
+    "5. Manussa (Human realm)"
+    "6. Cātummahārājika (Four Great Kings)"
+    "7. Tāvatiṁsa (Thirty-Three)"
+    "8. Yāma"
+    "9. Tusita"
+    "10. Nimmānaratī"
+    "11. Paranimmitavasavattī"
+  "3. Form-Sphere (Rūpāvacarabhūmi — 16 planes; 5 rūpāvacara vipāka + 1 rūpa-only relinking)"
+    "1st Sutta / 1st Abhidhamma Jhāna (3): Brahmapārisajja, Brahmapurohita, Mahābrahmā"
+    "2nd Sutta / 2nd–3rd Abhidhamma Jhāna (3): Parittābha, Appamāṇābha, Ābhassara"
+    "3rd Sutta / 4th Abhidhamma Jhāna (3): Parittasubha, Appamāṇasubha, Subhakiṇha"
+    "4th Sutta / 5th Abhidhamma Jhāna — General (2): Vehapphala, Asaññasatta (rūpa-only, no citta)"
+    "4th Sutta / 5th Abhidhamma Jhāna — Pure Abodes (5 Suddhāvāsa, non-returners+): Aviha, Atappa, Sudassa, Sudassī, Akaniṭṭha"
+  "4. Formless-Sphere (Arūpāvacarabhūmi — 4 planes; 4 arūpāvacara vipāka relinkings)"
+    "28. Ākāsānañcāyatana (Base of boundless space)"
+    "29. Viññāṇañcāyatana (Base of boundless consciousness)"
+    "30. Ākiñcaññāyatana (Base of nothingness)"
+    "31. Nevasaññānāsaññāyatana (Base of neither apperception nor non-apperception)"
+```
+
+### 5.2 `Paṭisandhicatukkaṃ` — The Tetrad of Relinking
+
+```mermaid
+flowchart TD
+    P["20 Modes of Relinking<br/>(19 Vipāka Cittas + 1 Rūpa-Only)"]
+    P --> P1["1 Woeful (Apāya)<br/>Unwh. Upekkhā-Santīraṇa"]
+    P --> P2["9 Sense-Happy (Kāmasugati)<br/>1 Wh. Upekkhā-Santīraṇa + 8 Mahāvipāka"]
+    P --> P3["6 Form-Sphere (Rūpāvacara)<br/>5 Form-Sphere Vipāka + 1 Jīvitanavaka (Rūpa-Only)"]
+    P --> P4["4 Formless-Sphere (Arūpāvacara)<br/>4 Formless-Sphere Vipāka"]
+```
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+#### `Paṭisandhicatukkaṃ` (The Tetrad of Relinking)
+
+`Paṭisandhi` (relinking) is fourfold—misery, sense-happy, `rūpāvacara`, and `arūpāvacara`—covering **19** resultant minds plus **1** form-only relinking, with canonical lifespans across the 31 realms:
+
+| Relinking Class | Relinking `Citta` / `Rūpa` | Planes & Lifespans |
+| :--- | :--- | :--- |
+| **1. Misery relinking (`1`)** | Unwholesome-resultant `upekkhā`-investigating | 4 realms of misery (no fixed lifespan limit) |
+| **2. Sense-happy relinking (`9`)** | Wholesome-resultant `upekkhā`-investigating (humans blind from birth etc., fallen earth-asuras) + 8 great resultants *(10 `kāmāvacara` total)* | Humans & fallen asuras (no fixed limit); Four Great Kings (500 divine = 9M yrs), quadrupling through Thirty-Three, Yāmas, Contented, Delighting in Creation, to Wielding Power (921 crores + 60 hundred thousand = 9.216B yrs) |
+| **3. Form-sphere relinking (`6`)** | 1st `jhāna` `vipāka` (1st plane); 2nd & 3rd `vipāka` (2nd plane); 4th `vipāka` (3rd plane); 5th `vipāka` (4th plane); `rūpa` alone (non-apperceptive) | ⅓, ½, 1 aeon; 2, 4, 8 aeons; 16, 32, 64 aeons; 500 aeons (`Vehapphala` & `Asaññasatta`); 1,000 to 16,000 aeons (5 Pure Abodes) |
+| **4. Formless relinking (`4`)** | 1st–4th formless `vipāka` minds respectively | 20,000 · 40,000 · 60,000 · 84,000 aeons |
+
+> Relinking, life-continuum, and likewise the passing-away mind  
+> Are one and the same and have one and the same object in a single birth.
+
+*This here is the tetrad of relinking.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### Paṭisandhicatukkaṃ
+
+15\. Apāyapaṭisandhi kāmasugatipaṭisandhi rūpāvacarapaṭisandhi arūpāvacarapaṭisandhi ceti **catubbidhā paṭisandhi** nāma.
+
+16\. Tattha akusalavipākopekkhāsahagatasantīraṇaṃ apāyabhūmiyaṃ okkantikkhaṇe paṭisandhi hutvā tato paraṃ bhavaṅgaṃ pariyosāne cavanaṃ hutvā vocchijjati, **ayamekāpāyapaṭisandhi** nāma.
+
+17\. Kusalavipākopekkhāsahagatasantīraṇaṃ pana kāmasugatiyaṃ manussānañceva jaccandhādīnaṃ bhummassitānañca vinipātikāsurānaṃ paṭisandhibhavaṅgacutivasena pavattati.
+
+18\. Mahāvipākāni pana aṭṭha sabbatthāpi kāmasugatiyaṃ paṭisandhibhavaṅgacutivasena pavattanti.
+
+19\. Imā nava kāmasugatipaṭisandhiyo nāma.
+
+20\. Sā panāyaṃ dasavidhāpi kāmāvacarapaṭisandhicceva saṅkhaṃ gacchati.
+
+21\. Tesu catunnaṃ apāyānaṃ manussānaṃ vinipātikāsurānañca āyuppamāṇagaṇanāya niyamo natthi.
+
+22\. Cātumahārājikānaṃ pana devānaṃ dibbāni pañcavassasatāni āyuppamāṇaṃ, manussagaṇanāya navutivassasatasahassappamāṇaṃ hoti, tato catugguṇaṃ tāvatiṃsānaṃ, tato catugguṇaṃ yāmānaṃ, tato catugguṇaṃ tusitānaṃ, tato catugguṇaṃ nimmānaratīnaṃ, tato catugguṇaṃ paranimmitavasavattīnaṃ.
+
+23\. Navasatañcekavīsa-vassānaṃ koṭiyo tathā.
+
+Vassasatasahassāni, saṭṭhi ca vasavattisu.
+
+24\. Paṭhamajjhānavipākaṃ paṭhamajjhānabhūmiyaṃ paṭisandhibhavaṅgacutivasena pavattati.
+
+25\. Tathā dutiyajjhānavipākaṃ tatiyajjhānavipākañca dutiyajjhānabhūmiyaṃ.
+
+26\. Catutthajjhānavipākaṃ tatiyajjhānabhūmiyaṃ.
+
+27\. Pañcamajjhānavipākaṃ catutthajjhānabhūmiyaṃ.
+
+28\. Asaññasattānaṃ pana rūpameva paṭisandhi hoti. Tathā tato paraṃ pavattiyaṃ cavanakāle ca rūpameva pavattitvā nirujjhati, imā **cha rūpāvacarapaṭisandhiyo** nāma.
+
+29\. Tesu brahmapārisajjānaṃ devānaṃ kappassa tatiyo bhāgo āyuppamāṇaṃ.
+
+30\. Brahmapurohitānaṃ upaḍḍhakappo.
+
+31\. Mahābrahmānaṃ eko kappo.
+
+32\. Parittābhānaṃ dve kappāni.
+
+33\. Appamāṇābhānaṃ cattārikappāni.
+
+34\. Ābhassarānaṃ aṭṭha kappāni.
+
+35\. Parittasubhānaṃ soḷasa kappāni.
+
+36\. Appamāṇasubhānaṃ dvattiṃsa kappāni.
+
+37\. Subhakiṇhānaṃ catusaṭṭhi kappāni.
+
+38\. Vehapphalānaṃ asaññasattānañca pañcakappasatāni.
+
+39\. Avihānaṃ kappasahassāni.
+
+40\. Atappānaṃ dve kappasahassāni.
+
+41\. Sudassānaṃ cattāri kappasahassāni.
+
+42\. Sudassīnaṃ aṭṭha kappasahassāni.
+
+43\. Akaniṭṭhānaṃ soḷasa kappasahassāni.
+
+44\. Paṭhamāruppādivipākāni paṭhamāruppādibhūmīsu yathākkamaṃ paṭisandhibhavaṅgacutivasena pavattanti. Imā **catasso arūpapaṭisandhiyo** nāma.
+
+45\. Tesu pana ākāsānañcāyatanūpagānaṃ devānaṃ vīsatikappasahassāni āyuppamāṇaṃ.
+
+46\. Viññāṇañcāyatanūpagānaṃ devānaṃ cattālīsakappasahassāni.
+
+47\. Ākiñcaññāyatanūpagānaṃ devānaṃ saṭṭhikappasahassāni.
+
+48\. Nevasaññānāsaññāyatanūpagānaṃ devānaṃ caturāsītikappasahassāni.
+
+49\. Paṭisandhi bhavaṅgañca, tathā cavanamānasaṃ.
+
+Ekameva tathevekavisayañcekajātiyaṃ.
+
+*Idamettha paṭisandhicatukkaṃ.*
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀘𑀢𑀼𑀓𑁆𑀓𑀁
+
+15\. 𑀅𑀧𑀸𑀬𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺 𑀓𑀸𑀫𑀲𑀼𑀕𑀢𑀺𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺 𑀘𑁂𑀢𑀺 **𑀘𑀢𑀼𑀩𑁆𑀩𑀺𑀥𑀸 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺** 𑀦𑀸𑀫.
+
+16\. 𑀢𑀢𑁆𑀣 𑀅𑀓𑀼𑀲𑀮𑀯𑀺𑀧𑀸𑀓𑁄𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀁 𑀅𑀧𑀸𑀬𑀪𑀽𑀫𑀺𑀬𑀁 𑀑𑀓𑁆𑀓𑀦𑁆𑀢𑀺𑀓𑁆𑀔𑀡𑁂 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺 𑀳𑀼𑀢𑁆𑀯𑀸 𑀢𑀢𑁄 𑀧𑀭𑀁 𑀪𑀯𑀗𑁆𑀕𑀁 𑀧𑀭𑀺𑀬𑁄𑀲𑀸𑀦𑁂 𑀘𑀯𑀦𑀁 𑀳𑀼𑀢𑁆𑀯𑀸 𑀯𑁄𑀘𑁆𑀙𑀺𑀚𑁆𑀚𑀢𑀺, **𑀅𑀬𑀫𑁂𑀓𑀸𑀧𑀸𑀬𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺** 𑀦𑀸𑀫.
+
+17\. 𑀓𑀼𑀲𑀮𑀯𑀺𑀧𑀸𑀓𑁄𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀲𑀦𑁆𑀢𑀻𑀭𑀡𑀁 𑀧𑀦 𑀓𑀸𑀫𑀲𑀼𑀕𑀢𑀺𑀬𑀁 𑀫𑀦𑀼𑀲𑁆𑀲𑀸𑀦𑀜𑁆𑀘𑁂𑀯 𑀚𑀘𑁆𑀘𑀦𑁆𑀥𑀸𑀤𑀻𑀦𑀁 𑀪𑀼𑀫𑁆𑀫𑀲𑁆𑀲𑀺𑀢𑀸𑀦𑀜𑁆𑀘 𑀯𑀺𑀦𑀺𑀧𑀸𑀢𑀺𑀓𑀸𑀲𑀼𑀭𑀸𑀦𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀘𑀼𑀢𑀺𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀢𑀺.
+
+18\. 𑀫𑀳𑀸𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀧𑀦 𑀅𑀝𑁆𑀞 𑀲𑀩𑁆𑀩𑀢𑁆𑀣𑀸𑀧𑀺 𑀓𑀸𑀫𑀲𑀼𑀕𑀢𑀺𑀬𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀘𑀼𑀢𑀺𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺.
+
+19\. 𑀇𑀫𑀸 𑀦𑀯 𑀓𑀸𑀫𑀲𑀼𑀕𑀢𑀺𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑁄 𑀦𑀸𑀫.
+
+20\. 𑀲𑀸 𑀧𑀦𑀸𑀬𑀁 𑀤𑀲𑀯𑀺𑀥𑀸𑀧𑀺 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀘𑁆𑀘𑁂𑀯 𑀲𑀗𑁆𑀔𑀁 𑀕𑀘𑁆𑀙𑀢𑀺.
+
+21\. 𑀢𑁂𑀲𑀼 𑀘𑀢𑀼𑀦𑁆𑀦𑀁 𑀅𑀧𑀸𑀬𑀸𑀦𑀁 𑀫𑀦𑀼𑀲𑁆𑀲𑀸𑀦𑀁 𑀯𑀺𑀦𑀺𑀧𑀸𑀢𑀺𑀓𑀸𑀲𑀼𑀭𑀸𑀦𑀜𑁆𑀘 𑀆𑀬𑀼𑀧𑁆𑀧𑀫𑀸𑀡𑀕𑀡𑀦𑀸𑀬 𑀦𑀺𑀬𑀫𑁄 𑀦𑀢𑁆𑀣𑀺.
+
+22\. 𑀘𑀸𑀢𑀼𑀫𑀳𑀸𑀭𑀸𑀚𑀺𑀓𑀸𑀦𑀁 𑀧𑀦 𑀤𑁂𑀯𑀸𑀦𑀁 𑀤𑀺𑀩𑁆𑀩𑀸𑀦𑀺 𑀧𑀜𑁆𑀘𑀯𑀲𑁆𑀲𑀲𑀢𑀸𑀦𑀺 𑀆𑀬𑀼𑀧𑁆𑀧𑀫𑀸𑀡𑀁, 𑀫𑀦𑀼𑀲𑁆𑀲𑀕𑀡𑀦𑀸𑀬 𑀦𑀯𑀼𑀢𑀺𑀯𑀲𑁆𑀲𑀲𑀢𑀲𑀳𑀲𑁆𑀲𑀧𑁆𑀧𑀫𑀸𑀡𑀁 𑀳𑁄𑀢𑀺, 𑀢𑀢𑁄 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁 𑀢𑀸𑀯𑀢𑀺𑀁𑀲𑀸𑀦𑀁, 𑀢𑀢𑁄 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁 𑀬𑀸𑀫𑀸𑀦𑀁, 𑀢𑀢𑁄 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁 𑀢𑀼𑀲𑀺𑀢𑀸𑀦𑀁, 𑀢𑀢𑁄 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁 𑀦𑀺𑀫𑁆𑀫𑀸𑀦𑀭𑀢𑀻𑀦𑀁, 𑀢𑀢𑁄 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁 𑀧𑀭𑀦𑀺𑀫𑁆𑀫𑀺𑀢𑀯𑀲𑀯𑀢𑁆𑀢𑀻𑀦𑀁.
+
+23\. 𑀦𑀯𑀲𑀢𑀜𑁆𑀘𑁂𑀓𑀯𑀻𑀲-𑀯𑀲𑁆𑀲𑀸𑀦𑀁 𑀓𑁄𑀝𑀺𑀬𑁄 𑀢𑀣𑀸.
+
+𑀯𑀲𑁆𑀲𑀲𑀢𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺, 𑀲𑀝𑁆𑀞𑀺 𑀘 𑀯𑀲𑀯𑀢𑁆𑀢𑀺𑀲𑀼.
+
+24\. 𑀧𑀞𑀫𑀚𑁆𑀛𑀸𑀦𑀯𑀺𑀧𑀸𑀓𑀁 𑀧𑀞𑀫𑀚𑁆𑀛𑀸𑀦𑀪𑀽𑀫𑀺𑀬𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀘𑀼𑀢𑀺𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀢𑀺.
+
+25\. 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀯𑀺𑀧𑀸𑀓𑀁 𑀢𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀯𑀺𑀧𑀸𑀓𑀜𑁆𑀘 𑀤𑀼𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀪𑀽𑀫𑀺𑀬𑀁.
+
+26\. 𑀘𑀢𑀼𑀢𑁆𑀣𑀚𑁆𑀛𑀸𑀦𑀯𑀺𑀧𑀸𑀓𑀁 𑀢𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀪𑀽𑀫𑀺𑀬𑀁.
+
+27\. 𑀧𑀜𑁆𑀘𑀫𑀚𑁆𑀛𑀸𑀦𑀯𑀺𑀧𑀸𑀓𑀁 𑀘𑀢𑀼𑀢𑁆𑀣𑀚𑁆𑀛𑀸𑀦𑀪𑀽𑀫𑀺𑀬𑀁.
+
+28\. 𑀅𑀲𑀜𑁆𑀜𑀲𑀢𑁆𑀢𑀸𑀦𑀁 𑀧𑀦 𑀭𑀽𑀧𑀫𑁂𑀯 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺 𑀳𑁄𑀢𑀺. 𑀢𑀣𑀸 𑀢𑀢𑁄 𑀧𑀭𑀁 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁 𑀘𑀯𑀦𑀓𑀸𑀮𑁂 𑀘 𑀭𑀽𑀧𑀫𑁂𑀯 𑀧𑀯𑀢𑁆𑀢𑀺𑀢𑁆𑀯𑀸 𑀦𑀺𑀭𑀼𑀚𑁆𑀛𑀢𑀺, 𑀇𑀫𑀸 **𑀙 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑁄** 𑀦𑀸𑀫.
+
+29\. 𑀢𑁂𑀲𑀼 𑀩𑁆𑀭𑀳𑁆𑀫𑀧𑀸𑀭𑀺𑀲𑀚𑁆𑀚𑀸𑀦𑀁 𑀤𑁂𑀯𑀸𑀦𑀁 𑀓𑀧𑁆𑀧𑀲𑁆𑀲 𑀢𑀢𑀺𑀬𑁄 𑀪𑀸𑀕𑁄 𑀆𑀬𑀼𑀧𑁆𑀧𑀫𑀸𑀡𑀁.
+
+30\. 𑀩𑁆𑀭𑀳𑁆𑀫𑀧𑀼𑀭𑁄𑀳𑀺𑀢𑀸𑀦𑀁 𑀉𑀧𑀟𑁆𑀠𑀓𑀧𑁆𑀧𑁄.
+
+31\. 𑀫𑀳𑀸𑀩𑁆𑀭𑀳𑁆𑀫𑀸𑀦𑀁 𑀏𑀓𑁄 𑀓𑀧𑁆𑀧𑁄.
+
+32\. 𑀧𑀭𑀺𑀢𑁆𑀢𑀸𑀪𑀸𑀦𑀁 𑀤𑁆𑀯𑁂 𑀓𑀧𑁆𑀧𑀸𑀦𑀺.
+
+33\. 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀸𑀪𑀸𑀦𑀁 𑀘𑀢𑁆𑀢𑀸𑀭𑀺𑀓𑀧𑁆𑀧𑀸𑀦𑀺.
+
+34\. 𑀆𑀪𑀲𑁆𑀲𑀭𑀸𑀦𑀁 𑀅𑀝𑁆𑀞 𑀓𑀧𑁆𑀧𑀸𑀦𑀺.
+
+35\. 𑀧𑀭𑀺𑀢𑁆𑀢𑀲𑀼𑀪𑀸𑀦𑀁 𑀲𑁄𑀴𑀲 𑀓𑀧𑁆𑀧𑀸𑀦𑀺.
+
+36\. 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀲𑀼𑀪𑀸𑀦𑀁 𑀤𑁆𑀯𑀢𑁆𑀢𑀺𑀁𑀲 𑀓𑀧𑁆𑀧𑀸𑀦𑀺.
+
+37\. 𑀲𑀼𑀪𑀓𑀺𑀡𑁆𑀳𑀸𑀦𑀁 𑀘𑀢𑀼𑀲𑀝𑁆𑀞𑀺 𑀓𑀧𑁆𑀧𑀸𑀦𑀺.
+
+38\. 𑀯𑁂𑀳𑀧𑁆𑀨𑀮𑀸𑀦𑀁 𑀅𑀲𑀜𑁆𑀜𑀲𑀢𑁆𑀢𑀸𑀦𑀜𑁆𑀘 𑀧𑀜𑁆𑀘𑀓𑀧𑁆𑀧𑀲𑀢𑀸𑀦𑀺.
+
+39\. 𑀅𑀯𑀺𑀳𑀸𑀦𑀁 𑀓𑀧𑁆𑀧𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺.
+
+40\. 𑀅𑀢𑀧𑁆𑀧𑀸𑀦𑀁 𑀤𑁆𑀯𑁂 𑀓𑀧𑁆𑀧𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺.
+
+41\. 𑀲𑀼𑀤𑀲𑁆𑀲𑀸𑀦𑀁 𑀘𑀢𑁆𑀢𑀸𑀭𑀺 𑀓𑀧𑁆𑀧𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺.
+
+42\. 𑀲𑀼𑀤𑀲𑁆𑀲𑀻𑀦𑀁 𑀅𑀝𑁆𑀞 𑀓𑀧𑁆𑀧𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺.
+
+43\. 𑀅𑀓𑀦𑀺𑀝𑁆𑀞𑀸𑀦𑀁 𑀲𑁄𑀴𑀲 𑀓𑀧𑁆𑀧𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺.
+
+44\. 𑀧𑀞𑀫𑀸𑀭𑀼𑀧𑁆𑀧𑀸𑀤𑀺𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀧𑀞𑀫𑀸𑀭𑀼𑀧𑁆𑀧𑀸𑀤𑀺𑀪𑀽𑀫𑀻𑀲𑀼 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀘𑀼𑀢𑀺𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺. 𑀇𑀫𑀸 **𑀘𑀢𑀲𑁆𑀲𑁄 𑀅𑀭𑀽𑀧𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑁄** 𑀦𑀸𑀫.
+
+45\. 𑀢𑁂𑀲𑀼 𑀧𑀦 𑀆𑀓𑀸𑀲𑀸𑀦𑀜𑁆𑀘𑀸𑀬𑀢𑀦𑀽𑀧𑀕𑀸𑀦𑀁 𑀤𑁂𑀯𑀸𑀦𑀁 𑀯𑀻𑀲𑀢𑀺𑀓𑀧𑁆𑀧𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺 𑀆𑀬𑀼𑀧𑁆𑀧𑀫𑀸𑀡𑀁.
+
+46\. 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀜𑁆𑀘𑀸𑀬𑀢𑀦𑀽𑀧𑀕𑀸𑀦𑀁 𑀤𑁂𑀯𑀸𑀦𑀁 𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲𑀓𑀧𑁆𑀧𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺.
+
+47\. 𑀆𑀓𑀺𑀜𑁆𑀘𑀜𑁆𑀜𑀸𑀬𑀢𑀦𑀽𑀧𑀕𑀸𑀦𑀁 𑀤𑁂𑀯𑀸𑀦𑀁 𑀲𑀝𑁆𑀞𑀺𑀓𑀧𑁆𑀧𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺.
+
+48\. 𑀦𑁂𑀯𑀲𑀜𑁆𑀜𑀸𑀦𑀸𑀲𑀜𑁆𑀜𑀸𑀬𑀢𑀦𑀽𑀧𑀕𑀸𑀦𑀁 𑀤𑁂𑀯𑀸𑀦𑀁 𑀘𑀢𑀼𑀭𑀸𑀲𑀻𑀢𑀺𑀓𑀧𑁆𑀧𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺.
+
+49\. 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺 𑀪𑀯𑀗𑁆𑀕𑀜𑁆𑀘, 𑀢𑀣𑀸 𑀘𑀯𑀦𑀫𑀸𑀦𑀲𑀁.
+
+𑀏𑀓𑀫𑁂𑀯 𑀢𑀣𑁂𑀯𑁂𑀓𑀯𑀺𑀲𑀬𑀜𑁆𑀘𑁂𑀓𑀚𑀸𑀢𑀺𑀬𑀁.
+
+*𑀇𑀤𑀫𑁂𑀢𑁆𑀣 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀘𑀢𑀼𑀓𑁆𑀓𑀁.*
+</TabItem>
+<TabItem label="Interlinear">
 #### The Tetrad of Relinking
 
 19.1 Apāyapaṭisandhi kāmasugatipaṭisandhi rūpāvacarapaṭisandhi arūpāvacarapaṭisandhi ceti catubbidhā paṭisandhi nāma.  
@@ -1233,7 +695,255 @@ Are one and the same and have one and the same object in a single birth.
 *️⃣🤟🚻⨀①(ima) ⏏️(ettha) 🚺⨀①(paṭisandhi) 🚻⨀①🔽(ka)(catukka)  
 this | here | relinking | four-fold  
 This here is the tetrad of relinking.
+</TabItem>
+</Tabs>
 
+### 5.3 `Kammacatukkaṃ` — The Tetrad of Actions (`16` Kinds of `Kamma`)
+
+#### Sixteenfold Classification of Action (`Kammacatukka` — `4 × 4` Matrix)
+
+| Classification Axis | Category | Mechanism & Scope |
+| :--- | :--- | :--- |
+| **1. By Function (`Kicca`)** | `Janaka` · `Upatthambhaka` · `Upapīḷaka` · `Upaghātaka` | Generates `paṭisandhi`/`vipāka`; sustains; obstructs/weakens; cuts off other `kamma` |
+| **2. By Priority (`Pākadāna`)** | `Garuka` · `Āsanna` · `Āciṇṇa` · `Kaṭattā` | Weighty (5 heinous acts / `jhāna`); death-proximate; habitual; reserve past action |
+| **3. By Timing (`Pākakāla`)** | `Diṭṭhadhamma` · `Upapajja` · `Aparāpariya` · `Ahosi` | This life (1st `javana`); next life (7th `javana`); indefinite (middle 5); defunct |
+| **4. By Place (`Pākaṭṭhāna`)** | `Akusala` · `Kāma-kusala` · `Rūpa-kusala` · `Arūpa-kusala` | 4 woeful planes · 7 sense-happy planes · 16 form planes · 4 formless planes |
+
+```mermaid
+kanban
+  fn["1. By Function (Kicca)"]
+    k1["Janakakamma — Productive (generates relinking & resultants)"]
+    k2["Upatthambhakakamma — Supportive (sustains existing results)"]
+    k3["Upapīḷakakamma — Obstructive (counteracts & weakens results)"]
+    k4["Upaghātakakamma — Destructive (cuts off other kamma's results)"]
+  ord["2. By Order of Ripening (Pākadānapariyāya)"]
+    k5["Garukakamma — Weighty (5 heinous acts / jhāna)"]
+    k6["Āsannakamma — Death-proximate (remembered/done near death)"]
+    k7["Āciṇṇakamma — Habitual (repeatedly performed)"]
+    k8["Kaṭattākamma — Reserve (residual past action)"]
+  tim["3. By Time of Ripening (Pākakāla)"]
+    k9["Diṭṭhadhammavedanīya — Immediately effective (1st javana, this life)"]
+    k10["Upapajjavedanīya — Subsequently effective (7th javana, next life)"]
+    k11["Aparāpariyavedanīya — Indefinitely effective (middle 5 javanas)"]
+    k12["Ahosikamma — Defunct (opportunity elapsed)"]
+  plc["4. By Place of Ripening (Pākaṭṭhāna)"]
+    k13["Akusalakamma — Unwholesome (10 courses → 4 woeful planes)"]
+    k14["Kāmāvacarakusala — Sense-sphere wholesome (→ 7 happy sense planes)"]
+    k15["Rūpāvacarakusala — Form-sphere wholesome (5 jhānas → 16 form planes)"]
+    k16["Arūpāvacarakusala — Formless-sphere wholesome (4 jhānas → 4 formless planes)"]
+```
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+#### `Kammacatukkaṃ` (The Tetrad of Actions)
+
+Action (`kamma`) is analysed across four tetrads: by **function** (productive, supportive, obstructive, destructive), **order of ripening** (weighty, death-proximate, habitual, reserve), **time of ripening** (this life, next rebirth, subsequent existence, defunct), and **place of ripening** (`akusala`, `kāmāvacara kusala`, `rūpāvacara kusala`, `arūpāvacara kusala`).
+
+**Ten Unwholesome Courses (`Akusala`, 12 minds) & Ten Wholesome Bases (`Kāmāvacara Kusala`, 8 minds):**
+
+| Ethical Class | Action-Door / Division | Member Actions & Roots |
+| :--- | :--- | :--- |
+| **Unwholesome (10 courses / 12 minds)** | Bodily (3), Verbal (4), Mental (3) | Killing, stealing, sexual misconduct; false, divisive, harsh speech, frivolous talk; longing, ill-will, wrong `diṭṭhi` *(hatred root: killing, harsh speech, ill-will; `lobha` root: misconduct, longing, wrong `diṭṭhi`; 2 roots: remaining 4)* |
+| **Sense-sphere wholesome (10 bases / 8 minds)** | Bodily, Verbal, Mental; Generosity, Ethics, Cultivation | Generosity, ethics, cultivation, reverence, service, sharing merit, rejoicing in merit, listening to Dhamma, teaching Dhamma, straightening `diṭṭhi` *(20 sense-sphere actions in all)* |
+| **Exalted wholesome (9 minds)** | Solely mental action (`appanā`) | 5 `rūpāvacara` (by `jhāna` factors) & 4 `arūpāvacara` (by object) |
+
+**Ripening Outcomes in Relinking & Ongoing Existence:**
+
+| Productive `Kamma` | Relinking Produced | Ongoing `Vipāka` Produced |
+| :--- | :--- | :--- |
+| **Unwholesome (11 excl. `uddhacca`)** | Plane of misery (`1` unwh. `santīraṇa`) | All 12 ripen into 7 unwh. resultants in sense & form worlds |
+| **Superior 3-rooted sense `kusala`** | 3-rooted sense-happy relinking | 16 wholesome resultants (8 great + 8 rootless) |
+| **Inferior 3-rooted / Superior 2-rooted** | 2-rooted sense-happy relinking | 12 resultants (excluding 3-rooted) |
+| **Inferior 2-rooted sense `kusala`** | Rootless sense-happy relinking | 8 rootless wholesome resultants only *(some teachers restrict unprompted/prompted matching to 12, 10, 8)* |
+| **Form-sphere `kusala` (5 `jhāna`s)** | Inferior / medium / superior → respective 1st–3rd `jhāna` tiers; 5th → Great Fruit (or Non-Appercipient with dispassion for `saññā`; Pure Abodes for non-returners) | Matching form-sphere `vipāka` |
+| **Formless `kusala` (4 `āruppa`s)** | Respective 4 formless realms | Matching formless `vipāka` |
+
+> Thus exalted merit, established according to plane,  
+> Produces a similar `vipāka` in relinking and ongoing existence.
+
+*This here is the tetrad of actions.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### Kammacatukkaṃ
+
+50\. Janakaṃ upatthambhakaṃ upapīḷakaṃ upaghātakañceti **kiccavasena**.
+
+51\. Garukaṃ āsannaṃ āciṇṇaṃ kaṭattākammañceti **pākadānapariyāyena**.
+
+52\. Diṭṭhadhammavedanīyaṃ upapajjavedanīyaṃ aparāpariyavedanīyaṃ ahosikammañceti **pākakālavasena** cattāri kammāni nāma.
+
+53\. Tathā akusalaṃ kāmāvacarakusalaṃ rūpāvacarakusalaṃ arūpāvacarakusalañceti **pākaṭhānavasena**.
+
+54\. Tattha akusalaṃ kāyakammaṃ vacīkammaṃ manokammañceti kammadvāravasena tividhaṃ hoti.
+
+55\. Kathaṃ? Pāṇātipāto adinnādānaṃ kāmesumicchācāro ceti kāyaviññattisaṅkhāte kāyadvāre bāhullavuttito **kāyakammaṃ** nāma.
+
+56\. Musāvādo pisuṇavācā pharusavācā samphappalāpo ceti vacīviññattisaṅkhāte vacīdvāre bāhullavuttito **vacīkammaṃ** nāma.
+
+57\. Abhijjhā byāpādo micchādiṭṭhi ceti aññatrāpi viññattiyā manasmiṃyeva bāhullavuttito **manokammaṃ** nāma.
+
+58\. Tesu pāṇātipāto pharusavācā byāpādo ca dosamūlena jāyanti.
+
+59\. Kāmesumicchācāro abhijjhā micchādiṭṭhi ca lobhamūlena.
+
+60\. Sesāni cattāripi dvīhi mūlehi sambhavanti.
+
+61\. Cittuppādavasena panetaṃ akusalaṃ sabbathāpi dvādasavidhaṃ hoti.
+
+62\. Kāmāvacarakusalampi kāyadvāre pavattaṃ kāyakammaṃ, vacīdvāre pavattaṃ vacīkammaṃ, manodvāre pavattaṃ manokammañceti kammadvāravasena tividhaṃ hoti.
+
+63\. Tathā dānasīlabhāvanāvasena.
+
+64\. Cittuppādavasena panetaṃ aṭṭhavidhaṃ hoti.
+
+65\. Dānasīlabhāvanāpacāyanaveyyāvaccapattidānapattānumodanadhammassavanadhammadesanā diṭṭhijukammavasena dasavidhaṃ hoti.
+
+66\. Taṃ panetaṃ vīsatividhampi kāmāvacarakammamicceva saṅkhaṃ gacchati.
+
+67\. Rūpāvacarakusalaṃ pana manokammameva, tañca bhāvanāmayaṃ appanāppattaṃ, jhānaṅgabhedena pañcavidhaṃ hoti.
+
+68\. Tathā arūpāvacarakusalañca manokammaṃ, tampi bhāvanāmayaṃ appanāppattaṃ. Ārammaṇabhedena catubbidhaṃ hoti.
+
+69\. Etthākusalakammamuddhaccarahitaṃ apāyabhūmiyaṃ paṭisandhiṃ janeti, pavattiyaṃ pana sabbampi dvādasavidhaṃ sattākusalapākāni sabbatthāpi kāmaloke rūpaloke ca yathārahaṃ vipaccati.
+
+70\. Kāmāvacarakusalampi kāmasugatiyameva paṭisandhiṃ janeti, tathā pavattiyañca mahāvipākāni, ahetukavipākāni pana aṭṭhapi sabbatthāpi kāmaloke rūpaloke ca yathārahaṃ vipaccati.
+
+71\. Tatthāpi tihetukamukkaṭṭhaṃ kusalaṃ tihetukaṃ paṭisandhiṃ datvā pavatte soḷasa vipākāni vipaccati.
+
+72\. Tihetukamomakaṃ dvihetukamukkaṭṭhañca kusalaṃ dvihetukaṃ paṭisandhiṃ datvā pavatte tihetukarahitāni dvādasa vipākāni vipaccati.
+
+73\. Dvihetukamomakaṃ pana kusalaṃ ahetukameva paṭisandhiṃ deti, pavatte ca ahetukavipākāneva vipaccati.
+
+74\. Asaṅkhāraṃ sasaṅkhāra-vipākāni na paccati.
+
+Sasaṅkhāramasaṅkhāra-vipākānīti kecana.
+
+Tesaṃ dvādasa pākāni, dasāṭṭha ca yathākkamaṃ; 
+Yathāvuttānusārena yathāsambhavamuddise.
+
+75\. Rūpāvacarakusalaṃ pana paṭhamajjhānaṃ parittaṃ bhāvetvā brahmapārisajjesu uppajjati.
+
+76\. Tadeva majjhimaṃ bhāvetvā brahmapurohitesu.
+
+77\. Paṇītaṃ bhāvetvā mahābrahmesu.
+
+78\. Tathā dutiyajjhānaṃ tatiyajjhānañca parittaṃ bhāvetvā parittābhesu.
+
+79\. Majjhimaṃ bhāvetvā appamāṇābhesu.
+
+80\. Paṇītaṃ bhāvetvā ābhassaresu.
+
+81\. Catutthajjhānaṃ parittaṃ bhāvetvā parittasubhesu.
+
+82\. Majjhimaṃ bhāvetvā appamāṇasubhesu.
+
+83\. Paṇītaṃ bhāvetvā subhakiṇhesu.
+
+84\. Pañcamajjhānaṃ bhāvetvā vehapphalesu.
+
+85\. Tadeva saññāvirāgaṃ bhāvetvā asaññasattesu.
+
+86\. Anāgāmino pana suddhāvāsesu uppajjanti.
+
+87\. Arūpāvacarakusalañca yathākkamaṃ bhāvetvā āruppesu uppajjantīti.
+
+88\. Itthaṃ mahaggataṃ puññaṃ, yathābhūmivavatthitaṃ.
+
+Janeti sadisaṃ pākaṃ, paṭisandhipavattiyaṃ.
+
+*Idamettha kammacatukkaṃ.*
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 𑀓𑀫𑁆𑀫𑀘𑀢𑀼𑀓𑁆𑀓𑀁
+
+50\. 𑀚𑀦𑀓𑀁 𑀉𑀧𑀢𑁆𑀣𑀫𑁆𑀪𑀓𑀁 𑀉𑀧𑀧𑀻𑀴𑀓𑀁 𑀉𑀧𑀖𑀸𑀢𑀓𑀜𑁆𑀘𑁂𑀢𑀺 **𑀓𑀺𑀘𑁆𑀘𑀯𑀲𑁂𑀦**.
+
+51\. 𑀕𑀭𑀼𑀓𑀁 𑀆𑀲𑀦𑁆𑀦𑀁 𑀆𑀘𑀺𑀡𑁆𑀡𑀁 𑀓𑀝𑀢𑁆𑀢𑀸𑀓𑀫𑁆𑀫𑀜𑁆𑀘𑁂𑀢𑀺 **𑀧𑀸𑀓𑀤𑀸𑀦𑀧𑀭𑀺𑀬𑀸𑀬𑁂𑀦**.
+
+52\. 𑀤𑀺𑀝𑁆𑀞𑀥𑀫𑁆𑀫𑀯𑁂𑀤𑀦𑀻𑀬𑀁 𑀉𑀧𑀧𑀚𑁆𑀚𑀯𑁂𑀤𑀦𑀻𑀬𑀁 𑀅𑀧𑀭𑀸𑀧𑀭𑀺𑀬𑀯𑁂𑀤𑀦𑀻𑀬𑀁 𑀅𑀳𑁄𑀲𑀺𑀓𑀫𑁆𑀫𑀜𑁆𑀘𑁂𑀢𑀺 **𑀧𑀸𑀓𑀓𑀸𑀮𑀯𑀲𑁂𑀦** 𑀘𑀢𑁆𑀢𑀸𑀭𑀺 𑀓𑀫𑁆𑀫𑀸𑀦𑀺 𑀦𑀸𑀫.
+
+53\. 𑀢𑀣𑀸 𑀅𑀓𑀼𑀲𑀮𑀁 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀁 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀁 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀜𑁆𑀘𑁂𑀢𑀺 **𑀧𑀸𑀓𑀞𑀸𑀦𑀯𑀲𑁂𑀦**.
+
+54\. 𑀢𑀢𑁆𑀣 𑀅𑀓𑀼𑀲𑀮𑀁 𑀓𑀸𑀬𑀓𑀫𑁆𑀫𑀁 𑀯𑀘𑀻𑀓𑀫𑁆𑀫𑀁 𑀫𑀦𑁄𑀓𑀫𑁆𑀫𑀜𑁆𑀘𑁂𑀢𑀺 𑀓𑀫𑁆𑀫𑀤𑁆𑀯𑀸𑀭𑀯𑀲𑁂𑀦 𑀢𑀺𑀯𑀺𑀥𑀁 𑀳𑁄𑀢𑀺.
+
+55\. 𑀓𑀣𑀁? 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑁄 𑀅𑀤𑀺𑀦𑁆𑀦𑀸𑀤𑀸𑀦𑀁 𑀓𑀸𑀫𑁂𑀲𑀼𑀫𑀺𑀘𑁆𑀙𑀸𑀘𑀸𑀭𑁄 𑀘𑁂𑀢𑀺 𑀓𑀸𑀬𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀲𑀗𑁆𑀔𑀸𑀢𑁂 𑀓𑀸𑀬𑀤𑁆𑀯𑀸𑀭𑁂 𑀩𑀸𑀳𑀼𑀮𑁆𑀮𑀯𑀼𑀢𑁆𑀢𑀺𑀢𑁄 **𑀓𑀸𑀬𑀓𑀫𑁆𑀫𑀁** 𑀦𑀸𑀫.
+
+56\. 𑀫𑀼𑀲𑀸𑀯𑀸𑀤𑁄 𑀧𑀺𑀲𑀼𑀡𑀯𑀸𑀘𑀸 𑀨𑀭𑀼𑀲𑀯𑀸𑀘𑀸 𑀲𑀫𑁆𑀨𑀧𑁆𑀧𑀮𑀸𑀧𑁄 𑀘𑁂𑀢𑀺 𑀯𑀘𑀻𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀲𑀗𑁆𑀔𑀸𑀢𑁂 𑀯𑀘𑀻𑀤𑁆𑀯𑀸𑀭𑁂 𑀩𑀸𑀳𑀼𑀮𑁆𑀮𑀯𑀼𑀢𑁆𑀢𑀺𑀢𑁄 **𑀯𑀘𑀻𑀓𑀫𑁆𑀫𑀁** 𑀦𑀸𑀫.
+
+57\. 𑀅𑀪𑀺𑀚𑁆𑀛𑀸 𑀩𑁆𑀬𑀸𑀧𑀸𑀤𑁄 𑀫𑀺𑀘𑁆𑀙𑀸𑀤𑀺𑀝𑁆𑀞𑀺 𑀘𑁂𑀢𑀺 𑀅𑀜𑁆𑀜𑀢𑁆𑀭𑀸𑀧𑀺 𑀯𑀺𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀦𑀲𑁆𑀫𑀺𑀁𑀬𑁂𑀯 𑀩𑀸𑀳𑀼𑀮𑁆𑀮𑀯𑀼𑀢𑁆𑀢𑀺𑀢𑁄 **𑀫𑀦𑁄𑀓𑀫𑁆𑀫𑀁** 𑀦𑀸𑀫.
+
+58\. 𑀢𑁂𑀲𑀼 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑁄 𑀨𑀭𑀼𑀲𑀯𑀸𑀘𑀸 𑀩𑁆𑀬𑀸𑀧𑀸𑀤𑁄 𑀘 𑀤𑁄𑀲𑀫𑀽𑀮𑁂𑀦 𑀚𑀸𑀬𑀦𑁆𑀢𑀺.
+
+59\. 𑀓𑀸𑀫𑁂𑀲𑀼𑀫𑀺𑀘𑁆𑀙𑀸𑀘𑀸𑀭𑁄 𑀅𑀪𑀺𑀚𑁆𑀛𑀸 𑀫𑀺𑀘𑁆𑀙𑀸𑀤𑀺𑀝𑁆𑀞𑀺 𑀘 𑀮𑁄𑀪𑀫𑀽𑀮𑁂𑀦.
+
+60\. 𑀲𑁂𑀲𑀸𑀦𑀺 𑀘𑀢𑁆𑀢𑀸𑀭𑀺𑀧𑀺 𑀤𑁆𑀯𑀻𑀳𑀺 𑀫𑀽𑀮𑁂𑀳𑀺 𑀲𑀫𑁆𑀪𑀯𑀦𑁆𑀢𑀺.
+
+61\. 𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀯𑀲𑁂𑀦 𑀧𑀦𑁂𑀢𑀁 𑀅𑀓𑀼𑀲𑀮𑀁 𑀲𑀩𑁆𑀩𑀣𑀸𑀧𑀺 𑀤𑁆𑀯𑀸𑀤𑀲𑀯𑀺𑀥𑀁 𑀳𑁄𑀢𑀺.
+
+62\. 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀫𑁆𑀧𑀺 𑀓𑀸𑀬𑀤𑁆𑀯𑀸𑀭𑁂 𑀧𑀯𑀢𑁆𑀢𑀁 𑀓𑀸𑀬𑀓𑀫𑁆𑀫𑀁, 𑀯𑀘𑀻𑀤𑁆𑀯𑀸𑀭𑁂 𑀧𑀯𑀢𑁆𑀢𑀁 𑀯𑀘𑀻𑀓𑀫𑁆𑀫𑀁, 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑁂 𑀧𑀯𑀢𑁆𑀢𑀁 𑀫𑀦𑁄𑀓𑀫𑁆𑀫𑀜𑁆𑀘𑁂𑀢𑀺 𑀓𑀫𑁆𑀫𑀤𑁆𑀯𑀸𑀭𑀯𑀲𑁂𑀦 𑀢𑀺𑀯𑀺𑀥𑀁 𑀳𑁄𑀢𑀺.
+
+63\. 𑀢𑀣𑀸 𑀤𑀸𑀦𑀲𑀻𑀮𑀪𑀸𑀯𑀦𑀸𑀯𑀲𑁂𑀦.
+
+64\. 𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀯𑀲𑁂𑀦 𑀧𑀦𑁂𑀢𑀁 𑀅𑀝𑁆𑀞𑀯𑀺𑀥𑀁 𑀳𑁄𑀢𑀺.
+
+65\. 𑀤𑀸𑀦𑀲𑀻𑀮𑀪𑀸𑀯𑀦𑀸𑀧𑀘𑀸𑀬𑀦𑀯𑁂𑀬𑁆𑀬𑀸𑀯𑀘𑁆𑀘𑀧𑀢𑁆𑀢𑀺𑀤𑀸𑀦𑀧𑀢𑁆𑀢𑀸𑀦𑀼𑀫𑁄𑀤𑀦𑀥𑀫𑁆𑀫𑀲𑁆𑀲𑀯𑀦𑀥𑀫𑁆𑀫𑀤𑁂𑀲𑀦𑀸 𑀤𑀺𑀝𑁆𑀞𑀺𑀚𑀼𑀓𑀫𑁆𑀫𑀯𑀲𑁂𑀦 𑀤𑀲𑀯𑀺𑀥𑀁 𑀳𑁄𑀢𑀺.
+
+66\. 𑀢𑀁 𑀧𑀦𑁂𑀢𑀁 𑀯𑀻𑀲𑀢𑀺𑀯𑀺𑀥𑀫𑁆𑀧𑀺 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀓𑀫𑁆𑀫𑀫𑀺𑀘𑁆𑀘𑁂𑀯 𑀲𑀗𑁆𑀔𑀁 𑀕𑀘𑁆𑀙𑀢𑀺.
+
+67\. 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀁 𑀧𑀦 𑀫𑀦𑁄𑀓𑀫𑁆𑀫𑀫𑁂𑀯, 𑀢𑀜𑁆𑀘 𑀪𑀸𑀯𑀦𑀸𑀫𑀬𑀁 𑀅𑀧𑁆𑀧𑀦𑀸𑀧𑁆𑀧𑀢𑁆𑀢𑀁, 𑀛𑀸𑀦𑀗𑁆𑀕𑀪𑁂𑀤𑁂𑀦 𑀧𑀜𑁆𑀘𑀯𑀺𑀥𑀁 𑀳𑁄𑀢𑀺.
+
+68\. 𑀢𑀣𑀸 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀜𑁆𑀘 𑀫𑀦𑁄𑀓𑀫𑁆𑀫𑀁, 𑀢𑀫𑁆𑀧𑀺 𑀪𑀸𑀯𑀦𑀸𑀫𑀬𑀁 𑀅𑀧𑁆𑀧𑀦𑀸𑀧𑁆𑀧𑀢𑁆𑀢𑀁. 𑀆𑀭𑀫𑁆𑀫𑀡𑀪𑁂𑀤𑁂𑀦 𑀘𑀢𑀼𑀩𑁆𑀩𑀺𑀥𑀁 𑀳𑁄𑀢𑀺.
+
+69\. 𑀏𑀢𑁆𑀣𑀸𑀓𑀼𑀲𑀮𑀓𑀫𑁆𑀫𑀫𑀼𑀤𑁆𑀥𑀘𑁆𑀘𑀭𑀳𑀺𑀢𑀁 𑀅𑀧𑀸𑀬𑀪𑀽𑀫𑀺𑀬𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀁 𑀚𑀦𑁂𑀢𑀺, 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁 𑀧𑀦 𑀲𑀩𑁆𑀩𑀫𑁆𑀧𑀺 𑀤𑁆𑀯𑀸𑀤𑀲𑀯𑀺𑀥𑀁 𑀲𑀢𑁆𑀢𑀸𑀓𑀼𑀲𑀮𑀧𑀸𑀓𑀸𑀦𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀣𑀸𑀧𑀺 𑀓𑀸𑀫𑀮𑁄𑀓𑁂 𑀭𑀽𑀧𑀮𑁄𑀓𑁂 𑀘 𑀬𑀣𑀸𑀭𑀳𑀁 𑀯𑀺𑀧𑀘𑁆𑀘𑀢𑀺.
+
+70\. 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀫𑁆𑀧𑀺 𑀓𑀸𑀫𑀲𑀼𑀕𑀢𑀺𑀬𑀫𑁂𑀯 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀁 𑀚𑀦𑁂𑀢𑀺, 𑀢𑀣𑀸 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀜𑁆𑀘 𑀫𑀳𑀸𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺, 𑀅𑀳𑁂𑀢𑀼𑀓𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀧𑀦 𑀅𑀝𑁆𑀞𑀧𑀺 𑀲𑀩𑁆𑀩𑀢𑁆𑀣𑀸𑀧𑀺 𑀓𑀸𑀫𑀮𑁄𑀓𑁂 𑀭𑀽𑀧𑀮𑁄𑀓𑁂 𑀘 𑀬𑀣𑀸𑀭𑀳𑀁 𑀯𑀺𑀧𑀘𑁆𑀘𑀢𑀺.
+
+71\. 𑀢𑀢𑁆𑀣𑀸𑀧𑀺 𑀢𑀺𑀳𑁂𑀢𑀼𑀓𑀫𑀼𑀓𑁆𑀓𑀝𑁆𑀞𑀁 𑀓𑀼𑀲𑀮𑀁 𑀢𑀺𑀳𑁂𑀢𑀼𑀓𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀁 𑀤𑀢𑁆𑀯𑀸 𑀧𑀯𑀢𑁆𑀢𑁂 𑀲𑁄𑀴𑀲 𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀯𑀺𑀧𑀘𑁆𑀘𑀢𑀺.
+
+72\. 𑀢𑀺𑀳𑁂𑀢𑀼𑀓𑀫𑁄𑀫𑀓𑀁 𑀤𑁆𑀯𑀺𑀳𑁂𑀢𑀼𑀓𑀫𑀼𑀓𑁆𑀓𑀝𑁆𑀞𑀜𑁆𑀘 𑀓𑀼𑀲𑀮𑀁 𑀤𑁆𑀯𑀺𑀳𑁂𑀢𑀼𑀓𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀁 𑀤𑀢𑁆𑀯𑀸 𑀧𑀯𑀢𑁆𑀢𑁂 𑀢𑀺𑀳𑁂𑀢𑀼𑀓𑀭𑀳𑀺𑀢𑀸𑀦𑀺 𑀤𑁆𑀯𑀸𑀤𑀲 𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀯𑀺𑀧𑀘𑁆𑀘𑀢𑀺.
+
+73\. 𑀤𑁆𑀯𑀺𑀳𑁂𑀢𑀼𑀓𑀫𑁄𑀫𑀓𑀁 𑀧𑀦 𑀓𑀼𑀲𑀮𑀁 𑀅𑀳𑁂𑀢𑀼𑀓𑀫𑁂𑀯 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀁 𑀤𑁂𑀢𑀺, 𑀧𑀯𑀢𑁆𑀢𑁂 𑀘 𑀅𑀳𑁂𑀢𑀼𑀓𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑁂𑀯 𑀯𑀺𑀧𑀘𑁆𑀘𑀢𑀺.
+
+74\. 𑀅𑀲𑀗𑁆𑀔𑀸𑀭𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭-𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀺 𑀦 𑀧𑀘𑁆𑀘𑀢𑀺.
+
+𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑀫𑀲𑀗𑁆𑀔𑀸𑀭-𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀻𑀢𑀺 𑀓𑁂𑀘𑀦.
+
+𑀢𑁂𑀲𑀁 𑀤𑁆𑀯𑀸𑀤𑀲 𑀧𑀸𑀓𑀸𑀦𑀺, 𑀤𑀲𑀸𑀝𑁆𑀞 𑀘 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁; 
+𑀬𑀣𑀸𑀯𑀼𑀢𑁆𑀢𑀸𑀦𑀼𑀲𑀸𑀭𑁂𑀦 𑀬𑀣𑀸𑀲𑀫𑁆𑀪𑀯𑀫𑀼𑀤𑁆𑀤𑀺𑀲𑁂.
+
+75\. 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀁 𑀧𑀦 𑀧𑀞𑀫𑀚𑁆𑀛𑀸𑀦𑀁 𑀧𑀭𑀺𑀢𑁆𑀢𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀩𑁆𑀭𑀳𑁆𑀫𑀧𑀸𑀭𑀺𑀲𑀚𑁆𑀚𑁂𑀲𑀼 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀢𑀺.
+
+76\. 𑀢𑀤𑁂𑀯 𑀫𑀚𑁆𑀛𑀺𑀫𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀩𑁆𑀭𑀳𑁆𑀫𑀧𑀼𑀭𑁄𑀳𑀺𑀢𑁂𑀲𑀼.
+
+77\. 𑀧𑀡𑀻𑀢𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀫𑀳𑀸𑀩𑁆𑀭𑀳𑁆𑀫𑁂𑀲𑀼.
+
+78\. 𑀢𑀣𑀸 𑀤𑀼𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀁 𑀢𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀜𑁆𑀘 𑀧𑀭𑀺𑀢𑁆𑀢𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀧𑀭𑀺𑀢𑁆𑀢𑀸𑀪𑁂𑀲𑀼.
+
+79\. 𑀫𑀚𑁆𑀛𑀺𑀫𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀸𑀪𑁂𑀲𑀼.
+
+80\. 𑀧𑀡𑀻𑀢𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀆𑀪𑀲𑁆𑀲𑀭𑁂𑀲𑀼.
+
+81\. 𑀘𑀢𑀼𑀢𑁆𑀣𑀚𑁆𑀛𑀸𑀦𑀁 𑀧𑀭𑀺𑀢𑁆𑀢𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀧𑀭𑀺𑀢𑁆𑀢𑀲𑀼𑀪𑁂𑀲𑀼.
+
+82\. 𑀫𑀚𑁆𑀛𑀺𑀫𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀲𑀼𑀪𑁂𑀲𑀼.
+
+83\. 𑀧𑀡𑀻𑀢𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀲𑀼𑀪𑀓𑀺𑀡𑁆𑀳𑁂𑀲𑀼.
+
+84\. 𑀧𑀜𑁆𑀘𑀫𑀚𑁆𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀯𑁂𑀳𑀧𑁆𑀨𑀮𑁂𑀲𑀼.
+
+85\. 𑀢𑀤𑁂𑀯 𑀲𑀜𑁆𑀜𑀸𑀯𑀺𑀭𑀸𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀅𑀲𑀜𑁆𑀜𑀲𑀢𑁆𑀢𑁂𑀲𑀼.
+
+86\. 𑀅𑀦𑀸𑀕𑀸𑀫𑀺𑀦𑁄 𑀧𑀦 𑀲𑀼𑀤𑁆𑀥𑀸𑀯𑀸𑀲𑁂𑀲𑀼 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑁆𑀢𑀺.
+
+87\. 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀜𑁆𑀘 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀆𑀭𑀼𑀧𑁆𑀧𑁂𑀲𑀼 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑁆𑀢𑀻𑀢𑀺.
+
+88\. 𑀇𑀢𑁆𑀣𑀁 𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀧𑀼𑀜𑁆𑀜𑀁, 𑀬𑀣𑀸𑀪𑀽𑀫𑀺𑀯𑀯𑀢𑁆𑀣𑀺𑀢𑀁.
+
+𑀚𑀦𑁂𑀢𑀺 𑀲𑀤𑀺𑀲𑀁 𑀧𑀸𑀓𑀁, 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁.
+
+*𑀇𑀤𑀫𑁂𑀢𑁆𑀣 𑀓𑀫𑁆𑀫𑀘𑀢𑀼𑀓𑁆𑀓𑀁.*
+</TabItem>
+<TabItem label="Interlinear">
 #### The Tetrad of Actions
 
 57.1 Janakaṁ upatthambhakaṁ upapīḷakaṁ upaghātakañceti kiccavasena.  
@@ -1466,7 +1176,162 @@ Produces a similar resultant in relinking and ongoing existence.
 *️⃣🤟🚻⨀①(ima) ⏏️(ettha) 🚻⨀①(kamma) 🚻⨀①🔽(ka)(catukka)  
 this | here | action | four-fold  
 This here is the tetrad of actions.
+</TabItem>
+</Tabs>
 
+### 5.4 `Cutipaṭisandhikkamo` — The Sequence of Passing Away and Relinking
+
+#### Cycle of Passing Away and Relinking (`Cutipaṭisandhikkama`)
+
+```mermaid
+stateDiagram-v2
+    direction TB
+    state "Four Causes of Death" as DeathCauses {
+        ayukkhaya: Āyukkhaya (Exhaustion of lifespan)
+        kammakkhaya: Kammakkhaya (Exhaustion of kamma)
+        ubhayakkhaya: Ubhayakkhaya (Exhaustion of both)
+        upacchedaka: Upacchedakakamma (Destructive kamma)
+    }
+    state "Deathbed Object / Sign (Nimitta)" as Sign {
+        kamma: Kamma (Past action)
+        kammanimitta: Kammanimitta (Sign of action)
+        gatinimitta: Gatinimitta (Sign of destination)
+    }
+    DeathCauses --> Sign
+    Sign --> MaranasannaJavana: 5 weak javana moments
+    MaranasannaJavana --> Tadarammana: Optional ×2 (sense-sphere)
+    MaranasannaJavana --> Cuti: Direct to passing away
+    Tadarammana --> Cuti: Passing-away mind
+    Cuti --> Patisandhi: Immediate relinking (no gap)
+    Patisandhi --> Bhavanga: New life-continuum
+    Bhavanga --> DeathCauses: Lifespan unfolds
+```
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+#### `Cutipaṭisandhikkamo` (The Sequence of Passing Away and Relinking)
+
+Arising of death (`maraṇuppatti`) is fourfold: exhaustion of lifespan, exhaustion of action, exhaustion of both, and destructive action. At the time of death, one of three objects presents itself at one of the six doors—productive `kamma`, sign of action (`kammanimitta`), or sign of destiny (`gatinimitta`)—and a death-proximate cognitive process (`5` sluggish `javana`s) occurs before the passing-away mind (`cuti`) ceases and the relinking mind (`paṭisandhi`) immediately arises in the next existence, generated by a `saṅkhāra` rooted in latent `taṇhā` and surrounded by latent `avijjā`.
+
+| Relinking Plane / Being | Object of Relinking & `Bhavaṅga` | Relinking Mode (`3` Kinds) |
+| :--- | :--- | :--- |
+| **`Kāmāvacara` (Sense-sphere)** | Present or past sign of action / sign of destiny (6 doors), or past `kamma` (mind-door) — all limited `dhamma`s | Form-and-immaterial relinkers |
+| **`Rūpāvacara` (Form-sphere)** | Sign of action that is a `paññatti` (informational concept) | Form-and-immaterial relinkers |
+| **`Asaññasatta` (Non-apperceptive)** | Life-nonad (`jīvitanavaka`) alone establishes relinking | Form-relinkers (`rūpapaṭisandhika`) |
+| **`Arūpāvacara` (Formless-sphere)** | Sign of action that is exalted or a `paññatti` | Formless-relinkers (`arūpapaṭisandhika`) |
+
+**Permitted Plane-to-Plane Transitions After `Cuti`:**
+
+| Passing Away From (`Cuti`) | Permitted Next Relinking (`Paṭisandhi`) |
+| :--- | :--- |
+| Formless sphere | Higher formless relinkings (never lower) & 3-rooted sense-sphere relinkings |
+| Form sphere | All planes excluding `ahetuka` (rootless) relinkings |
+| 3-rooted sense-sphere | All planes without exception |
+| Other sense-sphere (2-rooted / rootless) | Sense-sphere planes only |
+
+Immediately after relinking ceases, that very same mind taking that very same object flows uninterruptedly like a river as `bhavaṅga` whenever no cognitive process arises, right up to `cuti`, revolving like a chariot wheel.
+
+> Relinking, life-continuum, cognitive processes, and passing away here—and likewise in the next existence,  
+> Relinking and life-continuum again: thus this mental continuum revolves.  
+> Having reflected on this impermanence, wise ones of good conduct, having attained the deathless state and thoroughly severed the `saññojana`s (bonds) of affection, will go to peace for long.
+
+*Thus in the Abhidhammatthasaṅgaha ends the fifth chapter, entitled the Analysis of the Compendium of the Process-Freed.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### Cutipaṭisandhikkamo
+
+89\. Āyukkhayena kammakkhayena ubhayakkhayena upacchedakakammunā ceti **catudhā maraṇuppatti** nāma.
+
+90\. Tathā ca marantānaṃ pana maraṇakāle yathārahaṃ abhimukhībhūtaṃ bhavantare paṭisandhijanakaṃ kammaṃ vā, taṃkammakaraṇakāle rūpādikamupaladdhapubbamupakaraṇabhūtañca kammanimittaṃ vā, anantaramuppajjamānabhave upalabhitabbamupabhogabhūtañca gatinimittaṃ vā kammabalena channaṃ dvārānaṃ aññatarasmiṃ paccupaṭṭhāti, tato paraṃ tameva tathopaṭṭhitaṃ ārammaṇaṃ ārabbha vipaccamānakakammānurūpaṃ parisuddhaṃ upakkiliṭṭhaṃ vā upalabhitabbabhavānurūpaṃ tatthoṇataṃva cittasantānaṃ abhiṇhaṃ pavattati bāhullena, tameva vā pana janakabhūtaṃ kammaṃ abhinavakaraṇavasena dvārappattaṃ hoti.
+
+91\. Paccāsannamaraṇassa tassa vīthicittāvasāne bhavaṅgakkhaye vā cavanavasena paccuppannabhavapariyosānabhūtaṃ cuticittaṃ uppajjitvā nirujjhati, tasmiṃ niruddhāvasāne tassānantarameva tathāgahitaṃ ārammaṇaṃ ārabbha savatthukaṃ avatthukameva vā yathārahaṃ avijjānusayaparikkhittena taṇhānusayamūlakena saṅkhārena janiyamānaṃ sampayuttehi pariggayhamānaṃ sahajātānamadhiṭṭhānabhāvena pubbaṅgamabhūtaṃ bhavantarapaṭisandhānavasena paṭisandhisaṅkhātaṃ mānasaṃ uppajjamānameva patiṭṭhāti bhavantare.
+
+92\. Maraṇāsannavīthiyaṃ panettha mandappavattāni pañceva javanāni pāṭikaṅkhitabbāni, tasmā yadi paccuppannārammaṇesu āpāthagatesu dharantesveva maraṇaṃ hoti, tadā paṭisandhibhavaṅgānampi paccuppannārammaṇatā labbhatīti katvā kāmāvacarapaṭisandhiyā chadvāraggahitaṃ kammanimittaṃ gatinimittañca paccuppannamatītārammaṇaṃ upalabbhati, kammaṃ pana atītameva, tañca manodvāraggahitaṃ, tāni pana sabbānipi parittadhammabhūtānevārammaṇāni.
+
+93\. Rūpāvacarapaṭisandhiyā pana paññattibhūtaṃ kammanimittamevārammaṇaṃ hoti.
+
+94\. Tathā arūpapaṭisandhiyā ca mahaggatabhūtaṃ paññattibhūtañca kammanimittameva yathārahamārammaṇaṃ hoti.
+
+95\. Asaññasattānaṃ pana jīvitanavakameva paṭisandhibhāvena patiṭṭhāti, tasmā te rūpapaṭisandhikā nāma.
+
+96\. Arūpā arūpapaṭisandhikā.
+
+97\. Sesā rūpārūpapaṭisandhikā.
+
+98\. Āruppacutiyā honti, heṭṭhimāruppavajjitā.
+
+Paramāruppasandhī ca, tathā kāmatihetukā.
+
+Rūpāvacaracutiyā, aheturahitā siyuṃ; 
+Sabbā kāmatihetumhā, kāmesveva panetarā.
+
+*Ayamettha cutipaṭisandhikkamo.*
+
+99\. Iccevaṃ gahitapaṭisandhikānaṃ pana paṭisandhinirodhānantarato pabhuti tamevārammaṇamārabbha tadeva cittaṃ yāva cuticittuppādā asati vīthicittuppāde bhavassa aṅgabhāvena bhavaṅgasantatisaṅkhātaṃ mānasaṃ abbocchinnaṃ nadīsoto viya pavattati.
+
+100\. Pariyosāne ca cavanavasena cuticittaṃ hutvā nirujjhati.
+
+101\. Tato parañca paṭisandhādayo rathacakkamiva yathākkamaṃ eva parivattantā pavattanti.
+
+102\. Paṭisandhibhavaṅgavīthiyo, cuticeha tathā bhavantare.
+
+Puna sandhi bhavaṅgamiccayaṃ, parivattati cittasantati.
+
+Paṭisaṅkhāyapanetamaddhuvaṃ, adhigantvā padamaccutaṃ budhā; 
+Susamucchinnasinehabandhanā, samamessanti cirāya subbatā.
+
+*Iti abhidhammatthasaṅgahe vīthimuttasaṅgahavibhāgo nāma*
+
+*Pañcamo paricchedo.*
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 𑀘𑀼𑀢𑀺𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑁆𑀓𑀫𑁄
+
+89\. 𑀆𑀬𑀼𑀓𑁆𑀔𑀬𑁂𑀦 𑀓𑀫𑁆𑀫𑀓𑁆𑀔𑀬𑁂𑀦 𑀉𑀪𑀬𑀓𑁆𑀔𑀬𑁂𑀦 𑀉𑀧𑀘𑁆𑀙𑁂𑀤𑀓𑀓𑀫𑁆𑀫𑀼𑀦𑀸 𑀘𑁂𑀢𑀺 **𑀘𑀢𑀼𑀥𑀸 𑀫𑀭𑀡𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀺** 𑀦𑀸𑀫.
+
+90\. 𑀢𑀣𑀸 𑀘 𑀫𑀭𑀦𑁆𑀢𑀸𑀦𑀁 𑀧𑀦 𑀫𑀭𑀡𑀓𑀸𑀮𑁂 𑀬𑀣𑀸𑀭𑀳𑀁 𑀅𑀪𑀺𑀫𑀼𑀔𑀻𑀪𑀽𑀢𑀁 𑀪𑀯𑀦𑁆𑀢𑀭𑁂 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀚𑀦𑀓𑀁 𑀓𑀫𑁆𑀫𑀁 𑀯𑀸, 𑀢𑀁𑀓𑀫𑁆𑀫𑀓𑀭𑀡𑀓𑀸𑀮𑁂 𑀭𑀽𑀧𑀸𑀤𑀺𑀓𑀫𑀼𑀧𑀮𑀤𑁆𑀥𑀧𑀼𑀩𑁆𑀩𑀫𑀼𑀧𑀓𑀭𑀡𑀪𑀽𑀢𑀜𑁆𑀘 𑀓𑀫𑁆𑀫𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀯𑀸, 𑀅𑀦𑀦𑁆𑀢𑀭𑀫𑀼𑀧𑁆𑀧𑀚𑁆𑀚𑀫𑀸𑀦𑀪𑀯𑁂 𑀉𑀧𑀮𑀪𑀺𑀢𑀩𑁆𑀩𑀫𑀼𑀧𑀪𑁄𑀕𑀪𑀽𑀢𑀜𑁆𑀘 𑀕𑀢𑀺𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀯𑀸 𑀓𑀫𑁆𑀫𑀩𑀮𑁂𑀦 𑀙𑀦𑁆𑀦𑀁 𑀤𑁆𑀯𑀸𑀭𑀸𑀦𑀁 𑀅𑀜𑁆𑀜𑀢𑀭𑀲𑁆𑀫𑀺𑀁 𑀧𑀘𑁆𑀘𑀼𑀧𑀝𑁆𑀞𑀸𑀢𑀺, 𑀢𑀢𑁄 𑀧𑀭𑀁 𑀢𑀫𑁂𑀯 𑀢𑀣𑁄𑀧𑀝𑁆𑀞𑀺𑀢𑀁 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 𑀆𑀭𑀩𑁆𑀪 𑀯𑀺𑀧𑀘𑁆𑀘𑀫𑀸𑀦𑀓𑀓𑀫𑁆𑀫𑀸𑀦𑀼𑀭𑀽𑀧𑀁 𑀧𑀭𑀺𑀲𑀼𑀤𑁆𑀥𑀁 𑀉𑀧𑀓𑁆𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀁 𑀯𑀸 𑀉𑀧𑀮𑀪𑀺𑀢𑀩𑁆𑀩𑀪𑀯𑀸𑀦𑀼𑀭𑀽𑀧𑀁 𑀢𑀢𑁆𑀣𑁄𑀡𑀢𑀁𑀯 𑀘𑀺𑀢𑁆𑀢𑀲𑀦𑁆𑀢𑀸𑀦𑀁 𑀅𑀪𑀺𑀡𑁆𑀳𑀁 𑀧𑀯𑀢𑁆𑀢𑀢𑀺 𑀩𑀸𑀳𑀼𑀮𑁆𑀮𑁂𑀦, 𑀢𑀫𑁂𑀯 𑀯𑀸 𑀧𑀦 𑀚𑀦𑀓𑀪𑀽𑀢𑀁 𑀓𑀫𑁆𑀫𑀁 𑀅𑀪𑀺𑀦𑀯𑀓𑀭𑀡𑀯𑀲𑁂𑀦 𑀤𑁆𑀯𑀸𑀭𑀧𑁆𑀧𑀢𑁆𑀢𑀁 𑀳𑁄𑀢𑀺.
+
+91\. 𑀧𑀘𑁆𑀘𑀸𑀲𑀦𑁆𑀦𑀫𑀭𑀡𑀲𑁆𑀲 𑀢𑀲𑁆𑀲 𑀯𑀻𑀣𑀺𑀘𑀺𑀢𑁆𑀢𑀸𑀯𑀲𑀸𑀦𑁂 𑀪𑀯𑀗𑁆𑀕𑀓𑁆𑀔𑀬𑁂 𑀯𑀸 𑀘𑀯𑀦𑀯𑀲𑁂𑀦 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀪𑀯𑀧𑀭𑀺𑀬𑁄𑀲𑀸𑀦𑀪𑀽𑀢𑀁 𑀘𑀼𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀺𑀢𑁆𑀯𑀸 𑀦𑀺𑀭𑀼𑀚𑁆𑀛𑀢𑀺, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀦𑀺𑀭𑀼𑀤𑁆𑀥𑀸𑀯𑀲𑀸𑀦𑁂 𑀢𑀲𑁆𑀲𑀸𑀦𑀦𑁆𑀢𑀭𑀫𑁂𑀯 𑀢𑀣𑀸𑀕𑀳𑀺𑀢𑀁 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 𑀆𑀭𑀩𑁆𑀪 𑀲𑀯𑀢𑁆𑀣𑀼𑀓𑀁 𑀅𑀯𑀢𑁆𑀣𑀼𑀓𑀫𑁂𑀯 𑀯𑀸 𑀬𑀣𑀸𑀭𑀳𑀁 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀦𑀼𑀲𑀬𑀧𑀭𑀺𑀓𑁆𑀔𑀺𑀢𑁆𑀢𑁂𑀦 𑀢𑀡𑁆𑀳𑀸𑀦𑀼𑀲𑀬𑀫𑀽𑀮𑀓𑁂𑀦 𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦 𑀚𑀦𑀺𑀬𑀫𑀸𑀦𑀁 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑁂𑀳𑀺 𑀧𑀭𑀺𑀕𑁆𑀕𑀬𑁆𑀳𑀫𑀸𑀦𑀁 𑀲𑀳𑀚𑀸𑀢𑀸𑀦𑀫𑀥𑀺𑀝𑁆𑀞𑀸𑀦𑀪𑀸𑀯𑁂𑀦 𑀧𑀼𑀩𑁆𑀩𑀗𑁆𑀕𑀫𑀪𑀽𑀢𑀁 𑀪𑀯𑀦𑁆𑀢𑀭𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀸𑀦𑀯𑀲𑁂𑀦 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀲𑀗𑁆𑀔𑀸𑀢𑀁 𑀫𑀸𑀦𑀲𑀁 𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀫𑀸𑀦𑀫𑁂𑀯 𑀧𑀢𑀺𑀝𑁆𑀞𑀸𑀢𑀺 𑀪𑀯𑀦𑁆𑀢𑀭𑁂.
+
+92\. 𑀫𑀭𑀡𑀸𑀲𑀦𑁆𑀦𑀯𑀻𑀣𑀺𑀬𑀁 𑀧𑀦𑁂𑀢𑁆𑀣 𑀫𑀦𑁆𑀤𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀸𑀦𑀺 𑀧𑀜𑁆𑀘𑁂𑀯 𑀚𑀯𑀦𑀸𑀦𑀺 𑀧𑀸𑀝𑀺𑀓𑀗𑁆𑀔𑀺𑀢𑀩𑁆𑀩𑀸𑀦𑀺, 𑀢𑀲𑁆𑀫𑀸 𑀬𑀤𑀺 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑁂𑀲𑀼 𑀆𑀧𑀸𑀣𑀕𑀢𑁂𑀲𑀼 𑀥𑀭𑀦𑁆𑀢𑁂𑀲𑁆𑀯𑁂𑀯 𑀫𑀭𑀡𑀁 𑀳𑁄𑀢𑀺, 𑀢𑀤𑀸 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀸𑀦𑀫𑁆𑀧𑀺 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑀢𑀸 𑀮𑀩𑁆𑀪𑀢𑀻𑀢𑀺 𑀓𑀢𑁆𑀯𑀸 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀸 𑀙𑀤𑁆𑀯𑀸𑀭𑀕𑁆𑀕𑀳𑀺𑀢𑀁 𑀓𑀫𑁆𑀫𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀕𑀢𑀺𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀜𑁆𑀘 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀫𑀢𑀻𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀉𑀧𑀮𑀩𑁆𑀪𑀢𑀺, 𑀓𑀫𑁆𑀫𑀁 𑀧𑀦 𑀅𑀢𑀻𑀢𑀫𑁂𑀯, 𑀢𑀜𑁆𑀘 𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀕𑁆𑀕𑀳𑀺𑀢𑀁, 𑀢𑀸𑀦𑀺 𑀧𑀦 𑀲𑀩𑁆𑀩𑀸𑀦𑀺𑀧𑀺 𑀧𑀭𑀺𑀢𑁆𑀢𑀥𑀫𑁆𑀫𑀪𑀽𑀢𑀸𑀦𑁂𑀯𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀺.
+
+93\. 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀸 𑀧𑀦 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀪𑀽𑀢𑀁 𑀓𑀫𑁆𑀫𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀫𑁂𑀯𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀳𑁄𑀢𑀺.
+
+94\. 𑀢𑀣𑀸 𑀅𑀭𑀽𑀧𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀸 𑀘 𑀫𑀳𑀕𑁆𑀕𑀢𑀪𑀽𑀢𑀁 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀪𑀽𑀢𑀜𑁆𑀘 𑀓𑀫𑁆𑀫𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀫𑁂𑀯 𑀬𑀣𑀸𑀭𑀳𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀳𑁄𑀢𑀺.
+
+95\. 𑀅𑀲𑀜𑁆𑀜𑀲𑀢𑁆𑀢𑀸𑀦𑀁 𑀧𑀦 𑀚𑀻𑀯𑀺𑀢𑀦𑀯𑀓𑀫𑁂𑀯 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀸𑀯𑁂𑀦 𑀧𑀢𑀺𑀝𑁆𑀞𑀸𑀢𑀺, 𑀢𑀲𑁆𑀫𑀸 𑀢𑁂 𑀭𑀽𑀧𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑀸 𑀦𑀸𑀫.
+
+96\. 𑀅𑀭𑀽𑀧𑀸 𑀅𑀭𑀽𑀧𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑀸.
+
+97\. 𑀲𑁂𑀲𑀸 𑀭𑀽𑀧𑀸𑀭𑀽𑀧𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑀸.
+
+98\. 𑀆𑀭𑀼𑀧𑁆𑀧𑀘𑀼𑀢𑀺𑀬𑀸 𑀳𑁄𑀦𑁆𑀢𑀺, 𑀳𑁂𑀝𑁆𑀞𑀺𑀫𑀸𑀭𑀼𑀧𑁆𑀧𑀯𑀚𑁆𑀚𑀺𑀢𑀸.
+
+𑀧𑀭𑀫𑀸𑀭𑀼𑀧𑁆𑀧𑀲𑀦𑁆𑀥𑀻 𑀘, 𑀢𑀣𑀸 𑀓𑀸𑀫𑀢𑀺𑀳𑁂𑀢𑀼𑀓𑀸.
+
+𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀘𑀼𑀢𑀺𑀬𑀸, 𑀅𑀳𑁂𑀢𑀼𑀭𑀳𑀺𑀢𑀸 𑀲𑀺𑀬𑀼𑀁; 
+𑀲𑀩𑁆𑀩𑀸 𑀓𑀸𑀫𑀢𑀺𑀳𑁂𑀢𑀼𑀫𑁆𑀳𑀸, 𑀓𑀸𑀫𑁂𑀲𑁆𑀯𑁂𑀯 𑀧𑀦𑁂𑀢𑀭𑀸.
+
+*𑀅𑀬𑀫𑁂𑀢𑁆𑀣 𑀘𑀼𑀢𑀺𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑁆𑀓𑀫𑁄.*
+
+99\. 𑀇𑀘𑁆𑀘𑁂𑀯𑀁 𑀕𑀳𑀺𑀢𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑀸𑀦𑀁 𑀧𑀦 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀦𑀺𑀭𑁄𑀥𑀸𑀦𑀦𑁆𑀢𑀭𑀢𑁄 𑀧𑀪𑀼𑀢𑀺 𑀢𑀫𑁂𑀯𑀸𑀭𑀫𑁆𑀫𑀡𑀫𑀸𑀭𑀩𑁆𑀪 𑀢𑀤𑁂𑀯 𑀘𑀺𑀢𑁆𑀢𑀁 𑀬𑀸𑀯 𑀘𑀼𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀸 𑀅𑀲𑀢𑀺 𑀯𑀻𑀣𑀺𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑁂 𑀪𑀯𑀲𑁆𑀲 𑀅𑀗𑁆𑀕𑀪𑀸𑀯𑁂𑀦 𑀪𑀯𑀗𑁆𑀕𑀲𑀦𑁆𑀢𑀢𑀺𑀲𑀗𑁆𑀔𑀸𑀢𑀁 𑀫𑀸𑀦𑀲𑀁 𑀅𑀩𑁆𑀩𑁄𑀘𑁆𑀙𑀺𑀦𑁆𑀦𑀁 𑀦𑀤𑀻𑀲𑁄𑀢𑁄 𑀯𑀺𑀬 𑀧𑀯𑀢𑁆𑀢𑀢𑀺.
+
+100\. 𑀧𑀭𑀺𑀬𑁄𑀲𑀸𑀦𑁂 𑀘 𑀘𑀯𑀦𑀯𑀲𑁂𑀦 𑀘𑀼𑀢𑀺𑀘𑀺𑀢𑁆𑀢𑀁 𑀳𑀼𑀢𑁆𑀯𑀸 𑀦𑀺𑀭𑀼𑀚𑁆𑀛𑀢𑀺.
+
+101\. 𑀢𑀢𑁄 𑀧𑀭𑀜𑁆𑀘 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀸𑀤𑀬𑁄 𑀭𑀣𑀘𑀓𑁆𑀓𑀫𑀺𑀯 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁 𑀏𑀯 𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀸 𑀧𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺.
+
+102\. 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀪𑀯𑀗𑁆𑀕𑀯𑀻𑀣𑀺𑀬𑁄, 𑀘𑀼𑀢𑀺𑀘𑁂𑀳 𑀢𑀣𑀸 𑀪𑀯𑀦𑁆𑀢𑀭𑁂.
+
+𑀧𑀼𑀦 𑀲𑀦𑁆𑀥𑀺 𑀪𑀯𑀗𑁆𑀕𑀫𑀺𑀘𑁆𑀘𑀬𑀁, 𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀢𑀺 𑀘𑀺𑀢𑁆𑀢𑀲𑀦𑁆𑀢𑀢𑀺.
+
+𑀧𑀝𑀺𑀲𑀗𑁆𑀔𑀸𑀬𑀧𑀦𑁂𑀢𑀫𑀤𑁆𑀥𑀼𑀯𑀁, 𑀅𑀥𑀺𑀕𑀦𑁆𑀢𑁆𑀯𑀸 𑀧𑀤𑀫𑀘𑁆𑀘𑀼𑀢𑀁 𑀩𑀼𑀥𑀸; 
+𑀲𑀼𑀲𑀫𑀼𑀘𑁆𑀙𑀺𑀦𑁆𑀦𑀲𑀺𑀦𑁂𑀳𑀩𑀦𑁆𑀥𑀦𑀸, 𑀲𑀫𑀫𑁂𑀲𑁆𑀲𑀦𑁆𑀢𑀺 𑀘𑀺𑀭𑀸𑀬 𑀲𑀼𑀩𑁆𑀩𑀢𑀸.
+
+*𑀇𑀢𑀺 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀢𑁆𑀣𑀲𑀗𑁆𑀕𑀳𑁂 𑀯𑀻𑀣𑀺𑀫𑀼𑀢𑁆𑀢𑀲𑀗𑁆𑀕𑀳𑀯𑀺𑀪𑀸𑀕𑁄 𑀦𑀸𑀫*
+
+*𑀧𑀜𑁆𑀘𑀫𑁄 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁄.*
+</TabItem>
+<TabItem label="Interlinear">
 #### The Sequence of Passing Away and Relinking
 
 100.1 Āyukkhayena kammakkhayena ubhayakkhayena upacchedakakammunā ceti catudhā maraṇuppatti nāma.  
@@ -1588,10 +1453,19 @@ Ends the fifth chapter, entitled the Analysis of the Compendium of the Process-F
 </TabItem>
 </Tabs>
 
+---
+
 ## Sub-Commentary (*Abhidhammatthavibhāvinīṭīkā*)
+
+### Commentary 5.1: Tetrad of Planes (§§ 1–14)
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
+| Section | Topic | Key Commentarial Points |
+| :--- | :--- | :--- |
+| §§ 1–5 | Opening & 11 sense planes | Etymologies of `apāya`, `niraya`, `tiracchāna`, `peta`, `asura`, `manussa`, and the 6 sense-deva heavens |
+| §§ 7–14 | 16 form & 4 formless planes | Distinction of Sutta 4-`jhāna` plane names vs Abhidhamma 5-`jhāna` minds; Pure Abodes restrictions |
+
 1\. Having shown the compendium of cognitive processes up to this point, now beginning to show the compendium of process-free minds, the author says, **"By way of process minds alone..."** and so on. The syntactic construction is: **thus**—in the manner just stated—the compendium called the compendium of ongoing occurrence, from after reconnection up to the end at passing away, has been declared by way of process minds; now immediately after that, the compendium of ongoing occurrence **at reconnection**—at the time of reconnection—and at the time of passing away, which is included by the very mention of reconnection because of its proximity to it, is stated.
 
 #### Commentary on the Tetrad of Planes
@@ -1623,6 +1497,83 @@ Those who are devoted to the Four Great Kings, or who exist in Cātumahārāja, 
 14\. **In the remaining places**: in the remaining places excluding the Pure Abodes, the states of loss, and the non-apperceptive realm, both liberated and non-liberated persons are found.
 
 Here ends the commentary on the tetrad of planes.
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+1\. Ettāvatā vīthisaṅgahaṃ dassetvā idāni vīthimuttasaṅgahaṃ dassetumārabhanto āha **‘‘vīthicittavaseneva’’**ntyādi. **Evaṃ** yathāvuttanayena vīthicittavasena pavattiyaṃ paṭisandhito aparabhāge cutipariyosānaṃ pavattisaṅgaho nāma saṅgaho udīrito, idāni tadanantaraṃ **sandhiyaṃ** paṭisandhikāle, tadāsannatāya taṃgahaṇeneva gahitacutikāle ca pavattisaṅgaho vuccatīti yojanā.
+
+#### Bhūmicatukkavaṇṇanā
+
+3\. Puññasammatā ayā yebhuyyena apagatoti apāyo, soyeva bhūmi bhavanti ettha sattāti **apāyabhūmi**. Anekavidhasampattiadhiṭṭhānatāya sobhanā gantabbato upapajjitabbato gatīti sugati, kāmataṇhāsahacaritā sugati kāmasugati, sāyeva bhūmīti **kāmasugatibhūmi**. Evaṃ sesesupi.
+
+4\. Ayato sukhato niggatoti **nirayo**. Tiro añcitāti tiracchānā, tesaṃ yoni **tiracchānayoni**. Yavanti tāya sattā amissitāpi samānajātitāya missitā viya hontīti **yoni**. Sā pana atthato khandhānaṃ pavattiviseso. Pakaṭṭhena sukhato itā gatāti petā, nijjhāmataṇhikādibhedānaṃ petānaṃ visayo **pettivisayo**. Ettha pana tiracchānayonipettivisayaggahaṇena khandhānaṃyeva gahaṇaṃ tesaṃ tādisassa paricchinnokāsassa abhāvato. Yattha vā te araññapabbatapādādike nibaddhavāsaṃ vasanti, tādisassa ṭhānassa vasena okāsopi gahetabbo. Na suranti issariyakīḷādīhi na dibbantīti **asurā,** petāsurā. Itare pana na surā surappaṭipakkhāti asurā, idha ca petāsurānameva gahaṇaṃ itaresaṃ tāvatiṃsesu gahaṇassa icchitattā. Tathā hi vuttaṃ ācariyena –
+
+‘‘Tāvatiṃsesu devesu, vepacittāsurā gatā’’ti; (Nāma. pari. 438);
+
+5\. Satisūrabhāvabrahmacariyayogyatādiguṇehi ukkaṭṭhamanatāya mano ussannaṃ etesanti **manussā**. Tathā hi paramasatinepakkādippattā buddhādayopi manussabhūtāyeva. Jambudīpavāsino cettha nippariyāyato manussā. Tehi pana samānarūpāditāya saddhiṃ parittadīpavāsīhi itaramahādīpavāsinopi ‘‘manussā’’ti vuccanti. Lokiyā pana ‘‘manuno ādikhattiyassa apaccaṃ puttāti manussā’’ti vadanti. Manussānaṃ nivāsabhūtā bhūmi idha **manussā**. Evaṃ sesesupi.
+
+Catūsu mahārājesu bhatti etesaṃ, catunnaṃ vā mahārājānaṃ nivāsaṭṭhānabhūte cātumahārāje bhavāti **cātumahārājikā**. Māghena māṇavena saddhiṃ tettiṃsa sahapuññakārino ettha nibbattāti taṃsahacaritaṭṭhānaṃ tettiṃsaṃ, tadeva tāvatiṃsaṃ, taṃnivāso etesanti **tāvatiṃsā**ti vadanti. Yasmā pana ‘‘sahassaṃ cātumahārājikānaṃ sahassaṃ tāvatiṃsāna’’nti (a. ni. 3.81) vacanato sesacakkavāḷesupi chakāmāvacaradevalokā atthi, tasmā nāmamattameva etaṃ tassa devalokassāti gahetabbaṃ. Dukkhato yātā apayātāti **yāmā**. Attano sirisampattiyā tusaṃ pītiṃ itā gatāti **tusitā**. Nimmāne rati etesanti **nimmānaratino**. Paranimmitesu bhogesu attano vasaṃ vattentīti **paranimmitavasavattino**.
+
+7\. Mahābrahmānaṃ paricārikattā tesaṃ parisati bhavāti **brahmapārisajjā**. Tesaṃ purohitaṭṭhāne ṭhitattā **brahmapurohitā**. Tehi tehi jhānādīhi guṇavisesehi brūhitā parivuddhāti brahmāno, vaṇṇavantatāya ceva dīghāyukatādīhi ca brahmapārisajjādīhi mahantā brahmānoti **mahābrahmāno**. Tayopete paṇītaratanapabhāvabhāsitasamānatalavāsino.
+
+8\. Uparimehi parittā ābhā etesanti **parittābhā**. Appamāṇā ābhā etesanti **appamāṇābhā**. Valāhakato vijju viya ito cito ca ābhā sarati nissarati etesaṃ sappītikajjhānanibbattakkhandhasantānattāti **ābhassarā**. Daṇḍadīpikāya vā acci viya etesaṃ sarīrato ābhā chijjitvā chijjitvā patantī viya sarati nissaratīti **ābhassarā**. Yathāvuttāya vā pabhāya ābhāsanasīlāti **ābhassarā**. Etepi tayo paṇītaratanapabhāvabhāsitekatalavāsino.
+
+9\. Subhāti ekagghanā acalā sarīrābhā vuccati, sā uparibrahmehi parittā etesanti **parittasubhā**. Appamāṇā subhā etesanti **appamāṇasubhā**. Pabhāsamudayasaṅkhātehi subhehi kiṇṇā ākiṇṇāti **subhakiṇhā**. ‘‘Subhākiṇṇā’’ti ca vattabbe ā-saddassa rassattaṃ, antimaṇa-kārassa ca ha-kāraṃ katvā ‘‘subhakiṇhā’’ti vuttaṃ. Etepi paṇītaratanapabhāvabhāsitekatalavāsino.
+
+10\. Jhānappabhāvanibbattaṃ vipulaṃ phalametesanti **vehapphalā**. Saññāvirāgabhāvanānibbattarūpasantatimattattā natthi saññā, taṃmukhena vuttāvasesā arūpakkhandhā ca etesanti asaññā. Teyeva sattāti **asaññasattā**. Etepi paṇītaratanapabhāvabhāsitekatalavāsino. Suddhānaṃ anāgāmiarahantānameva āvāsāti suddhāvāsā. Anunayapaṭighābhāvato vā suddho āvāso etesanti suddhāvāsā, tesaṃ nivāsabhūmipi **suddhāvāsā**.
+
+11\. Imesu pana paṭhamatalavāsino appakena kālena attano ṭhānaṃ na vijahantīti **avihā**. Dutiyatalavāsino na kenaci tappantīti **atappā**. Tatiyatalavāsino paramasundararūpattā sukhena dissantīti **sudassā**. Catutthatalavāsino suparisuddhadassanattā sukhena passantīti **sudassino**. Pañcamatalavāsino pana ukkaṭṭhasampattikattā natthi etesaṃ kaniṭṭhabhāvoti **akaniṭṭhā**.
+
+12\. Ākāsānañcāyatane pavattā paṭhamāruppavipākabhūtacatukkhandhā eva, tehi paricchinnaokāso vā **ākāsānañcāyatanabhūmi**. Evaṃ sesesupi.
+
+13\. Puthujjanā, sotāpannā ca sakadāgāmino cāpi puggalā suddhāvāsesu sabbathā na labbhantīti sambandho. Puthujjanādīnañca paṭikkhepena anāgāmiarahantānameva tattha lābho vutto hoti.
+
+14\. **Sesaṭṭhānesū**ti suddhāvāsaapāyaasaññivajjitesu sesaṭṭhānesu ariyā, anariyāpi ca labbhanti.
+
+*Bhūmicatukkavaṇṇanā niṭṭhitā.*
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+1\. 𑀏𑀢𑁆𑀢𑀸𑀯𑀢𑀸 𑀯𑀻𑀣𑀺𑀲𑀗𑁆𑀕𑀳𑀁 𑀤𑀲𑁆𑀲𑁂𑀢𑁆𑀯𑀸 𑀇𑀤𑀸𑀦𑀺 𑀯𑀻𑀣𑀺𑀫𑀼𑀢𑁆𑀢𑀲𑀗𑁆𑀕𑀳𑀁 𑀤𑀲𑁆𑀲𑁂𑀢𑀼𑀫𑀸𑀭𑀪𑀦𑁆𑀢𑁄 𑀆𑀳 **‘‘𑀯𑀻𑀣𑀺𑀘𑀺𑀢𑁆𑀢𑀯𑀲𑁂𑀦𑁂𑀯’’**𑀦𑁆𑀢𑁆𑀬𑀸𑀤𑀺. **𑀏𑀯𑀁** 𑀬𑀣𑀸𑀯𑀼𑀢𑁆𑀢𑀦𑀬𑁂𑀦 𑀯𑀻𑀣𑀺𑀘𑀺𑀢𑁆𑀢𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀢𑁄 𑀅𑀧𑀭𑀪𑀸𑀕𑁂 𑀘𑀼𑀢𑀺𑀧𑀭𑀺𑀬𑁄𑀲𑀸𑀦𑀁 𑀧𑀯𑀢𑁆𑀢𑀺𑀲𑀗𑁆𑀕𑀳𑁄 𑀦𑀸𑀫 𑀲𑀗𑁆𑀕𑀳𑁄 𑀉𑀤𑀻𑀭𑀺𑀢𑁄, 𑀇𑀤𑀸𑀦𑀺 𑀢𑀤𑀦𑀦𑁆𑀢𑀭𑀁 **𑀲𑀦𑁆𑀥𑀺𑀬𑀁** 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑀸𑀮𑁂, 𑀢𑀤𑀸𑀲𑀦𑁆𑀦𑀢𑀸𑀬 𑀢𑀁𑀕𑀳𑀡𑁂𑀦𑁂𑀯 𑀕𑀳𑀺𑀢𑀘𑀼𑀢𑀺𑀓𑀸𑀮𑁂 𑀘 𑀧𑀯𑀢𑁆𑀢𑀺𑀲𑀗𑁆𑀕𑀳𑁄 𑀯𑀼𑀘𑁆𑀘𑀢𑀻𑀢𑀺 𑀬𑁄𑀚𑀦𑀸.
+
+#### 𑀪𑀽𑀫𑀺𑀘𑀢𑀼𑀓𑁆𑀓𑀯𑀡𑁆𑀡𑀦𑀸
+
+3\. 𑀧𑀼𑀜𑁆𑀜𑀲𑀫𑁆𑀫𑀢𑀸 𑀅𑀬𑀸 𑀬𑁂𑀪𑀼𑀬𑁆𑀬𑁂𑀦 𑀅𑀧𑀕𑀢𑁄𑀢𑀺 𑀅𑀧𑀸𑀬𑁄, 𑀲𑁄𑀬𑁂𑀯 𑀪𑀽𑀫𑀺 𑀪𑀯𑀦𑁆𑀢𑀺 𑀏𑀢𑁆𑀣 𑀲𑀢𑁆𑀢𑀸𑀢𑀺 **𑀅𑀧𑀸𑀬𑀪𑀽𑀫𑀺**. 𑀅𑀦𑁂𑀓𑀯𑀺𑀥𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀺𑀅𑀥𑀺𑀝𑁆𑀞𑀸𑀦𑀢𑀸𑀬 𑀲𑁄𑀪𑀦𑀸 𑀕𑀦𑁆𑀢𑀩𑁆𑀩𑀢𑁄 𑀉𑀧𑀧𑀚𑁆𑀚𑀺𑀢𑀩𑁆𑀩𑀢𑁄 𑀕𑀢𑀻𑀢𑀺 𑀲𑀼𑀕𑀢𑀺, 𑀓𑀸𑀫𑀢𑀡𑁆𑀳𑀸𑀲𑀳𑀘𑀭𑀺𑀢𑀸 𑀲𑀼𑀕𑀢𑀺 𑀓𑀸𑀫𑀲𑀼𑀕𑀢𑀺, 𑀲𑀸𑀬𑁂𑀯 𑀪𑀽𑀫𑀻𑀢𑀺 **𑀓𑀸𑀫𑀲𑀼𑀕𑀢𑀺𑀪𑀽𑀫𑀺**. 𑀏𑀯𑀁 𑀲𑁂𑀲𑁂𑀲𑀼𑀧𑀺.
+
+4\. 𑀅𑀬𑀢𑁄 𑀲𑀼𑀔𑀢𑁄 𑀦𑀺𑀕𑁆𑀕𑀢𑁄𑀢𑀺 **𑀦𑀺𑀭𑀬𑁄**. 𑀢𑀺𑀭𑁄 𑀅𑀜𑁆𑀘𑀺𑀢𑀸𑀢𑀺 𑀢𑀺𑀭𑀘𑁆𑀙𑀸𑀦𑀸, 𑀢𑁂𑀲𑀁 𑀬𑁄𑀦𑀺 **𑀢𑀺𑀭𑀘𑁆𑀙𑀸𑀦𑀬𑁄𑀦𑀺**. 𑀬𑀯𑀦𑁆𑀢𑀺 𑀢𑀸𑀬 𑀲𑀢𑁆𑀢𑀸 𑀅𑀫𑀺𑀲𑁆𑀲𑀺𑀢𑀸𑀧𑀺 𑀲𑀫𑀸𑀦𑀚𑀸𑀢𑀺𑀢𑀸𑀬 𑀫𑀺𑀲𑁆𑀲𑀺𑀢𑀸 𑀯𑀺𑀬 𑀳𑁄𑀦𑁆𑀢𑀻𑀢𑀺 **𑀬𑁄𑀦𑀺**. 𑀲𑀸 𑀧𑀦 𑀅𑀢𑁆𑀣𑀢𑁄 𑀔𑀦𑁆𑀥𑀸𑀦𑀁 𑀧𑀯𑀢𑁆𑀢𑀺𑀯𑀺𑀲𑁂𑀲𑁄. 𑀧𑀓𑀝𑁆𑀞𑁂𑀦 𑀲𑀼𑀔𑀢𑁄 𑀇𑀢𑀸 𑀕𑀢𑀸𑀢𑀺 𑀧𑁂𑀢𑀸, 𑀦𑀺𑀚𑁆𑀛𑀸𑀫𑀢𑀡𑁆𑀳𑀺𑀓𑀸𑀤𑀺𑀪𑁂𑀤𑀸𑀦𑀁 𑀧𑁂𑀢𑀸𑀦𑀁 𑀯𑀺𑀲𑀬𑁄 **𑀧𑁂𑀢𑁆𑀢𑀺𑀯𑀺𑀲𑀬𑁄**. 𑀏𑀢𑁆𑀣 𑀧𑀦 𑀢𑀺𑀭𑀘𑁆𑀙𑀸𑀦𑀬𑁄𑀦𑀺𑀧𑁂𑀢𑁆𑀢𑀺𑀯𑀺𑀲𑀬𑀕𑁆𑀕𑀳𑀡𑁂𑀦 𑀔𑀦𑁆𑀥𑀸𑀦𑀁𑀬𑁂𑀯 𑀕𑀳𑀡𑀁 𑀢𑁂𑀲𑀁 𑀢𑀸𑀤𑀺𑀲𑀲𑁆𑀲 𑀧𑀭𑀺𑀘𑁆𑀙𑀺𑀦𑁆𑀦𑁄𑀓𑀸𑀲𑀲𑁆𑀲 𑀅𑀪𑀸𑀯𑀢𑁄. 𑀬𑀢𑁆𑀣 𑀯𑀸 𑀢𑁂 𑀅𑀭𑀜𑁆𑀜𑀧𑀩𑁆𑀩𑀢𑀧𑀸𑀤𑀸𑀤𑀺𑀓𑁂 𑀦𑀺𑀩𑀤𑁆𑀥𑀯𑀸𑀲𑀁 𑀯𑀲𑀦𑁆𑀢𑀺, 𑀢𑀸𑀤𑀺𑀲𑀲𑁆𑀲 𑀞𑀸𑀦𑀲𑁆𑀲 𑀯𑀲𑁂𑀦 𑀑𑀓𑀸𑀲𑁄𑀧𑀺 𑀕𑀳𑁂𑀢𑀩𑁆𑀩𑁄. 𑀦 𑀲𑀼𑀭𑀦𑁆𑀢𑀺 𑀇𑀲𑁆𑀲𑀭𑀺𑀬𑀓𑀻𑀴𑀸𑀤𑀻𑀳𑀺 𑀦 𑀤𑀺𑀩𑁆𑀩𑀦𑁆𑀢𑀻𑀢𑀺 **𑀅𑀲𑀼𑀭𑀸,** 𑀧𑁂𑀢𑀸𑀲𑀼𑀭𑀸. 𑀇𑀢𑀭𑁂 𑀧𑀦 𑀦 𑀲𑀼𑀭𑀸 𑀲𑀼𑀭𑀧𑁆𑀧𑀝𑀺𑀧𑀓𑁆𑀔𑀸𑀢𑀺 𑀅𑀲𑀼𑀭𑀸, 𑀇𑀥 𑀘 𑀧𑁂𑀢𑀸𑀲𑀼𑀭𑀸𑀦𑀫𑁂𑀯 𑀕𑀳𑀡𑀁 𑀇𑀢𑀭𑁂𑀲𑀁 𑀢𑀸𑀯𑀢𑀺𑀁𑀲𑁂𑀲𑀼 𑀕𑀳𑀡𑀲𑁆𑀲 𑀇𑀘𑁆𑀙𑀺𑀢𑀢𑁆𑀢𑀸. 𑀢𑀣𑀸 𑀳𑀺 𑀯𑀼𑀢𑁆𑀢𑀁 𑀆𑀘𑀭𑀺𑀬𑁂𑀦 –
+
+‘‘𑀢𑀸𑀯𑀢𑀺𑀁𑀲𑁂𑀲𑀼 𑀤𑁂𑀯𑁂𑀲𑀼, 𑀯𑁂𑀧𑀘𑀺𑀢𑁆𑀢𑀸𑀲𑀼𑀭𑀸 𑀕𑀢𑀸’’𑀢𑀺; (𑀦𑀸𑀫. 𑀧𑀭𑀺. 438);
+
+5\. 𑀲𑀢𑀺𑀲𑀽𑀭𑀪𑀸𑀯𑀩𑁆𑀭𑀳𑁆𑀫𑀘𑀭𑀺𑀬𑀬𑁄𑀕𑁆𑀬𑀢𑀸𑀤𑀺𑀕𑀼𑀡𑁂𑀳𑀺 𑀉𑀓𑁆𑀓𑀝𑁆𑀞𑀫𑀦𑀢𑀸𑀬 𑀫𑀦𑁄 𑀉𑀲𑁆𑀲𑀦𑁆𑀦𑀁 𑀏𑀢𑁂𑀲𑀦𑁆𑀢𑀺 **𑀫𑀦𑀼𑀲𑁆𑀲𑀸**. 𑀢𑀣𑀸 𑀳𑀺 𑀧𑀭𑀫𑀲𑀢𑀺𑀦𑁂𑀧𑀓𑁆𑀓𑀸𑀤𑀺𑀧𑁆𑀧𑀢𑁆𑀢𑀸 𑀩𑀼𑀤𑁆𑀥𑀸𑀤𑀬𑁄𑀧𑀺 𑀫𑀦𑀼𑀲𑁆𑀲𑀪𑀽𑀢𑀸𑀬𑁂𑀯. 𑀚𑀫𑁆𑀩𑀼𑀤𑀻𑀧𑀯𑀸𑀲𑀺𑀦𑁄 𑀘𑁂𑀢𑁆𑀣 𑀦𑀺𑀧𑁆𑀧𑀭𑀺𑀬𑀸𑀬𑀢𑁄 𑀫𑀦𑀼𑀲𑁆𑀲𑀸. 𑀢𑁂𑀳𑀺 𑀧𑀦 𑀲𑀫𑀸𑀦𑀭𑀽𑀧𑀸𑀤𑀺𑀢𑀸𑀬 𑀲𑀤𑁆𑀥𑀺𑀁 𑀧𑀭𑀺𑀢𑁆𑀢𑀤𑀻𑀧𑀯𑀸𑀲𑀻𑀳𑀺 𑀇𑀢𑀭𑀫𑀳𑀸𑀤𑀻𑀧𑀯𑀸𑀲𑀺𑀦𑁄𑀧𑀺 ‘‘𑀫𑀦𑀼𑀲𑁆𑀲𑀸’’𑀢𑀺 𑀯𑀼𑀘𑁆𑀘𑀦𑁆𑀢𑀺. 𑀮𑁄𑀓𑀺𑀬𑀸 𑀧𑀦 ‘‘𑀫𑀦𑀼𑀦𑁄 𑀆𑀤𑀺𑀔𑀢𑁆𑀢𑀺𑀬𑀲𑁆𑀲 𑀅𑀧𑀘𑁆𑀘𑀁 𑀧𑀼𑀢𑁆𑀢𑀸𑀢𑀺 𑀫𑀦𑀼𑀲𑁆𑀲𑀸’’𑀢𑀺 𑀯𑀤𑀦𑁆𑀢𑀺. 𑀫𑀦𑀼𑀲𑁆𑀲𑀸𑀦𑀁 𑀦𑀺𑀯𑀸𑀲𑀪𑀽𑀢𑀸 𑀪𑀽𑀫𑀺 𑀇𑀥 **𑀫𑀦𑀼𑀲𑁆𑀲𑀸**. 𑀏𑀯𑀁 𑀲𑁂𑀲𑁂𑀲𑀼𑀧𑀺.
+
+𑀘𑀢𑀽𑀲𑀼 𑀫𑀳𑀸𑀭𑀸𑀚𑁂𑀲𑀼 𑀪𑀢𑁆𑀢𑀺 𑀏𑀢𑁂𑀲𑀁, 𑀘𑀢𑀼𑀦𑁆𑀦𑀁 𑀯𑀸 𑀫𑀳𑀸𑀭𑀸𑀚𑀸𑀦𑀁 𑀦𑀺𑀯𑀸𑀲𑀝𑁆𑀞𑀸𑀦𑀪𑀽𑀢𑁂 𑀘𑀸𑀢𑀼𑀫𑀳𑀸𑀭𑀸𑀚𑁂 𑀪𑀯𑀸𑀢𑀺 **𑀘𑀸𑀢𑀼𑀫𑀳𑀸𑀭𑀸𑀚𑀺𑀓𑀸**. 𑀫𑀸𑀖𑁂𑀦 𑀫𑀸𑀡𑀯𑁂𑀦 𑀲𑀤𑁆𑀥𑀺𑀁 𑀢𑁂𑀢𑁆𑀢𑀺𑀁𑀲 𑀲𑀳𑀧𑀼𑀜𑁆𑀜𑀓𑀸𑀭𑀺𑀦𑁄 𑀏𑀢𑁆𑀣 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀸𑀢𑀺 𑀢𑀁𑀲𑀳𑀘𑀭𑀺𑀢𑀝𑁆𑀞𑀸𑀦𑀁 𑀢𑁂𑀢𑁆𑀢𑀺𑀁𑀲𑀁, 𑀢𑀤𑁂𑀯 𑀢𑀸𑀯𑀢𑀺𑀁𑀲𑀁, 𑀢𑀁𑀦𑀺𑀯𑀸𑀲𑁄 𑀏𑀢𑁂𑀲𑀦𑁆𑀢𑀺 **𑀢𑀸𑀯𑀢𑀺𑀁𑀲𑀸**𑀢𑀺 𑀯𑀤𑀦𑁆𑀢𑀺. 𑀬𑀲𑁆𑀫𑀸 𑀧𑀦 ‘‘𑀲𑀳𑀲𑁆𑀲𑀁 𑀘𑀸𑀢𑀼𑀫𑀳𑀸𑀭𑀸𑀚𑀺𑀓𑀸𑀦𑀁 𑀲𑀳𑀲𑁆𑀲𑀁 𑀢𑀸𑀯𑀢𑀺𑀁𑀲𑀸𑀦’’𑀦𑁆𑀢𑀺 (𑀅. 𑀦𑀺. 3.81) 𑀯𑀘𑀦𑀢𑁄 𑀲𑁂𑀲𑀘𑀓𑁆𑀓𑀯𑀸𑀴𑁂𑀲𑀼𑀧𑀺 𑀙𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀤𑁂𑀯𑀮𑁄𑀓𑀸 𑀅𑀢𑁆𑀣𑀺, 𑀢𑀲𑁆𑀫𑀸 𑀦𑀸𑀫𑀫𑀢𑁆𑀢𑀫𑁂𑀯 𑀏𑀢𑀁 𑀢𑀲𑁆𑀲 𑀤𑁂𑀯𑀮𑁄𑀓𑀲𑁆𑀲𑀸𑀢𑀺 𑀕𑀳𑁂𑀢𑀩𑁆𑀩𑀁. 𑀤𑀼𑀓𑁆𑀔𑀢𑁄 𑀬𑀸𑀢𑀸 𑀅𑀧𑀬𑀸𑀢𑀸𑀢𑀺 **𑀬𑀸𑀫𑀸**. 𑀅𑀢𑁆𑀢𑀦𑁄 𑀲𑀺𑀭𑀺𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀢𑀼𑀲𑀁 𑀧𑀻𑀢𑀺𑀁 𑀇𑀢𑀸 𑀕𑀢𑀸𑀢𑀺 **𑀢𑀼𑀲𑀺𑀢𑀸**. 𑀦𑀺𑀫𑁆𑀫𑀸𑀦𑁂 𑀭𑀢𑀺 𑀏𑀢𑁂𑀲𑀦𑁆𑀢𑀺 **𑀦𑀺𑀫𑁆𑀫𑀸𑀦𑀭𑀢𑀺𑀦𑁄**. 𑀧𑀭𑀦𑀺𑀫𑁆𑀫𑀺𑀢𑁂𑀲𑀼 𑀪𑁄𑀕𑁂𑀲𑀼 𑀅𑀢𑁆𑀢𑀦𑁄 𑀯𑀲𑀁 𑀯𑀢𑁆𑀢𑁂𑀦𑁆𑀢𑀻𑀢𑀺 **𑀧𑀭𑀦𑀺𑀫𑁆𑀫𑀺𑀢𑀯𑀲𑀯𑀢𑁆𑀢𑀺𑀦𑁄**.
+
+7\. 𑀫𑀳𑀸𑀩𑁆𑀭𑀳𑁆𑀫𑀸𑀦𑀁 𑀧𑀭𑀺𑀘𑀸𑀭𑀺𑀓𑀢𑁆𑀢𑀸 𑀢𑁂𑀲𑀁 𑀧𑀭𑀺𑀲𑀢𑀺 𑀪𑀯𑀸𑀢𑀺 **𑀩𑁆𑀭𑀳𑁆𑀫𑀧𑀸𑀭𑀺𑀲𑀚𑁆𑀚𑀸**. 𑀢𑁂𑀲𑀁 𑀧𑀼𑀭𑁄𑀳𑀺𑀢𑀝𑁆𑀞𑀸𑀦𑁂 𑀞𑀺𑀢𑀢𑁆𑀢𑀸 **𑀩𑁆𑀭𑀳𑁆𑀫𑀧𑀼𑀭𑁄𑀳𑀺𑀢𑀸**. 𑀢𑁂𑀳𑀺 𑀢𑁂𑀳𑀺 𑀛𑀸𑀦𑀸𑀤𑀻𑀳𑀺 𑀕𑀼𑀡𑀯𑀺𑀲𑁂𑀲𑁂𑀳𑀺 𑀩𑁆𑀭𑀽𑀳𑀺𑀢𑀸 𑀧𑀭𑀺𑀯𑀼𑀤𑁆𑀥𑀸𑀢𑀺 𑀩𑁆𑀭𑀳𑁆𑀫𑀸𑀦𑁄, 𑀯𑀡𑁆𑀡𑀯𑀦𑁆𑀢𑀢𑀸𑀬 𑀘𑁂𑀯 𑀤𑀻𑀖𑀸𑀬𑀼𑀓𑀢𑀸𑀤𑀻𑀳𑀺 𑀘 𑀩𑁆𑀭𑀳𑁆𑀫𑀧𑀸𑀭𑀺𑀲𑀚𑁆𑀚𑀸𑀤𑀻𑀳𑀺 𑀫𑀳𑀦𑁆𑀢𑀸 𑀩𑁆𑀭𑀳𑁆𑀫𑀸𑀦𑁄𑀢𑀺 **𑀫𑀳𑀸𑀩𑁆𑀭𑀳𑁆𑀫𑀸𑀦𑁄**. 𑀢𑀬𑁄𑀧𑁂𑀢𑁂 𑀧𑀡𑀻𑀢𑀭𑀢𑀦𑀧𑀪𑀸𑀯𑀪𑀸𑀲𑀺𑀢𑀲𑀫𑀸𑀦𑀢𑀮𑀯𑀸𑀲𑀺𑀦𑁄.
+
+8\. 𑀉𑀧𑀭𑀺𑀫𑁂𑀳𑀺 𑀧𑀭𑀺𑀢𑁆𑀢𑀸 𑀆𑀪𑀸 𑀏𑀢𑁂𑀲𑀦𑁆𑀢𑀺 **𑀧𑀭𑀺𑀢𑁆𑀢𑀸𑀪𑀸**. 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀸 𑀆𑀪𑀸 𑀏𑀢𑁂𑀲𑀦𑁆𑀢𑀺 **𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀸𑀪𑀸**. 𑀯𑀮𑀸𑀳𑀓𑀢𑁄 𑀯𑀺𑀚𑁆𑀚𑀼 𑀯𑀺𑀬 𑀇𑀢𑁄 𑀘𑀺𑀢𑁄 𑀘 𑀆𑀪𑀸 𑀲𑀭𑀢𑀺 𑀦𑀺𑀲𑁆𑀲𑀭𑀢𑀺 𑀏𑀢𑁂𑀲𑀁 𑀲𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀚𑁆𑀛𑀸𑀦𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀓𑁆𑀔𑀦𑁆𑀥𑀲𑀦𑁆𑀢𑀸𑀦𑀢𑁆𑀢𑀸𑀢𑀺 **𑀆𑀪𑀲𑁆𑀲𑀭𑀸**. 𑀤𑀡𑁆𑀟𑀤𑀻𑀧𑀺𑀓𑀸𑀬 𑀯𑀸 𑀅𑀘𑁆𑀘𑀺 𑀯𑀺𑀬 𑀏𑀢𑁂𑀲𑀁 𑀲𑀭𑀻𑀭𑀢𑁄 𑀆𑀪𑀸 𑀙𑀺𑀚𑁆𑀚𑀺𑀢𑁆𑀯𑀸 𑀙𑀺𑀚𑁆𑀚𑀺𑀢𑁆𑀯𑀸 𑀧𑀢𑀦𑁆𑀢𑀻 𑀯𑀺𑀬 𑀲𑀭𑀢𑀺 𑀦𑀺𑀲𑁆𑀲𑀭𑀢𑀻𑀢𑀺 **𑀆𑀪𑀲𑁆𑀲𑀭𑀸**. 𑀬𑀣𑀸𑀯𑀼𑀢𑁆𑀢𑀸𑀬 𑀯𑀸 𑀧𑀪𑀸𑀬 𑀆𑀪𑀸𑀲𑀦𑀲𑀻𑀮𑀸𑀢𑀺 **𑀆𑀪𑀲𑁆𑀲𑀭𑀸**. 𑀏𑀢𑁂𑀧𑀺 𑀢𑀬𑁄 𑀧𑀡𑀻𑀢𑀭𑀢𑀦𑀧𑀪𑀸𑀯𑀪𑀸𑀲𑀺𑀢𑁂𑀓𑀢𑀮𑀯𑀸𑀲𑀺𑀦𑁄.
+
+9\. 𑀲𑀼𑀪𑀸𑀢𑀺 𑀏𑀓𑀕𑁆𑀖𑀦𑀸 𑀅𑀘𑀮𑀸 𑀲𑀭𑀻𑀭𑀸𑀪𑀸 𑀯𑀼𑀘𑁆𑀘𑀢𑀺, 𑀲𑀸 𑀉𑀧𑀭𑀺𑀩𑁆𑀭𑀳𑁆𑀫𑁂𑀳𑀺 𑀧𑀭𑀺𑀢𑁆𑀢𑀸 𑀏𑀢𑁂𑀲𑀦𑁆𑀢𑀺 **𑀧𑀭𑀺𑀢𑁆𑀢𑀲𑀼𑀪𑀸**. 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀸 𑀲𑀼𑀪𑀸 𑀏𑀢𑁂𑀲𑀦𑁆𑀢𑀺 **𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀲𑀼𑀪𑀸**. 𑀧𑀪𑀸𑀲𑀫𑀼𑀤𑀬𑀲𑀗𑁆𑀔𑀸𑀢𑁂𑀳𑀺 𑀲𑀼𑀪𑁂𑀳𑀺 𑀓𑀺𑀡𑁆𑀡𑀸 𑀆𑀓𑀺𑀡𑁆𑀡𑀸𑀢𑀺 **𑀲𑀼𑀪𑀓𑀺𑀡𑁆𑀳𑀸**. ‘‘𑀲𑀼𑀪𑀸𑀓𑀺𑀡𑁆𑀡𑀸’’𑀢𑀺 𑀘 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑁂 𑀆-𑀲𑀤𑁆𑀤𑀲𑁆𑀲 𑀭𑀲𑁆𑀲𑀢𑁆𑀢𑀁, 𑀅𑀦𑁆𑀢𑀺𑀫𑀡-𑀓𑀸𑀭𑀲𑁆𑀲 𑀘 𑀳-𑀓𑀸𑀭𑀁 𑀓𑀢𑁆𑀯𑀸 ‘‘𑀲𑀼𑀪𑀓𑀺𑀡𑁆𑀳𑀸’’𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁. 𑀏𑀢𑁂𑀧𑀺 𑀧𑀡𑀻𑀢𑀭𑀢𑀦𑀧𑀪𑀸𑀯𑀪𑀸𑀲𑀺𑀢𑁂𑀓𑀢𑀮𑀯𑀸𑀲𑀺𑀦𑁄.
+
+10\. 𑀛𑀸𑀦𑀧𑁆𑀧𑀪𑀸𑀯𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀁 𑀯𑀺𑀧𑀼𑀮𑀁 𑀨𑀮𑀫𑁂𑀢𑁂𑀲𑀦𑁆𑀢𑀺 **𑀯𑁂𑀳𑀧𑁆𑀨𑀮𑀸**. 𑀲𑀜𑁆𑀜𑀸𑀯𑀺𑀭𑀸𑀕𑀪𑀸𑀯𑀦𑀸𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀭𑀽𑀧𑀲𑀦𑁆𑀢𑀢𑀺𑀫𑀢𑁆𑀢𑀢𑁆𑀢𑀸 𑀦𑀢𑁆𑀣𑀺 𑀲𑀜𑁆𑀜𑀸, 𑀢𑀁𑀫𑀼𑀔𑁂𑀦 𑀯𑀼𑀢𑁆𑀢𑀸𑀯𑀲𑁂𑀲𑀸 𑀅𑀭𑀽𑀧𑀓𑁆𑀔𑀦𑁆𑀥𑀸 𑀘 𑀏𑀢𑁂𑀲𑀦𑁆𑀢𑀺 𑀅𑀲𑀜𑁆𑀜𑀸. 𑀢𑁂𑀬𑁂𑀯 𑀲𑀢𑁆𑀢𑀸𑀢𑀺 **𑀅𑀲𑀜𑁆𑀜𑀲𑀢𑁆𑀢𑀸**. 𑀏𑀢𑁂𑀧𑀺 𑀧𑀡𑀻𑀢𑀭𑀢𑀦𑀧𑀪𑀸𑀯𑀪𑀸𑀲𑀺𑀢𑁂𑀓𑀢𑀮𑀯𑀸𑀲𑀺𑀦𑁄. 𑀲𑀼𑀤𑁆𑀥𑀸𑀦𑀁 𑀅𑀦𑀸𑀕𑀸𑀫𑀺𑀅𑀭𑀳𑀦𑁆𑀢𑀸𑀦𑀫𑁂𑀯 𑀆𑀯𑀸𑀲𑀸𑀢𑀺 𑀲𑀼𑀤𑁆𑀥𑀸𑀯𑀸𑀲𑀸. 𑀅𑀦𑀼𑀦𑀬𑀧𑀝𑀺𑀖𑀸𑀪𑀸𑀯𑀢𑁄 𑀯𑀸 𑀲𑀼𑀤𑁆𑀥𑁄 𑀆𑀯𑀸𑀲𑁄 𑀏𑀢𑁂𑀲𑀦𑁆𑀢𑀺 𑀲𑀼𑀤𑁆𑀥𑀸𑀯𑀸𑀲𑀸, 𑀢𑁂𑀲𑀁 𑀦𑀺𑀯𑀸𑀲𑀪𑀽𑀫𑀺𑀧𑀺 **𑀲𑀼𑀤𑁆𑀥𑀸𑀯𑀸𑀲𑀸**.
+
+11\. 𑀇𑀫𑁂𑀲𑀼 𑀧𑀦 𑀧𑀞𑀫𑀢𑀮𑀯𑀸𑀲𑀺𑀦𑁄 𑀅𑀧𑁆𑀧𑀓𑁂𑀦 𑀓𑀸𑀮𑁂𑀦 𑀅𑀢𑁆𑀢𑀦𑁄 𑀞𑀸𑀦𑀁 𑀦 𑀯𑀺𑀚𑀳𑀦𑁆𑀢𑀻𑀢𑀺 **𑀅𑀯𑀺𑀳𑀸**. 𑀤𑀼𑀢𑀺𑀬𑀢𑀮𑀯𑀸𑀲𑀺𑀦𑁄 𑀦 𑀓𑁂𑀦𑀘𑀺 𑀢𑀧𑁆𑀧𑀦𑁆𑀢𑀻𑀢𑀺 **𑀅𑀢𑀧𑁆𑀧𑀸**. 𑀢𑀢𑀺𑀬𑀢𑀮𑀯𑀸𑀲𑀺𑀦𑁄 𑀧𑀭𑀫𑀲𑀼𑀦𑁆𑀤𑀭𑀭𑀽𑀧𑀢𑁆𑀢𑀸 𑀲𑀼𑀔𑁂𑀦 𑀤𑀺𑀲𑁆𑀲𑀦𑁆𑀢𑀻𑀢𑀺 **𑀲𑀼𑀤𑀲𑁆𑀲𑀸**. 𑀘𑀢𑀼𑀢𑁆𑀣𑀢𑀮𑀯𑀸𑀲𑀺𑀦𑁄 𑀲𑀼𑀧𑀭𑀺𑀲𑀼𑀤𑁆𑀥𑀤𑀲𑁆𑀲𑀦𑀢𑁆𑀢𑀸 𑀲𑀼𑀔𑁂𑀦 𑀧𑀲𑁆𑀲𑀦𑁆𑀢𑀻𑀢𑀺 **𑀲𑀼𑀤𑀲𑁆𑀲𑀺𑀦𑁄**. 𑀧𑀜𑁆𑀘𑀫𑀢𑀮𑀯𑀸𑀲𑀺𑀦𑁄 𑀧𑀦 𑀉𑀓𑁆𑀓𑀝𑁆𑀞𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀺𑀓𑀢𑁆𑀢𑀸 𑀦𑀢𑁆𑀣𑀺 𑀏𑀢𑁂𑀲𑀁 𑀓𑀦𑀺𑀝𑁆𑀞𑀪𑀸𑀯𑁄𑀢𑀺 **𑀅𑀓𑀦𑀺𑀝𑁆𑀞𑀸**.
+
+12\. 𑀆𑀓𑀸𑀲𑀸𑀦𑀜𑁆𑀘𑀸𑀬𑀢𑀦𑁂 𑀧𑀯𑀢𑁆𑀢𑀸 𑀧𑀞𑀫𑀸𑀭𑀼𑀧𑁆𑀧𑀯𑀺𑀧𑀸𑀓𑀪𑀽𑀢𑀘𑀢𑀼𑀓𑁆𑀔𑀦𑁆𑀥𑀸 𑀏𑀯, 𑀢𑁂𑀳𑀺 𑀧𑀭𑀺𑀘𑁆𑀙𑀺𑀦𑁆𑀦𑀑𑀓𑀸𑀲𑁄 𑀯𑀸 **𑀆𑀓𑀸𑀲𑀸𑀦𑀜𑁆𑀘𑀸𑀬𑀢𑀦𑀪𑀽𑀫𑀺**. 𑀏𑀯𑀁 𑀲𑁂𑀲𑁂𑀲𑀼𑀧𑀺.
+
+13\. 𑀧𑀼𑀣𑀼𑀚𑁆𑀚𑀦𑀸, 𑀲𑁄𑀢𑀸𑀧𑀦𑁆𑀦𑀸 𑀘 𑀲𑀓𑀤𑀸𑀕𑀸𑀫𑀺𑀦𑁄 𑀘𑀸𑀧𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑀸 𑀲𑀼𑀤𑁆𑀥𑀸𑀯𑀸𑀲𑁂𑀲𑀼 𑀲𑀩𑁆𑀩𑀣𑀸 𑀦 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀻𑀢𑀺 𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑁄. 𑀧𑀼𑀣𑀼𑀚𑁆𑀚𑀦𑀸𑀤𑀻𑀦𑀜𑁆𑀘 𑀧𑀝𑀺𑀓𑁆𑀔𑁂𑀧𑁂𑀦 𑀅𑀦𑀸𑀕𑀸𑀫𑀺𑀅𑀭𑀳𑀦𑁆𑀢𑀸𑀦𑀫𑁂𑀯 𑀢𑀢𑁆𑀣 𑀮𑀸𑀪𑁄 𑀯𑀼𑀢𑁆𑀢𑁄 𑀳𑁄𑀢𑀺.
+
+14\. **𑀲𑁂𑀲𑀝𑁆𑀞𑀸𑀦𑁂𑀲𑀽**𑀢𑀺 𑀲𑀼𑀤𑁆𑀥𑀸𑀯𑀸𑀲𑀅𑀧𑀸𑀬𑀅𑀲𑀜𑁆𑀜𑀺𑀯𑀚𑁆𑀚𑀺𑀢𑁂𑀲𑀼 𑀲𑁂𑀲𑀝𑁆𑀞𑀸𑀦𑁂𑀲𑀼 𑀅𑀭𑀺𑀬𑀸, 𑀅𑀦𑀭𑀺𑀬𑀸𑀧𑀺 𑀘 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀺.
+
+*𑀪𑀽𑀫𑀺𑀘𑀢𑀼𑀓𑁆𑀓𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+</TabItem>
+</Tabs>
+
+### Commentary 5.2: Tetrad of Relinking (§§ 16–49)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+| Section | Topic | Key Commentarial Points |
+| :--- | :--- | :--- |
+| §§ 16–25 | Sense-sphere relinking & lifespans | Calculation of divine years into human years (`9M` to `9.216B`); `paṭisandhi` in blind-from-birth humans |
+| §§ 29–49 | Form, non-apperceptive & formless relinkings | Lifespans in aeons (`⅓` to `84,000`); unity of relinking, `bhavaṅga`, and `cuti` |
 
 #### Commentary on the Tetrad of Reconnections
 
@@ -1659,6 +1610,110 @@ Therefore, because none of the three first mental-disposition levels survives un
 49\. **Just one**: identical in plane, birth-class, associated `dhamma`s (phenomena / mental constructions), and prompting. **In a single birth**: in a single existence.
 
 Here ends the commentary on the tetrad of reconnections.
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### Paṭisandhicatukkavaṇṇanā
+
+16\. **Okkantikkhaṇe**ti paṭisandhikkhaṇe.
+
+17\. Jātiyā andho **jaccandho**. Kiñcāpi jātikkhaṇe aṇḍajajalābujā sabbepi acakkhukāva. Tathāpi cakkhādiuppajjanārahakālepi cakkhuppattivibandhakakammappaṭibāhitasāmatthiyena dinnapaṭisandhinā, itarenapi vā kammena anuppādetabbacakkhuko satto **jaccandho** nāma. Apare pana ‘‘jaccandhoti pasūtiyaṃyeva andho, mātukucchiyaṃ andho hutvā nikkhantoti attho, tena duhetukatihetukānaṃ mātukucchiyaṃ cakkhussa avipajjanaṃ siddha’’nti vadanti. **Jaccandhādīna**nti ettha **ādi**ggahaṇena jaccabadhirajaccamūgajaccajaḷajaccummattakapaṇḍakaubhatobyañjanakanapuṃsakamammādīnaṃ saṅgaho. Apare pana ‘‘ekacce ahetukapaṭisandhikā avikalindriyā hutvā thokaṃ vicāraṇapakatikā honti, tādisānampi ādisaddena saṅgaho’’ti vadanti. Bhummadeve sitā nissitā taggatikattāti **bhummassitā**. Sukhasamussayato vinipātāti **vinipātikā**.
+
+18\. **Sabbatthāpi kāmasugatiya**nti devamanussavasena sattavidhāyapi kāmasugatiyaṃ.
+
+21\. **Tesū**ti yathāvuttapaṭisandhiyuttesu puggalesu, apāyādīsu vā. **Āyuppamāṇagaṇanāya niyamo natthi** kesañci cirāyukattā, kesañci ciratarāyukattā ca. Tathācāhu –
+
+‘‘Āpāyikamanussāyu- 
+Paricchedo na vijjati; 
+Tathā hi kālo mandhātā, 
+Yakkhā keci cirāyuno’’ti. –
+
+Apāyesu hi kammameva pamāṇaṃ, tattha nibbattānaṃ yāva kammaṃ nakhīyati. Tāva cavanābhāvato, tathā bhummadevānaṃ. Tesupi hi nibbattā keci sattāhādikālaṃ tiṭṭhanti, keci kappamattampi, tathā manussānampi kadāci tesampi asaṅkhyeyyāyukattā kadāci dasavassāyukattā. ‘‘Yo ciraṃ jīvati, so vassasataṃ jīvati, appaṃ vā bhiyyo (dī. ni. 2.7; saṃ. ni. 1.145; a. ni. 7.74), dutiyaṃ vassasataṃ na pāpuṇātī’’ti idaṃ pana ajjatanakālike sandhāya vuttaṃ.
+
+22\. **Dibbāni pañcavassasatānī**ti manussānaṃ paññāsa vassāni ekadinaṃ, tadanurūpato māsasaṃvacchare paricchinditvā dibbappamāṇāni pañcavassasatāni āyuppamāṇaṃ hoti. Vuttampi cetaṃ –
+
+‘‘Yāni paññāsa vassāni, manussānaṃ dino tahiṃ; 
+Tiṃsarattidivo māso, māsā dvādasa saṃvaccharaṃ; 
+Tena saṃvaccharenāyu, dibbaṃ pañcasataṃ mata’’nti.
+
+**Manussagaṇanāyā**ti manussānaṃ saṃvaccharagaṇanāya. **Tato catugguṇa**nti cātumahārājikānaṃ paññāsamānussakavassaparimitaṃ divasaṃ, dibbāni ca pañcavassasatāni diguṇaṃ katvā dibbavassasahassāni tāvatiṃsānaṃ sambhavatīti evaṃ divasasaṃvaccharadiguṇavasena catugguṇaṃ, taṃ pana dibbagaṇanāya vassasahassaṃ, manussagaṇanāya saṭṭhivassasatasahassādhikatikoṭippamāṇaṃ hoti. **Tato catugguṇaṃ yāmāna**nti tāvatiṃsānamāyuppamāṇato vuttanayena catugguṇaṃ, dibbagaṇanāya dvisahassaṃ, manussagaṇanāya cattālīsavassasatasahassādhikā cuddasa vassakoṭiyo honti. **Tato catugguṇaṃ tusitāna**nti dibbāni cattāri vassasahassāni, manussagaṇanāya saṭṭhivassasatasahassādhikā sattapaññāsa vassakoṭiyo. **Tato catugguṇaṃ nimmānaratīna**nti dibbāni aṭṭhavassasahassāni, manussagaṇanāya dve vassakoṭisatāni cattālīsavassasatasahassādhikā tiṃsa vassakoṭiyo ca. **Tato catugguṇaṃ paranimmitavasavattīna**nti dibbāni soḷasa vassasahassāni.
+
+23\. Manussagaṇanaṃ pana sayameva dassento āha **‘‘navasatañcā’’**tyādi. Vassānaṃ sambandhi navasataṃ ekavīsa koṭiyo, tathā saṭṭhi ca vassasatasahassāni vasavattīsu āyuppamāṇanti sambandho.
+
+25\. **Dutiyajjhānabhūmiya**nti catukkanayavasena vuttaṃ. Tato paraṃ pavattiyaṃ, cavanakāle ca tathārūpameva bhavaṅgacutivasena pavattitvā nirujjhatīti yojanā.
+
+29\. **Tesū**ti tāhi gahitapaṭisandhikesu brahmesu. **Kappassā**ti asaṅkhyeyyakappassa. Na hi brahmapārisajjādīnaṃ tiṇṇaṃ mahākappavasena āyuparicchedo sambhavati ekakappepi tesaṃ avināsābhāvena paripuṇṇakappe asambhavato. Tathā hesa (visuddhi. 2.409) loko sattavāresu agginā vinassati, aṭṭhame vāre udakena, puna sattavāresu agginā, aṭṭhame vāre udakenāti evaṃ aṭṭhasu aṭṭhakesu paripuṇṇesu pacchime vāre vātena vinassati. Tattha paṭhamajjhānatalaṃ upādāya agginā, dutiyatatiyajjhānatalaṃ upādāya udakena, catutthajjhānatalaṃ upādāya vātena vinassati. Vuttampi cetaṃ –
+
+‘‘Satta sattagginā vārā, aṭṭhame aṭṭhame dakā; 
+Catusaṭṭhi yadā puṇṇā, eko vāyuvaro siyā.
+
+‘‘Agginābhassarā heṭṭhā, āpena subhakiṇhato; 
+Vehapphalato vātena, evaṃ loko vinassatī’’ti. –
+
+Tasmā tiṇṇampi paṭhamajjhānatalānaṃ ekakappepi avināsābhāvato sakalakappe tesaṃ sambhavo natthīti asaṅkhyeyyakappavasena tesaṃ āyuparicchedo daṭṭhabbo. Dutiyajjhānāditalato paṭṭhāya pana paripuṇṇassa mahākappassa vasena, na asaṅkhyeyyakappavasena. **Asaṅkhyeyyakappo**ti ca yojanāyāmavitthārato setasāsaparāsito vassasatavassasataccayena ekekabījassa haraṇena sāsaparāsino parikkhayepi akkhayasabhāvassa mahākappassa catutthabhāgo. So pana sattharogadubbhikkhānaṃ aññatarasaṃvaṭṭena bahūsu vināsamupagatesu avasiṭṭhasattasantānappavattakusalakammānubhāvena dasavassato paṭṭhāya anukkamena asaṅkhyeyyāyukappamāṇesu sattesu puna asaddhammasamādānavasena kamena parihāyitvā dasavassāyukesu jātesu rogādīnaṃ aññatarasaṃvaṭṭena sattānaṃ vināsappattiyāva ‘‘ayameko antarakappo’’ti evaṃ paricchinnassa antarakappassa vasena catusaṭṭhiantarakappappamāṇo hoti, ‘‘vīsatiantarakappappamāṇo’’ti ca vadanti.
+
+45\. Ākāsānañcāyatanaṃ upagacchantīti **ākāsānañcāyatanūpagā**.
+
+49\. **Ekamevā**ti bhūmito, jātito, sampayuttadhammato, saṅkhārato ca samānameva. **Ekajātiya**nti ekasmiṃ bhave.
+
+*Paṭisandhicatukkavaṇṇanā niṭṭhitā.*
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀘𑀢𑀼𑀓𑁆𑀓𑀯𑀡𑁆𑀡𑀦𑀸
+
+16\. **𑀑𑀓𑁆𑀓𑀦𑁆𑀢𑀺𑀓𑁆𑀔𑀡𑁂**𑀢𑀺 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑁆𑀔𑀡𑁂.
+
+17\. 𑀚𑀸𑀢𑀺𑀬𑀸 𑀅𑀦𑁆𑀥𑁄 **𑀚𑀘𑁆𑀘𑀦𑁆𑀥𑁄**. 𑀓𑀺𑀜𑁆𑀘𑀸𑀧𑀺 𑀚𑀸𑀢𑀺𑀓𑁆𑀔𑀡𑁂 𑀅𑀡𑁆𑀟𑀚𑀚𑀮𑀸𑀩𑀼𑀚𑀸 𑀲𑀩𑁆𑀩𑁂𑀧𑀺 𑀅𑀘𑀓𑁆𑀔𑀼𑀓𑀸𑀯. 𑀢𑀣𑀸𑀧𑀺 𑀘𑀓𑁆𑀔𑀸𑀤𑀺𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑀸𑀭𑀳𑀓𑀸𑀮𑁂𑀧𑀺 𑀘𑀓𑁆𑀔𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀯𑀺𑀩𑀦𑁆𑀥𑀓𑀓𑀫𑁆𑀫𑀧𑁆𑀧𑀝𑀺𑀩𑀸𑀳𑀺𑀢𑀲𑀸𑀫𑀢𑁆𑀣𑀺𑀬𑁂𑀦 𑀤𑀺𑀦𑁆𑀦𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀦𑀸, 𑀇𑀢𑀭𑁂𑀦𑀧𑀺 𑀯𑀸 𑀓𑀫𑁆𑀫𑁂𑀦 𑀅𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑁂𑀢𑀩𑁆𑀩𑀘𑀓𑁆𑀔𑀼𑀓𑁄 𑀲𑀢𑁆𑀢𑁄 **𑀚𑀘𑁆𑀘𑀦𑁆𑀥𑁄** 𑀦𑀸𑀫. 𑀅𑀧𑀭𑁂 𑀧𑀦 ‘‘𑀚𑀘𑁆𑀘𑀦𑁆𑀥𑁄𑀢𑀺 𑀧𑀲𑀽𑀢𑀺𑀬𑀁𑀬𑁂𑀯 𑀅𑀦𑁆𑀥𑁄, 𑀫𑀸𑀢𑀼𑀓𑀼𑀘𑁆𑀙𑀺𑀬𑀁 𑀅𑀦𑁆𑀥𑁄 𑀳𑀼𑀢𑁆𑀯𑀸 𑀦𑀺𑀓𑁆𑀔𑀦𑁆𑀢𑁄𑀢𑀺 𑀅𑀢𑁆𑀣𑁄, 𑀢𑁂𑀦 𑀤𑀼𑀳𑁂𑀢𑀼𑀓𑀢𑀺𑀳𑁂𑀢𑀼𑀓𑀸𑀦𑀁 𑀫𑀸𑀢𑀼𑀓𑀼𑀘𑁆𑀙𑀺𑀬𑀁 𑀘𑀓𑁆𑀔𑀼𑀲𑁆𑀲 𑀅𑀯𑀺𑀧𑀚𑁆𑀚𑀦𑀁 𑀲𑀺𑀤𑁆𑀥’’𑀦𑁆𑀢𑀺 𑀯𑀤𑀦𑁆𑀢𑀺. **𑀚𑀘𑁆𑀘𑀦𑁆𑀥𑀸𑀤𑀻𑀦**𑀦𑁆𑀢𑀺 𑀏𑀢𑁆𑀣 **𑀆𑀤𑀺**𑀕𑁆𑀕𑀳𑀡𑁂𑀦 𑀚𑀘𑁆𑀘𑀩𑀥𑀺𑀭𑀚𑀘𑁆𑀘𑀫𑀽𑀕𑀚𑀘𑁆𑀘𑀚𑀴𑀚𑀘𑁆𑀘𑀼𑀫𑁆𑀫𑀢𑁆𑀢𑀓𑀧𑀡𑁆𑀟𑀓𑀉𑀪𑀢𑁄𑀩𑁆𑀬𑀜𑁆𑀚𑀦𑀓𑀦𑀧𑀼𑀁𑀲𑀓𑀫𑀫𑁆𑀫𑀸𑀤𑀻𑀦𑀁 𑀲𑀗𑁆𑀕𑀳𑁄. 𑀅𑀧𑀭𑁂 𑀧𑀦 ‘‘𑀏𑀓𑀘𑁆𑀘𑁂 𑀅𑀳𑁂𑀢𑀼𑀓𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑀸 𑀅𑀯𑀺𑀓𑀮𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀳𑀼𑀢𑁆𑀯𑀸 𑀣𑁄𑀓𑀁 𑀯𑀺𑀘𑀸𑀭𑀡𑀧𑀓𑀢𑀺𑀓𑀸 𑀳𑁄𑀦𑁆𑀢𑀺, 𑀢𑀸𑀤𑀺𑀲𑀸𑀦𑀫𑁆𑀧𑀺 𑀆𑀤𑀺𑀲𑀤𑁆𑀤𑁂𑀦 𑀲𑀗𑁆𑀕𑀳𑁄’’𑀢𑀺 𑀯𑀤𑀦𑁆𑀢𑀺. 𑀪𑀼𑀫𑁆𑀫𑀤𑁂𑀯𑁂 𑀲𑀺𑀢𑀸 𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀸 𑀢𑀕𑁆𑀕𑀢𑀺𑀓𑀢𑁆𑀢𑀸𑀢𑀺 **𑀪𑀼𑀫𑁆𑀫𑀲𑁆𑀲𑀺𑀢𑀸**. 𑀲𑀼𑀔𑀲𑀫𑀼𑀲𑁆𑀲𑀬𑀢𑁄 𑀯𑀺𑀦𑀺𑀧𑀸𑀢𑀸𑀢𑀺 **𑀯𑀺𑀦𑀺𑀧𑀸𑀢𑀺𑀓𑀸**.
+
+18\. **𑀲𑀩𑁆𑀩𑀢𑁆𑀣𑀸𑀧𑀺 𑀓𑀸𑀫𑀲𑀼𑀕𑀢𑀺𑀬**𑀦𑁆𑀢𑀺 𑀤𑁂𑀯𑀫𑀦𑀼𑀲𑁆𑀲𑀯𑀲𑁂𑀦 𑀲𑀢𑁆𑀢𑀯𑀺𑀥𑀸𑀬𑀧𑀺 𑀓𑀸𑀫𑀲𑀼𑀕𑀢𑀺𑀬𑀁.
+
+21\. **𑀢𑁂𑀲𑀽**𑀢𑀺 𑀬𑀣𑀸𑀯𑀼𑀢𑁆𑀢𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀼𑀢𑁆𑀢𑁂𑀲𑀼 𑀧𑀼𑀕𑁆𑀕𑀮𑁂𑀲𑀼, 𑀅𑀧𑀸𑀬𑀸𑀤𑀻𑀲𑀼 𑀯𑀸. **𑀆𑀬𑀼𑀧𑁆𑀧𑀫𑀸𑀡𑀕𑀡𑀦𑀸𑀬 𑀦𑀺𑀬𑀫𑁄 𑀦𑀢𑁆𑀣𑀺** 𑀓𑁂𑀲𑀜𑁆𑀘𑀺 𑀘𑀺𑀭𑀸𑀬𑀼𑀓𑀢𑁆𑀢𑀸, 𑀓𑁂𑀲𑀜𑁆𑀘𑀺 𑀘𑀺𑀭𑀢𑀭𑀸𑀬𑀼𑀓𑀢𑁆𑀢𑀸 𑀘. 𑀢𑀣𑀸𑀘𑀸𑀳𑀼 –
+
+‘‘𑀆𑀧𑀸𑀬𑀺𑀓𑀫𑀦𑀼𑀲𑁆𑀲𑀸𑀬𑀼- 
+𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁄 𑀦 𑀯𑀺𑀚𑁆𑀚𑀢𑀺; 
+𑀢𑀣𑀸 𑀳𑀺 𑀓𑀸𑀮𑁄 𑀫𑀦𑁆𑀥𑀸𑀢𑀸, 
+𑀬𑀓𑁆𑀔𑀸 𑀓𑁂𑀘𑀺 𑀘𑀺𑀭𑀸𑀬𑀼𑀦𑁄’’𑀢𑀺. –
+
+𑀅𑀧𑀸𑀬𑁂𑀲𑀼 𑀳𑀺 𑀓𑀫𑁆𑀫𑀫𑁂𑀯 𑀧𑀫𑀸𑀡𑀁, 𑀢𑀢𑁆𑀣 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀸𑀦𑀁 𑀬𑀸𑀯 𑀓𑀫𑁆𑀫𑀁 𑀦𑀔𑀻𑀬𑀢𑀺. 𑀢𑀸𑀯 𑀘𑀯𑀦𑀸𑀪𑀸𑀯𑀢𑁄, 𑀢𑀣𑀸 𑀪𑀼𑀫𑁆𑀫𑀤𑁂𑀯𑀸𑀦𑀁. 𑀢𑁂𑀲𑀼𑀧𑀺 𑀳𑀺 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀸 𑀓𑁂𑀘𑀺 𑀲𑀢𑁆𑀢𑀸𑀳𑀸𑀤𑀺𑀓𑀸𑀮𑀁 𑀢𑀺𑀝𑁆𑀞𑀦𑁆𑀢𑀺, 𑀓𑁂𑀘𑀺 𑀓𑀧𑁆𑀧𑀫𑀢𑁆𑀢𑀫𑁆𑀧𑀺, 𑀢𑀣𑀸 𑀫𑀦𑀼𑀲𑁆𑀲𑀸𑀦𑀫𑁆𑀧𑀺 𑀓𑀤𑀸𑀘𑀺 𑀢𑁂𑀲𑀫𑁆𑀧𑀺 𑀅𑀲𑀗𑁆𑀔𑁆𑀬𑁂𑀬𑁆𑀬𑀸𑀬𑀼𑀓𑀢𑁆𑀢𑀸 𑀓𑀤𑀸𑀘𑀺 𑀤𑀲𑀯𑀲𑁆𑀲𑀸𑀬𑀼𑀓𑀢𑁆𑀢𑀸. ‘‘𑀬𑁄 𑀘𑀺𑀭𑀁 𑀚𑀻𑀯𑀢𑀺, 𑀲𑁄 𑀯𑀲𑁆𑀲𑀲𑀢𑀁 𑀚𑀻𑀯𑀢𑀺, 𑀅𑀧𑁆𑀧𑀁 𑀯𑀸 𑀪𑀺𑀬𑁆𑀬𑁄 (𑀤𑀻. 𑀦𑀺. 2.7; 𑀲𑀁. 𑀦𑀺. 1.145; 𑀅. 𑀦𑀺. 7.74), 𑀤𑀼𑀢𑀺𑀬𑀁 𑀯𑀲𑁆𑀲𑀲𑀢𑀁 𑀦 𑀧𑀸𑀧𑀼𑀡𑀸𑀢𑀻’’𑀢𑀺 𑀇𑀤𑀁 𑀧𑀦 𑀅𑀚𑁆𑀚𑀢𑀦𑀓𑀸𑀮𑀺𑀓𑁂 𑀲𑀦𑁆𑀥𑀸𑀬 𑀯𑀼𑀢𑁆𑀢𑀁.
+
+22\. **𑀤𑀺𑀩𑁆𑀩𑀸𑀦𑀺 𑀧𑀜𑁆𑀘𑀯𑀲𑁆𑀲𑀲𑀢𑀸𑀦𑀻**𑀢𑀺 𑀫𑀦𑀼𑀲𑁆𑀲𑀸𑀦𑀁 𑀧𑀜𑁆𑀜𑀸𑀲 𑀯𑀲𑁆𑀲𑀸𑀦𑀺 𑀏𑀓𑀤𑀺𑀦𑀁, 𑀢𑀤𑀦𑀼𑀭𑀽𑀧𑀢𑁄 𑀫𑀸𑀲𑀲𑀁𑀯𑀘𑁆𑀙𑀭𑁂 𑀧𑀭𑀺𑀘𑁆𑀙𑀺𑀦𑁆𑀤𑀺𑀢𑁆𑀯𑀸 𑀤𑀺𑀩𑁆𑀩𑀧𑁆𑀧𑀫𑀸𑀡𑀸𑀦𑀺 𑀧𑀜𑁆𑀘𑀯𑀲𑁆𑀲𑀲𑀢𑀸𑀦𑀺 𑀆𑀬𑀼𑀧𑁆𑀧𑀫𑀸𑀡𑀁 𑀳𑁄𑀢𑀺. 𑀯𑀼𑀢𑁆𑀢𑀫𑁆𑀧𑀺 𑀘𑁂𑀢𑀁 –
+
+‘‘𑀬𑀸𑀦𑀺 𑀧𑀜𑁆𑀜𑀸𑀲 𑀯𑀲𑁆𑀲𑀸𑀦𑀺, 𑀫𑀦𑀼𑀲𑁆𑀲𑀸𑀦𑀁 𑀤𑀺𑀦𑁄 𑀢𑀳𑀺𑀁; 
+𑀢𑀺𑀁𑀲𑀭𑀢𑁆𑀢𑀺𑀤𑀺𑀯𑁄 𑀫𑀸𑀲𑁄, 𑀫𑀸𑀲𑀸 𑀤𑁆𑀯𑀸𑀤𑀲 𑀲𑀁𑀯𑀘𑁆𑀙𑀭𑀁; 
+𑀢𑁂𑀦 𑀲𑀁𑀯𑀘𑁆𑀙𑀭𑁂𑀦𑀸𑀬𑀼, 𑀤𑀺𑀩𑁆𑀩𑀁 𑀧𑀜𑁆𑀘𑀲𑀢𑀁 𑀫𑀢’’𑀦𑁆𑀢𑀺.
+
+**𑀫𑀦𑀼𑀲𑁆𑀲𑀕𑀡𑀦𑀸𑀬𑀸**𑀢𑀺 𑀫𑀦𑀼𑀲𑁆𑀲𑀸𑀦𑀁 𑀲𑀁𑀯𑀘𑁆𑀙𑀭𑀕𑀡𑀦𑀸𑀬. **𑀢𑀢𑁄 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡**𑀦𑁆𑀢𑀺 𑀘𑀸𑀢𑀼𑀫𑀳𑀸𑀭𑀸𑀚𑀺𑀓𑀸𑀦𑀁 𑀧𑀜𑁆𑀜𑀸𑀲𑀫𑀸𑀦𑀼𑀲𑁆𑀲𑀓𑀯𑀲𑁆𑀲𑀧𑀭𑀺𑀫𑀺𑀢𑀁 𑀤𑀺𑀯𑀲𑀁, 𑀤𑀺𑀩𑁆𑀩𑀸𑀦𑀺 𑀘 𑀧𑀜𑁆𑀘𑀯𑀲𑁆𑀲𑀲𑀢𑀸𑀦𑀺 𑀤𑀺𑀕𑀼𑀡𑀁 𑀓𑀢𑁆𑀯𑀸 𑀤𑀺𑀩𑁆𑀩𑀯𑀲𑁆𑀲𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺 𑀢𑀸𑀯𑀢𑀺𑀁𑀲𑀸𑀦𑀁 𑀲𑀫𑁆𑀪𑀯𑀢𑀻𑀢𑀺 𑀏𑀯𑀁 𑀤𑀺𑀯𑀲𑀲𑀁𑀯𑀘𑁆𑀙𑀭𑀤𑀺𑀕𑀼𑀡𑀯𑀲𑁂𑀦 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁, 𑀢𑀁 𑀧𑀦 𑀤𑀺𑀩𑁆𑀩𑀕𑀡𑀦𑀸𑀬 𑀯𑀲𑁆𑀲𑀲𑀳𑀲𑁆𑀲𑀁, 𑀫𑀦𑀼𑀲𑁆𑀲𑀕𑀡𑀦𑀸𑀬 𑀲𑀝𑁆𑀞𑀺𑀯𑀲𑁆𑀲𑀲𑀢𑀲𑀳𑀲𑁆𑀲𑀸𑀥𑀺𑀓𑀢𑀺𑀓𑁄𑀝𑀺𑀧𑁆𑀧𑀫𑀸𑀡𑀁 𑀳𑁄𑀢𑀺. **𑀢𑀢𑁄 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁 𑀬𑀸𑀫𑀸𑀦**𑀦𑁆𑀢𑀺 𑀢𑀸𑀯𑀢𑀺𑀁𑀲𑀸𑀦𑀫𑀸𑀬𑀼𑀧𑁆𑀧𑀫𑀸𑀡𑀢𑁄 𑀯𑀼𑀢𑁆𑀢𑀦𑀬𑁂𑀦 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁, 𑀤𑀺𑀩𑁆𑀩𑀕𑀡𑀦𑀸𑀬 𑀤𑁆𑀯𑀺𑀲𑀳𑀲𑁆𑀲𑀁, 𑀫𑀦𑀼𑀲𑁆𑀲𑀕𑀡𑀦𑀸𑀬 𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲𑀯𑀲𑁆𑀲𑀲𑀢𑀲𑀳𑀲𑁆𑀲𑀸𑀥𑀺𑀓𑀸 𑀘𑀼𑀤𑁆𑀤𑀲 𑀯𑀲𑁆𑀲𑀓𑁄𑀝𑀺𑀬𑁄 𑀳𑁄𑀦𑁆𑀢𑀺. **𑀢𑀢𑁄 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁 𑀢𑀼𑀲𑀺𑀢𑀸𑀦**𑀦𑁆𑀢𑀺 𑀤𑀺𑀩𑁆𑀩𑀸𑀦𑀺 𑀘𑀢𑁆𑀢𑀸𑀭𑀺 𑀯𑀲𑁆𑀲𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺, 𑀫𑀦𑀼𑀲𑁆𑀲𑀕𑀡𑀦𑀸𑀬 𑀲𑀝𑁆𑀞𑀺𑀯𑀲𑁆𑀲𑀲𑀢𑀲𑀳𑀲𑁆𑀲𑀸𑀥𑀺𑀓𑀸 𑀲𑀢𑁆𑀢𑀧𑀜𑁆𑀜𑀸𑀲 𑀯𑀲𑁆𑀲𑀓𑁄𑀝𑀺𑀬𑁄. **𑀢𑀢𑁄 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁 𑀦𑀺𑀫𑁆𑀫𑀸𑀦𑀭𑀢𑀻𑀦**𑀦𑁆𑀢𑀺 𑀤𑀺𑀩𑁆𑀩𑀸𑀦𑀺 𑀅𑀝𑁆𑀞𑀯𑀲𑁆𑀲𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺, 𑀫𑀦𑀼𑀲𑁆𑀲𑀕𑀡𑀦𑀸𑀬 𑀤𑁆𑀯𑁂 𑀯𑀲𑁆𑀲𑀓𑁄𑀝𑀺𑀲𑀢𑀸𑀦𑀺 𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲𑀯𑀲𑁆𑀲𑀲𑀢𑀲𑀳𑀲𑁆𑀲𑀸𑀥𑀺𑀓𑀸 𑀢𑀺𑀁𑀲 𑀯𑀲𑁆𑀲𑀓𑁄𑀝𑀺𑀬𑁄 𑀘. **𑀢𑀢𑁄 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁 𑀧𑀭𑀦𑀺𑀫𑁆𑀫𑀺𑀢𑀯𑀲𑀯𑀢𑁆𑀢𑀻𑀦**𑀦𑁆𑀢𑀺 𑀤𑀺𑀩𑁆𑀩𑀸𑀦𑀺 𑀲𑁄𑀴𑀲 𑀯𑀲𑁆𑀲𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺.
+
+23\. 𑀫𑀦𑀼𑀲𑁆𑀲𑀕𑀡𑀦𑀁 𑀧𑀦 𑀲𑀬𑀫𑁂𑀯 𑀤𑀲𑁆𑀲𑁂𑀦𑁆𑀢𑁄 𑀆𑀳 **‘‘𑀦𑀯𑀲𑀢𑀜𑁆𑀘𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺. 𑀯𑀲𑁆𑀲𑀸𑀦𑀁 𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑀺 𑀦𑀯𑀲𑀢𑀁 𑀏𑀓𑀯𑀻𑀲 𑀓𑁄𑀝𑀺𑀬𑁄, 𑀢𑀣𑀸 𑀲𑀝𑁆𑀞𑀺 𑀘 𑀯𑀲𑁆𑀲𑀲𑀢𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺 𑀯𑀲𑀯𑀢𑁆𑀢𑀻𑀲𑀼 𑀆𑀬𑀼𑀧𑁆𑀧𑀫𑀸𑀡𑀦𑁆𑀢𑀺 𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑁄.
+
+25\. **𑀤𑀼𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀪𑀽𑀫𑀺𑀬**𑀦𑁆𑀢𑀺 𑀘𑀢𑀼𑀓𑁆𑀓𑀦𑀬𑀯𑀲𑁂𑀦 𑀯𑀼𑀢𑁆𑀢𑀁. 𑀢𑀢𑁄 𑀧𑀭𑀁 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁, 𑀘𑀯𑀦𑀓𑀸𑀮𑁂 𑀘 𑀢𑀣𑀸𑀭𑀽𑀧𑀫𑁂𑀯 𑀪𑀯𑀗𑁆𑀕𑀘𑀼𑀢𑀺𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀺𑀢𑁆𑀯𑀸 𑀦𑀺𑀭𑀼𑀚𑁆𑀛𑀢𑀻𑀢𑀺 𑀬𑁄𑀚𑀦𑀸.
+
+29\. **𑀢𑁂𑀲𑀽**𑀢𑀺 𑀢𑀸𑀳𑀺 𑀕𑀳𑀺𑀢𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑁂𑀲𑀼 𑀩𑁆𑀭𑀳𑁆𑀫𑁂𑀲𑀼. **𑀓𑀧𑁆𑀧𑀲𑁆𑀲𑀸**𑀢𑀺 𑀅𑀲𑀗𑁆𑀔𑁆𑀬𑁂𑀬𑁆𑀬𑀓𑀧𑁆𑀧𑀲𑁆𑀲. 𑀦 𑀳𑀺 𑀩𑁆𑀭𑀳𑁆𑀫𑀧𑀸𑀭𑀺𑀲𑀚𑁆𑀚𑀸𑀤𑀻𑀦𑀁 𑀢𑀺𑀡𑁆𑀡𑀁 𑀫𑀳𑀸𑀓𑀧𑁆𑀧𑀯𑀲𑁂𑀦 𑀆𑀬𑀼𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁄 𑀲𑀫𑁆𑀪𑀯𑀢𑀺 𑀏𑀓𑀓𑀧𑁆𑀧𑁂𑀧𑀺 𑀢𑁂𑀲𑀁 𑀅𑀯𑀺𑀦𑀸𑀲𑀸𑀪𑀸𑀯𑁂𑀦 𑀧𑀭𑀺𑀧𑀼𑀡𑁆𑀡𑀓𑀧𑁆𑀧𑁂 𑀅𑀲𑀫𑁆𑀪𑀯𑀢𑁄. 𑀢𑀣𑀸 𑀳𑁂𑀲 (𑀯𑀺𑀲𑀼𑀤𑁆𑀥𑀺. 2.409) 𑀮𑁄𑀓𑁄 𑀲𑀢𑁆𑀢𑀯𑀸𑀭𑁂𑀲𑀼 𑀅𑀕𑁆𑀕𑀺𑀦𑀸 𑀯𑀺𑀦𑀲𑁆𑀲𑀢𑀺, 𑀅𑀝𑁆𑀞𑀫𑁂 𑀯𑀸𑀭𑁂 𑀉𑀤𑀓𑁂𑀦, 𑀧𑀼𑀦 𑀲𑀢𑁆𑀢𑀯𑀸𑀭𑁂𑀲𑀼 𑀅𑀕𑁆𑀕𑀺𑀦𑀸, 𑀅𑀝𑁆𑀞𑀫𑁂 𑀯𑀸𑀭𑁂 𑀉𑀤𑀓𑁂𑀦𑀸𑀢𑀺 𑀏𑀯𑀁 𑀅𑀝𑁆𑀞𑀲𑀼 𑀅𑀝𑁆𑀞𑀓𑁂𑀲𑀼 𑀧𑀭𑀺𑀧𑀼𑀡𑁆𑀡𑁂𑀲𑀼 𑀧𑀘𑁆𑀙𑀺𑀫𑁂 𑀯𑀸𑀭𑁂 𑀯𑀸𑀢𑁂𑀦 𑀯𑀺𑀦𑀲𑁆𑀲𑀢𑀺. 𑀢𑀢𑁆𑀣 𑀧𑀞𑀫𑀚𑁆𑀛𑀸𑀦𑀢𑀮𑀁 𑀉𑀧𑀸𑀤𑀸𑀬 𑀅𑀕𑁆𑀕𑀺𑀦𑀸, 𑀤𑀼𑀢𑀺𑀬𑀢𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀢𑀮𑀁 𑀉𑀧𑀸𑀤𑀸𑀬 𑀉𑀤𑀓𑁂𑀦, 𑀘𑀢𑀼𑀢𑁆𑀣𑀚𑁆𑀛𑀸𑀦𑀢𑀮𑀁 𑀉𑀧𑀸𑀤𑀸𑀬 𑀯𑀸𑀢𑁂𑀦 𑀯𑀺𑀦𑀲𑁆𑀲𑀢𑀺. 𑀯𑀼𑀢𑁆𑀢𑀫𑁆𑀧𑀺 𑀘𑁂𑀢𑀁 –
+
+‘‘𑀲𑀢𑁆𑀢 𑀲𑀢𑁆𑀢𑀕𑁆𑀕𑀺𑀦𑀸 𑀯𑀸𑀭𑀸, 𑀅𑀝𑁆𑀞𑀫𑁂 𑀅𑀝𑁆𑀞𑀫𑁂 𑀤𑀓𑀸; 
+𑀘𑀢𑀼𑀲𑀝𑁆𑀞𑀺 𑀬𑀤𑀸 𑀧𑀼𑀡𑁆𑀡𑀸, 𑀏𑀓𑁄 𑀯𑀸𑀬𑀼𑀯𑀭𑁄 𑀲𑀺𑀬𑀸.
+
+‘‘𑀅𑀕𑁆𑀕𑀺𑀦𑀸𑀪𑀲𑁆𑀲𑀭𑀸 𑀳𑁂𑀝𑁆𑀞𑀸, 𑀆𑀧𑁂𑀦 𑀲𑀼𑀪𑀓𑀺𑀡𑁆𑀳𑀢𑁄; 
+𑀯𑁂𑀳𑀧𑁆𑀨𑀮𑀢𑁄 𑀯𑀸𑀢𑁂𑀦, 𑀏𑀯𑀁 𑀮𑁄𑀓𑁄 𑀯𑀺𑀦𑀲𑁆𑀲𑀢𑀻’’𑀢𑀺. –
+
+𑀢𑀲𑁆𑀫𑀸 𑀢𑀺𑀡𑁆𑀡𑀫𑁆𑀧𑀺 𑀧𑀞𑀫𑀚𑁆𑀛𑀸𑀦𑀢𑀮𑀸𑀦𑀁 𑀏𑀓𑀓𑀧𑁆𑀧𑁂𑀧𑀺 𑀅𑀯𑀺𑀦𑀸𑀲𑀸𑀪𑀸𑀯𑀢𑁄 𑀲𑀓𑀮𑀓𑀧𑁆𑀧𑁂 𑀢𑁂𑀲𑀁 𑀲𑀫𑁆𑀪𑀯𑁄 𑀦𑀢𑁆𑀣𑀻𑀢𑀺 𑀅𑀲𑀗𑁆𑀔𑁆𑀬𑁂𑀬𑁆𑀬𑀓𑀧𑁆𑀧𑀯𑀲𑁂𑀦 𑀢𑁂𑀲𑀁 𑀆𑀬𑀼𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁄 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑁄. 𑀤𑀼𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀸𑀤𑀺𑀢𑀮𑀢𑁄 𑀧𑀝𑁆𑀞𑀸𑀬 𑀧𑀦 𑀧𑀭𑀺𑀧𑀼𑀡𑁆𑀡𑀲𑁆𑀲 𑀫𑀳𑀸𑀓𑀧𑁆𑀧𑀲𑁆𑀲 𑀯𑀲𑁂𑀦, 𑀦 𑀅𑀲𑀗𑁆𑀔𑁆𑀬𑁂𑀬𑁆𑀬𑀓𑀧𑁆𑀧𑀯𑀲𑁂𑀦. **𑀅𑀲𑀗𑁆𑀔𑁆𑀬𑁂𑀬𑁆𑀬𑀓𑀧𑁆𑀧𑁄**𑀢𑀺 𑀘 𑀬𑁄𑀚𑀦𑀸𑀬𑀸𑀫𑀯𑀺𑀢𑁆𑀣𑀸𑀭𑀢𑁄 𑀲𑁂𑀢𑀲𑀸𑀲𑀧𑀭𑀸𑀲𑀺𑀢𑁄 𑀯𑀲𑁆𑀲𑀲𑀢𑀯𑀲𑁆𑀲𑀲𑀢𑀘𑁆𑀘𑀬𑁂𑀦 𑀏𑀓𑁂𑀓𑀩𑀻𑀚𑀲𑁆𑀲 𑀳𑀭𑀡𑁂𑀦 𑀲𑀸𑀲𑀧𑀭𑀸𑀲𑀺𑀦𑁄 𑀧𑀭𑀺𑀓𑁆𑀔𑀬𑁂𑀧𑀺 𑀅𑀓𑁆𑀔𑀬𑀲𑀪𑀸𑀯𑀲𑁆𑀲 𑀫𑀳𑀸𑀓𑀧𑁆𑀧𑀲𑁆𑀲 𑀘𑀢𑀼𑀢𑁆𑀣𑀪𑀸𑀕𑁄. 𑀲𑁄 𑀧𑀦 𑀲𑀢𑁆𑀣𑀭𑁄𑀕𑀤𑀼𑀩𑁆𑀪𑀺𑀓𑁆𑀔𑀸𑀦𑀁 𑀅𑀜𑁆𑀜𑀢𑀭𑀲𑀁𑀯𑀝𑁆𑀝𑁂𑀦 𑀩𑀳𑀽𑀲𑀼 𑀯𑀺𑀦𑀸𑀲𑀫𑀼𑀧𑀕𑀢𑁂𑀲𑀼 𑀅𑀯𑀲𑀺𑀝𑁆𑀞𑀲𑀢𑁆𑀢𑀲𑀦𑁆𑀢𑀸𑀦𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀓𑀼𑀲𑀮𑀓𑀫𑁆𑀫𑀸𑀦𑀼𑀪𑀸𑀯𑁂𑀦 𑀤𑀲𑀯𑀲𑁆𑀲𑀢𑁄 𑀧𑀝𑁆𑀞𑀸𑀬 𑀅𑀦𑀼𑀓𑁆𑀓𑀫𑁂𑀦 𑀅𑀲𑀗𑁆𑀔𑁆𑀬𑁂𑀬𑁆𑀬𑀸𑀬𑀼𑀓𑀧𑁆𑀧𑀫𑀸𑀡𑁂𑀲𑀼 𑀲𑀢𑁆𑀢𑁂𑀲𑀼 𑀧𑀼𑀦 𑀅𑀲𑀤𑁆𑀥𑀫𑁆𑀫𑀲𑀫𑀸𑀤𑀸𑀦𑀯𑀲𑁂𑀦 𑀓𑀫𑁂𑀦 𑀧𑀭𑀺𑀳𑀸𑀬𑀺𑀢𑁆𑀯𑀸 𑀤𑀲𑀯𑀲𑁆𑀲𑀸𑀬𑀼𑀓𑁂𑀲𑀼 𑀚𑀸𑀢𑁂𑀲𑀼 𑀭𑁄𑀕𑀸𑀤𑀻𑀦𑀁 𑀅𑀜𑁆𑀜𑀢𑀭𑀲𑀁𑀯𑀝𑁆𑀝𑁂𑀦 𑀲𑀢𑁆𑀢𑀸𑀦𑀁 𑀯𑀺𑀦𑀸𑀲𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀬𑀸𑀯 ‘‘𑀅𑀬𑀫𑁂𑀓𑁄 𑀅𑀦𑁆𑀢𑀭𑀓𑀧𑁆𑀧𑁄’’𑀢𑀺 𑀏𑀯𑀁 𑀧𑀭𑀺𑀘𑁆𑀙𑀺𑀦𑁆𑀦𑀲𑁆𑀲 𑀅𑀦𑁆𑀢𑀭𑀓𑀧𑁆𑀧𑀲𑁆𑀲 𑀯𑀲𑁂𑀦 𑀘𑀢𑀼𑀲𑀝𑁆𑀞𑀺𑀅𑀦𑁆𑀢𑀭𑀓𑀧𑁆𑀧𑀧𑁆𑀧𑀫𑀸𑀡𑁄 𑀳𑁄𑀢𑀺, ‘‘𑀯𑀻𑀲𑀢𑀺𑀅𑀦𑁆𑀢𑀭𑀓𑀧𑁆𑀧𑀧𑁆𑀧𑀫𑀸𑀡𑁄’’𑀢𑀺 𑀘 𑀯𑀤𑀦𑁆𑀢𑀺.
+
+45\. 𑀆𑀓𑀸𑀲𑀸𑀦𑀜𑁆𑀘𑀸𑀬𑀢𑀦𑀁 𑀉𑀧𑀕𑀘𑁆𑀙𑀦𑁆𑀢𑀻𑀢𑀺 **𑀆𑀓𑀸𑀲𑀸𑀦𑀜𑁆𑀘𑀸𑀬𑀢𑀦𑀽𑀧𑀕𑀸**.
+
+49\. **𑀏𑀓𑀫𑁂𑀯𑀸**𑀢𑀺 𑀪𑀽𑀫𑀺𑀢𑁄, 𑀚𑀸𑀢𑀺𑀢𑁄, 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀥𑀫𑁆𑀫𑀢𑁄, 𑀲𑀗𑁆𑀔𑀸𑀭𑀢𑁄 𑀘 𑀲𑀫𑀸𑀦𑀫𑁂𑀯. **𑀏𑀓𑀚𑀸𑀢𑀺𑀬**𑀦𑁆𑀢𑀺 𑀏𑀓𑀲𑁆𑀫𑀺𑀁 𑀪𑀯𑁂.
+
+*𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀘𑀢𑀼𑀓𑁆𑀓𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+</TabItem>
+</Tabs>
+
+### Commentary 5.3: Tetrad of Action (§§ 50–87)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+| Section | Topic | Key Commentarial Points |
+| :--- | :--- | :--- |
+| §§ 50–58 | 16 `kamma`s & 10 unwholesome courses | Detailed constituents (`aṅga`) of killing, stealing, misconduct, speech faults, longing, ill-will, wrong `diṭṭhi` |
+| §§ 63–75 | 10 `puñña` bases & ripening | How 3-rooted & 2-rooted wholesome `kamma`s ripen in relinking and ongoing existence (`16 · 12 · 8`) |
+| §§ 84–87 | Exalted `kamma` ripening | Inferior, medium, and superior `jhāna` cultivation mapping to Brahmā tiers |
 
 #### Commentary on the Tetrad of Action
 
@@ -1761,127 +1816,8 @@ Even dry-insight practitioners among them inevitably produce an attainment at th
 "All liberated persons established in Vehapphala, Akaniṭṭha, and the Peak of Existence are not born anywhere else again; liberated persons who have gone to the Brahmā world are not reborn below." (*Nāmarūpapariccheda* 452–453)
 
 Here ends the commentary on the tetrad of action.
-
-#### Commentary on the Process of Passing Away and Reconnection
-
-89\. In **"by exhaustion of lifespan..."** and so on: death through the exhaustion of the lifespan delimited for the respective destination, even when the power of action still remains, is **death by exhaustion of lifespan**. Death because the action that accomplishes the respective existence has completed its result, even when a remainder of the delimited lifespan and the assembly of causes such as destination and time still exist, is **death by exhaustion of action**. Death because lifespan and action are exhausted simultaneously is **death by exhaustion of both**. Even while both remain, death occurring in the manner of cutting off a continuum by assaults such as weapons through the force of some destructive action established in a former existence, or causing one to fall from one's station right at that moment—like Dūsī Māra, King Kalābu, and others—because the action is rendered incapable of maintaining that individual existence when its capacity is blocked by a destructive action accumulated through some assault committed against persons of great `sīla`, is called **death by destructive action**. This does not occur to hell-beings, inhabitants of Uttarakuru, or certain gods. Hence they say:
-
-"Or by assault through destructive action for some." (*Saccasaṅkhepa* 62)
-
-The arising, or occurrence, of death is `maraṇuppatti` (**the arising of death**).
-
-90\. **At the time of death**: at the time proximate to death. **Appropriately**: in accordance with the beings about to arise in the respective destinations; for one whose corruptions are destroyed, who is not arising anywhere, whatever mind-and-form `dhamma`s and the like present themselves become the domain of the minds ending in passing away, not action, sign of action, and so forth. **Previously obtained**: previously obtained by way of seeing a shrine and the like. **Serving as an instrument**: serving as an instrument by way of flowers and the like. **To be obtained**: to be experienced. **Serving as an object of enjoyment**: celestial nymphs, mansions, wish-fulfilling trees, hell-fire, and the like to be experienced. Visible-form bases belonging to celestial nymphs, mansions, wish-fulfilling trees, a mother's womb, and the like are signs of a good destination; those belonging to hell-fire, hell-wardens, and the like are signs of a bad destination. The sign of a destination is a `gatinimitta` (**sign of destination**).
-
-**By the force of action**: by the power of the wholesome or unwholesome action that generates reconnection. **Of the six doors**: of the six doors of arising, as possible in the manner to be stated. If a wholesome action is ripening, a pure wholesome mind occurs; if an unwholesome action, a defiled unwholesome mind—hence the author says **"pure... or defiled, according to the ripening action"**. Thus the Bhagavā said: "`viññāṇa` stands, bhikkhus, bound to the gratification of a sign or bound to the gratification of a secondary feature; if he dies at that time, it is possible that he will arise in one of two destinations—hell or the animal realm" (SN 4.235). **Or inclined towards it**: as though bent towards that existence to be reached; or the word division is *tatthoṇataṃ eva* ("inclined right towards it"). The purport of **"predominantly"** here should be understood in the manner stated for "mostly in the next existence". Or else, since that could already be included by "appropriately", it is understood that by **"predominantly"** it is shown that for those whose life is cut off suddenly it does not occur repeatedly as it does for those dying gradually. **By way of making it fresh**: by way of making itself fresh, as though being performed right at that moment.
-
-91\. **Of one whose death is imminent**: of one whose remaining lifespan is the length of a single cognitive process or slightly more than that. **At the end of the process minds**: at the end of the process minds terminating in registration or terminating in `javana`. Here it is stated in the *Dhammānusāraṇī*: "For those passing away from sensory existence and arising right there, they terminate in registration; for the rest, they terminate in `javana`." **Or at the exhaustion of the life-continuum**: if the remaining lifespan is greater than a single `javana` process, it arises and ceases at the end of the life-continuum; if the remaining lifespan is a single mind-moment, it does so at the end of the process minds—and that too has the past action or the like as its domain. By **"immediately after that"**, the author rejects the `diṭṭhi` of those who assert an intermediate `antarābhava` (existence).
-
-**Appropriately**: in accordance with the time of performing the action and the time of giving its result; or in accordance with the ripening action, occurring either as an underlying tendency or as conascent with `javana`. Wait—surely it was said "enveloped by the underlying tendency of `avijjā`" and so forth; how can what is conascent with `javana` be an underlying tendency? This is not a fault, because they too are designated as underlying tendencies due to their similarity to underlying tendencies. Otherwise, those conascent with unwholesome action, with `bhavataṇhā` (craving for existence), or with the death-proximate `javana`s would not be included. `avijjā` itself, because it lies latent and continues in the sense of being unabandoned, is an underlying tendency; enveloped, surrounded, by that. The underlying tendency of `taṇhā` itself is its root, its principal cooperative cause—thus **rooted in the underlying tendency of `taṇhā`**. **By `saṅkhāra`**: generated by wholesome or unwholesome action, by the group of `dhamma`s such as `phassa` conascent with action, or by what is conascent with the death-proximate `javana`s. For `taṇhā` bends the mind towards an object whose danger is concealed by `avijjā`, and the `saṅkhāra`s just described—reckoned as projecting `saṅkhāra`s—project it; as it is said:
-
-"For beings going to states of loss, `avijjā`, `taṇhā`, and `saṅkhāra`s are conascent—concealing the danger of the domain, bending, and projecting. For the rest, the concealing and bending are unabandoned [underlying tendencies], while the projecting `saṅkhāra`s here are wholesome." (*Saccasaṅkhepa* 164–165)
-
-**Embraced by its associates**: held and surrounded by the `dhamma`s associated with it—`phassa` and so forth—by way of association cause and so on. **Serving as the forerunner by being the support for its conascent states**: serving as the chief by being the foundation for the states conascent with it; for it is said, "Mind is the forerunner of all `dhamma`s" (Dhp 1–2). **By way of reconnecting to the next existence**: it becomes established right as it arises by way of linking the previous existence and the subsequent existence together as though continuously joined, not by travelling from here. For no `dhamma` belonging to the previous existence transmigrates to the next existence, nor does it arise without the causes belonging to the previous existence—like an echo, a lamp flame, or a seal impression. Enough of excessive elaboration.
-
-92\. Occurring weakly are `mandappavattāni` (**weakly occurring**). The purport is: when present objects enter the avenue—by way of sign of destination in the mind door, and by way of sign of action in the five doors. **Reconnection and life-continuum also obtain a present object**: in the mind door, reconnection and four life-continuum moments; in the five doors, reconnection alone obtains a present object. Indeed, when immediately after a cognitive process ending in registration—arisen concerning a present sign of destination that entered the mind door—the passing-away mind arises, then immediately after it, reconnection and four life-continuum moments occur on that object whose lifespan is five remaining mind-moments; and in the five doors, immediately after a cognitive process occurring appropriately concerning a colour or the like among offerings presented by relatives and after the passing-away mind, reconnection occurs on that present object whose lifespan is one remaining mind-moment. This is the summary here; the full detail should be understood as explained in the *Visuddhimagga* (2.620 ff.) or the *Vibhaṅga* commentary (Vibh-a 227) in the commentary on the phrase "with `saṅkhāra` as cause, `viññāṇa`". **Grasped through the six doors**: this should be applied as possible—sign of action is grasped through the six doors, sign of destination through the sixth door. Others explain it without distinction. In the *Saccasaṅkhepa* too it is said with that same purport:
-
-"Reconnection can occur through the five doors on the two objects excluding action." (*Saccasaṅkhepa* 173)
-
-However, because the commentary (Visuddhimagga 2.624–625; Vibh-a 227) says "a sign of destination enters the avenue of the mind door", because five-door reconnection with registration is not shown, and because the *Mūlaṭīkā* and other texts restrictively state, "a visible-form base presented by the force of action becomes a domain solely in the mind door, like one seeing a dream or like the divine eye" (Visuddhimagga-mhṭ 2.623), teachers do not accept their statement.
-
-In "and present...", a sign of destination indeed fits as a present object, but since a sign of action is intended to be the sign of the very action that generates reconnection, how can it be present when grasped by the death-proximate `javana`s? For that very mind could not both present the object and generate reconnection, since it is neither accumulated nor relished. From the statement "because of having been done and accumulated" (Dhs 431), only an action that has repeatedly received repetition draws reconnection. And because in the *Paṭisambhidāmagga* (Paṭis 1.232) rooted reconnection is stated even by the cause of two roots at the liking moment, even an accumulated action produces a result only when relished by `taṇhā`; so how could death-proximate `javana`s occurring as though in the same process as reconnection have repeatedly received repetition, and how could they be touched by `taṇhā` then? Moreover, a present sign of action is the object of five-door `javana`s occurring near death, and in the commentary (Visuddhimagga 2.620; Vibh-a 227) it is said that "five-door action does not serve as the sign for reconnection because it is very weak"—this is true. Nevertheless, because death can occur while flowers and the like presented by relatives are right there, a present colour or the like grasped by the death-proximate `javana`s—falling in the same continuum and being identical with the object of the mind-door `javana`s capable of generating reconnection that occurred prior to the death-proximate process concerning that colour or the like—is spoken of as a sign of action. With this in mind, Teacher Ānanda said: "A present sign of action entering the avenue of the five doors should be understood as having arisen in the continuum of the object of a recently performed action, and as similar to it" (Vibh-mṭ 227; Visuddhimagga-mhṭ 2.623).
-
-94\. **Appropriately**: in accordance with the second, fourth, first, and third reconnections.
-
-98\. After formless passing away, formless reconnections excluding lower formless realms occur, because beings in higher formless realms do not accumulate lower actions; and through the strength of access `jhāna`, three-rooted sensory reconnections—its results—occur. After form-sphere passing away, two-rooted and three-rooted reconnections—excluding rootless ones—occur through the power of access `jhāna` itself. After three-rooted sensory passing away, all reconnections belonging to sensory, `rūpa`, and formless existences—rootless and so on—occur appropriately. After the other—two-rooted and rootless—passing away, three-rooted and other reconnections occur only in sensory existences.
-
-Here ends the commentary on the process of passing away and reconnection.
-
-99\. Immediately after the `nirodha` of reconnection is **immediately upon the `nirodha` of reconnection**. **That very mind**: because of its similarity to it, it is conventionally called "that very mind", just as one says "those very medicines". **When there is no arising of process minds**: when there is no arising of process minds in between, the connection is that very mind becomes the passing-away mind and ceases.
-
-101\. **Revolving, they continue**: the purport is, until the root of the round is cut off.
-
-102\. The construction is: just as **here** in this existence there are reconnection, life-continuum, cognitive processes, and passing away, so again in the next existence reconnection, life-continuum—thus this continuum of mind revolves. Some, however, thinking that because only the compendium of process-free minds is shown in this chapter, only reconnection, life-continuum, and passing away should be taken here, explain "reconnection, life-continuum, and processes" (*paṭisandhibhavaṅgavīthiyo*) as "the streams of reconnection and life-continuum"; that is merely their own opinion, because at the end of showing the compendium of ongoing occurrence, a conclusion covering everything included in it is intended. For when it is understood thus, in "having reflected on this impermanent [round]", the reference to all of them by the word "this" (*etaṃ*) fits very well. **Having reflected on**—contemplated—**this**—the ongoing round just described—**impermanent**, transient, subject to dissolution, **the wise**, the discerning, **for a long time** being of good vows, **having attained**—realised with the knowledge of `magga` and fruit—**the deathless**—firm, not subject to passing away—**state**, `nibbāna`, and thereby having thoroughly cut off the `saññojana`s of affection, **will go to**—will reach—**peace**, the `nibbāna` `dhātu` without residue.
-
-Thus ends the commentary on the Chapter on Process-Free Minds in the *Abhidhammatthavibhāvinī*, the commentary on the *Abhidhammatthasaṅgaha*.
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
-1\. Ettāvatā vīthisaṅgahaṃ dassetvā idāni vīthimuttasaṅgahaṃ dassetumārabhanto āha **‘‘vīthicittavaseneva’’**ntyādi. **Evaṃ** yathāvuttanayena vīthicittavasena pavattiyaṃ paṭisandhito aparabhāge cutipariyosānaṃ pavattisaṅgaho nāma saṅgaho udīrito, idāni tadanantaraṃ **sandhiyaṃ** paṭisandhikāle, tadāsannatāya taṃgahaṇeneva gahitacutikāle ca pavattisaṅgaho vuccatīti yojanā.
-
-#### Bhūmicatukkavaṇṇanā
-
-3\. Puññasammatā ayā yebhuyyena apagatoti apāyo, soyeva bhūmi bhavanti ettha sattāti **apāyabhūmi**. Anekavidhasampattiadhiṭṭhānatāya sobhanā gantabbato upapajjitabbato gatīti sugati, kāmataṇhāsahacaritā sugati kāmasugati, sāyeva bhūmīti **kāmasugatibhūmi**. Evaṃ sesesupi.
-
-4\. Ayato sukhato niggatoti **nirayo**. Tiro añcitāti tiracchānā, tesaṃ yoni **tiracchānayoni**. Yavanti tāya sattā amissitāpi samānajātitāya missitā viya hontīti **yoni**. Sā pana atthato khandhānaṃ pavattiviseso. Pakaṭṭhena sukhato itā gatāti petā, nijjhāmataṇhikādibhedānaṃ petānaṃ visayo **pettivisayo**. Ettha pana tiracchānayonipettivisayaggahaṇena khandhānaṃyeva gahaṇaṃ tesaṃ tādisassa paricchinnokāsassa abhāvato. Yattha vā te araññapabbatapādādike nibaddhavāsaṃ vasanti, tādisassa ṭhānassa vasena okāsopi gahetabbo. Na suranti issariyakīḷādīhi na dibbantīti **asurā,** petāsurā. Itare pana na surā surappaṭipakkhāti asurā, idha ca petāsurānameva gahaṇaṃ itaresaṃ tāvatiṃsesu gahaṇassa icchitattā. Tathā hi vuttaṃ ācariyena –
-
-‘‘Tāvatiṃsesu devesu, vepacittāsurā gatā’’ti; (Nāma. pari. 438);
-
-5\. Satisūrabhāvabrahmacariyayogyatādiguṇehi ukkaṭṭhamanatāya mano ussannaṃ etesanti **manussā**. Tathā hi paramasatinepakkādippattā buddhādayopi manussabhūtāyeva. Jambudīpavāsino cettha nippariyāyato manussā. Tehi pana samānarūpāditāya saddhiṃ parittadīpavāsīhi itaramahādīpavāsinopi ‘‘manussā’’ti vuccanti. Lokiyā pana ‘‘manuno ādikhattiyassa apaccaṃ puttāti manussā’’ti vadanti. Manussānaṃ nivāsabhūtā bhūmi idha **manussā**. Evaṃ sesesupi.
-
-Catūsu mahārājesu bhatti etesaṃ, catunnaṃ vā mahārājānaṃ nivāsaṭṭhānabhūte cātumahārāje bhavāti **cātumahārājikā**. Māghena māṇavena saddhiṃ tettiṃsa sahapuññakārino ettha nibbattāti taṃsahacaritaṭṭhānaṃ tettiṃsaṃ, tadeva tāvatiṃsaṃ, taṃnivāso etesanti **tāvatiṃsā**ti vadanti. Yasmā pana ‘‘sahassaṃ cātumahārājikānaṃ sahassaṃ tāvatiṃsāna’’nti (a. ni. 3.81) vacanato sesacakkavāḷesupi chakāmāvacaradevalokā atthi, tasmā nāmamattameva etaṃ tassa devalokassāti gahetabbaṃ. Dukkhato yātā apayātāti **yāmā**. Attano sirisampattiyā tusaṃ pītiṃ itā gatāti **tusitā**. Nimmāne rati etesanti **nimmānaratino**. Paranimmitesu bhogesu attano vasaṃ vattentīti **paranimmitavasavattino**.
-
-7\. Mahābrahmānaṃ paricārikattā tesaṃ parisati bhavāti **brahmapārisajjā**. Tesaṃ purohitaṭṭhāne ṭhitattā **brahmapurohitā**. Tehi tehi jhānādīhi guṇavisesehi brūhitā parivuddhāti brahmāno, vaṇṇavantatāya ceva dīghāyukatādīhi ca brahmapārisajjādīhi mahantā brahmānoti **mahābrahmāno**. Tayopete paṇītaratanapabhāvabhāsitasamānatalavāsino.
-
-8\. Uparimehi parittā ābhā etesanti **parittābhā**. Appamāṇā ābhā etesanti **appamāṇābhā**. Valāhakato vijju viya ito cito ca ābhā sarati nissarati etesaṃ sappītikajjhānanibbattakkhandhasantānattāti **ābhassarā**. Daṇḍadīpikāya vā acci viya etesaṃ sarīrato ābhā chijjitvā chijjitvā patantī viya sarati nissaratīti **ābhassarā**. Yathāvuttāya vā pabhāya ābhāsanasīlāti **ābhassarā**. Etepi tayo paṇītaratanapabhāvabhāsitekatalavāsino.
-
-9\. Subhāti ekagghanā acalā sarīrābhā vuccati, sā uparibrahmehi parittā etesanti **parittasubhā**. Appamāṇā subhā etesanti **appamāṇasubhā**. Pabhāsamudayasaṅkhātehi subhehi kiṇṇā ākiṇṇāti **subhakiṇhā**. ‘‘Subhākiṇṇā’’ti ca vattabbe ā-saddassa rassattaṃ, antimaṇa-kārassa ca ha-kāraṃ katvā ‘‘subhakiṇhā’’ti vuttaṃ. Etepi paṇītaratanapabhāvabhāsitekatalavāsino.
-
-10\. Jhānappabhāvanibbattaṃ vipulaṃ phalametesanti **vehapphalā**. Saññāvirāgabhāvanānibbattarūpasantatimattattā natthi saññā, taṃmukhena vuttāvasesā arūpakkhandhā ca etesanti asaññā. Teyeva sattāti **asaññasattā**. Etepi paṇītaratanapabhāvabhāsitekatalavāsino. Suddhānaṃ anāgāmiarahantānameva āvāsāti suddhāvāsā. Anunayapaṭighābhāvato vā suddho āvāso etesanti suddhāvāsā, tesaṃ nivāsabhūmipi **suddhāvāsā**.
-
-11\. Imesu pana paṭhamatalavāsino appakena kālena attano ṭhānaṃ na vijahantīti **avihā**. Dutiyatalavāsino na kenaci tappantīti **atappā**. Tatiyatalavāsino paramasundararūpattā sukhena dissantīti **sudassā**. Catutthatalavāsino suparisuddhadassanattā sukhena passantīti **sudassino**. Pañcamatalavāsino pana ukkaṭṭhasampattikattā natthi etesaṃ kaniṭṭhabhāvoti **akaniṭṭhā**.
-
-12\. Ākāsānañcāyatane pavattā paṭhamāruppavipākabhūtacatukkhandhā eva, tehi paricchinnaokāso vā **ākāsānañcāyatanabhūmi**. Evaṃ sesesupi.
-
-13\. Puthujjanā, sotāpannā ca sakadāgāmino cāpi puggalā suddhāvāsesu sabbathā na labbhantīti sambandho. Puthujjanādīnañca paṭikkhepena anāgāmiarahantānameva tattha lābho vutto hoti.
-
-14\. **Sesaṭṭhānesū**ti suddhāvāsaapāyaasaññivajjitesu sesaṭṭhānesu ariyā, anariyāpi ca labbhanti.
-
-*Bhūmicatukkavaṇṇanā niṭṭhitā.*
-
-#### Paṭisandhicatukkavaṇṇanā
-
-16\. **Okkantikkhaṇe**ti paṭisandhikkhaṇe.
-
-17\. Jātiyā andho **jaccandho**. Kiñcāpi jātikkhaṇe aṇḍajajalābujā sabbepi acakkhukāva. Tathāpi cakkhādiuppajjanārahakālepi cakkhuppattivibandhakakammappaṭibāhitasāmatthiyena dinnapaṭisandhinā, itarenapi vā kammena anuppādetabbacakkhuko satto **jaccandho** nāma. Apare pana ‘‘jaccandhoti pasūtiyaṃyeva andho, mātukucchiyaṃ andho hutvā nikkhantoti attho, tena duhetukatihetukānaṃ mātukucchiyaṃ cakkhussa avipajjanaṃ siddha’’nti vadanti. **Jaccandhādīna**nti ettha **ādi**ggahaṇena jaccabadhirajaccamūgajaccajaḷajaccummattakapaṇḍakaubhatobyañjanakanapuṃsakamammādīnaṃ saṅgaho. Apare pana ‘‘ekacce ahetukapaṭisandhikā avikalindriyā hutvā thokaṃ vicāraṇapakatikā honti, tādisānampi ādisaddena saṅgaho’’ti vadanti. Bhummadeve sitā nissitā taggatikattāti **bhummassitā**. Sukhasamussayato vinipātāti **vinipātikā**.
-
-18\. **Sabbatthāpi kāmasugatiya**nti devamanussavasena sattavidhāyapi kāmasugatiyaṃ.
-
-21\. **Tesū**ti yathāvuttapaṭisandhiyuttesu puggalesu, apāyādīsu vā. **Āyuppamāṇagaṇanāya niyamo natthi** kesañci cirāyukattā, kesañci ciratarāyukattā ca. Tathācāhu –
-
-‘‘Āpāyikamanussāyu- 
-Paricchedo na vijjati; 
-Tathā hi kālo mandhātā, 
-Yakkhā keci cirāyuno’’ti. –
-
-Apāyesu hi kammameva pamāṇaṃ, tattha nibbattānaṃ yāva kammaṃ nakhīyati. Tāva cavanābhāvato, tathā bhummadevānaṃ. Tesupi hi nibbattā keci sattāhādikālaṃ tiṭṭhanti, keci kappamattampi, tathā manussānampi kadāci tesampi asaṅkhyeyyāyukattā kadāci dasavassāyukattā. ‘‘Yo ciraṃ jīvati, so vassasataṃ jīvati, appaṃ vā bhiyyo (dī. ni. 2.7; saṃ. ni. 1.145; a. ni. 7.74), dutiyaṃ vassasataṃ na pāpuṇātī’’ti idaṃ pana ajjatanakālike sandhāya vuttaṃ.
-
-22\. **Dibbāni pañcavassasatānī**ti manussānaṃ paññāsa vassāni ekadinaṃ, tadanurūpato māsasaṃvacchare paricchinditvā dibbappamāṇāni pañcavassasatāni āyuppamāṇaṃ hoti. Vuttampi cetaṃ –
-
-‘‘Yāni paññāsa vassāni, manussānaṃ dino tahiṃ; 
-Tiṃsarattidivo māso, māsā dvādasa saṃvaccharaṃ; 
-Tena saṃvaccharenāyu, dibbaṃ pañcasataṃ mata’’nti.
-
-**Manussagaṇanāyā**ti manussānaṃ saṃvaccharagaṇanāya. **Tato catugguṇa**nti cātumahārājikānaṃ paññāsamānussakavassaparimitaṃ divasaṃ, dibbāni ca pañcavassasatāni diguṇaṃ katvā dibbavassasahassāni tāvatiṃsānaṃ sambhavatīti evaṃ divasasaṃvaccharadiguṇavasena catugguṇaṃ, taṃ pana dibbagaṇanāya vassasahassaṃ, manussagaṇanāya saṭṭhivassasatasahassādhikatikoṭippamāṇaṃ hoti. **Tato catugguṇaṃ yāmāna**nti tāvatiṃsānamāyuppamāṇato vuttanayena catugguṇaṃ, dibbagaṇanāya dvisahassaṃ, manussagaṇanāya cattālīsavassasatasahassādhikā cuddasa vassakoṭiyo honti. **Tato catugguṇaṃ tusitāna**nti dibbāni cattāri vassasahassāni, manussagaṇanāya saṭṭhivassasatasahassādhikā sattapaññāsa vassakoṭiyo. **Tato catugguṇaṃ nimmānaratīna**nti dibbāni aṭṭhavassasahassāni, manussagaṇanāya dve vassakoṭisatāni cattālīsavassasatasahassādhikā tiṃsa vassakoṭiyo ca. **Tato catugguṇaṃ paranimmitavasavattīna**nti dibbāni soḷasa vassasahassāni.
-
-23\. Manussagaṇanaṃ pana sayameva dassento āha **‘‘navasatañcā’’**tyādi. Vassānaṃ sambandhi navasataṃ ekavīsa koṭiyo, tathā saṭṭhi ca vassasatasahassāni vasavattīsu āyuppamāṇanti sambandho.
-
-25\. **Dutiyajjhānabhūmiya**nti catukkanayavasena vuttaṃ. Tato paraṃ pavattiyaṃ, cavanakāle ca tathārūpameva bhavaṅgacutivasena pavattitvā nirujjhatīti yojanā.
-
-29\. **Tesū**ti tāhi gahitapaṭisandhikesu brahmesu. **Kappassā**ti asaṅkhyeyyakappassa. Na hi brahmapārisajjādīnaṃ tiṇṇaṃ mahākappavasena āyuparicchedo sambhavati ekakappepi tesaṃ avināsābhāvena paripuṇṇakappe asambhavato. Tathā hesa (visuddhi. 2.409) loko sattavāresu agginā vinassati, aṭṭhame vāre udakena, puna sattavāresu agginā, aṭṭhame vāre udakenāti evaṃ aṭṭhasu aṭṭhakesu paripuṇṇesu pacchime vāre vātena vinassati. Tattha paṭhamajjhānatalaṃ upādāya agginā, dutiyatatiyajjhānatalaṃ upādāya udakena, catutthajjhānatalaṃ upādāya vātena vinassati. Vuttampi cetaṃ –
-
-‘‘Satta sattagginā vārā, aṭṭhame aṭṭhame dakā; 
-Catusaṭṭhi yadā puṇṇā, eko vāyuvaro siyā.
-
-‘‘Agginābhassarā heṭṭhā, āpena subhakiṇhato; 
-Vehapphalato vātena, evaṃ loko vinassatī’’ti. –
-
-Tasmā tiṇṇampi paṭhamajjhānatalānaṃ ekakappepi avināsābhāvato sakalakappe tesaṃ sambhavo natthīti asaṅkhyeyyakappavasena tesaṃ āyuparicchedo daṭṭhabbo. Dutiyajjhānāditalato paṭṭhāya pana paripuṇṇassa mahākappassa vasena, na asaṅkhyeyyakappavasena. **Asaṅkhyeyyakappo**ti ca yojanāyāmavitthārato setasāsaparāsito vassasatavassasataccayena ekekabījassa haraṇena sāsaparāsino parikkhayepi akkhayasabhāvassa mahākappassa catutthabhāgo. So pana sattharogadubbhikkhānaṃ aññatarasaṃvaṭṭena bahūsu vināsamupagatesu avasiṭṭhasattasantānappavattakusalakammānubhāvena dasavassato paṭṭhāya anukkamena asaṅkhyeyyāyukappamāṇesu sattesu puna asaddhammasamādānavasena kamena parihāyitvā dasavassāyukesu jātesu rogādīnaṃ aññatarasaṃvaṭṭena sattānaṃ vināsappattiyāva ‘‘ayameko antarakappo’’ti evaṃ paricchinnassa antarakappassa vasena catusaṭṭhiantarakappappamāṇo hoti, ‘‘vīsatiantarakappappamāṇo’’ti ca vadanti.
-
-45\. Ākāsānañcāyatanaṃ upagacchantīti **ākāsānañcāyatanūpagā**.
-
-49\. **Ekamevā**ti bhūmito, jātito, sampayuttadhammato, saṅkhārato ca samānameva. **Ekajātiya**nti ekasmiṃ bhave.
-
-*Paṭisandhicatukkavaṇṇanā niṭṭhitā.*
-
 #### Kammacatukkavaṇṇanā
 
 50\. Idāni kammacatukkaṃ catūhākārehi dassetuṃ **‘‘janaka’’**ntyādi āraddhaṃ, janayatīti **janakaṃ**. Upatthambhetīti **upatthambhakaṃ**. Upagantvā pīḷetīti **upapīḷakaṃ**. Upagantvā ghātetīti **upaghātakaṃ**.
@@ -1985,131 +1921,8 @@ Na punāññattha jāyanti, sabbe ariyapuggalā;
 Brahmalokagatā heṭṭhā, ariyā nopapajjare’’ti. (nāma. pari. 452-453);
 
 *Kammacatukkavaṇṇanā niṭṭhitā.*
-
-#### Cutipaṭisandhikkamavaṇṇanā
-
-89\. **‘‘Āyukkhayenā’’**tyādīsu satipi kammānubhāve taṃtaṃgatīsu yathāparicchinnassa āyuno parikkhayena maraṇaṃ **āyukkhayamaraṇaṃ**. Satipi tattha tattha paricchinnāyusese gatikālādipaccayasāmaggiyañca taṃtaṃbhavasādhakassa kammuno pariniṭṭhitavipākattā maraṇaṃ **kammakkhayamaraṇaṃ**. Āyukammānaṃ samakameva parikkhīṇattā maraṇaṃ **ubhayakkhayamaraṇaṃ**. Satipi tasmiṃ duvime purimabhavasiddhassa kassaci upacchedakakammuno balena satthaharaṇādīhi upakkamehi upacchijjamānasantānānaṃ, guṇamahantesu vā katena kenaci upakkamena āyūhitaupacchedakakammunā paṭibāhitasāmatthiyassa kammassa taṃtaṃattabhāvappavattane asamatthabhāvato dusimārakalāburājādīnaṃ viya taṅkhaṇeyeva ṭhānācāvanavasena pavattamaraṇaṃ **upacchedakamaraṇaṃ** nāma. Idaṃ pana nerayikānaṃ uttarakuruvāsīnaṃ kesañci devānañca na hoti. Tenāhu –
-
-‘‘Upakkamena vā kesañcupacchedakakammunā’’ti. (sa. sa. 62);
-
-Maraṇassa uppatti pavatti **maraṇuppatti**.
-
-90\. **Maraṇakāle**ti maraṇāsannakāle. **Yathāraha**nti taṃtaṃgatīsu uppajjanakasattānurūpaṃ, katthaci pana anuppajjamānassa khīṇāsavassa yathopaṭṭhitaṃ nāmarūpadhammādikameva cutipariyosānānaṃ gocarabhāvaṃ gacchati, na kammakammanimittādayo. **Upaladdhapubba**nti cetiyadassanādivasena pubbe **upaladdhaṃ. Upakaraṇabhūta**nti pupphādivasena upakaraṇabhūtaṃ. **Upalabhitabba**nti anubhavitabbaṃ. **Upabhogabhūta**nti accharāvimānakapparukkhanirayaggiādikaṃ upabhuñjitabbaṃ. Accharāvimānakapparukkhamātukucchiādigataṃ hi rūpāyatanaṃ sugatinimittaṃ. Nirayagginirayapālādigataṃ duggatinimittaṃ. Gatiyā nimittaṃ **gatinimittaṃ**.
-
-**Kammabalenā**ti paṭisandhinibbattakassa kusalākusalakammassa ānubhāvena. **Channaṃ dvārāna**nti vakkhamānanayena yathāsambhavaṃ channaṃ upapattidvārānaṃ, yadi kusalakammaṃ vipaccati, tadā parisuddhaṃ kusalacittaṃ pavattati, atha akusalakammaṃ, tadā upakkiliṭṭhaṃ akusalacittanti āha **‘‘vipaccamānaka…pe… kiliṭṭhaṃ vā’’**ti. Tenāha bhagavā ‘‘nimittassādagadhitaṃ vā, bhikkhave, viññāṇaṃ tiṭṭhamānaṃ tiṭṭhati, anubyañjanassādagadhitaṃ vā, tasmiṃ ce samaye kālaṃ karoti, ṭhānametaṃ vijjati, yaṃ dvinnaṃ gatīnaṃ aññataraṃ gatiṃ upapajjeyya nirayaṃ vā tiracchānayoniṃ vā’’ti (saṃ. ni. 4.235). **Tatthoṇataṃ vā**ti tasmiṃ upapajjitabbabhave oṇataṃ viya, tatthoṇataṃ evāti vā padacchedo. **‘‘Bāhullenā’’**ti ettha adhippāyo ‘‘yebhuyyena bhavantare’’ti ettha vuttanayena daṭṭhabbo. Atha vā ‘‘yathāraha’’nti imināva so sakkā saṅgahetunti **‘‘bāhullenā’’**ti iminā sahasā occhijjamānajīvitānaṃ saṇikaṃ marantānaṃ viya na abhikkhaṇamevāti dīpitanti viññāyati. **Abhinavakaraṇavasenā**ti taṅkhaṇe kariyamānaṃ viya attānaṃ abhinavakaraṇavasena.
-
-91\. **Paccāsannamaraṇassā**ti ekavīthippamāṇāyukavasena, tato vā kiñci adhikāyukavasena samāsannamaraṇassa. **Vīthicittāvasāne**ti tadārammaṇapariyosānānaṃ, javanapariyosānānaṃ vā vīthicittānaṃ avasāne. Tattha ‘‘kāmabhavato cavitvā tattheva uppajjamānānaṃ tadārammaṇapariyosānāni, sesānaṃ javanapariyosānānī’’ti **dhammānusāraṇiyaṃ** vuttaṃ. **Bhavaṅgakkhayevā**ti yadi ekajavanavīthito adhikatarāyuseso siyā, tadā bhavaṅgāvasāne vā uppajjitvā nirujjhati. Atha ekacittakkhaṇāyuseso siyā, tadā vīthicittāvasāne, tañca atītakammādivisayameva. **‘‘Tassānantaramevā’’**ti iminā antarābhavavādimataṃ paṭikkhipati.
-
-**Yathāraha**nti kammakaraṇakālassa, vipākadānakālassa ca anurūpavasena. Atha vā vipaccamānakakammānurūpaṃ anusayavasena, javanasahajātavasena vā pavattianurūpatotyattho. Nanu ca ‘‘avijjānusayaparikkhittenā’’tyādi vuttaṃ. Javanasahajātānañca kathaṃ anusayabhāvoti? Nāyaṃ doso anusayasadisatāya tāsampi anusayavohārabhāvato. Itarathā akusalakammasahajātānaṃ bhavataṇhāsahajātānaṃ vā cutiāsannajavanasahajātānañca saṅgaho na siyā. Avijjāva appahīnaṭṭhena anusayanato pavattanato anusayo, tena parikkhittena parivāritena. Taṇhānusayova mūlaṃ padhānaṃ sahakārīkāraṇabhūtaṃ imassāti **taṇhānusayamūlako. Saṅkhārenā**ti kusalākusalakammena kammasahajātaphassādidhammasamudāyena cutiāsannajavanasahajātena vā, tena janiyamānaṃ. Avijjāya hi paṭicchannādīnavavisaye taṇhā nāmeti, khipanakasaṅkhārasammatā yathāvuttasaṅkhārā khipanti, yathāhu –
-
-‘‘Avijjātaṇhāsaṅkhāra-sahajehi apāyinaṃ; 
-Visayādīnavacchādinamanakkhipakehi tu.
-
-‘‘Appahīnehi sesānaṃ, chādanaṃ namanampi ca; 
-Khipakā pana saṅkhārā, kusalāva bhavantihā’’ti. (sa. sa. 164-165);
-
-**Sampayuttehi pariggayhamāna**nti attanā sampayuttehi phassādīhi dhammehi sampayuttapaccayādinā parivāretvā gayhamānaṃ, **sahajātānamadhiṭṭhānabhāvena pubbaṅgamabhūta**nti attanā sahajātānaṃ patiṭṭhānabhāvena padhānabhūtaṃ. ‘‘Manopubbaṅgamā dhammā’’ti (dha. pa. 1-2) hi vuttaṃ. **Bhavantarapaṭisandhānavasenā**ti purimabhavantarassa, pacchimabhavantarassa ca aññamaññaṃ ekābaddhaṃ viya paṭisandahanavasena uppajjamānameva patiṭṭhāti, na ito gantvātyadhippāyo. Na hi purimabhavapariyāpanno koci dhammo bhavantaraṃ saṅkamati, nāpi purimabhavapariyāpannahetūhi vinā uppajjati paṭighosapadīpamuddā viyāti alamatippapañcena.
-
-92\. Mandaṃ hutvā pavattāni **mandappavattāni**. Paccuppannārammaṇesu āpāthagatesu manodvāre gatinimittavasena, pañcadvāre kammanimittavasenātyadhippāyo. **Paṭisandhibhavaṅgānampi paccuppannārammaṇatā labbhatī**ti manodvāre tāva paṭisandhiyā catunnaṃ bhavaṅgānañca, pañcadvāre pana paṭisandhiyāva paccuppannārammaṇabhāvo labbhati. Tathā hi kassaci manodvāre āpāthamāgataṃ paccuppannaṃ gatinimittaṃ ārabbha uppannāya tadārammaṇapariyosānāya cittavīthiyā anantaraṃ cuticitte uppanne tadanantaraṃ pañcacittakkhaṇāyuke ārammaṇe pavattāya paṭisandhiyā catunnaṃ bhavaṅgānaṃ, pañcadvāre ca ñātakādīhi upaṭṭhāpitesu deyyadhammesu vaṇṇādike ārabbha yathārahaṃ pavattāya cittavīthiyā cuticittassa ca anantaraṃ ekacittakkhaṇāyuke ārammaṇe pavattāya paṭisandhiyā paccuppannārammaṇe pavatti upalabbhatīti ayamettha saṅkhepo, vitthāro pana **visuddhimagge**(visuddhi. 2.620 ādayo)** vibhaṅgaṭṭhakathāyaṃ** (vibha. aṭṭha. 227) vā saṅkhārapaccayāviññāṇapadavaṇṇanāyaṃ vuttanayena daṭṭhabbo. **Chadvāraggahita**nti kammanimittaṃ chadvāraggahitaṃ, gatinimittaṃ chaṭṭhadvāraggahitanti yathāsambhavaṃ yojetabbaṃ. Apare pana avisesato vaṇṇenti. **Saccasaṅkhepe**pi tenevādhippāyena idaṃ vuttaṃ –
-
-‘‘Pañcadvāre siyā sandhi, vinā kammaṃ dvigocare’’ti; (Sa. sa. 173);
-
-**Aṭṭhakathāyaṃ** (visuddhi. 2.624-625; vibha. aṭṭha. 227) pana ‘‘gatinimittaṃ manodvāre āpāthamāgacchatī’’ti vuttattā, tadārammaṇāya ca pañcadvārikapaṭisandhiyā adassitattā, **mūlaṭīkā**dīsu ca ‘‘kammabalena upaṭṭhāpitaṃ vaṇṇāyatanaṃ supinaṃ passantassa viya dibbacakkhussa viya ca manodvāreyeva gocarabhāvaṃ gacchatī’’ti (visuddhi. mahā. 2.623) niyametvā vuttattā tesaṃ vacanaṃ na sampaṭicchanti ācariyā. ‘‘Paccuppannañcā’’ti ettha gatinimittaṃ tāva paccuppannārammaṇaṃ yujjati, kammanimittaṃ pana paṭisandhijanakakammasseva nimittabhūtaṃ adhippetanti kathaṃ tassa cutiāsannajavanehi gahitassa paccuppannabhāvo sambhavati. Na hi tadeva ārammaṇupaṭṭhāpakaṃ, tadeva paṭisandhijanakaṃ bhaveyya upacitabhāvābhāvato anassāditattā ca. ‘‘Katattā upacitattā’’ti (dha. sa. 431) hi vacanato punappunaṃ laddhāsevanameva kammaṃ paṭisandhiṃ ākaḍḍhati. **Paṭisambhidāmagge** (paṭi. ma. 1.232) ca nikantikkhaṇe dvinnaṃ hetūnaṃ paccayāpi sahetukapaṭisandhiyā vuttattākatūpacitampi kammaṃ taṇhāya assāditameva vipākaṃ abhinipphādeti, tadā ca paṭisandhiyā samānavīthiyaṃ viya pavattamānāni cutiāsannajavanāni kathaṃ punappunaṃ laddhāsevanāni siyuṃ, kathañca tāni tadā kaṇhāya parāmaṭṭhāni. Apica paccuppannaṃ kammanimittaṃ cutiāsannappavattānaṃ pañcadvārikajavanānaṃ ārammaṇaṃ hoti. ‘‘Pañcadvārikakammañca paṭisandhinimittakaṃ na hoti paridubbalabhāvato’’ti **aṭṭhakathāyaṃ** (visuddhi. 2.620; vibha. aṭṭha. 227) vuttanti saccametaṃ. Ñātakādīhi upaṭṭhāpitesu pana pupphādīsu sannihitesveva maraṇasambhavato tattha vaṇṇādikaṃ ārabbha cutiāsannavīthito purimabhāgappavattānaṃ paṭisandhijananasamatthānaṃ manodvārikajavanānaṃ ārammaṇabhūtena saha samānattā tadekasantatipatitaṃ cutiāsannajavanaggahitampi paccuppannaṃ vaṇṇādikaṃ kammanimittabhāvena vuttaṃ. Evañca katvā vuttaṃ **ānandācariyena** ‘‘pañcadvāre ca āpāthamāgacchantaṃ paccuppannaṃ kammanimittaṃ āsannakatakammārammaṇasantatiyaṃ uppannaṃ, taṃsadisañca daṭṭhabba’’nti (vibha. mūlaṭī. 227; visuddhi. mahā. 2.623).
-
-94\. **Yathāraha**nti dutiyacatutthapaṭhamatatiyānaṃ paṭisandhīnaṃ anurūpato.
-
-98\. Āruppacutiyā paraṃ heṭṭhimāruppavajjitā āruppapaṭisandhiyo honti uparūpariarūpīnaṃ heṭṭhimaheṭṭhimakammassa anāyūhanato, upacārajjhānassa pana balavabhāvato tassa vipākabhūtā kāmatihetukā paṭisandhiyo honti. Rūpāvacaracutiyā paraṃ ahetukarahitā upacārajjhānānubhāveneva duhetukatihetukapaṭisandhiyo siyuṃ, kāmatihetumhā cutito paraṃ sabbā eva kāmarūpārūpabhavapariyāpannā yathārahaṃ ahetukādipaṭisandhiyo siyuṃ. Itaro duhetukāhetukacutito paraṃ kāmesveva bhavesu tihetukādipaṭisandhiyo siyuṃ.
-
-*Cutipaṭisandhikkamavaṇṇanā niṭṭhitā.*
-
-99\. Paṭisandhiyā nirodhassa anantarato **paṭisandhinirodhānantarato. Tadeva citta**nti taṃsadisatāya tabbohārappavattattā tadeva cittaṃ yathā ‘‘tāniyeva osadhānī’’ti. **Asati vīthicittuppāde**ti antarantarā vīthicittānaṃ uppāde asati, cuticittaṃ hutvā nirujjhati tadeva cittanti sambandho.
-
-101\. **Parivattantā pavattanti** yāva vaṭṭamūlasamucchedātyadhippāyo.
-
-102\. Yathā **iha** bhavepaṭisandhi ceva bhavaṅgañca vīthiyo ca cuti ca, tathā puna bhavantare paṭisandhibhavaṅganti evamādikā ayaṃ cittasantati parivattatīti yojanā. Keci pana imasmiṃ paricchede vīthimuttasaṅgahasseva dassitattā paṭisandhibhavaṅgacutīnameva idha gahaṇaṃ yuttantyādhippāyena ‘‘paṭisandhibhavaṅgavīthiyo’’ti imassa paṭisandhibhavaṅgappavāhāti atthaṃ vadanti, taṃ tesaṃ matimattaṃ pavattisaṅgahadassanāvasāne tattha saṅgahitānaṃ sabbesameva nigamanassa adhippetattā. Evañhi sati ‘‘paṭisaṅkhāya panetamaddhuva’’nti ettha sabbesameva eta-saddena parāmasanaṃ suṭṭhu upapannaṃ hoti. **Etaṃ** yathāvuttaṃ vaṭṭapavattaṃ **addhuvaṃ** aniccaṃ palokadhammaṃ **paṭisaṅkhāya** paccavekkhitvā **budhā** paṇḍitā **cirāya** cirakālaṃ subbatā hutvā **accutaṃ** dhuvaṃ acavanadhammaṃ **padaṃ** nibbānaṃ **adhigantvā** maggaphalañāṇena sacchikatvā tatoyeva suṭṭhu samucchinnasinehabandhanā **samaṃ** nirupadhisesanibbānadhātuṃ **essanti** pāpuṇissanti.
-
-*Iti abhidhammatthavibhāviniyā nāma abhidhammatthasaṅgahavaṇṇanāya*
-
-*Vīthimuttaparicchedavaṇṇanā niṭṭhitā.*
 </TabItem>
 <TabItem label="Pāḷi (Brahmi)">
-1\. 𑀏𑀢𑁆𑀢𑀸𑀯𑀢𑀸 𑀯𑀻𑀣𑀺𑀲𑀗𑁆𑀕𑀳𑀁 𑀤𑀲𑁆𑀲𑁂𑀢𑁆𑀯𑀸 𑀇𑀤𑀸𑀦𑀺 𑀯𑀻𑀣𑀺𑀫𑀼𑀢𑁆𑀢𑀲𑀗𑁆𑀕𑀳𑀁 𑀤𑀲𑁆𑀲𑁂𑀢𑀼𑀫𑀸𑀭𑀪𑀦𑁆𑀢𑁄 𑀆𑀳 **‘‘𑀯𑀻𑀣𑀺𑀘𑀺𑀢𑁆𑀢𑀯𑀲𑁂𑀦𑁂𑀯’’**𑀦𑁆𑀢𑁆𑀬𑀸𑀤𑀺. **𑀏𑀯𑀁** 𑀬𑀣𑀸𑀯𑀼𑀢𑁆𑀢𑀦𑀬𑁂𑀦 𑀯𑀻𑀣𑀺𑀘𑀺𑀢𑁆𑀢𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀢𑁄 𑀅𑀧𑀭𑀪𑀸𑀕𑁂 𑀘𑀼𑀢𑀺𑀧𑀭𑀺𑀬𑁄𑀲𑀸𑀦𑀁 𑀧𑀯𑀢𑁆𑀢𑀺𑀲𑀗𑁆𑀕𑀳𑁄 𑀦𑀸𑀫 𑀲𑀗𑁆𑀕𑀳𑁄 𑀉𑀤𑀻𑀭𑀺𑀢𑁄, 𑀇𑀤𑀸𑀦𑀺 𑀢𑀤𑀦𑀦𑁆𑀢𑀭𑀁 **𑀲𑀦𑁆𑀥𑀺𑀬𑀁** 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑀸𑀮𑁂, 𑀢𑀤𑀸𑀲𑀦𑁆𑀦𑀢𑀸𑀬 𑀢𑀁𑀕𑀳𑀡𑁂𑀦𑁂𑀯 𑀕𑀳𑀺𑀢𑀘𑀼𑀢𑀺𑀓𑀸𑀮𑁂 𑀘 𑀧𑀯𑀢𑁆𑀢𑀺𑀲𑀗𑁆𑀕𑀳𑁄 𑀯𑀼𑀘𑁆𑀘𑀢𑀻𑀢𑀺 𑀬𑁄𑀚𑀦𑀸.
-
-#### 𑀪𑀽𑀫𑀺𑀘𑀢𑀼𑀓𑁆𑀓𑀯𑀡𑁆𑀡𑀦𑀸
-
-3\. 𑀧𑀼𑀜𑁆𑀜𑀲𑀫𑁆𑀫𑀢𑀸 𑀅𑀬𑀸 𑀬𑁂𑀪𑀼𑀬𑁆𑀬𑁂𑀦 𑀅𑀧𑀕𑀢𑁄𑀢𑀺 𑀅𑀧𑀸𑀬𑁄, 𑀲𑁄𑀬𑁂𑀯 𑀪𑀽𑀫𑀺 𑀪𑀯𑀦𑁆𑀢𑀺 𑀏𑀢𑁆𑀣 𑀲𑀢𑁆𑀢𑀸𑀢𑀺 **𑀅𑀧𑀸𑀬𑀪𑀽𑀫𑀺**. 𑀅𑀦𑁂𑀓𑀯𑀺𑀥𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀺𑀅𑀥𑀺𑀝𑁆𑀞𑀸𑀦𑀢𑀸𑀬 𑀲𑁄𑀪𑀦𑀸 𑀕𑀦𑁆𑀢𑀩𑁆𑀩𑀢𑁄 𑀉𑀧𑀧𑀚𑁆𑀚𑀺𑀢𑀩𑁆𑀩𑀢𑁄 𑀕𑀢𑀻𑀢𑀺 𑀲𑀼𑀕𑀢𑀺, 𑀓𑀸𑀫𑀢𑀡𑁆𑀳𑀸𑀲𑀳𑀘𑀭𑀺𑀢𑀸 𑀲𑀼𑀕𑀢𑀺 𑀓𑀸𑀫𑀲𑀼𑀕𑀢𑀺, 𑀲𑀸𑀬𑁂𑀯 𑀪𑀽𑀫𑀻𑀢𑀺 **𑀓𑀸𑀫𑀲𑀼𑀕𑀢𑀺𑀪𑀽𑀫𑀺**. 𑀏𑀯𑀁 𑀲𑁂𑀲𑁂𑀲𑀼𑀧𑀺.
-
-4\. 𑀅𑀬𑀢𑁄 𑀲𑀼𑀔𑀢𑁄 𑀦𑀺𑀕𑁆𑀕𑀢𑁄𑀢𑀺 **𑀦𑀺𑀭𑀬𑁄**. 𑀢𑀺𑀭𑁄 𑀅𑀜𑁆𑀘𑀺𑀢𑀸𑀢𑀺 𑀢𑀺𑀭𑀘𑁆𑀙𑀸𑀦𑀸, 𑀢𑁂𑀲𑀁 𑀬𑁄𑀦𑀺 **𑀢𑀺𑀭𑀘𑁆𑀙𑀸𑀦𑀬𑁄𑀦𑀺**. 𑀬𑀯𑀦𑁆𑀢𑀺 𑀢𑀸𑀬 𑀲𑀢𑁆𑀢𑀸 𑀅𑀫𑀺𑀲𑁆𑀲𑀺𑀢𑀸𑀧𑀺 𑀲𑀫𑀸𑀦𑀚𑀸𑀢𑀺𑀢𑀸𑀬 𑀫𑀺𑀲𑁆𑀲𑀺𑀢𑀸 𑀯𑀺𑀬 𑀳𑁄𑀦𑁆𑀢𑀻𑀢𑀺 **𑀬𑁄𑀦𑀺**. 𑀲𑀸 𑀧𑀦 𑀅𑀢𑁆𑀣𑀢𑁄 𑀔𑀦𑁆𑀥𑀸𑀦𑀁 𑀧𑀯𑀢𑁆𑀢𑀺𑀯𑀺𑀲𑁂𑀲𑁄. 𑀧𑀓𑀝𑁆𑀞𑁂𑀦 𑀲𑀼𑀔𑀢𑁄 𑀇𑀢𑀸 𑀕𑀢𑀸𑀢𑀺 𑀧𑁂𑀢𑀸, 𑀦𑀺𑀚𑁆𑀛𑀸𑀫𑀢𑀡𑁆𑀳𑀺𑀓𑀸𑀤𑀺𑀪𑁂𑀤𑀸𑀦𑀁 𑀧𑁂𑀢𑀸𑀦𑀁 𑀯𑀺𑀲𑀬𑁄 **𑀧𑁂𑀢𑁆𑀢𑀺𑀯𑀺𑀲𑀬𑁄**. 𑀏𑀢𑁆𑀣 𑀧𑀦 𑀢𑀺𑀭𑀘𑁆𑀙𑀸𑀦𑀬𑁄𑀦𑀺𑀧𑁂𑀢𑁆𑀢𑀺𑀯𑀺𑀲𑀬𑀕𑁆𑀕𑀳𑀡𑁂𑀦 𑀔𑀦𑁆𑀥𑀸𑀦𑀁𑀬𑁂𑀯 𑀕𑀳𑀡𑀁 𑀢𑁂𑀲𑀁 𑀢𑀸𑀤𑀺𑀲𑀲𑁆𑀲 𑀧𑀭𑀺𑀘𑁆𑀙𑀺𑀦𑁆𑀦𑁄𑀓𑀸𑀲𑀲𑁆𑀲 𑀅𑀪𑀸𑀯𑀢𑁄. 𑀬𑀢𑁆𑀣 𑀯𑀸 𑀢𑁂 𑀅𑀭𑀜𑁆𑀜𑀧𑀩𑁆𑀩𑀢𑀧𑀸𑀤𑀸𑀤𑀺𑀓𑁂 𑀦𑀺𑀩𑀤𑁆𑀥𑀯𑀸𑀲𑀁 𑀯𑀲𑀦𑁆𑀢𑀺, 𑀢𑀸𑀤𑀺𑀲𑀲𑁆𑀲 𑀞𑀸𑀦𑀲𑁆𑀲 𑀯𑀲𑁂𑀦 𑀑𑀓𑀸𑀲𑁄𑀧𑀺 𑀕𑀳𑁂𑀢𑀩𑁆𑀩𑁄. 𑀦 𑀲𑀼𑀭𑀦𑁆𑀢𑀺 𑀇𑀲𑁆𑀲𑀭𑀺𑀬𑀓𑀻𑀴𑀸𑀤𑀻𑀳𑀺 𑀦 𑀤𑀺𑀩𑁆𑀩𑀦𑁆𑀢𑀻𑀢𑀺 **𑀅𑀲𑀼𑀭𑀸,** 𑀧𑁂𑀢𑀸𑀲𑀼𑀭𑀸. 𑀇𑀢𑀭𑁂 𑀧𑀦 𑀦 𑀲𑀼𑀭𑀸 𑀲𑀼𑀭𑀧𑁆𑀧𑀝𑀺𑀧𑀓𑁆𑀔𑀸𑀢𑀺 𑀅𑀲𑀼𑀭𑀸, 𑀇𑀥 𑀘 𑀧𑁂𑀢𑀸𑀲𑀼𑀭𑀸𑀦𑀫𑁂𑀯 𑀕𑀳𑀡𑀁 𑀇𑀢𑀭𑁂𑀲𑀁 𑀢𑀸𑀯𑀢𑀺𑀁𑀲𑁂𑀲𑀼 𑀕𑀳𑀡𑀲𑁆𑀲 𑀇𑀘𑁆𑀙𑀺𑀢𑀢𑁆𑀢𑀸. 𑀢𑀣𑀸 𑀳𑀺 𑀯𑀼𑀢𑁆𑀢𑀁 𑀆𑀘𑀭𑀺𑀬𑁂𑀦 –
-
-‘‘𑀢𑀸𑀯𑀢𑀺𑀁𑀲𑁂𑀲𑀼 𑀤𑁂𑀯𑁂𑀲𑀼, 𑀯𑁂𑀧𑀘𑀺𑀢𑁆𑀢𑀸𑀲𑀼𑀭𑀸 𑀕𑀢𑀸’’𑀢𑀺; (𑀦𑀸𑀫. 𑀧𑀭𑀺. 438);
-
-5\. 𑀲𑀢𑀺𑀲𑀽𑀭𑀪𑀸𑀯𑀩𑁆𑀭𑀳𑁆𑀫𑀘𑀭𑀺𑀬𑀬𑁄𑀕𑁆𑀬𑀢𑀸𑀤𑀺𑀕𑀼𑀡𑁂𑀳𑀺 𑀉𑀓𑁆𑀓𑀝𑁆𑀞𑀫𑀦𑀢𑀸𑀬 𑀫𑀦𑁄 𑀉𑀲𑁆𑀲𑀦𑁆𑀦𑀁 𑀏𑀢𑁂𑀲𑀦𑁆𑀢𑀺 **𑀫𑀦𑀼𑀲𑁆𑀲𑀸**. 𑀢𑀣𑀸 𑀳𑀺 𑀧𑀭𑀫𑀲𑀢𑀺𑀦𑁂𑀧𑀓𑁆𑀓𑀸𑀤𑀺𑀧𑁆𑀧𑀢𑁆𑀢𑀸 𑀩𑀼𑀤𑁆𑀥𑀸𑀤𑀬𑁄𑀧𑀺 𑀫𑀦𑀼𑀲𑁆𑀲𑀪𑀽𑀢𑀸𑀬𑁂𑀯. 𑀚𑀫𑁆𑀩𑀼𑀤𑀻𑀧𑀯𑀸𑀲𑀺𑀦𑁄 𑀘𑁂𑀢𑁆𑀣 𑀦𑀺𑀧𑁆𑀧𑀭𑀺𑀬𑀸𑀬𑀢𑁄 𑀫𑀦𑀼𑀲𑁆𑀲𑀸. 𑀢𑁂𑀳𑀺 𑀧𑀦 𑀲𑀫𑀸𑀦𑀭𑀽𑀧𑀸𑀤𑀺𑀢𑀸𑀬 𑀲𑀤𑁆𑀥𑀺𑀁 𑀧𑀭𑀺𑀢𑁆𑀢𑀤𑀻𑀧𑀯𑀸𑀲𑀻𑀳𑀺 𑀇𑀢𑀭𑀫𑀳𑀸𑀤𑀻𑀧𑀯𑀸𑀲𑀺𑀦𑁄𑀧𑀺 ‘‘𑀫𑀦𑀼𑀲𑁆𑀲𑀸’’𑀢𑀺 𑀯𑀼𑀘𑁆𑀘𑀦𑁆𑀢𑀺. 𑀮𑁄𑀓𑀺𑀬𑀸 𑀧𑀦 ‘‘𑀫𑀦𑀼𑀦𑁄 𑀆𑀤𑀺𑀔𑀢𑁆𑀢𑀺𑀬𑀲𑁆𑀲 𑀅𑀧𑀘𑁆𑀘𑀁 𑀧𑀼𑀢𑁆𑀢𑀸𑀢𑀺 𑀫𑀦𑀼𑀲𑁆𑀲𑀸’’𑀢𑀺 𑀯𑀤𑀦𑁆𑀢𑀺. 𑀫𑀦𑀼𑀲𑁆𑀲𑀸𑀦𑀁 𑀦𑀺𑀯𑀸𑀲𑀪𑀽𑀢𑀸 𑀪𑀽𑀫𑀺 𑀇𑀥 **𑀫𑀦𑀼𑀲𑁆𑀲𑀸**. 𑀏𑀯𑀁 𑀲𑁂𑀲𑁂𑀲𑀼𑀧𑀺.
-
-𑀘𑀢𑀽𑀲𑀼 𑀫𑀳𑀸𑀭𑀸𑀚𑁂𑀲𑀼 𑀪𑀢𑁆𑀢𑀺 𑀏𑀢𑁂𑀲𑀁, 𑀘𑀢𑀼𑀦𑁆𑀦𑀁 𑀯𑀸 𑀫𑀳𑀸𑀭𑀸𑀚𑀸𑀦𑀁 𑀦𑀺𑀯𑀸𑀲𑀝𑁆𑀞𑀸𑀦𑀪𑀽𑀢𑁂 𑀘𑀸𑀢𑀼𑀫𑀳𑀸𑀭𑀸𑀚𑁂 𑀪𑀯𑀸𑀢𑀺 **𑀘𑀸𑀢𑀼𑀫𑀳𑀸𑀭𑀸𑀚𑀺𑀓𑀸**. 𑀫𑀸𑀖𑁂𑀦 𑀫𑀸𑀡𑀯𑁂𑀦 𑀲𑀤𑁆𑀥𑀺𑀁 𑀢𑁂𑀢𑁆𑀢𑀺𑀁𑀲 𑀲𑀳𑀧𑀼𑀜𑁆𑀜𑀓𑀸𑀭𑀺𑀦𑁄 𑀏𑀢𑁆𑀣 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀸𑀢𑀺 𑀢𑀁𑀲𑀳𑀘𑀭𑀺𑀢𑀝𑁆𑀞𑀸𑀦𑀁 𑀢𑁂𑀢𑁆𑀢𑀺𑀁𑀲𑀁, 𑀢𑀤𑁂𑀯 𑀢𑀸𑀯𑀢𑀺𑀁𑀲𑀁, 𑀢𑀁𑀦𑀺𑀯𑀸𑀲𑁄 𑀏𑀢𑁂𑀲𑀦𑁆𑀢𑀺 **𑀢𑀸𑀯𑀢𑀺𑀁𑀲𑀸**𑀢𑀺 𑀯𑀤𑀦𑁆𑀢𑀺. 𑀬𑀲𑁆𑀫𑀸 𑀧𑀦 ‘‘𑀲𑀳𑀲𑁆𑀲𑀁 𑀘𑀸𑀢𑀼𑀫𑀳𑀸𑀭𑀸𑀚𑀺𑀓𑀸𑀦𑀁 𑀲𑀳𑀲𑁆𑀲𑀁 𑀢𑀸𑀯𑀢𑀺𑀁𑀲𑀸𑀦’’𑀦𑁆𑀢𑀺 (𑀅. 𑀦𑀺. 3.81) 𑀯𑀘𑀦𑀢𑁄 𑀲𑁂𑀲𑀘𑀓𑁆𑀓𑀯𑀸𑀴𑁂𑀲𑀼𑀧𑀺 𑀙𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀤𑁂𑀯𑀮𑁄𑀓𑀸 𑀅𑀢𑁆𑀣𑀺, 𑀢𑀲𑁆𑀫𑀸 𑀦𑀸𑀫𑀫𑀢𑁆𑀢𑀫𑁂𑀯 𑀏𑀢𑀁 𑀢𑀲𑁆𑀲 𑀤𑁂𑀯𑀮𑁄𑀓𑀲𑁆𑀲𑀸𑀢𑀺 𑀕𑀳𑁂𑀢𑀩𑁆𑀩𑀁. 𑀤𑀼𑀓𑁆𑀔𑀢𑁄 𑀬𑀸𑀢𑀸 𑀅𑀧𑀬𑀸𑀢𑀸𑀢𑀺 **𑀬𑀸𑀫𑀸**. 𑀅𑀢𑁆𑀢𑀦𑁄 𑀲𑀺𑀭𑀺𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀢𑀼𑀲𑀁 𑀧𑀻𑀢𑀺𑀁 𑀇𑀢𑀸 𑀕𑀢𑀸𑀢𑀺 **𑀢𑀼𑀲𑀺𑀢𑀸**. 𑀦𑀺𑀫𑁆𑀫𑀸𑀦𑁂 𑀭𑀢𑀺 𑀏𑀢𑁂𑀲𑀦𑁆𑀢𑀺 **𑀦𑀺𑀫𑁆𑀫𑀸𑀦𑀭𑀢𑀺𑀦𑁄**. 𑀧𑀭𑀦𑀺𑀫𑁆𑀫𑀺𑀢𑁂𑀲𑀼 𑀪𑁄𑀕𑁂𑀲𑀼 𑀅𑀢𑁆𑀢𑀦𑁄 𑀯𑀲𑀁 𑀯𑀢𑁆𑀢𑁂𑀦𑁆𑀢𑀻𑀢𑀺 **𑀧𑀭𑀦𑀺𑀫𑁆𑀫𑀺𑀢𑀯𑀲𑀯𑀢𑁆𑀢𑀺𑀦𑁄**.
-
-7\. 𑀫𑀳𑀸𑀩𑁆𑀭𑀳𑁆𑀫𑀸𑀦𑀁 𑀧𑀭𑀺𑀘𑀸𑀭𑀺𑀓𑀢𑁆𑀢𑀸 𑀢𑁂𑀲𑀁 𑀧𑀭𑀺𑀲𑀢𑀺 𑀪𑀯𑀸𑀢𑀺 **𑀩𑁆𑀭𑀳𑁆𑀫𑀧𑀸𑀭𑀺𑀲𑀚𑁆𑀚𑀸**. 𑀢𑁂𑀲𑀁 𑀧𑀼𑀭𑁄𑀳𑀺𑀢𑀝𑁆𑀞𑀸𑀦𑁂 𑀞𑀺𑀢𑀢𑁆𑀢𑀸 **𑀩𑁆𑀭𑀳𑁆𑀫𑀧𑀼𑀭𑁄𑀳𑀺𑀢𑀸**. 𑀢𑁂𑀳𑀺 𑀢𑁂𑀳𑀺 𑀛𑀸𑀦𑀸𑀤𑀻𑀳𑀺 𑀕𑀼𑀡𑀯𑀺𑀲𑁂𑀲𑁂𑀳𑀺 𑀩𑁆𑀭𑀽𑀳𑀺𑀢𑀸 𑀧𑀭𑀺𑀯𑀼𑀤𑁆𑀥𑀸𑀢𑀺 𑀩𑁆𑀭𑀳𑁆𑀫𑀸𑀦𑁄, 𑀯𑀡𑁆𑀡𑀯𑀦𑁆𑀢𑀢𑀸𑀬 𑀘𑁂𑀯 𑀤𑀻𑀖𑀸𑀬𑀼𑀓𑀢𑀸𑀤𑀻𑀳𑀺 𑀘 𑀩𑁆𑀭𑀳𑁆𑀫𑀧𑀸𑀭𑀺𑀲𑀚𑁆𑀚𑀸𑀤𑀻𑀳𑀺 𑀫𑀳𑀦𑁆𑀢𑀸 𑀩𑁆𑀭𑀳𑁆𑀫𑀸𑀦𑁄𑀢𑀺 **𑀫𑀳𑀸𑀩𑁆𑀭𑀳𑁆𑀫𑀸𑀦𑁄**. 𑀢𑀬𑁄𑀧𑁂𑀢𑁂 𑀧𑀡𑀻𑀢𑀭𑀢𑀦𑀧𑀪𑀸𑀯𑀪𑀸𑀲𑀺𑀢𑀲𑀫𑀸𑀦𑀢𑀮𑀯𑀸𑀲𑀺𑀦𑁄.
-
-8\. 𑀉𑀧𑀭𑀺𑀫𑁂𑀳𑀺 𑀧𑀭𑀺𑀢𑁆𑀢𑀸 𑀆𑀪𑀸 𑀏𑀢𑁂𑀲𑀦𑁆𑀢𑀺 **𑀧𑀭𑀺𑀢𑁆𑀢𑀸𑀪𑀸**. 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀸 𑀆𑀪𑀸 𑀏𑀢𑁂𑀲𑀦𑁆𑀢𑀺 **𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀸𑀪𑀸**. 𑀯𑀮𑀸𑀳𑀓𑀢𑁄 𑀯𑀺𑀚𑁆𑀚𑀼 𑀯𑀺𑀬 𑀇𑀢𑁄 𑀘𑀺𑀢𑁄 𑀘 𑀆𑀪𑀸 𑀲𑀭𑀢𑀺 𑀦𑀺𑀲𑁆𑀲𑀭𑀢𑀺 𑀏𑀢𑁂𑀲𑀁 𑀲𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀚𑁆𑀛𑀸𑀦𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀓𑁆𑀔𑀦𑁆𑀥𑀲𑀦𑁆𑀢𑀸𑀦𑀢𑁆𑀢𑀸𑀢𑀺 **𑀆𑀪𑀲𑁆𑀲𑀭𑀸**. 𑀤𑀡𑁆𑀟𑀤𑀻𑀧𑀺𑀓𑀸𑀬 𑀯𑀸 𑀅𑀘𑁆𑀘𑀺 𑀯𑀺𑀬 𑀏𑀢𑁂𑀲𑀁 𑀲𑀭𑀻𑀭𑀢𑁄 𑀆𑀪𑀸 𑀙𑀺𑀚𑁆𑀚𑀺𑀢𑁆𑀯𑀸 𑀙𑀺𑀚𑁆𑀚𑀺𑀢𑁆𑀯𑀸 𑀧𑀢𑀦𑁆𑀢𑀻 𑀯𑀺𑀬 𑀲𑀭𑀢𑀺 𑀦𑀺𑀲𑁆𑀲𑀭𑀢𑀻𑀢𑀺 **𑀆𑀪𑀲𑁆𑀲𑀭𑀸**. 𑀬𑀣𑀸𑀯𑀼𑀢𑁆𑀢𑀸𑀬 𑀯𑀸 𑀧𑀪𑀸𑀬 𑀆𑀪𑀸𑀲𑀦𑀲𑀻𑀮𑀸𑀢𑀺 **𑀆𑀪𑀲𑁆𑀲𑀭𑀸**. 𑀏𑀢𑁂𑀧𑀺 𑀢𑀬𑁄 𑀧𑀡𑀻𑀢𑀭𑀢𑀦𑀧𑀪𑀸𑀯𑀪𑀸𑀲𑀺𑀢𑁂𑀓𑀢𑀮𑀯𑀸𑀲𑀺𑀦𑁄.
-
-9\. 𑀲𑀼𑀪𑀸𑀢𑀺 𑀏𑀓𑀕𑁆𑀖𑀦𑀸 𑀅𑀘𑀮𑀸 𑀲𑀭𑀻𑀭𑀸𑀪𑀸 𑀯𑀼𑀘𑁆𑀘𑀢𑀺, 𑀲𑀸 𑀉𑀧𑀭𑀺𑀩𑁆𑀭𑀳𑁆𑀫𑁂𑀳𑀺 𑀧𑀭𑀺𑀢𑁆𑀢𑀸 𑀏𑀢𑁂𑀲𑀦𑁆𑀢𑀺 **𑀧𑀭𑀺𑀢𑁆𑀢𑀲𑀼𑀪𑀸**. 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀸 𑀲𑀼𑀪𑀸 𑀏𑀢𑁂𑀲𑀦𑁆𑀢𑀺 **𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀲𑀼𑀪𑀸**. 𑀧𑀪𑀸𑀲𑀫𑀼𑀤𑀬𑀲𑀗𑁆𑀔𑀸𑀢𑁂𑀳𑀺 𑀲𑀼𑀪𑁂𑀳𑀺 𑀓𑀺𑀡𑁆𑀡𑀸 𑀆𑀓𑀺𑀡𑁆𑀡𑀸𑀢𑀺 **𑀲𑀼𑀪𑀓𑀺𑀡𑁆𑀳𑀸**. ‘‘𑀲𑀼𑀪𑀸𑀓𑀺𑀡𑁆𑀡𑀸’’𑀢𑀺 𑀘 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑁂 𑀆-𑀲𑀤𑁆𑀤𑀲𑁆𑀲 𑀭𑀲𑁆𑀲𑀢𑁆𑀢𑀁, 𑀅𑀦𑁆𑀢𑀺𑀫𑀡-𑀓𑀸𑀭𑀲𑁆𑀲 𑀘 𑀳-𑀓𑀸𑀭𑀁 𑀓𑀢𑁆𑀯𑀸 ‘‘𑀲𑀼𑀪𑀓𑀺𑀡𑁆𑀳𑀸’’𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁. 𑀏𑀢𑁂𑀧𑀺 𑀧𑀡𑀻𑀢𑀭𑀢𑀦𑀧𑀪𑀸𑀯𑀪𑀸𑀲𑀺𑀢𑁂𑀓𑀢𑀮𑀯𑀸𑀲𑀺𑀦𑁄.
-
-10\. 𑀛𑀸𑀦𑀧𑁆𑀧𑀪𑀸𑀯𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀁 𑀯𑀺𑀧𑀼𑀮𑀁 𑀨𑀮𑀫𑁂𑀢𑁂𑀲𑀦𑁆𑀢𑀺 **𑀯𑁂𑀳𑀧𑁆𑀨𑀮𑀸**. 𑀲𑀜𑁆𑀜𑀸𑀯𑀺𑀭𑀸𑀕𑀪𑀸𑀯𑀦𑀸𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀭𑀽𑀧𑀲𑀦𑁆𑀢𑀢𑀺𑀫𑀢𑁆𑀢𑀢𑁆𑀢𑀸 𑀦𑀢𑁆𑀣𑀺 𑀲𑀜𑁆𑀜𑀸, 𑀢𑀁𑀫𑀼𑀔𑁂𑀦 𑀯𑀼𑀢𑁆𑀢𑀸𑀯𑀲𑁂𑀲𑀸 𑀅𑀭𑀽𑀧𑀓𑁆𑀔𑀦𑁆𑀥𑀸 𑀘 𑀏𑀢𑁂𑀲𑀦𑁆𑀢𑀺 𑀅𑀲𑀜𑁆𑀜𑀸. 𑀢𑁂𑀬𑁂𑀯 𑀲𑀢𑁆𑀢𑀸𑀢𑀺 **𑀅𑀲𑀜𑁆𑀜𑀲𑀢𑁆𑀢𑀸**. 𑀏𑀢𑁂𑀧𑀺 𑀧𑀡𑀻𑀢𑀭𑀢𑀦𑀧𑀪𑀸𑀯𑀪𑀸𑀲𑀺𑀢𑁂𑀓𑀢𑀮𑀯𑀸𑀲𑀺𑀦𑁄. 𑀲𑀼𑀤𑁆𑀥𑀸𑀦𑀁 𑀅𑀦𑀸𑀕𑀸𑀫𑀺𑀅𑀭𑀳𑀦𑁆𑀢𑀸𑀦𑀫𑁂𑀯 𑀆𑀯𑀸𑀲𑀸𑀢𑀺 𑀲𑀼𑀤𑁆𑀥𑀸𑀯𑀸𑀲𑀸. 𑀅𑀦𑀼𑀦𑀬𑀧𑀝𑀺𑀖𑀸𑀪𑀸𑀯𑀢𑁄 𑀯𑀸 𑀲𑀼𑀤𑁆𑀥𑁄 𑀆𑀯𑀸𑀲𑁄 𑀏𑀢𑁂𑀲𑀦𑁆𑀢𑀺 𑀲𑀼𑀤𑁆𑀥𑀸𑀯𑀸𑀲𑀸, 𑀢𑁂𑀲𑀁 𑀦𑀺𑀯𑀸𑀲𑀪𑀽𑀫𑀺𑀧𑀺 **𑀲𑀼𑀤𑁆𑀥𑀸𑀯𑀸𑀲𑀸**.
-
-11\. 𑀇𑀫𑁂𑀲𑀼 𑀧𑀦 𑀧𑀞𑀫𑀢𑀮𑀯𑀸𑀲𑀺𑀦𑁄 𑀅𑀧𑁆𑀧𑀓𑁂𑀦 𑀓𑀸𑀮𑁂𑀦 𑀅𑀢𑁆𑀢𑀦𑁄 𑀞𑀸𑀦𑀁 𑀦 𑀯𑀺𑀚𑀳𑀦𑁆𑀢𑀻𑀢𑀺 **𑀅𑀯𑀺𑀳𑀸**. 𑀤𑀼𑀢𑀺𑀬𑀢𑀮𑀯𑀸𑀲𑀺𑀦𑁄 𑀦 𑀓𑁂𑀦𑀘𑀺 𑀢𑀧𑁆𑀧𑀦𑁆𑀢𑀻𑀢𑀺 **𑀅𑀢𑀧𑁆𑀧𑀸**. 𑀢𑀢𑀺𑀬𑀢𑀮𑀯𑀸𑀲𑀺𑀦𑁄 𑀧𑀭𑀫𑀲𑀼𑀦𑁆𑀤𑀭𑀭𑀽𑀧𑀢𑁆𑀢𑀸 𑀲𑀼𑀔𑁂𑀦 𑀤𑀺𑀲𑁆𑀲𑀦𑁆𑀢𑀻𑀢𑀺 **𑀲𑀼𑀤𑀲𑁆𑀲𑀸**. 𑀘𑀢𑀼𑀢𑁆𑀣𑀢𑀮𑀯𑀸𑀲𑀺𑀦𑁄 𑀲𑀼𑀧𑀭𑀺𑀲𑀼𑀤𑁆𑀥𑀤𑀲𑁆𑀲𑀦𑀢𑁆𑀢𑀸 𑀲𑀼𑀔𑁂𑀦 𑀧𑀲𑁆𑀲𑀦𑁆𑀢𑀻𑀢𑀺 **𑀲𑀼𑀤𑀲𑁆𑀲𑀺𑀦𑁄**. 𑀧𑀜𑁆𑀘𑀫𑀢𑀮𑀯𑀸𑀲𑀺𑀦𑁄 𑀧𑀦 𑀉𑀓𑁆𑀓𑀝𑁆𑀞𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀺𑀓𑀢𑁆𑀢𑀸 𑀦𑀢𑁆𑀣𑀺 𑀏𑀢𑁂𑀲𑀁 𑀓𑀦𑀺𑀝𑁆𑀞𑀪𑀸𑀯𑁄𑀢𑀺 **𑀅𑀓𑀦𑀺𑀝𑁆𑀞𑀸**.
-
-12\. 𑀆𑀓𑀸𑀲𑀸𑀦𑀜𑁆𑀘𑀸𑀬𑀢𑀦𑁂 𑀧𑀯𑀢𑁆𑀢𑀸 𑀧𑀞𑀫𑀸𑀭𑀼𑀧𑁆𑀧𑀯𑀺𑀧𑀸𑀓𑀪𑀽𑀢𑀘𑀢𑀼𑀓𑁆𑀔𑀦𑁆𑀥𑀸 𑀏𑀯, 𑀢𑁂𑀳𑀺 𑀧𑀭𑀺𑀘𑁆𑀙𑀺𑀦𑁆𑀦𑀑𑀓𑀸𑀲𑁄 𑀯𑀸 **𑀆𑀓𑀸𑀲𑀸𑀦𑀜𑁆𑀘𑀸𑀬𑀢𑀦𑀪𑀽𑀫𑀺**. 𑀏𑀯𑀁 𑀲𑁂𑀲𑁂𑀲𑀼𑀧𑀺.
-
-13\. 𑀧𑀼𑀣𑀼𑀚𑁆𑀚𑀦𑀸, 𑀲𑁄𑀢𑀸𑀧𑀦𑁆𑀦𑀸 𑀘 𑀲𑀓𑀤𑀸𑀕𑀸𑀫𑀺𑀦𑁄 𑀘𑀸𑀧𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑀸 𑀲𑀼𑀤𑁆𑀥𑀸𑀯𑀸𑀲𑁂𑀲𑀼 𑀲𑀩𑁆𑀩𑀣𑀸 𑀦 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀻𑀢𑀺 𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑁄. 𑀧𑀼𑀣𑀼𑀚𑁆𑀚𑀦𑀸𑀤𑀻𑀦𑀜𑁆𑀘 𑀧𑀝𑀺𑀓𑁆𑀔𑁂𑀧𑁂𑀦 𑀅𑀦𑀸𑀕𑀸𑀫𑀺𑀅𑀭𑀳𑀦𑁆𑀢𑀸𑀦𑀫𑁂𑀯 𑀢𑀢𑁆𑀣 𑀮𑀸𑀪𑁄 𑀯𑀼𑀢𑁆𑀢𑁄 𑀳𑁄𑀢𑀺.
-
-14\. **𑀲𑁂𑀲𑀝𑁆𑀞𑀸𑀦𑁂𑀲𑀽**𑀢𑀺 𑀲𑀼𑀤𑁆𑀥𑀸𑀯𑀸𑀲𑀅𑀧𑀸𑀬𑀅𑀲𑀜𑁆𑀜𑀺𑀯𑀚𑁆𑀚𑀺𑀢𑁂𑀲𑀼 𑀲𑁂𑀲𑀝𑁆𑀞𑀸𑀦𑁂𑀲𑀼 𑀅𑀭𑀺𑀬𑀸, 𑀅𑀦𑀭𑀺𑀬𑀸𑀧𑀺 𑀘 𑀮𑀩𑁆𑀪𑀦𑁆𑀢𑀺.
-
-*𑀪𑀽𑀫𑀺𑀘𑀢𑀼𑀓𑁆𑀓𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
-
-#### 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀘𑀢𑀼𑀓𑁆𑀓𑀯𑀡𑁆𑀡𑀦𑀸
-
-16\. **𑀑𑀓𑁆𑀓𑀦𑁆𑀢𑀺𑀓𑁆𑀔𑀡𑁂**𑀢𑀺 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑁆𑀔𑀡𑁂.
-
-17\. 𑀚𑀸𑀢𑀺𑀬𑀸 𑀅𑀦𑁆𑀥𑁄 **𑀚𑀘𑁆𑀘𑀦𑁆𑀥𑁄**. 𑀓𑀺𑀜𑁆𑀘𑀸𑀧𑀺 𑀚𑀸𑀢𑀺𑀓𑁆𑀔𑀡𑁂 𑀅𑀡𑁆𑀟𑀚𑀚𑀮𑀸𑀩𑀼𑀚𑀸 𑀲𑀩𑁆𑀩𑁂𑀧𑀺 𑀅𑀘𑀓𑁆𑀔𑀼𑀓𑀸𑀯. 𑀢𑀣𑀸𑀧𑀺 𑀘𑀓𑁆𑀔𑀸𑀤𑀺𑀉𑀧𑁆𑀧𑀚𑁆𑀚𑀦𑀸𑀭𑀳𑀓𑀸𑀮𑁂𑀧𑀺 𑀘𑀓𑁆𑀔𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀯𑀺𑀩𑀦𑁆𑀥𑀓𑀓𑀫𑁆𑀫𑀧𑁆𑀧𑀝𑀺𑀩𑀸𑀳𑀺𑀢𑀲𑀸𑀫𑀢𑁆𑀣𑀺𑀬𑁂𑀦 𑀤𑀺𑀦𑁆𑀦𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀦𑀸, 𑀇𑀢𑀭𑁂𑀦𑀧𑀺 𑀯𑀸 𑀓𑀫𑁆𑀫𑁂𑀦 𑀅𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑁂𑀢𑀩𑁆𑀩𑀘𑀓𑁆𑀔𑀼𑀓𑁄 𑀲𑀢𑁆𑀢𑁄 **𑀚𑀘𑁆𑀘𑀦𑁆𑀥𑁄** 𑀦𑀸𑀫. 𑀅𑀧𑀭𑁂 𑀧𑀦 ‘‘𑀚𑀘𑁆𑀘𑀦𑁆𑀥𑁄𑀢𑀺 𑀧𑀲𑀽𑀢𑀺𑀬𑀁𑀬𑁂𑀯 𑀅𑀦𑁆𑀥𑁄, 𑀫𑀸𑀢𑀼𑀓𑀼𑀘𑁆𑀙𑀺𑀬𑀁 𑀅𑀦𑁆𑀥𑁄 𑀳𑀼𑀢𑁆𑀯𑀸 𑀦𑀺𑀓𑁆𑀔𑀦𑁆𑀢𑁄𑀢𑀺 𑀅𑀢𑁆𑀣𑁄, 𑀢𑁂𑀦 𑀤𑀼𑀳𑁂𑀢𑀼𑀓𑀢𑀺𑀳𑁂𑀢𑀼𑀓𑀸𑀦𑀁 𑀫𑀸𑀢𑀼𑀓𑀼𑀘𑁆𑀙𑀺𑀬𑀁 𑀘𑀓𑁆𑀔𑀼𑀲𑁆𑀲 𑀅𑀯𑀺𑀧𑀚𑁆𑀚𑀦𑀁 𑀲𑀺𑀤𑁆𑀥’’𑀦𑁆𑀢𑀺 𑀯𑀤𑀦𑁆𑀢𑀺. **𑀚𑀘𑁆𑀘𑀦𑁆𑀥𑀸𑀤𑀻𑀦**𑀦𑁆𑀢𑀺 𑀏𑀢𑁆𑀣 **𑀆𑀤𑀺**𑀕𑁆𑀕𑀳𑀡𑁂𑀦 𑀚𑀘𑁆𑀘𑀩𑀥𑀺𑀭𑀚𑀘𑁆𑀘𑀫𑀽𑀕𑀚𑀘𑁆𑀘𑀚𑀴𑀚𑀘𑁆𑀘𑀼𑀫𑁆𑀫𑀢𑁆𑀢𑀓𑀧𑀡𑁆𑀟𑀓𑀉𑀪𑀢𑁄𑀩𑁆𑀬𑀜𑁆𑀚𑀦𑀓𑀦𑀧𑀼𑀁𑀲𑀓𑀫𑀫𑁆𑀫𑀸𑀤𑀻𑀦𑀁 𑀲𑀗𑁆𑀕𑀳𑁄. 𑀅𑀧𑀭𑁂 𑀧𑀦 ‘‘𑀏𑀓𑀘𑁆𑀘𑁂 𑀅𑀳𑁂𑀢𑀼𑀓𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑀸 𑀅𑀯𑀺𑀓𑀮𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀳𑀼𑀢𑁆𑀯𑀸 𑀣𑁄𑀓𑀁 𑀯𑀺𑀘𑀸𑀭𑀡𑀧𑀓𑀢𑀺𑀓𑀸 𑀳𑁄𑀦𑁆𑀢𑀺, 𑀢𑀸𑀤𑀺𑀲𑀸𑀦𑀫𑁆𑀧𑀺 𑀆𑀤𑀺𑀲𑀤𑁆𑀤𑁂𑀦 𑀲𑀗𑁆𑀕𑀳𑁄’’𑀢𑀺 𑀯𑀤𑀦𑁆𑀢𑀺. 𑀪𑀼𑀫𑁆𑀫𑀤𑁂𑀯𑁂 𑀲𑀺𑀢𑀸 𑀦𑀺𑀲𑁆𑀲𑀺𑀢𑀸 𑀢𑀕𑁆𑀕𑀢𑀺𑀓𑀢𑁆𑀢𑀸𑀢𑀺 **𑀪𑀼𑀫𑁆𑀫𑀲𑁆𑀲𑀺𑀢𑀸**. 𑀲𑀼𑀔𑀲𑀫𑀼𑀲𑁆𑀲𑀬𑀢𑁄 𑀯𑀺𑀦𑀺𑀧𑀸𑀢𑀸𑀢𑀺 **𑀯𑀺𑀦𑀺𑀧𑀸𑀢𑀺𑀓𑀸**.
-
-18\. **𑀲𑀩𑁆𑀩𑀢𑁆𑀣𑀸𑀧𑀺 𑀓𑀸𑀫𑀲𑀼𑀕𑀢𑀺𑀬**𑀦𑁆𑀢𑀺 𑀤𑁂𑀯𑀫𑀦𑀼𑀲𑁆𑀲𑀯𑀲𑁂𑀦 𑀲𑀢𑁆𑀢𑀯𑀺𑀥𑀸𑀬𑀧𑀺 𑀓𑀸𑀫𑀲𑀼𑀕𑀢𑀺𑀬𑀁.
-
-21\. **𑀢𑁂𑀲𑀽**𑀢𑀺 𑀬𑀣𑀸𑀯𑀼𑀢𑁆𑀢𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀼𑀢𑁆𑀢𑁂𑀲𑀼 𑀧𑀼𑀕𑁆𑀕𑀮𑁂𑀲𑀼, 𑀅𑀧𑀸𑀬𑀸𑀤𑀻𑀲𑀼 𑀯𑀸. **𑀆𑀬𑀼𑀧𑁆𑀧𑀫𑀸𑀡𑀕𑀡𑀦𑀸𑀬 𑀦𑀺𑀬𑀫𑁄 𑀦𑀢𑁆𑀣𑀺** 𑀓𑁂𑀲𑀜𑁆𑀘𑀺 𑀘𑀺𑀭𑀸𑀬𑀼𑀓𑀢𑁆𑀢𑀸, 𑀓𑁂𑀲𑀜𑁆𑀘𑀺 𑀘𑀺𑀭𑀢𑀭𑀸𑀬𑀼𑀓𑀢𑁆𑀢𑀸 𑀘. 𑀢𑀣𑀸𑀘𑀸𑀳𑀼 –
-
-‘‘𑀆𑀧𑀸𑀬𑀺𑀓𑀫𑀦𑀼𑀲𑁆𑀲𑀸𑀬𑀼- 
-𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁄 𑀦 𑀯𑀺𑀚𑁆𑀚𑀢𑀺; 
-𑀢𑀣𑀸 𑀳𑀺 𑀓𑀸𑀮𑁄 𑀫𑀦𑁆𑀥𑀸𑀢𑀸, 
-𑀬𑀓𑁆𑀔𑀸 𑀓𑁂𑀘𑀺 𑀘𑀺𑀭𑀸𑀬𑀼𑀦𑁄’’𑀢𑀺. –
-
-𑀅𑀧𑀸𑀬𑁂𑀲𑀼 𑀳𑀺 𑀓𑀫𑁆𑀫𑀫𑁂𑀯 𑀧𑀫𑀸𑀡𑀁, 𑀢𑀢𑁆𑀣 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀸𑀦𑀁 𑀬𑀸𑀯 𑀓𑀫𑁆𑀫𑀁 𑀦𑀔𑀻𑀬𑀢𑀺. 𑀢𑀸𑀯 𑀘𑀯𑀦𑀸𑀪𑀸𑀯𑀢𑁄, 𑀢𑀣𑀸 𑀪𑀼𑀫𑁆𑀫𑀤𑁂𑀯𑀸𑀦𑀁. 𑀢𑁂𑀲𑀼𑀧𑀺 𑀳𑀺 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀸 𑀓𑁂𑀘𑀺 𑀲𑀢𑁆𑀢𑀸𑀳𑀸𑀤𑀺𑀓𑀸𑀮𑀁 𑀢𑀺𑀝𑁆𑀞𑀦𑁆𑀢𑀺, 𑀓𑁂𑀘𑀺 𑀓𑀧𑁆𑀧𑀫𑀢𑁆𑀢𑀫𑁆𑀧𑀺, 𑀢𑀣𑀸 𑀫𑀦𑀼𑀲𑁆𑀲𑀸𑀦𑀫𑁆𑀧𑀺 𑀓𑀤𑀸𑀘𑀺 𑀢𑁂𑀲𑀫𑁆𑀧𑀺 𑀅𑀲𑀗𑁆𑀔𑁆𑀬𑁂𑀬𑁆𑀬𑀸𑀬𑀼𑀓𑀢𑁆𑀢𑀸 𑀓𑀤𑀸𑀘𑀺 𑀤𑀲𑀯𑀲𑁆𑀲𑀸𑀬𑀼𑀓𑀢𑁆𑀢𑀸. ‘‘𑀬𑁄 𑀘𑀺𑀭𑀁 𑀚𑀻𑀯𑀢𑀺, 𑀲𑁄 𑀯𑀲𑁆𑀲𑀲𑀢𑀁 𑀚𑀻𑀯𑀢𑀺, 𑀅𑀧𑁆𑀧𑀁 𑀯𑀸 𑀪𑀺𑀬𑁆𑀬𑁄 (𑀤𑀻. 𑀦𑀺. 2.7; 𑀲𑀁. 𑀦𑀺. 1.145; 𑀅. 𑀦𑀺. 7.74), 𑀤𑀼𑀢𑀺𑀬𑀁 𑀯𑀲𑁆𑀲𑀲𑀢𑀁 𑀦 𑀧𑀸𑀧𑀼𑀡𑀸𑀢𑀻’’𑀢𑀺 𑀇𑀤𑀁 𑀧𑀦 𑀅𑀚𑁆𑀚𑀢𑀦𑀓𑀸𑀮𑀺𑀓𑁂 𑀲𑀦𑁆𑀥𑀸𑀬 𑀯𑀼𑀢𑁆𑀢𑀁.
-
-22\. **𑀤𑀺𑀩𑁆𑀩𑀸𑀦𑀺 𑀧𑀜𑁆𑀘𑀯𑀲𑁆𑀲𑀲𑀢𑀸𑀦𑀻**𑀢𑀺 𑀫𑀦𑀼𑀲𑁆𑀲𑀸𑀦𑀁 𑀧𑀜𑁆𑀜𑀸𑀲 𑀯𑀲𑁆𑀲𑀸𑀦𑀺 𑀏𑀓𑀤𑀺𑀦𑀁, 𑀢𑀤𑀦𑀼𑀭𑀽𑀧𑀢𑁄 𑀫𑀸𑀲𑀲𑀁𑀯𑀘𑁆𑀙𑀭𑁂 𑀧𑀭𑀺𑀘𑁆𑀙𑀺𑀦𑁆𑀤𑀺𑀢𑁆𑀯𑀸 𑀤𑀺𑀩𑁆𑀩𑀧𑁆𑀧𑀫𑀸𑀡𑀸𑀦𑀺 𑀧𑀜𑁆𑀘𑀯𑀲𑁆𑀲𑀲𑀢𑀸𑀦𑀺 𑀆𑀬𑀼𑀧𑁆𑀧𑀫𑀸𑀡𑀁 𑀳𑁄𑀢𑀺. 𑀯𑀼𑀢𑁆𑀢𑀫𑁆𑀧𑀺 𑀘𑁂𑀢𑀁 –
-
-‘‘𑀬𑀸𑀦𑀺 𑀧𑀜𑁆𑀜𑀸𑀲 𑀯𑀲𑁆𑀲𑀸𑀦𑀺, 𑀫𑀦𑀼𑀲𑁆𑀲𑀸𑀦𑀁 𑀤𑀺𑀦𑁄 𑀢𑀳𑀺𑀁; 
-𑀢𑀺𑀁𑀲𑀭𑀢𑁆𑀢𑀺𑀤𑀺𑀯𑁄 𑀫𑀸𑀲𑁄, 𑀫𑀸𑀲𑀸 𑀤𑁆𑀯𑀸𑀤𑀲 𑀲𑀁𑀯𑀘𑁆𑀙𑀭𑀁; 
-𑀢𑁂𑀦 𑀲𑀁𑀯𑀘𑁆𑀙𑀭𑁂𑀦𑀸𑀬𑀼, 𑀤𑀺𑀩𑁆𑀩𑀁 𑀧𑀜𑁆𑀘𑀲𑀢𑀁 𑀫𑀢’’𑀦𑁆𑀢𑀺.
-
-**𑀫𑀦𑀼𑀲𑁆𑀲𑀕𑀡𑀦𑀸𑀬𑀸**𑀢𑀺 𑀫𑀦𑀼𑀲𑁆𑀲𑀸𑀦𑀁 𑀲𑀁𑀯𑀘𑁆𑀙𑀭𑀕𑀡𑀦𑀸𑀬. **𑀢𑀢𑁄 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡**𑀦𑁆𑀢𑀺 𑀘𑀸𑀢𑀼𑀫𑀳𑀸𑀭𑀸𑀚𑀺𑀓𑀸𑀦𑀁 𑀧𑀜𑁆𑀜𑀸𑀲𑀫𑀸𑀦𑀼𑀲𑁆𑀲𑀓𑀯𑀲𑁆𑀲𑀧𑀭𑀺𑀫𑀺𑀢𑀁 𑀤𑀺𑀯𑀲𑀁, 𑀤𑀺𑀩𑁆𑀩𑀸𑀦𑀺 𑀘 𑀧𑀜𑁆𑀘𑀯𑀲𑁆𑀲𑀲𑀢𑀸𑀦𑀺 𑀤𑀺𑀕𑀼𑀡𑀁 𑀓𑀢𑁆𑀯𑀸 𑀤𑀺𑀩𑁆𑀩𑀯𑀲𑁆𑀲𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺 𑀢𑀸𑀯𑀢𑀺𑀁𑀲𑀸𑀦𑀁 𑀲𑀫𑁆𑀪𑀯𑀢𑀻𑀢𑀺 𑀏𑀯𑀁 𑀤𑀺𑀯𑀲𑀲𑀁𑀯𑀘𑁆𑀙𑀭𑀤𑀺𑀕𑀼𑀡𑀯𑀲𑁂𑀦 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁, 𑀢𑀁 𑀧𑀦 𑀤𑀺𑀩𑁆𑀩𑀕𑀡𑀦𑀸𑀬 𑀯𑀲𑁆𑀲𑀲𑀳𑀲𑁆𑀲𑀁, 𑀫𑀦𑀼𑀲𑁆𑀲𑀕𑀡𑀦𑀸𑀬 𑀲𑀝𑁆𑀞𑀺𑀯𑀲𑁆𑀲𑀲𑀢𑀲𑀳𑀲𑁆𑀲𑀸𑀥𑀺𑀓𑀢𑀺𑀓𑁄𑀝𑀺𑀧𑁆𑀧𑀫𑀸𑀡𑀁 𑀳𑁄𑀢𑀺. **𑀢𑀢𑁄 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁 𑀬𑀸𑀫𑀸𑀦**𑀦𑁆𑀢𑀺 𑀢𑀸𑀯𑀢𑀺𑀁𑀲𑀸𑀦𑀫𑀸𑀬𑀼𑀧𑁆𑀧𑀫𑀸𑀡𑀢𑁄 𑀯𑀼𑀢𑁆𑀢𑀦𑀬𑁂𑀦 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁, 𑀤𑀺𑀩𑁆𑀩𑀕𑀡𑀦𑀸𑀬 𑀤𑁆𑀯𑀺𑀲𑀳𑀲𑁆𑀲𑀁, 𑀫𑀦𑀼𑀲𑁆𑀲𑀕𑀡𑀦𑀸𑀬 𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲𑀯𑀲𑁆𑀲𑀲𑀢𑀲𑀳𑀲𑁆𑀲𑀸𑀥𑀺𑀓𑀸 𑀘𑀼𑀤𑁆𑀤𑀲 𑀯𑀲𑁆𑀲𑀓𑁄𑀝𑀺𑀬𑁄 𑀳𑁄𑀦𑁆𑀢𑀺. **𑀢𑀢𑁄 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁 𑀢𑀼𑀲𑀺𑀢𑀸𑀦**𑀦𑁆𑀢𑀺 𑀤𑀺𑀩𑁆𑀩𑀸𑀦𑀺 𑀘𑀢𑁆𑀢𑀸𑀭𑀺 𑀯𑀲𑁆𑀲𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺, 𑀫𑀦𑀼𑀲𑁆𑀲𑀕𑀡𑀦𑀸𑀬 𑀲𑀝𑁆𑀞𑀺𑀯𑀲𑁆𑀲𑀲𑀢𑀲𑀳𑀲𑁆𑀲𑀸𑀥𑀺𑀓𑀸 𑀲𑀢𑁆𑀢𑀧𑀜𑁆𑀜𑀸𑀲 𑀯𑀲𑁆𑀲𑀓𑁄𑀝𑀺𑀬𑁄. **𑀢𑀢𑁄 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁 𑀦𑀺𑀫𑁆𑀫𑀸𑀦𑀭𑀢𑀻𑀦**𑀦𑁆𑀢𑀺 𑀤𑀺𑀩𑁆𑀩𑀸𑀦𑀺 𑀅𑀝𑁆𑀞𑀯𑀲𑁆𑀲𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺, 𑀫𑀦𑀼𑀲𑁆𑀲𑀕𑀡𑀦𑀸𑀬 𑀤𑁆𑀯𑁂 𑀯𑀲𑁆𑀲𑀓𑁄𑀝𑀺𑀲𑀢𑀸𑀦𑀺 𑀘𑀢𑁆𑀢𑀸𑀮𑀻𑀲𑀯𑀲𑁆𑀲𑀲𑀢𑀲𑀳𑀲𑁆𑀲𑀸𑀥𑀺𑀓𑀸 𑀢𑀺𑀁𑀲 𑀯𑀲𑁆𑀲𑀓𑁄𑀝𑀺𑀬𑁄 𑀘. **𑀢𑀢𑁄 𑀘𑀢𑀼𑀕𑁆𑀕𑀼𑀡𑀁 𑀧𑀭𑀦𑀺𑀫𑁆𑀫𑀺𑀢𑀯𑀲𑀯𑀢𑁆𑀢𑀻𑀦**𑀦𑁆𑀢𑀺 𑀤𑀺𑀩𑁆𑀩𑀸𑀦𑀺 𑀲𑁄𑀴𑀲 𑀯𑀲𑁆𑀲𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺.
-
-23\. 𑀫𑀦𑀼𑀲𑁆𑀲𑀕𑀡𑀦𑀁 𑀧𑀦 𑀲𑀬𑀫𑁂𑀯 𑀤𑀲𑁆𑀲𑁂𑀦𑁆𑀢𑁄 𑀆𑀳 **‘‘𑀦𑀯𑀲𑀢𑀜𑁆𑀘𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺. 𑀯𑀲𑁆𑀲𑀸𑀦𑀁 𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑀺 𑀦𑀯𑀲𑀢𑀁 𑀏𑀓𑀯𑀻𑀲 𑀓𑁄𑀝𑀺𑀬𑁄, 𑀢𑀣𑀸 𑀲𑀝𑁆𑀞𑀺 𑀘 𑀯𑀲𑁆𑀲𑀲𑀢𑀲𑀳𑀲𑁆𑀲𑀸𑀦𑀺 𑀯𑀲𑀯𑀢𑁆𑀢𑀻𑀲𑀼 𑀆𑀬𑀼𑀧𑁆𑀧𑀫𑀸𑀡𑀦𑁆𑀢𑀺 𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑁄.
-
-25\. **𑀤𑀼𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀪𑀽𑀫𑀺𑀬**𑀦𑁆𑀢𑀺 𑀘𑀢𑀼𑀓𑁆𑀓𑀦𑀬𑀯𑀲𑁂𑀦 𑀯𑀼𑀢𑁆𑀢𑀁. 𑀢𑀢𑁄 𑀧𑀭𑀁 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁, 𑀘𑀯𑀦𑀓𑀸𑀮𑁂 𑀘 𑀢𑀣𑀸𑀭𑀽𑀧𑀫𑁂𑀯 𑀪𑀯𑀗𑁆𑀕𑀘𑀼𑀢𑀺𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀺𑀢𑁆𑀯𑀸 𑀦𑀺𑀭𑀼𑀚𑁆𑀛𑀢𑀻𑀢𑀺 𑀬𑁄𑀚𑀦𑀸.
-
-29\. **𑀢𑁂𑀲𑀽**𑀢𑀺 𑀢𑀸𑀳𑀺 𑀕𑀳𑀺𑀢𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑁂𑀲𑀼 𑀩𑁆𑀭𑀳𑁆𑀫𑁂𑀲𑀼. **𑀓𑀧𑁆𑀧𑀲𑁆𑀲𑀸**𑀢𑀺 𑀅𑀲𑀗𑁆𑀔𑁆𑀬𑁂𑀬𑁆𑀬𑀓𑀧𑁆𑀧𑀲𑁆𑀲. 𑀦 𑀳𑀺 𑀩𑁆𑀭𑀳𑁆𑀫𑀧𑀸𑀭𑀺𑀲𑀚𑁆𑀚𑀸𑀤𑀻𑀦𑀁 𑀢𑀺𑀡𑁆𑀡𑀁 𑀫𑀳𑀸𑀓𑀧𑁆𑀧𑀯𑀲𑁂𑀦 𑀆𑀬𑀼𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁄 𑀲𑀫𑁆𑀪𑀯𑀢𑀺 𑀏𑀓𑀓𑀧𑁆𑀧𑁂𑀧𑀺 𑀢𑁂𑀲𑀁 𑀅𑀯𑀺𑀦𑀸𑀲𑀸𑀪𑀸𑀯𑁂𑀦 𑀧𑀭𑀺𑀧𑀼𑀡𑁆𑀡𑀓𑀧𑁆𑀧𑁂 𑀅𑀲𑀫𑁆𑀪𑀯𑀢𑁄. 𑀢𑀣𑀸 𑀳𑁂𑀲 (𑀯𑀺𑀲𑀼𑀤𑁆𑀥𑀺. 2.409) 𑀮𑁄𑀓𑁄 𑀲𑀢𑁆𑀢𑀯𑀸𑀭𑁂𑀲𑀼 𑀅𑀕𑁆𑀕𑀺𑀦𑀸 𑀯𑀺𑀦𑀲𑁆𑀲𑀢𑀺, 𑀅𑀝𑁆𑀞𑀫𑁂 𑀯𑀸𑀭𑁂 𑀉𑀤𑀓𑁂𑀦, 𑀧𑀼𑀦 𑀲𑀢𑁆𑀢𑀯𑀸𑀭𑁂𑀲𑀼 𑀅𑀕𑁆𑀕𑀺𑀦𑀸, 𑀅𑀝𑁆𑀞𑀫𑁂 𑀯𑀸𑀭𑁂 𑀉𑀤𑀓𑁂𑀦𑀸𑀢𑀺 𑀏𑀯𑀁 𑀅𑀝𑁆𑀞𑀲𑀼 𑀅𑀝𑁆𑀞𑀓𑁂𑀲𑀼 𑀧𑀭𑀺𑀧𑀼𑀡𑁆𑀡𑁂𑀲𑀼 𑀧𑀘𑁆𑀙𑀺𑀫𑁂 𑀯𑀸𑀭𑁂 𑀯𑀸𑀢𑁂𑀦 𑀯𑀺𑀦𑀲𑁆𑀲𑀢𑀺. 𑀢𑀢𑁆𑀣 𑀧𑀞𑀫𑀚𑁆𑀛𑀸𑀦𑀢𑀮𑀁 𑀉𑀧𑀸𑀤𑀸𑀬 𑀅𑀕𑁆𑀕𑀺𑀦𑀸, 𑀤𑀼𑀢𑀺𑀬𑀢𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀢𑀮𑀁 𑀉𑀧𑀸𑀤𑀸𑀬 𑀉𑀤𑀓𑁂𑀦, 𑀘𑀢𑀼𑀢𑁆𑀣𑀚𑁆𑀛𑀸𑀦𑀢𑀮𑀁 𑀉𑀧𑀸𑀤𑀸𑀬 𑀯𑀸𑀢𑁂𑀦 𑀯𑀺𑀦𑀲𑁆𑀲𑀢𑀺. 𑀯𑀼𑀢𑁆𑀢𑀫𑁆𑀧𑀺 𑀘𑁂𑀢𑀁 –
-
-‘‘𑀲𑀢𑁆𑀢 𑀲𑀢𑁆𑀢𑀕𑁆𑀕𑀺𑀦𑀸 𑀯𑀸𑀭𑀸, 𑀅𑀝𑁆𑀞𑀫𑁂 𑀅𑀝𑁆𑀞𑀫𑁂 𑀤𑀓𑀸; 
-𑀘𑀢𑀼𑀲𑀝𑁆𑀞𑀺 𑀬𑀤𑀸 𑀧𑀼𑀡𑁆𑀡𑀸, 𑀏𑀓𑁄 𑀯𑀸𑀬𑀼𑀯𑀭𑁄 𑀲𑀺𑀬𑀸.
-
-‘‘𑀅𑀕𑁆𑀕𑀺𑀦𑀸𑀪𑀲𑁆𑀲𑀭𑀸 𑀳𑁂𑀝𑁆𑀞𑀸, 𑀆𑀧𑁂𑀦 𑀲𑀼𑀪𑀓𑀺𑀡𑁆𑀳𑀢𑁄; 
-𑀯𑁂𑀳𑀧𑁆𑀨𑀮𑀢𑁄 𑀯𑀸𑀢𑁂𑀦, 𑀏𑀯𑀁 𑀮𑁄𑀓𑁄 𑀯𑀺𑀦𑀲𑁆𑀲𑀢𑀻’’𑀢𑀺. –
-
-𑀢𑀲𑁆𑀫𑀸 𑀢𑀺𑀡𑁆𑀡𑀫𑁆𑀧𑀺 𑀧𑀞𑀫𑀚𑁆𑀛𑀸𑀦𑀢𑀮𑀸𑀦𑀁 𑀏𑀓𑀓𑀧𑁆𑀧𑁂𑀧𑀺 𑀅𑀯𑀺𑀦𑀸𑀲𑀸𑀪𑀸𑀯𑀢𑁄 𑀲𑀓𑀮𑀓𑀧𑁆𑀧𑁂 𑀢𑁂𑀲𑀁 𑀲𑀫𑁆𑀪𑀯𑁄 𑀦𑀢𑁆𑀣𑀻𑀢𑀺 𑀅𑀲𑀗𑁆𑀔𑁆𑀬𑁂𑀬𑁆𑀬𑀓𑀧𑁆𑀧𑀯𑀲𑁂𑀦 𑀢𑁂𑀲𑀁 𑀆𑀬𑀼𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁄 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑁄. 𑀤𑀼𑀢𑀺𑀬𑀚𑁆𑀛𑀸𑀦𑀸𑀤𑀺𑀢𑀮𑀢𑁄 𑀧𑀝𑁆𑀞𑀸𑀬 𑀧𑀦 𑀧𑀭𑀺𑀧𑀼𑀡𑁆𑀡𑀲𑁆𑀲 𑀫𑀳𑀸𑀓𑀧𑁆𑀧𑀲𑁆𑀲 𑀯𑀲𑁂𑀦, 𑀦 𑀅𑀲𑀗𑁆𑀔𑁆𑀬𑁂𑀬𑁆𑀬𑀓𑀧𑁆𑀧𑀯𑀲𑁂𑀦. **𑀅𑀲𑀗𑁆𑀔𑁆𑀬𑁂𑀬𑁆𑀬𑀓𑀧𑁆𑀧𑁄**𑀢𑀺 𑀘 𑀬𑁄𑀚𑀦𑀸𑀬𑀸𑀫𑀯𑀺𑀢𑁆𑀣𑀸𑀭𑀢𑁄 𑀲𑁂𑀢𑀲𑀸𑀲𑀧𑀭𑀸𑀲𑀺𑀢𑁄 𑀯𑀲𑁆𑀲𑀲𑀢𑀯𑀲𑁆𑀲𑀲𑀢𑀘𑁆𑀘𑀬𑁂𑀦 𑀏𑀓𑁂𑀓𑀩𑀻𑀚𑀲𑁆𑀲 𑀳𑀭𑀡𑁂𑀦 𑀲𑀸𑀲𑀧𑀭𑀸𑀲𑀺𑀦𑁄 𑀧𑀭𑀺𑀓𑁆𑀔𑀬𑁂𑀧𑀺 𑀅𑀓𑁆𑀔𑀬𑀲𑀪𑀸𑀯𑀲𑁆𑀲 𑀫𑀳𑀸𑀓𑀧𑁆𑀧𑀲𑁆𑀲 𑀘𑀢𑀼𑀢𑁆𑀣𑀪𑀸𑀕𑁄. 𑀲𑁄 𑀧𑀦 𑀲𑀢𑁆𑀣𑀭𑁄𑀕𑀤𑀼𑀩𑁆𑀪𑀺𑀓𑁆𑀔𑀸𑀦𑀁 𑀅𑀜𑁆𑀜𑀢𑀭𑀲𑀁𑀯𑀝𑁆𑀝𑁂𑀦 𑀩𑀳𑀽𑀲𑀼 𑀯𑀺𑀦𑀸𑀲𑀫𑀼𑀧𑀕𑀢𑁂𑀲𑀼 𑀅𑀯𑀲𑀺𑀝𑁆𑀞𑀲𑀢𑁆𑀢𑀲𑀦𑁆𑀢𑀸𑀦𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀓𑀼𑀲𑀮𑀓𑀫𑁆𑀫𑀸𑀦𑀼𑀪𑀸𑀯𑁂𑀦 𑀤𑀲𑀯𑀲𑁆𑀲𑀢𑁄 𑀧𑀝𑁆𑀞𑀸𑀬 𑀅𑀦𑀼𑀓𑁆𑀓𑀫𑁂𑀦 𑀅𑀲𑀗𑁆𑀔𑁆𑀬𑁂𑀬𑁆𑀬𑀸𑀬𑀼𑀓𑀧𑁆𑀧𑀫𑀸𑀡𑁂𑀲𑀼 𑀲𑀢𑁆𑀢𑁂𑀲𑀼 𑀧𑀼𑀦 𑀅𑀲𑀤𑁆𑀥𑀫𑁆𑀫𑀲𑀫𑀸𑀤𑀸𑀦𑀯𑀲𑁂𑀦 𑀓𑀫𑁂𑀦 𑀧𑀭𑀺𑀳𑀸𑀬𑀺𑀢𑁆𑀯𑀸 𑀤𑀲𑀯𑀲𑁆𑀲𑀸𑀬𑀼𑀓𑁂𑀲𑀼 𑀚𑀸𑀢𑁂𑀲𑀼 𑀭𑁄𑀕𑀸𑀤𑀻𑀦𑀁 𑀅𑀜𑁆𑀜𑀢𑀭𑀲𑀁𑀯𑀝𑁆𑀝𑁂𑀦 𑀲𑀢𑁆𑀢𑀸𑀦𑀁 𑀯𑀺𑀦𑀸𑀲𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀬𑀸𑀯 ‘‘𑀅𑀬𑀫𑁂𑀓𑁄 𑀅𑀦𑁆𑀢𑀭𑀓𑀧𑁆𑀧𑁄’’𑀢𑀺 𑀏𑀯𑀁 𑀧𑀭𑀺𑀘𑁆𑀙𑀺𑀦𑁆𑀦𑀲𑁆𑀲 𑀅𑀦𑁆𑀢𑀭𑀓𑀧𑁆𑀧𑀲𑁆𑀲 𑀯𑀲𑁂𑀦 𑀘𑀢𑀼𑀲𑀝𑁆𑀞𑀺𑀅𑀦𑁆𑀢𑀭𑀓𑀧𑁆𑀧𑀧𑁆𑀧𑀫𑀸𑀡𑁄 𑀳𑁄𑀢𑀺, ‘‘𑀯𑀻𑀲𑀢𑀺𑀅𑀦𑁆𑀢𑀭𑀓𑀧𑁆𑀧𑀧𑁆𑀧𑀫𑀸𑀡𑁄’’𑀢𑀺 𑀘 𑀯𑀤𑀦𑁆𑀢𑀺.
-
-45\. 𑀆𑀓𑀸𑀲𑀸𑀦𑀜𑁆𑀘𑀸𑀬𑀢𑀦𑀁 𑀉𑀧𑀕𑀘𑁆𑀙𑀦𑁆𑀢𑀻𑀢𑀺 **𑀆𑀓𑀸𑀲𑀸𑀦𑀜𑁆𑀘𑀸𑀬𑀢𑀦𑀽𑀧𑀕𑀸**.
-
-49\. **𑀏𑀓𑀫𑁂𑀯𑀸**𑀢𑀺 𑀪𑀽𑀫𑀺𑀢𑁄, 𑀚𑀸𑀢𑀺𑀢𑁄, 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀥𑀫𑁆𑀫𑀢𑁄, 𑀲𑀗𑁆𑀔𑀸𑀭𑀢𑁄 𑀘 𑀲𑀫𑀸𑀦𑀫𑁂𑀯. **𑀏𑀓𑀚𑀸𑀢𑀺𑀬**𑀦𑁆𑀢𑀺 𑀏𑀓𑀲𑁆𑀫𑀺𑀁 𑀪𑀯𑁂.
-
-*𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀘𑀢𑀼𑀓𑁆𑀓𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
-
 #### 𑀓𑀫𑁆𑀫𑀘𑀢𑀼𑀓𑁆𑀓𑀯𑀡𑁆𑀡𑀦𑀸
 
 50\. 𑀇𑀤𑀸𑀦𑀺 𑀓𑀫𑁆𑀫𑀘𑀢𑀼𑀓𑁆𑀓𑀁 𑀘𑀢𑀽𑀳𑀸𑀓𑀸𑀭𑁂𑀳𑀺 𑀤𑀲𑁆𑀲𑁂𑀢𑀼𑀁 **‘‘𑀚𑀦𑀓’’**𑀦𑁆𑀢𑁆𑀬𑀸𑀤𑀺 𑀆𑀭𑀤𑁆𑀥𑀁, 𑀚𑀦𑀬𑀢𑀻𑀢𑀺 **𑀚𑀦𑀓𑀁**. 𑀉𑀧𑀢𑁆𑀣𑀫𑁆𑀪𑁂𑀢𑀻𑀢𑀺 **𑀉𑀧𑀢𑁆𑀣𑀫𑁆𑀪𑀓𑀁**. 𑀉𑀧𑀕𑀦𑁆𑀢𑁆𑀯𑀸 𑀧𑀻𑀴𑁂𑀢𑀻𑀢𑀺 **𑀉𑀧𑀧𑀻𑀴𑀓𑀁**. 𑀉𑀧𑀕𑀦𑁆𑀢𑁆𑀯𑀸 𑀖𑀸𑀢𑁂𑀢𑀻𑀢𑀺 **𑀉𑀧𑀖𑀸𑀢𑀓𑀁**.
@@ -2213,7 +2026,108 @@ Khipakā pana saṅkhārā, kusalāva bhavantihā’’ti. (sa. sa. 164-165);
 𑀩𑁆𑀭𑀳𑁆𑀫𑀮𑁄𑀓𑀕𑀢𑀸 𑀳𑁂𑀝𑁆𑀞𑀸, 𑀅𑀭𑀺𑀬𑀸 𑀦𑁄𑀧𑀧𑀚𑁆𑀚𑀭𑁂’’𑀢𑀺. (𑀦𑀸𑀫. 𑀧𑀭𑀺. 452-453);
 
 *𑀓𑀫𑁆𑀫𑀘𑀢𑀼𑀓𑁆𑀓𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+</TabItem>
+</Tabs>
 
+### Commentary 5.4: Passing Away & Relinking (§§ 89–102)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+| Section | Topic | Key Commentarial Points |
+| :--- | :--- | :--- |
+| §§ 89–94 | 4 causes of death & deathbed signs | Lamp-flame simile (wick, oil, both, wind); how `kamma`, `kammanimitta`, and `gatinimitta` appear |
+| §§ 98–102 | Rebirth continuity & transitions | Immediate succession without gap (echo, lamp, seal similes); plane-to-plane transition rules |
+
+#### Commentary on the Process of Passing Away and Reconnection
+
+89\. In **"by exhaustion of lifespan..."** and so on: death through the exhaustion of the lifespan delimited for the respective destination, even when the power of action still remains, is **death by exhaustion of lifespan**. Death because the action that accomplishes the respective existence has completed its result, even when a remainder of the delimited lifespan and the assembly of causes such as destination and time still exist, is **death by exhaustion of action**. Death because lifespan and action are exhausted simultaneously is **death by exhaustion of both**. Even while both remain, death occurring in the manner of cutting off a continuum by assaults such as weapons through the force of some destructive action established in a former existence, or causing one to fall from one's station right at that moment—like Dūsī Māra, King Kalābu, and others—because the action is rendered incapable of maintaining that individual existence when its capacity is blocked by a destructive action accumulated through some assault committed against persons of great `sīla`, is called **death by destructive action**. This does not occur to hell-beings, inhabitants of Uttarakuru, or certain gods. Hence they say:
+
+"Or by assault through destructive action for some." (*Saccasaṅkhepa* 62)
+
+The arising, or occurrence, of death is `maraṇuppatti` (**the arising of death**).
+
+90\. **At the time of death**: at the time proximate to death. **Appropriately**: in accordance with the beings about to arise in the respective destinations; for one whose corruptions are destroyed, who is not arising anywhere, whatever mind-and-form `dhamma`s and the like present themselves become the domain of the minds ending in passing away, not action, sign of action, and so forth. **Previously obtained**: previously obtained by way of seeing a shrine and the like. **Serving as an instrument**: serving as an instrument by way of flowers and the like. **To be obtained**: to be experienced. **Serving as an object of enjoyment**: celestial nymphs, mansions, wish-fulfilling trees, hell-fire, and the like to be experienced. Visible-form bases belonging to celestial nymphs, mansions, wish-fulfilling trees, a mother's womb, and the like are signs of a good destination; those belonging to hell-fire, hell-wardens, and the like are signs of a bad destination. The sign of a destination is a `gatinimitta` (**sign of destination**).
+
+**By the force of action**: by the power of the wholesome or unwholesome action that generates reconnection. **Of the six doors**: of the six doors of arising, as possible in the manner to be stated. If a wholesome action is ripening, a pure wholesome mind occurs; if an unwholesome action, a defiled unwholesome mind—hence the author says **"pure... or defiled, according to the ripening action"**. Thus the Bhagavā said: "`viññāṇa` stands, bhikkhus, bound to the gratification of a sign or bound to the gratification of a secondary feature; if he dies at that time, it is possible that he will arise in one of two destinations—hell or the animal realm" (SN 4.235). **Or inclined towards it**: as though bent towards that existence to be reached; or the word division is *tatthoṇataṃ eva* ("inclined right towards it"). The purport of **"predominantly"** here should be understood in the manner stated for "mostly in the next existence". Or else, since that could already be included by "appropriately", it is understood that by **"predominantly"** it is shown that for those whose life is cut off suddenly it does not occur repeatedly as it does for those dying gradually. **By way of making it fresh**: by way of making itself fresh, as though being performed right at that moment.
+
+91\. **Of one whose death is imminent**: of one whose remaining lifespan is the length of a single cognitive process or slightly more than that. **At the end of the process minds**: at the end of the process minds terminating in registration or terminating in `javana`. Here it is stated in the *Dhammānusāraṇī*: "For those passing away from sensory existence and arising right there, they terminate in registration; for the rest, they terminate in `javana`." **Or at the exhaustion of the life-continuum**: if the remaining lifespan is greater than a single `javana` process, it arises and ceases at the end of the life-continuum; if the remaining lifespan is a single mind-moment, it does so at the end of the process minds—and that too has the past action or the like as its domain. By **"immediately after that"**, the author rejects the `diṭṭhi` of those who assert an intermediate `antarābhava` (existence).
+
+**Appropriately**: in accordance with the time of performing the action and the time of giving its result; or in accordance with the ripening action, occurring either as an underlying tendency or as conascent with `javana`. Wait—surely it was said "enveloped by the underlying tendency of `avijjā`" and so forth; how can what is conascent with `javana` be an underlying tendency? This is not a fault, because they too are designated as underlying tendencies due to their similarity to underlying tendencies. Otherwise, those conascent with unwholesome action, with `bhavataṇhā` (craving for existence), or with the death-proximate `javana`s would not be included. `avijjā` itself, because it lies latent and continues in the sense of being unabandoned, is an underlying tendency; enveloped, surrounded, by that. The underlying tendency of `taṇhā` itself is its root, its principal cooperative cause—thus **rooted in the underlying tendency of `taṇhā`**. **By `saṅkhāra`**: generated by wholesome or unwholesome action, by the group of `dhamma`s such as `phassa` conascent with action, or by what is conascent with the death-proximate `javana`s. For `taṇhā` bends the mind towards an object whose danger is concealed by `avijjā`, and the `saṅkhāra`s just described—reckoned as projecting `saṅkhāra`s—project it; as it is said:
+
+"For beings going to states of loss, `avijjā`, `taṇhā`, and `saṅkhāra`s are conascent—concealing the danger of the domain, bending, and projecting. For the rest, the concealing and bending are unabandoned [underlying tendencies], while the projecting `saṅkhāra`s here are wholesome." (*Saccasaṅkhepa* 164–165)
+
+**Embraced by its associates**: held and surrounded by the `dhamma`s associated with it—`phassa` and so forth—by way of association cause and so on. **Serving as the forerunner by being the support for its conascent states**: serving as the chief by being the foundation for the states conascent with it; for it is said, "Mind is the forerunner of all `dhamma`s" (Dhp 1–2). **By way of reconnecting to the next existence**: it becomes established right as it arises by way of linking the previous existence and the subsequent existence together as though continuously joined, not by travelling from here. For no `dhamma` belonging to the previous existence transmigrates to the next existence, nor does it arise without the causes belonging to the previous existence—like an echo, a lamp flame, or a seal impression. Enough of excessive elaboration.
+
+92\. Occurring weakly are `mandappavattāni` (**weakly occurring**). The purport is: when present objects enter the avenue—by way of sign of destination in the mind door, and by way of sign of action in the five doors. **Reconnection and life-continuum also obtain a present object**: in the mind door, reconnection and four life-continuum moments; in the five doors, reconnection alone obtains a present object. Indeed, when immediately after a cognitive process ending in registration—arisen concerning a present sign of destination that entered the mind door—the passing-away mind arises, then immediately after it, reconnection and four life-continuum moments occur on that object whose lifespan is five remaining mind-moments; and in the five doors, immediately after a cognitive process occurring appropriately concerning a colour or the like among offerings presented by relatives and after the passing-away mind, reconnection occurs on that present object whose lifespan is one remaining mind-moment. This is the summary here; the full detail should be understood as explained in the *Visuddhimagga* (2.620 ff.) or the *Vibhaṅga* commentary (Vibh-a 227) in the commentary on the phrase "with `saṅkhāra` as cause, `viññāṇa`". **Grasped through the six doors**: this should be applied as possible—sign of action is grasped through the six doors, sign of destination through the sixth door. Others explain it without distinction. In the *Saccasaṅkhepa* too it is said with that same purport:
+
+"Reconnection can occur through the five doors on the two objects excluding action." (*Saccasaṅkhepa* 173)
+
+However, because the commentary (Visuddhimagga 2.624–625; Vibh-a 227) says "a sign of destination enters the avenue of the mind door", because five-door reconnection with registration is not shown, and because the *Mūlaṭīkā* and other texts restrictively state, "a visible-form base presented by the force of action becomes a domain solely in the mind door, like one seeing a dream or like the divine eye" (Visuddhimagga-mhṭ 2.623), teachers do not accept their statement.
+
+In "and present...", a sign of destination indeed fits as a present object, but since a sign of action is intended to be the sign of the very action that generates reconnection, how can it be present when grasped by the death-proximate `javana`s? For that very mind could not both present the object and generate reconnection, since it is neither accumulated nor relished. From the statement "because of having been done and accumulated" (Dhs 431), only an action that has repeatedly received repetition draws reconnection. And because in the *Paṭisambhidāmagga* (Paṭis 1.232) rooted reconnection is stated even by the cause of two roots at the liking moment, even an accumulated action produces a result only when relished by `taṇhā`; so how could death-proximate `javana`s occurring as though in the same process as reconnection have repeatedly received repetition, and how could they be touched by `taṇhā` then? Moreover, a present sign of action is the object of five-door `javana`s occurring near death, and in the commentary (Visuddhimagga 2.620; Vibh-a 227) it is said that "five-door action does not serve as the sign for reconnection because it is very weak"—this is true. Nevertheless, because death can occur while flowers and the like presented by relatives are right there, a present colour or the like grasped by the death-proximate `javana`s—falling in the same continuum and being identical with the object of the mind-door `javana`s capable of generating reconnection that occurred prior to the death-proximate process concerning that colour or the like—is spoken of as a sign of action. With this in mind, Teacher Ānanda said: "A present sign of action entering the avenue of the five doors should be understood as having arisen in the continuum of the object of a recently performed action, and as similar to it" (Vibh-mṭ 227; Visuddhimagga-mhṭ 2.623).
+
+94\. **Appropriately**: in accordance with the second, fourth, first, and third reconnections.
+
+98\. After formless passing away, formless reconnections excluding lower formless realms occur, because beings in higher formless realms do not accumulate lower actions; and through the strength of access `jhāna`, three-rooted sensory reconnections—its results—occur. After form-sphere passing away, two-rooted and three-rooted reconnections—excluding rootless ones—occur through the power of access `jhāna` itself. After three-rooted sensory passing away, all reconnections belonging to sensory, `rūpa`, and formless existences—rootless and so on—occur appropriately. After the other—two-rooted and rootless—passing away, three-rooted and other reconnections occur only in sensory existences.
+
+Here ends the commentary on the process of passing away and reconnection.
+
+99\. Immediately after the `nirodha` of reconnection is **immediately upon the `nirodha` of reconnection**. **That very mind**: because of its similarity to it, it is conventionally called "that very mind", just as one says "those very medicines". **When there is no arising of process minds**: when there is no arising of process minds in between, the connection is that very mind becomes the passing-away mind and ceases.
+
+101\. **Revolving, they continue**: the purport is, until the root of the round is cut off.
+
+102\. The construction is: just as **here** in this existence there are reconnection, life-continuum, cognitive processes, and passing away, so again in the next existence reconnection, life-continuum—thus this continuum of mind revolves. Some, however, thinking that because only the compendium of process-free minds is shown in this chapter, only reconnection, life-continuum, and passing away should be taken here, explain "reconnection, life-continuum, and processes" (*paṭisandhibhavaṅgavīthiyo*) as "the streams of reconnection and life-continuum"; that is merely their own opinion, because at the end of showing the compendium of ongoing occurrence, a conclusion covering everything included in it is intended. For when it is understood thus, in "having reflected on this impermanent [round]", the reference to all of them by the word "this" (*etaṃ*) fits very well. **Having reflected on**—contemplated—**this**—the ongoing round just described—**impermanent**, transient, subject to dissolution, **the wise**, the discerning, **for a long time** being of good vows, **having attained**—realised with the knowledge of `magga` and fruit—**the deathless**—firm, not subject to passing away—**state**, `nibbāna`, and thereby having thoroughly cut off the `saññojana`s of affection, **will go to**—will reach—**peace**, the `nibbāna` `dhātu` without residue.
+
+Thus ends the commentary on the Chapter on Process-Free Minds in the *Abhidhammatthavibhāvinī*, the commentary on the *Abhidhammatthasaṅgaha*.
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### Cutipaṭisandhikkamavaṇṇanā
+
+89\. **‘‘Āyukkhayenā’’**tyādīsu satipi kammānubhāve taṃtaṃgatīsu yathāparicchinnassa āyuno parikkhayena maraṇaṃ **āyukkhayamaraṇaṃ**. Satipi tattha tattha paricchinnāyusese gatikālādipaccayasāmaggiyañca taṃtaṃbhavasādhakassa kammuno pariniṭṭhitavipākattā maraṇaṃ **kammakkhayamaraṇaṃ**. Āyukammānaṃ samakameva parikkhīṇattā maraṇaṃ **ubhayakkhayamaraṇaṃ**. Satipi tasmiṃ duvime purimabhavasiddhassa kassaci upacchedakakammuno balena satthaharaṇādīhi upakkamehi upacchijjamānasantānānaṃ, guṇamahantesu vā katena kenaci upakkamena āyūhitaupacchedakakammunā paṭibāhitasāmatthiyassa kammassa taṃtaṃattabhāvappavattane asamatthabhāvato dusimārakalāburājādīnaṃ viya taṅkhaṇeyeva ṭhānācāvanavasena pavattamaraṇaṃ **upacchedakamaraṇaṃ** nāma. Idaṃ pana nerayikānaṃ uttarakuruvāsīnaṃ kesañci devānañca na hoti. Tenāhu –
+
+‘‘Upakkamena vā kesañcupacchedakakammunā’’ti. (sa. sa. 62);
+
+Maraṇassa uppatti pavatti **maraṇuppatti**.
+
+90\. **Maraṇakāle**ti maraṇāsannakāle. **Yathāraha**nti taṃtaṃgatīsu uppajjanakasattānurūpaṃ, katthaci pana anuppajjamānassa khīṇāsavassa yathopaṭṭhitaṃ nāmarūpadhammādikameva cutipariyosānānaṃ gocarabhāvaṃ gacchati, na kammakammanimittādayo. **Upaladdhapubba**nti cetiyadassanādivasena pubbe **upaladdhaṃ. Upakaraṇabhūta**nti pupphādivasena upakaraṇabhūtaṃ. **Upalabhitabba**nti anubhavitabbaṃ. **Upabhogabhūta**nti accharāvimānakapparukkhanirayaggiādikaṃ upabhuñjitabbaṃ. Accharāvimānakapparukkhamātukucchiādigataṃ hi rūpāyatanaṃ sugatinimittaṃ. Nirayagginirayapālādigataṃ duggatinimittaṃ. Gatiyā nimittaṃ **gatinimittaṃ**.
+
+**Kammabalenā**ti paṭisandhinibbattakassa kusalākusalakammassa ānubhāvena. **Channaṃ dvārāna**nti vakkhamānanayena yathāsambhavaṃ channaṃ upapattidvārānaṃ, yadi kusalakammaṃ vipaccati, tadā parisuddhaṃ kusalacittaṃ pavattati, atha akusalakammaṃ, tadā upakkiliṭṭhaṃ akusalacittanti āha **‘‘vipaccamānaka…pe… kiliṭṭhaṃ vā’’**ti. Tenāha bhagavā ‘‘nimittassādagadhitaṃ vā, bhikkhave, viññāṇaṃ tiṭṭhamānaṃ tiṭṭhati, anubyañjanassādagadhitaṃ vā, tasmiṃ ce samaye kālaṃ karoti, ṭhānametaṃ vijjati, yaṃ dvinnaṃ gatīnaṃ aññataraṃ gatiṃ upapajjeyya nirayaṃ vā tiracchānayoniṃ vā’’ti (saṃ. ni. 4.235). **Tatthoṇataṃ vā**ti tasmiṃ upapajjitabbabhave oṇataṃ viya, tatthoṇataṃ evāti vā padacchedo. **‘‘Bāhullenā’’**ti ettha adhippāyo ‘‘yebhuyyena bhavantare’’ti ettha vuttanayena daṭṭhabbo. Atha vā ‘‘yathāraha’’nti imināva so sakkā saṅgahetunti **‘‘bāhullenā’’**ti iminā sahasā occhijjamānajīvitānaṃ saṇikaṃ marantānaṃ viya na abhikkhaṇamevāti dīpitanti viññāyati. **Abhinavakaraṇavasenā**ti taṅkhaṇe kariyamānaṃ viya attānaṃ abhinavakaraṇavasena.
+
+91\. **Paccāsannamaraṇassā**ti ekavīthippamāṇāyukavasena, tato vā kiñci adhikāyukavasena samāsannamaraṇassa. **Vīthicittāvasāne**ti tadārammaṇapariyosānānaṃ, javanapariyosānānaṃ vā vīthicittānaṃ avasāne. Tattha ‘‘kāmabhavato cavitvā tattheva uppajjamānānaṃ tadārammaṇapariyosānāni, sesānaṃ javanapariyosānānī’’ti **dhammānusāraṇiyaṃ** vuttaṃ. **Bhavaṅgakkhayevā**ti yadi ekajavanavīthito adhikatarāyuseso siyā, tadā bhavaṅgāvasāne vā uppajjitvā nirujjhati. Atha ekacittakkhaṇāyuseso siyā, tadā vīthicittāvasāne, tañca atītakammādivisayameva. **‘‘Tassānantaramevā’’**ti iminā antarābhavavādimataṃ paṭikkhipati.
+
+**Yathāraha**nti kammakaraṇakālassa, vipākadānakālassa ca anurūpavasena. Atha vā vipaccamānakakammānurūpaṃ anusayavasena, javanasahajātavasena vā pavattianurūpatotyattho. Nanu ca ‘‘avijjānusayaparikkhittenā’’tyādi vuttaṃ. Javanasahajātānañca kathaṃ anusayabhāvoti? Nāyaṃ doso anusayasadisatāya tāsampi anusayavohārabhāvato. Itarathā akusalakammasahajātānaṃ bhavataṇhāsahajātānaṃ vā cutiāsannajavanasahajātānañca saṅgaho na siyā. Avijjāva appahīnaṭṭhena anusayanato pavattanato anusayo, tena parikkhittena parivāritena. Taṇhānusayova mūlaṃ padhānaṃ sahakārīkāraṇabhūtaṃ imassāti **taṇhānusayamūlako. Saṅkhārenā**ti kusalākusalakammena kammasahajātaphassādidhammasamudāyena cutiāsannajavanasahajātena vā, tena janiyamānaṃ. Avijjāya hi paṭicchannādīnavavisaye taṇhā nāmeti, khipanakasaṅkhārasammatā yathāvuttasaṅkhārā khipanti, yathāhu –
+
+‘‘Avijjātaṇhāsaṅkhāra-sahajehi apāyinaṃ; 
+Visayādīnavacchādinamanakkhipakehi tu.
+
+‘‘Appahīnehi sesānaṃ, chādanaṃ namanampi ca; 
+Khipakā pana saṅkhārā, kusalāva bhavantihā’’ti. (sa. sa. 164-165);
+
+**Sampayuttehi pariggayhamāna**nti attanā sampayuttehi phassādīhi dhammehi sampayuttapaccayādinā parivāretvā gayhamānaṃ, **sahajātānamadhiṭṭhānabhāvena pubbaṅgamabhūta**nti attanā sahajātānaṃ patiṭṭhānabhāvena padhānabhūtaṃ. ‘‘Manopubbaṅgamā dhammā’’ti (dha. pa. 1-2) hi vuttaṃ. **Bhavantarapaṭisandhānavasenā**ti purimabhavantarassa, pacchimabhavantarassa ca aññamaññaṃ ekābaddhaṃ viya paṭisandahanavasena uppajjamānameva patiṭṭhāti, na ito gantvātyadhippāyo. Na hi purimabhavapariyāpanno koci dhammo bhavantaraṃ saṅkamati, nāpi purimabhavapariyāpannahetūhi vinā uppajjati paṭighosapadīpamuddā viyāti alamatippapañcena.
+
+92\. Mandaṃ hutvā pavattāni **mandappavattāni**. Paccuppannārammaṇesu āpāthagatesu manodvāre gatinimittavasena, pañcadvāre kammanimittavasenātyadhippāyo. **Paṭisandhibhavaṅgānampi paccuppannārammaṇatā labbhatī**ti manodvāre tāva paṭisandhiyā catunnaṃ bhavaṅgānañca, pañcadvāre pana paṭisandhiyāva paccuppannārammaṇabhāvo labbhati. Tathā hi kassaci manodvāre āpāthamāgataṃ paccuppannaṃ gatinimittaṃ ārabbha uppannāya tadārammaṇapariyosānāya cittavīthiyā anantaraṃ cuticitte uppanne tadanantaraṃ pañcacittakkhaṇāyuke ārammaṇe pavattāya paṭisandhiyā catunnaṃ bhavaṅgānaṃ, pañcadvāre ca ñātakādīhi upaṭṭhāpitesu deyyadhammesu vaṇṇādike ārabbha yathārahaṃ pavattāya cittavīthiyā cuticittassa ca anantaraṃ ekacittakkhaṇāyuke ārammaṇe pavattāya paṭisandhiyā paccuppannārammaṇe pavatti upalabbhatīti ayamettha saṅkhepo, vitthāro pana **visuddhimagge**(visuddhi. 2.620 ādayo)** vibhaṅgaṭṭhakathāyaṃ** (vibha. aṭṭha. 227) vā saṅkhārapaccayāviññāṇapadavaṇṇanāyaṃ vuttanayena daṭṭhabbo. **Chadvāraggahita**nti kammanimittaṃ chadvāraggahitaṃ, gatinimittaṃ chaṭṭhadvāraggahitanti yathāsambhavaṃ yojetabbaṃ. Apare pana avisesato vaṇṇenti. **Saccasaṅkhepe**pi tenevādhippāyena idaṃ vuttaṃ –
+
+‘‘Pañcadvāre siyā sandhi, vinā kammaṃ dvigocare’’ti; (Sa. sa. 173);
+
+**Aṭṭhakathāyaṃ** (visuddhi. 2.624-625; vibha. aṭṭha. 227) pana ‘‘gatinimittaṃ manodvāre āpāthamāgacchatī’’ti vuttattā, tadārammaṇāya ca pañcadvārikapaṭisandhiyā adassitattā, **mūlaṭīkā**dīsu ca ‘‘kammabalena upaṭṭhāpitaṃ vaṇṇāyatanaṃ supinaṃ passantassa viya dibbacakkhussa viya ca manodvāreyeva gocarabhāvaṃ gacchatī’’ti (visuddhi. mahā. 2.623) niyametvā vuttattā tesaṃ vacanaṃ na sampaṭicchanti ācariyā. ‘‘Paccuppannañcā’’ti ettha gatinimittaṃ tāva paccuppannārammaṇaṃ yujjati, kammanimittaṃ pana paṭisandhijanakakammasseva nimittabhūtaṃ adhippetanti kathaṃ tassa cutiāsannajavanehi gahitassa paccuppannabhāvo sambhavati. Na hi tadeva ārammaṇupaṭṭhāpakaṃ, tadeva paṭisandhijanakaṃ bhaveyya upacitabhāvābhāvato anassāditattā ca. ‘‘Katattā upacitattā’’ti (dha. sa. 431) hi vacanato punappunaṃ laddhāsevanameva kammaṃ paṭisandhiṃ ākaḍḍhati. **Paṭisambhidāmagge** (paṭi. ma. 1.232) ca nikantikkhaṇe dvinnaṃ hetūnaṃ paccayāpi sahetukapaṭisandhiyā vuttattākatūpacitampi kammaṃ taṇhāya assāditameva vipākaṃ abhinipphādeti, tadā ca paṭisandhiyā samānavīthiyaṃ viya pavattamānāni cutiāsannajavanāni kathaṃ punappunaṃ laddhāsevanāni siyuṃ, kathañca tāni tadā kaṇhāya parāmaṭṭhāni. Apica paccuppannaṃ kammanimittaṃ cutiāsannappavattānaṃ pañcadvārikajavanānaṃ ārammaṇaṃ hoti. ‘‘Pañcadvārikakammañca paṭisandhinimittakaṃ na hoti paridubbalabhāvato’’ti **aṭṭhakathāyaṃ** (visuddhi. 2.620; vibha. aṭṭha. 227) vuttanti saccametaṃ. Ñātakādīhi upaṭṭhāpitesu pana pupphādīsu sannihitesveva maraṇasambhavato tattha vaṇṇādikaṃ ārabbha cutiāsannavīthito purimabhāgappavattānaṃ paṭisandhijananasamatthānaṃ manodvārikajavanānaṃ ārammaṇabhūtena saha samānattā tadekasantatipatitaṃ cutiāsannajavanaggahitampi paccuppannaṃ vaṇṇādikaṃ kammanimittabhāvena vuttaṃ. Evañca katvā vuttaṃ **ānandācariyena** ‘‘pañcadvāre ca āpāthamāgacchantaṃ paccuppannaṃ kammanimittaṃ āsannakatakammārammaṇasantatiyaṃ uppannaṃ, taṃsadisañca daṭṭhabba’’nti (vibha. mūlaṭī. 227; visuddhi. mahā. 2.623).
+
+94\. **Yathāraha**nti dutiyacatutthapaṭhamatatiyānaṃ paṭisandhīnaṃ anurūpato.
+
+98\. Āruppacutiyā paraṃ heṭṭhimāruppavajjitā āruppapaṭisandhiyo honti uparūpariarūpīnaṃ heṭṭhimaheṭṭhimakammassa anāyūhanato, upacārajjhānassa pana balavabhāvato tassa vipākabhūtā kāmatihetukā paṭisandhiyo honti. Rūpāvacaracutiyā paraṃ ahetukarahitā upacārajjhānānubhāveneva duhetukatihetukapaṭisandhiyo siyuṃ, kāmatihetumhā cutito paraṃ sabbā eva kāmarūpārūpabhavapariyāpannā yathārahaṃ ahetukādipaṭisandhiyo siyuṃ. Itaro duhetukāhetukacutito paraṃ kāmesveva bhavesu tihetukādipaṭisandhiyo siyuṃ.
+
+*Cutipaṭisandhikkamavaṇṇanā niṭṭhitā.*
+
+99\. Paṭisandhiyā nirodhassa anantarato **paṭisandhinirodhānantarato. Tadeva citta**nti taṃsadisatāya tabbohārappavattattā tadeva cittaṃ yathā ‘‘tāniyeva osadhānī’’ti. **Asati vīthicittuppāde**ti antarantarā vīthicittānaṃ uppāde asati, cuticittaṃ hutvā nirujjhati tadeva cittanti sambandho.
+
+101\. **Parivattantā pavattanti** yāva vaṭṭamūlasamucchedātyadhippāyo.
+
+102\. Yathā **iha** bhavepaṭisandhi ceva bhavaṅgañca vīthiyo ca cuti ca, tathā puna bhavantare paṭisandhibhavaṅganti evamādikā ayaṃ cittasantati parivattatīti yojanā. Keci pana imasmiṃ paricchede vīthimuttasaṅgahasseva dassitattā paṭisandhibhavaṅgacutīnameva idha gahaṇaṃ yuttantyādhippāyena ‘‘paṭisandhibhavaṅgavīthiyo’’ti imassa paṭisandhibhavaṅgappavāhāti atthaṃ vadanti, taṃ tesaṃ matimattaṃ pavattisaṅgahadassanāvasāne tattha saṅgahitānaṃ sabbesameva nigamanassa adhippetattā. Evañhi sati ‘‘paṭisaṅkhāya panetamaddhuva’’nti ettha sabbesameva eta-saddena parāmasanaṃ suṭṭhu upapannaṃ hoti. **Etaṃ** yathāvuttaṃ vaṭṭapavattaṃ **addhuvaṃ** aniccaṃ palokadhammaṃ **paṭisaṅkhāya** paccavekkhitvā **budhā** paṇḍitā **cirāya** cirakālaṃ subbatā hutvā **accutaṃ** dhuvaṃ acavanadhammaṃ **padaṃ** nibbānaṃ **adhigantvā** maggaphalañāṇena sacchikatvā tatoyeva suṭṭhu samucchinnasinehabandhanā **samaṃ** nirupadhisesanibbānadhātuṃ **essanti** pāpuṇissanti.
+
+*Iti abhidhammatthavibhāviniyā nāma abhidhammatthasaṅgahavaṇṇanāya*
+
+*Vīthimuttaparicchedavaṇṇanā niṭṭhitā.*
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
 #### 𑀘𑀼𑀢𑀺𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑁆𑀓𑀫𑀯𑀡𑁆𑀡𑀦𑀸
 
 89\. **‘‘𑀆𑀬𑀼𑀓𑁆𑀔𑀬𑁂𑀦𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀻𑀲𑀼 𑀲𑀢𑀺𑀧𑀺 𑀓𑀫𑁆𑀫𑀸𑀦𑀼𑀪𑀸𑀯𑁂 𑀢𑀁𑀢𑀁𑀕𑀢𑀻𑀲𑀼 𑀬𑀣𑀸𑀧𑀭𑀺𑀘𑁆𑀙𑀺𑀦𑁆𑀦𑀲𑁆𑀲 𑀆𑀬𑀼𑀦𑁄 𑀧𑀭𑀺𑀓𑁆𑀔𑀬𑁂𑀦 𑀫𑀭𑀡𑀁 **𑀆𑀬𑀼𑀓𑁆𑀔𑀬𑀫𑀭𑀡𑀁**. 𑀲𑀢𑀺𑀧𑀺 𑀢𑀢𑁆𑀣 𑀢𑀢𑁆𑀣 𑀧𑀭𑀺𑀘𑁆𑀙𑀺𑀦𑁆𑀦𑀸𑀬𑀼𑀲𑁂𑀲𑁂 𑀕𑀢𑀺𑀓𑀸𑀮𑀸𑀤𑀺𑀧𑀘𑁆𑀘𑀬𑀲𑀸𑀫𑀕𑁆𑀕𑀺𑀬𑀜𑁆𑀘 𑀢𑀁𑀢𑀁𑀪𑀯𑀲𑀸𑀥𑀓𑀲𑁆𑀲 𑀓𑀫𑁆𑀫𑀼𑀦𑁄 𑀧𑀭𑀺𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀯𑀺𑀧𑀸𑀓𑀢𑁆𑀢𑀸 𑀫𑀭𑀡𑀁 **𑀓𑀫𑁆𑀫𑀓𑁆𑀔𑀬𑀫𑀭𑀡𑀁**. 𑀆𑀬𑀼𑀓𑀫𑁆𑀫𑀸𑀦𑀁 𑀲𑀫𑀓𑀫𑁂𑀯 𑀧𑀭𑀺𑀓𑁆𑀔𑀻𑀡𑀢𑁆𑀢𑀸 𑀫𑀭𑀡𑀁 **𑀉𑀪𑀬𑀓𑁆𑀔𑀬𑀫𑀭𑀡𑀁**. 𑀲𑀢𑀺𑀧𑀺 𑀢𑀲𑁆𑀫𑀺𑀁 𑀤𑀼𑀯𑀺𑀫𑁂 𑀧𑀼𑀭𑀺𑀫𑀪𑀯𑀲𑀺𑀤𑁆𑀥𑀲𑁆𑀲 𑀓𑀲𑁆𑀲𑀘𑀺 𑀉𑀧𑀘𑁆𑀙𑁂𑀤𑀓𑀓𑀫𑁆𑀫𑀼𑀦𑁄 𑀩𑀮𑁂𑀦 𑀲𑀢𑁆𑀣𑀳𑀭𑀡𑀸𑀤𑀻𑀳𑀺 𑀉𑀧𑀓𑁆𑀓𑀫𑁂𑀳𑀺 𑀉𑀧𑀘𑁆𑀙𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀲𑀦𑁆𑀢𑀸𑀦𑀸𑀦𑀁, 𑀕𑀼𑀡𑀫𑀳𑀦𑁆𑀢𑁂𑀲𑀼 𑀯𑀸 𑀓𑀢𑁂𑀦 𑀓𑁂𑀦𑀘𑀺 𑀉𑀧𑀓𑁆𑀓𑀫𑁂𑀦 𑀆𑀬𑀽𑀳𑀺𑀢𑀉𑀧𑀘𑁆𑀙𑁂𑀤𑀓𑀓𑀫𑁆𑀫𑀼𑀦𑀸 𑀧𑀝𑀺𑀩𑀸𑀳𑀺𑀢𑀲𑀸𑀫𑀢𑁆𑀣𑀺𑀬𑀲𑁆𑀲 𑀓𑀫𑁆𑀫𑀲𑁆𑀲 𑀢𑀁𑀢𑀁𑀅𑀢𑁆𑀢𑀪𑀸𑀯𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀦𑁂 𑀅𑀲𑀫𑀢𑁆𑀣𑀪𑀸𑀯𑀢𑁄 𑀤𑀼𑀲𑀺𑀫𑀸𑀭𑀓𑀮𑀸𑀩𑀼𑀭𑀸𑀚𑀸𑀤𑀻𑀦𑀁 𑀯𑀺𑀬 𑀢𑀗𑁆𑀔𑀡𑁂𑀬𑁂𑀯 𑀞𑀸𑀦𑀸𑀘𑀸𑀯𑀦𑀯𑀲𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀫𑀭𑀡𑀁 **𑀉𑀧𑀘𑁆𑀙𑁂𑀤𑀓𑀫𑀭𑀡𑀁** 𑀦𑀸𑀫. 𑀇𑀤𑀁 𑀧𑀦 𑀦𑁂𑀭𑀬𑀺𑀓𑀸𑀦𑀁 𑀉𑀢𑁆𑀢𑀭𑀓𑀼𑀭𑀼𑀯𑀸𑀲𑀻𑀦𑀁 𑀓𑁂𑀲𑀜𑁆𑀘𑀺 𑀤𑁂𑀯𑀸𑀦𑀜𑁆𑀘 𑀦 𑀳𑁄𑀢𑀺. 𑀢𑁂𑀦𑀸𑀳𑀼 –

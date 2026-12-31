@@ -12,108 +12,38 @@ Source text: *31Pu/2/2.7* (*World Tipiṭaka Edition*).
 
 ## Overview of 2.7 Sattaka (7s)
 
-Presents two sevenfold classifications: the seven individuals compared to people in water—from one permanently submerged in wholly dark states to the brahmin standing on dry ground on the far shore—and the seven liberated individuals from `ubhatobhāgavimutta` down to `saddhānusārī`.
+Presents two sevenfold classifications: the seven individuals compared to people in water—from one permanently submerged in wholly dark states to the brahmin standing on dry ground on the far shore (unit 203)—and the seven liberated disciple types from `ubhatobhāgavimutta` down to `saddhānusārī` (units 204–206).
+
+| Section | Unit(s) | Paras | Theme |
+| :--- | :--- | :--- | :--- |
+| 2.7.1 Seven People in Water | 203 | 519–525 | Progressive emergence via 5 surfacing virtues to the far shore |
+| 2.7.2 Seven Liberated Individuals | 204–206 | 526–533 | Seven liberated disciples graded by `vimokkha`, `paññā` & `saddhā` |
+
+---
+
+## 2.7.1 Seven Individuals Compared to People in Water (Unit 203)
 
 ```mermaid
-flowchart TB
-    subgraph U["Unawakened Stages (1–3)"]
-        direction LR
-        W1["1. Sunk Once<br/>Wholly dark states"] --> W2["2. Surfaces & Sinks<br/>5 virtues decline"] --> W3["3. Surfaces & Stays<br/>5 virtues steady"]
-    end
-    subgraph N["Liberated Awakening Stages (4–7)"]
-        direction LR
-        W4["4. Looks Around<br/>Sotāpanna"] --> W5["5. Swims Across<br/>Sakadāgāmī"] --> W6["6. Finds Foothold<br/>Anāgāmī"] --> W7["7. Dry Ground<br/>Arahant"]
-    end
-    W3 --> W4
+flowchart TD
+    U1["1. Sunk Once (519)<br/>Wholly dark, unwholesome dhammas"] --> U2["2. Surfaces & Sinks (520)<br/>5 virtues decline"]
+    U2 --> U3["3. Surfaces & Stays (521)<br/>5 virtues neither decline nor grow"]
+    U3 --> L4["4. Looks Around (522)<br/>Sotāpanna — 3 bonds exhausted"]
+    L4 --> L5["5. Swims Across (523)<br/>Sakadāgāmī — passion, aversion & delusion thinned"]
+    L5 --> L6["6. Finds Foothold (524)<br/>Anāgāmī — 5 lower bonds exhausted"]
+    L6 --> L7["7. Dry Ground (525)<br/>Arahant — all āsavas exhausted"]
 ```
-
-```mermaid
-classDiagram
-    class FiveSurfacingVirtues {
-        +Saddha : confidence in wholesome dhammas
-        +Hiri : moral conscience
-        +Ottappa : moral scruple
-        +Viriya : wholesome energy
-        +Panna : understanding
-    }
-    class UnawakenedWaterStages_1_to_3 {
-        +1 Sunk once : wholly dark unwholesome dhammas
-        +2 Surfaces & sinks : 5 virtues decline
-        +3 Surfaces & stays : 5 virtues hold steady
-    }
-    class LiberatedWaterStages_4_to_7 {
-        +4 Looks around : Sotapanna, 3 bonds exhausted
-        +5 Swims across : Sakadagami, passion/aversion/delusion attenuated
-        +6 Finds foothold : Anagami, 5 lower bonds exhausted
-        +7 Dry ground : Arahant, asavas exhausted in this life
-    }
-    class SevenLiberatedDisciples_526_532 {
-        +1 Ubhatobhagavimutta : 8 vimokkhas + all asavas exhausted
-        +2 Pannavimutta : all asavas exhausted via panna
-        +3 Kayasakkhi : 8 vimokkhas + some asavas exhausted
-        +4 Ditthippatta : clear panna + some asavas exhausted
-        +5 Saddhavimutta : saddha-led + some asavas exhausted
-        +6 Dhammanusari : stream-entry path via panna
-        +7 Saddhanusari : stream-entry path via saddha
-    }
-    FiveSurfacingVirtues --> UnawakenedWaterStages_1_to_3 : absent, declining, or steady
-    FiveSurfacingVirtues --> LiberatedWaterStages_4_to_7 : maturing into liberation
-    LiberatedWaterStages_4_to_7 <.. SevenLiberatedDisciples_526_532 : parallel 7-fold typology
-```
-
-### The Two Heptads
-
-| Stage | Water-Simile Heptad (Units 519–525) | Status of 5 Virtues / Bonds | Seven Liberated Individuals (Units 526–532) |
-| ---: | --- | --- | --- |
-| 1 | Sinks once and stays sunk | Wholly dark, unwholesome `dhamma`s | Liberated in both ways (`ubhatobhāgavimutta`) |
-| 2 | Surfaces and sinks again | `saddhā`, `hirī`, `ottappa`, `viriya`, `paññā` decline | Liberated by `paññā` (`paññāvimutta`) |
-| 3 | Surfaces and stays put | 5 virtues neither decline nor grow | Bodily witness (`kāyasakkhī`) |
-| 4 | Surfaces and looks around (`sotāpanna`) | 3 bonds exhausted; fixed for awakening | Attained to view (`diṭṭhippatta`) |
-| 5 | Surfaces and swims across (`sakadāgāmī`) | 3 bonds exhausted + greed/hatred/delusion thinned | Liberated by `saddhā` (`saddhāvimutta`) |
-| 6 | Surfaces and finds a foothold (`anāgāmī`) | 5 lower bonds exhausted; non-returning | Follower of `dhamma` (`dhammānusārī`) |
-| 7 | Crosses over to dry ground (`arahant`) | All `āsava`s exhausted in this very life | Follower by `saddhā` (`saddhānusārī`) |
-
-## Translated Text
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(203.)
-
-519\. And how does a `puggala` (individual) sink once and stay sunk? Here a certain person is endowed with wholly dark, unwholesome `dhamma`s (phenomena / mental constructions). Thus a person sinks once and stays sunk. (1)
-
-520\. And how does a `puggala` surface and sink again? Here a certain person surfaces with: “Good is `saddhā` (confidence) in wholesome `dhamma`s, good is conscience in wholesome `dhamma`s, good is scruple in wholesome `dhamma`s, good is `viriya` (energy) in wholesome `dhamma`s, good is `paññā` (understanding) in wholesome `dhamma`s.” That `saddhā` of theirs neither stands nor grows, but only declines; that conscience of theirs neither stands nor grows, but only declines; that scruple of theirs neither stands nor grows, but only declines; that `viriya` of theirs neither stands nor grows, but only declines; that `paññā` of theirs neither stands nor grows, but only declines. Thus a person surfaces and sinks again. (2)
-
-521\. And how does a `puggala` surface and stay put? Here a certain person surfaces with: “Good is `saddhā` in wholesome `dhamma`s, good is conscience in wholesome `dhamma`s, good is scruple in wholesome `dhamma`s, good is `viriya` in wholesome `dhamma`s, good is `paññā` in wholesome `dhamma`s.” That `saddhā` of theirs neither declines nor grows, but stays put; that conscience of theirs neither declines nor grows, but stays put; that scruple of theirs neither declines nor grows, but stays put; that `viriya` of theirs neither declines nor grows, but stays put; that `paññā` of theirs neither declines nor grows, but stays put. Thus a person surfaces and stays put. (3)
-
-522\. And how does a `puggala` surface and look around? Here a certain person surfaces with: “Good is `saddhā` in wholesome `dhamma`s, good is conscience in wholesome `dhamma`s, good is scruple in wholesome `dhamma`s, good is `viriya` in wholesome `dhamma`s, good is `paññā` in wholesome `dhamma`s.” By the exhaustion of three `saññojana`s (bonds), they are a `sotāpanna` (stream-enterer), not liable to downfall, fixed in destiny, bound for `sambodhi` (awakening). Thus a person surfaces and looks around. (4)
-
-523\. And how does a `puggala` surface and swim across? Here a certain person surfaces with: “Good is `saddhā` in wholesome `dhamma`s, good is conscience in wholesome `dhamma`s, good is scruple in wholesome `dhamma`s, good is `viriya` in wholesome `dhamma`s, good is `paññā` in wholesome `dhamma`s.” By the exhaustion of three `saññojana`s and by the attenuation of passion, aversion, and delusion, they are a `sakadāgāmī` (once-returner); returning to this world once only, they make an end of `dukkha` (suffering). Thus a person surfaces and swims across. (5)
-
-524\. And how does a `puggala` surface and find a foothold? Here a certain person surfaces with: “Good is `saddhā` in wholesome `dhamma`s, good is conscience in wholesome `dhamma`s, good is scruple in wholesome `dhamma`s, good is `viriya` in wholesome `dhamma`s, good is `paññā` in wholesome `dhamma`s.” By the exhaustion of the five lower `saññojana`s, they are spontaneously reborn, attaining final extinguishment there, not liable to return from that world. Thus a person surfaces and finds a foothold. (6)
-
-525\. And how does a `puggala` surface, cross over, reach the far shore, and stand on dry ground—a brahmin? Here a certain person surfaces with: “Good is `saddhā` in wholesome `dhamma`s, good is conscience in wholesome `dhamma`s, good is scruple in wholesome `dhamma`s, good is `viriya` in wholesome `dhamma`s, good is `paññā` in wholesome `dhamma`s.” By the exhaustion of the `āsava`s (defilements), they dwell having realised and attained in this very life, through direct knowledge by themselves, the un-defiled liberation of mind and liberation by `paññā`. Thus a person surfaces, crosses over, reaches the far shore, and stands on dry ground—a brahmin. (7)
-
-(204.)
-
-526\. And what `puggala` is one liberated in both ways? Here a certain person dwells having touched the eight `vimokkha`s (liberations) with the body, and having seen with `paññā`, their `āsava`s are exhausted. This person is called one liberated in both ways. (1)
-
-(205.)
-
-527\. And what `puggala` is one liberated by `paññā` … (2)
-
-528\. A bodily witness … (3)
-
-529\. One attained to view … (4)
-
-530\. One liberated by `saddhā` … (5)
-
-531\. A follower of `dhamma` … (6)
-
-(206.)
-
-532\. And what `puggala` is a follower by `saddhā`? A person practising for realising the fruit of stream-entry in whom the `saddhā` `indriya` (faculty) is predominant, who cultivates the liberated `magga` (path) led by `saddhā` and preceded by `saddhā`. This person is called a follower by `saddhā`. Practising for realising the fruit of stream-entry, this person is a follower by `saddhā`; standing in the fruit, they are one liberated by `saddhā`. (7)
-
-533\. Exposition of the Group of Sevens.
+| Unit | Water-Simile Stage | Definition |
+| :--- | :--- | :--- |
+| (203.) 519. | **Sink once and stay sunk** | Here a certain person is endowed with wholly dark, unwholesome `dhamma`s (phenomena / mental constructions). Thus a person sinks once and stays sunk. (1) |
+| (203.) 520. | **Surface and sink again** | Here a certain person surfaces with: “Good is `saddhā` (confidence) in wholesome `dhamma`s, good is conscience in wholesome `dhamma`s, good is scruple in wholesome `dhamma`s, good is `viriya` (energy) in wholesome `dhamma`s, good is `paññā` (understanding) in wholesome `dhamma`s.” That `saddhā` of theirs neither stands nor grows, but only declines; that conscience of theirs neither stands nor grows, but only declines; that scruple of theirs neither stands nor grows, but only declines; that `viriya` of theirs neither stands nor grows, but only declines; that `paññā` of theirs neither stands nor grows, but only declines. Thus a person surfaces and sinks again. (2) |
+| (203.) 521. | **Surface and stay put** | Here a certain person surfaces with: “Good is `saddhā` in wholesome `dhamma`s, good is conscience in wholesome `dhamma`s, good is scruple in wholesome `dhamma`s, good is `viriya` in wholesome `dhamma`s, good is `paññā` in wholesome `dhamma`s.” That `saddhā` of theirs neither declines nor grows, but stays put; that conscience of theirs neither declines nor grows, but stays put; that scruple of theirs neither declines nor grows, but stays put; that `viriya` of theirs neither declines nor grows, but stays put; that `paññā` of theirs neither declines nor grows, but stays put. Thus a person surfaces and stays put. (3) |
+| (203.) 522. | **Surface and look around** | Here a certain person surfaces with: “Good is `saddhā` in wholesome `dhamma`s, good is conscience in wholesome `dhamma`s, good is scruple in wholesome `dhamma`s, good is `viriya` in wholesome `dhamma`s, good is `paññā` in wholesome `dhamma`s.” By the exhaustion of three `saññojana`s (bonds), they are a `sotāpanna` (stream-enterer), not liable to downfall, fixed in destiny, bound for `sambodhi` (awakening). Thus a person surfaces and looks around. (4) |
+| (203.) 523. | **Surface and swim across** | Here a certain person surfaces with: “Good is `saddhā` in wholesome `dhamma`s, good is conscience in wholesome `dhamma`s, good is scruple in wholesome `dhamma`s, good is `viriya` in wholesome `dhamma`s, good is `paññā` in wholesome `dhamma`s.” By the exhaustion of three `saññojana`s and by the attenuation of passion, aversion, and delusion, they are a `sakadāgāmī` (once-returner); returning to this world once only, they make an end of `dukkha` (suffering). Thus a person surfaces and swims across. (5) |
+| (203.) 524. | **Surface and find a foothold** | Here a certain person surfaces with: “Good is `saddhā` in wholesome `dhamma`s, good is conscience in wholesome `dhamma`s, good is scruple in wholesome `dhamma`s, good is `viriya` in wholesome `dhamma`s, good is `paññā` in wholesome `dhamma`s.” By the exhaustion of the five lower `saññojana`s, they are spontaneously reborn, attaining final extinguishment there, not liable to return from that world. Thus a person surfaces and finds a foothold. (6) |
+| (203.) 525. | **Surface, cross over, reach the far shore, and stand on dry ground—a brahmin** | Here a certain person surfaces with: “Good is `saddhā` in wholesome `dhamma`s, good is conscience in wholesome `dhamma`s, good is scruple in wholesome `dhamma`s, good is `viriya` in wholesome `dhamma`s, good is `paññā` in wholesome `dhamma`s.” By the exhaustion of the `āsava`s (defilements), they dwell having realised and attained in this very life, through direct knowledge by themselves, the un-defiled liberation of mind and liberation by `paññā`. Thus a person surfaces, crosses over, reaches the far shore, and stands on dry ground—a brahmin. (7) |
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (203.)
@@ -131,28 +61,6 @@ classDiagram
 524\. Kathañca puggalo ummujjitvā patigādhappatto hoti? Idhekacco puggalo ummujjati “sāhu saddhā kusalesu dhammesu, sādhu hirī kusalesu dhammesu, sādhu ottappaṁ kusalesu dhammesu, sādhu vīriyaṁ kusalesu dhammesu, sādhu paññā kusalesu dhammesū”ti. So pañcannaṁ orambhāgiyānaṁ saṁyojanānaṁ parikkhayā opapātiko hoti tattha parinibbāyī anāvattidhammo tasmā lokā. Evaṁ puggalo ummujjitvā paṭigādhappatto hoti. (6)
 
 525\. Kathañca puggalo ummujjitvā tiṇṇo hoti pāraṅgato thale tiṭṭhati brāhmaṇo? Idhekacco puggalo ummujjati “sāhu saddhā kusalesu dhammesu, sādhu hirī kusalesu dhammesu, sādhu ottappaṁ kusalesu dhammesu, sādhu vīriyaṁ kusalesu dhammesu, sādhu paññā kusalesu dhammesū”ti. So āsavānaṁ khayā anāsavaṁ cetovimuttiṁ paññāvimuttiṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharati. Evaṁ puggalo ummujjitvā tiṇṇo hoti pāraṅgato thale tiṭṭhati brāhmaṇo. (7)
-
-(204.)
-
-526\. Katamo ca puggalo ubhatobhāgavimutto? Idhekacco puggalo aṭṭha vimokkhe kāyena phusitvā viharati paññāya cassa disvā āsavā parikkhīṇā honti. Ayaṁ vuccati puggalo ubhatobhāgavimutto. (1)
-
-(205.)
-
-527\. Katamo ca puggalo paññāvimutto…pe… . (2)
-
-528\. Kāyasakkhī… . (3)
-
-529\. Diṭṭhippatto… . (4)
-
-530\. Saddhāvimutto… . (5)
-
-531\. Dhammānusārī… . (6)
-
-(206.)
-
-532\. Katamo ca puggalo saddhānusārī? Yassa puggalassa sotāpattiphalasacchikiriyāya paṭipannassa saddhindriyaṁ adhimattaṁ hoti, saddhāvāhiṁ saddhāpubbaṅgamaṁ ariyamaggaṁ bhāveti. Ayaṁ vuccati puggalo saddhānusārī. Sotāpattiphalasacchikiriyāya paṭipanno puggalo saddhānusārī, phale ṭhito saddhāvimuttoti. (7)
-
-533\. Sattakaniddeso.
 </TabItem>
 <TabItem label="Pāḷi (Brahmi)">
 (203.)
@@ -170,28 +78,6 @@ classDiagram
 524\. 𑀓𑀣𑀜𑁆𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀉𑀫𑁆𑀫𑀼𑀚𑁆𑀚𑀺𑀢𑁆𑀯𑀸 𑀧𑀢𑀺𑀕𑀸𑀥𑀧𑁆𑀧𑀢𑁆𑀢𑁄 𑀳𑁄𑀢𑀺? 𑀇𑀥𑁂𑀓𑀘𑁆𑀘𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀉𑀫𑁆𑀫𑀼𑀚𑁆𑀚𑀢𑀺 “𑀲𑀸𑀳𑀼 𑀲𑀤𑁆𑀥𑀸 𑀓𑀼𑀲𑀮𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑁂𑀲𑀼, 𑀲𑀸𑀥𑀼 𑀳𑀺𑀭𑀻 𑀓𑀼𑀲𑀮𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑁂𑀲𑀼, 𑀲𑀸𑀥𑀼 𑀑𑀢𑁆𑀢𑀧𑁆𑀧𑀁 𑀓𑀼𑀲𑀮𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑁂𑀲𑀼, 𑀲𑀸𑀥𑀼 𑀯𑀻𑀭𑀺𑀬𑀁 𑀓𑀼𑀲𑀮𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑁂𑀲𑀼, 𑀲𑀸𑀥𑀼 𑀧𑀜𑁆𑀜𑀸 𑀓𑀼𑀲𑀮𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑁂𑀲𑀽”𑀢𑀺. 𑀲𑁄 𑀧𑀜𑁆𑀘𑀦𑁆𑀦𑀁 𑀑𑀭𑀫𑁆𑀪𑀸𑀕𑀺𑀬𑀸𑀦𑀁 𑀲𑀁𑀬𑁄𑀚𑀦𑀸𑀦𑀁 𑀧𑀭𑀺𑀓𑁆𑀔𑀬𑀸 𑀑𑀧𑀧𑀸𑀢𑀺𑀓𑁄 𑀳𑁄𑀢𑀺 𑀢𑀢𑁆𑀣 𑀧𑀭𑀺𑀦𑀺𑀩𑁆𑀩𑀸𑀬𑀻 𑀅𑀦𑀸𑀯𑀢𑁆𑀢𑀺𑀥𑀫𑁆𑀫𑁄 𑀢𑀲𑁆𑀫𑀸 𑀮𑁄𑀓𑀸. 𑀏𑀯𑀁 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀉𑀫𑁆𑀫𑀼𑀚𑁆𑀚𑀺𑀢𑁆𑀯𑀸 𑀧𑀝𑀺𑀕𑀸𑀥𑀧𑁆𑀧𑀢𑁆𑀢𑁄 𑀳𑁄𑀢𑀺. (6)
 
 525\. 𑀓𑀣𑀜𑁆𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀉𑀫𑁆𑀫𑀼𑀚𑁆𑀚𑀺𑀢𑁆𑀯𑀸 𑀢𑀺𑀡𑁆𑀡𑁄 𑀳𑁄𑀢𑀺 𑀧𑀸𑀭𑀗𑁆𑀕𑀢𑁄 𑀣𑀮𑁂 𑀢𑀺𑀝𑁆𑀞𑀢𑀺 𑀩𑁆𑀭𑀸𑀳𑁆𑀫𑀡𑁄? 𑀇𑀥𑁂𑀓𑀘𑁆𑀘𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀉𑀫𑁆𑀫𑀼𑀚𑁆𑀚𑀢𑀺 “𑀲𑀸𑀳𑀼 𑀲𑀤𑁆𑀥𑀸 𑀓𑀼𑀲𑀮𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑁂𑀲𑀼, 𑀲𑀸𑀥𑀼 𑀳𑀺𑀭𑀻 𑀓𑀼𑀲𑀮𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑁂𑀲𑀼, 𑀲𑀸𑀥𑀼 𑀑𑀢𑁆𑀢𑀧𑁆𑀧𑀁 𑀓𑀼𑀲𑀮𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑁂𑀲𑀼, 𑀲𑀸𑀥𑀼 𑀯𑀻𑀭𑀺𑀬𑀁 𑀓𑀼𑀲𑀮𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑁂𑀲𑀼, 𑀲𑀸𑀥𑀼 𑀧𑀜𑁆𑀜𑀸 𑀓𑀼𑀲𑀮𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑁂𑀲𑀽”𑀢𑀺. 𑀲𑁄 𑀆𑀲𑀯𑀸𑀦𑀁 𑀔𑀬𑀸 𑀅𑀦𑀸𑀲𑀯𑀁 𑀘𑁂𑀢𑁄𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺𑀁 𑀧𑀜𑁆𑀜𑀸𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑁂𑀯 𑀥𑀫𑁆𑀫𑁂 𑀲𑀬𑀁 𑀅𑀪𑀺𑀜𑁆𑀜𑀸 𑀲𑀘𑁆𑀙𑀺𑀓𑀢𑁆𑀯𑀸 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺. 𑀏𑀯𑀁 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀉𑀫𑁆𑀫𑀼𑀚𑁆𑀚𑀺𑀢𑁆𑀯𑀸 𑀢𑀺𑀡𑁆𑀡𑁄 𑀳𑁄𑀢𑀺 𑀧𑀸𑀭𑀗𑁆𑀕𑀢𑁄 𑀣𑀮𑁂 𑀢𑀺𑀝𑁆𑀞𑀢𑀺 𑀩𑁆𑀭𑀸𑀳𑁆𑀫𑀡𑁄. (7)
-
-(204.)
-
-526\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀉𑀪𑀢𑁄𑀪𑀸𑀕𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑁄? 𑀇𑀥𑁂𑀓𑀘𑁆𑀘𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀅𑀝𑁆𑀞 𑀯𑀺𑀫𑁄𑀓𑁆𑀔𑁂 𑀓𑀸𑀬𑁂𑀦 𑀨𑀼𑀲𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺 𑀧𑀜𑁆𑀜𑀸𑀬 𑀘𑀲𑁆𑀲 𑀤𑀺𑀲𑁆𑀯𑀸 𑀆𑀲𑀯𑀸 𑀧𑀭𑀺𑀓𑁆𑀔𑀻𑀡𑀸 𑀳𑁄𑀦𑁆𑀢𑀺. 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀉𑀪𑀢𑁄𑀪𑀸𑀕𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑁄. (1)
-
-(205.)
-
-527\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀧𑀜𑁆𑀜𑀸𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑁄…𑀧𑁂… . (2)
-
-528\. 𑀓𑀸𑀬𑀲𑀓𑁆𑀔𑀻… . (3)
-
-529\. 𑀤𑀺𑀝𑁆𑀞𑀺𑀧𑁆𑀧𑀢𑁆𑀢𑁄… . (4)
-
-530\. 𑀲𑀤𑁆𑀥𑀸𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑁄… . (5)
-
-531\. 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀲𑀸𑀭𑀻… . (6)
-
-(206.)
-
-532\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀲𑀤𑁆𑀥𑀸𑀦𑀼𑀲𑀸𑀭𑀻? 𑀬𑀲𑁆𑀲 𑀧𑀼𑀕𑁆𑀕𑀮𑀲𑁆𑀲 𑀲𑁄𑀢𑀸𑀧𑀢𑁆𑀢𑀺𑀨𑀮𑀲𑀘𑁆𑀙𑀺𑀓𑀺𑀭𑀺𑀬𑀸𑀬 𑀧𑀝𑀺𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀲𑀤𑁆𑀥𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀅𑀥𑀺𑀫𑀢𑁆𑀢𑀁 𑀳𑁄𑀢𑀺, 𑀲𑀤𑁆𑀥𑀸𑀯𑀸𑀳𑀺𑀁 𑀲𑀤𑁆𑀥𑀸𑀧𑀼𑀩𑁆𑀩𑀗𑁆𑀕𑀫𑀁 𑀅𑀭𑀺𑀬𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺. 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀲𑀤𑁆𑀥𑀸𑀦𑀼𑀲𑀸𑀭𑀻. 𑀲𑁄𑀢𑀸𑀧𑀢𑁆𑀢𑀺𑀨𑀮𑀲𑀘𑁆𑀙𑀺𑀓𑀺𑀭𑀺𑀬𑀸𑀬 𑀧𑀝𑀺𑀧𑀦𑁆𑀦𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀲𑀤𑁆𑀥𑀸𑀦𑀼𑀲𑀸𑀭𑀻, 𑀨𑀮𑁂 𑀞𑀺𑀢𑁄 𑀲𑀤𑁆𑀥𑀸𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑁄𑀢𑀺. (7)
-
-533\. 𑀲𑀢𑁆𑀢𑀓𑀦𑀺𑀤𑁆𑀤𑁂𑀲𑁄.
 </TabItem>
 <TabItem label="Interlinear">
 (203.)
@@ -330,7 +216,85 @@ By the exhaustion of the `āsava`s (defilements), they dwell having realised and
 ⏏️(evaṁ) 🚹⨀①(puggala) absofummujjati(ummujjitvā) ppoftarati(tiṇṇa) 🟢⨀🤟▶️(hoti) adj,comp🆎(pāraṃ+gata) nt,fromthalati(thala) ▶️(tiṭṭhati) masc,frombrahma(brāhmaṇa)  
 thus | individual | having risen up | crossed over | is | reached the other shore | dry land | stands | Brahman  
 Thus a person surfaces, crosses over, reaches the far shore, and stands on dry ground—a brahmin. (7)
+</TabItem>
+</Tabs>
 
+---
+
+## 2.7.2 Seven Liberated Individuals (Units 204–206)
+
+```mermaid
+flowchart TD
+    R["Seven Liberated Disciples (Units 204–206)"]
+    R --> A["All Āsavas Exhausted — Arahants"]
+    R --> B["Some Āsavas Exhausted — Learners in Fruit"]
+    R --> C["Stream-Entry Path Practisers"]
+    A --> A1["1. Ubhatobhāgavimutta (8 vimokkhas + paññā)<br/>2. Paññāvimutta (paññā without 8 vimokkhas)"]
+    B --> B1["3. Kāyasakkhī (8 vimokkhas)<br/>4. Diṭṭhippatta (paññā) · 5. Saddhāvimutta (saddhā)"]
+    C --> C1["6. Dhammānusārī (paññā led)<br/>7. Saddhānusārī (saddhā led)"]
+```
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+| Unit | Liberated Individual | Definition |
+| :--- | :--- | :--- |
+| (204.) 526. | **One liberated in both ways** | Here a certain person dwells having touched the eight `vimokkha`s (liberations) with the body, and having seen with `paññā`, their `āsava`s are exhausted. This person is called one liberated in both ways. (1) |
+| (205.) 527. | **One liberated by `paññā`** | … (2) *(abbreviated; see Ekaka unit 25)* |
+| (205.) 528. | **Bodily witness** | … (3) *(abbreviated; see Ekaka unit 26)* |
+| (205.) 529. | **One attained to view** | … (4) *(abbreviated; see Ekaka unit 27)* |
+| (205.) 530. | **One liberated by `saddhā`** | … (5) *(abbreviated; see Ekaka unit 28)* |
+| (205.) 531. | **Follower of `dhamma`** | … (6) *(abbreviated; see Ekaka unit 29)* |
+| (206.) 532. | **Follower by `saddhā`** | A person practising for realising the fruit of stream-entry in whom the `saddhā` `indriya` (faculty) is predominant, who cultivates the liberated `magga` (path) led by `saddhā` and preceded by `saddhā`. This person is called a follower by `saddhā`. Practising for realising the fruit of stream-entry, this person is a follower by `saddhā`; standing in the fruit, they are one liberated by `saddhā`. (7) |
+
+*533\. Exposition of the Group of Sevens.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+(204.)
+
+526\. Katamo ca puggalo ubhatobhāgavimutto? Idhekacco puggalo aṭṭha vimokkhe kāyena phusitvā viharati paññāya cassa disvā āsavā parikkhīṇā honti. Ayaṁ vuccati puggalo ubhatobhāgavimutto. (1)
+
+(205.)
+
+527\. Katamo ca puggalo paññāvimutto…pe… . (2)
+
+528\. Kāyasakkhī… . (3)
+
+529\. Diṭṭhippatto… . (4)
+
+530\. Saddhāvimutto… . (5)
+
+531\. Dhammānusārī… . (6)
+
+(206.)
+
+532\. Katamo ca puggalo saddhānusārī? Yassa puggalassa sotāpattiphalasacchikiriyāya paṭipannassa saddhindriyaṁ adhimattaṁ hoti, saddhāvāhiṁ saddhāpubbaṅgamaṁ ariyamaggaṁ bhāveti. Ayaṁ vuccati puggalo saddhānusārī. Sotāpattiphalasacchikiriyāya paṭipanno puggalo saddhānusārī, phale ṭhito saddhāvimuttoti. (7)
+
+533\. Sattakaniddeso.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+(204.)
+
+526\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀉𑀪𑀢𑁄𑀪𑀸𑀕𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑁄? 𑀇𑀥𑁂𑀓𑀘𑁆𑀘𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀅𑀝𑁆𑀞 𑀯𑀺𑀫𑁄𑀓𑁆𑀔𑁂 𑀓𑀸𑀬𑁂𑀦 𑀨𑀼𑀲𑀺𑀢𑁆𑀯𑀸 𑀯𑀺𑀳𑀭𑀢𑀺 𑀧𑀜𑁆𑀜𑀸𑀬 𑀘𑀲𑁆𑀲 𑀤𑀺𑀲𑁆𑀯𑀸 𑀆𑀲𑀯𑀸 𑀧𑀭𑀺𑀓𑁆𑀔𑀻𑀡𑀸 𑀳𑁄𑀦𑁆𑀢𑀺. 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀉𑀪𑀢𑁄𑀪𑀸𑀕𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑁄. (1)
+
+(205.)
+
+527\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀧𑀜𑁆𑀜𑀸𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑁄…𑀧𑁂… . (2)
+
+528\. 𑀓𑀸𑀬𑀲𑀓𑁆𑀔𑀻… . (3)
+
+529\. 𑀤𑀺𑀝𑁆𑀞𑀺𑀧𑁆𑀧𑀢𑁆𑀢𑁄… . (4)
+
+530\. 𑀲𑀤𑁆𑀥𑀸𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑁄… . (5)
+
+531\. 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀲𑀸𑀭𑀻… . (6)
+
+(206.)
+
+532\. 𑀓𑀢𑀫𑁄 𑀘 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀲𑀤𑁆𑀥𑀸𑀦𑀼𑀲𑀸𑀭𑀻? 𑀬𑀲𑁆𑀲 𑀧𑀼𑀕𑁆𑀕𑀮𑀲𑁆𑀲 𑀲𑁄𑀢𑀸𑀧𑀢𑁆𑀢𑀺𑀨𑀮𑀲𑀘𑁆𑀙𑀺𑀓𑀺𑀭𑀺𑀬𑀸𑀬 𑀧𑀝𑀺𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀲𑀤𑁆𑀥𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀅𑀥𑀺𑀫𑀢𑁆𑀢𑀁 𑀳𑁄𑀢𑀺, 𑀲𑀤𑁆𑀥𑀸𑀯𑀸𑀳𑀺𑀁 𑀲𑀤𑁆𑀥𑀸𑀧𑀼𑀩𑁆𑀩𑀗𑁆𑀕𑀫𑀁 𑀅𑀭𑀺𑀬𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺. 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀲𑀤𑁆𑀥𑀸𑀦𑀼𑀲𑀸𑀭𑀻. 𑀲𑁄𑀢𑀸𑀧𑀢𑁆𑀢𑀺𑀨𑀮𑀲𑀘𑁆𑀙𑀺𑀓𑀺𑀭𑀺𑀬𑀸𑀬 𑀧𑀝𑀺𑀧𑀦𑁆𑀦𑁄 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀲𑀤𑁆𑀥𑀸𑀦𑀼𑀲𑀸𑀭𑀻, 𑀨𑀮𑁂 𑀞𑀺𑀢𑁄 𑀲𑀤𑁆𑀥𑀸𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑁄𑀢𑀺. (7)
+
+533\. 𑀲𑀢𑁆𑀢𑀓𑀦𑀺𑀤𑁆𑀤𑁂𑀲𑁄.
+</TabItem>
+<TabItem label="Interlinear">
 (204.)
 
 8.1 Katamo ca puggalo ubhatobhāgavimutto?  
@@ -403,4 +367,3 @@ septet + analytical description
 Exposition of the Group of Sevens.
 </TabItem>
 </Tabs>
-

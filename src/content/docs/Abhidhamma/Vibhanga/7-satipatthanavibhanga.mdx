@@ -12,63 +12,17 @@ Source text: [30Vbh/7 Satipaṭṭhānavibhaṅga](https://tipitaka2500.github.i
 
 ## Overview of the *Satipaṭṭhānavibhaṅga*
 
-The *Satipaṭṭhānavibhaṅga* analyses the four `satipaṭṭhāna`s (establishments of awareness): contemplation of body (`kāya`), feelings (`vedanā`), mind (`citta`), and `dhamma`s. Notably, its *Suttantabhājanīya* gives an austere anatomical body contemplation (hair, nails, teeth, skin, and organs) alongside feeling, mind, and hindrances/awakening factors, while its *Abhidhammabhājanīya* defines `satipaṭṭhāna` specifically as the awareness present in beyond the world path consciousness.
+The *Satipaṭṭhānavibhaṅga* analyses the four `satipaṭṭhāna`s (establishments of awareness)—body (`kāya`), feelings (`vedanā`), mind (`citta`), and `dhamma`s—through Discourse, Abhidhamma, and Questioning methods. Its *Suttantabhājanīya* focuses on the austere 31-part anatomical contemplation, 9 feeling modes, 16 mind-states, and the hindrances & awakening factors, while its *Abhidhammabhājanīya* defines `satipaṭṭhāna` strictly as right awareness (`sammāsati`) in `lokuttara` path and fruit consciousness. In each subsection below, `My Translation` structures the expositions into scannable tables paired with diagrams between sections, while the complete verbatim text remains intact in the `Pāḷi (Roman IAST)`, `Pāḷi (Brahmi)`, and `Interlinear` tabs.
 
 ```mermaid
 flowchart LR
-    ROOT["7 Satipaṭṭhānavibhaṅga (Analysis of the Establishments of Awareness)"]
-    S1["7.1 Suttantabhājanīya (Discourse Analysis) — 147 units"]
+    ROOT["7 Satipaṭṭhānavibhaṅga<br/>(267 units)"]
+    S1["7.1 Suttantabhājanīya<br/>Discourse Analysis — 147 units"]
+    S2["7.2 Abhidhammabhājanīya<br/>Abhidhamma Analysis — 43 units"]
+    S3["7.3 Pañhāpucchaka<br/>Questioning — 77 units"]
     ROOT --> S1
-    S2["7.2 Abhidhammabhājanīya (Abhidhamma Analysis) — 43 units"]
     ROOT --> S2
-    S3["7.3 Pañhāpucchaka (Questioning) — 77 units"]
     ROOT --> S3
-```
-
-*Translated unit distribution across the sections of the Satipaṭṭhānavibhaṅga (267 units total):*
-
-```mermaid
----
-config:
-  sankey:
-    width: 900
-    height: 240
----
-sankey
-
-7 Satipatthanavibhanga (267 units),7.1 Suttantabhajaniya (Discourse Analysis),147
-7 Satipatthanavibhanga (267 units),7.2 Abhidhammabhajaniya (Abhidhamma Analysis),43
-7 Satipatthanavibhanga (267 units),7.3 Panhapucchaka (Questioning),77
-```
-
-### Section Breakdown
-
-| Section | Original Pāḷi | Units |
-| --- | --- | ---: |
-| 7.1 Suttantabhājanīya (Discourse Analysis) | *7.1 Suttantabhājanīya* | 147 |
-| 7.2 Abhidhammabhājanīya (Abhidhamma Analysis) | *7.2 Abhidhammabhājanīya* | 43 |
-| 7.3 Pañhāpucchaka (Questioning) | *7.3 Pañhāpucchaka* | 77 |
-| **Total** | | **267** |
-
-### The Four Foundations of Awareness (`Cattāro Satipaṭṭhānā`) — Sutta vs Abhidhamma Scope
-
-```mermaid
-treeView
-"7 Satipaṭṭhānavibhaṅga — Four Domains × Three Modes"
-  "1. Kāyānupassanā (Body Contemplation)"
-    "Austere 32 anatomical parts (hair, nails, teeth, skin, organs)"
-    "Internal · External · Both Internal & External"
-  "2. Vedanānupassanā (Feeling Contemplation)"
-    "Pleasant, painful, neutral (worldly & unworldly)"
-    "Internal · External · Both Internal & External"
-  "3. Cittānupassanā (Mind Contemplation)"
-    "16 mind-states (with/without passion, hatred, delusion; contracted/distracted; exalted, focused, liberated)"
-    "Internal · External · Both Internal & External"
-  "4. Dhammānupassanā (Dhamma Observation)"
-    "5 Hindrances (nīvaraṇa) & 7 Awakening Factors (bojjhaṅga)"
-    "Internal · External · Both Internal & External"
-  "Abhidhammabhājanīya (7.2)"
-    "Defined strictly as right awareness (sammāsati) co-arising in Lokuttara path consciousness"
 ```
 
 ### Key Pāḷi–English Technical Terms
@@ -76,128 +30,51 @@ treeView
 | Original Pāḷi | English Gloss | Role in This Chapter |
 | --- | --- | --- |
 | `satipaṭṭhāna` | establishment of awareness | Sustained, lucid observation across four experiential domains |
-| `kāyānupassanā` | body contemplation | Direct observation of anatomical constituents internally and externally |
-| `vedanānupassanā` | feeling contemplation | Discernment of pleasant, painful, and neutral feelings |
-| `cittānupassanā` | mind contemplation | Tracking affective and defilement states of consciousness |
-| `dhammānupassanā` | `dhamma`s contemplation | Observing hindrances and factors of awakening as `dhamma`s |
+| `kāyānupassanā` | body observation | Direct observation of 31 anatomical constituents internally and externally |
+| `vedanānupassanā` | feeling observation | Discernment of 9 pleasant, painful, and neutral feeling modes |
+| `cittānupassanā` | mind observation | Tracking 8 contrasting pairs (16 states) of mind |
+| `dhammānupassanā` | `dhamma`s observation | Observing the 5 hindrances and 7 awakening factors |
+
+---
 
 ## 7.1 Suttantabhājanīya (Discourse Analysis)
 
+Each of the four domains follows the exact same three-stage discipline (**Internal → External → Both Internal & External**) and closes with the six-term refrain commentary:
+
+```mermaid
+flowchart TD
+    SP["4 Satipaṭṭhānas × 3 Modes<br/>(Internal → External → Both)"] --> D1["7.1.1 Kāya (355–362)<br/>31 Anatomical Parts"]
+    SP --> D2["7.1.2 Vedanā (363–364)<br/>9 Feeling Modes"]
+    SP --> D3["7.1.3 Citta (365–366)<br/>16 Mind-States (8 Pairs)"]
+    SP --> D4["7.1.4 Dhammas (367–373)<br/>5 Hindrances + 7 Bojjhaṅgas"]
+```
+
+### 7.1.1 Kāyānupassanāniddesa — Close Observation of the Body (Units 355–362)
+
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(355.)
+(355.) **Summary of the Four Foundations of `Sati` (Awareness)**: A bhikkhu dwells observing closely body in body, `vedanā`s in `vedanā`s, `citta` in mind, and `dhamma`s in `dhamma`s—each **internally**, **externally**, and **both internally and externally**—ardent, clearly comprehending, aware, having removed longing and dejection in the world.
 
-Four foundations of `sati` (awareness): here a bhikkhu dwells observing closely the body in the body internally, dwells observing closely the body in the body externally, dwells observing closely the body in the body both internally and externally, ardent, clearly comprehending, aware, having removed longing and dejection in the world; dwells observing closely `vedanā`s (feelings) in `vedanā`s internally, dwells observing closely `vedanā`s in `vedanā`s externally, dwells observing closely `vedanā`s in `vedanā`s both internally and externally, ardent, clearly comprehending, aware, having removed longing and dejection in the world; dwells observing closely `citta` (mind) in mind internally, dwells observing closely mind in mind externally, dwells observing closely mind in mind both internally and externally, ardent, clearly comprehending, aware, having removed longing and dejection in the world; dwells observing closely `dhamma`s (phenomena / mental constructions) in `dhamma`s internally, dwells observing closely `dhamma`s in `dhamma`s externally, dwells observing closely `dhamma`s in `dhamma`s both internally and externally, ardent, clearly comprehending, aware, having removed longing and dejection in the world.
+#### (356.) Three-Mode Anatomical Observation of the Body
 
-#### Exposition of Close Observation of the Body
+| Mode | Practice Progression in Unit (356.) |
+| :--- | :--- |
+| **1. Internal** | Reviews one’s own body upwards from the soles of the feet and downwards from the top of the hair, bounded by skin, as full of 31 impurities: *head hairs, body hairs, nails, teeth, skin, flesh, sinews, bones, bone marrow, kidneys, heart, liver, membrane, spleen, lungs, intestines, mesentery, stomach contents, faeces, bile, phlegm, pus, blood, sweat, fat, tears, grease, saliva, snot, joint fluid, urine*. Frequents, cultivates, makes much of, and establishes that sign well, then turns the mind externally. |
+| **2. External** | Reviews another’s body under the exact same 31 anatomical parts; frequents, cultivates, makes much of, and establishes that sign well, then turns the mind to both. |
+| **3. Both Internal & External** | Reviews body both internally and externally under the same 31 parts—ardent, clearly comprehending, aware, having removed longing and dejection in the world. |
 
-(356.)
+#### (357.–362.) Canonical Word-Commentary on the Refrain
 
-And how does a bhikkhu dwell observing closely the body in the body internally? Here a bhikkhu reviews his internal body, upwards from the soles of the feet and downwards from the top of the hair, bounded by the skin, as full of various kinds of impurity: “In this body there are head hairs, body hairs, nails, teeth, skin, flesh, sinews, bones, bone marrow, kidneys, heart, liver, membrane, spleen, lungs, intestines, mesentery, stomach contents, faeces, bile, phlegm, pus, blood, sweat, fat, tears, grease, saliva, snot, joint fluid, and urine.” He frequents that sign, cultivates it, makes much of it, and establishes it well. Having frequented that sign, cultivated it, made much of it, and established it well, he turns his mind to the external body.
+| Unit | Term | Canonical Definition |
+| :--- | :--- | :--- |
+| **(357.)** | **Observing closely** (`anupassī`) | `Paññā` (understanding) … non-delusion, investigation of `dhamma`s, `sammādiṭṭhi`; endowed and equipped with this close observation |
+| **(358.)** | **Dwells** (`viharati`) | Conducts oneself, carries on, maintains, keeps going, subsists, lives, and dwells |
+| **(359.)** | **Ardent** (`ātāpī`) | Mental arousal of `viriya` (energy) … `sammāvāyāma` (right effort); endowed and equipped with this ardour |
+| **(360.)** | **Clearly comprehending** (`sampajāno`) | `Paññā` … non-delusion, investigation of `dhamma`s, `sammādiṭṭhi`; endowed and equipped with clear comprehension |
+| **(361.)** | **Aware** (`satimā`) | `Sati` … `sammāsati` (right awareness); endowed and equipped with this `sati` |
+| **(362.)** | **Having removed longing & dejection in the world** | **World** = that very body, and the five `upādānakkhandha`s; **longing** = passion, infatuation of mind; **`domanassa`** = painful mental `vedanā` born of mind-contact; both removed, calmed, stilled, suppressed, dried up, brought to an end |
 
-And how does a bhikkhu dwell observing closely the body in the body externally? Here a bhikkhu reviews an external body, upwards from the soles of the feet and downwards from the top of the hair, bounded by the skin, as full of various kinds of impurity: “In that body there are head hairs, body hairs, nails, teeth, skin, flesh, sinews, bones, bone marrow, kidneys, heart, liver, membrane, spleen, lungs, intestines, mesentery, stomach contents, faeces, bile, phlegm, pus, blood, sweat, fat, tears, grease, saliva, snot, joint fluid, and urine.” He frequents that sign, cultivates it, makes much of it, and establishes it well. Having frequented that sign, cultivated it, made much of it, and established it well, he turns his mind to the body both internally and externally.
-
-And how does a bhikkhu dwell observing closely the body in the body both internally and externally? Here a bhikkhu reviews the body both internally and externally, upwards from the soles of the feet and downwards from the top of the hair, bounded by the skin, as full of various kinds of impurity: “In this body there are head hairs, body hairs, nails, teeth, skin, flesh, sinews, bones, bone marrow, kidneys, heart, liver, membrane, spleen, lungs, intestines, mesentery, stomach contents, faeces, bile, phlegm, pus, blood, sweat, fat, tears, grease, saliva, snot, joint fluid, and urine.” Thus a bhikkhu dwells observing closely the body in the body both internally and externally, ardent, clearly comprehending, aware, having removed longing and dejection in the world.
-
-(357.)
-
-“Observing closely”: Of these, what is close observation? Whatever is `paññā` (understanding), `paññā` … non-delusion, investigation of `dhamma`s, `sammādiṭṭhi` (right view)—this is called “close observation”. He is endowed, fully endowed, furnished, fully furnished, possessed, accomplished, and equipped with this close observation. Therefore it is said: “observing closely”.
-
-(358.)
-
-“Dwells”: He conducts himself, carries on, maintains, keeps going, subsists, lives, and dwells. Therefore it is said: “dwells”.
-
-(359.)
-
-“Ardent”: Of these, what is ardour? Whatever is `cetasika` (mental) arousal of `viriya` (energy) … `sammāvāyāma` (right effort)—this is called “ardour”. He is endowed, fully endowed, furnished, fully furnished, possessed, accomplished, and equipped with this ardour. Therefore it is said: “ardent”.
-
-(360.)
-
-“Clearly comprehending”: Of these, what is clear comprehension? Whatever is `paññā`, `paññā` … non-delusion, investigation of `dhamma`s, `sammādiṭṭhi`—this is called “clear comprehension”. He is endowed, fully endowed, furnished, fully furnished, possessed, accomplished, and equipped with this clear comprehension. Therefore it is said: “clearly comprehending”.
-
-(361.)
-
-“Aware”: Of these, what is `sati`? Whatever is `sati`, `sati` … `sammāsati` (right awareness)—this is called “`sati`”. He is endowed, fully endowed, furnished, fully furnished, possessed, accomplished, and equipped with this `sati`. Therefore it is said: “aware”.
-
-(362.)
-
-“Having removed longing and dejection in the world”: Of these, what is the world? That very body is the world. The five `khandha`s (collections) of `upādāna` (fuel) are also the world. This is called “the world”. Of these, what is longing? Whatever is passion, infatuation … infatuation of mind—this is called “longing”. Of these, what is `domanassa` (displeasure)? Whatever mental disagreeable `vedanā`, mental `dukkha` (suffering), disagreeable and `dukkha` `vedanā` born of mental `phassa` (contact), disagreeable and `dukkha` `vedanā` born of mental `phassa`—this is called “`domanassa`”. Thus both this longing and this `domanassa` are removed from this world, thoroughly removed, calmed, stilled, subsided, set, gone down, suppressed, thoroughly suppressed, dried up, completely dried up, and brought to an end. Therefore it is said: “having removed longing and dejection in the world”.
-
-The exposition of close observation of the body.
-
-#### Exposition of Close Observation of Feelings
-
-(363.)
-
-And how does a bhikkhu dwell observing closely `vedanā`s in `vedanā`s internally? Here, when `vedanā` a pleasant `vedanā`, a bhikkhu understands: “I feel a pleasant `vedanā`”; when `vedanā` a `dukkha` `vedanā`, he understands: “I feel a `dukkha` `vedanā`”; when `vedanā` a neither-suffering-nor-pleasant `vedanā`, he understands: “I feel a neither-suffering-nor-pleasant `vedanā`”; when `vedanā` a material pleasant `vedanā`, he understands: “I feel a material pleasant `vedanā`”; when `vedanā` a non-material pleasant `vedanā`, he understands: “I feel a non-material pleasant `vedanā`”; when `vedanā` a material `dukkha` `vedanā`, he understands: “I feel a material `dukkha` `vedanā`”; when `vedanā` a non-material `dukkha` `vedanā`, he understands: “I feel a non-material `dukkha` `vedanā`”; when `vedanā` a material neither-suffering-nor-pleasant `vedanā`, he understands: “I feel a material neither-suffering-nor-pleasant `vedanā`”; when `vedanā` a non-material neither-suffering-nor-pleasant `vedanā`, he understands: “I feel a non-material neither-suffering-nor-pleasant `vedanā`”. He frequents that sign, cultivates it, makes much of it, and establishes it well. Having frequented that sign, cultivated it, made much of it, and established it well, he turns his mind to external `vedanā`s.
-
-And how does a bhikkhu dwell observing closely `vedanā`s in `vedanā`s externally? Here, when another feels a pleasant `vedanā`, a bhikkhu understands: “That person feels a pleasant `vedanā`”; when another feels a `dukkha` `vedanā`, he understands: “That person feels a `dukkha` `vedanā`”; when another feels a neither-suffering-nor-pleasant `vedanā`, he understands: “That person feels a neither-suffering-nor-pleasant `vedanā`”; when another feels a material pleasant `vedanā`, he understands: “That person feels a material pleasant `vedanā`”; when another feels a non-material pleasant `vedanā`, he understands: “That person feels a non-material pleasant `vedanā`”; when another feels a material `dukkha` `vedanā`, he understands: “That person feels a material `dukkha` `vedanā`”; when another feels a non-material `dukkha` `vedanā`, he understands: “That person feels a non-material `dukkha` `vedanā`”; when another feels a material neither-suffering-nor-pleasant `vedanā`, he understands: “That person feels a material neither-suffering-nor-pleasant `vedanā`”; when another feels a non-material neither-suffering-nor-pleasant `vedanā`, he understands: “That person feels a non-material neither-suffering-nor-pleasant `vedanā`”. He frequents that sign, cultivates it, makes much of it, and establishes it well. Having frequented that sign, cultivated it, made much of it, and established it well, he turns his mind to `vedanā`s both internally and externally.
-
-And how does a bhikkhu dwell observing closely `vedanā`s in `vedanā`s both internally and externally? Here a bhikkhu understands a pleasant `vedanā` as “a pleasant `vedanā`”; understands a `dukkha` `vedanā` as “a `dukkha` `vedanā`”; understands a neither-suffering-nor-pleasant `vedanā` as “a neither-suffering-nor-pleasant `vedanā`”; understands a material pleasant `vedanā` as “a material pleasant `vedanā`”; understands a non-material pleasant `vedanā` as “a non-material pleasant `vedanā`”; understands a material `dukkha` `vedanā` as “a material `dukkha` `vedanā`”; understands a non-material `dukkha` `vedanā` as “a non-material `dukkha` `vedanā`”; understands a material neither-suffering-nor-pleasant `vedanā` as “a material neither-suffering-nor-pleasant `vedanā`”; understands a non-material neither-suffering-nor-pleasant `vedanā` as “a non-material neither-suffering-nor-pleasant `vedanā`”. Thus a bhikkhu dwells observing closely `vedanā`s in `vedanā`s both internally and externally, ardent, clearly comprehending, aware, having removed longing and dejection in the world.
-
-(364.)
-
-“Observing closely” … “dwells” … “ardent” … “clearly comprehending” … “aware” … “having removed longing and dejection in the world”: Of these, what is the world? That very `vedanā` is the world. The five `upādānakkhandha`s (collections of fuel) are also the world. This is called “the world”. Of these, what is longing? Whatever is passion, infatuation … infatuation of mind—this is called “longing”. Of these, what is `domanassa`? Whatever mental disagreeable `vedanā`, mental `dukkha`, disagreeable and `dukkha` `vedanā` born of mental `phassa`, disagreeable and `dukkha` `vedanā` born of mental `phassa`—this is called “`domanassa`”. Thus both this longing and this `domanassa` are removed from this world, thoroughly removed, calmed, stilled, subsided, set, gone down, suppressed, thoroughly suppressed, dried up, completely dried up, and brought to an end. Therefore it is said: “having removed longing and dejection in the world”.
-
-The exposition of close observation of `vedanā`s.
-
-#### Exposition of Close Observation of Mind
-
-(365.)
-
-And how does a bhikkhu dwell observing closely mind in mind internally? Here a bhikkhu knows a mind with passion as ‘my mind has passion’, or a mind without passion as ‘my mind is without passion’; knows a mind with hatred as ‘my mind has hatred’, or a mind without hatred as ‘my mind is without hatred’; knows a mind with `moha` (delusion) as ‘my mind has `moha`’, or a mind without `moha` as ‘my mind is without `moha`’; knows a contracted mind as ‘my mind is contracted’, or a distracted mind as ‘my mind is distracted’; knows a lofty mind as ‘my mind is lofty’, or an unlofty mind as ‘my mind is unlofty’; knows a surpassed mind as ‘my mind is surpassed’, or an unsurpassed mind as ‘my mind is unsurpassed’; knows a focused mind as ‘my mind is focused’, or an unfocused mind as ‘my mind is unfocused’; knows a liberated mind as ‘my mind is liberated’, or an unliberated mind as ‘my mind is unliberated’. They practise, cultivate, and make much of that sign, and establish it well. Having practised, cultivated, made much of, and well established that sign, they direct the mind to observing mind externally.
-
-And how does a bhikkhu dwell observing mind in mind externally? Here a bhikkhu knows another’s mind with passion as ‘their mind has passion’, or another’s mind without passion as ‘their mind is without passion’; knows another’s mind with hatred as ‘their mind has hatred’, or another’s mind without hatred as ‘their mind is without hatred’; knows another’s mind with `moha` as ‘their mind has `moha`’, or another’s mind without `moha` as ‘their mind is without `moha`’; knows another’s contracted mind as ‘their mind is contracted’, or another’s distracted mind as ‘their mind is distracted’; knows another’s lofty mind as ‘their mind is lofty’, or another’s unlofty mind as ‘their mind is unlofty’; knows another’s surpassed mind as ‘their mind is surpassed’, or another’s unsurpassed mind as ‘their mind is unsurpassed’; knows another’s focused mind as ‘their mind is focused’, or another’s unfocused mind as ‘their mind is unfocused’; knows another’s liberated mind as ‘their mind is liberated’, or another’s unliberated mind as ‘their mind is unliberated’. They practise, cultivate, and make much of that sign, and establish it well. Having practised, cultivated, made much of, and well established that sign, they direct the mind to observing mind both internally and externally.
-
-And how does a bhikkhu dwell observing mind in mind both internally and externally? Here a bhikkhu knows a mind with passion as ‘a mind has passion’, or a mind without passion as ‘a mind is without passion’; knows a mind with hatred as ‘a mind has hatred’, or a mind without hatred as ‘a mind is without hatred’; knows a mind with `moha` as ‘a mind has `moha`’, or a mind without `moha` as ‘a mind is without `moha`’; knows a contracted mind as ‘a mind is contracted’, or a distracted mind as ‘a mind is distracted’; knows a lofty mind as ‘a mind is lofty’, or an unlofty mind as ‘a mind is unlofty’; knows a surpassed mind as ‘a mind is surpassed’, or an unsurpassed mind as ‘a mind is unsurpassed’; knows a focused mind as ‘a mind is focused’, or an unfocused mind as ‘a mind is unfocused’; knows a liberated mind as ‘a mind is liberated’, or an unliberated mind as ‘a mind is unliberated’. Thus a bhikkhu dwells observing mind in mind both internally and externally, ardent, clearly comprehending, and aware, having removed longing and `domanassa` towards the world.
-
-(366.)
-
-‘Observing’ … ‘dwells’ … ‘ardent’ … ‘clearly comprehending’ … ‘aware’ … ‘having removed longing and `domanassa` towards the world’. Of these, what is ‘the world’? That very mind is the world. The five `upādānakkhandha`s are also the world. Of these, what is ‘longing’? Whatever is passion, passionate passion … passionate passion of the mind—this is called ‘longing’. Of these, what is ‘`domanassa`’? Whatever mental discomfort, mental pain, disagreeable painful felt experience born of mind-contact, disagreeable painful `vedanā` born of mind-contact—this is called ‘`domanassa`’. Thus this longing and this `domanassa` in this world are removed, thoroughly removed, calmed, appeased, stilled, subsided, gone to rest, disappeared, done away with, dried up, completely dried up, brought to an end. Therefore it is said: ‘having removed longing and `domanassa` towards the world’.
-
-The Exposition of Observing Mind.
-
-#### Exposition of Observing `Dhamma`s
-
-(367.)
-
-And how does a bhikkhu dwell observing `dhamma`s in `dhamma`s internally? Here, when sensual desire is present internally, a bhikkhu knows ‘sensual desire is present in me internally’; when sensual desire is absent internally, they know ‘sensual desire is not present in me internally’; and they know how there is the arising of unarisen sensual desire; and they know how there is the abandoning of arisen sensual desire; and they know how there is no future arising of `pahīna` (given up) sensual desire. When ill will is present internally … when dullness and drowsiness are present internally … when `uddhaccakukkucca` (restlessness and remorse) are present internally … when doubt is present internally, they know ‘doubt is present in me internally’; when doubt is absent internally, they know ‘doubt is not present in me internally’; and they know how there is the arising of unarisen doubt; and they know how there is the abandoning of arisen doubt; and they know how there is no future arising of given up doubt.
-
-When the `sati` `bojjhaṅga` (factor of awakening) is present internally, they know ‘the `sati` `bojjhaṅga` is present in me internally’; when the `sati` `bojjhaṅga` is absent internally, they know ‘the `sati` `bojjhaṅga` is not present in me internally’; and they know how there is the arising of the unarisen `sati` `bojjhaṅga`; and they know how there is fulfilment by `bhāvanā` (mental cultivation) of the arisen `sati` `bojjhaṅga`. When the investigation-of-`dhamma`s `bojjhaṅga` is present internally … when the `viriya` `bojjhaṅga` is present internally … when the joy `bojjhaṅga` is present internally … when the tranquillity `bojjhaṅga` is present internally … when the `samādhi` (focus) `bojjhaṅga` is present internally … when the `upekkhā` (equanimity) `bojjhaṅga` is present internally, they know ‘the `upekkhā` `bojjhaṅga` is present in me internally’; when the `upekkhā` `bojjhaṅga` is absent internally, they know ‘the `upekkhā` `bojjhaṅga` is not present in me internally’; and they know how there is the arising of the unarisen `upekkhā` `bojjhaṅga`; and they know how there is fulfilment by `bhāvanā` of the arisen `upekkhā` `bojjhaṅga`. They practise, cultivate, and make much of that sign, and establish it well. Having practised, cultivated, made much of, and well established that sign, they direct the mind to observing `dhamma`s externally.
-
-And how does a bhikkhu dwell observing `dhamma`s in `dhamma`s externally? Here, when sensual desire is present in another, a bhikkhu knows ‘sensual desire is present in them’; when sensual desire is absent in another, they know ‘sensual desire is not present in them’; and they know how there is the arising of unarisen sensual desire; and they know how there is the abandoning of arisen sensual desire; and they know how there is no future arising of given up sensual desire. When ill will is present in another … when dullness and drowsiness are present in another … when restlessness and remorse are present in another … when doubt is present in another, they know ‘doubt is present in them’; when doubt is absent in another, they know ‘doubt is not present in them’; and they know how there is the arising of unarisen doubt; and they know how there is the abandoning of arisen doubt; and they know how there is no future arising of given up doubt.
-
-When the `sati` `bojjhaṅga` is present in another, they know ‘the `sati` `bojjhaṅga` is present in them’; when the `sati` `bojjhaṅga` is absent in another, they know ‘the `sati` `bojjhaṅga` is not present in them’; and they know how there is the arising of the unarisen `sati` `bojjhaṅga`; and they know how there is fulfilment by `bhāvanā` of the arisen `sati` `bojjhaṅga`. When the investigation-of-`dhamma`s `bojjhaṅga` is present in another … when the `viriya` `bojjhaṅga` is present in another … when the joy `bojjhaṅga` is present in another … when the tranquillity `bojjhaṅga` is present in another … when the `samādhi` `bojjhaṅga` is present in another … when the `upekkhā` `bojjhaṅga` is present in another, they know ‘the `upekkhā` `bojjhaṅga` is present in them’; when the `upekkhā` `bojjhaṅga` is absent in another, they know ‘the `upekkhā` `bojjhaṅga` is not present in them’; and they know how there is the arising of the unarisen `upekkhā` `bojjhaṅga`; and they know how there is fulfilment by `bhāvanā` of the arisen `upekkhā` `bojjhaṅga`. They practise, cultivate, and make much of that sign, and establish it well. Having practised, cultivated, made much of, and well established that sign, they direct the mind to observing `dhamma`s both internally and externally.
-
-And how does a bhikkhu dwell observing `dhamma`s in `dhamma`s both internally and externally? Here, when sensual desire is present, a bhikkhu knows ‘sensual desire is present’; when sensual desire is absent, they know ‘sensual desire is not present’; and they know how there is the arising of unarisen sensual desire; and they know how there is the abandoning of arisen sensual desire; and they know how there is no future arising of given up sensual desire. When ill-will is present … when dullness-and-drowsiness is present … when restlessness-and-remorse is present … when doubt is present, he understands, “Doubt is present”; when doubt is absent, he understands, “Doubt is absent”; and he understands how there is the arising of unarisen doubt; and he understands how there is the abandoning of arisen doubt; and he understands how there is the non-arising in the future of given up doubt.
-
-When the `bojjhaṅga` of `sati` is present, he understands, “The `bojjhaṅga` of `sati` is present”; when the `bojjhaṅga` of `sati` is absent, he understands, “The `bojjhaṅga` of `sati` is absent”; and he understands how there is the arising of the unarisen `bojjhaṅga` of `sati`; and he understands how there is the fulfilment through `bhāvanā` of the arisen `bojjhaṅga` of `sati`. When the `bojjhaṅga` of investigation of `dhamma`s is present … when the `bojjhaṅga` of `viriya` is present … when the `bojjhaṅga` of joy is present … when the `bojjhaṅga` of tranquillity is present … when the `bojjhaṅga` of `samādhi` is present … when the `bojjhaṅga` of `upekkhā` is present, he understands, “The `bojjhaṅga` of `upekkhā` is present”; when the `bojjhaṅga` of `upekkhā` is absent, he understands, “The `bojjhaṅga` of `upekkhā` is absent”; and he understands how there is the arising of the unarisen `bojjhaṅga` of `upekkhā`; and he understands how there is the fulfilment through `bhāvanā` of the arisen `bojjhaṅga` of `upekkhā`. Thus a bhikkhu dwells observing `dhamma`s in `dhamma`s internally and externally, ardent, clearly comprehending, possessing `sati`, having removed longing and `domanassa` towards the world.
-
-(368.)
-
-“Observing”: Of these, what is observation? Whatever is `paññā`, `paññā` … non-delusion, investigation of `dhamma`s, `sammādiṭṭhi`: this is called “observation”. He is endowed, fully endowed, furnished, fully furnished, supplied, completely supplied, and possessed of this observation. Therefore he is called “observing”.
-
-(369.)
-
-“Dwells”: He deports himself, carries on, maintains himself, keeps going, lives along, moves about, dwells. Therefore it is said “dwells”.
-
-(370.)
-
-“Ardent”: Of these, what is ardour? Whatever is mental arousal of `viriya` … `sammāvāyāma`: this is called “ardour”. He is endowed … possessed of this ardour. Therefore he is called “ardent”.
-
-(371.)
-
-“Clearly comprehending”: Of these, what is clear comprehension? Whatever is `paññā`, `paññā` … non-delusion, investigation of `dhamma`s, `sammādiṭṭhi`: this is called “clear comprehension”. He is endowed … possessed of this clear comprehension. Therefore he is called “clearly comprehending”.
-
-(372.)
-
-“Possessing `sati`”: Of these, what is `sati`? Whatever is `sati`, `sati` … `sammāsati`: this is called “`sati`”. He is endowed … possessed of this `sati`. Therefore he is called “possessing `sati`”.
-
-(373.)
-
-“Having removed longing and `domanassa` towards the world”: Of these, what is the world? Those very `dhamma`s are the world. The five `upādānakkhandha`s are the world. This is called “the world”. Of these, what is longing? Whatever is passion, passionate passion … passionate passion of the mind: this is called “longing”. Of these, what is `domanassa`? Whatever is mental discomfort, mental `dukkha`, discomfort and `dukkha` felt as born of mind-contact, `dukkha` and painful `vedanā` born of mind-contact: this is called “`domanassa`”. Thus this longing and this `domanassa` in this world are removed, thoroughly removed, calmed, appeased, subsided, set, completely set, pushed away, driven out, dried up, completely dried up, brought to an end. Therefore it is said “having removed longing and `domanassa` towards the world”.
-
-The exposition of observing `dhamma`s. End of the Suttanta classification.
+*The exposition of close observation of the body.*
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (355.)
@@ -239,80 +116,6 @@ The exposition of observing `dhamma`s. End of the Suttanta classification.
 1344\. “Vineyya loke abhijjhādomanassan”ti. Tattha katamo loko? Sveva kāyo loko. Pañcapi upādānakkhandhā loko. Ayaṁ vuccati “loko”. Tattha katamā abhijjhā? Yo rāgo sārāgo…pe… cittassa sārāgo— ayaṁ vuccati “abhijjhā”. Tattha katamaṁ domanassaṁ? Yaṁ cetasikaṁ asātaṁ cetasikaṁ dukkhaṁ cetosamphassajaṁ asātaṁ dukkhaṁ vedayitaṁ cetosamphassajā asātā dukkhā vedanā— idaṁ vuccati “domanassaṁ”. Iti ayañca abhijjhā idañca domanassaṁ imamhi loke vinītā honti paṭivinītā santā samitā vūpasantā atthaṅgatā abbhatthaṅgatā appitā byappitā sositā visositā byantīkatā. Tena vuccati “vineyya loke abhijjhādomanassan”ti.
 
 1345\. Kāyānupassanāniddeso.
-
-#### 7.1.2 Vedanānupassanāniddesa
-
-(363.)
-
-1346\. Kathañca bhikkhu ajjhattaṁ vedanāsu vedanānupassī viharati? Idha bhikkhu sukhaṁ vedanaṁ vedayamāno “sukhaṁ vedanaṁ vedayāmī”ti pajānāti, dukkhaṁ vedanaṁ vedayamāno “dukkhaṁ vedanaṁ vedayāmī”ti pajānāti, adukkhamasukhaṁ vedanaṁ vedayamāno “adukkhamasukhaṁ vedanaṁ vedayāmī”ti pajānāti, sāmisaṁ vā sukhaṁ vedanaṁ vedayamāno “sāmisaṁ sukhaṁ vedanaṁ vedayāmī”ti pajānāti, nirāmisaṁ vā sukhaṁ vedanaṁ vedayamāno “nirāmisaṁ sukhaṁ vedanaṁ vedayāmī”ti pajānāti, sāmisaṁ vā dukkhaṁ vedanaṁ vedayamāno “sāmisaṁ dukkhaṁ vedanaṁ vedayāmī”ti pajānāti, nirāmisaṁ vā dukkhaṁ vedanaṁ vedayamāno “nirāmisaṁ dukkhaṁ vedanaṁ vedayāmī”ti pajānāti, sāmisaṁ vā adukkhamasukhaṁ vedanaṁ vedayamāno “sāmisaṁ adukkhamasukhaṁ vedanaṁ vedayāmī”ti pajānāti, nirāmisaṁ vā adukkhamasukhaṁ vedanaṁ vedayamāno “nirāmisaṁ adukkhamasukhaṁ vedanaṁ vedayāmī”ti pajānāti. So taṁ nimittaṁ āsevati bhāveti bahulīkaroti svāvatthitaṁ vavatthapeti. So taṁ nimittaṁ āsevitvā bhāvetvā bahulīkaritvā svāvatthitaṁ vavatthapetvā bahiddhā vedanāsu cittaṁ upasaṁharati.
-
-1347\. Kathañca bhikkhu bahiddhā vedanāsu vedanānupassī viharati? Idha bhikkhu sukhaṁ vedanaṁ vedayamānaṁ “sukhaṁ vedanaṁ vedayatī”ti pajānāti, dukkhaṁ vedanaṁ vedayamānaṁ “dukkhaṁ vedanaṁ vedayatī”ti pajānāti, adukkhamasukhaṁ vedanaṁ vedayamānaṁ “adukkhamasukhaṁ vedanaṁ vedayatī”ti pajānāti, sāmisaṁ vā sukhaṁ vedanaṁ vedayamānaṁ “sāmisaṁ sukhaṁ vedanaṁ vedayatī”ti pajānāti, nirāmisaṁ vā sukhaṁ vedanaṁ vedayamānaṁ “nirāmisaṁ sukhaṁ vedanaṁ vedayatī”ti pajānāti, sāmisaṁ vā dukkhaṁ vedanaṁ vedayamānaṁ “sāmisaṁ dukkhaṁ vedanaṁ vedayatī”ti pajānāti, nirāmisaṁ vā dukkhaṁ vedanaṁ vedayamānaṁ “nirāmisaṁ dukkhaṁ vedanaṁ vedayatī”ti pajānāti, sāmisaṁ vā adukkhamasukhaṁ vedanaṁ vedayamānaṁ “sāmisaṁ adukkhamasukhaṁ vedanaṁ vedayatī”ti pajānāti, nirāmisaṁ vā adukkhamasukhaṁ vedanaṁ vedayamānaṁ “nirāmisaṁ adukkhamasukhaṁ vedanaṁ vedayatī”ti pajānāti. So taṁ nimittaṁ āsevati bhāveti bahulīkaroti svāvatthitaṁ vavatthapeti. So taṁ nimittaṁ āsevitvā bhāvetvā bahulīkaritvā svāvatthitaṁ vavatthapetvā ajjhattabahiddhā vedanāsu cittaṁ upasaṁharati.
-
-1348\. Kathañca bhikkhu ajjhattabahiddhā vedanāsu vedanānupassī viharati? Idha bhikkhu sukhaṁ vedanaṁ “sukhā vedanā”ti pajānāti, dukkhaṁ vedanaṁ “dukkhā vedanā”ti pajānāti, adukkhamasukhaṁ vedanaṁ “adukkhamasukhā vedanā”ti pajānāti, sāmisaṁ vā sukhaṁ vedanaṁ “sāmisā sukhā vedanā”ti pajānāti, nirāmisaṁ vā sukhaṁ vedanaṁ “nirāmisā sukhā vedanā”ti pajānāti, sāmisaṁ vā dukkhaṁ vedanaṁ “sāmisā dukkhā vedanā”ti pajānāti, nirāmisaṁ vā dukkhaṁ vedanaṁ “nirāmisā dukkhā vedanā”ti pajānāti, sāmisaṁ vā adukkhamasukhaṁ vedanaṁ “sāmisā adukkhamasukhā vedanā”ti pajānāti, nirāmisaṁ vā adukkhamasukhaṁ vedanaṁ “nirāmisā adukkhamasukhā vedanā”ti pajānāti. Evaṁ bhikkhu ajjhattabahiddhā vedanāsu vedanānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ.
-
-(364.)
-
-1349\. “Anupassī”ti…pe… “viharatī”ti…pe… “ātāpī”ti…pe… “sampajāno”ti…pe… “satimā”ti…pe… “vineyya loke abhijjhādomanassan”ti. Tattha katamo loko? Sāyeva vedanā loko. Pañcapi upādānakkhandhā loko. Ayaṁ vuccati “loko”. Tattha katamā abhijjhā? Yo rāgo sārāgo…pe… cittassa sārāgo— ayaṁ vuccati “abhijjhā”. Tattha katamaṁ domanassaṁ? Yaṁ cetasikaṁ asātaṁ cetasikaṁ dukkhaṁ cetosamphassajaṁ asātaṁ dukkhaṁ vedayitaṁ cetosamphassajā asātā dukkhā vedanā— idaṁ vuccati “domanassaṁ”. Iti ayañca abhijjhā idañca domanassaṁ imamhi loke vinītā honti paṭivinītā santā samitā vūpasantā atthaṅgatā abbhatthaṅgatā appitā byappitā sositā visositā byantīkatā. Tena vuccati “vineyya loke abhijjhādomanassan”ti.
-
-1350\. Vedanānupassanāniddeso.
-
-#### 7.1.3 Cittānupassanāniddesa
-
-(365.)
-
-1351\. Kathañca bhikkhu ajjhattaṁ citte cittānupassī viharati? Idha bhikkhu sarāgaṁ vā cittaṁ “sarāgaṁ me cittan”ti pajānāti, vītarāgaṁ vā cittaṁ “vītarāgaṁ me cittan”ti pajānāti, sadosaṁ vā cittaṁ “sadosaṁ me cittan”ti pajānāti, vītadosaṁ vā cittaṁ “vītadosaṁ me cittan”ti pajānāti, samohaṁ vā cittaṁ “samohaṁ me cittan”ti pajānāti, vītamohaṁ vā cittaṁ “vītamohaṁ me cittan”ti pajānāti, saṁkhittaṁ vā cittaṁ “saṁkhittaṁ me cittan”ti pajānāti, vikkhittaṁ vā cittaṁ “vikkhittaṁ me cittan”ti pajānāti, mahaggataṁ vā cittaṁ “mahaggataṁ me cittan”ti pajānāti, amahaggataṁ vā cittaṁ “amahaggataṁ me cittan”ti pajānāti, sauttaraṁ vā cittaṁ “sauttaraṁ me cittan”ti pajānāti, anuttaraṁ vā cittaṁ “anuttaraṁ me cittan”ti pajānāti, samāhitaṁ vā cittaṁ “samāhitaṁ me cittan”ti pajānāti, asamāhitaṁ vā cittaṁ “asamāhitaṁ me cittan”ti pajānāti, vimuttaṁ vā cittaṁ “vimuttaṁ me cittan”ti pajānāti, avimuttaṁ vā cittaṁ “avimuttaṁ me cittan”ti pajānāti. So taṁ nimittaṁ āsevati bhāveti bahulīkaroti svāvatthitaṁ vavatthapeti. So taṁ nimittaṁ āsevitvā bhāvetvā bahulīkaritvā svāvatthitaṁ vavatthapetvā bahiddhā citte cittaṁ upasaṁharati.
-
-1352\. Kathañca bhikkhu bahiddhā citte cittānupassī viharati? Idha bhikkhu sarāgaṁ vāssa cittaṁ “sarāgamassa cittan”ti pajānāti, vītarāgaṁ vāssa cittaṁ “vītarāgamassa cittan”ti pajānāti, sadosaṁ vāssa cittaṁ “sadosamassa cittan”ti pajānāti, vītadosaṁ vāssa cittaṁ “vītadosamassa cittan”ti pajānāti, samohaṁ vāssa cittaṁ “samohamassa cittan”ti pajānāti, vītamohaṁ vāssa cittaṁ “vītamohamassa cittan”ti pajānāti, saṁkhittaṁ vāssa cittaṁ “saṁkhittamassa cittan”ti pajānāti, vikkhittaṁ vāssa cittaṁ “vikkhittamassa cittan”ti pajānāti, mahaggataṁ vāssa cittaṁ “mahaggatamassa cittan”ti pajānāti, amahaggataṁ vāssa cittaṁ “amahaggatamassa cittan”ti pajānāti, sauttaraṁ vāssa cittaṁ “sauttaramassa cittan”ti pajānāti, anuttaraṁ vāssa cittaṁ “anuttaramassa cittan”ti pajānāti, samāhitaṁ vāssa cittaṁ “samāhitamassa cittan”ti pajānāti, asamāhitaṁ vāssa cittaṁ “asamāhitamassa cittan”ti pajānāti, vimuttaṁ vāssa cittaṁ “vimuttamassa cittan”ti pajānāti, avimuttaṁ vāssa cittaṁ “avimuttamassa cittan”ti pajānāti. So taṁ nimittaṁ āsevati bhāveti bahulīkaroti svāvatthitaṁ vavatthapeti. So taṁ nimittaṁ āsevitvā bhāvetvā bahulīkaritvā svāvatthitaṁ vavatthapetvā ajjhattabahiddhā citte cittaṁ upasaṁharati.
-
-1353\. Kathañca bhikkhu ajjhattabahiddhā citte cittānupassī viharati? Idha bhikkhu sarāgaṁ vā cittaṁ “sarāgaṁ cittan”ti pajānāti, vītarāgaṁ vā cittaṁ “vītarāgaṁ cittan”ti pajānāti, sadosaṁ vā cittaṁ “sadosaṁ cittan”ti pajānāti, vītadosaṁ vā cittaṁ “vītadosaṁ cittan”ti pajānāti, samohaṁ vā cittaṁ “samohaṁ cittan”ti pajānāti, vītamohaṁ vā cittaṁ “vītamohaṁ cittan”ti pajānāti, saṁkhittaṁ vā cittaṁ “saṁkhittaṁ cittan”ti pajānāti, vikkhittaṁ vā cittaṁ “vikkhittaṁ cittan”ti pajānāti, mahaggataṁ vā cittaṁ “mahaggataṁ cittan”ti pajānāti, amahaggataṁ vā cittaṁ “amahaggataṁ cittan”ti pajānāti, sauttaraṁ vā cittaṁ “sauttaraṁ cittan”ti pajānāti, anuttaraṁ vā cittaṁ “anuttaraṁ cittan”ti pajānāti, samāhitaṁ vā cittaṁ “samāhitaṁ cittan”ti pajānāti, asamāhitaṁ vā cittaṁ “asamāhitaṁ cittan”ti pajānāti, vimuttaṁ vā cittaṁ “vimuttaṁ cittan”ti pajānāti, avimuttaṁ vā cittaṁ “avimuttaṁ cittan”ti pajānāti. Evaṁ bhikkhu ajjhattabahiddhā citte cittānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ.
-
-(366.)
-
-1354\. “Anupassī”ti…pe… “viharatī”ti…pe… “ātāpī”ti…pe… “sampajāno”ti…pe… “satimā”ti…pe… “vineyya loke abhijjhādomanassan”ti. Tattha katamo loko? Taṁyeva cittaṁ loko. Pañcapi upādānakkhandhā loko. Tattha katamā abhijjhā? Yo rāgo sārāgo…pe… cittassa sārāgo— ayaṁ vuccati “abhijjhā”. Tattha katamaṁ domanassaṁ? Yaṁ cetasikaṁ asātaṁ cetasikaṁ dukkhaṁ cetosamphassajaṁ asātaṁ dukkhaṁ vedayitaṁ cetosamphassajā asātā dukkhā vedanā— idaṁ vuccati “domanassaṁ”. Iti ayañca abhijjhā idañca domanassaṁ imamhi loke vinītā honti paṭivinītā santā samitā vūpasantā atthaṅgatā abbhatthaṅgatā appitā byappitā sositā visositā byantīkatā. Tena vuccati “vineyya loke abhijjhādomanassan”ti.
-
-1355\. Cittānupassanāniddeso.
-
-#### 7.1.4 Dhammānupassanāniddesa
-
-(367.)
-
-1356\. Kathañca bhikkhu ajjhattaṁ dhammesu dhammānupassī viharati? Idha bhikkhu santaṁ vā ajjhattaṁ kāmacchandaṁ “atthi me ajjhattaṁ kāmacchando”ti pajānāti, asantaṁ vā ajjhattaṁ kāmacchandaṁ “natthi me ajjhattaṁ kāmacchando”ti pajānāti, yathā ca anuppannassa kāmacchandassa uppādo hoti tañca pajānāti, yathā ca uppannassa kāmacchandassa pahānaṁ hoti tañca pajānāti, yathā ca pahīnassa kāmacchandassa āyatiṁ anuppādo hoti tañca pajānāti. Santaṁ vā ajjhattaṁ byāpādaṁ…pe… santaṁ vā ajjhattaṁ thinamiddhaṁ…pe… santaṁ vā ajjhattaṁ uddhaccakukkuccaṁ…pe… santaṁ vā ajjhattaṁ vicikicchaṁ “atthi me ajjhattaṁ vicikicchā”ti pajānāti, asantaṁ vā ajjhattaṁ vicikicchaṁ “natthi me ajjhattaṁ vicikicchā”ti pajānāti, yathā ca anuppannāya vicikicchāya uppādo hoti tañca pajānāti, yathā ca uppannāya vicikicchāya pahānaṁ hoti tañca pajānāti, yathā ca pahīnāya vicikicchāya āyatiṁ anuppādo hoti tañca pajānāti.
-
-1357\. Santaṁ vā ajjhattaṁ satisambojjhaṅgaṁ “atthi me ajjhattaṁ satisambojjhaṅgo”ti pajānāti, asantaṁ vā ajjhattaṁ satisambojjhaṅgaṁ “natthi me ajjhattaṁ satisambojjhaṅgo”ti pajānāti, yathā ca anuppannassa satisambojjhaṅgassa uppādo hoti tañca pajānāti, yathā ca uppannassa satisambojjhaṅgassa bhāvanāya pāripūrī hoti tañca pajānāti, santaṁ vā ajjhattaṁ dhammavicayasambojjhaṅgaṁ…pe… santaṁ vā ajjhattaṁ vīriyasambojjhaṅgaṁ…pe… santaṁ vā ajjhattaṁ pītisambojjhaṅgaṁ…pe… santaṁ vā ajjhattaṁ passaddhisambojjhaṅgaṁ…pe… santaṁ vā ajjhattaṁ samādhisambojjhaṅgaṁ…pe… santaṁ vā ajjhattaṁ upekkhāsambojjhaṅgaṁ “atthi me ajjhattaṁ upekkhāsambojjhaṅgo”ti pajānāti, asantaṁ vā ajjhattaṁ upekkhāsambojjhaṅgaṁ “natthi me ajjhattaṁ upekkhāsambojjhaṅgo”ti pajānāti, yathā ca anuppannassa upekkhāsambojjhaṅgassa uppādo hoti tañca pajānāti, yathā ca uppannassa upekkhāsambojjhaṅgassa bhāvanāya pāripūrī hoti, tañca pajānāti. So taṁ nimittaṁ āsevati bhāveti bahulīkaroti, svāvatthitaṁ vavatthapeti. So taṁ nimittaṁ āsevitvā bhāvetvā bahulīkaritvā svāvatthitaṁ vavatthapetvā bahiddhā dhammesu cittaṁ upasaṁharati.
-
-1358\. Kathañca bhikkhu bahiddhā dhammesu dhammānupassī viharati? Idha bhikkhu santaṁ vāssa kāmacchandaṁ “atthissa kāmacchando”ti pajānāti, asantaṁ vāssa kāmacchandaṁ “natthissa kāmacchando”ti pajānāti, yathā ca anuppannassa kāmacchandassa uppādo hoti tañca pajānāti, yathā ca uppannassa kāmacchandassa pahānaṁ hoti tañca pajānāti, yathā ca pahīnassa kāmacchandassa āyatiṁ anuppādo hoti tañca pajānāti. Santaṁ vāssa byāpādaṁ…pe… santaṁ vāssa thinamiddhaṁ…pe… santaṁ vāssa uddhaccakukkuccaṁ…pe… santaṁ vāssa vicikicchaṁ “atthissa vicikicchā”ti pajānāti, asantaṁ vāssa vicikicchaṁ “natthissa vicikicchā”ti pajānāti, yathā ca anuppannāya vicikicchāya uppādo hoti tañca pajānāti, yathā ca uppannāya vicikicchāya pahānaṁ hoti tañca pajānāti, yathā ca pahīnāya vicikicchāya āyatiṁ anuppādo hoti tañca pajānāti.
-
-1359\. Santaṁ vāssa satisambojjhaṅgaṁ “atthissa satisambojjhaṅgo”ti pajānāti, asantaṁ vāssa satisambojjhaṅgaṁ “natthissa satisambojjhaṅgo”ti pajānāti, yathā ca anuppannassa satisambojjhaṅgassa uppādo hoti tañca pajānāti, yathā ca uppannassa satisambojjhaṅgassa bhāvanāya pāripūrī hoti tañca pajānāti. Santaṁ vāssa dhammavicayasambojjhaṅgaṁ…pe… santaṁ vāssa vīriyasambojjhaṅgaṁ…pe… santaṁ vāssa pītisambojjhaṅgaṁ…pe… santaṁ vāssa passaddhisambojjhaṅgaṁ…pe… santaṁ vāssa samādhisambojjhaṅgaṁ…pe… santaṁ vāssa upekkhāsambojjhaṅgaṁ “atthissa upekkhāsambojjhaṅgo”ti pajānāti, asantaṁ vāssa upekkhāsambojjhaṅgaṁ “natthissa upekkhāsambojjhaṅgo”ti pajānāti, yathā ca anuppannassa upekkhāsambojjhaṅgassa uppādo hoti tañca pajānāti, yathā ca uppannassa upekkhāsambojjhaṅgassa bhāvanāya pāripūrī hoti tañca pajānāti. So taṁ nimittaṁ āsevati bhāveti bahulīkaroti, svāvatthitaṁ vavatthapeti. So taṁ nimittaṁ āsevitvā bhāvetvā bahulīkaritvā svāvatthitaṁ vavatthapetvā ajjhattabahiddhā dhammesu cittaṁ upasaṁharati.
-
-1360\. Kathañca bhikkhu ajjhattabahiddhā dhammesu dhammānupassī viharati? Idha bhikkhu santaṁ vā kāmacchandaṁ “atthi kāmacchando”ti pajānāti, asantaṁ vā kāmacchandaṁ “natthi kāmacchando”ti pajānāti, yathā ca anuppannassa kāmacchandassa uppādo hoti tañca pajānāti, yathā ca uppannassa kāmacchandassa pahānaṁ hoti tañca pajānāti, yathā ca pahīnassa kāmacchandassa āyatiṁ anuppādo hoti tañca pajānāti. Santaṁ vā byāpādaṁ…pe… santaṁ vā thinamiddhaṁ…pe… santaṁ vā uddhaccakukkuccaṁ…pe… santaṁ vā vicikicchaṁ “atthi vicikicchā”ti pajānāti, asantaṁ vā vicikicchaṁ “natthi vicikicchā”ti pajānāti, yathā ca anuppannāya vicikicchāya uppādo hoti tañca pajānāti, yathā ca uppannāya vicikicchāya pahānaṁ hoti tañca pajānāti, yathā ca pahīnāya vicikicchāya āyatiṁ anuppādo hoti tañca pajānāti.
-
-1361\. Santaṁ vā satisambojjhaṅgaṁ “atthi satisambojjhaṅgo”ti pajānāti, asantaṁ vā satisambojjhaṅgaṁ “natthi satisambojjhaṅgo”ti pajānāti, yathā ca anuppannassa satisambojjhaṅgassa uppādo hoti tañca pajānāti, yathā ca uppannassa satisambojjhaṅgassa bhāvanāya pāripūrī hoti tañca pajānāti. Santaṁ vā dhammavicayasambojjhaṅgaṁ…pe… santaṁ vā vīriyasambojjhaṅgaṁ…pe… santaṁ vā pītisambojjhaṅgaṁ…pe… santaṁ vā passaddhisambojjhaṅgaṁ…pe… santaṁ vā samādhisambojjhaṅgaṁ…pe… santaṁ vā upekkhāsambojjhaṅgaṁ “atthi upekkhāsambojjhaṅgo”ti pajānāti, asantaṁ vā upekkhāsambojjhaṅgaṁ “natthi upekkhāsambojjhaṅgo”ti pajānāti, yathā ca anuppannassa upekkhāsambojjhaṅgassa uppādo hoti tañca pajānāti, yathā ca uppannassa upekkhāsambojjhaṅgassa bhāvanāya pāripūrī hoti tañca pajānāti. Evaṁ bhikkhu ajjhattabahiddhā dhammesu dhammānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ.
-
-(368.)
-
-1362\. “Anupassī”ti. Tattha katamā anupassanā? Yā paññā pajānanā…pe… amoho dhammavicayo sammādiṭṭhi— ayaṁ vuccati “anupassanā”. Imāya anupassanāya upeto hoti samupeto upāgato samupāgato upapanno sampanno samannāgato. Tena vuccati “anupassī”ti.
-
-(369.)
-
-1363\. “Viharatī”ti. Iriyati vattati pāleti yapeti yāpeti carati viharati. Tena vuccati “viharatī”ti.
-
-(370.)
-
-1364\. “Ātāpī”ti. Tattha katamo ātāpo? Yo cetasiko vīriyārambho…pe… sammāvāyāmo— ayaṁ vuccati “ātāpo”. Iminā ātāpena upeto hoti…pe… samannāgato. Tena vuccati “ātāpī”ti.
-
-(371.)
-
-1365\. “Sampajāno”ti. Tattha katamaṁ sampajaññaṁ? Yā paññā pajānanā…pe… amoho dhammavicayo sammādiṭṭhi— idaṁ vuccati “sampajaññaṁ”. Iminā sampajaññena upeto hoti…pe… samannāgato. Tena vuccati “sampajāno”ti.
-
-(372.)
-
-1366\. “Satimā”ti. Tattha katamā sati? Yā sati anussati…pe… sammāsati— ayaṁ vuccati “sati”. Imāya satiyā upeto hoti…pe… samannāgato. Tena vuccati “satimā”ti.
-
-(373.)
-
-1367\. “Vineyya loke abhijjhādomanassan”ti. Tattha katamo loko? Teva dhammā loko. Pañcapi upādānakkhandhā loko. Ayaṁ vuccati “loko”. Tattha katamā abhijjhā? Yo rāgo sārāgo…pe… cittassa sārāgo— ayaṁ vuccati “abhijjhā”. Tattha katamaṁ domanassaṁ? Yaṁ cetasikaṁ asātaṁ cetasikaṁ dukkhaṁ cetosamphassajaṁ asātaṁ dukkhaṁ vedayitaṁ cetosamphassajā asātā dukkhā vedanā— idaṁ vuccati “domanassaṁ”. Iti ayañca abhijjhā idañca domanassaṁ imamhi loke vinītā honti paṭivinītā santā samitā vūpasantā atthaṅgatā abbhatthaṅgatā appitā byappitā sositā visositā byantīkatā. Tena vuccati “vineyya loke abhijjhādomanassan”ti.
-
-1368\. Dhammānupassanāniddeso. Suttantabhājanīyaṁ.
 </TabItem>
 <TabItem label="Pāḷi (Brahmi)">
 (355.)
@@ -354,80 +157,6 @@ The exposition of observing `dhamma`s. End of the Suttanta classification.
 1344\. “𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀦𑁆”𑀢𑀺. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀮𑁄𑀓𑁄? 𑀲𑁆𑀯𑁂𑀯 𑀓𑀸𑀬𑁄 𑀮𑁄𑀓𑁄. 𑀧𑀜𑁆𑀘𑀧𑀺 𑀉𑀧𑀸𑀤𑀸𑀦𑀓𑁆𑀔𑀦𑁆𑀥𑀸 𑀮𑁄𑀓𑁄. 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀮𑁄𑀓𑁄”. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀅𑀪𑀺𑀚𑁆𑀛𑀸? 𑀬𑁄 𑀭𑀸𑀕𑁄 𑀲𑀸𑀭𑀸𑀕𑁄…𑀧𑁂… 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀲𑀸𑀭𑀸𑀕𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀅𑀪𑀺𑀚𑁆𑀛𑀸”. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁? 𑀬𑀁 𑀘𑁂𑀢𑀲𑀺𑀓𑀁 𑀅𑀲𑀸𑀢𑀁 𑀘𑁂𑀢𑀲𑀺𑀓𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀘𑁂𑀢𑁄𑀲𑀫𑁆𑀨𑀲𑁆𑀲𑀚𑀁 𑀅𑀲𑀸𑀢𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀬𑀺𑀢𑀁 𑀘𑁂𑀢𑁄𑀲𑀫𑁆𑀨𑀲𑁆𑀲𑀚𑀸 𑀅𑀲𑀸𑀢𑀸 𑀤𑀼𑀓𑁆𑀔𑀸 𑀯𑁂𑀤𑀦𑀸— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁”. 𑀇𑀢𑀺 𑀅𑀬𑀜𑁆𑀘 𑀅𑀪𑀺𑀚𑁆𑀛𑀸 𑀇𑀤𑀜𑁆𑀘 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁 𑀇𑀫𑀫𑁆𑀳𑀺 𑀮𑁄𑀓𑁂 𑀯𑀺𑀦𑀻𑀢𑀸 𑀳𑁄𑀦𑁆𑀢𑀺 𑀧𑀝𑀺𑀯𑀺𑀦𑀻𑀢𑀸 𑀲𑀦𑁆𑀢𑀸 𑀲𑀫𑀺𑀢𑀸 𑀯𑀽𑀧𑀲𑀦𑁆𑀢𑀸 𑀅𑀢𑁆𑀣𑀗𑁆𑀕𑀢𑀸 𑀅𑀩𑁆𑀪𑀢𑁆𑀣𑀗𑁆𑀕𑀢𑀸 𑀅𑀧𑁆𑀧𑀺𑀢𑀸 𑀩𑁆𑀬𑀧𑁆𑀧𑀺𑀢𑀸 𑀲𑁄𑀲𑀺𑀢𑀸 𑀯𑀺𑀲𑁄𑀲𑀺𑀢𑀸 𑀩𑁆𑀬𑀦𑁆𑀢𑀻𑀓𑀢𑀸. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀦𑁆”𑀢𑀺.
 
 1345\. 𑀓𑀸𑀬𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀦𑀸𑀦𑀺𑀤𑁆𑀤𑁂𑀲𑁄.
-
-#### 7.1.2 𑀯𑁂𑀤𑀦𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀦𑀸𑀦𑀺𑀤𑁆𑀤𑁂𑀲
-
-(363.)
-
-1346\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀯𑁂𑀤𑀦𑀸𑀲𑀼 𑀯𑁂𑀤𑀦𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑁄 “𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀸𑀫𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑁄 “𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀸𑀫𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑁄 “𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀸𑀫𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑁄 “𑀲𑀸𑀫𑀺𑀲𑀁 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀸𑀫𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑁄 “𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀸𑀫𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑁄 “𑀲𑀸𑀫𑀺𑀲𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀸𑀫𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑁄 “𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀸𑀫𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑁄 “𑀲𑀸𑀫𑀺𑀲𑀁 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀸𑀫𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑁄 “𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀸𑀫𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀢𑀺 𑀪𑀸𑀯𑁂𑀢𑀺 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑁄𑀢𑀺 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀺𑀢𑁆𑀯𑀸 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑀺𑀢𑁆𑀯𑀸 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑁆𑀯𑀸 𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀯𑁂𑀤𑀦𑀸𑀲𑀼 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑀲𑀁𑀳𑀭𑀢𑀺.
-
-1347\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀯𑁂𑀤𑀦𑀸𑀲𑀼 𑀯𑁂𑀤𑀦𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑀁 “𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀢𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑀁 “𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀢𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑀁 “𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀢𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑀁 “𑀲𑀸𑀫𑀺𑀲𑀁 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀢𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑀁 “𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀢𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑀁 “𑀲𑀸𑀫𑀺𑀲𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀢𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑀁 “𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀢𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑀁 “𑀲𑀸𑀫𑀺𑀲𑀁 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀢𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑀁 “𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀢𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀢𑀺 𑀪𑀸𑀯𑁂𑀢𑀺 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑁄𑀢𑀺 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀺𑀢𑁆𑀯𑀸 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑀺𑀢𑁆𑀯𑀸 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑁆𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀯𑁂𑀤𑀦𑀸𑀲𑀼 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑀲𑀁𑀳𑀭𑀢𑀺.
-
-1348\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀯𑁂𑀤𑀦𑀸𑀲𑀼 𑀯𑁂𑀤𑀦𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 “𑀲𑀼𑀔𑀸 𑀯𑁂𑀤𑀦𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 “𑀤𑀼𑀓𑁆𑀔𑀸 𑀯𑁂𑀤𑀦𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 “𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀸 𑀯𑁂𑀤𑀦𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 “𑀲𑀸𑀫𑀺𑀲𑀸 𑀲𑀼𑀔𑀸 𑀯𑁂𑀤𑀦𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 “𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀸 𑀲𑀼𑀔𑀸 𑀯𑁂𑀤𑀦𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 “𑀲𑀸𑀫𑀺𑀲𑀸 𑀤𑀼𑀓𑁆𑀔𑀸 𑀯𑁂𑀤𑀦𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 “𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀸 𑀤𑀼𑀓𑁆𑀔𑀸 𑀯𑁂𑀤𑀦𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 “𑀲𑀸𑀫𑀺𑀲𑀸 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀸 𑀯𑁂𑀤𑀦𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 “𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀸 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀸 𑀯𑁂𑀤𑀦𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀏𑀯𑀁 𑀪𑀺𑀓𑁆𑀔𑀼 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀯𑁂𑀤𑀦𑀸𑀲𑀼 𑀯𑁂𑀤𑀦𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺 𑀆𑀢𑀸𑀧𑀻 𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄 𑀲𑀢𑀺𑀫𑀸 𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁.
-
-(364.)
-
-1349\. “𑀅𑀦𑀼𑀧𑀲𑁆𑀲𑀻”𑀢𑀺…𑀧𑁂… “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺…𑀧𑁂… “𑀆𑀢𑀸𑀧𑀻”𑀢𑀺…𑀧𑁂… “𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄”𑀢𑀺…𑀧𑁂… “𑀲𑀢𑀺𑀫𑀸”𑀢𑀺…𑀧𑁂… “𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀦𑁆”𑀢𑀺. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀮𑁄𑀓𑁄? 𑀲𑀸𑀬𑁂𑀯 𑀯𑁂𑀤𑀦𑀸 𑀮𑁄𑀓𑁄. 𑀧𑀜𑁆𑀘𑀧𑀺 𑀉𑀧𑀸𑀤𑀸𑀦𑀓𑁆𑀔𑀦𑁆𑀥𑀸 𑀮𑁄𑀓𑁄. 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀮𑁄𑀓𑁄”. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀅𑀪𑀺𑀚𑁆𑀛𑀸? 𑀬𑁄 𑀭𑀸𑀕𑁄 𑀲𑀸𑀭𑀸𑀕𑁄…𑀧𑁂… 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀲𑀸𑀭𑀸𑀕𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀅𑀪𑀺𑀚𑁆𑀛𑀸”. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁? 𑀬𑀁 𑀘𑁂𑀢𑀲𑀺𑀓𑀁 𑀅𑀲𑀸𑀢𑀁 𑀘𑁂𑀢𑀲𑀺𑀓𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀘𑁂𑀢𑁄𑀲𑀫𑁆𑀨𑀲𑁆𑀲𑀚𑀁 𑀅𑀲𑀸𑀢𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀬𑀺𑀢𑀁 𑀘𑁂𑀢𑁄𑀲𑀫𑁆𑀨𑀲𑁆𑀲𑀚𑀸 𑀅𑀲𑀸𑀢𑀸 𑀤𑀼𑀓𑁆𑀔𑀸 𑀯𑁂𑀤𑀦𑀸— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁”. 𑀇𑀢𑀺 𑀅𑀬𑀜𑁆𑀘 𑀅𑀪𑀺𑀚𑁆𑀛𑀸 𑀇𑀤𑀜𑁆𑀘 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁 𑀇𑀫𑀫𑁆𑀳𑀺 𑀮𑁄𑀓𑁂 𑀯𑀺𑀦𑀻𑀢𑀸 𑀳𑁄𑀦𑁆𑀢𑀺 𑀧𑀝𑀺𑀯𑀺𑀦𑀻𑀢𑀸 𑀲𑀦𑁆𑀢𑀸 𑀲𑀫𑀺𑀢𑀸 𑀯𑀽𑀧𑀲𑀦𑁆𑀢𑀸 𑀅𑀢𑁆𑀣𑀗𑁆𑀕𑀢𑀸 𑀅𑀩𑁆𑀪𑀢𑁆𑀣𑀗𑁆𑀕𑀢𑀸 𑀅𑀧𑁆𑀧𑀺𑀢𑀸 𑀩𑁆𑀬𑀧𑁆𑀧𑀺𑀢𑀸 𑀲𑁄𑀲𑀺𑀢𑀸 𑀯𑀺𑀲𑁄𑀲𑀺𑀢𑀸 𑀩𑁆𑀬𑀦𑁆𑀢𑀻𑀓𑀢𑀸. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀦𑁆”𑀢𑀺.
-
-1350\. 𑀯𑁂𑀤𑀦𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀦𑀸𑀦𑀺𑀤𑁆𑀤𑁂𑀲𑁄.
-
-#### 7.1.3 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀦𑀸𑀦𑀺𑀤𑁆𑀤𑁂𑀲
-
-(365.)
-
-1351\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀲𑀭𑀸𑀕𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀭𑀸𑀕𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀻𑀢𑀭𑀸𑀕𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀻𑀢𑀭𑀸𑀕𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀤𑁄𑀲𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀤𑁄𑀲𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀻𑀢𑀤𑁄𑀲𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀻𑀢𑀤𑁄𑀲𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀫𑁄𑀳𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀫𑁄𑀳𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀻𑀢𑀫𑁄𑀳𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀻𑀢𑀫𑁄𑀳𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀁𑀔𑀺𑀢𑁆𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀁𑀔𑀺𑀢𑁆𑀢𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀺𑀓𑁆𑀔𑀺𑀢𑁆𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀺𑀓𑁆𑀔𑀺𑀢𑁆𑀢𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀉𑀢𑁆𑀢𑀭𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀉𑀢𑁆𑀢𑀭𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀫𑀸𑀳𑀺𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀫𑀸𑀳𑀺𑀢𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀫𑀸𑀳𑀺𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀲𑀫𑀸𑀳𑀺𑀢𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀢𑀺 𑀪𑀸𑀯𑁂𑀢𑀺 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑁄𑀢𑀺 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀺𑀢𑁆𑀯𑀸 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑀺𑀢𑁆𑀯𑀸 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑁆𑀯𑀸 𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑀲𑀁𑀳𑀭𑀢𑀺.
-
-1352\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀲𑀭𑀸𑀕𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀭𑀸𑀕𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀻𑀢𑀭𑀸𑀕𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀻𑀢𑀭𑀸𑀕𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀤𑁄𑀲𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀤𑁄𑀲𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀻𑀢𑀤𑁄𑀲𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀻𑀢𑀤𑁄𑀲𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀫𑁄𑀳𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀫𑁄𑀳𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀻𑀢𑀫𑁄𑀳𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀻𑀢𑀫𑁄𑀳𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀁𑀔𑀺𑀢𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀁𑀔𑀺𑀢𑁆𑀢𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀺𑀓𑁆𑀔𑀺𑀢𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀺𑀓𑁆𑀔𑀺𑀢𑁆𑀢𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀫𑀳𑀕𑁆𑀕𑀢𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀫𑀳𑀕𑁆𑀕𑀢𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀉𑀢𑁆𑀢𑀭𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀉𑀢𑁆𑀢𑀭𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀫𑀸𑀳𑀺𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀫𑀸𑀳𑀺𑀢𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀫𑀸𑀳𑀺𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀲𑀫𑀸𑀳𑀺𑀢𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀢𑀺 𑀪𑀸𑀯𑁂𑀢𑀺 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑁄𑀢𑀺 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀺𑀢𑁆𑀯𑀸 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑀺𑀢𑁆𑀯𑀸 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑁆𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑀲𑀁𑀳𑀭𑀢𑀺.
-
-1353\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀲𑀭𑀸𑀕𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀭𑀸𑀕𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀻𑀢𑀭𑀸𑀕𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀻𑀢𑀭𑀸𑀕𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀤𑁄𑀲𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀤𑁄𑀲𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀻𑀢𑀤𑁄𑀲𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀻𑀢𑀤𑁄𑀲𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀫𑁄𑀳𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀫𑁄𑀳𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀻𑀢𑀫𑁄𑀳𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀻𑀢𑀫𑁄𑀳𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀁𑀔𑀺𑀢𑁆𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀁𑀔𑀺𑀢𑁆𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀺𑀓𑁆𑀔𑀺𑀢𑁆𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀺𑀓𑁆𑀔𑀺𑀢𑁆𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀉𑀢𑁆𑀢𑀭𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀉𑀢𑁆𑀢𑀭𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀫𑀸𑀳𑀺𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀫𑀸𑀳𑀺𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀫𑀸𑀳𑀺𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀲𑀫𑀸𑀳𑀺𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀏𑀯𑀁 𑀪𑀺𑀓𑁆𑀔𑀼 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺 𑀆𑀢𑀸𑀧𑀻 𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄 𑀲𑀢𑀺𑀫𑀸 𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁.
-
-(366.)
-
-1354\. “𑀅𑀦𑀼𑀧𑀲𑁆𑀲𑀻”𑀢𑀺…𑀧𑁂… “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺…𑀧𑁂… “𑀆𑀢𑀸𑀧𑀻”𑀢𑀺…𑀧𑁂… “𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄”𑀢𑀺…𑀧𑁂… “𑀲𑀢𑀺𑀫𑀸”𑀢𑀺…𑀧𑁂… “𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀦𑁆”𑀢𑀺. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀮𑁄𑀓𑁄? 𑀢𑀁𑀬𑁂𑀯 𑀘𑀺𑀢𑁆𑀢𑀁 𑀮𑁄𑀓𑁄. 𑀧𑀜𑁆𑀘𑀧𑀺 𑀉𑀧𑀸𑀤𑀸𑀦𑀓𑁆𑀔𑀦𑁆𑀥𑀸 𑀮𑁄𑀓𑁄. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀅𑀪𑀺𑀚𑁆𑀛𑀸? 𑀬𑁄 𑀭𑀸𑀕𑁄 𑀲𑀸𑀭𑀸𑀕𑁄…𑀧𑁂… 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀲𑀸𑀭𑀸𑀕𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀅𑀪𑀺𑀚𑁆𑀛𑀸”. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁? 𑀬𑀁 𑀘𑁂𑀢𑀲𑀺𑀓𑀁 𑀅𑀲𑀸𑀢𑀁 𑀘𑁂𑀢𑀲𑀺𑀓𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀘𑁂𑀢𑁄𑀲𑀫𑁆𑀨𑀲𑁆𑀲𑀚𑀁 𑀅𑀲𑀸𑀢𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀬𑀺𑀢𑀁 𑀘𑁂𑀢𑁄𑀲𑀫𑁆𑀨𑀲𑁆𑀲𑀚𑀸 𑀅𑀲𑀸𑀢𑀸 𑀤𑀼𑀓𑁆𑀔𑀸 𑀯𑁂𑀤𑀦𑀸— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁”. 𑀇𑀢𑀺 𑀅𑀬𑀜𑁆𑀘 𑀅𑀪𑀺𑀚𑁆𑀛𑀸 𑀇𑀤𑀜𑁆𑀘 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁 𑀇𑀫𑀫𑁆𑀳𑀺 𑀮𑁄𑀓𑁂 𑀯𑀺𑀦𑀻𑀢𑀸 𑀳𑁄𑀦𑁆𑀢𑀺 𑀧𑀝𑀺𑀯𑀺𑀦𑀻𑀢𑀸 𑀲𑀦𑁆𑀢𑀸 𑀲𑀫𑀺𑀢𑀸 𑀯𑀽𑀧𑀲𑀦𑁆𑀢𑀸 𑀅𑀢𑁆𑀣𑀗𑁆𑀕𑀢𑀸 𑀅𑀩𑁆𑀪𑀢𑁆𑀣𑀗𑁆𑀕𑀢𑀸 𑀅𑀧𑁆𑀧𑀺𑀢𑀸 𑀩𑁆𑀬𑀧𑁆𑀧𑀺𑀢𑀸 𑀲𑁄𑀲𑀺𑀢𑀸 𑀯𑀺𑀲𑁄𑀲𑀺𑀢𑀸 𑀩𑁆𑀬𑀦𑁆𑀢𑀻𑀓𑀢𑀸. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀦𑁆”𑀢𑀺.
-
-1355\. 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀦𑀸𑀦𑀺𑀤𑁆𑀤𑁂𑀲𑁄.
-
-#### 7.1.4 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀦𑀸𑀦𑀺𑀤𑁆𑀤𑁂𑀲
-
-(367.)
-
-1356\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀁 “𑀅𑀢𑁆𑀣𑀺 𑀫𑁂 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀁 “𑀦𑀢𑁆𑀣𑀺 𑀫𑁂 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀲𑁆𑀲 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀲𑁆𑀲 𑀧𑀳𑀸𑀦𑀁 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀧𑀳𑀻𑀦𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀲𑁆𑀲 𑀆𑀬𑀢𑀺𑀁 𑀅𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀩𑁆𑀬𑀸𑀧𑀸𑀤𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀣𑀺𑀦𑀫𑀺𑀤𑁆𑀥𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀉𑀤𑁆𑀥𑀘𑁆𑀘𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀁 “𑀅𑀢𑁆𑀣𑀺 𑀫𑁂 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀁 “𑀦𑀢𑁆𑀣𑀺 𑀫𑁂 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀬 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀬 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀬 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀬 𑀧𑀳𑀸𑀦𑀁 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀧𑀳𑀻𑀦𑀸𑀬 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀬 𑀆𑀬𑀢𑀺𑀁 𑀅𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺.
-
-1357\. 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀅𑀢𑁆𑀣𑀺 𑀫𑁂 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀦𑀢𑁆𑀣𑀺 𑀫𑁂 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀸𑀭𑀺𑀧𑀽𑀭𑀻 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀥𑀫𑁆𑀫𑀯𑀺𑀘𑀬𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀯𑀻𑀭𑀺𑀬𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀧𑀻𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀧𑀲𑁆𑀲𑀤𑁆𑀥𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀲𑀫𑀸𑀥𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀅𑀢𑁆𑀣𑀺 𑀫𑁂 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀦𑀢𑁆𑀣𑀺 𑀫𑁂 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀸𑀭𑀺𑀧𑀽𑀭𑀻 𑀳𑁄𑀢𑀺, 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀢𑀺 𑀪𑀸𑀯𑁂𑀢𑀺 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑁄𑀢𑀺, 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀺𑀢𑁆𑀯𑀸 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑀺𑀢𑁆𑀯𑀸 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑁆𑀯𑀸 𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑀲𑀁𑀳𑀭𑀢𑀺.
-
-1358\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀁 “𑀅𑀢𑁆𑀣𑀺𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀁 “𑀦𑀢𑁆𑀣𑀺𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀲𑁆𑀲 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀲𑁆𑀲 𑀧𑀳𑀸𑀦𑀁 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀧𑀳𑀻𑀦𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀲𑁆𑀲 𑀆𑀬𑀢𑀺𑀁 𑀅𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀩𑁆𑀬𑀸𑀧𑀸𑀤𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀣𑀺𑀦𑀫𑀺𑀤𑁆𑀥𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀉𑀤𑁆𑀥𑀘𑁆𑀘𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀁 “𑀅𑀢𑁆𑀣𑀺𑀲𑁆𑀲 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀁 “𑀦𑀢𑁆𑀣𑀺𑀲𑁆𑀲 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀬 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀬 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀬 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀬 𑀧𑀳𑀸𑀦𑀁 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀧𑀳𑀻𑀦𑀸𑀬 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀬 𑀆𑀬𑀢𑀺𑀁 𑀅𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺.
-
-1359\. 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀅𑀢𑁆𑀣𑀺𑀲𑁆𑀲 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀦𑀢𑁆𑀣𑀺𑀲𑁆𑀲 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀸𑀭𑀺𑀧𑀽𑀭𑀻 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀥𑀫𑁆𑀫𑀯𑀺𑀘𑀬𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀯𑀻𑀭𑀺𑀬𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀧𑀻𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀧𑀲𑁆𑀲𑀤𑁆𑀥𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀲𑀫𑀸𑀥𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀅𑀢𑁆𑀣𑀺𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀦𑀢𑁆𑀣𑀺𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀸𑀭𑀺𑀧𑀽𑀭𑀻 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀢𑀺 𑀪𑀸𑀯𑁂𑀢𑀺 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑁄𑀢𑀺, 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀺𑀢𑁆𑀯𑀸 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑀺𑀢𑁆𑀯𑀸 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑁆𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑀲𑀁𑀳𑀭𑀢𑀺.
-
-1360\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀁 “𑀅𑀢𑁆𑀣𑀺 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀁 “𑀦𑀢𑁆𑀣𑀺 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀲𑁆𑀲 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀲𑁆𑀲 𑀧𑀳𑀸𑀦𑀁 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀧𑀳𑀻𑀦𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀲𑁆𑀲 𑀆𑀬𑀢𑀺𑀁 𑀅𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀩𑁆𑀬𑀸𑀧𑀸𑀤𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀣𑀺𑀦𑀫𑀺𑀤𑁆𑀥𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀉𑀤𑁆𑀥𑀘𑁆𑀘𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀁 “𑀅𑀢𑁆𑀣𑀺 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀁 “𑀦𑀢𑁆𑀣𑀺 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀬 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀬 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀬 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀬 𑀧𑀳𑀸𑀦𑀁 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀧𑀳𑀻𑀦𑀸𑀬 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀬 𑀆𑀬𑀢𑀺𑀁 𑀅𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺.
-
-1361\. 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀅𑀢𑁆𑀣𑀺 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀦𑀢𑁆𑀣𑀺 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀸𑀭𑀺𑀧𑀽𑀭𑀻 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀥𑀫𑁆𑀫𑀯𑀺𑀘𑀬𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀯𑀻𑀭𑀺𑀬𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀧𑀻𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀧𑀲𑁆𑀲𑀤𑁆𑀥𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀲𑀫𑀸𑀥𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀅𑀢𑁆𑀣𑀺 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀦𑀢𑁆𑀣𑀺 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀸𑀭𑀺𑀧𑀽𑀭𑀻 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀏𑀯𑀁 𑀪𑀺𑀓𑁆𑀔𑀼 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺 𑀆𑀢𑀸𑀧𑀻 𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄 𑀲𑀢𑀺𑀫𑀸 𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁.
-
-(368.)
-
-1362\. “𑀅𑀦𑀼𑀧𑀲𑁆𑀲𑀻”𑀢𑀺. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀅𑀦𑀼𑀧𑀲𑁆𑀲𑀦𑀸? 𑀬𑀸 𑀧𑀜𑁆𑀜𑀸 𑀧𑀚𑀸𑀦𑀦𑀸…𑀧𑁂… 𑀅𑀫𑁄𑀳𑁄 𑀥𑀫𑁆𑀫𑀯𑀺𑀘𑀬𑁄 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀅𑀦𑀼𑀧𑀲𑁆𑀲𑀦𑀸”. 𑀇𑀫𑀸𑀬 𑀅𑀦𑀼𑀧𑀲𑁆𑀲𑀦𑀸𑀬 𑀉𑀧𑁂𑀢𑁄 𑀳𑁄𑀢𑀺 𑀲𑀫𑀼𑀧𑁂𑀢𑁄 𑀉𑀧𑀸𑀕𑀢𑁄 𑀲𑀫𑀼𑀧𑀸𑀕𑀢𑁄 𑀉𑀧𑀧𑀦𑁆𑀦𑁄 𑀲𑀫𑁆𑀧𑀦𑁆𑀦𑁄 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀅𑀦𑀼𑀧𑀲𑁆𑀲𑀻”𑀢𑀺.
-
-(369.)
-
-1363\. “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺. 𑀇𑀭𑀺𑀬𑀢𑀺 𑀯𑀢𑁆𑀢𑀢𑀺 𑀧𑀸𑀮𑁂𑀢𑀺 𑀬𑀧𑁂𑀢𑀺 𑀬𑀸𑀧𑁂𑀢𑀺 𑀘𑀭𑀢𑀺 𑀯𑀺𑀳𑀭𑀢𑀺. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺.
-
-(370.)
-
-1364\. “𑀆𑀢𑀸𑀧𑀻”𑀢𑀺. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀆𑀢𑀸𑀧𑁄? 𑀬𑁄 𑀘𑁂𑀢𑀲𑀺𑀓𑁄 𑀯𑀻𑀭𑀺𑀬𑀸𑀭𑀫𑁆𑀪𑁄…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀬𑀸𑀫𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀆𑀢𑀸𑀧𑁄”. 𑀇𑀫𑀺𑀦𑀸 𑀆𑀢𑀸𑀧𑁂𑀦 𑀉𑀧𑁂𑀢𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀆𑀢𑀸𑀧𑀻”𑀢𑀺.
-
-(371.)
-
-1365\. “𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄”𑀢𑀺. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀲𑀫𑁆𑀧𑀚𑀜𑁆𑀜𑀁? 𑀬𑀸 𑀧𑀜𑁆𑀜𑀸 𑀧𑀚𑀸𑀦𑀦𑀸…𑀧𑁂… 𑀅𑀫𑁄𑀳𑁄 𑀥𑀫𑁆𑀫𑀯𑀺𑀘𑀬𑁄 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀫𑁆𑀧𑀚𑀜𑁆𑀜𑀁”. 𑀇𑀫𑀺𑀦𑀸 𑀲𑀫𑁆𑀧𑀚𑀜𑁆𑀜𑁂𑀦 𑀉𑀧𑁂𑀢𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄”𑀢𑀺.
-
-(372.)
-
-1366\. “𑀲𑀢𑀺𑀫𑀸”𑀢𑀺. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀲𑀢𑀺? 𑀬𑀸 𑀲𑀢𑀺 𑀅𑀦𑀼𑀲𑁆𑀲𑀢𑀺…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀢𑀺”. 𑀇𑀫𑀸𑀬 𑀲𑀢𑀺𑀬𑀸 𑀉𑀧𑁂𑀢𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀢𑀺𑀫𑀸”𑀢𑀺.
-
-(373.)
-
-1367\. “𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀦𑁆”𑀢𑀺. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀮𑁄𑀓𑁄? 𑀢𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀮𑁄𑀓𑁄. 𑀧𑀜𑁆𑀘𑀧𑀺 𑀉𑀧𑀸𑀤𑀸𑀦𑀓𑁆𑀔𑀦𑁆𑀥𑀸 𑀮𑁄𑀓𑁄. 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀮𑁄𑀓𑁄”. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀅𑀪𑀺𑀚𑁆𑀛𑀸? 𑀬𑁄 𑀭𑀸𑀕𑁄 𑀲𑀸𑀭𑀸𑀕𑁄…𑀧𑁂… 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀲𑀸𑀭𑀸𑀕𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀅𑀪𑀺𑀚𑁆𑀛𑀸”. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁? 𑀬𑀁 𑀘𑁂𑀢𑀲𑀺𑀓𑀁 𑀅𑀲𑀸𑀢𑀁 𑀘𑁂𑀢𑀲𑀺𑀓𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀘𑁂𑀢𑁄𑀲𑀫𑁆𑀨𑀲𑁆𑀲𑀚𑀁 𑀅𑀲𑀸𑀢𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀬𑀺𑀢𑀁 𑀘𑁂𑀢𑁄𑀲𑀫𑁆𑀨𑀲𑁆𑀲𑀚𑀸 𑀅𑀲𑀸𑀢𑀸 𑀤𑀼𑀓𑁆𑀔𑀸 𑀯𑁂𑀤𑀦𑀸— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁”. 𑀇𑀢𑀺 𑀅𑀬𑀜𑁆𑀘 𑀅𑀪𑀺𑀚𑁆𑀛𑀸 𑀇𑀤𑀜𑁆𑀘 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁 𑀇𑀫𑀫𑁆𑀳𑀺 𑀮𑁄𑀓𑁂 𑀯𑀺𑀦𑀻𑀢𑀸 𑀳𑁄𑀦𑁆𑀢𑀺 𑀧𑀝𑀺𑀯𑀺𑀦𑀻𑀢𑀸 𑀲𑀦𑁆𑀢𑀸 𑀲𑀫𑀺𑀢𑀸 𑀯𑀽𑀧𑀲𑀦𑁆𑀢𑀸 𑀅𑀢𑁆𑀣𑀗𑁆𑀕𑀢𑀸 𑀅𑀩𑁆𑀪𑀢𑁆𑀣𑀗𑁆𑀕𑀢𑀸 𑀅𑀧𑁆𑀧𑀺𑀢𑀸 𑀩𑁆𑀬𑀧𑁆𑀧𑀺𑀢𑀸 𑀲𑁄𑀲𑀺𑀢𑀸 𑀯𑀺𑀲𑁄𑀲𑀺𑀢𑀸 𑀩𑁆𑀬𑀦𑁆𑀢𑀻𑀓𑀢𑀸. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀦𑁆”𑀢𑀺.
-
-1368\. 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀦𑀸𑀦𑀺𑀤𑁆𑀤𑁂𑀲𑁄. 𑀲𑀼𑀢𑁆𑀢𑀦𑁆𑀢𑀪𑀸𑀚𑀦𑀻𑀬𑀁.
 </TabItem>
 <TabItem label="Interlinear">
 (355.)
@@ -682,7 +411,62 @@ Therefore it is said: “having removed longing and dejection in the world”.
 🚺⨀①🆎(kāya+anupassanā) 🚹⨀①(niddesa)  
 following the body | analytical description  
 The exposition of close observation of the body.
+</TabItem>
+</Tabs>
 
+### 7.1.2 Vedanānupassanāniddesa — Close Observation of Feelings (Units 363–364)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+#### (363.) Three-Mode Observation of the Nine `Vedanā`s
+
+The bhikkhu discerns all nine categories of `vedanā` first **internally** (*“I feel…”*), cultivates and establishes that sign, turns **externally** (*“That person feels…”*), cultivates and establishes that sign, and then observes **both internally and externally** (*“a pleasant `vedanā`…”*):
+
+| Affective Tone | Unqualified | Material (`Sāmisa`) | Non-Material (`Nirāmisa`) |
+| :--- | :--- | :--- | :--- |
+| **Pleasant** (`sukha`) | Pleasant `vedanā` | Material pleasant `vedanā` | Non-material pleasant `vedanā` |
+| **Painful** (`dukkha`) | `Dukkha` `vedanā` | Material `dukkha` `vedanā` | Non-material `dukkha` `vedanā` |
+| **Neutral** (`adukkhamasukha`) | Neither-suffering-nor-pleasant `vedanā` | Material neutral `vedanā` | Non-material neutral `vedanā` |
+
+**(364.) Word-Commentary**: Identical six-term refrain commentary as units (357.–362.), with **“the world”** defined here as *that very `vedanā`* and the five `upādānakkhandha`s.
+
+*The exposition of close observation of `vedanā`s.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### 7.1.2 Vedanānupassanāniddesa
+
+(363.)
+
+1346\. Kathañca bhikkhu ajjhattaṁ vedanāsu vedanānupassī viharati? Idha bhikkhu sukhaṁ vedanaṁ vedayamāno “sukhaṁ vedanaṁ vedayāmī”ti pajānāti, dukkhaṁ vedanaṁ vedayamāno “dukkhaṁ vedanaṁ vedayāmī”ti pajānāti, adukkhamasukhaṁ vedanaṁ vedayamāno “adukkhamasukhaṁ vedanaṁ vedayāmī”ti pajānāti, sāmisaṁ vā sukhaṁ vedanaṁ vedayamāno “sāmisaṁ sukhaṁ vedanaṁ vedayāmī”ti pajānāti, nirāmisaṁ vā sukhaṁ vedanaṁ vedayamāno “nirāmisaṁ sukhaṁ vedanaṁ vedayāmī”ti pajānāti, sāmisaṁ vā dukkhaṁ vedanaṁ vedayamāno “sāmisaṁ dukkhaṁ vedanaṁ vedayāmī”ti pajānāti, nirāmisaṁ vā dukkhaṁ vedanaṁ vedayamāno “nirāmisaṁ dukkhaṁ vedanaṁ vedayāmī”ti pajānāti, sāmisaṁ vā adukkhamasukhaṁ vedanaṁ vedayamāno “sāmisaṁ adukkhamasukhaṁ vedanaṁ vedayāmī”ti pajānāti, nirāmisaṁ vā adukkhamasukhaṁ vedanaṁ vedayamāno “nirāmisaṁ adukkhamasukhaṁ vedanaṁ vedayāmī”ti pajānāti. So taṁ nimittaṁ āsevati bhāveti bahulīkaroti svāvatthitaṁ vavatthapeti. So taṁ nimittaṁ āsevitvā bhāvetvā bahulīkaritvā svāvatthitaṁ vavatthapetvā bahiddhā vedanāsu cittaṁ upasaṁharati.
+
+1347\. Kathañca bhikkhu bahiddhā vedanāsu vedanānupassī viharati? Idha bhikkhu sukhaṁ vedanaṁ vedayamānaṁ “sukhaṁ vedanaṁ vedayatī”ti pajānāti, dukkhaṁ vedanaṁ vedayamānaṁ “dukkhaṁ vedanaṁ vedayatī”ti pajānāti, adukkhamasukhaṁ vedanaṁ vedayamānaṁ “adukkhamasukhaṁ vedanaṁ vedayatī”ti pajānāti, sāmisaṁ vā sukhaṁ vedanaṁ vedayamānaṁ “sāmisaṁ sukhaṁ vedanaṁ vedayatī”ti pajānāti, nirāmisaṁ vā sukhaṁ vedanaṁ vedayamānaṁ “nirāmisaṁ sukhaṁ vedanaṁ vedayatī”ti pajānāti, sāmisaṁ vā dukkhaṁ vedanaṁ vedayamānaṁ “sāmisaṁ dukkhaṁ vedanaṁ vedayatī”ti pajānāti, nirāmisaṁ vā dukkhaṁ vedanaṁ vedayamānaṁ “nirāmisaṁ dukkhaṁ vedanaṁ vedayatī”ti pajānāti, sāmisaṁ vā adukkhamasukhaṁ vedanaṁ vedayamānaṁ “sāmisaṁ adukkhamasukhaṁ vedanaṁ vedayatī”ti pajānāti, nirāmisaṁ vā adukkhamasukhaṁ vedanaṁ vedayamānaṁ “nirāmisaṁ adukkhamasukhaṁ vedanaṁ vedayatī”ti pajānāti. So taṁ nimittaṁ āsevati bhāveti bahulīkaroti svāvatthitaṁ vavatthapeti. So taṁ nimittaṁ āsevitvā bhāvetvā bahulīkaritvā svāvatthitaṁ vavatthapetvā ajjhattabahiddhā vedanāsu cittaṁ upasaṁharati.
+
+1348\. Kathañca bhikkhu ajjhattabahiddhā vedanāsu vedanānupassī viharati? Idha bhikkhu sukhaṁ vedanaṁ “sukhā vedanā”ti pajānāti, dukkhaṁ vedanaṁ “dukkhā vedanā”ti pajānāti, adukkhamasukhaṁ vedanaṁ “adukkhamasukhā vedanā”ti pajānāti, sāmisaṁ vā sukhaṁ vedanaṁ “sāmisā sukhā vedanā”ti pajānāti, nirāmisaṁ vā sukhaṁ vedanaṁ “nirāmisā sukhā vedanā”ti pajānāti, sāmisaṁ vā dukkhaṁ vedanaṁ “sāmisā dukkhā vedanā”ti pajānāti, nirāmisaṁ vā dukkhaṁ vedanaṁ “nirāmisā dukkhā vedanā”ti pajānāti, sāmisaṁ vā adukkhamasukhaṁ vedanaṁ “sāmisā adukkhamasukhā vedanā”ti pajānāti, nirāmisaṁ vā adukkhamasukhaṁ vedanaṁ “nirāmisā adukkhamasukhā vedanā”ti pajānāti. Evaṁ bhikkhu ajjhattabahiddhā vedanāsu vedanānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ.
+
+(364.)
+
+1349\. “Anupassī”ti…pe… “viharatī”ti…pe… “ātāpī”ti…pe… “sampajāno”ti…pe… “satimā”ti…pe… “vineyya loke abhijjhādomanassan”ti. Tattha katamo loko? Sāyeva vedanā loko. Pañcapi upādānakkhandhā loko. Ayaṁ vuccati “loko”. Tattha katamā abhijjhā? Yo rāgo sārāgo…pe… cittassa sārāgo— ayaṁ vuccati “abhijjhā”. Tattha katamaṁ domanassaṁ? Yaṁ cetasikaṁ asātaṁ cetasikaṁ dukkhaṁ cetosamphassajaṁ asātaṁ dukkhaṁ vedayitaṁ cetosamphassajā asātā dukkhā vedanā— idaṁ vuccati “domanassaṁ”. Iti ayañca abhijjhā idañca domanassaṁ imamhi loke vinītā honti paṭivinītā santā samitā vūpasantā atthaṅgatā abbhatthaṅgatā appitā byappitā sositā visositā byantīkatā. Tena vuccati “vineyya loke abhijjhādomanassan”ti.
+
+1350\. Vedanānupassanāniddeso.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 7.1.2 𑀯𑁂𑀤𑀦𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀦𑀸𑀦𑀺𑀤𑁆𑀤𑁂𑀲
+
+(363.)
+
+1346\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀯𑁂𑀤𑀦𑀸𑀲𑀼 𑀯𑁂𑀤𑀦𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑁄 “𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀸𑀫𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑁄 “𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀸𑀫𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑁄 “𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀸𑀫𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑁄 “𑀲𑀸𑀫𑀺𑀲𑀁 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀸𑀫𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑁄 “𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀸𑀫𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑁄 “𑀲𑀸𑀫𑀺𑀲𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀸𑀫𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑁄 “𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀸𑀫𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑁄 “𑀲𑀸𑀫𑀺𑀲𑀁 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀸𑀫𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑁄 “𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀸𑀫𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀢𑀺 𑀪𑀸𑀯𑁂𑀢𑀺 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑁄𑀢𑀺 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀺𑀢𑁆𑀯𑀸 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑀺𑀢𑁆𑀯𑀸 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑁆𑀯𑀸 𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀯𑁂𑀤𑀦𑀸𑀲𑀼 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑀲𑀁𑀳𑀭𑀢𑀺.
+
+1347\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀯𑁂𑀤𑀦𑀸𑀲𑀼 𑀯𑁂𑀤𑀦𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑀁 “𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀢𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑀁 “𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀢𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑀁 “𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀢𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑀁 “𑀲𑀸𑀫𑀺𑀲𑀁 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀢𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑀁 “𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀢𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑀁 “𑀲𑀸𑀫𑀺𑀲𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀢𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑀁 “𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀢𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑀁 “𑀲𑀸𑀫𑀺𑀲𑀁 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀢𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀫𑀸𑀦𑀁 “𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀢𑀻”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀢𑀺 𑀪𑀸𑀯𑁂𑀢𑀺 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑁄𑀢𑀺 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀺𑀢𑁆𑀯𑀸 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑀺𑀢𑁆𑀯𑀸 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑁆𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀯𑁂𑀤𑀦𑀸𑀲𑀼 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑀲𑀁𑀳𑀭𑀢𑀺.
+
+1348\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀯𑁂𑀤𑀦𑀸𑀲𑀼 𑀯𑁂𑀤𑀦𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 “𑀲𑀼𑀔𑀸 𑀯𑁂𑀤𑀦𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 “𑀤𑀼𑀓𑁆𑀔𑀸 𑀯𑁂𑀤𑀦𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 “𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀸 𑀯𑁂𑀤𑀦𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 “𑀲𑀸𑀫𑀺𑀲𑀸 𑀲𑀼𑀔𑀸 𑀯𑁂𑀤𑀦𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 “𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀸 𑀲𑀼𑀔𑀸 𑀯𑁂𑀤𑀦𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 “𑀲𑀸𑀫𑀺𑀲𑀸 𑀤𑀼𑀓𑁆𑀔𑀸 𑀯𑁂𑀤𑀦𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 “𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀸 𑀤𑀼𑀓𑁆𑀔𑀸 𑀯𑁂𑀤𑀦𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 “𑀲𑀸𑀫𑀺𑀲𑀸 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀸 𑀯𑁂𑀤𑀦𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀁 𑀯𑀸 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀁 𑀯𑁂𑀤𑀦𑀁 “𑀦𑀺𑀭𑀸𑀫𑀺𑀲𑀸 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀸 𑀯𑁂𑀤𑀦𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀏𑀯𑀁 𑀪𑀺𑀓𑁆𑀔𑀼 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀯𑁂𑀤𑀦𑀸𑀲𑀼 𑀯𑁂𑀤𑀦𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺 𑀆𑀢𑀸𑀧𑀻 𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄 𑀲𑀢𑀺𑀫𑀸 𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁.
+
+(364.)
+
+1349\. “𑀅𑀦𑀼𑀧𑀲𑁆𑀲𑀻”𑀢𑀺…𑀧𑁂… “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺…𑀧𑁂… “𑀆𑀢𑀸𑀧𑀻”𑀢𑀺…𑀧𑁂… “𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄”𑀢𑀺…𑀧𑁂… “𑀲𑀢𑀺𑀫𑀸”𑀢𑀺…𑀧𑁂… “𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀦𑁆”𑀢𑀺. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀮𑁄𑀓𑁄? 𑀲𑀸𑀬𑁂𑀯 𑀯𑁂𑀤𑀦𑀸 𑀮𑁄𑀓𑁄. 𑀧𑀜𑁆𑀘𑀧𑀺 𑀉𑀧𑀸𑀤𑀸𑀦𑀓𑁆𑀔𑀦𑁆𑀥𑀸 𑀮𑁄𑀓𑁄. 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀮𑁄𑀓𑁄”. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀅𑀪𑀺𑀚𑁆𑀛𑀸? 𑀬𑁄 𑀭𑀸𑀕𑁄 𑀲𑀸𑀭𑀸𑀕𑁄…𑀧𑁂… 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀲𑀸𑀭𑀸𑀕𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀅𑀪𑀺𑀚𑁆𑀛𑀸”. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁? 𑀬𑀁 𑀘𑁂𑀢𑀲𑀺𑀓𑀁 𑀅𑀲𑀸𑀢𑀁 𑀘𑁂𑀢𑀲𑀺𑀓𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀘𑁂𑀢𑁄𑀲𑀫𑁆𑀨𑀲𑁆𑀲𑀚𑀁 𑀅𑀲𑀸𑀢𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀬𑀺𑀢𑀁 𑀘𑁂𑀢𑁄𑀲𑀫𑁆𑀨𑀲𑁆𑀲𑀚𑀸 𑀅𑀲𑀸𑀢𑀸 𑀤𑀼𑀓𑁆𑀔𑀸 𑀯𑁂𑀤𑀦𑀸— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁”. 𑀇𑀢𑀺 𑀅𑀬𑀜𑁆𑀘 𑀅𑀪𑀺𑀚𑁆𑀛𑀸 𑀇𑀤𑀜𑁆𑀘 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁 𑀇𑀫𑀫𑁆𑀳𑀺 𑀮𑁄𑀓𑁂 𑀯𑀺𑀦𑀻𑀢𑀸 𑀳𑁄𑀦𑁆𑀢𑀺 𑀧𑀝𑀺𑀯𑀺𑀦𑀻𑀢𑀸 𑀲𑀦𑁆𑀢𑀸 𑀲𑀫𑀺𑀢𑀸 𑀯𑀽𑀧𑀲𑀦𑁆𑀢𑀸 𑀅𑀢𑁆𑀣𑀗𑁆𑀕𑀢𑀸 𑀅𑀩𑁆𑀪𑀢𑁆𑀣𑀗𑁆𑀕𑀢𑀸 𑀅𑀧𑁆𑀧𑀺𑀢𑀸 𑀩𑁆𑀬𑀧𑁆𑀧𑀺𑀢𑀸 𑀲𑁄𑀲𑀺𑀢𑀸 𑀯𑀺𑀲𑁄𑀲𑀺𑀢𑀸 𑀩𑁆𑀬𑀦𑁆𑀢𑀻𑀓𑀢𑀸. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀦𑁆”𑀢𑀺.
+
+1350\. 𑀯𑁂𑀤𑀦𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀦𑀸𑀦𑀺𑀤𑁆𑀤𑁂𑀲𑁄.
+</TabItem>
+<TabItem label="Interlinear">
 #### Exposition of Close Observation of Feelings
 
 (363.)
@@ -803,7 +587,67 @@ Therefore it is said: “having removed longing and dejection in the world”.
 🚺⨀①🆎(vedanā+anupassanā) 🚹⨀①(niddesa)  
 following felt experience | analytical description  
 The exposition of close observation of `vedanā`s.
+</TabItem>
+</Tabs>
 
+### 7.1.3 Cittānupassanāniddesa — Close Observation of Mind (Units 365–366)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+#### (365.) Three-Mode Observation of the Sixteen Mind-States
+
+The bhikkhu knows each of the eight contrasting pairs first **internally** (*“my mind…”*), practises and establishes that sign, turns **externally** (*“their mind…”*), practises and establishes that sign, and then observes **both internally and externally** (*“a mind…”*):
+
+| Pair | Pole A | Pole B |
+| :--- | :--- | :--- |
+| **1. Passion** | Mind with passion (`sarāga`) | Mind without passion (`vītarāga`) |
+| **2. Hatred** | Mind with hatred (`sadosa`) | Mind without hatred (`vītadosa`) |
+| **3. Delusion** | Mind with `moha` (`samoha`) | Mind without `moha` (`vītamoha`) |
+| **4. Energy/Tone** | Contracted mind (`saṅkhitta`) | Distracted mind (`vikkhitta`) |
+| **5. Exaltation** | Lofty mind (`mahaggata`) | Unlofty mind (`amahaggata`) |
+| **6. Comparability** | Surpassed mind (`sauttara`) | Unsurpassed mind (`anuttara`) |
+| **7. Focus** | Focused mind (`samāhita`) | Unfocused mind (`asamāhita`) |
+| **8. Liberation** | Liberated mind (`vimutta`) | Unliberated mind (`avimutta`) |
+
+**(366.) Word-Commentary**: Identical six-term refrain commentary, with **“the world”** defined here as *that very mind* and the five `upādānakkhandha`s.
+
+*The Exposition of Observing Mind.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### 7.1.3 Cittānupassanāniddesa
+
+(365.)
+
+1351\. Kathañca bhikkhu ajjhattaṁ citte cittānupassī viharati? Idha bhikkhu sarāgaṁ vā cittaṁ “sarāgaṁ me cittan”ti pajānāti, vītarāgaṁ vā cittaṁ “vītarāgaṁ me cittan”ti pajānāti, sadosaṁ vā cittaṁ “sadosaṁ me cittan”ti pajānāti, vītadosaṁ vā cittaṁ “vītadosaṁ me cittan”ti pajānāti, samohaṁ vā cittaṁ “samohaṁ me cittan”ti pajānāti, vītamohaṁ vā cittaṁ “vītamohaṁ me cittan”ti pajānāti, saṁkhittaṁ vā cittaṁ “saṁkhittaṁ me cittan”ti pajānāti, vikkhittaṁ vā cittaṁ “vikkhittaṁ me cittan”ti pajānāti, mahaggataṁ vā cittaṁ “mahaggataṁ me cittan”ti pajānāti, amahaggataṁ vā cittaṁ “amahaggataṁ me cittan”ti pajānāti, sauttaraṁ vā cittaṁ “sauttaraṁ me cittan”ti pajānāti, anuttaraṁ vā cittaṁ “anuttaraṁ me cittan”ti pajānāti, samāhitaṁ vā cittaṁ “samāhitaṁ me cittan”ti pajānāti, asamāhitaṁ vā cittaṁ “asamāhitaṁ me cittan”ti pajānāti, vimuttaṁ vā cittaṁ “vimuttaṁ me cittan”ti pajānāti, avimuttaṁ vā cittaṁ “avimuttaṁ me cittan”ti pajānāti. So taṁ nimittaṁ āsevati bhāveti bahulīkaroti svāvatthitaṁ vavatthapeti. So taṁ nimittaṁ āsevitvā bhāvetvā bahulīkaritvā svāvatthitaṁ vavatthapetvā bahiddhā citte cittaṁ upasaṁharati.
+
+1352\. Kathañca bhikkhu bahiddhā citte cittānupassī viharati? Idha bhikkhu sarāgaṁ vāssa cittaṁ “sarāgamassa cittan”ti pajānāti, vītarāgaṁ vāssa cittaṁ “vītarāgamassa cittan”ti pajānāti, sadosaṁ vāssa cittaṁ “sadosamassa cittan”ti pajānāti, vītadosaṁ vāssa cittaṁ “vītadosamassa cittan”ti pajānāti, samohaṁ vāssa cittaṁ “samohamassa cittan”ti pajānāti, vītamohaṁ vāssa cittaṁ “vītamohamassa cittan”ti pajānāti, saṁkhittaṁ vāssa cittaṁ “saṁkhittamassa cittan”ti pajānāti, vikkhittaṁ vāssa cittaṁ “vikkhittamassa cittan”ti pajānāti, mahaggataṁ vāssa cittaṁ “mahaggatamassa cittan”ti pajānāti, amahaggataṁ vāssa cittaṁ “amahaggatamassa cittan”ti pajānāti, sauttaraṁ vāssa cittaṁ “sauttaramassa cittan”ti pajānāti, anuttaraṁ vāssa cittaṁ “anuttaramassa cittan”ti pajānāti, samāhitaṁ vāssa cittaṁ “samāhitamassa cittan”ti pajānāti, asamāhitaṁ vāssa cittaṁ “asamāhitamassa cittan”ti pajānāti, vimuttaṁ vāssa cittaṁ “vimuttamassa cittan”ti pajānāti, avimuttaṁ vāssa cittaṁ “avimuttamassa cittan”ti pajānāti. So taṁ nimittaṁ āsevati bhāveti bahulīkaroti svāvatthitaṁ vavatthapeti. So taṁ nimittaṁ āsevitvā bhāvetvā bahulīkaritvā svāvatthitaṁ vavatthapetvā ajjhattabahiddhā citte cittaṁ upasaṁharati.
+
+1353\. Kathañca bhikkhu ajjhattabahiddhā citte cittānupassī viharati? Idha bhikkhu sarāgaṁ vā cittaṁ “sarāgaṁ cittan”ti pajānāti, vītarāgaṁ vā cittaṁ “vītarāgaṁ cittan”ti pajānāti, sadosaṁ vā cittaṁ “sadosaṁ cittan”ti pajānāti, vītadosaṁ vā cittaṁ “vītadosaṁ cittan”ti pajānāti, samohaṁ vā cittaṁ “samohaṁ cittan”ti pajānāti, vītamohaṁ vā cittaṁ “vītamohaṁ cittan”ti pajānāti, saṁkhittaṁ vā cittaṁ “saṁkhittaṁ cittan”ti pajānāti, vikkhittaṁ vā cittaṁ “vikkhittaṁ cittan”ti pajānāti, mahaggataṁ vā cittaṁ “mahaggataṁ cittan”ti pajānāti, amahaggataṁ vā cittaṁ “amahaggataṁ cittan”ti pajānāti, sauttaraṁ vā cittaṁ “sauttaraṁ cittan”ti pajānāti, anuttaraṁ vā cittaṁ “anuttaraṁ cittan”ti pajānāti, samāhitaṁ vā cittaṁ “samāhitaṁ cittan”ti pajānāti, asamāhitaṁ vā cittaṁ “asamāhitaṁ cittan”ti pajānāti, vimuttaṁ vā cittaṁ “vimuttaṁ cittan”ti pajānāti, avimuttaṁ vā cittaṁ “avimuttaṁ cittan”ti pajānāti. Evaṁ bhikkhu ajjhattabahiddhā citte cittānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ.
+
+(366.)
+
+1354\. “Anupassī”ti…pe… “viharatī”ti…pe… “ātāpī”ti…pe… “sampajāno”ti…pe… “satimā”ti…pe… “vineyya loke abhijjhādomanassan”ti. Tattha katamo loko? Taṁyeva cittaṁ loko. Pañcapi upādānakkhandhā loko. Tattha katamā abhijjhā? Yo rāgo sārāgo…pe… cittassa sārāgo— ayaṁ vuccati “abhijjhā”. Tattha katamaṁ domanassaṁ? Yaṁ cetasikaṁ asātaṁ cetasikaṁ dukkhaṁ cetosamphassajaṁ asātaṁ dukkhaṁ vedayitaṁ cetosamphassajā asātā dukkhā vedanā— idaṁ vuccati “domanassaṁ”. Iti ayañca abhijjhā idañca domanassaṁ imamhi loke vinītā honti paṭivinītā santā samitā vūpasantā atthaṅgatā abbhatthaṅgatā appitā byappitā sositā visositā byantīkatā. Tena vuccati “vineyya loke abhijjhādomanassan”ti.
+
+1355\. Cittānupassanāniddeso.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 7.1.3 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀦𑀸𑀦𑀺𑀤𑁆𑀤𑁂𑀲
+
+(365.)
+
+1351\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀲𑀭𑀸𑀕𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀭𑀸𑀕𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀻𑀢𑀭𑀸𑀕𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀻𑀢𑀭𑀸𑀕𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀤𑁄𑀲𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀤𑁄𑀲𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀻𑀢𑀤𑁄𑀲𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀻𑀢𑀤𑁄𑀲𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀫𑁄𑀳𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀫𑁄𑀳𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀻𑀢𑀫𑁄𑀳𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀻𑀢𑀫𑁄𑀳𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀁𑀔𑀺𑀢𑁆𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀁𑀔𑀺𑀢𑁆𑀢𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀺𑀓𑁆𑀔𑀺𑀢𑁆𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀺𑀓𑁆𑀔𑀺𑀢𑁆𑀢𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀉𑀢𑁆𑀢𑀭𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀉𑀢𑁆𑀢𑀭𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀫𑀸𑀳𑀺𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀫𑀸𑀳𑀺𑀢𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀫𑀸𑀳𑀺𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀲𑀫𑀸𑀳𑀺𑀢𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀫𑁂 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀢𑀺 𑀪𑀸𑀯𑁂𑀢𑀺 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑁄𑀢𑀺 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀺𑀢𑁆𑀯𑀸 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑀺𑀢𑁆𑀯𑀸 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑁆𑀯𑀸 𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑀲𑀁𑀳𑀭𑀢𑀺.
+
+1352\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀲𑀭𑀸𑀕𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀭𑀸𑀕𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀻𑀢𑀭𑀸𑀕𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀻𑀢𑀭𑀸𑀕𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀤𑁄𑀲𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀤𑁄𑀲𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀻𑀢𑀤𑁄𑀲𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀻𑀢𑀤𑁄𑀲𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀫𑁄𑀳𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀫𑁄𑀳𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀻𑀢𑀫𑁄𑀳𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀻𑀢𑀫𑁄𑀳𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀁𑀔𑀺𑀢𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀁𑀔𑀺𑀢𑁆𑀢𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀺𑀓𑁆𑀔𑀺𑀢𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀺𑀓𑁆𑀔𑀺𑀢𑁆𑀢𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀫𑀳𑀕𑁆𑀕𑀢𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀫𑀳𑀕𑁆𑀕𑀢𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀉𑀢𑁆𑀢𑀭𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀉𑀢𑁆𑀢𑀭𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀫𑀸𑀳𑀺𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀫𑀸𑀳𑀺𑀢𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀫𑀸𑀳𑀺𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀲𑀫𑀸𑀳𑀺𑀢𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀫𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀢𑀺 𑀪𑀸𑀯𑁂𑀢𑀺 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑁄𑀢𑀺 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀺𑀢𑁆𑀯𑀸 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑀺𑀢𑁆𑀯𑀸 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑁆𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑀲𑀁𑀳𑀭𑀢𑀺.
+
+1353\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀲𑀭𑀸𑀕𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀭𑀸𑀕𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀻𑀢𑀭𑀸𑀕𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀻𑀢𑀭𑀸𑀕𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀤𑁄𑀲𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀤𑁄𑀲𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀻𑀢𑀤𑁄𑀲𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀻𑀢𑀤𑁄𑀲𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀫𑁄𑀳𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀫𑁄𑀳𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀻𑀢𑀫𑁄𑀳𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀻𑀢𑀫𑁄𑀳𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀁𑀔𑀺𑀢𑁆𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀁𑀔𑀺𑀢𑁆𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀺𑀓𑁆𑀔𑀺𑀢𑁆𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀺𑀓𑁆𑀔𑀺𑀢𑁆𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀫𑀳𑀕𑁆𑀕𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀉𑀢𑁆𑀢𑀭𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀉𑀢𑁆𑀢𑀭𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀫𑀸𑀳𑀺𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀲𑀫𑀸𑀳𑀺𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀫𑀸𑀳𑀺𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀲𑀫𑀸𑀳𑀺𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀯𑀸 𑀘𑀺𑀢𑁆𑀢𑀁 “𑀅𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑀦𑁆”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀏𑀯𑀁 𑀪𑀺𑀓𑁆𑀔𑀼 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺 𑀆𑀢𑀸𑀧𑀻 𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄 𑀲𑀢𑀺𑀫𑀸 𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁.
+
+(366.)
+
+1354\. “𑀅𑀦𑀼𑀧𑀲𑁆𑀲𑀻”𑀢𑀺…𑀧𑁂… “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺…𑀧𑁂… “𑀆𑀢𑀸𑀧𑀻”𑀢𑀺…𑀧𑁂… “𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄”𑀢𑀺…𑀧𑁂… “𑀲𑀢𑀺𑀫𑀸”𑀢𑀺…𑀧𑁂… “𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀦𑁆”𑀢𑀺. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀮𑁄𑀓𑁄? 𑀢𑀁𑀬𑁂𑀯 𑀘𑀺𑀢𑁆𑀢𑀁 𑀮𑁄𑀓𑁄. 𑀧𑀜𑁆𑀘𑀧𑀺 𑀉𑀧𑀸𑀤𑀸𑀦𑀓𑁆𑀔𑀦𑁆𑀥𑀸 𑀮𑁄𑀓𑁄. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀅𑀪𑀺𑀚𑁆𑀛𑀸? 𑀬𑁄 𑀭𑀸𑀕𑁄 𑀲𑀸𑀭𑀸𑀕𑁄…𑀧𑁂… 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀲𑀸𑀭𑀸𑀕𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀅𑀪𑀺𑀚𑁆𑀛𑀸”. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁? 𑀬𑀁 𑀘𑁂𑀢𑀲𑀺𑀓𑀁 𑀅𑀲𑀸𑀢𑀁 𑀘𑁂𑀢𑀲𑀺𑀓𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀘𑁂𑀢𑁄𑀲𑀫𑁆𑀨𑀲𑁆𑀲𑀚𑀁 𑀅𑀲𑀸𑀢𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀬𑀺𑀢𑀁 𑀘𑁂𑀢𑁄𑀲𑀫𑁆𑀨𑀲𑁆𑀲𑀚𑀸 𑀅𑀲𑀸𑀢𑀸 𑀤𑀼𑀓𑁆𑀔𑀸 𑀯𑁂𑀤𑀦𑀸— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁”. 𑀇𑀢𑀺 𑀅𑀬𑀜𑁆𑀘 𑀅𑀪𑀺𑀚𑁆𑀛𑀸 𑀇𑀤𑀜𑁆𑀘 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁 𑀇𑀫𑀫𑁆𑀳𑀺 𑀮𑁄𑀓𑁂 𑀯𑀺𑀦𑀻𑀢𑀸 𑀳𑁄𑀦𑁆𑀢𑀺 𑀧𑀝𑀺𑀯𑀺𑀦𑀻𑀢𑀸 𑀲𑀦𑁆𑀢𑀸 𑀲𑀫𑀺𑀢𑀸 𑀯𑀽𑀧𑀲𑀦𑁆𑀢𑀸 𑀅𑀢𑁆𑀣𑀗𑁆𑀕𑀢𑀸 𑀅𑀩𑁆𑀪𑀢𑁆𑀣𑀗𑁆𑀕𑀢𑀸 𑀅𑀧𑁆𑀧𑀺𑀢𑀸 𑀩𑁆𑀬𑀧𑁆𑀧𑀺𑀢𑀸 𑀲𑁄𑀲𑀺𑀢𑀸 𑀯𑀺𑀲𑁄𑀲𑀺𑀢𑀸 𑀩𑁆𑀬𑀦𑁆𑀢𑀻𑀓𑀢𑀸. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀦𑁆”𑀢𑀺.
+
+1355\. 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀦𑀸𑀦𑀺𑀤𑁆𑀤𑁂𑀲𑁄.
+</TabItem>
+<TabItem label="Interlinear">
 #### Exposition of Close Observation of Mind
 
 (365.)
@@ -919,7 +763,115 @@ Therefore it is said: ‘having removed longing and `domanassa` towards the worl
 🚺⨀①🆎(citta+anupassanā) 🚹⨀①(niddesa)  
 following the mind | analytical description  
 The Exposition of Observing Mind.
+</TabItem>
+</Tabs>
 
+### 7.1.4 Dhammānupassanāniddesa — Close Observation of `Dhamma`s (Units 367–373)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+#### (367.) Three-Mode Observation of Hindrances & Awakening Factors
+
+Applied progressively **internally** (*“in me internally”*), **externally** (*“in them”*), and **both internally and externally** (*“is present / absent”*):
+
+| Category | Factors Observed | Analytical Points Discerned for Each Factor |
+| :--- | :--- | :--- |
+| **5 Hindrances (`Nīvaraṇa`)** | Sensual desire · ill will · dullness & drowsiness · `uddhaccakukkucca` (restlessness & remorse) · doubt | **(1)** Present · **(2)** absent · **(3)** how unarisen arises · **(4)** how arisen is abandoned · **(5)** how there is no future arising of the `pahīna` (given up) hindrance |
+| **7 Awakening Factors (`Bojjhaṅga`)** | `Sati` · investigation of `dhamma`s · `viriya` · joy · tranquillity · `samādhi` · `upekkhā` | **(1)** Present · **(2)** absent · **(3)** how unarisen arises · **(4)** how arisen reaches fulfilment through `bhāvanā` (mental cultivation) |
+
+#### (368.–373.) Closing Word-Commentary
+
+Units **(368.)–(373.)** repeat the six-term refrain commentary (`Observing` = `paññā`, `Dwells`, `Ardent` = `viriya`, `Clearly comprehending` = `paññā`, `Possessing sati` = `sammāsati`, `Removing longing & domanassa`), defining **“the world”** in **(373.)** as *those very `dhamma`s* and the five `upādānakkhandha`s.
+
+*The exposition of observing `dhamma`s. End of the Suttanta classification.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### 7.1.4 Dhammānupassanāniddesa
+
+(367.)
+
+1356\. Kathañca bhikkhu ajjhattaṁ dhammesu dhammānupassī viharati? Idha bhikkhu santaṁ vā ajjhattaṁ kāmacchandaṁ “atthi me ajjhattaṁ kāmacchando”ti pajānāti, asantaṁ vā ajjhattaṁ kāmacchandaṁ “natthi me ajjhattaṁ kāmacchando”ti pajānāti, yathā ca anuppannassa kāmacchandassa uppādo hoti tañca pajānāti, yathā ca uppannassa kāmacchandassa pahānaṁ hoti tañca pajānāti, yathā ca pahīnassa kāmacchandassa āyatiṁ anuppādo hoti tañca pajānāti. Santaṁ vā ajjhattaṁ byāpādaṁ…pe… santaṁ vā ajjhattaṁ thinamiddhaṁ…pe… santaṁ vā ajjhattaṁ uddhaccakukkuccaṁ…pe… santaṁ vā ajjhattaṁ vicikicchaṁ “atthi me ajjhattaṁ vicikicchā”ti pajānāti, asantaṁ vā ajjhattaṁ vicikicchaṁ “natthi me ajjhattaṁ vicikicchā”ti pajānāti, yathā ca anuppannāya vicikicchāya uppādo hoti tañca pajānāti, yathā ca uppannāya vicikicchāya pahānaṁ hoti tañca pajānāti, yathā ca pahīnāya vicikicchāya āyatiṁ anuppādo hoti tañca pajānāti.
+
+1357\. Santaṁ vā ajjhattaṁ satisambojjhaṅgaṁ “atthi me ajjhattaṁ satisambojjhaṅgo”ti pajānāti, asantaṁ vā ajjhattaṁ satisambojjhaṅgaṁ “natthi me ajjhattaṁ satisambojjhaṅgo”ti pajānāti, yathā ca anuppannassa satisambojjhaṅgassa uppādo hoti tañca pajānāti, yathā ca uppannassa satisambojjhaṅgassa bhāvanāya pāripūrī hoti tañca pajānāti, santaṁ vā ajjhattaṁ dhammavicayasambojjhaṅgaṁ…pe… santaṁ vā ajjhattaṁ vīriyasambojjhaṅgaṁ…pe… santaṁ vā ajjhattaṁ pītisambojjhaṅgaṁ…pe… santaṁ vā ajjhattaṁ passaddhisambojjhaṅgaṁ…pe… santaṁ vā ajjhattaṁ samādhisambojjhaṅgaṁ…pe… santaṁ vā ajjhattaṁ upekkhāsambojjhaṅgaṁ “atthi me ajjhattaṁ upekkhāsambojjhaṅgo”ti pajānāti, asantaṁ vā ajjhattaṁ upekkhāsambojjhaṅgaṁ “natthi me ajjhattaṁ upekkhāsambojjhaṅgo”ti pajānāti, yathā ca anuppannassa upekkhāsambojjhaṅgassa uppādo hoti tañca pajānāti, yathā ca uppannassa upekkhāsambojjhaṅgassa bhāvanāya pāripūrī hoti, tañca pajānāti. So taṁ nimittaṁ āsevati bhāveti bahulīkaroti, svāvatthitaṁ vavatthapeti. So taṁ nimittaṁ āsevitvā bhāvetvā bahulīkaritvā svāvatthitaṁ vavatthapetvā bahiddhā dhammesu cittaṁ upasaṁharati.
+
+1358\. Kathañca bhikkhu bahiddhā dhammesu dhammānupassī viharati? Idha bhikkhu santaṁ vāssa kāmacchandaṁ “atthissa kāmacchando”ti pajānāti, asantaṁ vāssa kāmacchandaṁ “natthissa kāmacchando”ti pajānāti, yathā ca anuppannassa kāmacchandassa uppādo hoti tañca pajānāti, yathā ca uppannassa kāmacchandassa pahānaṁ hoti tañca pajānāti, yathā ca pahīnassa kāmacchandassa āyatiṁ anuppādo hoti tañca pajānāti. Santaṁ vāssa byāpādaṁ…pe… santaṁ vāssa thinamiddhaṁ…pe… santaṁ vāssa uddhaccakukkuccaṁ…pe… santaṁ vāssa vicikicchaṁ “atthissa vicikicchā”ti pajānāti, asantaṁ vāssa vicikicchaṁ “natthissa vicikicchā”ti pajānāti, yathā ca anuppannāya vicikicchāya uppādo hoti tañca pajānāti, yathā ca uppannāya vicikicchāya pahānaṁ hoti tañca pajānāti, yathā ca pahīnāya vicikicchāya āyatiṁ anuppādo hoti tañca pajānāti.
+
+1359\. Santaṁ vāssa satisambojjhaṅgaṁ “atthissa satisambojjhaṅgo”ti pajānāti, asantaṁ vāssa satisambojjhaṅgaṁ “natthissa satisambojjhaṅgo”ti pajānāti, yathā ca anuppannassa satisambojjhaṅgassa uppādo hoti tañca pajānāti, yathā ca uppannassa satisambojjhaṅgassa bhāvanāya pāripūrī hoti tañca pajānāti. Santaṁ vāssa dhammavicayasambojjhaṅgaṁ…pe… santaṁ vāssa vīriyasambojjhaṅgaṁ…pe… santaṁ vāssa pītisambojjhaṅgaṁ…pe… santaṁ vāssa passaddhisambojjhaṅgaṁ…pe… santaṁ vāssa samādhisambojjhaṅgaṁ…pe… santaṁ vāssa upekkhāsambojjhaṅgaṁ “atthissa upekkhāsambojjhaṅgo”ti pajānāti, asantaṁ vāssa upekkhāsambojjhaṅgaṁ “natthissa upekkhāsambojjhaṅgo”ti pajānāti, yathā ca anuppannassa upekkhāsambojjhaṅgassa uppādo hoti tañca pajānāti, yathā ca uppannassa upekkhāsambojjhaṅgassa bhāvanāya pāripūrī hoti tañca pajānāti. So taṁ nimittaṁ āsevati bhāveti bahulīkaroti, svāvatthitaṁ vavatthapeti. So taṁ nimittaṁ āsevitvā bhāvetvā bahulīkaritvā svāvatthitaṁ vavatthapetvā ajjhattabahiddhā dhammesu cittaṁ upasaṁharati.
+
+1360\. Kathañca bhikkhu ajjhattabahiddhā dhammesu dhammānupassī viharati? Idha bhikkhu santaṁ vā kāmacchandaṁ “atthi kāmacchando”ti pajānāti, asantaṁ vā kāmacchandaṁ “natthi kāmacchando”ti pajānāti, yathā ca anuppannassa kāmacchandassa uppādo hoti tañca pajānāti, yathā ca uppannassa kāmacchandassa pahānaṁ hoti tañca pajānāti, yathā ca pahīnassa kāmacchandassa āyatiṁ anuppādo hoti tañca pajānāti. Santaṁ vā byāpādaṁ…pe… santaṁ vā thinamiddhaṁ…pe… santaṁ vā uddhaccakukkuccaṁ…pe… santaṁ vā vicikicchaṁ “atthi vicikicchā”ti pajānāti, asantaṁ vā vicikicchaṁ “natthi vicikicchā”ti pajānāti, yathā ca anuppannāya vicikicchāya uppādo hoti tañca pajānāti, yathā ca uppannāya vicikicchāya pahānaṁ hoti tañca pajānāti, yathā ca pahīnāya vicikicchāya āyatiṁ anuppādo hoti tañca pajānāti.
+
+1361\. Santaṁ vā satisambojjhaṅgaṁ “atthi satisambojjhaṅgo”ti pajānāti, asantaṁ vā satisambojjhaṅgaṁ “natthi satisambojjhaṅgo”ti pajānāti, yathā ca anuppannassa satisambojjhaṅgassa uppādo hoti tañca pajānāti, yathā ca uppannassa satisambojjhaṅgassa bhāvanāya pāripūrī hoti tañca pajānāti. Santaṁ vā dhammavicayasambojjhaṅgaṁ…pe… santaṁ vā vīriyasambojjhaṅgaṁ…pe… santaṁ vā pītisambojjhaṅgaṁ…pe… santaṁ vā passaddhisambojjhaṅgaṁ…pe… santaṁ vā samādhisambojjhaṅgaṁ…pe… santaṁ vā upekkhāsambojjhaṅgaṁ “atthi upekkhāsambojjhaṅgo”ti pajānāti, asantaṁ vā upekkhāsambojjhaṅgaṁ “natthi upekkhāsambojjhaṅgo”ti pajānāti, yathā ca anuppannassa upekkhāsambojjhaṅgassa uppādo hoti tañca pajānāti, yathā ca uppannassa upekkhāsambojjhaṅgassa bhāvanāya pāripūrī hoti tañca pajānāti. Evaṁ bhikkhu ajjhattabahiddhā dhammesu dhammānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ.
+
+(368.)
+
+1362\. “Anupassī”ti. Tattha katamā anupassanā? Yā paññā pajānanā…pe… amoho dhammavicayo sammādiṭṭhi— ayaṁ vuccati “anupassanā”. Imāya anupassanāya upeto hoti samupeto upāgato samupāgato upapanno sampanno samannāgato. Tena vuccati “anupassī”ti.
+
+(369.)
+
+1363\. “Viharatī”ti. Iriyati vattati pāleti yapeti yāpeti carati viharati. Tena vuccati “viharatī”ti.
+
+(370.)
+
+1364\. “Ātāpī”ti. Tattha katamo ātāpo? Yo cetasiko vīriyārambho…pe… sammāvāyāmo— ayaṁ vuccati “ātāpo”. Iminā ātāpena upeto hoti…pe… samannāgato. Tena vuccati “ātāpī”ti.
+
+(371.)
+
+1365\. “Sampajāno”ti. Tattha katamaṁ sampajaññaṁ? Yā paññā pajānanā…pe… amoho dhammavicayo sammādiṭṭhi— idaṁ vuccati “sampajaññaṁ”. Iminā sampajaññena upeto hoti…pe… samannāgato. Tena vuccati “sampajāno”ti.
+
+(372.)
+
+1366\. “Satimā”ti. Tattha katamā sati? Yā sati anussati…pe… sammāsati— ayaṁ vuccati “sati”. Imāya satiyā upeto hoti…pe… samannāgato. Tena vuccati “satimā”ti.
+
+(373.)
+
+1367\. “Vineyya loke abhijjhādomanassan”ti. Tattha katamo loko? Teva dhammā loko. Pañcapi upādānakkhandhā loko. Ayaṁ vuccati “loko”. Tattha katamā abhijjhā? Yo rāgo sārāgo…pe… cittassa sārāgo— ayaṁ vuccati “abhijjhā”. Tattha katamaṁ domanassaṁ? Yaṁ cetasikaṁ asātaṁ cetasikaṁ dukkhaṁ cetosamphassajaṁ asātaṁ dukkhaṁ vedayitaṁ cetosamphassajā asātā dukkhā vedanā— idaṁ vuccati “domanassaṁ”. Iti ayañca abhijjhā idañca domanassaṁ imamhi loke vinītā honti paṭivinītā santā samitā vūpasantā atthaṅgatā abbhatthaṅgatā appitā byappitā sositā visositā byantīkatā. Tena vuccati “vineyya loke abhijjhādomanassan”ti.
+
+1368\. Dhammānupassanāniddeso. Suttantabhājanīyaṁ.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 7.1.4 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀦𑀸𑀦𑀺𑀤𑁆𑀤𑁂𑀲
+
+(367.)
+
+1356\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀁 “𑀅𑀢𑁆𑀣𑀺 𑀫𑁂 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀁 “𑀦𑀢𑁆𑀣𑀺 𑀫𑁂 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀲𑁆𑀲 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀲𑁆𑀲 𑀧𑀳𑀸𑀦𑀁 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀧𑀳𑀻𑀦𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀲𑁆𑀲 𑀆𑀬𑀢𑀺𑀁 𑀅𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀩𑁆𑀬𑀸𑀧𑀸𑀤𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀣𑀺𑀦𑀫𑀺𑀤𑁆𑀥𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀉𑀤𑁆𑀥𑀘𑁆𑀘𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀁 “𑀅𑀢𑁆𑀣𑀺 𑀫𑁂 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀁 “𑀦𑀢𑁆𑀣𑀺 𑀫𑁂 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀬 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀬 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀬 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀬 𑀧𑀳𑀸𑀦𑀁 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀧𑀳𑀻𑀦𑀸𑀬 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀬 𑀆𑀬𑀢𑀺𑀁 𑀅𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺.
+
+1357\. 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀅𑀢𑁆𑀣𑀺 𑀫𑁂 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀦𑀢𑁆𑀣𑀺 𑀫𑁂 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀸𑀭𑀺𑀧𑀽𑀭𑀻 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀥𑀫𑁆𑀫𑀯𑀺𑀘𑀬𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀯𑀻𑀭𑀺𑀬𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀧𑀻𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀧𑀲𑁆𑀲𑀤𑁆𑀥𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀲𑀫𑀸𑀥𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀅𑀢𑁆𑀣𑀺 𑀫𑁂 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀦𑀢𑁆𑀣𑀺 𑀫𑁂 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀁 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀸𑀭𑀺𑀧𑀽𑀭𑀻 𑀳𑁄𑀢𑀺, 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀢𑀺 𑀪𑀸𑀯𑁂𑀢𑀺 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑁄𑀢𑀺, 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀺𑀢𑁆𑀯𑀸 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑀺𑀢𑁆𑀯𑀸 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑁆𑀯𑀸 𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑀲𑀁𑀳𑀭𑀢𑀺.
+
+1358\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀁 “𑀅𑀢𑁆𑀣𑀺𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀁 “𑀦𑀢𑁆𑀣𑀺𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀲𑁆𑀲 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀲𑁆𑀲 𑀧𑀳𑀸𑀦𑀁 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀧𑀳𑀻𑀦𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀲𑁆𑀲 𑀆𑀬𑀢𑀺𑀁 𑀅𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀩𑁆𑀬𑀸𑀧𑀸𑀤𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀣𑀺𑀦𑀫𑀺𑀤𑁆𑀥𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀉𑀤𑁆𑀥𑀘𑁆𑀘𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀁 “𑀅𑀢𑁆𑀣𑀺𑀲𑁆𑀲 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀁 “𑀦𑀢𑁆𑀣𑀺𑀲𑁆𑀲 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀬 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀬 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀬 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀬 𑀧𑀳𑀸𑀦𑀁 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀧𑀳𑀻𑀦𑀸𑀬 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀬 𑀆𑀬𑀢𑀺𑀁 𑀅𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺.
+
+1359\. 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀅𑀢𑁆𑀣𑀺𑀲𑁆𑀲 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀦𑀢𑁆𑀣𑀺𑀲𑁆𑀲 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀸𑀭𑀺𑀧𑀽𑀭𑀻 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀥𑀫𑁆𑀫𑀯𑀺𑀘𑀬𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀯𑀻𑀭𑀺𑀬𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀧𑀻𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀧𑀲𑁆𑀲𑀤𑁆𑀥𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀲𑀫𑀸𑀥𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀅𑀢𑁆𑀣𑀺𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀦𑀢𑁆𑀣𑀺𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀸𑀭𑀺𑀧𑀽𑀭𑀻 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀢𑀺 𑀪𑀸𑀯𑁂𑀢𑀺 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑁄𑀢𑀺, 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑀺. 𑀲𑁄 𑀢𑀁 𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀆𑀲𑁂𑀯𑀺𑀢𑁆𑀯𑀸 𑀪𑀸𑀯𑁂𑀢𑁆𑀯𑀸 𑀩𑀳𑀼𑀮𑀻𑀓𑀭𑀺𑀢𑁆𑀯𑀸 𑀲𑁆𑀯𑀸𑀯𑀢𑁆𑀣𑀺𑀢𑀁 𑀯𑀯𑀢𑁆𑀣𑀧𑁂𑀢𑁆𑀯𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑀲𑀁𑀳𑀭𑀢𑀺.
+
+1360\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀁 “𑀅𑀢𑁆𑀣𑀺 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀁 “𑀦𑀢𑁆𑀣𑀺 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀲𑁆𑀲 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀲𑁆𑀲 𑀧𑀳𑀸𑀦𑀁 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀧𑀳𑀻𑀦𑀲𑁆𑀲 𑀓𑀸𑀫𑀘𑁆𑀙𑀦𑁆𑀤𑀲𑁆𑀲 𑀆𑀬𑀢𑀺𑀁 𑀅𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀩𑁆𑀬𑀸𑀧𑀸𑀤𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀣𑀺𑀦𑀫𑀺𑀤𑁆𑀥𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀉𑀤𑁆𑀥𑀘𑁆𑀘𑀓𑀼𑀓𑁆𑀓𑀼𑀘𑁆𑀘𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀁 “𑀅𑀢𑁆𑀣𑀺 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀁 “𑀦𑀢𑁆𑀣𑀺 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀬 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀬 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀬 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀬 𑀧𑀳𑀸𑀦𑀁 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀧𑀳𑀻𑀦𑀸𑀬 𑀯𑀺𑀘𑀺𑀓𑀺𑀘𑁆𑀙𑀸𑀬 𑀆𑀬𑀢𑀺𑀁 𑀅𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺.
+
+1361\. 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀅𑀢𑁆𑀣𑀺 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀦𑀢𑁆𑀣𑀺 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀸𑀭𑀺𑀧𑀽𑀭𑀻 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀥𑀫𑁆𑀫𑀯𑀺𑀘𑀬𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀯𑀻𑀭𑀺𑀬𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀧𑀻𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀧𑀲𑁆𑀲𑀤𑁆𑀥𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀲𑀫𑀸𑀥𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁…𑀧𑁂… 𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀅𑀢𑁆𑀣𑀺 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀅𑀲𑀦𑁆𑀢𑀁 𑀯𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀁 “𑀦𑀢𑁆𑀣𑀺 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄”𑀢𑀺 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺, 𑀬𑀣𑀸 𑀘 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀲𑁆𑀲 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑀲𑁆𑀲 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀸𑀭𑀺𑀧𑀽𑀭𑀻 𑀳𑁄𑀢𑀺 𑀢𑀜𑁆𑀘 𑀧𑀚𑀸𑀦𑀸𑀢𑀺. 𑀏𑀯𑀁 𑀪𑀺𑀓𑁆𑀔𑀼 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺 𑀆𑀢𑀸𑀧𑀻 𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄 𑀲𑀢𑀺𑀫𑀸 𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁.
+
+(368.)
+
+1362\. “𑀅𑀦𑀼𑀧𑀲𑁆𑀲𑀻”𑀢𑀺. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀅𑀦𑀼𑀧𑀲𑁆𑀲𑀦𑀸? 𑀬𑀸 𑀧𑀜𑁆𑀜𑀸 𑀧𑀚𑀸𑀦𑀦𑀸…𑀧𑁂… 𑀅𑀫𑁄𑀳𑁄 𑀥𑀫𑁆𑀫𑀯𑀺𑀘𑀬𑁄 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀅𑀦𑀼𑀧𑀲𑁆𑀲𑀦𑀸”. 𑀇𑀫𑀸𑀬 𑀅𑀦𑀼𑀧𑀲𑁆𑀲𑀦𑀸𑀬 𑀉𑀧𑁂𑀢𑁄 𑀳𑁄𑀢𑀺 𑀲𑀫𑀼𑀧𑁂𑀢𑁄 𑀉𑀧𑀸𑀕𑀢𑁄 𑀲𑀫𑀼𑀧𑀸𑀕𑀢𑁄 𑀉𑀧𑀧𑀦𑁆𑀦𑁄 𑀲𑀫𑁆𑀧𑀦𑁆𑀦𑁄 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀅𑀦𑀼𑀧𑀲𑁆𑀲𑀻”𑀢𑀺.
+
+(369.)
+
+1363\. “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺. 𑀇𑀭𑀺𑀬𑀢𑀺 𑀯𑀢𑁆𑀢𑀢𑀺 𑀧𑀸𑀮𑁂𑀢𑀺 𑀬𑀧𑁂𑀢𑀺 𑀬𑀸𑀧𑁂𑀢𑀺 𑀘𑀭𑀢𑀺 𑀯𑀺𑀳𑀭𑀢𑀺. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀳𑀭𑀢𑀻”𑀢𑀺.
+
+(370.)
+
+1364\. “𑀆𑀢𑀸𑀧𑀻”𑀢𑀺. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀆𑀢𑀸𑀧𑁄? 𑀬𑁄 𑀘𑁂𑀢𑀲𑀺𑀓𑁄 𑀯𑀻𑀭𑀺𑀬𑀸𑀭𑀫𑁆𑀪𑁄…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀬𑀸𑀫𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀆𑀢𑀸𑀧𑁄”. 𑀇𑀫𑀺𑀦𑀸 𑀆𑀢𑀸𑀧𑁂𑀦 𑀉𑀧𑁂𑀢𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀆𑀢𑀸𑀧𑀻”𑀢𑀺.
+
+(371.)
+
+1365\. “𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄”𑀢𑀺. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀲𑀫𑁆𑀧𑀚𑀜𑁆𑀜𑀁? 𑀬𑀸 𑀧𑀜𑁆𑀜𑀸 𑀧𑀚𑀸𑀦𑀦𑀸…𑀧𑁂… 𑀅𑀫𑁄𑀳𑁄 𑀥𑀫𑁆𑀫𑀯𑀺𑀘𑀬𑁄 𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀫𑁆𑀧𑀚𑀜𑁆𑀜𑀁”. 𑀇𑀫𑀺𑀦𑀸 𑀲𑀫𑁆𑀧𑀚𑀜𑁆𑀜𑁂𑀦 𑀉𑀧𑁂𑀢𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀫𑁆𑀧𑀚𑀸𑀦𑁄”𑀢𑀺.
+
+(372.)
+
+1366\. “𑀲𑀢𑀺𑀫𑀸”𑀢𑀺. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀲𑀢𑀺? 𑀬𑀸 𑀲𑀢𑀺 𑀅𑀦𑀼𑀲𑁆𑀲𑀢𑀺…𑀧𑁂… 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀢𑀺”. 𑀇𑀫𑀸𑀬 𑀲𑀢𑀺𑀬𑀸 𑀉𑀧𑁂𑀢𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀲𑀫𑀦𑁆𑀦𑀸𑀕𑀢𑁄. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀢𑀺𑀫𑀸”𑀢𑀺.
+
+(373.)
+
+1367\. “𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀦𑁆”𑀢𑀺. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑁄 𑀮𑁄𑀓𑁄? 𑀢𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀮𑁄𑀓𑁄. 𑀧𑀜𑁆𑀘𑀧𑀺 𑀉𑀧𑀸𑀤𑀸𑀦𑀓𑁆𑀔𑀦𑁆𑀥𑀸 𑀮𑁄𑀓𑁄. 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀮𑁄𑀓𑁄”. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀸 𑀅𑀪𑀺𑀚𑁆𑀛𑀸? 𑀬𑁄 𑀭𑀸𑀕𑁄 𑀲𑀸𑀭𑀸𑀕𑁄…𑀧𑁂… 𑀘𑀺𑀢𑁆𑀢𑀲𑁆𑀲 𑀲𑀸𑀭𑀸𑀕𑁄— 𑀅𑀬𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀅𑀪𑀺𑀚𑁆𑀛𑀸”. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁? 𑀬𑀁 𑀘𑁂𑀢𑀲𑀺𑀓𑀁 𑀅𑀲𑀸𑀢𑀁 𑀘𑁂𑀢𑀲𑀺𑀓𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀘𑁂𑀢𑁄𑀲𑀫𑁆𑀨𑀲𑁆𑀲𑀚𑀁 𑀅𑀲𑀸𑀢𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀯𑁂𑀤𑀬𑀺𑀢𑀁 𑀘𑁂𑀢𑁄𑀲𑀫𑁆𑀨𑀲𑁆𑀲𑀚𑀸 𑀅𑀲𑀸𑀢𑀸 𑀤𑀼𑀓𑁆𑀔𑀸 𑀯𑁂𑀤𑀦𑀸— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁”. 𑀇𑀢𑀺 𑀅𑀬𑀜𑁆𑀘 𑀅𑀪𑀺𑀚𑁆𑀛𑀸 𑀇𑀤𑀜𑁆𑀘 𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁 𑀇𑀫𑀫𑁆𑀳𑀺 𑀮𑁄𑀓𑁂 𑀯𑀺𑀦𑀻𑀢𑀸 𑀳𑁄𑀦𑁆𑀢𑀺 𑀧𑀝𑀺𑀯𑀺𑀦𑀻𑀢𑀸 𑀲𑀦𑁆𑀢𑀸 𑀲𑀫𑀺𑀢𑀸 𑀯𑀽𑀧𑀲𑀦𑁆𑀢𑀸 𑀅𑀢𑁆𑀣𑀗𑁆𑀕𑀢𑀸 𑀅𑀩𑁆𑀪𑀢𑁆𑀣𑀗𑁆𑀕𑀢𑀸 𑀅𑀧𑁆𑀧𑀺𑀢𑀸 𑀩𑁆𑀬𑀧𑁆𑀧𑀺𑀢𑀸 𑀲𑁄𑀲𑀺𑀢𑀸 𑀯𑀺𑀲𑁄𑀲𑀺𑀢𑀸 𑀩𑁆𑀬𑀦𑁆𑀢𑀻𑀓𑀢𑀸. 𑀢𑁂𑀦 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀯𑀺𑀦𑁂𑀬𑁆𑀬 𑀮𑁄𑀓𑁂 𑀅𑀪𑀺𑀚𑁆𑀛𑀸𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀦𑁆”𑀢𑀺.
+
+1368\. 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀦𑀸𑀦𑀺𑀤𑁆𑀤𑁂𑀲𑁄. 𑀲𑀼𑀢𑁆𑀢𑀦𑁆𑀢𑀪𑀸𑀚𑀦𑀻𑀬𑀁.
+</TabItem>
+<TabItem label="Interlinear">
 #### Exposition of Observing Phenomena
 
 (367.)
@@ -1213,59 +1165,35 @@ End of the Suttanta classification.
 </TabItem>
 </Tabs>
 
+---
+
 ## 7.2 Abhidhammabhājanīya (Abhidhamma Analysis)
+
+The Abhidhamma Analysis defines `satipaṭṭhāna` exclusively as `sammāsati` (`bojjhaṅga` of `sati`, `maggaṅga`) in **two `lokuttara` classes**—wholesome Path consciousness (374–379) and resultant Fruit consciousness characterised by emptiness (380–385):
+
+```mermaid
+flowchart LR
+    AB["Abhidhamma Satipaṭṭhāna<br/>(Sammāsati in Lokuttara Jhāna)"] --> P["7.2.1 Wholesome Path (374–379)<br/>Body · Vedanā · Mind · Dhammas + Summary"]
+    AB --> F["7.2.2 Resultant Fruit (380–385)<br/>Emptiness (Suññata) · Same 4 Domains + Summary"]
+```
+
+### 7.2.1 Wholesome `Lokuttara` Path Awareness (Units 374–379)
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(374.)
+(374.) **Four Foundations of `Sati`**: observing body in body, `vedanā`s in `vedanā`s, mind in mind, and `dhamma`s in `dhamma`s.
 
-The four foundations of `sati`: here a bhikkhu dwells observing the body in the body, dwells observing `vedanā`s in `vedanā`s, dwells observing the mind in the mind, dwells observing `dhamma`s (phenomena / mental constructions) in `dhamma`s.
+#### (375.–379.) Wholesome `Lokuttara` Path Awareness
 
-(375.)
+In each unit, a bhikkhu develops the **`lokuttara` (beyond the world) `jhāna`**—leading out, leading to dispersal, abandoning speculative `diṭṭhi`s, attaining the first stage, secluded from sense desires, entering the first `jhāna` (painful progress, slow direct knowledge)—and whatever `sati`, recollection, `sammāsati`, `bojjhaṅga` of `sati`, `maggaṅga` included in the path arises at that moment is called **“foundation of `sati`”** *(with remaining `dhamma`s associated with it)*:
 
-And how does a bhikkhu dwell observing the body in the body? Here, at a time when a bhikkhu develops the `lokuttara` (beyond the world) `jhāna` (mental disposition) that is leading out, leading to dispersal, for the abandoning of speculative `diṭṭhi`s (views), for attaining the first stage, quite secluded from sense desires … enters and dwells in the first `jhāna`, which has painful progress and slow direct knowledge, observing the body in the body: whatever at that time is `sati`, recollection, `sammāsati`, the `bojjhaṅga` of `sati`, a `magga` (path) factor included in the path: this is called “foundation of `sati`”. The remaining `dhamma`s are associated with the foundation of `sati`.
-
-(376.)
-
-And how does a bhikkhu dwell observing `vedanā`s in `vedanā`s? Here, at a time when a bhikkhu develops the `lokuttara` `jhāna` that is leading out, leading to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, quite secluded from sense desires … enters and dwells in the first `jhāna`, which has painful progress and slow direct knowledge, observing `vedanā`s in `vedanā`s: whatever at that time is `sati`, recollection, `sammāsati`, the `bojjhaṅga` of `sati`, a `maggaṅga` (path factor) included in the path: this is called “foundation of `sati`”. The remaining `dhamma`s are associated with the foundation of `sati`.
-
-(377.)
-
-And how does a bhikkhu dwell observing the mind in the mind? Here, at a time when a bhikkhu develops the `lokuttara` `jhāna` that is leading out, leading to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, quite secluded from sense desires … enters and dwells in the first `jhāna`, which has painful progress and slow direct knowledge, observing the mind in the mind: whatever at that time is `sati`, recollection, `sammāsati`, the `bojjhaṅga` of `sati`, a `maggaṅga` included in the path: this is called “foundation of `sati`”. The remaining `dhamma`s are associated with the foundation of `sati`.
-
-(378.)
-
-And how does a bhikkhu dwell observing `dhamma`s in `dhamma`s? Here, at a time when a bhikkhu develops the `lokuttara` `jhāna` that is leading out, leading to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, quite secluded from sense desires … enters and dwells in the first `jhāna`, which has painful progress and slow direct knowledge, observing `dhamma`s in `dhamma`s: whatever at that time is `sati`, recollection, `sammāsati`, the `bojjhaṅga` of `sati`, a `maggaṅga` included in the path: this is called “foundation of `sati`”. The remaining `dhamma`s are associated with the foundation of `sati`.
-
-(379.)
-
-Of these, what is the foundation of `sati`? Here, at a time when a bhikkhu develops the `lokuttara` `jhāna` that is leading out, leading to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, quite secluded from sense desires … enters and dwells in the first `jhāna`, which has painful progress and slow direct knowledge, observing `dhamma`s in `dhamma`s: whatever at that time is `sati`, recollection, `sammāsati`, the `bojjhaṅga` of `sati`, a `maggaṅga` included in the path: this is called “foundation of `sati`”. The remaining `dhamma`s are associated with the foundation of `sati`.
-
-(380.)
-
-The four foundations of `sati`: here a bhikkhu dwells observing the body in the body, dwells observing `vedanā`s in `vedanā`s, dwells observing the mind in the mind, dwells observing `dhamma`s in `dhamma`s.
-
-(381.)
-
-And how does a bhikkhu dwell observing the body in the body? Here, at a time when a bhikkhu develops the `lokuttara` `jhāna` that is leading out, leading to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, quite secluded from sense desires … enters and dwells in the first `jhāna`, which has painful progress and slow direct knowledge, at that time there is `phassa` … there is non-distraction. These `dhamma`s are wholesome. As the result of having done and mentally cultivated that very `lokuttara` wholesome `jhāna`, quite secluded from sense desires … he enters and dwells in the first `jhāna`, which has painful progress and slow direct knowledge, of emptiness, observing the body in the body: whatever at that time is `sati`, recollection, `sammāsati`, the `bojjhaṅga` of `sati`, a `maggaṅga` included in the path: this is called “foundation of `sati`”. The remaining `dhamma`s are associated with the foundation of `sati`.
-
-(382.)
-
-And how does a bhikkhu dwell observing `vedanā`s in `vedanā`s? Here, at a time when a bhikkhu develops the `lokuttara` `jhāna` that is leading out, leading to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, quite secluded from sense desires … enters and dwells in the first `jhāna`, which has painful progress and slow direct knowledge, at that time there is `phassa` … there is non-distraction. These `dhamma`s are wholesome. As the result of having done and mentally cultivated that very `lokuttara` wholesome `jhāna`, quite secluded from sense desires … he enters and dwells in the first `jhāna`, which has painful progress and slow direct knowledge, of emptiness, observing `vedanā`s in `vedanā`s: whatever at that time is `sati`, recollection, `sammāsati`, the `bojjhaṅga` of `sati`, a `maggaṅga` included in the path: this is called “foundation of `sati`”. The remaining `dhamma`s are associated with the foundation of `sati`.
-
-(383.)
-
-And how does a bhikkhu dwell observing the mind in the mind? Here, at a time when a bhikkhu develops the `lokuttara` `jhāna` that is leading out, leading to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, quite secluded from sense desires … enters and dwells in the first `jhāna`, which has painful progress and slow direct knowledge, at that time there is `phassa` … there is non-distraction. These `dhamma`s are wholesome. As the result of having done and mentally cultivated that very `lokuttara` wholesome `jhāna`, quite secluded from sense desires … he enters and dwells in the first `jhāna`, which has painful progress and slow direct knowledge, of emptiness, observing the mind in the mind: whatever at that time is `sati`, recollection, `sammāsati`, the `bojjhaṅga` of `sati`, a `maggaṅga` included in the path: this is called “foundation of `sati`”. The remaining `dhamma`s are associated with the foundation of `sati`.
-
-(384.)
-
-And how does a bhikkhu dwell observing `dhamma`s in `dhamma`s? Here, at a time when a bhikkhu develops the `lokuttara` `jhāna` that is leading out, leading to dispersal, for the abandoning of speculative `diṭṭhi`s, for attaining the first stage, quite secluded from sense desires … enters and dwells in the first `jhāna`, which has painful progress and slow direct knowledge, at that time there is `phassa` … there is non-distraction. These `dhamma`s are wholesome. As the result of having done and mentally cultivated that very `lokuttara` wholesome `jhāna`, quite secluded from sense desires … he enters and dwells in the first `jhāna`, which has painful progress and slow direct knowledge, of emptiness, observing `dhamma`s in `dhamma`s: whatever at that time is `sati`, recollection, `sammāsati`, the `bojjhaṅga` of `sati`, a `maggaṅga` included in the path: this is called “foundation of `sati`”. The remaining `dhamma`s are associated with the foundation of `sati`.
-
-(385.)
-
-Of these, what is the foundation of `sati`? Here, on an occasion when a bhikkhu develops the `lokuttara` `jhāna` that leads out, leads to dispersal, for the abandoning of `diṭṭhi`s, for attaining the first stage, secluded from sensual desires… enters and dwells in the first `jhāna`, whose practice is painful and whose direct knowledge is slow—on that occasion there is `phassa`… non-distraction. These `dhamma`s are wholesome. Because that very `lokuttara` wholesome `jhāna` has been done and mentally cultivated, as a result, secluded from sensual desires… entering and dwelling in the first `jhāna`, whose practice is painful and whose direct knowledge is slow, characterised by emptiness—whatever `sati`, recollection, `sammāsati`, `bojjhaṅga` of `sati`, `maggaṅga`, included in the path there is on that occasion, this is called “a foundation of `sati`”. The remaining `dhamma`s are associated with the foundation of `sati`.
-
-The Abhidhamma analysis section.
+| Unit | Domain of Observation in `Lokuttara` Path Consciousness |
+| :--- | :--- |
+| **(375.)** | Observing the **body** in the body |
+| **(376.)** | Observing **`vedanā`s** in `vedanā`s |
+| **(377.)** | Observing the **mind** in the mind |
+| **(378.)** | Observing **`dhamma`s** in `dhamma`s |
+| **(379.)** | Summary definition of **“foundation of `sati`”** *(observing `dhamma`s in `dhamma`s in the first `lokuttara` `jhāna`)* |
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (374.)
@@ -1291,32 +1219,6 @@ The Abhidhamma analysis section.
 (379.)
 
 1374\. Tattha katamaṁ satipaṭṭhānaṁ? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ dhammesu dhammānupassī, yā tasmiṁ samaye sati anussati sammāsati satisambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— idaṁ vuccati “satipaṭṭhānaṁ”. Avasesā dhammā satipaṭṭhānasampayuttā.
-
-(380.)
-
-1375\. Cattāro satipaṭṭhānā— idha bhikkhu kāye kāyānupassī viharati, vedanāsu vedanānupassī viharati, citte cittānupassī viharati, dhammesu dhammānupassī viharati.
-
-(381.)
-
-1376\. Kathañca bhikkhu kāye kāyānupassī viharati? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ suññataṁ kāye kāyānupassī, yā tasmiṁ samaye sati anussati sammāsati satisambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— idaṁ vuccati “satipaṭṭhānaṁ”. Avasesā dhammā satipaṭṭhānasampayuttā.
-
-(382.)
-
-1377\. Kathañca bhikkhu vedanāsu vedanānupassī viharati? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ suññataṁ vedanāsu vedanānupassī, yā tasmiṁ samaye sati anussati sammāsati satisambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— idaṁ vuccati “satipaṭṭhānaṁ”. Avasesā dhammā satipaṭṭhānasampayuttā.
-
-(383.)
-
-1378\. Kathañca bhikkhu citte cittānupassī viharati? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ suññataṁ citte cittānupassī, yā tasmiṁ samaye sati anussati sammāsati satisambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— idaṁ vuccati “satipaṭṭhānaṁ”. Avasesā dhammā satipaṭṭhānasampayuttā.
-
-(384.)
-
-1379\. Kathañca bhikkhu dhammesu dhammānupassī viharati? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ suññataṁ dhammesu dhammānupassī, yā tasmiṁ samaye sati anussati sammāsati satisambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— idaṁ vuccati “satipaṭṭhānaṁ”. Avasesā dhammā satipaṭṭhānasampayuttā.
-
-(385.)
-
-1380\. Tattha katamaṁ satipaṭṭhānaṁ? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ suññataṁ, yā tasmiṁ samaye sati anussati sammāsati satisambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— idaṁ vuccati “satipaṭṭhānaṁ”. Avasesā dhammā satipaṭṭhānasampayuttā.
-
-1381\. Abhidhammabhājanīyaṁ.
 </TabItem>
 <TabItem label="Pāḷi (Brahmi)">
 (374.)
@@ -1342,32 +1244,6 @@ The Abhidhamma analysis section.
 (379.)
 
 1374\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀁? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀲𑀢𑀺 𑀅𑀦𑀼𑀲𑁆𑀲𑀢𑀺 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀁 𑀫𑀕𑁆𑀕𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀁— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-(380.)
-
-1375\. 𑀘𑀢𑁆𑀢𑀸𑀭𑁄 𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀸— 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀓𑀸𑀬𑁂 𑀓𑀸𑀬𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺, 𑀯𑁂𑀤𑀦𑀸𑀲𑀼 𑀯𑁂𑀤𑀦𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺, 𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺, 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺.
-
-(381.)
-
-1376\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀓𑀸𑀬𑁂 𑀓𑀸𑀬𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀛𑀸𑀦𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀪𑀸𑀯𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁 𑀲𑀼𑀜𑁆𑀜𑀢𑀁 𑀓𑀸𑀬𑁂 𑀓𑀸𑀬𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀲𑀢𑀺 𑀅𑀦𑀼𑀲𑁆𑀲𑀢𑀺 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀁 𑀫𑀕𑁆𑀕𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀁— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-(382.)
-
-1377\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀯𑁂𑀤𑀦𑀸𑀲𑀼 𑀯𑁂𑀤𑀦𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀛𑀸𑀦𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀪𑀸𑀯𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁 𑀲𑀼𑀜𑁆𑀜𑀢𑀁 𑀯𑁂𑀤𑀦𑀸𑀲𑀼 𑀯𑁂𑀤𑀦𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀲𑀢𑀺 𑀅𑀦𑀼𑀲𑁆𑀲𑀢𑀺 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀁 𑀫𑀕𑁆𑀕𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀁— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-(383.)
-
-1378\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀛𑀸𑀦𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀪𑀸𑀯𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁 𑀲𑀼𑀜𑁆𑀜𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀲𑀢𑀺 𑀅𑀦𑀼𑀲𑁆𑀲𑀢𑀺 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀁 𑀫𑀕𑁆𑀕𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀁— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-(384.)
-
-1379\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀛𑀸𑀦𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀪𑀸𑀯𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁 𑀲𑀼𑀜𑁆𑀜𑀢𑀁 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀲𑀢𑀺 𑀅𑀦𑀼𑀲𑁆𑀲𑀢𑀺 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀁 𑀫𑀕𑁆𑀕𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀁— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-(385.)
-
-1380\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀁? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀛𑀸𑀦𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀪𑀸𑀯𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁 𑀲𑀼𑀜𑁆𑀜𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀲𑀢𑀺 𑀅𑀦𑀼𑀲𑁆𑀲𑀢𑀺 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀁 𑀫𑀕𑁆𑀕𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀁— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-1381\. 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀪𑀸𑀚𑀦𑀻𑀬𑀁.
 </TabItem>
 <TabItem label="Interlinear">
 (374.)
@@ -1461,7 +1337,84 @@ Here, at a time when a bhikkhu develops the `lokuttara` `jhāna` that is leading
 🚹⨂①(avasesa) 🚹⨂①(dhamma) 🚻⨂⑥(satipaṭṭha) 🚻⨂①🔽(ta)(sampayutta)  
 remaining | phenomenon | for satipaṭṭhāna in doggerel verse | associated  
 The remaining `dhamma`s are associated with the foundation of `sati`.
+</TabItem>
+</Tabs>
 
+### 7.2.2 Resultant `Lokuttara` Fruit Awareness (Units 380–385)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+(380.) **Four Foundations of `Sati`**: observing body in body, `vedanā`s in `vedanā`s, mind in mind, and `dhamma`s in `dhamma`s.
+
+#### (381.–385.) Resultant `Lokuttara` Fruit Awareness *(Characterised by Emptiness)*
+
+In each unit, after developing that wholesome `lokuttara` `jhāna` (`phassa` … non-distraction), **as the result (`vipāka`) of having done and cultivated it**, the bhikkhu enters and dwells in the first `lokuttara` resultant `jhāna` **of emptiness (`suññata`)**, where `sati`, recollection, `sammāsati`, `bojjhaṅga` of `sati`, `maggaṅga` is called **“foundation of `sati`”** *(with remaining `dhamma`s associated with it)*:
+
+| Unit | Domain of Observation in `Lokuttara` Fruit Consciousness |
+| :--- | :--- |
+| **(381.)** | Observing the **body** in the body *(resultant, emptiness)* |
+| **(382.)** | Observing **`vedanā`s** in `vedanā`s *(resultant, emptiness)* |
+| **(383.)** | Observing the **mind** in the mind *(resultant, emptiness)* |
+| **(384.)** | Observing **`dhamma`s** in `dhamma`s *(resultant, emptiness)* |
+| **(385.)** | Summary definition of **“foundation of `sati`”** in resultant `lokuttara` emptiness `jhāna` |
+
+*The Abhidhamma analysis section.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+(380.)
+
+1375\. Cattāro satipaṭṭhānā— idha bhikkhu kāye kāyānupassī viharati, vedanāsu vedanānupassī viharati, citte cittānupassī viharati, dhammesu dhammānupassī viharati.
+
+(381.)
+
+1376\. Kathañca bhikkhu kāye kāyānupassī viharati? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ suññataṁ kāye kāyānupassī, yā tasmiṁ samaye sati anussati sammāsati satisambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— idaṁ vuccati “satipaṭṭhānaṁ”. Avasesā dhammā satipaṭṭhānasampayuttā.
+
+(382.)
+
+1377\. Kathañca bhikkhu vedanāsu vedanānupassī viharati? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ suññataṁ vedanāsu vedanānupassī, yā tasmiṁ samaye sati anussati sammāsati satisambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— idaṁ vuccati “satipaṭṭhānaṁ”. Avasesā dhammā satipaṭṭhānasampayuttā.
+
+(383.)
+
+1378\. Kathañca bhikkhu citte cittānupassī viharati? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ suññataṁ citte cittānupassī, yā tasmiṁ samaye sati anussati sammāsati satisambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— idaṁ vuccati “satipaṭṭhānaṁ”. Avasesā dhammā satipaṭṭhānasampayuttā.
+
+(384.)
+
+1379\. Kathañca bhikkhu dhammesu dhammānupassī viharati? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ suññataṁ dhammesu dhammānupassī, yā tasmiṁ samaye sati anussati sammāsati satisambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— idaṁ vuccati “satipaṭṭhānaṁ”. Avasesā dhammā satipaṭṭhānasampayuttā.
+
+(385.)
+
+1380\. Tattha katamaṁ satipaṭṭhānaṁ? Idha bhikkhu yasmiṁ samaye lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṁ vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ suññataṁ, yā tasmiṁ samaye sati anussati sammāsati satisambojjhaṅgo maggaṅgaṁ maggapariyāpannaṁ— idaṁ vuccati “satipaṭṭhānaṁ”. Avasesā dhammā satipaṭṭhānasampayuttā.
+
+1381\. Abhidhammabhājanīyaṁ.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+(380.)
+
+1375\. 𑀘𑀢𑁆𑀢𑀸𑀭𑁄 𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀸— 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀓𑀸𑀬𑁂 𑀓𑀸𑀬𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺, 𑀯𑁂𑀤𑀦𑀸𑀲𑀼 𑀯𑁂𑀤𑀦𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺, 𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺, 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺.
+
+(381.)
+
+1376\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀓𑀸𑀬𑁂 𑀓𑀸𑀬𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀛𑀸𑀦𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀪𑀸𑀯𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁 𑀲𑀼𑀜𑁆𑀜𑀢𑀁 𑀓𑀸𑀬𑁂 𑀓𑀸𑀬𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀲𑀢𑀺 𑀅𑀦𑀼𑀲𑁆𑀲𑀢𑀺 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀁 𑀫𑀕𑁆𑀕𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀁— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+
+(382.)
+
+1377\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀯𑁂𑀤𑀦𑀸𑀲𑀼 𑀯𑁂𑀤𑀦𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀛𑀸𑀦𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀪𑀸𑀯𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁 𑀲𑀼𑀜𑁆𑀜𑀢𑀁 𑀯𑁂𑀤𑀦𑀸𑀲𑀼 𑀯𑁂𑀤𑀦𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀲𑀢𑀺 𑀅𑀦𑀼𑀲𑁆𑀲𑀢𑀺 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀁 𑀫𑀕𑁆𑀕𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀁— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+
+(383.)
+
+1378\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀛𑀸𑀦𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀪𑀸𑀯𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁 𑀲𑀼𑀜𑁆𑀜𑀢𑀁 𑀘𑀺𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀲𑀢𑀺 𑀅𑀦𑀼𑀲𑁆𑀲𑀢𑀺 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀁 𑀫𑀕𑁆𑀕𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀁— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+
+(384.)
+
+1379\. 𑀓𑀣𑀜𑁆𑀘 𑀪𑀺𑀓𑁆𑀔𑀼 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻 𑀯𑀺𑀳𑀭𑀢𑀺? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀛𑀸𑀦𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀪𑀸𑀯𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁 𑀲𑀼𑀜𑁆𑀜𑀢𑀁 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀻, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀲𑀢𑀺 𑀅𑀦𑀼𑀲𑁆𑀲𑀢𑀺 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀁 𑀫𑀕𑁆𑀕𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀁— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+
+(385.)
+
+1380\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀁? 𑀇𑀥 𑀪𑀺𑀓𑁆𑀔𑀼 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀓𑀼𑀲𑀮𑀸. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀲𑁆𑀲 𑀓𑀼𑀲𑀮𑀲𑁆𑀲 𑀛𑀸𑀦𑀲𑁆𑀲 𑀓𑀢𑀢𑁆𑀢𑀸 𑀪𑀸𑀯𑀺𑀢𑀢𑁆𑀢𑀸 𑀯𑀺𑀧𑀸𑀓𑀁 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁 𑀲𑀼𑀜𑁆𑀜𑀢𑀁, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀲𑀢𑀺 𑀅𑀦𑀼𑀲𑁆𑀲𑀢𑀺 𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺 𑀲𑀢𑀺𑀲𑀫𑁆𑀩𑁄𑀚𑁆𑀛𑀗𑁆𑀕𑁄 𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀁 𑀫𑀕𑁆𑀕𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀁— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+
+1381\. 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀪𑀸𑀚𑀦𑀻𑀬𑀁.
+</TabItem>
+<TabItem label="Interlinear">
 (380.)
 
 41.1 Cattāro satipaṭṭhānā— idha bhikkhu kāye kāyānupassī viharati, vedanāsu vedanānupassī viharati, citte cittānupassī viharati, dhammesu dhammānupassī viharati.  
@@ -1611,37 +1564,50 @@ The Abhidhamma analysis section.
 </TabItem>
 </Tabs>
 
+---
+
 ## 7.3 Pañhāpucchaka (Questioning)
+
+### 7.3.1 Tika — The Four Establishments Across All 22 Triads (Units 386–388)
+
+Because all four establishments resolve to the single `cetasika` `sammāsati` across `lokuttara` Path and Fruit consciousnesses, all four behave **identically** across every triad and dyad:
+
+```mermaid
+flowchart LR
+    T22["22 Triads (388)<br/>All 4 Identical"] --> PF["Path + Fruit Span<br/>Wholesome/Indeterminate · Result/Result-Nature<br/>Dispersal/Neither · Learner/Beyond Learning<br/>Fixed/Unfixed · Arisen/Unarisen/Bound"]
+    T22 --> FX["Fixed Lokuttara Core<br/>Appamāṇa · Superior · External Object (Nibbāna)<br/>N/A Object Time · Free from Defilements"]
+```
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(386.)
+(386.) Four foundations of `sati`: observing body in body, `vedanā`s in `vedanā`s, mind in mind, and `dhamma`s in `dhamma`s—ardent, clearly comprehending, aware, having removed longing and `domanassa` regarding the world.
 
-Four foundations of `sati`—here, a bhikkhu dwells observing the body in the body, ardent, clearly comprehending, aware, having removed longing and `domanassa` regarding the world; dwells observing `vedanā`s in `vedanā`s, ardent, clearly comprehending, aware, having removed longing and `domanassa` regarding the world; dwells observing the mind in the mind, ardent, clearly comprehending, aware, having removed longing and `domanassa` regarding the world; dwells observing `dhamma`s (phenomena / mental constructions) in `dhamma`s, ardent, clearly comprehending, aware, having removed longing and `domanassa` regarding the world.
+(387.) **Opening Question**: Of the four foundations of `sati`, how many are wholesome, how many unwholesome, how many indeterminate … how many with conflict, how many free from conflict?
 
-(387.)
+#### (388.) Complete 22-Triad Classification *(Uniform Across All Four Foundations)*
 
-Of the four foundations of `sati`, how many are wholesome, how many are unwholesome, how many are indeterminate… how many are with conflict, how many are free from conflict?
+*Abbreviation: **N/A** = `na vattabba` (“indeterminable as”).*
 
-#### Triads
-
-(388.)
-
-They may be wholesome or may be indeterminate…. They may be associated with pleasant `vedanā` or may be associated with neither-suffering-nor-pleasant `vedanā`. They may be resultant or may be of a nature to have a result. They are neither fuelled nor liable to `upādāna`. They are not mentally corrupted and not subject to mental corruption. They may be with directed thought and sustained thought, may be without directed thought and with only sustained thought, or may be without directed thought and without sustained thought. They may be accompanied by joy, may be accompanied by pleasantness, or may be accompanied by `upekkhā`. They are to be abandoned neither by seeing nor by `bhāvanā`. They have roots to be abandoned neither by seeing nor by `bhāvanā`. They may lead to dispersal or may lead neither to accumulation nor to dispersal. They may belong to a learner or may belong to one beyond learning. They are `appamāṇa` (measureless). They have an `appamāṇa` object. They are superior. They may be fixed in rightness or may be unfixed. They do not have the `magga` as object; they may have the `magga` as root, may have the `magga` as dominant, or may be indeterminable as “having the `magga` as root” or as “having the `magga` as dominant”. They may be arisen, may be unarisen, or may be bound to arise. They may be past, may be future, or may be present. They are indeterminable as “having a past object”, as “having a future object”, or as “having a present object”. They may be `atta` (self), may be external, or may be both self and external. They have an external object. They are invisible and non-resistant.
-
-#### Dyads
-
-(389.)
-
-They are not roots. They have a root. They are associated with roots. They are not to be described as both roots and having a root; they have a root yet are not roots. They are not to be described as both roots and associated with roots; they are associated with roots yet are not roots. They are not roots yet have a root.
-
-They are with a cause. They are `saṅkhata` (mental construction). They are invisible. They are non-resistant. They are non-form. They are `lokuttara` (beyond the world). They are cognisable by some, not cognisable by others. They are not mental `āsava`s (defilements). They are free from mental defilements. They are dissociated from mental defilements. They are indeterminable as “both mental defilements and subject to mental defilements” or as “subject to mental defilements yet not mental defilements”. They are indeterminable as “both mental defilements and associated with mental defilements” or as “associated with mental defilements yet not mental defilements”. They are dissociated from mental defilements. They are free from mental defilements. They are not `saññojana`s (bonds)… not ties… not `ogha`s (floods)… not `yoga`s (yokes)… not `nīvaraṇa`s (hindrances)… not `parāmāsa`s (misapprehensions)… they have an object. They are not mind. They are `cetasika`s. They are associated with mind. They are conjoined with mind. They are originated by mind. They co-exist with mind. They revolve in accordance with mind. They are conjoined with and originated by mind. They are conjoined with, originated by, and co-existing with mind. They are conjoined with, originated by, and revolving in accordance with mind. They are external. They are not derived. They are not fuelled. They are not `upādāna`… not mental corruptions… not to be abandoned by seeing, not to be abandoned by `bhāvanā`. They do not have roots to be abandoned by seeing. They do not have roots to be abandoned by `bhāvanā`.
-
-They may be with directed thought or may be without directed thought. They may be with sustained thought or may be without sustained thought. They may be accompanied by joy or may be without joy. They may be accompanied by joy or may not be accompanied by joy. They may be accompanied by pleasantness or may not be accompanied by pleasantness. They may be accompanied by `upekkhā` or may not be accompanied by `upekkhā`. They are not of the sense sphere. They are not of the `rūpa` (form) sphere. They are not of the formless sphere. They are unincluded. They may be leading out or may not be leading out. They may be fixed or may be unfixed. They are unsurpassed. They are free from conflict.
-
-The catechism section.
-
-The Analysis of Foundations of `sati` is concluded.
+| # | Triad (`Tika`) | Classification of All Four `Satipaṭṭhāna`s *(Path + Fruit)* |
+| ---: | :--- | :--- |
+| **1** | `Kusala` | Wholesome *(Path)* or indeterminate *(Fruit)* |
+| **2** | `Vedanā` | Associated with pleasant or neither-suffering-nor-pleasant `vedanā` |
+| **3** | `Vipāka` | Resultant *(Fruit)* or of a nature to have a result *(Path)* |
+| **4** | `Upādinna` | Neither fuelled nor liable to `upādāna` |
+| **5** | `Saṁkiliṭṭha` | Not mentally corrupted and not subject to mental corruption |
+| **6** | `Vitakka` | With directed & sustained, sustained only, or without both |
+| **7** | `Pīti` | Accompanied by joy, pleasantness, or `upekkhā` |
+| **8–9** | `Dassana` & `Dassanahetuka` | Abandoned (and roots abandoned) neither by seeing nor `bhāvanā` |
+| **10** | `Ācayagāmi` | Lead to dispersal *(Path)* or neither accumulation nor dispersal *(Fruit)* |
+| **11** | `Sekkha` | Belong to a learner *(4 Paths + 3 Fruits)* or one beyond learning *(Arahant Fruit)* |
+| **12–14** | `Paritta`, `Parittārammaṇa`, `Hīna` | `Appamāṇa` (measureless) · `appamāṇa` object · superior |
+| **15** | `Micchatta` | Fixed in rightness *(Path)* or unfixed *(Fruit)* |
+| **16** | `Maggārammaṇa` | Not `magga` as object; may have `magga` as root, `magga` as dominant, or **N/A** (root/dominant) |
+| **17** | `Uppanna` | Arisen, unarisen, or bound to arise *(Fruit is bound to arise after Path)* |
+| **18** | `Atīta` | Past, future, or present |
+| **19** | `Atītārammaṇa` | **N/A** (past, future, or present object — object is `nibbāna`, outside time) |
+| **20–21** | `Ajjhatta` & `Ajjhattārammaṇa` | Self, external, or both · **external object** (`nibbāna`) |
+| **22** | `Sanidassana` | Invisible and non-resistant |
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (386.)
@@ -1657,20 +1623,6 @@ The Analysis of Foundations of `sati` is concluded.
 (388.)
 
 1384\. Siyā kusalā, siyā abyākatā…pe… . Siyā sukhāya vedanāya sampayuttā, siyā adukkhamasukhāya vedanāya sampayuttā. Siyā vipākā siyā vipākadhammadhammā. Anupādinnaanupādāniyā. Asaṁkiliṭṭhaasaṁkilesikā. Siyā savitakkasavicārā, siyā avitakkavicāramattā, siyā avitakkaavicārā. Siyā pītisahagatā, siyā sukhasahagatā, siyā upekkhāsahagatā. Neva dassanena na bhāvanāya pahātabbā. Neva dassanena na bhāvanāya pahātabbahetukā. Siyā apacayagāmino, siyā nevācayagāmināpacayagāmino. Siyā sekkhā, siyā asekkhā. Appamāṇā. Appamāṇārammaṇā. Paṇītā. Siyā sammattaniyatā, siyā aniyatā. Na maggārammaṇā, siyā maggahetukā, siyā maggādhipatino, siyā na vattabbā “maggahetukā”tipi, “maggādhipatino”tipi. Siyā uppannā, siyā anuppannā, siyā uppādino. Siyā atītā, siyā anāgatā, siyā paccuppannā. Na vattabbā “atītārammaṇā”tipi, “anāgatārammaṇā”tipi, “paccuppannārammaṇā”tipi. Siyā ajjhattā, siyā bahiddhā, siyā ajjhattabahiddhā. Bahiddhārammaṇā. Anidassanaappaṭighā.
-
-#### 7.3.2 Duka
-
-(389.)
-
-1385\. Na hetū. Sahetukā. Hetusampayuttā. Na vattabbā hetū ceva sahetukā cāti, sahetukā ceva na ca hetū. Na vattabbā hetū ceva hetusampayuttā cāti, hetusampayuttā ceva na ca hetū. Na hetū sahetukā.
-
-1386\. Sappaccayā. Saṅkhatā. Anidassanā. Appaṭighā. Arūpā. Lokuttarā. Kenaci viññeyyā, kenaci na viññeyyā. No āsavā. Anāsavā. Āsavavippayuttā. Na vattabbā “āsavā ceva sāsavā cā”tipi, “sāsavā ceva no ca āsavā”tipi. Na vattabbā “āsavā ceva āsavasampayuttā cā”tipi, “āsavasampayuttā ceva no ca āsavā”tipi. Āsavavippayuttā. Anāsavā. No saṁyojanā…pe… no ganthā…pe… no oghā…pe… no yogā…pe… no nīvaraṇā…pe… no parāmāsā…pe… sārammaṇā. No cittā. Cetasikā. Cittasampayuttā. Cittasaṁsaṭṭhā. Cittasamuṭṭhānā. Cittasahabhuno. Cittānuparivattino. Cittasaṁsaṭṭhasamuṭṭhānā. Cittasaṁsaṭṭhasamuṭṭhānasahabhuno. Cittasaṁsaṭṭhasamuṭṭhānānuparivattino. Bāhirā. No upādā. Anupādinnā. No upādānā…pe… no kilesā…pe… na dassanena pahātabbā, na bhāvanāya pahātabbā. Na dassanena pahātabbahetukā. Na bhāvanāya pahātabbahetukā.
-
-1387\. Siyā savitakkā, siyā avitakkā. Siyā savicārā, siyā avicārā. Siyā sappītikā, siyā appītikā. Siyā pītisahagatā, siyā na pītisahagatā. Siyā sukhasahagatā, siyā na sukhasahagatā. Siyā upekkhāsahagatā, siyā na upekkhāsahagatā. Na kāmāvacarā. Na rūpāvacarā. Na arūpāvacarā. Apariyāpannā. Siyā niyyānikā, siyā aniyyānikā. Siyā niyatā, siyā aniyatā. Anuttarā. Araṇāti.
-
-1388\. Pañhāpucchakaṁ.
-
-1389\. Satipaṭṭhānavibhaṅgo niṭṭhito.
 </TabItem>
 <TabItem label="Pāḷi (Brahmi)">
 (386.)
@@ -1686,20 +1638,6 @@ The Analysis of Foundations of `sati` is concluded.
 (388.)
 
 1384\. 𑀲𑀺𑀬𑀸 𑀓𑀼𑀲𑀮𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀩𑁆𑀬𑀸𑀓𑀢𑀸…𑀧𑁂… . 𑀲𑀺𑀬𑀸 𑀲𑀼𑀔𑀸𑀬 𑀯𑁂𑀤𑀦𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀤𑀼𑀓𑁆𑀔𑀫𑀲𑀼𑀔𑀸𑀬 𑀯𑁂𑀤𑀦𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀲𑀺𑀬𑀸 𑀯𑀺𑀧𑀸𑀓𑀸 𑀲𑀺𑀬𑀸 𑀯𑀺𑀧𑀸𑀓𑀥𑀫𑁆𑀫𑀥𑀫𑁆𑀫𑀸. 𑀅𑀦𑀼𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀅𑀦𑀼𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸. 𑀅𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀅𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸. 𑀲𑀺𑀬𑀸 𑀲𑀯𑀺𑀢𑀓𑁆𑀓𑀲𑀯𑀺𑀘𑀸𑀭𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑀯𑀺𑀘𑀸𑀭𑀫𑀢𑁆𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑀅𑀯𑀺𑀘𑀸𑀭𑀸. 𑀲𑀺𑀬𑀸 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸. 𑀦𑁂𑀯 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸. 𑀦𑁂𑀯 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸. 𑀲𑀺𑀬𑀸 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀦𑁄, 𑀲𑀺𑀬𑀸 𑀦𑁂𑀯𑀸𑀘𑀬𑀕𑀸𑀫𑀺𑀦𑀸𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀦𑁄. 𑀲𑀺𑀬𑀸 𑀲𑁂𑀓𑁆𑀔𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀲𑁂𑀓𑁆𑀔𑀸. 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀸. 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀸𑀭𑀫𑁆𑀫𑀡𑀸. 𑀧𑀡𑀻𑀢𑀸. 𑀲𑀺𑀬𑀸 𑀲𑀫𑁆𑀫𑀢𑁆𑀢𑀦𑀺𑀬𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀺𑀬𑀢𑀸. 𑀦 𑀫𑀕𑁆𑀕𑀸𑀭𑀫𑁆𑀫𑀡𑀸, 𑀲𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀳𑁂𑀢𑀼𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀸𑀥𑀺𑀧𑀢𑀺𑀦𑁄, 𑀲𑀺𑀬𑀸 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀫𑀕𑁆𑀕𑀳𑁂𑀢𑀼𑀓𑀸”𑀢𑀺𑀧𑀺, “𑀫𑀕𑁆𑀕𑀸𑀥𑀺𑀧𑀢𑀺𑀦𑁄”𑀢𑀺𑀧𑀺. 𑀲𑀺𑀬𑀸 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸, 𑀲𑀺𑀬𑀸 𑀉𑀧𑁆𑀧𑀸𑀤𑀺𑀦𑁄. 𑀲𑀺𑀬𑀸 𑀅𑀢𑀻𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀸𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸. 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀅𑀢𑀻𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸”𑀢𑀺𑀧𑀺, “𑀅𑀦𑀸𑀕𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸”𑀢𑀺𑀧𑀺, “𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑀸”𑀢𑀺𑀧𑀺. 𑀲𑀺𑀬𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀩𑀳𑀺𑀤𑁆𑀥𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸. 𑀩𑀳𑀺𑀤𑁆𑀥𑀸𑀭𑀫𑁆𑀫𑀡𑀸. 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀅𑀧𑁆𑀧𑀝𑀺𑀖𑀸.
-
-#### 7.3.2 𑀤𑀼𑀓
-
-(389.)
-
-1385\. 𑀦 𑀳𑁂𑀢𑀽. 𑀲𑀳𑁂𑀢𑀼𑀓𑀸. 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑀸𑀢𑀺, 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽. 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸𑀢𑀺, 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽. 𑀦 𑀳𑁂𑀢𑀽 𑀲𑀳𑁂𑀢𑀼𑀓𑀸.
-
-1386\. 𑀲𑀧𑁆𑀧𑀘𑁆𑀘𑀬𑀸. 𑀲𑀗𑁆𑀔𑀢𑀸. 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀸. 𑀅𑀧𑁆𑀧𑀝𑀺𑀖𑀸. 𑀅𑀭𑀽𑀧𑀸. 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀸. 𑀓𑁂𑀦𑀘𑀺 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸, 𑀓𑁂𑀦𑀘𑀺 𑀦 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸. 𑀦𑁄 𑀆𑀲𑀯𑀸. 𑀅𑀦𑀸𑀲𑀯𑀸. 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀲𑀸𑀲𑀯𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀲𑀸𑀲𑀯𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸”𑀢𑀺𑀧𑀺. 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸”𑀢𑀺𑀧𑀺. 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀅𑀦𑀸𑀲𑀯𑀸. 𑀦𑁄 𑀲𑀁𑀬𑁄𑀚𑀦𑀸…𑀧𑁂… 𑀦𑁄 𑀕𑀦𑁆𑀣𑀸…𑀧𑁂… 𑀦𑁄 𑀑𑀖𑀸…𑀧𑁂… 𑀦𑁄 𑀬𑁄𑀕𑀸…𑀧𑁂… 𑀦𑁄 𑀦𑀻𑀯𑀭𑀡𑀸…𑀧𑁂… 𑀦𑁄 𑀧𑀭𑀸𑀫𑀸𑀲𑀸…𑀧𑁂… 𑀲𑀸𑀭𑀫𑁆𑀫𑀡𑀸. 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀸. 𑀘𑁂𑀢𑀲𑀺𑀓𑀸. 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀸. 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸. 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀼𑀦𑁄. 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀼𑀦𑁄. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄. 𑀩𑀸𑀳𑀺𑀭𑀸. 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸. 𑀅𑀦𑀼𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸. 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸𑀦𑀸…𑀧𑁂… 𑀦𑁄 𑀓𑀺𑀮𑁂𑀲𑀸…𑀧𑁂… 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸, 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸. 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸. 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸.
-
-1387\. 𑀲𑀺𑀬𑀸 𑀲𑀯𑀺𑀢𑀓𑁆𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑀸. 𑀲𑀺𑀬𑀸 𑀲𑀯𑀺𑀘𑀸𑀭𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀯𑀺𑀘𑀸𑀭𑀸. 𑀲𑀺𑀬𑀸 𑀲𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸. 𑀲𑀺𑀬𑀸 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸. 𑀲𑀺𑀬𑀸 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸. 𑀲𑀺𑀬𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸. 𑀦 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸. 𑀦 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸. 𑀦 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸. 𑀅𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸. 𑀲𑀺𑀬𑀸 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸. 𑀲𑀺𑀬𑀸 𑀦𑀺𑀬𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀺𑀬𑀢𑀸. 𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀸. 𑀅𑀭𑀡𑀸𑀢𑀺.
-
-1388\. 𑀧𑀜𑁆𑀳𑀸𑀧𑀼𑀘𑁆𑀙𑀓𑀁.
-
-1389\. 𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀯𑀺𑀪𑀗𑁆𑀕𑁄 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑁄.
 </TabItem>
 <TabItem label="Interlinear">
 (386.)
@@ -1829,7 +1767,66 @@ They have an external object.
 🚹⨂①🆎(anidassana+appaṭigha)  
 invisible and intangible  
 They are invisible and non-resistant.
+</TabItem>
+</Tabs>
 
+### 7.3.2 Duka — The Four Establishments Across All 100 Dyads (Unit 389)
+
+```mermaid
+flowchart LR
+    D100["100 Dyads (389)"] --> C["Fixed Profile (92 Dyads)<br/>Not Root yet With Roots · Lokuttara Cetasika<br/>Free from All Defilement Clusters · Unsurpassed"]
+    D100 --> V["Variable Profile (8 Dyads)<br/>6 Jhāna-Factor Dyads + Leading Out + Fixed"]
+```
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+#### (389.) Complete 100-Dyad Classification *(Uniform Across All Four Foundations)*
+
+*Abbreviation: **N/A** = `na vattabba` (“not to be described / indeterminable as”).*
+
+| Dyad Cluster | Classification of All Four `Satipaṭṭhāna`s |
+| :--- | :--- |
+| **1. `Hetugocchaka`** *(6 dyads)* | Not roots · have a root · associated with roots · **N/A** (both root & having root), have a root yet not roots · **N/A** (both root & assoc.), associated yet not roots · not roots yet have a root |
+| **2. `Cūḷantaraduka`** *(7 dyads)* | With a cause · `saṅkhata` · invisible · non-resistant · non-form · **`lokuttara`** · cognisable by some, not by others |
+| **3–9. `Āsava` through `Parāmāsa`** *(41 dyads)* | Not `āsava`s · free from `āsava`s · dissociated · **N/A** (both & subject / subject & not) · **N/A** (both & assoc. / assoc. & not) · dissociated & free from `āsava`s. Identical for `saññojana`s, ties, `ogha`s, `yoga`s, `nīvaraṇa`s, and `parāmāsa`s |
+| **10. `Mahantaraduka`** *(14 dyads)* | With object · not mind · **`cetasika`s** · associated, conjoined, originated, co-existing, revolving with mind, & all 3 compound mind dyads · external · not derived · not fuelled |
+| **11–12. `Upādāna` & `Kilesa`** *(14 dyads)* | Not `upādāna` … not mental corruptions *(same free-from-defilement pattern)* |
+| **13. `Piṭṭhiduka` — Fixed (10 dyads)** | Not abandoned by seeing/`bhāvanā` & no roots so abandoned (×4) · not sense-, form-, or formless-sphere (×3) · unincluded · unsurpassed · free from conflict |
+| **13. `Piṭṭhiduka` — Variable (8 dyads)** | May be with or without directed thought, sustained thought, joy · may be accompanied or not by joy, pleasantness, `upekkhā` · may be leading out *(Path)* or not *(Fruit)* · may be fixed *(Path)* or unfixed *(Fruit)* |
+
+*The catechism section. The Analysis of Foundations of `sati` is concluded.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### 7.3.2 Duka
+
+(389.)
+
+1385\. Na hetū. Sahetukā. Hetusampayuttā. Na vattabbā hetū ceva sahetukā cāti, sahetukā ceva na ca hetū. Na vattabbā hetū ceva hetusampayuttā cāti, hetusampayuttā ceva na ca hetū. Na hetū sahetukā.
+
+1386\. Sappaccayā. Saṅkhatā. Anidassanā. Appaṭighā. Arūpā. Lokuttarā. Kenaci viññeyyā, kenaci na viññeyyā. No āsavā. Anāsavā. Āsavavippayuttā. Na vattabbā “āsavā ceva sāsavā cā”tipi, “sāsavā ceva no ca āsavā”tipi. Na vattabbā “āsavā ceva āsavasampayuttā cā”tipi, “āsavasampayuttā ceva no ca āsavā”tipi. Āsavavippayuttā. Anāsavā. No saṁyojanā…pe… no ganthā…pe… no oghā…pe… no yogā…pe… no nīvaraṇā…pe… no parāmāsā…pe… sārammaṇā. No cittā. Cetasikā. Cittasampayuttā. Cittasaṁsaṭṭhā. Cittasamuṭṭhānā. Cittasahabhuno. Cittānuparivattino. Cittasaṁsaṭṭhasamuṭṭhānā. Cittasaṁsaṭṭhasamuṭṭhānasahabhuno. Cittasaṁsaṭṭhasamuṭṭhānānuparivattino. Bāhirā. No upādā. Anupādinnā. No upādānā…pe… no kilesā…pe… na dassanena pahātabbā, na bhāvanāya pahātabbā. Na dassanena pahātabbahetukā. Na bhāvanāya pahātabbahetukā.
+
+1387\. Siyā savitakkā, siyā avitakkā. Siyā savicārā, siyā avicārā. Siyā sappītikā, siyā appītikā. Siyā pītisahagatā, siyā na pītisahagatā. Siyā sukhasahagatā, siyā na sukhasahagatā. Siyā upekkhāsahagatā, siyā na upekkhāsahagatā. Na kāmāvacarā. Na rūpāvacarā. Na arūpāvacarā. Apariyāpannā. Siyā niyyānikā, siyā aniyyānikā. Siyā niyatā, siyā aniyatā. Anuttarā. Araṇāti.
+
+1388\. Pañhāpucchakaṁ.
+
+1389\. Satipaṭṭhānavibhaṅgo niṭṭhito.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 7.3.2 𑀤𑀼𑀓
+
+(389.)
+
+1385\. 𑀦 𑀳𑁂𑀢𑀽. 𑀲𑀳𑁂𑀢𑀼𑀓𑀸. 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑀸𑀢𑀺, 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽. 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸𑀢𑀺, 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽. 𑀦 𑀳𑁂𑀢𑀽 𑀲𑀳𑁂𑀢𑀼𑀓𑀸.
+
+1386\. 𑀲𑀧𑁆𑀧𑀘𑁆𑀘𑀬𑀸. 𑀲𑀗𑁆𑀔𑀢𑀸. 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀸. 𑀅𑀧𑁆𑀧𑀝𑀺𑀖𑀸. 𑀅𑀭𑀽𑀧𑀸. 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀸. 𑀓𑁂𑀦𑀘𑀺 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸, 𑀓𑁂𑀦𑀘𑀺 𑀦 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸. 𑀦𑁄 𑀆𑀲𑀯𑀸. 𑀅𑀦𑀸𑀲𑀯𑀸. 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀲𑀸𑀲𑀯𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀲𑀸𑀲𑀯𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸”𑀢𑀺𑀧𑀺. 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸”𑀢𑀺𑀧𑀺. 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀅𑀦𑀸𑀲𑀯𑀸. 𑀦𑁄 𑀲𑀁𑀬𑁄𑀚𑀦𑀸…𑀧𑁂… 𑀦𑁄 𑀕𑀦𑁆𑀣𑀸…𑀧𑁂… 𑀦𑁄 𑀑𑀖𑀸…𑀧𑁂… 𑀦𑁄 𑀬𑁄𑀕𑀸…𑀧𑁂… 𑀦𑁄 𑀦𑀻𑀯𑀭𑀡𑀸…𑀧𑁂… 𑀦𑁄 𑀧𑀭𑀸𑀫𑀸𑀲𑀸…𑀧𑁂… 𑀲𑀸𑀭𑀫𑁆𑀫𑀡𑀸. 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀸. 𑀘𑁂𑀢𑀲𑀺𑀓𑀸. 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀸. 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸. 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀼𑀦𑁄. 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀼𑀦𑁄. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄. 𑀩𑀸𑀳𑀺𑀭𑀸. 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸. 𑀅𑀦𑀼𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸. 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸𑀦𑀸…𑀧𑁂… 𑀦𑁄 𑀓𑀺𑀮𑁂𑀲𑀸…𑀧𑁂… 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸, 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸. 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸. 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸.
+
+1387\. 𑀲𑀺𑀬𑀸 𑀲𑀯𑀺𑀢𑀓𑁆𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑀸. 𑀲𑀺𑀬𑀸 𑀲𑀯𑀺𑀘𑀸𑀭𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀯𑀺𑀘𑀸𑀭𑀸. 𑀲𑀺𑀬𑀸 𑀲𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸. 𑀲𑀺𑀬𑀸 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸. 𑀲𑀺𑀬𑀸 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸. 𑀲𑀺𑀬𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸. 𑀦 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸. 𑀦 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸. 𑀦 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸. 𑀅𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸. 𑀲𑀺𑀬𑀸 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸. 𑀲𑀺𑀬𑀸 𑀦𑀺𑀬𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀦𑀺𑀬𑀢𑀸. 𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀸. 𑀅𑀭𑀡𑀸𑀢𑀺.
+
+1388\. 𑀧𑀜𑁆𑀳𑀸𑀧𑀼𑀘𑁆𑀙𑀓𑀁.
+
+1389\. 𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦𑀯𑀺𑀪𑀗𑁆𑀕𑁄 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑁄.
+</TabItem>
+<TabItem label="Interlinear">
 #### Dyads
 
 (389.)

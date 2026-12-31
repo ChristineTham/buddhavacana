@@ -12,52 +12,15 @@ Source text: [30Vbh/14 Sikkhāpadavibhaṅga](https://tipitaka2500.github.io/tip
 
 ## Overview of the *Sikkhāpadavibhaṅga*
 
-The *Sikkhāpadavibhaṅga* analyses the five `sikkhāpada`s (precepts)—abstaining from killing, taking what is not given, sexual misconduct, false speech, and fermented/distilled spirits—strictly as deliberate wholesome mental states (`virati`) in the *Abhidhammabhājanīya*, showing how each abstinence arises across the eight sense-sphere wholesome minds and is classified in the *Pañhāpucchaka*.
+The *Sikkhāpadavibhaṅga* has no *Suttantabhājanīya*; it opens directly with an *Abhidhammabhājanīya* analysing the five `sikkhāpada`s (precepts) strictly as deliberate wholesome mental states across the eight sense-sphere wholesome minds (`kāmāvacara kusala`), followed by their grades, predominants, broader scope of `sikkhā` (learning), and full classification in the *Pañhāpucchaka*.
 
 ```mermaid
 flowchart LR
-    ROOT["14 Sikkhāpadavibhaṅga (Analysis of the Precepts)"]
-    S1["14.1 Abhidhammabhājanīya (Abhidhamma Analysis) — 60 units"]
+    ROOT["14 Sikkhāpadavibhaṅga<br/>(15 units · 94 items)"]
+    S1["14.1 Abhidhammabhājanīya<br/>Abhidhamma Analysis — Units 703–713"]
+    S2["14.2 Pañhāpucchaka<br/>Questioning — Units 714–717"]
     ROOT --> S1
-    S2["14.2 Pañhāpucchaka (Questioning) — 34 units"]
     ROOT --> S2
-```
-
-*Translated unit distribution across the sections of the Sikkhāpadavibhaṅga (94 units total):*
-
-```mermaid
----
-config:
-  sankey:
-    width: 900
-    height: 240
----
-sankey
-
-14 Sikkhapadavibhanga (94 units),14.1 Abhidhammabhajaniya (Abhidhamma Analysis),60
-14 Sikkhapadavibhanga (94 units),14.2 Panhapucchaka (Questioning),34
-```
-
-### Section Breakdown
-
-| Section | Original Pāḷi | Units |
-| --- | --- | ---: |
-| 14.1 Abhidhammabhājanīya (Abhidhamma Analysis) | *14.1 Abhidhammabhājanīya* | 60 |
-| 14.2 Pañhāpucchaka (Questioning) | *14.2 Pañhāpucchaka* | 34 |
-| **Total** | | **94** |
-
-### The Five Precepts (`Pañca Sikkhāpadāni`) in Abhidhamma Analysis
-
-```mermaid
-treeView
-"14 Sikkhāpadavibhaṅga — Five Deliberate Wholesome Abstinences (Virati)"
-  "1. Pāṇātipātā veramaṇī — Abstinence from killing living beings"
-  "2. Adinnādānā veramaṇī — Abstinence from taking what is not given"
-  "3. Kāmesumicchācārā veramaṇī — Abstinence from sexual misconduct"
-  "4. Musāvādā veramaṇī — Abstinence from false speech"
-  "5. Surāmerayamajjapamādaṭṭhānā veramaṇī — Abstinence from intoxicants causing negligence"
-  "Scope in 14.1 Abhidhammabhājanīya"
-    "Analysed across the 8 Kāmāvacara Kusala minds (somanassa/upekkhā × ±ñāṇa × ±saṅkhāra)"
 ```
 
 ### Key Pāḷi–English Technical Terms
@@ -65,84 +28,38 @@ treeView
 | Original Pāḷi | English Gloss | Role in This Chapter |
 | --- | --- | --- |
 | `sikkhāpada` | precept | Voluntary ethical commitment of restraint |
+| `sikkhā` | learning | Ethical and mental cultivation across all four wholesome planes |
 | `virati` | abstinence | Intentional refraining from harmful bodily or verbal action |
-| `pāṇātipātā veramaṇī` | abstinence from killing | Refraining from taking life |
-| `adinnādānā veramaṇī` | abstinence from stealing | Refraining from taking what is not given |
-| `surāmeraya` | fermented and distilled spirits | Intoxicants that are a basis for negligence |
+| `cetanā` | intention | Volitional factor defining precept observance alongside `virati` |
+| `surāmeraya` | fermented & distilled spirits | Intoxicants that are a basis for heedlessness |
+
+---
 
 ## 14.1 Abhidhammabhājanīya (Abhidhamma Analysis)
 
+Each of the five precepts is analysed across all **eight sense-sphere wholesome minds** (`somanassa`/`upekkhā` × `±ñāṇa` × `±saṅkhāra`) from **three complementary angles**: the specific `virati` (abstinence), the `cetanā` (intention), and the complete co-arising mind (`phassa` … non-distraction).
+
+```mermaid
+flowchart TD
+    P5["Five Precepts (Pañca Sikkhāpadāni)<br/>Killing · Stealing · Sexual Misconduct · False Speech · Intoxicants"]
+    P5 --> M8["× 8 Sense-Sphere Wholesome Minds<br/>(Gladness/Equanimity × ±Knowledge × ±Prompting)"]
+    M8 --> V3["× 3 Analytical Perspectives<br/>1. Virati (Abstinence) · 2. Cetanā (Intention) · 3. Full Mind (Phassa…avikkhepa)"]
+    V3 --> G1["14.1.1 Base Analysis (703–707)"]
+    V3 --> G2["14.1.2 Grades & 4 Predominants (708–711)"]
+    G2 --> G3["14.1.3 Broader Scope of Sikkhā Across 4 Planes (712–713)"]
+```
+
+### 14.1.1 Base Analysis Across the Eight Sense-Sphere Wholesome Minds (Units 703–707)
+
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(703.)
+(703.) **The Five Precepts**: (1) abstaining from killing living beings, (2) abstaining from taking what is not given, (3) abstaining from sexual misconduct, (4) abstaining from false speech, and (5) abstaining from fermented drink, spirits, and intoxicants that cause heedlessness.
 
-The five precepts: the precept of abstaining from killing living beings, the precept of abstaining from taking what is not given, the precept of abstaining from sexual misconduct, the precept of abstaining from false speech, and the precept of abstaining from fermented drink, spirits, and intoxicants that cause heedlessness.
-
-(704.)
-
-Of these, what is the precept of abstaining from killing living beings? At the time when a wholesome `citta` (mind) of the sensual sphere, accompanied by joy and associated with knowledge, has arisen in one abstaining from killing living beings, whatever at that time is desisting, abstaining, refraining, abstention, non-doing, non-performance, non-transgression, not overstepping the boundary, and breaking the bridge with respect to killing living beings—this is called “the precept of abstaining from killing living beings”. The remaining `dhamma`s (phenomena / mental constructions) are associated with abstention.
-
-Of these, what is the precept of abstaining from killing living beings? At the time when a wholesome mind of the sensual sphere, accompanied by joy and associated with knowledge, has arisen in one abstaining from killing living beings, whatever at that time is intention, intention, and the state of intending—this is called “the precept of abstaining from killing living beings”. The remaining `dhamma`s are associated with intention.
-
-Of these, what is the precept of abstaining from killing living beings? At the time when a wholesome mind of the sensual sphere, accompanied by joy and associated with knowledge, has arisen in one abstaining from killing living beings, whatever at that time is `phassa` (contact) … exertion and non-distraction—this is called “the precept of abstaining from killing living beings”.
-
-Of these, what is the precept of abstaining from killing living beings? At the time when a wholesome mind of the sensual sphere has arisen—accompanied by joy and associated with knowledge, with prompting … accompanied by joy and dissociated from knowledge … accompanied by joy and dissociated from knowledge, with prompting … accompanied by `upekkhā` (equanimity) and associated with knowledge … accompanied by `upekkhā` and associated with knowledge, with prompting … accompanied by `upekkhā` and dissociated from knowledge … accompanied by `upekkhā` and dissociated from knowledge, with prompting—in one abstaining from killing living beings, whatever at that time is desisting, abstaining, refraining, abstention, non-doing, non-performance, non-transgression, not overstepping the boundary, and breaking the bridge with respect to killing living beings—this is called “the precept of abstaining from killing living beings”. The remaining `dhamma`s are associated with abstention.
-
-(705.)
-
-Of these, what is the precept of abstaining from killing living beings? At the time when a wholesome mind of the sensual sphere, accompanied by `upekkhā` and dissociated from knowledge, with prompting, has arisen in one abstaining from killing living beings, whatever at that time is intention, intention, and the state of intending—this is called “the precept of abstaining from killing living beings”. The remaining `dhamma`s are associated with intention.
-
-Of these, what is the precept of abstaining from killing living beings? At the time when a wholesome mind of the sensual sphere, accompanied by `upekkhā` and dissociated from knowledge, with prompting, has arisen in one abstaining from killing living beings, `phassa` … exertion and non-distraction—this is called “the precept of abstaining from killing living beings”.
-
-(706.)
-
-Of these, what is the precept of abstaining from taking what is not given … the precept of abstaining from sexual misconduct … the precept of abstaining from false speech … the precept of abstaining from fermented drink, spirits, and intoxicants that cause heedlessness? At the time when a wholesome mind of the sensual sphere, accompanied by joy and associated with knowledge, has arisen in one abstaining from fermented drink, spirits, and intoxicants that cause heedlessness, whatever at that time is desisting, abstaining, refraining, abstention, non-doing, non-performance, non-transgression, not overstepping the boundary, and breaking the bridge with respect to fermented drink, spirits, and intoxicants that cause heedlessness—this is called “the precept of abstaining from fermented drink, spirits, and intoxicants that cause heedlessness”. The remaining `dhamma`s are associated with abstention.
-
-Of these, what is the precept of abstaining from fermented drink, spirits, and intoxicants that cause heedlessness? At the time when a wholesome mind of the sensual sphere, accompanied by joy and associated with knowledge, has arisen in one abstaining from fermented drink, spirits, and intoxicants that cause heedlessness, whatever at that time is intention, intention, and the state of intending—this is called “the precept of abstaining from fermented drink, spirits, and intoxicants that cause heedlessness”. The remaining `dhamma`s are associated with intention.
-
-Of these, what is the precept of abstaining from fermented drink, spirits, and intoxicants that cause heedlessness? At the time when a wholesome mind of the sensual sphere, accompanied by joy and associated with knowledge, has arisen in one abstaining from fermented drink, spirits, and intoxicants that cause heedlessness, whatever at that time is `phassa` … exertion and non-distraction—this is called “the precept of abstaining from fermented drink, spirits, and intoxicants that cause heedlessness”.
-
-Of these, what is the precept of abstaining from fermented drink, spirits, and intoxicants that cause heedlessness? At the time when a wholesome mind of the sensual sphere has arisen—accompanied by joy and associated with knowledge, with prompting … accompanied by joy and dissociated from knowledge … accompanied by joy and dissociated from knowledge, with prompting … accompanied by `upekkhā` and associated with knowledge … accompanied by `upekkhā` and associated with knowledge, with prompting … accompanied by `upekkhā` and dissociated from knowledge … accompanied by `upekkhā` and dissociated from knowledge, with prompting—in one abstaining from fermented drink, spirits, and intoxicants that cause heedlessness, whatever at that time is desisting, abstaining, refraining, abstention, non-doing, non-performance, non-transgression, not overstepping the boundary, and breaking the bridge with respect to fermented drink, spirits, and intoxicants that cause heedlessness—this is called “the precept of abstaining from fermented drink, spirits, and intoxicants that cause heedlessness”. The remaining `dhamma`s are associated with abstention.
-
-(707.)
-
-Of these, what is the precept of abstaining from fermented drink, spirits, and intoxicants that cause heedlessness? At the time when a wholesome mind of the sensual sphere, accompanied by `upekkhā` and dissociated from knowledge, with prompting, has arisen in one abstaining from fermented drink, spirits, and intoxicants that cause heedlessness, whatever at that time is intention, intention, and the state of intending—this is called “the precept of abstaining from fermented drink, spirits, and intoxicants that cause heedlessness”. The remaining `dhamma`s are associated with intention.
-
-Of these, what is the precept of abstaining from fermented drink, spirits, and intoxicants that cause heedlessness? At the time when a wholesome mind of the sensual sphere, accompanied by `upekkhā` and dissociated from knowledge, with prompting, has arisen in one abstaining from fermented drink, spirits, and intoxicants that cause heedlessness, whatever at that time is `phassa` … exertion and non-distraction—this is called “the precept of abstaining from fermented drink, spirits, and intoxicants that cause heedlessness”.
-
-(708.)
-
-The five precepts: the precept of abstaining from killing living beings, the precept of abstaining from taking what is not given, the precept of abstaining from sexual misconduct, the precept of abstaining from false speech, and the precept of abstaining from fermented drink, spirits, and intoxicants that cause heedlessness.
-
-(709.)
-
-Of these, what is the precept of abstaining from killing living beings? At the time when a wholesome mind of the sensual sphere, accompanied by joy and associated with knowledge, has arisen—inferior … medium … superior … with zeal as predominant factor … with `viriya` (energy) as predominant factor … with mind as predominant factor … with investigation as predominant factor … with zeal as predominant factor, inferior … medium … superior … with `viriya` as predominant factor, inferior … medium … superior … with mind as predominant factor, inferior … medium … superior … with investigation as predominant factor, inferior … medium … superior—in one abstaining from killing living beings, whatever at that time is desisting, abstaining, refraining, abstention, non-doing, non-performance, non-transgression, not overstepping the boundary, and breaking the bridge with respect to killing living beings—this is called “the precept of abstaining from killing living beings”. The remaining `dhamma`s are associated with abstention.
-
-Of these, what is the precept of abstaining from killing living beings? At the time when a wholesome mind of the sensual sphere, accompanied by joy and associated with knowledge, has arisen—inferior … medium … superior … with zeal as predominant factor … with `viriya` as predominant factor … with mind as predominant factor … with investigation as predominant factor … with zeal as predominant factor, inferior … medium … superior … with `viriya` as predominant factor, inferior … medium … superior … with mind as predominant factor, inferior … medium … superior … with investigation as predominant factor, inferior … medium … superior—in one abstaining from killing living beings, whatever at that time is intention, intention, and the state of intending—this is called “the precept of abstaining from killing living beings”. The remaining `dhamma`s are associated with intention.
-
-Of these, what is the precept of abstaining from killing living beings? At the time when a wholesome mind of the sensual sphere, accompanied by joy and associated with knowledge, has arisen—inferior … medium … superior … with zeal as predominant factor … with `viriya` as predominant factor … with mind as predominant factor … with investigation as predominant factor … with zeal as predominant factor, inferior … medium … superior … with `viriya` as predominant factor, inferior … medium … superior … with mind as predominant factor, inferior … medium … superior … with investigation as predominant factor, inferior … medium … superior—in one abstaining from killing living beings, whatever at that time is `phassa` … exertion and non-distraction—this is called “the precept of abstaining from killing living beings”.
-
-Of these, what is the precept of abstaining from killing living beings? At the time when a wholesome mind of the sensual sphere has arisen—accompanied by joy and associated with knowledge, with prompting … accompanied by joy and dissociated from knowledge … accompanied by joy and dissociated from knowledge, with prompting … accompanied by `upekkhā` and associated with knowledge … accompanied by `upekkhā` and associated with knowledge, with prompting … accompanied by `upekkhā` and dissociated from knowledge … accompanied by `upekkhā` and dissociated from knowledge, with prompting—inferior … medium … superior … with zeal as predominant factor … with `viriya` as predominant factor … with mind as predominant factor … with zeal as predominant factor, inferior … medium … superior … with `viriya` as predominant factor, inferior … medium … superior … with mind as predominant factor, inferior … medium … superior—in one abstaining from killing living beings, whatever at that time is desisting, abstaining, refraining, abstention, non-doing, non-performance, non-transgression, not overstepping the boundary, and breaking the bridge with respect to killing living beings—this is called “the precept of abstaining from killing living beings”. The remaining `dhamma`s are associated with abstention … the remaining `dhamma`s are associated with intention … `phassa` … exertion and non-distraction—this is called “the precept of abstaining from killing living beings”.
-
-(710.)
-
-Of these, what is the precept of abstaining from taking what is not given … the precept of abstaining from sexual misconduct … the precept of abstaining from false speech … the precept of abstaining from fermented drink, spirits, and intoxicants that cause heedlessness? On an occasion when a wholesome mind of the sense sphere has arisen—accompanied by gladness, associated with knowledge, inferior … middling … superior … predominated by desire … predominated by `viriya` … predominated by mind … predominated by investigation … predominated by desire and inferior … middling … superior … predominated by `viriya` and inferior … middling … superior … predominated by mind and inferior … middling … superior … predominated by investigation and inferior … middling … superior—for one abstaining from distilled and fermented liquor and intoxicants that cause heedlessness, whatever on that occasion is desisting, abstaining, refraining, abstinence from distilled and fermented liquor and intoxicants that cause heedlessness, non-doing, non-performing, non-transgression, not overstepping the limit, breaking the bridge—this is called “the precept of abstaining from distilled and fermented liquor and intoxicants that cause heedlessness”. The remaining `dhamma`s are associated with abstinence … the remaining `dhamma`s are associated with intention … `phassa` … exertion, non-distraction—this is called “the precept of abstaining from distilled and fermented liquor and intoxicants that cause heedlessness”.
-
-(711.)
-
-Of these, what is the precept of abstaining from distilled and fermented liquor and intoxicants that cause heedlessness? On an occasion when a wholesome mind of the sense sphere has arisen—accompanied by gladness, associated with knowledge, with prompting … accompanied by gladness, dissociated from knowledge … accompanied by gladness, dissociated from knowledge, with prompting … accompanied by `upekkhā`, associated with knowledge … accompanied by `upekkhā`, associated with knowledge, with prompting … accompanied by `upekkhā`, dissociated from knowledge … accompanied by `upekkhā`, dissociated from knowledge, with prompting—inferior … middling … superior … predominated by desire … predominated by `viriya` … predominated by mind … predominated by desire and inferior … middling … superior … predominated by `viriya` and inferior … middling … superior … predominated by mind and inferior … middling … superior—for one abstaining from distilled and fermented liquor and intoxicants that cause heedlessness, whatever on that occasion is desisting, abstaining, refraining, abstinence from distilled and fermented liquor and intoxicants that cause heedlessness, non-doing, non-performing, non-transgression, not overstepping the limit, breaking the bridge—this is called “the precept of abstaining from distilled and fermented liquor and intoxicants that cause heedlessness”. The remaining `dhamma`s are associated with abstinence … the remaining `dhamma`s are associated with intention … `phassa` … exertion, non-distraction—this is called “the precept of abstaining from distilled and fermented liquor and intoxicants that cause heedlessness”.
-
-(712.)
-
-Which `dhamma`s are learning? On an occasion when a wholesome mind of the sense sphere has arisen—accompanied by gladness, associated with knowledge, with `rūpa` (form) as object … or with a `dhamma` as object, or concerning whatever object—on that occasion there is `phassa` … there is non-distraction. These `dhamma`s are learning.
-
-Which `dhamma`s are learning? On an occasion when a wholesome mind of the sense sphere has arisen—accompanied by gladness, associated with knowledge, with prompting … accompanied by gladness, dissociated from knowledge … accompanied by gladness, dissociated from knowledge, with prompting … accompanied by `upekkhā`, associated with knowledge … accompanied by `upekkhā`, associated with knowledge, with prompting … accompanied by `upekkhā`, dissociated from knowledge … accompanied by `upekkhā`, dissociated from knowledge, with prompting—with `rūpa` as object … or with a `dhamma` as object, or concerning whatever object—on that occasion there is `phassa` … there is non-distraction. These `dhamma`s are learning.
-
-(713.)
-
-Which `dhamma`s are learning? On an occasion when one develops the `magga` (path) for rebirth in the form sphere … develops the `magga` for rebirth in the formless sphere … develops a `lokuttara` (beyond the world) `jhāna` (mental disposition)—leading out, going to dispersal, for the abandoning of speculative `diṭṭhi`s (views), for the attainment of the first stage, quite secluded from sensual pleasures … entering and abiding in the first `jhāna`, painful in practice and slow in direct knowledge—on that occasion there is `phassa` … there is non-distraction. These `dhamma`s are learning.
-
-The Exposition according to the Abhidhamma.
+| Units | Precept Scope | Eight Sense-Sphere Wholesome Minds | Three Analytical Definitions of the Precept |
+| :--- | :--- | :--- | :--- |
+| (704.) | **1. Abstaining from killing living beings** | **1st mind** *(joy + knowledge, unprompted)*, then **minds 2–8** *(joy+knowledge+prompting; joy−knowledge ±prompting; `upekkhā`+knowledge ±prompting; `upekkhā`−knowledge ±prompting)* | **(a) `Virati`**: desisting, abstaining, refraining, abstention, non-doing, non-performance, non-transgression, not overstepping the boundary, breaking the bridge *(remaining `dhamma`s associated with abstention)*. **(b) `Cetanā`**: intention, intending, state of intending *(remaining `dhamma`s associated with intention)*. **(c) Full mind**: `phassa` (contact) … exertion and non-distraction |
+| (705.) | **1. Killing (8th mind closing)** | **8th mind** *(`upekkhā`, dissociated from knowledge, with prompting)* | Completes perspectives **(b) `Cetanā`** *(remaining `dhamma`s associated with intention)* and **(c) Full mind** (`phassa` … exertion and non-distraction) |
+| (706.–707.) | **2–5. Stealing · Sexual misconduct · False speech · Intoxicants** | All **8 sense-sphere wholesome minds** *(1st mind in full, minds 2–8 via `peyyāla`, closing with 8th mind in `707.`)* | Identical 3-perspective analysis (**`virati`**, **`cetanā`**, and **`phassa` … non-distraction**) for each precept, written out explicitly for **fermented drink, spirits, and intoxicants that cause heedlessness** |
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (703.)
@@ -180,40 +97,6 @@ The Exposition according to the Abhidhamma.
 2073\. Tattha katamaṁ surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṁ? Yasmiṁ samaye kāmāvacaraṁ kusalaṁ cittaṁ uppannaṁ hoti upekkhāsahagataṁ ñāṇavippayuttaṁ sasaṅkhārena surāmerayamajjapamādaṭṭhānā viramantassa, yā tasmiṁ samaye cetanā sañcetanā sañcetayitattaṁ— idaṁ vuccati “surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṁ”. Avasesā dhammā cetanāya sampayuttā.
 
 2074\. Tattha katamaṁ surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṁ? Yasmiṁ samaye kāmāvacaraṁ kusalaṁ cittaṁ uppannaṁ hoti upekkhāsahagataṁ ñāṇavippayuttaṁ sasaṅkhārena surāmerayamajjapamādaṭṭhānā viramantassa, yo tasmiṁ samaye phasso…pe… paggāho avikkhepo— idaṁ vuccati “surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṁ”.
-
-(708.)
-
-2075\. Pañca sikkhāpadāni— pāṇātipātā veramaṇī sikkhāpadaṁ, adinnādānā veramaṇī sikkhāpadaṁ, kāmesumicchācārā veramaṇī sikkhāpadaṁ, musāvādā veramaṇī sikkhāpadaṁ, surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṁ.
-
-(709.)
-
-2076\. Tattha katamaṁ pāṇātipātā veramaṇī sikkhāpadaṁ? Yasmiṁ samaye kāmāvacaraṁ kusalaṁ cittaṁ uppannaṁ hoti somanassasahagataṁ ñāṇasampayuttaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… chandādhipateyyaṁ… vīriyādhipateyyaṁ… cittādhipateyyaṁ… vīmaṁsādhipateyyaṁ… chandādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… vīriyādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… cittādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… vīmaṁsādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ pāṇātipātā viramantassa, yā tasmiṁ samaye pāṇātipātā ārati virati paṭivirati veramaṇī akiriyā akaraṇaṁ anajjhāpatti velāanatikkamo setughāto— idaṁ vuccati “pāṇātipātā veramaṇī sikkhāpadaṁ”. Avasesā dhammā veramaṇiyā sampayuttā.
-
-2077\. Tattha katamaṁ pāṇātipātā veramaṇī sikkhāpadaṁ? Yasmiṁ samaye kāmāvacaraṁ kusalaṁ cittaṁ uppannaṁ hoti somanassasahagataṁ ñāṇasampayuttaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… chandādhipateyyaṁ… vīriyādhipateyyaṁ… cittādhipateyyaṁ… vīmaṁsādhipateyyaṁ… chandādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… vīriyādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… cittādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… vīmaṁsādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ pāṇātipātā viramantassa, yā tasmiṁ samaye cetanā sañcetanā sañcetayitattaṁ— idaṁ vuccati “pāṇātipātā veramaṇī sikkhāpadaṁ”. Avasesā dhammā cetanāya sampayuttā.
-
-2078\. Tattha katamaṁ pāṇātipātā veramaṇī sikkhāpadaṁ? Yasmiṁ samaye kāmāvacaraṁ kusalaṁ cittaṁ uppannaṁ hoti somanassasahagataṁ ñāṇasampayuttaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… chandādhipateyyaṁ… vīriyādhipateyyaṁ… cittādhipateyyaṁ… vīmaṁsādhipateyyaṁ… chandādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… vīriyādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… cittādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… vīmaṁsādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ pāṇātipātā viramantassa, yo tasmiṁ samaye phasso…pe… paggāho avikkhepo— idaṁ vuccati “pāṇātipātā veramaṇī sikkhāpadaṁ”.
-
-2079\. Tattha katamaṁ pāṇātipātā veramaṇī sikkhāpadaṁ? Yasmiṁ samaye kāmāvacaraṁ kusalaṁ cittaṁ uppannaṁ hoti somanassasahagataṁ ñāṇasampayuttaṁ sasaṅkhārena…pe… somanassasahagataṁ ñāṇavippayuttaṁ…pe… somanassasahagataṁ ñāṇavippayuttaṁ sasaṅkhārena…pe… upekkhāsahagataṁ ñāṇasampayuttaṁ…pe… upekkhāsahagataṁ ñāṇasampayuttaṁ sasaṅkhārena…pe… upekkhāsahagataṁ ñāṇavippayuttaṁ…pe… upekkhāsahagataṁ ñāṇavippayuttaṁ sasaṅkhārena hīnaṁ… majjhimaṁ… paṇītaṁ… chandādhipateyyaṁ… vīriyādhipateyyaṁ… cittādhipateyyaṁ… chandādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… vīriyādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… cittādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ pāṇātipātā viramantassa, yā tasmiṁ samaye pāṇātipātā ārati virati paṭivirati veramaṇī akiriyā akaraṇaṁ anajjhāpatti velāanatikkamo setughāto— idaṁ vuccati “pāṇātipātā veramaṇī sikkhāpadaṁ”. Avasesā dhammā veramaṇiyā sampayuttā…pe… avasesā dhammā cetanāya sampayuttā…pe… phasso…pe… paggāho avikkhepo— idaṁ vuccati “pāṇātipātā veramaṇī sikkhāpadaṁ”.
-
-(710.)
-
-2080\. Tattha katamaṁ adinnādānā veramaṇī sikkhāpadaṁ…pe… kāmesumicchācārā veramaṇī sikkhāpadaṁ…pe… musāvādā veramaṇī sikkhāpadaṁ…pe… surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṁ? Yasmiṁ samaye kāmāvacaraṁ kusalaṁ cittaṁ uppannaṁ hoti somanassasahagataṁ ñāṇasampayuttaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… chandādhipateyyaṁ… vīriyādhipateyyaṁ… cittādhipateyyaṁ… vīmaṁsādhipateyyaṁ… chandādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… vīriyādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… cittādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… vīmaṁsādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ surāmerayamajjapamādaṭṭhānā viramantassa, yā tasmiṁ samaye surāmerayamajjapamādaṭṭhānā ārati virati paṭivirati veramaṇī akiriyā akaraṇaṁ anajjhāpatti velāanatikkamo setughāto— idaṁ vuccati “surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṁ”. Avasesā dhammā veramaṇiyā sampayuttā…pe… avasesā dhammā cetanāya sampayuttā…pe… phasso…pe… paggāho avikkhepo— idaṁ vuccati “surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṁ”.
-
-(711.)
-
-2081\. Tattha katamaṁ surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṁ? Yasmiṁ samaye kāmāvacaraṁ kusalaṁ cittaṁ uppannaṁ hoti somanassasahagataṁ ñāṇasampayuttaṁ sasaṅkhārena…pe… somanassasahagataṁ ñāṇavippayuttaṁ…pe… somanassasahagataṁ ñāṇavippayuttaṁ sasaṅkhārena…pe… upekkhāsahagataṁ ñāṇasampayuttaṁ…pe… upekkhāsahagataṁ ñāṇasampayuttaṁ sasaṅkhārena…pe… upekkhāsahagataṁ ñāṇavippayuttaṁ…pe… upekkhāsahagataṁ ñāṇavippayuttaṁ sasaṅkhārena hīnaṁ… majjhimaṁ… paṇītaṁ… chandādhipateyyaṁ… vīriyādhipateyyaṁ… cittādhipateyyaṁ… chandādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… vīriyādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… cittādhipateyyaṁ hīnaṁ… majjhimaṁ paṇītaṁ surāmerayamajjapamādaṭṭhānā viramantassa, yā tasmiṁ samaye surāmerayamajjapamādaṭṭhānā ārati virati paṭivirati veramaṇī akiriyā akaraṇaṁ anajjhāpatti velāanatikkamo setughāto— idaṁ vuccati “surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṁ”. Avasesā dhammā veramaṇiyā sampayuttā…pe… avasesā dhammā cetanāya sampayuttā…pe… phasso…pe… paggāho avikkhepo— idaṁ vuccati “surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṁ”.
-
-(712.)
-
-2082\. Katame dhammā sikkhā? Yasmiṁ samaye kāmāvacaraṁ kusalaṁ cittaṁ uppannaṁ hoti somanassasahagataṁ ñāṇasampayuttaṁ rūpārammaṇaṁ vā…pe… dhammārammaṇaṁ vā yaṁ yaṁ vā panārabbha, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā sikkhā.
-
-2083\. Katame dhammā sikkhā? Yasmiṁ samaye kāmāvacaraṁ kusalaṁ cittaṁ uppannaṁ hoti somanassasahagataṁ ñāṇasampayuttaṁ sasaṅkhārena…pe… somanassasahagataṁ ñāṇavippayuttaṁ…pe… somanassasahagataṁ ñāṇavippayuttaṁ sasaṅkhārena…pe… upekkhāsahagataṁ ñāṇasampayuttaṁ…pe… upekkhāsahagataṁ ñāṇasampayuttaṁ sasaṅkhārena…pe… upekkhāsahagataṁ ñāṇavippayuttaṁ…pe… upekkhāsahagataṁ ñāṇavippayuttaṁ sasaṅkhārena rūpārammaṇaṁ vā…pe… dhammārammaṇaṁ vā yaṁ yaṁ vā panārabbha, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā sikkhā.
-
-(713.)
-
-2084\. Katame dhammā sikkhā? Yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti…pe… arūpūpapattiyā maggaṁ bhāveti…pe… lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā sikkhā.
-
-2085\. Abhidhammabhājanīyaṁ.
 </TabItem>
 <TabItem label="Pāḷi (Brahmi)">
 (703.)
@@ -251,40 +134,6 @@ The Exposition according to the Abhidhamma.
 2073\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁? 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁 𑀓𑀼𑀲𑀮𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀁 𑀳𑁄𑀢𑀺 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦 𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑀺𑀭𑀫𑀦𑁆𑀢𑀲𑁆𑀲, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀘𑁂𑀢𑀦𑀸 𑀲𑀜𑁆𑀘𑁂𑀢𑀦𑀸 𑀲𑀜𑁆𑀘𑁂𑀢𑀬𑀺𑀢𑀢𑁆𑀢𑀁— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀘𑁂𑀢𑀦𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
 
 2074\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁? 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁 𑀓𑀼𑀲𑀮𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀁 𑀳𑁄𑀢𑀺 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦 𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑀺𑀭𑀫𑀦𑁆𑀢𑀲𑁆𑀲, 𑀬𑁄 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄…𑀧𑁂… 𑀧𑀕𑁆𑀕𑀸𑀳𑁄 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁”.
-
-(708.)
-
-2075\. 𑀧𑀜𑁆𑀘 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀸𑀦𑀺— 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁, 𑀅𑀤𑀺𑀦𑁆𑀦𑀸𑀤𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁, 𑀓𑀸𑀫𑁂𑀲𑀼𑀫𑀺𑀘𑁆𑀙𑀸𑀘𑀸𑀭𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁, 𑀫𑀼𑀲𑀸𑀯𑀸𑀤𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁, 𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁.
-
-(709.)
-
-2076\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁? 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁 𑀓𑀼𑀲𑀮𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀁 𑀳𑁄𑀢𑀺 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀯𑀻𑀫𑀁𑀲𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀯𑀻𑀫𑀁𑀲𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑀺𑀭𑀫𑀦𑁆𑀢𑀲𑁆𑀲, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀆𑀭𑀢𑀺 𑀯𑀺𑀭𑀢𑀺 𑀧𑀝𑀺𑀯𑀺𑀭𑀢𑀺 𑀯𑁂𑀭𑀫𑀡𑀻 𑀅𑀓𑀺𑀭𑀺𑀬𑀸 𑀅𑀓𑀭𑀡𑀁 𑀅𑀦𑀚𑁆𑀛𑀸𑀧𑀢𑁆𑀢𑀺 𑀯𑁂𑀮𑀸𑀅𑀦𑀢𑀺𑀓𑁆𑀓𑀫𑁄 𑀲𑁂𑀢𑀼𑀖𑀸𑀢𑁄— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀯𑁂𑀭𑀫𑀡𑀺𑀬𑀸 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-2077\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁? 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁 𑀓𑀼𑀲𑀮𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀁 𑀳𑁄𑀢𑀺 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀯𑀻𑀫𑀁𑀲𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀯𑀻𑀫𑀁𑀲𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑀺𑀭𑀫𑀦𑁆𑀢𑀲𑁆𑀲, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀘𑁂𑀢𑀦𑀸 𑀲𑀜𑁆𑀘𑁂𑀢𑀦𑀸 𑀲𑀜𑁆𑀘𑁂𑀢𑀬𑀺𑀢𑀢𑁆𑀢𑀁— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀘𑁂𑀢𑀦𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
-
-2078\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁? 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁 𑀓𑀼𑀲𑀮𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀁 𑀳𑁄𑀢𑀺 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀯𑀻𑀫𑀁𑀲𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀯𑀻𑀫𑀁𑀲𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑀺𑀭𑀫𑀦𑁆𑀢𑀲𑁆𑀲, 𑀬𑁄 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄…𑀧𑁂… 𑀧𑀕𑁆𑀕𑀸𑀳𑁄 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁”.
-
-2079\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁? 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁 𑀓𑀼𑀲𑀮𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀁 𑀳𑁄𑀢𑀺 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦…𑀧𑁂… 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁…𑀧𑁂… 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑀺𑀭𑀫𑀦𑁆𑀢𑀲𑁆𑀲, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀆𑀭𑀢𑀺 𑀯𑀺𑀭𑀢𑀺 𑀧𑀝𑀺𑀯𑀺𑀭𑀢𑀺 𑀯𑁂𑀭𑀫𑀡𑀻 𑀅𑀓𑀺𑀭𑀺𑀬𑀸 𑀅𑀓𑀭𑀡𑀁 𑀅𑀦𑀚𑁆𑀛𑀸𑀧𑀢𑁆𑀢𑀺 𑀯𑁂𑀮𑀸𑀅𑀦𑀢𑀺𑀓𑁆𑀓𑀫𑁄 𑀲𑁂𑀢𑀼𑀖𑀸𑀢𑁄— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀯𑁂𑀭𑀫𑀡𑀺𑀬𑀸 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀘𑁂𑀢𑀦𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀨𑀲𑁆𑀲𑁄…𑀧𑁂… 𑀧𑀕𑁆𑀕𑀸𑀳𑁄 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁”.
-
-(710.)
-
-2080\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀅𑀤𑀺𑀦𑁆𑀦𑀸𑀤𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁…𑀧𑁂… 𑀓𑀸𑀫𑁂𑀲𑀼𑀫𑀺𑀘𑁆𑀙𑀸𑀘𑀸𑀭𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁…𑀧𑁂… 𑀫𑀼𑀲𑀸𑀯𑀸𑀤𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁…𑀧𑁂… 𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁? 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁 𑀓𑀼𑀲𑀮𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀁 𑀳𑁄𑀢𑀺 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀯𑀻𑀫𑀁𑀲𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀯𑀻𑀫𑀁𑀲𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁 𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑀺𑀭𑀫𑀦𑁆𑀢𑀲𑁆𑀲, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀆𑀭𑀢𑀺 𑀯𑀺𑀭𑀢𑀺 𑀧𑀝𑀺𑀯𑀺𑀭𑀢𑀺 𑀯𑁂𑀭𑀫𑀡𑀻 𑀅𑀓𑀺𑀭𑀺𑀬𑀸 𑀅𑀓𑀭𑀡𑀁 𑀅𑀦𑀚𑁆𑀛𑀸𑀧𑀢𑁆𑀢𑀺 𑀯𑁂𑀮𑀸𑀅𑀦𑀢𑀺𑀓𑁆𑀓𑀫𑁄 𑀲𑁂𑀢𑀼𑀖𑀸𑀢𑁄— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀯𑁂𑀭𑀫𑀡𑀺𑀬𑀸 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀘𑁂𑀢𑀦𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀨𑀲𑁆𑀲𑁄…𑀧𑁂… 𑀧𑀕𑁆𑀕𑀸𑀳𑁄 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁”.
-
-(711.)
-
-2081\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁? 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁 𑀓𑀼𑀲𑀮𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀁 𑀳𑁄𑀢𑀺 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦…𑀧𑁂… 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁…𑀧𑁂… 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁 𑀧𑀡𑀻𑀢𑀁 𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑀺𑀭𑀫𑀦𑁆𑀢𑀲𑁆𑀲, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀆𑀭𑀢𑀺 𑀯𑀺𑀭𑀢𑀺 𑀧𑀝𑀺𑀯𑀺𑀭𑀢𑀺 𑀯𑁂𑀭𑀫𑀡𑀻 𑀅𑀓𑀺𑀭𑀺𑀬𑀸 𑀅𑀓𑀭𑀡𑀁 𑀅𑀦𑀚𑁆𑀛𑀸𑀧𑀢𑁆𑀢𑀺 𑀯𑁂𑀮𑀸𑀅𑀦𑀢𑀺𑀓𑁆𑀓𑀫𑁄 𑀲𑁂𑀢𑀼𑀖𑀸𑀢𑁄— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀯𑁂𑀭𑀫𑀡𑀺𑀬𑀸 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀘𑁂𑀢𑀦𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀨𑀲𑁆𑀲𑁄…𑀧𑁂… 𑀧𑀕𑁆𑀕𑀸𑀳𑁄 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁”.
-
-(712.)
-
-2082\. 𑀓𑀢𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀲𑀺𑀓𑁆𑀔𑀸? 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁 𑀓𑀼𑀲𑀮𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀁 𑀳𑁄𑀢𑀺 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀭𑀽𑀧𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀯𑀸…𑀧𑁂… 𑀥𑀫𑁆𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀯𑀸 𑀬𑀁 𑀬𑀁 𑀯𑀸 𑀧𑀦𑀸𑀭𑀩𑁆𑀪, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀲𑀺𑀓𑁆𑀔𑀸.
-
-2083\. 𑀓𑀢𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀲𑀺𑀓𑁆𑀔𑀸? 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁 𑀓𑀼𑀲𑀮𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀁 𑀳𑁄𑀢𑀺 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦…𑀧𑁂… 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁…𑀧𑁂… 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦 𑀭𑀽𑀧𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀯𑀸…𑀧𑁂… 𑀥𑀫𑁆𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀯𑀸 𑀬𑀁 𑀬𑀁 𑀯𑀸 𑀧𑀦𑀸𑀭𑀩𑁆𑀪, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀲𑀺𑀓𑁆𑀔𑀸.
-
-(713.)
-
-2084\. 𑀓𑀢𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀲𑀺𑀓𑁆𑀔𑀸? 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀽𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺…𑀧𑁂… 𑀅𑀭𑀽𑀧𑀽𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺…𑀧𑁂… 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀲𑀺𑀓𑁆𑀔𑀸.
-
-2085\. 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀪𑀸𑀚𑀦𑀻𑀬𑀁.
 </TabItem>
 <TabItem label="Interlinear">
 (703.)
@@ -456,7 +305,71 @@ Of these, what is the precept of abstaining from fermented drink, spirits, and i
 *️⃣🤟🚹⨀⑦(ya) 🚹⨀⑦(samaya) 🚻⨀①🆎(kāma+avacara) 🚻⨀①(kusala) 🚻⨀①(citta) 🚻⨀①🔽(na)(uppanna) 🟢⨀🤟▶️(hoti) 🚻⨀①🆎(upekkhā+sahagata) 🚻⨀①(ñāṇavippayutta) 🚻⨀③(sasaṅkhāra) 🚻⨀③🆎(surā+meraya+majja+pamādaṭṭhāna) 🚻⨀④🔽(anta)(viramanta) *️⃣🤟🚹⨀①(ya) *️⃣🤟🚹⨀⑦(ta) 🚹⨀⑦(samaya) 🚹⨀①(phassa) 🔵⨀👆▶️(pāti) 🚹⨀①(paggāha) 🚹⨀①🆎(na+vikkhepa) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨂①🆎(surā+meraya+majja+pamādaṭṭhāna) 🚺⨂①(veramaṇī) 🚻⨀①🆎(sikkhā+pada)  
 in whoever | time | related to the realm of sense | wholesome | mind | arisen | is | accompanied by equanimity | devoid of knowledge | mental construction | distilled and fermented liquor | abstaining | whoever | in that | time | contact | watches | effort | calmness | this | is said to be | distilled and fermented liquor | abstinence | precept  
 At the time when a wholesome mind of the sensual sphere, accompanied by `upekkhā` and dissociated from knowledge, with prompting, has arisen in one abstaining from fermented drink, spirits, and intoxicants that cause heedlessness, whatever at that time is `phassa` … exertion and non-distraction—this is called “the precept of abstaining from fermented drink, spirits, and intoxicants that cause heedlessness”.
+</TabItem>
+</Tabs>
 
+
+### 14.1.2 Expanded Analysis by Grade and Four Predominants (`Adhipati`, Units 708–711)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+(708.) The five precepts *(re-stated in full as in `703.`)*.
+
+In units `709.`–`711.`, each of the eight sense-sphere wholesome minds is further multiplied by **3 grades** (*inferior, middling, superior*) and **4 predominants (`adhipati`)** (*desire/zeal, `viriya` [energy], mind, investigation*), plus their combinations. *(Note: **investigation** [`vīmaṁsā`] is a predominant only in the 4 knowledge-associated minds; the 4 knowledge-dissociated minds take only 3 predominants.)*
+
+| Units | Precept Scope | Mind Class & Multipliers | Analytical Perspectives |
+| :--- | :--- | :--- | :--- |
+| (709.) | **1. Killing living beings** | **1st mind** *(joy + knowledge)* × 3 grades × 4 predominants (zeal, `viriya`, mind, investigation) & combinations; **minds 2–8** × 3 grades × predominants (zeal, `viriya`, mind in knowledge-dissociated minds) | All 3 perspectives: `virati` (abstention), `cetanā` (intention), and full mind (`phassa` … exertion and non-distraction) |
+| (710.) | **2–5. Stealing … Intoxicants (1st mind)** | **1st mind** *(gladness + knowledge)* × 3 grades × 4 predominants (desire, `viriya`, mind, investigation) & combinations | All 3 perspectives written out for distilled & fermented liquor and intoxicants that cause heedlessness |
+| (711.) | **5. Intoxicants (minds 2–8)** | **Minds 2–8** *(gladness/+knowledge/+prompting through `upekkhā`/−knowledge/+prompting)* × 3 grades × predominants (desire, `viriya`, mind) & combinations | All 3 perspectives (`virati`, `cetanā`, `phassa` … exertion, non-distraction) |
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+(708.)
+
+2075\. Pañca sikkhāpadāni— pāṇātipātā veramaṇī sikkhāpadaṁ, adinnādānā veramaṇī sikkhāpadaṁ, kāmesumicchācārā veramaṇī sikkhāpadaṁ, musāvādā veramaṇī sikkhāpadaṁ, surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṁ.
+
+(709.)
+
+2076\. Tattha katamaṁ pāṇātipātā veramaṇī sikkhāpadaṁ? Yasmiṁ samaye kāmāvacaraṁ kusalaṁ cittaṁ uppannaṁ hoti somanassasahagataṁ ñāṇasampayuttaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… chandādhipateyyaṁ… vīriyādhipateyyaṁ… cittādhipateyyaṁ… vīmaṁsādhipateyyaṁ… chandādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… vīriyādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… cittādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… vīmaṁsādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ pāṇātipātā viramantassa, yā tasmiṁ samaye pāṇātipātā ārati virati paṭivirati veramaṇī akiriyā akaraṇaṁ anajjhāpatti velāanatikkamo setughāto— idaṁ vuccati “pāṇātipātā veramaṇī sikkhāpadaṁ”. Avasesā dhammā veramaṇiyā sampayuttā.
+
+2077\. Tattha katamaṁ pāṇātipātā veramaṇī sikkhāpadaṁ? Yasmiṁ samaye kāmāvacaraṁ kusalaṁ cittaṁ uppannaṁ hoti somanassasahagataṁ ñāṇasampayuttaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… chandādhipateyyaṁ… vīriyādhipateyyaṁ… cittādhipateyyaṁ… vīmaṁsādhipateyyaṁ… chandādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… vīriyādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… cittādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… vīmaṁsādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ pāṇātipātā viramantassa, yā tasmiṁ samaye cetanā sañcetanā sañcetayitattaṁ— idaṁ vuccati “pāṇātipātā veramaṇī sikkhāpadaṁ”. Avasesā dhammā cetanāya sampayuttā.
+
+2078\. Tattha katamaṁ pāṇātipātā veramaṇī sikkhāpadaṁ? Yasmiṁ samaye kāmāvacaraṁ kusalaṁ cittaṁ uppannaṁ hoti somanassasahagataṁ ñāṇasampayuttaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… chandādhipateyyaṁ… vīriyādhipateyyaṁ… cittādhipateyyaṁ… vīmaṁsādhipateyyaṁ… chandādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… vīriyādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… cittādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… vīmaṁsādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ pāṇātipātā viramantassa, yo tasmiṁ samaye phasso…pe… paggāho avikkhepo— idaṁ vuccati “pāṇātipātā veramaṇī sikkhāpadaṁ”.
+
+2079\. Tattha katamaṁ pāṇātipātā veramaṇī sikkhāpadaṁ? Yasmiṁ samaye kāmāvacaraṁ kusalaṁ cittaṁ uppannaṁ hoti somanassasahagataṁ ñāṇasampayuttaṁ sasaṅkhārena…pe… somanassasahagataṁ ñāṇavippayuttaṁ…pe… somanassasahagataṁ ñāṇavippayuttaṁ sasaṅkhārena…pe… upekkhāsahagataṁ ñāṇasampayuttaṁ…pe… upekkhāsahagataṁ ñāṇasampayuttaṁ sasaṅkhārena…pe… upekkhāsahagataṁ ñāṇavippayuttaṁ…pe… upekkhāsahagataṁ ñāṇavippayuttaṁ sasaṅkhārena hīnaṁ… majjhimaṁ… paṇītaṁ… chandādhipateyyaṁ… vīriyādhipateyyaṁ… cittādhipateyyaṁ… chandādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… vīriyādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… cittādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ pāṇātipātā viramantassa, yā tasmiṁ samaye pāṇātipātā ārati virati paṭivirati veramaṇī akiriyā akaraṇaṁ anajjhāpatti velāanatikkamo setughāto— idaṁ vuccati “pāṇātipātā veramaṇī sikkhāpadaṁ”. Avasesā dhammā veramaṇiyā sampayuttā…pe… avasesā dhammā cetanāya sampayuttā…pe… phasso…pe… paggāho avikkhepo— idaṁ vuccati “pāṇātipātā veramaṇī sikkhāpadaṁ”.
+
+(710.)
+
+2080\. Tattha katamaṁ adinnādānā veramaṇī sikkhāpadaṁ…pe… kāmesumicchācārā veramaṇī sikkhāpadaṁ…pe… musāvādā veramaṇī sikkhāpadaṁ…pe… surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṁ? Yasmiṁ samaye kāmāvacaraṁ kusalaṁ cittaṁ uppannaṁ hoti somanassasahagataṁ ñāṇasampayuttaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… chandādhipateyyaṁ… vīriyādhipateyyaṁ… cittādhipateyyaṁ… vīmaṁsādhipateyyaṁ… chandādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… vīriyādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… cittādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… vīmaṁsādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ surāmerayamajjapamādaṭṭhānā viramantassa, yā tasmiṁ samaye surāmerayamajjapamādaṭṭhānā ārati virati paṭivirati veramaṇī akiriyā akaraṇaṁ anajjhāpatti velāanatikkamo setughāto— idaṁ vuccati “surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṁ”. Avasesā dhammā veramaṇiyā sampayuttā…pe… avasesā dhammā cetanāya sampayuttā…pe… phasso…pe… paggāho avikkhepo— idaṁ vuccati “surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṁ”.
+
+(711.)
+
+2081\. Tattha katamaṁ surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṁ? Yasmiṁ samaye kāmāvacaraṁ kusalaṁ cittaṁ uppannaṁ hoti somanassasahagataṁ ñāṇasampayuttaṁ sasaṅkhārena…pe… somanassasahagataṁ ñāṇavippayuttaṁ…pe… somanassasahagataṁ ñāṇavippayuttaṁ sasaṅkhārena…pe… upekkhāsahagataṁ ñāṇasampayuttaṁ…pe… upekkhāsahagataṁ ñāṇasampayuttaṁ sasaṅkhārena…pe… upekkhāsahagataṁ ñāṇavippayuttaṁ…pe… upekkhāsahagataṁ ñāṇavippayuttaṁ sasaṅkhārena hīnaṁ… majjhimaṁ… paṇītaṁ… chandādhipateyyaṁ… vīriyādhipateyyaṁ… cittādhipateyyaṁ… chandādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… vīriyādhipateyyaṁ hīnaṁ… majjhimaṁ… paṇītaṁ… cittādhipateyyaṁ hīnaṁ… majjhimaṁ paṇītaṁ surāmerayamajjapamādaṭṭhānā viramantassa, yā tasmiṁ samaye surāmerayamajjapamādaṭṭhānā ārati virati paṭivirati veramaṇī akiriyā akaraṇaṁ anajjhāpatti velāanatikkamo setughāto— idaṁ vuccati “surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṁ”. Avasesā dhammā veramaṇiyā sampayuttā…pe… avasesā dhammā cetanāya sampayuttā…pe… phasso…pe… paggāho avikkhepo— idaṁ vuccati “surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṁ”.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+(708.)
+
+2075\. 𑀧𑀜𑁆𑀘 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀸𑀦𑀺— 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁, 𑀅𑀤𑀺𑀦𑁆𑀦𑀸𑀤𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁, 𑀓𑀸𑀫𑁂𑀲𑀼𑀫𑀺𑀘𑁆𑀙𑀸𑀘𑀸𑀭𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁, 𑀫𑀼𑀲𑀸𑀯𑀸𑀤𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁, 𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁.
+
+(709.)
+
+2076\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁? 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁 𑀓𑀼𑀲𑀮𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀁 𑀳𑁄𑀢𑀺 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀯𑀻𑀫𑀁𑀲𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀯𑀻𑀫𑀁𑀲𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑀺𑀭𑀫𑀦𑁆𑀢𑀲𑁆𑀲, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀆𑀭𑀢𑀺 𑀯𑀺𑀭𑀢𑀺 𑀧𑀝𑀺𑀯𑀺𑀭𑀢𑀺 𑀯𑁂𑀭𑀫𑀡𑀻 𑀅𑀓𑀺𑀭𑀺𑀬𑀸 𑀅𑀓𑀭𑀡𑀁 𑀅𑀦𑀚𑁆𑀛𑀸𑀧𑀢𑁆𑀢𑀺 𑀯𑁂𑀮𑀸𑀅𑀦𑀢𑀺𑀓𑁆𑀓𑀫𑁄 𑀲𑁂𑀢𑀼𑀖𑀸𑀢𑁄— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀯𑁂𑀭𑀫𑀡𑀺𑀬𑀸 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+
+2077\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁? 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁 𑀓𑀼𑀲𑀮𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀁 𑀳𑁄𑀢𑀺 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀯𑀻𑀫𑀁𑀲𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀯𑀻𑀫𑀁𑀲𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑀺𑀭𑀫𑀦𑁆𑀢𑀲𑁆𑀲, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀘𑁂𑀢𑀦𑀸 𑀲𑀜𑁆𑀘𑁂𑀢𑀦𑀸 𑀲𑀜𑁆𑀘𑁂𑀢𑀬𑀺𑀢𑀢𑁆𑀢𑀁— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀘𑁂𑀢𑀦𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸.
+
+2078\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁? 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁 𑀓𑀼𑀲𑀮𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀁 𑀳𑁄𑀢𑀺 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀯𑀻𑀫𑀁𑀲𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀯𑀻𑀫𑀁𑀲𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑀺𑀭𑀫𑀦𑁆𑀢𑀲𑁆𑀲, 𑀬𑁄 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄…𑀧𑁂… 𑀧𑀕𑁆𑀕𑀸𑀳𑁄 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁”.
+
+2079\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁? 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁 𑀓𑀼𑀲𑀮𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀁 𑀳𑁄𑀢𑀺 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦…𑀧𑁂… 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁…𑀧𑁂… 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑀺𑀭𑀫𑀦𑁆𑀢𑀲𑁆𑀲, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀆𑀭𑀢𑀺 𑀯𑀺𑀭𑀢𑀺 𑀧𑀝𑀺𑀯𑀺𑀭𑀢𑀺 𑀯𑁂𑀭𑀫𑀡𑀻 𑀅𑀓𑀺𑀭𑀺𑀬𑀸 𑀅𑀓𑀭𑀡𑀁 𑀅𑀦𑀚𑁆𑀛𑀸𑀧𑀢𑁆𑀢𑀺 𑀯𑁂𑀮𑀸𑀅𑀦𑀢𑀺𑀓𑁆𑀓𑀫𑁄 𑀲𑁂𑀢𑀼𑀖𑀸𑀢𑁄— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀯𑁂𑀭𑀫𑀡𑀺𑀬𑀸 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀘𑁂𑀢𑀦𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀨𑀲𑁆𑀲𑁄…𑀧𑁂… 𑀧𑀕𑁆𑀕𑀸𑀳𑁄 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀧𑀸𑀡𑀸𑀢𑀺𑀧𑀸𑀢𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁”.
+
+(710.)
+
+2080\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀅𑀤𑀺𑀦𑁆𑀦𑀸𑀤𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁…𑀧𑁂… 𑀓𑀸𑀫𑁂𑀲𑀼𑀫𑀺𑀘𑁆𑀙𑀸𑀘𑀸𑀭𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁…𑀧𑁂… 𑀫𑀼𑀲𑀸𑀯𑀸𑀤𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁…𑀧𑁂… 𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁? 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁 𑀓𑀼𑀲𑀮𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀁 𑀳𑁄𑀢𑀺 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀯𑀻𑀫𑀁𑀲𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀯𑀻𑀫𑀁𑀲𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁 𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑀺𑀭𑀫𑀦𑁆𑀢𑀲𑁆𑀲, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀆𑀭𑀢𑀺 𑀯𑀺𑀭𑀢𑀺 𑀧𑀝𑀺𑀯𑀺𑀭𑀢𑀺 𑀯𑁂𑀭𑀫𑀡𑀻 𑀅𑀓𑀺𑀭𑀺𑀬𑀸 𑀅𑀓𑀭𑀡𑀁 𑀅𑀦𑀚𑁆𑀛𑀸𑀧𑀢𑁆𑀢𑀺 𑀯𑁂𑀮𑀸𑀅𑀦𑀢𑀺𑀓𑁆𑀓𑀫𑁄 𑀲𑁂𑀢𑀼𑀖𑀸𑀢𑁄— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀯𑁂𑀭𑀫𑀡𑀺𑀬𑀸 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀘𑁂𑀢𑀦𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀨𑀲𑁆𑀲𑁄…𑀧𑁂… 𑀧𑀕𑁆𑀕𑀸𑀳𑁄 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁”.
+
+(711.)
+
+2081\. 𑀢𑀢𑁆𑀣 𑀓𑀢𑀫𑀁 𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁? 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁 𑀓𑀼𑀲𑀮𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀁 𑀳𑁄𑀢𑀺 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦…𑀧𑁂… 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁…𑀧𑁂… 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁… 𑀙𑀦𑁆𑀤𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀯𑀻𑀭𑀺𑀬𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁… 𑀧𑀡𑀻𑀢𑀁… 𑀘𑀺𑀢𑁆𑀢𑀸𑀥𑀺𑀧𑀢𑁂𑀬𑁆𑀬𑀁 𑀳𑀻𑀦𑀁… 𑀫𑀚𑁆𑀛𑀺𑀫𑀁 𑀧𑀡𑀻𑀢𑀁 𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑀺𑀭𑀫𑀦𑁆𑀢𑀲𑁆𑀲, 𑀬𑀸 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀆𑀭𑀢𑀺 𑀯𑀺𑀭𑀢𑀺 𑀧𑀝𑀺𑀯𑀺𑀭𑀢𑀺 𑀯𑁂𑀭𑀫𑀡𑀻 𑀅𑀓𑀺𑀭𑀺𑀬𑀸 𑀅𑀓𑀭𑀡𑀁 𑀅𑀦𑀚𑁆𑀛𑀸𑀧𑀢𑁆𑀢𑀺 𑀯𑁂𑀮𑀸𑀅𑀦𑀢𑀺𑀓𑁆𑀓𑀫𑁄 𑀲𑁂𑀢𑀼𑀖𑀸𑀢𑁄— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁”. 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀯𑁂𑀭𑀫𑀡𑀺𑀬𑀸 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀅𑀯𑀲𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸 𑀘𑁂𑀢𑀦𑀸𑀬 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸…𑀧𑁂… 𑀨𑀲𑁆𑀲𑁄…𑀧𑁂… 𑀧𑀕𑁆𑀕𑀸𑀳𑁄 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄— 𑀇𑀤𑀁 𑀯𑀼𑀘𑁆𑀘𑀢𑀺 “𑀲𑀼𑀭𑀸𑀫𑁂𑀭𑀬𑀫𑀚𑁆𑀚𑀧𑀫𑀸𑀤𑀝𑁆𑀞𑀸𑀦𑀸 𑀯𑁂𑀭𑀫𑀡𑀻 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀁”.
+</TabItem>
+<TabItem label="Interlinear">
 (708.)
 
 14.1 Pañca sikkhāpadāni— pāṇātipātā veramaṇī sikkhāpadaṁ, adinnādānā veramaṇī sikkhāpadaṁ, kāmesumicchācārā veramaṇī sikkhāpadaṁ, musāvādā veramaṇī sikkhāpadaṁ, surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṁ.  
@@ -554,7 +467,48 @@ On an occasion when a wholesome mind of the sense sphere has arisen—accompanie
 🚹⨂①(avasesa) 🚹⨂①(dhamma) 🚺⨀③(veramaṇī) 🚺⨀①🔽(ta)(sampayutta) 🔵⨀👆▶️(pāti) 🚺⨀①(avasesa) 🚺⨀①(dhamma) 🚺⨀③(cetanā) 🚺⨀①🔽(ta)(sampayutta) 🔵⨀👆▶️(pāti) 🚹⨀①(phassa) 🔵⨀👆▶️(pāti) 🚹⨀①(paggāha) 🚹⨀①🆎(na+vikkhepa) *️⃣🤟🚻⨀①(ima) 🔴⨀🤟▶️(vacati) 🚻⨂①🆎(surā+meraya+majja+pamādaṭṭhāna) 🚺⨂①(veramaṇī) 🚻⨀①🆎(sikkhā+pada)  
 remaining | phenomenon | abstinence | associated | watches | remaining | phenomenon | intending | associated | watches | contact | watches | effort | calmness | this | is said to be | distilled and fermented liquor | abstinence | precept  
 The remaining `dhamma`s are associated with abstinence … the remaining `dhamma`s are associated with intention … `phassa` … exertion, non-distraction—this is called “the precept of abstaining from distilled and fermented liquor and intoxicants that cause heedlessness”.
+</TabItem>
+</Tabs>
 
+
+### 14.1.3 Which `Dhamma`s Are Learning (`Sikkhā`, Units 712–713)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+| Unit | Sphere of Wholesome `Sikkhā` | Canonical Specification |
+| :--- | :--- | :--- |
+| (712.) | **Sense-Sphere Wholesome (8 Minds)** | On an occasion when any of the 8 sense-sphere wholesome minds arises (gladness/`upekkhā` × ±knowledge × ±prompting), with `rūpa` … or a `dhamma` as object — `phassa` … non-distraction: these `dhamma`s are learning |
+| (713.) | **Form, Formless & `Lokuttara` Wholesome** | Developing the `magga` for rebirth in the **form sphere**, developing the `magga` for rebirth in the **formless sphere**, or developing a **`lokuttara` (beyond the world) `jhāna`** (leading out, going to dispersal, abandoning speculative `diṭṭhi`s, attaining the first stage, first `jhāna` painful in practice and slow in direct knowledge) — `phassa` … non-distraction: these `dhamma`s are learning |
+
+*The Exposition according to the Abhidhamma.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+(712.)
+
+2082\. Katame dhammā sikkhā? Yasmiṁ samaye kāmāvacaraṁ kusalaṁ cittaṁ uppannaṁ hoti somanassasahagataṁ ñāṇasampayuttaṁ rūpārammaṇaṁ vā…pe… dhammārammaṇaṁ vā yaṁ yaṁ vā panārabbha, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā sikkhā.
+
+2083\. Katame dhammā sikkhā? Yasmiṁ samaye kāmāvacaraṁ kusalaṁ cittaṁ uppannaṁ hoti somanassasahagataṁ ñāṇasampayuttaṁ sasaṅkhārena…pe… somanassasahagataṁ ñāṇavippayuttaṁ…pe… somanassasahagataṁ ñāṇavippayuttaṁ sasaṅkhārena…pe… upekkhāsahagataṁ ñāṇasampayuttaṁ…pe… upekkhāsahagataṁ ñāṇasampayuttaṁ sasaṅkhārena…pe… upekkhāsahagataṁ ñāṇavippayuttaṁ…pe… upekkhāsahagataṁ ñāṇavippayuttaṁ sasaṅkhārena rūpārammaṇaṁ vā…pe… dhammārammaṇaṁ vā yaṁ yaṁ vā panārabbha, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā sikkhā.
+
+(713.)
+
+2084\. Katame dhammā sikkhā? Yasmiṁ samaye rūpūpapattiyā maggaṁ bhāveti…pe… arūpūpapattiyā maggaṁ bhāveti…pe… lokuttaraṁ jhānaṁ bhāveti niyyānikaṁ apacayagāmiṁ diṭṭhigatānaṁ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi…pe… paṭhamaṁ jhānaṁ upasampajja viharati dukkhapaṭipadaṁ dandhābhiññaṁ, tasmiṁ samaye phasso hoti…pe… avikkhepo hoti. Ime dhammā sikkhā.
+
+2085\. Abhidhammabhājanīyaṁ.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+(712.)
+
+2082\. 𑀓𑀢𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀲𑀺𑀓𑁆𑀔𑀸? 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁 𑀓𑀼𑀲𑀮𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀁 𑀳𑁄𑀢𑀺 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀭𑀽𑀧𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀯𑀸…𑀧𑁂… 𑀥𑀫𑁆𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀯𑀸 𑀬𑀁 𑀬𑀁 𑀯𑀸 𑀧𑀦𑀸𑀭𑀩𑁆𑀪, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀲𑀺𑀓𑁆𑀔𑀸.
+
+2083\. 𑀓𑀢𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀲𑀺𑀓𑁆𑀔𑀸? 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀁 𑀓𑀼𑀲𑀮𑀁 𑀘𑀺𑀢𑁆𑀢𑀁 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀁 𑀳𑁄𑀢𑀺 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦…𑀧𑁂… 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁…𑀧𑁂… 𑀲𑁄𑀫𑀦𑀲𑁆𑀲𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁…𑀧𑁂… 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀁 𑀜𑀸𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀁 𑀲𑀲𑀗𑁆𑀔𑀸𑀭𑁂𑀦 𑀭𑀽𑀧𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀯𑀸…𑀧𑁂… 𑀥𑀫𑁆𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀯𑀸 𑀬𑀁 𑀬𑀁 𑀯𑀸 𑀧𑀦𑀸𑀭𑀩𑁆𑀪, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀲𑀺𑀓𑁆𑀔𑀸.
+
+(713.)
+
+2084\. 𑀓𑀢𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀲𑀺𑀓𑁆𑀔𑀸? 𑀬𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀭𑀽𑀧𑀽𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺…𑀧𑁂… 𑀅𑀭𑀽𑀧𑀽𑀧𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀫𑀕𑁆𑀕𑀁 𑀪𑀸𑀯𑁂𑀢𑀺…𑀧𑁂… 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀁 𑀛𑀸𑀦𑀁 𑀪𑀸𑀯𑁂𑀢𑀺 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀁 𑀅𑀧𑀘𑀬𑀕𑀸𑀫𑀺𑀁 𑀤𑀺𑀝𑁆𑀞𑀺𑀕𑀢𑀸𑀦𑀁 𑀧𑀳𑀸𑀦𑀸𑀬 𑀧𑀞𑀫𑀸𑀬 𑀪𑀽𑀫𑀺𑀬𑀸 𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀺𑀯𑀺𑀘𑁆𑀘𑁂𑀯 𑀓𑀸𑀫𑁂𑀳𑀺…𑀧𑁂… 𑀧𑀞𑀫𑀁 𑀛𑀸𑀦𑀁 𑀉𑀧𑀲𑀫𑁆𑀧𑀚𑁆𑀚 𑀯𑀺𑀳𑀭𑀢𑀺 𑀤𑀼𑀓𑁆𑀔𑀧𑀝𑀺𑀧𑀤𑀁 𑀤𑀦𑁆𑀥𑀸𑀪𑀺𑀜𑁆𑀜𑀁, 𑀢𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀬𑁂 𑀨𑀲𑁆𑀲𑁄 𑀳𑁄𑀢𑀺…𑀧𑁂… 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀳𑁄𑀢𑀺. 𑀇𑀫𑁂 𑀥𑀫𑁆𑀫𑀸 𑀲𑀺𑀓𑁆𑀔𑀸.
+
+2085\. 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀪𑀸𑀚𑀦𑀻𑀬𑀁.
+</TabItem>
+<TabItem label="Interlinear">
 (712.)
 
 21.1 Katame dhammā sikkhā?  
@@ -611,97 +565,51 @@ The Exposition according to the Abhidhamma.
 </TabItem>
 </Tabs>
 
+
+---
+
 ## 14.2 Pañhāpucchaka (Questioning)
+
+Unlike chapters 11, 12, 13, and 15, **all five precepts behave 100% identically** across every single Triad and Dyad: they are purely **sense-sphere wholesome `virati` `cetasika`s**, never roots, always accompanied by `vitakka` and `vicāra`, taking a present, limited, external object (the abstained-from transgression).
+
+### 14.2.1 Tika — The Five Precepts Across All 22 Triads (Units 714–716)
+
+```mermaid
+flowchart LR
+    P5["All 5 Precepts<br/>(Zero Divergence)"] --> K["Strictly Wholesome<br/>Subject to Vipāka · Accumulating"]
+    P5 --> S["Sense-Sphere & Limited<br/>With Vitakka & Vicāra · Middling"]
+    P5 --> O["Present · External · Limited Object<br/>Never Bound to Arise"]
+```
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-(714.)
+(714.) Five precepts: abstaining from destroying life, taking what is not given, sexual misconduct, false speech, and distilled and fermented liquor and intoxicants that cause heedlessness.
 
-There are five precepts: the precept of abstaining from destroying life, the precept of abstaining from taking what is not given, the precept of abstaining from sexual misconduct, the precept of abstaining from false speech, and the precept of abstaining from distilled and fermented liquor and intoxicants that cause heedlessness.
+(715.) **Opening Question**: Of the five precepts, how many are wholesome, how many unwholesome, how many indeterminate … how many are with conflict, how many without conflict?
 
-(715.)
+#### (716.) Complete 22-Triad × 5-Precept Matrix
 
-Of the five precepts, how many are wholesome, how many unwholesome, how many indeterminate … how many are with conflict, how many without conflict?
+*All five precepts share identical classifications in every triad. Abbreviation: **N/A** = `na vattabba`.*
 
-#### Triads
-
-(716.)
-
-They are only wholesome.
-
-They may be associated with pleasant `vedanā` (feeling), or associated with neither-painful-nor-pleasant `vedanā`.
-
-They are `dhamma`s (phenomena / mental constructions) subject to `vipāka` (ripening) into resultants.
-
-They are unfuelled and liable to `upādāna` (fuel).
-
-They are uncorrupted and corrupting.
-
-They are with applied thought and sustained thought.
-
-They may be accompanied by joy, or accompanied by pleasure, or accompanied by `upekkhā`.
-
-They are to be abandoned neither by seeing nor by `bhāvanā` (mental cultivation).
-
-They do not have roots to be abandoned either by seeing or by `bhāvanā`.
-
-They lead to accumulation.
-
-They belong neither to the learner nor to the one beyond learning.
-
-They are limited.
-
-They have the limited as object.
-
-They are middling.
-
-They are unfixed.
-
-They should not be spoken of as “having the `magga` as object”, “having the `magga` as root”, or “having the `magga` as predominant”.
-
-They may be arisen, or not arisen, and should not be spoken of as “bound to arise”.
-
-They may be past, future, or present.
-
-They have a present object.
-
-They may be internal, external, or both `atta` (self) and external.
-
-They have an external object.
-
-They are invisible and non-resistant.
-
-#### Dyads
-
-##### 14.2.2.1 Hetugocchaka
-
-(717.)
-
-They are not roots, they have roots, and they are associated with roots. They should not be spoken of as “both roots and having roots”, but they have roots and are not roots; they should not be spoken of as “both roots and associated with roots”, but they are associated with roots and not roots; they are not roots and have roots.
-
-##### Short Intermediate Dyads
-
-They are with a cause, `saṅkhata` (mental construction), invisible, non-resistant, formless, `lokiya` (of the world), cognisable by some (`viññāṇa` (consciousness)), and not cognisable by some.
-
-##### Mental Outflow Cluster
-
-They are not mental `āsava`s (defilements), they are with mental defilements, they are dissociated from mental defilements, they should not be spoken of as “both mental defilements and with mental defilements”, but they are with mental defilements and not mental defilements; they should not be spoken of either as “both mental defilements and associated with mental defilements” or as “associated with mental defilements and not mental defilements”. They are dissociated from mental defilements and with mental defilements.
-
-##### Bond Cluster and Others
-
-They are not `saññojana`s (bonds) … not knots … not `ogha`s (floods) … not `yoga`s (yokes) … not `nīvaraṇa`s (hindrances) … not `parāmāsa`s (misapprehensions) …
-
-##### 14.2.2.10 Mahantaraduka
-
-They are with an object, not mind, `cetasika`s (mental factors), associated with mind, connected with mind, originated by mind, arising together with mind, following along with mind, connected with and originated by mind, connected with, originated by, and arising together with mind, connected with, originated by, and following along with mind, external, not derived, and unfuelled.
-
-##### Fuel Cluster and Others
-
-They are not `upādāna` … not mental corruptions … not to be abandoned by seeing, not to be abandoned by `bhāvanā`, without roots to be abandoned by seeing, without roots to be abandoned by `bhāvanā`, with applied thought, with sustained thought, may be with joy or without joy, may be accompanied by joy or not accompanied by joy, may be accompanied by pleasure or not accompanied by pleasure, may be accompanied by `upekkhā` or not accompanied by `upekkhā`, of the sense sphere, not of the `rūpa` sphere, not of the formless sphere, included, not leading out, unfixed, surpassable, and without conflict.
-
-Catechism.
-
-The Analysis of Precepts is concluded.
+| Triad (`Tika`) | Classification of All 5 Precepts |
+| :--- | :--- |
+| **1. `Kusalattika`** *(Wholesome)* | Only wholesome |
+| **2. `Vedanāttika`** *(Feeling)* | Associated with pleasant or neither-painful-nor-pleasant `vedanā` |
+| **3. `Vipākattika`** *(Resultant)* | Subject to `vipāka` (ripening) into resultants |
+| **4. `Upādinnattika`** *(Fuel-derived)* | Unfuelled and liable to `upādāna` (fuel) |
+| **5. `Saṃkiliṭṭhattika`** *(Defiled)* | Uncorrupted and corrupting *(subject to corruption)* |
+| **6. `Vitakkattika`** *(Thought)* | With applied thought and sustained thought |
+| **7. `Pītittika`** *(`Pīti` / Joy)* | Accompanied by joy, pleasure, or `upekkhā` |
+| **8–9. `Dassanenapahātabba` & `hetuka`** | Abandoned neither by seeing nor `bhāvanā`; no roots so abandoned |
+| **10. `Ācayagāmittika`** *(Accumulation)* | Leads to accumulation |
+| **11. `Sekkhattika`** *(Learner)* | Neither learner nor one beyond learning |
+| **12–13. `Paritta` & `Parittārammaṇa`** | Limited; limited as object |
+| **14–15. `Hīna` & `Micchattaniyata`** | Middling; unfixed |
+| **16. `Maggārammaṇattika`** *(Path obj.)* | **N/A** (path as object, root, or predominant) |
+| **17. `Uppannattika`** *(Arisen)* | Arisen or not arisen; **N/A** for “bound to arise” |
+| **18–19. `Atīta` & `Atītārammaṇa`** | Past, future, or present; **present object** |
+| **20–21. `Ajjhatta` & `Ajjhattārammaṇa`** | Internal (`atta`), external, or both; **external object** |
+| **22. `Sanidassanattika`** *(Visible/Resist.)* | Invisible and non-resistant |
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 (714.)
@@ -759,38 +667,6 @@ The Analysis of Precepts is concluded.
 2108\. Bahiddhārammaṇā. (21)
 
 2109\. Anidassanaappaṭighā. (22)
-
-#### 14.2.2 Duka
-
-##### 14.2.2.1 Hetugocchaka
-
-(717.)
-
-2110\. Na hetū sahetukā, hetusampayuttā. Na vattabbā “hetū ceva sahetukā cā”ti, sahetukā ceva na ca hetū, na vattabbā “hetū ceva hetusampayuttā cā”ti, hetusampayuttā ceva na ca hetū, na hetusahetukā.
-
-##### 14.2.2.2 Cūḷantaraduka
-
-2111\. Sappaccayā, saṅkhatā, anidassanā, appaṭighā, arūpā, lokiyā, kenaci viññeyyā, kenaci na viññeyyā.
-
-##### 14.2.2.3 Āsavagocchaka
-
-2112\. No āsavā, sāsavā, āsavavippayuttā, na vattabbā “āsavā ceva sāsavā cā”ti, sāsavā ceva no ca āsavā, na vattabbā “āsavā ceva āsavasampayuttā cā”tipi, “āsavasampayuttā ceva no ca āsavā”tipi. Āsavavippayuttā sāsavā.
-
-##### 14.2.2.4--9 Saṃyojanagocchakādi
-
-2113\. No saṁyojanā…pe… no ganthā…pe… no oghā…pe… no yogā…pe… no nīvaraṇā…pe… no parāmāsā…pe… .
-
-##### 14.2.2.10 Mahantaraduka
-
-2114\. Sārammaṇā, no cittā, cetasikā, cittasampayuttā, cittasaṁsaṭṭhā, cittasamuṭṭhānā, cittasahabhuno, cittānuparivattino, cittasaṁsaṭṭhasamuṭṭhānā, cittasaṁsaṭṭhasamuṭṭhānasahabhuno, cittasaṁsaṭṭhasamuṭṭhānānuparivattino, bāhirā, no upādā, anupādinnā.
-
-##### 14.2.2.11--13 Upādānagocchakādi
-
-2115\. No upādānā…pe… no kilesā…pe… na dassanena pahātabbā, na bhāvanāya pahātabbā, na dassanena pahātabbahetukā, na bhāvanāya pahātabbahetukā, savitakkā, savicārā, siyā sappītikā, siyā appītikā, siyā pītisahagatā, siyā na pītisahagatā, siyā sukhasahagatā, siyā na sukhasahagatā, siyā upekkhāsahagatā, siyā na upekkhāsahagatā, kāmāvacarā, na rūpāvacarā, na arūpāvacarā, pariyāpannā, aniyyānikā, aniyatā, sauttarā, araṇāti.
-
-2116\. Pañhāpucchakaṁ.
-
-2117\. Sikkhāpadavibhaṅgo niṭṭhito.
 </TabItem>
 <TabItem label="Pāḷi (Brahmi)">
 (714.)
@@ -848,38 +724,6 @@ The Analysis of Precepts is concluded.
 2108\. 𑀩𑀳𑀺𑀤𑁆𑀥𑀸𑀭𑀫𑁆𑀫𑀡𑀸. (21)
 
 2109\. 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀅𑀧𑁆𑀧𑀝𑀺𑀖𑀸. (22)
-
-#### 14.2.2 𑀤𑀼𑀓
-
-##### 14.2.2.1 𑀳𑁂𑀢𑀼𑀕𑁄𑀘𑁆𑀙𑀓
-
-(717.)
-
-2110\. 𑀦 𑀳𑁂𑀢𑀽 𑀲𑀳𑁂𑀢𑀼𑀓𑀸, 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽, 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽, 𑀦 𑀳𑁂𑀢𑀼𑀲𑀳𑁂𑀢𑀼𑀓𑀸.
-
-##### 14.2.2.2 𑀘𑀽𑀴𑀦𑁆𑀢𑀭𑀤𑀼𑀓
-
-2111\. 𑀲𑀧𑁆𑀧𑀘𑁆𑀘𑀬𑀸, 𑀲𑀗𑁆𑀔𑀢𑀸, 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀸, 𑀅𑀧𑁆𑀧𑀝𑀺𑀖𑀸, 𑀅𑀭𑀽𑀧𑀸, 𑀮𑁄𑀓𑀺𑀬𑀸, 𑀓𑁂𑀦𑀘𑀺 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸, 𑀓𑁂𑀦𑀘𑀺 𑀦 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸.
-
-##### 14.2.2.3 𑀆𑀲𑀯𑀕𑁄𑀘𑁆𑀙𑀓
-
-2112\. 𑀦𑁄 𑀆𑀲𑀯𑀸, 𑀲𑀸𑀲𑀯𑀸, 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀲𑀸𑀲𑀯𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀸𑀲𑀯𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸, 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸”𑀢𑀺𑀧𑀺. 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀲𑀸𑀲𑀯𑀸.
-
-##### 14.2.2.4--9 𑀲𑀁𑀬𑁄𑀚𑀦𑀕𑁄𑀘𑁆𑀙𑀓𑀸𑀤𑀺
-
-2113\. 𑀦𑁄 𑀲𑀁𑀬𑁄𑀚𑀦𑀸…𑀧𑁂… 𑀦𑁄 𑀕𑀦𑁆𑀣𑀸…𑀧𑁂… 𑀦𑁄 𑀑𑀖𑀸…𑀧𑁂… 𑀦𑁄 𑀬𑁄𑀕𑀸…𑀧𑁂… 𑀦𑁄 𑀦𑀻𑀯𑀭𑀡𑀸…𑀧𑁂… 𑀦𑁄 𑀧𑀭𑀸𑀫𑀸𑀲𑀸…𑀧𑁂… .
-
-##### 14.2.2.10 𑀫𑀳𑀦𑁆𑀢𑀭𑀤𑀼𑀓
-
-2114\. 𑀲𑀸𑀭𑀫𑁆𑀫𑀡𑀸, 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀸, 𑀘𑁂𑀢𑀲𑀺𑀓𑀸, 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀸, 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸, 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀼𑀦𑁄, 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄, 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸, 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀼𑀦𑁄, 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄, 𑀩𑀸𑀳𑀺𑀭𑀸, 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸, 𑀅𑀦𑀼𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸.
-
-##### 14.2.2.11--13 𑀉𑀧𑀸𑀤𑀸𑀦𑀕𑁄𑀘𑁆𑀙𑀓𑀸𑀤𑀺
-
-2115\. 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸𑀦𑀸…𑀧𑁂… 𑀦𑁄 𑀓𑀺𑀮𑁂𑀲𑀸…𑀧𑁂… 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸, 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸, 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸, 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸, 𑀲𑀯𑀺𑀢𑀓𑁆𑀓𑀸, 𑀲𑀯𑀺𑀘𑀸𑀭𑀸, 𑀲𑀺𑀬𑀸 𑀲𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸, 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸, 𑀦 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸, 𑀦 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸, 𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸, 𑀅𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸, 𑀅𑀦𑀺𑀬𑀢𑀸, 𑀲𑀉𑀢𑁆𑀢𑀭𑀸, 𑀅𑀭𑀡𑀸𑀢𑀺.
-
-2116\. 𑀧𑀜𑁆𑀳𑀸𑀧𑀼𑀘𑁆𑀙𑀓𑀁.
-
-2117\. 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀯𑀺𑀪𑀗𑁆𑀕𑁄 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑁄.
 </TabItem>
 <TabItem label="Interlinear">
 (714.)
@@ -1009,7 +853,95 @@ They have an external object.
 🚹⨂①🆎(anidassana+appaṭigha)  
 invisible and intangible  
 They are invisible and non-resistant.
+</TabItem>
+</Tabs>
 
+
+### 14.2.2 Duka — The Five Precepts Across All 100 Abhidhamma Dyads (Unit 717)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+#### (717.) Complete 100-Dyad × 5-Precept Matrix
+
+| Dyad Cluster | Uniform Classification Across All 5 Precepts |
+| :--- | :--- |
+| **`14.2.2.1 Hetugocchaka`** *(6 Dyads)* | Not roots, have roots, associated with roots; **N/A** for both roots & having roots (have roots & not roots); **N/A** for both roots & associated (associated & not roots); not roots & have roots |
+| **`14.2.2.2 Cūḷantaraduka`** *(7 Dyads)* | With cause, `saṅkhata` (mental construction), invisible, non-resistant, formless, `lokiya` (of the world), cognisable by some `viññāṇa` and not by some |
+| **`14.2.2.3 Āsavagocchaka`** *(6 Dyads)* | Not `āsava`s, with `āsava`s, dissociated from `āsava`s; **N/A** for both `āsava`s & with `āsava`s (with `āsava`s & not `āsava`s); **N/A** for both `āsava`s & associated or associated & not `āsava`s; dissociated & with `āsava`s |
+| **`14.2.2.4–9` Bond–Misapprehension** | Same uniform pattern: not `saññojana`s, not knots, not `ogha`s, not `yoga`s, not `nīvaraṇa`s, not `parāmāsa`s … |
+| **`14.2.2.10 Mahantaraduka`** *(14 Dyads)* | With object, not mind, `cetasika`s, associated, connected, originated by, arising together with, and following mind (plus all 3 compound mind dyads), external, not derived, unfuelled |
+| **`14.2.2.11–12` Fuel & Defilement** | Not `upādāna`, not mental corruptions … |
+| **`14.2.2.13 Piṭṭhiduka`** *(18 Dyads)* | Not abandoned by seeing/`bhāvanā` (nor roots); **with applied & sustained thought**; with/without joy; accompanied/not by joy, pleasure, `upekkhā`; **of the sense sphere**, not form/formless; included, not leading out, unfixed, surpassable, without conflict |
+
+*Catechism. The Analysis of Precepts is concluded.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### 14.2.2 Duka
+
+##### 14.2.2.1 Hetugocchaka
+
+(717.)
+
+2110\. Na hetū sahetukā, hetusampayuttā. Na vattabbā “hetū ceva sahetukā cā”ti, sahetukā ceva na ca hetū, na vattabbā “hetū ceva hetusampayuttā cā”ti, hetusampayuttā ceva na ca hetū, na hetusahetukā.
+
+##### 14.2.2.2 Cūḷantaraduka
+
+2111\. Sappaccayā, saṅkhatā, anidassanā, appaṭighā, arūpā, lokiyā, kenaci viññeyyā, kenaci na viññeyyā.
+
+##### 14.2.2.3 Āsavagocchaka
+
+2112\. No āsavā, sāsavā, āsavavippayuttā, na vattabbā “āsavā ceva sāsavā cā”ti, sāsavā ceva no ca āsavā, na vattabbā “āsavā ceva āsavasampayuttā cā”tipi, “āsavasampayuttā ceva no ca āsavā”tipi. Āsavavippayuttā sāsavā.
+
+##### 14.2.2.4--9 Saṃyojanagocchakādi
+
+2113\. No saṁyojanā…pe… no ganthā…pe… no oghā…pe… no yogā…pe… no nīvaraṇā…pe… no parāmāsā…pe… .
+
+##### 14.2.2.10 Mahantaraduka
+
+2114\. Sārammaṇā, no cittā, cetasikā, cittasampayuttā, cittasaṁsaṭṭhā, cittasamuṭṭhānā, cittasahabhuno, cittānuparivattino, cittasaṁsaṭṭhasamuṭṭhānā, cittasaṁsaṭṭhasamuṭṭhānasahabhuno, cittasaṁsaṭṭhasamuṭṭhānānuparivattino, bāhirā, no upādā, anupādinnā.
+
+##### 14.2.2.11--13 Upādānagocchakādi
+
+2115\. No upādānā…pe… no kilesā…pe… na dassanena pahātabbā, na bhāvanāya pahātabbā, na dassanena pahātabbahetukā, na bhāvanāya pahātabbahetukā, savitakkā, savicārā, siyā sappītikā, siyā appītikā, siyā pītisahagatā, siyā na pītisahagatā, siyā sukhasahagatā, siyā na sukhasahagatā, siyā upekkhāsahagatā, siyā na upekkhāsahagatā, kāmāvacarā, na rūpāvacarā, na arūpāvacarā, pariyāpannā, aniyyānikā, aniyatā, sauttarā, araṇāti.
+
+2116\. Pañhāpucchakaṁ.
+
+2117\. Sikkhāpadavibhaṅgo niṭṭhito.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 14.2.2 𑀤𑀼𑀓
+
+##### 14.2.2.1 𑀳𑁂𑀢𑀼𑀕𑁄𑀘𑁆𑀙𑀓
+
+(717.)
+
+2110\. 𑀦 𑀳𑁂𑀢𑀽 𑀲𑀳𑁂𑀢𑀼𑀓𑀸, 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸. 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽, 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺, 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦 𑀘 𑀳𑁂𑀢𑀽, 𑀦 𑀳𑁂𑀢𑀼𑀲𑀳𑁂𑀢𑀼𑀓𑀸.
+
+##### 14.2.2.2 𑀘𑀽𑀴𑀦𑁆𑀢𑀭𑀤𑀼𑀓
+
+2111\. 𑀲𑀧𑁆𑀧𑀘𑁆𑀘𑀬𑀸, 𑀲𑀗𑁆𑀔𑀢𑀸, 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀸, 𑀅𑀧𑁆𑀧𑀝𑀺𑀖𑀸, 𑀅𑀭𑀽𑀧𑀸, 𑀮𑁄𑀓𑀺𑀬𑀸, 𑀓𑁂𑀦𑀘𑀺 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸, 𑀓𑁂𑀦𑀘𑀺 𑀦 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸.
+
+##### 14.2.2.3 𑀆𑀲𑀯𑀕𑁄𑀘𑁆𑀙𑀓
+
+2112\. 𑀦𑁄 𑀆𑀲𑀯𑀸, 𑀲𑀸𑀲𑀯𑀸, 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀲𑀸𑀲𑀯𑀸 𑀘𑀸”𑀢𑀺, 𑀲𑀸𑀲𑀯𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸, 𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸 “𑀆𑀲𑀯𑀸 𑀘𑁂𑀯 𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑀸”𑀢𑀺𑀧𑀺, “𑀆𑀲𑀯𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀦𑁄 𑀘 𑀆𑀲𑀯𑀸”𑀢𑀺𑀧𑀺. 𑀆𑀲𑀯𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀲𑀸𑀲𑀯𑀸.
+
+##### 14.2.2.4--9 𑀲𑀁𑀬𑁄𑀚𑀦𑀕𑁄𑀘𑁆𑀙𑀓𑀸𑀤𑀺
+
+2113\. 𑀦𑁄 𑀲𑀁𑀬𑁄𑀚𑀦𑀸…𑀧𑁂… 𑀦𑁄 𑀕𑀦𑁆𑀣𑀸…𑀧𑁂… 𑀦𑁄 𑀑𑀖𑀸…𑀧𑁂… 𑀦𑁄 𑀬𑁄𑀕𑀸…𑀧𑁂… 𑀦𑁄 𑀦𑀻𑀯𑀭𑀡𑀸…𑀧𑁂… 𑀦𑁄 𑀧𑀭𑀸𑀫𑀸𑀲𑀸…𑀧𑁂… .
+
+##### 14.2.2.10 𑀫𑀳𑀦𑁆𑀢𑀭𑀤𑀼𑀓
+
+2114\. 𑀲𑀸𑀭𑀫𑁆𑀫𑀡𑀸, 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀸, 𑀘𑁂𑀢𑀲𑀺𑀓𑀸, 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸, 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀸, 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸, 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀼𑀦𑁄, 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄, 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸, 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀼𑀦𑁄, 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄, 𑀩𑀸𑀳𑀺𑀭𑀸, 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸, 𑀅𑀦𑀼𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸.
+
+##### 14.2.2.11--13 𑀉𑀧𑀸𑀤𑀸𑀦𑀕𑁄𑀘𑁆𑀙𑀓𑀸𑀤𑀺
+
+2115\. 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸𑀦𑀸…𑀧𑁂… 𑀦𑁄 𑀓𑀺𑀮𑁂𑀲𑀸…𑀧𑁂… 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸, 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸, 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸, 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸, 𑀲𑀯𑀺𑀢𑀓𑁆𑀓𑀸, 𑀲𑀯𑀺𑀘𑀸𑀭𑀸, 𑀲𑀺𑀬𑀸 𑀲𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀅𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸, 𑀲𑀺𑀬𑀸 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸, 𑀲𑀺𑀬𑀸 𑀦 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸, 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸, 𑀦 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸, 𑀦 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸, 𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸, 𑀅𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸, 𑀅𑀦𑀺𑀬𑀢𑀸, 𑀲𑀉𑀢𑁆𑀢𑀭𑀸, 𑀅𑀭𑀡𑀸𑀢𑀺.
+
+2116\. 𑀧𑀜𑁆𑀳𑀸𑀧𑀼𑀘𑁆𑀙𑀓𑀁.
+
+2117\. 𑀲𑀺𑀓𑁆𑀔𑀸𑀧𑀤𑀯𑀺𑀪𑀗𑁆𑀕𑁄 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑁄.
+</TabItem>
+<TabItem label="Interlinear">
 #### Dyads
 
 ##### 14.2.2.1 Hetugocchaka

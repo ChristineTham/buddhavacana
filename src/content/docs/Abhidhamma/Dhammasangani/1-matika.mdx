@@ -12,305 +12,50 @@ Part 1 of the *Dhammasaṅgaṇī* (*1 Mātikā*), setting out the complete anal
 
 ## Overview of the *Mātikā*
 
-The *Mātikā* (analytical matrix) serves as the master schema for the entire Abhidhamma Piṭaka. Its 164 headings partition all `dhamma`s (*dhammā*) into mutually exclusive triads (*tika*) and dyads (*duka*).
+The *Mātikā* (analytical matrix) is the master taxonomy of the Abhidhamma Piṭaka, partitioning all `dhamma`s across **164 canonical headings**: 22 triads, 100 Abhidhamma dyads arranged into 13 clusters, and 42 Suttanta dyads. Each subsection below pairs structured translation tables with the complete verbatim Pāḷi, Brahmi, and Interlinear text.
 
 ```mermaid
 flowchart LR
-    MAT["Mātikā (164 Headings)"]
-    T["1.1 Tikamātikā (22 Triads)"]
-    D["1.2 Dukamātikā (100 Abhidhamma Dyads)"]
-    S["1.3 Suttantikadukamātikā (42 Suttanta Dyads)"]
-
+    MAT["1 Mātikā<br/>164 Headings"]
+    T["1.1 Tikamātikā<br/>22 Triads"]
+    D["1.2 Dukamātikā<br/>100 Abhidhamma Dyads<br/>(13 Clusters)"]
+    S["1.3 Suttantikaduka<br/>42 Suttanta Dyads"]
     MAT --> T
     MAT --> D
     MAT --> S
-
-    D --> D1["Hetugocchaka & Cūḷantaraduka (6 + 7 = 13)"]
-    D --> D2["7 Defilement Clusters (6+6+6+6+6+6+5 = 41)"]
-    D --> D3["Mahantaraduka (14)"]
-    D --> D4["Upādāna & Kilesa Clusters (6 + 8 = 14)"]
-    D --> D5["Piṭṭhiduka (18)"]
 ```
 
-*Volume flow of the 164 Mātikā headings into triads, Abhidhamma dyad clusters, and Suttanta dyads:*
+---
+
+## 1.1 Tikamātikā — Matrix of 22 Triads
+
+The 22 triads partition all `dhamma`s across four thematic bands: ethical and affective quality (1–7), abandonment and progress (8–11), scope and value (12–16), and time, space, and sensory visibility (17–22).
 
 ```mermaid
-sankey
-
-Matika (164),1.1 Tikamatika (Triads),22
-Matika (164),1.2 Dukamatika (Abhidhamma Dyads),100
-Matika (164),1.3 Suttantikadukamatika (Suttanta Dyads),42
-1.2 Dukamatika (Abhidhamma Dyads),Hetugocchaka & Culantaraduka,13
-1.2 Dukamatika (Abhidhamma Dyads),7 Defilement Clusters,41
-1.2 Dukamatika (Abhidhamma Dyads),Mahantaraduka (Great Intermediate),14
-1.2 Dukamatika (Abhidhamma Dyads),Upadana & Kilesa Clusters,14
-1.2 Dukamatika (Abhidhamma Dyads),Pitthiduka (Final Dyads),18
+flowchart LR
+    TK["22 Triads"] --> B1["1–7 Ethical & Affective<br/>Kusala · Vedanā · Vipāka · Upādinna<br/>Saṁkiliṭṭha · Vitakka · Pīti"]
+    TK --> B2["8–11 Abandonment & Progress<br/>Dassana · Dassana-hetuka<br/>Ācayagāmi · Sekkha"]
+    TK --> B3["12–16 Scope & Value<br/>Paritta · Parittārammaṇa · Hīna<br/>Micchattaniyata · Maggārammaṇa"]
+    TK --> B4["17–22 Time, Space & Visibility<br/>Uppanna · Atīta · Atītārammaṇa<br/>Ajjhatta · Ajjhattārammaṇa · Sanidassana"]
 ```
 
-### Proportional & Quantitative View of the 13 Abhidhamma Dyad Clusters (`100` Dyads)
+### 1.1.1 Ethical, Affective & Abandonment Triads (1.1.1–1.1.11)
 
-```mermaid
-xychart-beta horizontal
-    title "Dyads Across the 13 Abhidhamma Clusters (Total = 100)"
-    x-axis ["Pitthiduka", "Mahantaraduka", "Kilesa", "Culantaraduka", "Hetu", "Asava", "Sannojana", "Gantha", "Ogha", "Yoga", "Nivarana", "Upadana", "Paramasa"]
-    y-axis "Number of Dyads" 0 --> 20
-    bar [18, 14, 8, 7, 6, 6, 6, 6, 6, 6, 6, 6, 5]
-```
-
-```mermaid
-treeView
-"Mātikā — 164 Analytical Headings"
-  "1.1 Tikamātikā (22 Triads)"
-    "Ethical & Affective (1–7): Kusala, Vedanā, Vipāka, Upādinna, Saṁkiliṭṭha, Vitakka, Pīti"
-    "Abandonment & Progress (8–11): Dassana, Dassana-hetuka, Ācayagāmi, Sekkha"
-    "Scope & Value (12–16): Paritta, Parittārammaṇa, Hīna, Micchattaniyata, Maggārammaṇa"
-    "Temporal, Spatial & Sensory (17–22): Uppanna, Atīta, Atītārammaṇa, Ajjhatta, Ajjhattārammaṇa, Sanidassana"
-  "1.2 Dukamātikā (100 Abhidhamma Dyads — 13 Clusters)"
-    "Roots & Short Intermediate (13): Hetugocchaka (6) · Cūḷantaraduka (7)"
-    "7 Defilement Clusters (41): Āsava (6) · Saññojana (6) · Gantha (6) · Ogha (6) · Yoga (6) · Nīvaraṇa (6) · Parāmāsa (5)"
-    "Great Intermediate (14): Mahantaraduka (14)"
-    "Fuel & Pollutions (14): Upādānagocchaka (6) · Kilesagocchaka (8)"
-    "Final Dyads (18): Piṭṭhiduka (18)"
-  "1.3 Suttantikadukamātikā (42 Suttanta Dyads)"
-    "Epistemic, Language, Views, Discipline, Faculties & Knowledges (42 pairs)"
-```
-
-### Summary Table: The 22 Triads (*Tikamātikā*) — Original Pāḷi & English Gloss
-
-| # | Pāḷi Triad | First Term (Pāḷi — Gloss) | Second Term (Pāḷi — Gloss) | Third Term (Pāḷi — Gloss) |
-| --- | --- | --- | --- | --- |
-| 1 | *Kusalattika* | *kusalā* — wholesome | *akusalā* — unwholesome | *abyākatā* — indeterminate |
-| 2 | *Vedanāttika* | *sukhāya vedanāya sampayuttā* — associated with pleasant feeling | *dukkhāya vedanāya sampayuttā* — associated with painful feeling | *adukkhamasukhāya vedanāya sampayuttā* — associated with neither-painful-nor-pleasant feeling |
-| 3 | *Vipākattika* | *vipākā* — resultant | *vipākadhammadhammā* — subject to giving result | *nevavipākanavipākadhammadhammā* — neither resultant nor subject to giving result |
-| 4 | *Upādinnattika* | *upādinnupādāniyā* — fuel-taken and subject to fuel | *anupādinnupādāniyā* — not fuel-taken, subject to fuel | *anupādinnaanupādāniyā* — neither fuel-taken nor subject to fuel |
-| 5 | *Saṁkiliṭṭhattika* | *saṁkiliṭṭhasaṁkilesikā* — polluted and subject to pollution | *asaṁkiliṭṭhasaṁkilesikā* — unpolluted, subject to pollution | *asaṁkiliṭṭhaasaṁkilesikā* — unpolluted and not subject to pollution |
-| 6 | *Vitakkattika* | *savitakkasavicārā* — with initial and sustained application | *avitakkavicāramattā* — without initial, with sustained application only | *avitakkaavicārā* — without initial and without sustained application |
-| 7 | *Pītittika* | *pītisahagatā* — accompanied by joy | *sukhasahagatā* — accompanied by pleasure | *upekkhāsahagatā* — accompanied by equanimity |
-| 8 | *Dassanenapahātabbattika* | *dassanena pahātabbā* — abandonable by seeing | *bhāvanāya pahātabbā* — abandonable by cultivation | *neva dassanena na bhāvanāya pahātabbā* — abandonable by neither |
-| 9 | *Dassanenapahātabbahetukattika* | *dassanena pahātabbahetukā* — roots abandonable by seeing | *bhāvanāya pahātabbahetukā* — roots abandonable by cultivation | *neva dassanena na bhāvanāya pahātabbahetukā* — roots abandonable by neither |
-| 10 | *Ācayagāmittika* | *ācayagāmino* — leading to accumulation | *apacayagāmino* — leading to dispersal | *nevācayagāmināpacayagāmino* — leading to neither |
-| 11 | *Sekkhattika* | *sekkhā* — of a learner | *asekkhā* — of one beyond learning | *nevasekkhanāsekkhā* — neither of a learner nor beyond learning |
-| 12 | *Parittattika* | *parittā* — limited (sense-sphere) | *mahaggatā* — exalted (form/formless) | *appamāṇā* — immeasurable (beyond the world) |
-| 13 | *Parittārammaṇattika* | *parittārammaṇā* — with limited objects | *mahaggatārammaṇā* — with exalted objects | *appamāṇārammaṇā* — with immeasurable objects |
-| 14 | *Hīnattika* | *hīnā* — inferior | *majjhimā* — medium | *paṇītā* — superior |
-| 15 | *Micchattaniyatattika* | *micchattaniyatā* — fixed in wrongness | *sammattaniyatā* — fixed in rightness | *aniyatā* — unfixed |
-| 16 | *Maggārammaṇattika* | *maggārammaṇā* — with the path as object | *maggahetukā* — with the path as root | *maggādhipatino* — with the path as predominance |
-| 17 | *Uppannattika* | *uppannā* — arisen | *anuppannā* — unarisen | *uppādino* — bound to arise |
-| 18 | *Atītattika* | *atītā* — past | *anāgatā* — future | *paccuppannā* — present |
-| 19 | *Atītārammaṇattika* | *atītārammaṇā* — with past objects | *anāgatārammaṇā* — with future objects | *paccuppannārammaṇā* — with present objects |
-| 20 | *Ajjhattattika* | *ajjhattā* — internal | *bahiddhā* — external | *ajjhattabahiddhā* — internal and external |
-| 21 | *Ajjhattārammaṇattika* | *ajjhattārammaṇā* — with internal objects | *bahiddhārammaṇā* — with external objects | *ajjhattabahiddhārammaṇā* — with internal and external objects |
-| 22 | *Sanidassanattika* | *sanidassanasappaṭighā* — visible and resistant | *anidassanasappaṭighā* — invisible and resistant | *anidassanaappaṭighā* — invisible and non-resistant |
-
-### Summary Table: The 13 Clusters of Abhidhamma Dyads (*Dukamātikā*, 100 Dyads)
-
-| # | Original Pāḷi Cluster | English Gloss | Dyads | Key Pāḷi Technical Terms & Glosses |
-| --- | --- | --- | --- | --- |
-| 1 | *Hetugocchaka* | Cluster of Roots | 6 | *hetu* (root), *sahetuka* (with root), *hetusampayutta* (associated with root) |
-| 2 | *Cūḷantaraduka* | Short Intermediate Dyads | 7 | *sappaccaya* (caused), `saṅkhata` (mental construction), *sanidassana* (visible), *sappaṭigha* (resistant), *rūpī* (having form), `lokiya` (of the world), *kenaci viññeyya* (cognisable by some) |
-| 3 | *Āsavagocchaka* | Cluster of Defilements | 6 | *āsava* (defilement), *sāsava* (subject to defilements), *āsavasampayutta* (associated with defilements) |
-| 4 | *Saññojanagocchaka* | Cluster of Bonds | 6 | *saññojana* (bond), *saññojaniya* (subject to bonds), *saññojanasampayutta* (associated with bonds) |
-| 5 | *Ganthagocchaka* | Cluster of Knots | 6 | *gantha* (bodily knot), *ganthaniya* (subject to knots), *ganthasampayutta* (associated with knots) |
-| 6 | *Oghagocchaka* | Cluster of Floods | 6 | *ogha* (flood), *oghaniya* (subject to floods), *oghasampayutta* (associated with floods) |
-| 7 | *Yogagocchaka* | Cluster of Yokes | 6 | *yoga* (yoke), *yoganiya* (subject to yokes), *yogasampayutta* (associated with yokes) |
-| 8 | *Nīvaraṇagocchaka* | Cluster of Hindrances | 6 | *nīvaraṇa* (hindrance), *nīvaraṇiya* (subject to hindrances), *nīvaraṇasampayutta* (associated with hindrances) |
-| 9 | *Parāmāsagocchaka* | Cluster of Misapprehension | 5 | *parāmāsa* (misapprehension), *parāmaṭṭha* (subject to misapprehension), *parāmāsasampayutta* (associated with misapprehension) |
-| 10 | *Mahantaraduka* | Great Intermediate Dyads | 14 | *sārammaṇa* (having an object), *citta* (mind), *cetasika* (mental factor), *cittasamuṭṭhāna* (originated by mind), *ajjhattika* (internal), *upādā* (derived), *upādinna* (fuel-taken) |
-| 11 | *Upādānagocchaka* | Cluster of Fuel | 6 | *upādāna* (fuel), *upādāniya* (subject to fuel), *upādānasampayutta* (associated with fuel) |
-| 12 | *Kilesagocchaka* | Cluster of Pollutions | 8 | *kilesa* (pollution), *saṁkilesika* (subject to pollution), *saṁkiliṭṭha* (polluted), *kilesasampayutta* (associated with pollutions) |
-| 13 | *Piṭṭhiduka* | Final Dyads | 18 | *savitakka* (with initial application), *savicāra* (with sustained application), *sappītika* (with joy), *kāmāvacara* / *rūpāvacara* / *arūpāvacara* (three spheres), *pariyāpanna* (included), *niyyānika* (leading out), *niyata* (fixed), *sauttara* (surpassable), *saraṇa* (with conflict) |
-
-### Summary Table: The 42 Suttanta Dyads (*Suttantikadukamātikā*)
-
-| Group | Dyads | Original Pāḷi Pairs & English Glosses |
-| --- | --- | --- |
-| Epistemic & ethical contrasts | 1–5 | *vijjābhāgī* / *avijjābhāgī* (partaking of knowledge / ignorance), *vijjūpama* / *vajirūpama* (lightning / diamond), *bāla* / *paṇḍita* (foolish / wise), *kaṇha* / *sukka* (dark / bright), *tapanīya* / *atapanīya* (causing remorse / not causing remorse) |
-| Language & basic duality | 6–10 | *adhivacana* (designation), *nirutti* (expression), *paññatti* (informational concept), *nāma* / *rūpa* (name / form), *avijjā* / *bhavataṇhā* (ignorance / craving for existence) |
-| Speculative views (*diṭṭhi*) | 11–14 | *bhavadiṭṭhi* / *vibhavadiṭṭhi* (existence / non-existence), *sassatadiṭṭhi* / *ucchedadiṭṭhi* (eternalism / annihilationism), *antavā* / *anantavā* (finite / infinite), *pubbantānudiṭṭhi* / *aparantānudiṭṭhi* (past / future views) |
-| Moral & disciplinary pairs | 15–20 | *ahirika* / *anottappa* (shamelessness / recklessness), *hiri* / *ottappa* (shame / fear of wrongdoing), *dovacassatā* / *sovacassatā* (difficult / easy to admonish), *āpatti* / *samāpatti* (skill in offences / attainments) |
-| Analytical skills & faculties | 21–32 | *dhātu* / *manasikāra* (components / attention), *āyatana* / *paṭiccasamuppāda* (sense-bases / contingent coarising), *ṭhāna* / *aṭṭhāna* (possible / impossible), *ajjava* / *maddava* (uprightness / gentleness), *khanti* / *soracca* (patience / mildness), *sati* / *sampajañña* (awareness / clear comprehension), *samatha* / *vipassanā* (serenity / insight) |
-| Virtues, failures, & knowledges | 33–42 | *samathanimitta* / *paggāhanimitta* (serenity / exertion), *sīlavipatti* / *diṭṭhivipatti* (moral / view failure & accomplishment), *saṁvega* / *padhāna* (urgency / effort), *khaye ñāṇa* / *anuppāde ñāṇa* (knowledge of destruction / non-arising) |
-
-## 1.1 Tikamātikā (Matrix of Triads)
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-#### 1.1.1 Kusalattika
-
-#### 1.1.1 Triad of the Wholesome Wholesome `dhamma`s (phenomena / mental constructions).
-
-Unwholesome `dhamma`s.
-
-Indeterminate `dhamma`s.
-
-#### 1.1.2 Triad of Feeling
-
-`Dhamma`s associated with pleasant `vedanā` (feeling).
-
-`Dhamma`s associated with painful `vedanā`.
-
-`Dhamma`s associated with neither-painful-nor-pleasant `vedanā`.
-
-#### 1.1.3 Triad of Result
-
-Resultant `dhamma`s.
-
-`Dhamma`s subject to giving result.
-
-`Dhamma`s neither resultant nor subject to giving result.
-
-#### 1.1.4 Triad of the Fuel-Taken
-
-`Dhamma`s fuel-taken and subject to `upādāna` (fuel).
-
-`Dhamma`s not fuel-taken but subject to `upādāna`.
-
-`Dhamma`s neither fuel-taken nor subject to `upādāna`.
-
-#### 1.1.5 Triad of the Polluted
-
-`Dhamma`s polluted and subject to `kilesa` (pollution).
-
-`Dhamma`s unpolluted but subject to `kilesa`.
-
-`Dhamma`s unpolluted and not subject to `kilesa`. ### 1.1.6 Triad of Initial Application.
-
-#### 1.1.6 Vitakkattika
-
-`Dhamma`s with initial application and sustained application.
-
-`Dhamma`s without initial application, with sustained application only.
-
-`Dhamma`s without initial application and without sustained application.
-
-#### 1.1.7 Triad of Joy
-
-`Dhamma`s accompanied by joy.
-
-`Dhamma`s accompanied by pleasure.
-
-`Dhamma`s accompanied by `upekkhā` (equanimity).
-
-#### 1.1.8 Triad of Abandonable by Seeing
-
-`Dhamma`s to be abandoned by seeing.
-
-`Dhamma`s to be abandoned by cultivation.
-
-`Dhamma`s to be abandoned neither by seeing nor by cultivation.
-
-#### 1.1.9 Triad of Having Roots Abandonable by Seeing
-
-`Dhamma`s whose roots are to be abandoned by seeing.
-
-`Dhamma`s whose roots are to be abandoned by cultivation.
-
-`Dhamma`s whose roots are to be abandoned neither by seeing nor by cultivation.
-
-#### 1.1.10 Triad of Leading to Accumulation
-
-`Dhamma`s leading to accumulation.
-
-`Dhamma`s leading to dispersal.
-
-`Dhamma`s leading neither to accumulation nor to dispersal. ### 1.1.11 Triad of the Learner.
-
-#### 1.1.11 Sekkhattika
-
-`Dhamma`s of a learner.
-
-`Dhamma`s of one beyond learning.
-
-`Dhamma`s neither of a learner nor of one beyond learning. ### 1.1.12 Triad of the Limited.
-
-#### 1.1.12 Parittattika
-
-Limited `dhamma`s.
-
-Exalted `dhamma`s.
-
-`appamāṇa` (measureless) `dhamma`s.
-
-#### 1.1.13 Triad of Having Limited Objects
-
-`Dhamma`s with limited objects.
-
-`Dhamma`s with exalted objects.
-
-`Dhamma`s with `appamāṇa` objects.
-
-#### 1.1.14 Triad of the Inferior
-
-Inferior `dhamma`s.
-
-Medium `dhamma`s.
-
-Superior `dhamma`s. ### 1.1.15 Triad of Fixed in Wrongness.
-
-#### 1.1.15 Micchattaniyatattika
-
-`Dhamma`s fixed in wrongness.
-
-`Dhamma`s fixed in rightness.
-
-Unfixed `dhamma`s.
-
-#### 1.1.16 Triad of Having the Path as Object
-
-`Dhamma`s with the `magga` (path) as object.
-
-`Dhamma`s with the `magga` as root.
-
-`Dhamma`s with the `magga` as predominance. ### 1.1.17 Triad of the Arisen.
-
-#### 1.1.17 Uppannattika
-
-Arisen `dhamma`s.
-
-Unarisen `dhamma`s.
-
-`Dhamma`s bound to arise.
-
-#### 1.1.18 Triad of the Past
-
-Past `dhamma`s.
-
-Future `dhamma`s.
-
-Present `dhamma`s.
-
-#### 1.1.19 Triad of Having Past Objects
-
-`Dhamma`s with past objects.
-
-`Dhamma`s with future objects.
-
-`Dhamma`s with present objects. ### 1.1.20 Triad of the Internal.
-
-#### 1.1.20 Ajjhattattika
-
-Internal `dhamma`s.
-
-External `dhamma`s.
-
-Internal and external `dhamma`s.
-
-#### 1.1.21 Triad of Having Internal Objects
-
-`Dhamma`s with `atta` (self) objects.
-
-`Dhamma`s with external objects.
-
-`Dhamma`s with internal and external objects. ### 1.1.22 Triad of the Visible.
-
-#### 1.1.22 Sanidassanattika
-
-Visible and resistant `dhamma`s.
-
-Invisible and resistant `dhamma`s.
-
-Invisible and non-resistant `dhamma`s.
-
-The Matrix of Triads.
+| # | Triad (`Pāḷi`) | Terms 1 & 2 | Term 3 |
+| :--- | :--- | :--- | :--- |
+| `1.1.1` | `Kusalattika` | 1. Wholesome `dhamma`s (phenomena / mental constructions).<br/>2. Unwholesome `dhamma`s. | 3. Indeterminate `dhamma`s. |
+| `1.1.2` | `Vedanāttika` | 1. `Dhamma`s associated with pleasant `vedanā` (feeling).<br/>2. `Dhamma`s associated with painful `vedanā`. | 3. `Dhamma`s associated with neither-painful-nor-pleasant `vedanā`. |
+| `1.1.3` | `Vipākattika` | 1. Resultant `dhamma`s.<br/>2. `Dhamma`s subject to giving result. | 3. `Dhamma`s neither resultant nor subject to giving result. |
+| `1.1.4` | `Upādinnattika` | 1. `Dhamma`s fuel-taken and subject to `upādāna` (fuel).<br/>2. `Dhamma`s not fuel-taken but subject to `upādāna`. | 3. `Dhamma`s neither fuel-taken nor subject to `upādāna`. |
+| `1.1.5` | `Saṃkiliṭṭhattika` | 1. `Dhamma`s polluted and subject to `kilesa` (pollution).<br/>2. `Dhamma`s unpolluted but subject to `kilesa`. | 3. `Dhamma`s unpolluted and not subject to `kilesa`. |
+| `1.1.6` | `Vitakkattika` | 1. `Dhamma`s with initial application and sustained application.<br/>2. `Dhamma`s without initial application, with sustained application only. | 3. `Dhamma`s without initial application and without sustained application. |
+| `1.1.7` | `Pītittika` | 1. `Dhamma`s accompanied by joy.<br/>2. `Dhamma`s accompanied by pleasure. | 3. `Dhamma`s accompanied by `upekkhā` (equanimity). |
+| `1.1.8` | `Dassanenapahātabbattika` | 1. `Dhamma`s to be abandoned by seeing.<br/>2. `Dhamma`s to be abandoned by cultivation. | 3. `Dhamma`s to be abandoned neither by seeing nor by cultivation. |
+| `1.1.9` | `Dassanenapahātabbahetukattika` | 1. `Dhamma`s whose roots are to be abandoned by seeing.<br/>2. `Dhamma`s whose roots are to be abandoned by cultivation. | 3. `Dhamma`s whose roots are to be abandoned neither by seeing nor by cultivation. |
+| `1.1.10` | `Ācayagāmittika` | 1. `Dhamma`s leading to accumulation.<br/>2. `Dhamma`s leading to dispersal. | 3. `Dhamma`s leading neither to accumulation nor to dispersal. |
+| `1.1.11` | `Sekkhattika` | 1. `Dhamma`s of a learner.<br/>2. `Dhamma`s of one beyond learning. | 3. `Dhamma`s neither of a learner nor of one beyond learning. |
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 #### 1.1.1 Kusalattika
@@ -400,96 +145,6 @@ The Matrix of Triads.
 33\. Asekkhā dhammā. (1024, 1415)
 
 34\. Nevasekkhanāsekkhā dhammā. (1025, 1416)
-
-#### 1.1.12 Parittattika
-
-35\. Parittā dhammā. (1026, 1417)
-
-36\. Mahaggatā dhammā. (1027, 1418)
-
-37\. Appamāṇā dhammā. (1028, 1419)
-
-#### 1.1.13 Parittārammaṇattika
-
-38\. Parittārammaṇā dhammā. (1029, 1420)
-
-39\. Mahaggatārammaṇā dhammā. (1030, 1421)
-
-40\. Appamāṇārammaṇā dhammā. (1031, 1422)
-
-#### 1.1.14 Hīnattika
-
-41\. Hīnā dhammā. (1032, 1423)
-
-42\. Majjhimā dhammā. (1033, 1424)
-
-43\. Paṇītā dhammā. (1034, 1425)
-
-#### 1.1.15 Micchattaniyatattika
-
-44\. Micchattaniyatā dhammā. (1035, 1426)
-
-45\. Sammattaniyatā dhammā. (1036, 1427)
-
-46\. Aniyatā dhammā. (1037, 1428)
-
-#### 1.1.16 Maggārammaṇattika
-
-47\. Maggārammaṇā dhammā. (1038, 1429)
-
-48\. Maggahetukā dhammā. (1039, 1429)
-
-49\. Maggādhipatino dhammā. (1040, 1429)
-
-#### 1.1.17 Uppannattika
-
-50\. Uppannā dhammā. (1041, 1430)
-
-51\. Anuppannā dhammā. (1042, 1430)
-
-52\. Uppādino dhammā. (1043, 1430)
-
-#### 1.1.18 Atītattika
-
-53\. Atītā dhammā. (1044, 1431)
-
-54\. Anāgatā dhammā. (1045, 1431)
-
-55\. Paccuppannā dhammā. (1046, 1431)
-
-#### 1.1.19 Atītārammaṇattika
-
-56\. Atītārammaṇā dhammā. (1047, 1432)
-
-57\. Anāgatārammaṇā dhammā. (1048, 1433)
-
-58\. Paccuppannārammaṇā dhammā. (1049, 1434)
-
-#### 1.1.20 Ajjhattattika
-
-59\. Ajjhattā dhammā. (1050, 1435)
-
-60\. Bahiddhā dhammā. (1051, 1435)
-
-61\. Ajjhattabahiddhā dhammā. (1052, 1435)
-
-#### 1.1.21 Ajjhattārammaṇattika
-
-62\. Ajjhattārammaṇā dhammā. (1053, 1436)
-
-63\. Bahiddhārammaṇā dhammā. (1054, 1437)
-
-64\. Ajjhattabahiddhārammaṇā dhammā. (1055, 1437)
-
-#### 1.1.22 Sanidassanattika
-
-65\. Sanidassanasappaṭighā dhammā. (1056, 1438)
-
-66\. Anidassanasappaṭighā dhammā. (1057, 1439)
-
-67\. Anidassanaappaṭighā dhammā. (1058, 1440)
-
-68\. Tikamātikā.
 </TabItem>
 <TabItem label="Pāḷi (Brahmi)">
 #### 1.1.1 𑀓𑀼𑀲𑀮𑀢𑁆𑀢𑀺𑀓
@@ -579,96 +234,6 @@ The Matrix of Triads.
 33\. 𑀅𑀲𑁂𑀓𑁆𑀔𑀸 𑀥𑀫𑁆𑀫𑀸. (1024, 1415)
 
 34\. 𑀦𑁂𑀯𑀲𑁂𑀓𑁆𑀔𑀦𑀸𑀲𑁂𑀓𑁆𑀔𑀸 𑀥𑀫𑁆𑀫𑀸. (1025, 1416)
-
-#### 1.1.12 𑀧𑀭𑀺𑀢𑁆𑀢𑀢𑁆𑀢𑀺𑀓
-
-35\. 𑀧𑀭𑀺𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1026, 1417)
-
-36\. 𑀫𑀳𑀕𑁆𑀕𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1027, 1418)
-
-37\. 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1028, 1419)
-
-#### 1.1.13 𑀧𑀭𑀺𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀢𑁆𑀢𑀺𑀓
-
-38\. 𑀧𑀭𑀺𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1029, 1420)
-
-39\. 𑀫𑀳𑀕𑁆𑀕𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1030, 1421)
-
-40\. 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1031, 1422)
-
-#### 1.1.14 𑀳𑀻𑀦𑀢𑁆𑀢𑀺𑀓
-
-41\. 𑀳𑀻𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1032, 1423)
-
-42\. 𑀫𑀚𑁆𑀛𑀺𑀫𑀸 𑀥𑀫𑁆𑀫𑀸. (1033, 1424)
-
-43\. 𑀧𑀡𑀻𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1034, 1425)
-
-#### 1.1.15 𑀫𑀺𑀘𑁆𑀙𑀢𑁆𑀢𑀦𑀺𑀬𑀢𑀢𑁆𑀢𑀺𑀓
-
-44\. 𑀫𑀺𑀘𑁆𑀙𑀢𑁆𑀢𑀦𑀺𑀬𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1035, 1426)
-
-45\. 𑀲𑀫𑁆𑀫𑀢𑁆𑀢𑀦𑀺𑀬𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1036, 1427)
-
-46\. 𑀅𑀦𑀺𑀬𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1037, 1428)
-
-#### 1.1.16 𑀫𑀕𑁆𑀕𑀸𑀭𑀫𑁆𑀫𑀡𑀢𑁆𑀢𑀺𑀓
-
-47\. 𑀫𑀕𑁆𑀕𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1038, 1429)
-
-48\. 𑀫𑀕𑁆𑀕𑀳𑁂𑀢𑀼𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1039, 1429)
-
-49\. 𑀫𑀕𑁆𑀕𑀸𑀥𑀺𑀧𑀢𑀺𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1040, 1429)
-
-#### 1.1.17 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀢𑁆𑀢𑀺𑀓
-
-50\. 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1041, 1430)
-
-51\. 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1042, 1430)
-
-52\. 𑀉𑀧𑁆𑀧𑀸𑀤𑀺𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1043, 1430)
-
-#### 1.1.18 𑀅𑀢𑀻𑀢𑀢𑁆𑀢𑀺𑀓
-
-53\. 𑀅𑀢𑀻𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1044, 1431)
-
-54\. 𑀅𑀦𑀸𑀕𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1045, 1431)
-
-55\. 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1046, 1431)
-
-#### 1.1.19 𑀅𑀢𑀻𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀢𑁆𑀢𑀺𑀓
-
-56\. 𑀅𑀢𑀻𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1047, 1432)
-
-57\. 𑀅𑀦𑀸𑀕𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1048, 1433)
-
-58\. 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1049, 1434)
-
-#### 1.1.20 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀢𑁆𑀢𑀺𑀓
-
-59\. 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1050, 1435)
-
-60\. 𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀥𑀫𑁆𑀫𑀸. (1051, 1435)
-
-61\. 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀥𑀫𑁆𑀫𑀸. (1052, 1435)
-
-#### 1.1.21 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀢𑁆𑀢𑀺𑀓
-
-62\. 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1053, 1436)
-
-63\. 𑀩𑀳𑀺𑀤𑁆𑀥𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1054, 1437)
-
-64\. 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1055, 1437)
-
-#### 1.1.22 𑀲𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀢𑁆𑀢𑀺𑀓
-
-65\. 𑀲𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀲𑀧𑁆𑀧𑀝𑀺𑀖𑀸 𑀥𑀫𑁆𑀫𑀸. (1056, 1438)
-
-66\. 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀲𑀧𑁆𑀧𑀝𑀺𑀖𑀸 𑀥𑀫𑁆𑀫𑀸. (1057, 1439)
-
-67\. 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀅𑀧𑁆𑀧𑀝𑀺𑀖𑀸 𑀥𑀫𑁆𑀫𑀸. (1058, 1440)
-
-68\. 𑀢𑀺𑀓𑀫𑀸𑀢𑀺𑀓𑀸.
 </TabItem>
 <TabItem label="Interlinear">
 #### 1.1.1 Kusalattika
@@ -857,7 +422,212 @@ beyond learning | phenomena
 🚹⨂①🆎(na+eva+sekkha+nāsekkha) 🚹⨂①(dhamma)  
 neither learner nor beyond learning | phenomena  
 `Dhamma`s neither of a learner nor of one beyond learning. ### 1.1.12 Triad of the Limited.
+</TabItem>
+</Tabs>
 
+### 1.1.2 Scope, Time, Space & Visibility Triads (1.1.12–1.1.22)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+| # | Triad (`Pāḷi`) | Terms 1 & 2 | Term 3 |
+| :--- | :--- | :--- | :--- |
+| `1.1.12` | `Parittattika` | 1. Limited `dhamma`s.<br/>2. Exalted `dhamma`s. | 3. `appamāṇa` (measureless) `dhamma`s. |
+| `1.1.13` | `Parittārammaṇattika` | 1. `Dhamma`s with limited objects.<br/>2. `Dhamma`s with exalted objects. | 3. `Dhamma`s with `appamāṇa` objects. |
+| `1.1.14` | `Hīnattika` | 1. Inferior `dhamma`s.<br/>2. Medium `dhamma`s. | 3. Superior `dhamma`s. |
+| `1.1.15` | `Micchattaniyatattika` | 1. `Dhamma`s fixed in wrongness.<br/>2. `Dhamma`s fixed in rightness. | 3. Unfixed `dhamma`s. |
+| `1.1.16` | `Maggārammaṇattika` | 1. `Dhamma`s with the `magga` (path) as object.<br/>2. `Dhamma`s with the `magga` as root. | 3. `Dhamma`s with the `magga` as predominance. |
+| `1.1.17` | `Uppannattika` | 1. Arisen `dhamma`s.<br/>2. Unarisen `dhamma`s. | 3. `Dhamma`s bound to arise. |
+| `1.1.18` | `Atītattika` | 1. Past `dhamma`s.<br/>2. Future `dhamma`s. | 3. Present `dhamma`s. |
+| `1.1.19` | `Atītārammaṇattika` | 1. `Dhamma`s with past objects.<br/>2. `Dhamma`s with future objects. | 3. `Dhamma`s with present objects. |
+| `1.1.20` | `Ajjhattattika` | 1. Internal `dhamma`s.<br/>2. External `dhamma`s. | 3. Internal and external `dhamma`s. |
+| `1.1.21` | `Ajjhattārammaṇattika` | 1. `Dhamma`s with `atta` (self) objects.<br/>2. `Dhamma`s with external objects. | 3. `Dhamma`s with internal and external objects. |
+| `1.1.22` | `Sanidassanattika` | 1. Visible and resistant `dhamma`s.<br/>2. Invisible and resistant `dhamma`s. | 3. Invisible and non-resistant `dhamma`s. |
+
+*The Matrix of Triads.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### 1.1.12 Parittattika
+
+35\. Parittā dhammā. (1026, 1417)
+
+36\. Mahaggatā dhammā. (1027, 1418)
+
+37\. Appamāṇā dhammā. (1028, 1419)
+
+#### 1.1.13 Parittārammaṇattika
+
+38\. Parittārammaṇā dhammā. (1029, 1420)
+
+39\. Mahaggatārammaṇā dhammā. (1030, 1421)
+
+40\. Appamāṇārammaṇā dhammā. (1031, 1422)
+
+#### 1.1.14 Hīnattika
+
+41\. Hīnā dhammā. (1032, 1423)
+
+42\. Majjhimā dhammā. (1033, 1424)
+
+43\. Paṇītā dhammā. (1034, 1425)
+
+#### 1.1.15 Micchattaniyatattika
+
+44\. Micchattaniyatā dhammā. (1035, 1426)
+
+45\. Sammattaniyatā dhammā. (1036, 1427)
+
+46\. Aniyatā dhammā. (1037, 1428)
+
+#### 1.1.16 Maggārammaṇattika
+
+47\. Maggārammaṇā dhammā. (1038, 1429)
+
+48\. Maggahetukā dhammā. (1039, 1429)
+
+49\. Maggādhipatino dhammā. (1040, 1429)
+
+#### 1.1.17 Uppannattika
+
+50\. Uppannā dhammā. (1041, 1430)
+
+51\. Anuppannā dhammā. (1042, 1430)
+
+52\. Uppādino dhammā. (1043, 1430)
+
+#### 1.1.18 Atītattika
+
+53\. Atītā dhammā. (1044, 1431)
+
+54\. Anāgatā dhammā. (1045, 1431)
+
+55\. Paccuppannā dhammā. (1046, 1431)
+
+#### 1.1.19 Atītārammaṇattika
+
+56\. Atītārammaṇā dhammā. (1047, 1432)
+
+57\. Anāgatārammaṇā dhammā. (1048, 1433)
+
+58\. Paccuppannārammaṇā dhammā. (1049, 1434)
+
+#### 1.1.20 Ajjhattattika
+
+59\. Ajjhattā dhammā. (1050, 1435)
+
+60\. Bahiddhā dhammā. (1051, 1435)
+
+61\. Ajjhattabahiddhā dhammā. (1052, 1435)
+
+#### 1.1.21 Ajjhattārammaṇattika
+
+62\. Ajjhattārammaṇā dhammā. (1053, 1436)
+
+63\. Bahiddhārammaṇā dhammā. (1054, 1437)
+
+64\. Ajjhattabahiddhārammaṇā dhammā. (1055, 1437)
+
+#### 1.1.22 Sanidassanattika
+
+65\. Sanidassanasappaṭighā dhammā. (1056, 1438)
+
+66\. Anidassanasappaṭighā dhammā. (1057, 1439)
+
+67\. Anidassanaappaṭighā dhammā. (1058, 1440)
+
+68\. Tikamātikā.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 1.1.12 𑀧𑀭𑀺𑀢𑁆𑀢𑀢𑁆𑀢𑀺𑀓
+
+35\. 𑀧𑀭𑀺𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1026, 1417)
+
+36\. 𑀫𑀳𑀕𑁆𑀕𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1027, 1418)
+
+37\. 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1028, 1419)
+
+#### 1.1.13 𑀧𑀭𑀺𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀢𑁆𑀢𑀺𑀓
+
+38\. 𑀧𑀭𑀺𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1029, 1420)
+
+39\. 𑀫𑀳𑀕𑁆𑀕𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1030, 1421)
+
+40\. 𑀅𑀧𑁆𑀧𑀫𑀸𑀡𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1031, 1422)
+
+#### 1.1.14 𑀳𑀻𑀦𑀢𑁆𑀢𑀺𑀓
+
+41\. 𑀳𑀻𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1032, 1423)
+
+42\. 𑀫𑀚𑁆𑀛𑀺𑀫𑀸 𑀥𑀫𑁆𑀫𑀸. (1033, 1424)
+
+43\. 𑀧𑀡𑀻𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1034, 1425)
+
+#### 1.1.15 𑀫𑀺𑀘𑁆𑀙𑀢𑁆𑀢𑀦𑀺𑀬𑀢𑀢𑁆𑀢𑀺𑀓
+
+44\. 𑀫𑀺𑀘𑁆𑀙𑀢𑁆𑀢𑀦𑀺𑀬𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1035, 1426)
+
+45\. 𑀲𑀫𑁆𑀫𑀢𑁆𑀢𑀦𑀺𑀬𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1036, 1427)
+
+46\. 𑀅𑀦𑀺𑀬𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1037, 1428)
+
+#### 1.1.16 𑀫𑀕𑁆𑀕𑀸𑀭𑀫𑁆𑀫𑀡𑀢𑁆𑀢𑀺𑀓
+
+47\. 𑀫𑀕𑁆𑀕𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1038, 1429)
+
+48\. 𑀫𑀕𑁆𑀕𑀳𑁂𑀢𑀼𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1039, 1429)
+
+49\. 𑀫𑀕𑁆𑀕𑀸𑀥𑀺𑀧𑀢𑀺𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1040, 1429)
+
+#### 1.1.17 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀢𑁆𑀢𑀺𑀓
+
+50\. 𑀉𑀧𑁆𑀧𑀦𑁆𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1041, 1430)
+
+51\. 𑀅𑀦𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1042, 1430)
+
+52\. 𑀉𑀧𑁆𑀧𑀸𑀤𑀺𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1043, 1430)
+
+#### 1.1.18 𑀅𑀢𑀻𑀢𑀢𑁆𑀢𑀺𑀓
+
+53\. 𑀅𑀢𑀻𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1044, 1431)
+
+54\. 𑀅𑀦𑀸𑀕𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1045, 1431)
+
+55\. 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1046, 1431)
+
+#### 1.1.19 𑀅𑀢𑀻𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀢𑁆𑀢𑀺𑀓
+
+56\. 𑀅𑀢𑀻𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1047, 1432)
+
+57\. 𑀅𑀦𑀸𑀕𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1048, 1433)
+
+58\. 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1049, 1434)
+
+#### 1.1.20 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀢𑁆𑀢𑀺𑀓
+
+59\. 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1050, 1435)
+
+60\. 𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀥𑀫𑁆𑀫𑀸. (1051, 1435)
+
+61\. 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀥𑀫𑁆𑀫𑀸. (1052, 1435)
+
+#### 1.1.21 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀢𑁆𑀢𑀺𑀓
+
+62\. 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1053, 1436)
+
+63\. 𑀩𑀳𑀺𑀤𑁆𑀥𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1054, 1437)
+
+64\. 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀩𑀳𑀺𑀤𑁆𑀥𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1055, 1437)
+
+#### 1.1.22 𑀲𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀢𑁆𑀢𑀺𑀓
+
+65\. 𑀲𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀲𑀧𑁆𑀧𑀝𑀺𑀖𑀸 𑀥𑀫𑁆𑀫𑀸. (1056, 1438)
+
+66\. 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀲𑀧𑁆𑀧𑀝𑀺𑀖𑀸 𑀥𑀫𑁆𑀫𑀸. (1057, 1439)
+
+67\. 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀅𑀧𑁆𑀧𑀝𑀺𑀖𑀸 𑀥𑀫𑁆𑀫𑀸. (1058, 1440)
+
+68\. 𑀢𑀺𑀓𑀫𑀸𑀢𑀺𑀓𑀸.
+</TabItem>
+<TabItem label="Interlinear">
 #### 1.1.12 Parittattika
 
 34.1 Parittā dhammā.  
@@ -1052,634 +822,49 @@ The Matrix of Triads.
 </TabItem>
 </Tabs>
 
-## 1.2 Dukamātikā (Abhidhamma Matrix of Dyads)
+---
+
+## 1.2 Dukamātikā — Matrix of 100 Abhidhamma Dyads
+
+The 100 Abhidhamma dyads are organised into **13 clusters** (`gocchaka` and `duka` groups), centred on a recurring sixfold logical template applied to each root and defilement family.
+
+```mermaid
+flowchart TD
+    DM["100 Abhidhamma Dyads (13 Clusters)"]
+    C1["1.2.1–1.2.2 Roots & Short Intermediate (13)<br/>Hetu (6) · Cūḷantaraduka (7)"]
+    C2["1.2.3–1.2.7 Five Defilement Clusters (30)<br/>Āsava (6) · Saññojana (6) · Gantha (6)<br/>Ogha (6) · Yoga (6)"]
+    C3["1.2.8–1.2.9 Hindrance & Misapprehension (11)<br/>Nīvaraṇa (6) · Parāmāsa (5)"]
+    C4["1.2.10–1.2.12 Great Intermediate, Fuel & Pollutions (28)<br/>Mahantaraduka (14) · Upādāna (6) · Kilesa (8)"]
+    C5["1.2.13 Final Dyads (18)<br/>Piṭṭhiduka (18)"]
+    DM --> C1
+    DM --> C2
+    DM --> C3
+    DM --> C4
+    DM --> C5
+```
+
+### 1.2.1 Roots & Short Intermediate Dyads — `Hetugocchaka` & `Cūḷantaraduka` (13 Dyads)
+
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-#### 1.2.1.1 Hetuduka
-
-#### 1.2.1.1 Dyad of Roots `Dhamma`s (phenomena / mental constructions) that are roots.
-
-`Dhamma`s that are not roots. ### 1.2.1.2 Dyad of the Rooted.
-
-#### 1.2.1.2 Sahetukaduka
-
-`Dhamma`s with roots.
-
-`Dhamma`s without roots. ### 1.2.1.3 Dyad of Associated with Roots.
-
-#### 1.2.1.3 Hetusampayuttaduka
-
-`Dhamma`s associated with roots.
-
-`Dhamma`s dissociated from roots. ### 1.2.1.4 Dyad of Roots and Rooted.
-
-#### 1.2.1.4 Hetusahetukaduka
-
-`Dhamma`s that are both roots and rooted.
-
-`Dhamma`s that are rooted but not roots. ### 1.2.1.5 Dyad of Roots and Associated with Roots.
-
-#### 1.2.1.5 Hetuhetusampayuttaduka
-
-`Dhamma`s that are both roots and associated with roots.
-
-`Dhamma`s that are associated with roots but not roots. ### 1.2.1.6 Dyad of Not Roots yet Rooted.
-
-#### 1.2.1.6 Nahetusahetukaduka
-
-`Dhamma`s that are not roots yet are with roots.
-
-And those without roots.
-
-The Cluster of Roots. ### 1.2.2.1 Dyad of the Caused.
-
-#### 1.2.2.1 Sappaccayaduka
-
-Caused `dhamma`s.
-
-Uncaused `dhamma`s.
-
-#### 1.2.2.2 Dyad of Mental Construction
-
-`saṅkhata` (mental construction) `dhamma`s.
-
-`asaṅkhata` (unconstructed) `dhamma`s. ### 1.2.2.3 Dyad of the Visible.
-
-#### 1.2.2.3 Sanidassanaduka
-
-Visible `dhamma`s.
-
-Invisible `dhamma`s.
-
-#### 1.2.2.4 Dyad of the Resistant
-
-Resistant `dhamma`s.
-
-Non-resistant `dhamma`s.
-
-#### 1.2.2.5 Dyad of Having Form
-
-`Dhamma`s `rūpin` (form).
-
-`Dhamma`s without `rūpa` (form). ### 1.2.2.6 Dyad of the `lokiya` (of the world).
-
-#### 1.2.2.6 Lokiyaduka
-
-`lokiya` `dhamma`s.
-
-`lokuttara` (beyond the world) `dhamma`s.
-
-#### 1.2.2.7 Dyad of Cognisable by Some
-
-`Dhamma`s cognisable by some `viññāṇa` (consciousness).
-
-`Dhamma`s not cognisable by some `viññāṇa`.
-
-The Short Intermediate Dyads.
-
-#### 1.2.3.1 Dyad of Defilements
-
-`Dhamma`s that are `āsava`s (defilements).
-
-`Dhamma`s that are not defilements.
-
-#### 1.2.3.2 Dyad of Subject to Defilements
-
-`Dhamma`s subject to defilements.
-
-`Dhamma`s not subject to defilements.
-
-#### 1.2.3.3 Dyad of Associated with Defilements
-
-`Dhamma`s associated with defilements.
-
-`Dhamma`s dissociated from defilements.
-
-#### 1.2.3.4 Dyad of Defilements and Subject to Defilements
-
-`Dhamma`s that are both defilements and subject to defilements.
-
-`Dhamma`s that are subject to defilements but not defilements.
-
-#### 1.2.3.5 Dyad of Defilements and Associated with Defilements
-
-`Dhamma`s that are both defilements and associated with defilements.
-
-`Dhamma`s that are associated with defilements but not defilements.
-
-#### 1.2.3.6 Dyad of Dissociated from Defilements yet Subject to Defilements
-
-`Dhamma`s that are dissociated from defilements yet are subject to defilements.
-
-And those not subject to defilements.
-
-The Cluster of Defilements.
-
-#### 1.2.4.1 Dyad of Bonds
-
-`Dhamma`s that are `saññojana`s (bonds).
-
-`Dhamma`s that are not `saññojana`s.
-
-#### 1.2.4.2 Dyad of Subject to Bonds
-
-`Dhamma`s subject to `saññojana`s.
-
-`Dhamma`s not subject to `saññojana`s.
-
-#### 1.2.4.3 Dyad of Associated with Bonds
-
-`Dhamma`s associated with `saññojana`s.
-
-`Dhamma`s dissociated from `saññojana`s.
-
-#### 1.2.4.4 Dyad of Bonds and Subject to Bonds
-
-`Dhamma`s that are both `saññojana`s and subject to `saññojana`s.
-
-`Dhamma`s that are subject to `saññojana`s but not `saññojana`s.
-
-#### 1.2.4.5 Dyad of Bonds and Associated with Bonds
-
-`Dhamma`s that are both `saññojana`s and associated with `saññojana`s.
-
-`Dhamma`s that are associated with `saññojana`s but not `saññojana`s.
-
-#### 1.2.4.6 Dyad of Dissociated from Bonds yet Subject to Bonds
-
-`Dhamma`s that are dissociated from `saññojana`s yet are subject to `saññojana`s.
-
-And those not subject to `saññojana`s.
-
-The Cluster of `saññojana`s. ### 1.2.5.1 Dyad of Knots.
-
-#### 1.2.5.1 Ganthaduka
-
-`Dhamma`s that are knots.
-
-`Dhamma`s that are not knots. ### 1.2.5.2 Dyad of Subject to Knots.
-
-#### 1.2.5.2 Ganthaniyaduka
-
-`Dhamma`s subject to knots.
-
-`Dhamma`s not subject to knots. ### 1.2.5.3 Dyad of Associated with Knots.
-
-#### 1.2.5.3 Ganthasampayuttaduka
-
-`Dhamma`s associated with knots.
-
-`Dhamma`s dissociated from knots. ### 1.2.5.4 Dyad of Knots and Subject to Knots.
-
-#### 1.2.5.4 Ganthaganthaniyaduka
-
-`Dhamma`s that are both knots and subject to knots.
-
-`Dhamma`s that are subject to knots but not knots. ### 1.2.5.5 Dyad of Knots and Associated with Knots.
-
-#### 1.2.5.5 Ganthaganthasampayuttaduka
-
-`Dhamma`s that are both knots and associated with knots.
-
-`Dhamma`s that are associated with knots but not knots. ### 1.2.5.6 Dyad of Dissociated from Knots yet Subject to Knots.
-
-#### 1.2.5.6 Ganthavippayuttaganthaniyaduka
-
-`Dhamma`s that are dissociated from knots yet are subject to knots.
-
-And those not subject to knots.
-
-The Cluster of Knots. ### 1.2.6.1 Dyad of `ogha`s (floods).
-
-#### 1.2.6.1 Oghaduka
-
-`Dhamma`s that are `ogha`s.
-
-`Dhamma`s that are not `ogha`s. ### 1.2.6.2 Dyad of Subject to `ogha`s.
-
-#### 1.2.6.2 Oghaniyaduka
-
-`Dhamma`s subject to `ogha`s.
-
-`Dhamma`s not subject to `ogha`s. ### 1.2.6.3 Dyad of Associated with `ogha`s.
-
-#### 1.2.6.3 Oghasampayuttaduka
-
-`Dhamma`s associated with `ogha`s.
-
-`Dhamma`s dissociated from `ogha`s. ### 1.2.6.4 Dyad of `ogha`s and Subject to `ogha`s.
-
-#### 1.2.6.4 Oghaoghaniyaduka
-
-`Dhamma`s that are both `ogha`s and subject to `ogha`s.
-
-`Dhamma`s that are subject to `ogha`s but not `ogha`s. ### 1.2.6.5 Dyad of `ogha`s and Associated with `ogha`s.
-
-#### 1.2.6.5 Oghaoghasampayuttaduka
-
-`Dhamma`s that are both `ogha`s and associated with `ogha`s.
-
-`Dhamma`s that are associated with `ogha`s but not `ogha`s. ### 1.2.6.6 Dyad of Dissociated from `ogha`s yet Subject to `ogha`s.
-
-#### 1.2.6.6 Oghavippayuttaoghaniyaduka
-
-`Dhamma`s that are dissociated from `ogha`s yet are subject to `ogha`s.
-
-And those not subject to `ogha`s.
-
-The Cluster of `ogha`s. ### 1.2.7.1 Dyad of `yoga`s (yokes).
-
-#### 1.2.7.1 Yogaduka
-
-`Dhamma`s that are `yoga`s.
-
-`Dhamma`s that are not `yoga`s. ### 1.2.7.2 Dyad of Subject to `yoga`s.
-
-#### 1.2.7.2 Yoganiyaduka
-
-`Dhamma`s subject to `yoga`s.
-
-`Dhamma`s not subject to `yoga`s. ### 1.2.7.3 Dyad of Associated with `yoga`s.
-
-#### 1.2.7.3 Yogasampayuttaduka
-
-`Dhamma`s associated with `yoga`s.
-
-`Dhamma`s dissociated from `yoga`s. ### 1.2.7.4 Dyad of `yoga`s and Subject to `yoga`s.
-
-#### 1.2.7.4 Yogayoganiyaduka
-
-`Dhamma`s that are both `yoga`s and subject to `yoga`s.
-
-`Dhamma`s that are subject to `yoga`s but not `yoga`s. ### 1.2.7.5 Dyad of `yoga`s and Associated with `yoga`s.
-
-#### 1.2.7.5 Yogayogasampayuttaduka
-
-`Dhamma`s that are both `yoga`s and associated with `yoga`s.
-
-`Dhamma`s that are associated with `yoga`s but not `yoga`s. ### 1.2.7.6 Dyad of Dissociated from `yoga`s yet Subject to `yoga`s.
-
-#### 1.2.7.6 Yogavippayuttayoganiyaduka
-
-`Dhamma`s that are dissociated from `yoga`s yet are subject to `yoga`s.
-
-And those not subject to `yoga`s.
-
-The Cluster of `yoga`s.
-
-#### 1.2.8.1 Dyad of Hindrances
-
-`Dhamma`s that are `nīvaraṇa`s (hindrances).
-
-`Dhamma`s that are not `nīvaraṇa`s.
-
-#### 1.2.8.2 Dyad of Subject to Hindrances
-
-`Dhamma`s subject to `nīvaraṇa`s.
-
-`Dhamma`s not subject to `nīvaraṇa`s.
-
-#### 1.2.8.3 Dyad of Associated with Hindrances
-
-`Dhamma`s associated with `nīvaraṇa`s.
-
-`Dhamma`s dissociated from `nīvaraṇa`s.
-
-#### 1.2.8.4 Dyad of Hindrances and Subject to Hindrances
-
-`Dhamma`s that are both `nīvaraṇa`s and subject to `nīvaraṇa`s.
-
-`Dhamma`s that are subject to `nīvaraṇa`s but not `nīvaraṇa`s.
-
-#### 1.2.8.5 Dyad of Hindrances and Associated with Hindrances
-
-`Dhamma`s that are both `nīvaraṇa`s and associated with `nīvaraṇa`s.
-
-`Dhamma`s that are associated with `nīvaraṇa`s but not `nīvaraṇa`s.
-
-#### 1.2.8.6 Dyad of Dissociated from Hindrances yet Subject to Hindrances
-
-`Dhamma`s that are dissociated from `nīvaraṇa`s yet are subject to `nīvaraṇa`s.
-
-And those not subject to `nīvaraṇa`s.
-
-The Cluster of `nīvaraṇa`s.
-
-#### 1.2.9.1 Dyad of Misapprehension
-
-`Dhamma`s that are `parāmāsa` (misapprehension).
-
-`Dhamma`s that are not `parāmāsa`.
-
-#### 1.2.9.2 Dyad of Subject to Misapprehension
-
-`Dhamma`s subject to `parāmāsa`.
-
-`Dhamma`s not subject to `parāmāsa`.
-
-#### 1.2.9.3 Dyad of Associated with Misapprehension
-
-`Dhamma`s associated with `parāmāsa`.
-
-`Dhamma`s dissociated from `parāmāsa`.
-
-#### 1.2.9.4 Dyad of Misapprehension and Subject to Misapprehension
-
-`Dhamma`s that are both `parāmāsa` and subject to `parāmāsa`.
-
-`Dhamma`s that are subject to `parāmāsa` but not `parāmāsa`.
-
-#### 1.2.9.5 Dyad of Dissociated from Misapprehension yet Subject to Misapprehension
-
-`Dhamma`s that are dissociated from `parāmāsa` yet are subject to `parāmāsa`.
-
-And those not subject to `parāmāsa`.
-
-The Cluster of `parāmāsa`.
-
-#### 1.2.10.1 Dyad of Having an Object
-
-`Dhamma`s with an object.
-
-`Dhamma`s without an object. ### 1.2.10.2 Dyad of Mind.
-
-#### 1.2.10.2 Cittaduka
-
-`Dhamma`s that are `citta` (mind).
-
-`Dhamma`s that are not mind. ### 1.2.10.3 Dyad of `cetasika`s (mental factors).
-
-#### 1.2.10.3 Cetasikaduka
-
-`Dhamma`s that are `cetasika`s.
-
-`Dhamma`s that are not `cetasika`s. ### 1.2.10.4 Dyad of Associated with Mind.
-
-#### 1.2.10.4 Cittasampayuttaduka
-
-`Dhamma`s associated with mind.
-
-`Dhamma`s dissociated from mind.
-
-#### 1.2.10.5 Dyad of Conjoined with Mind
-
-`Dhamma`s conjoined with mind.
-
-`Dhamma`s disjoined from mind.
-
-#### 1.2.10.6 Dyad of Originated by Mind
-
-`Dhamma`s originated by mind.
-
-`Dhamma`s not originated by mind.
-
-#### 1.2.10.7 Dyad of Co-occurring with Mind
-
-`Dhamma`s co-occurring with mind.
-
-`Dhamma`s not co-occurring with mind.
-
-#### 1.2.10.8 Dyad of Following Mind
-
-`Dhamma`s following mind.
-
-`Dhamma`s not following mind.
-
-#### 1.2.10.9 Dyad of Conjoined with and Originated by Mind
-
-`Dhamma`s conjoined with and originated by mind.
-
-`Dhamma`s not conjoined with and originated by mind.
-
-#### 1.2.10.10 Dyad of Conjoined with, Originated by, and Co-occurring with Mind
-
-`Dhamma`s conjoined with, originated by, and co-occurring with mind.
-
-`Dhamma`s not conjoined with, originated by, and co-occurring with mind.
-
-#### 1.2.10.11 Dyad of Conjoined with, Originated by, and Following Mind
-
-`Dhamma`s conjoined with, originated by, and following mind.
-
-`Dhamma`s not conjoined with, originated by, and following mind. ### 1.2.10.12 Dyad of the Internal.
-
-#### 1.2.10.12 Ajjhattikaduka
-
-Internal `dhamma`s.
-
-External `dhamma`s.
-
-#### 1.2.10.13 Dyad of the Derived
-
-Derived `dhamma`s.
-
-Non-derived `dhamma`s.
-
-#### 1.2.10.14 Dyad of the Fuel-Taken
-
-Fuel-taken `dhamma`s.
-
-Not fuel-taken `dhamma`s.
-
-The Great Intermediate Dyads.
-
-#### 1.2.11.1 Dyad of Fuel
-
-`Dhamma`s that are `upādāna`.
-
-`Dhamma`s that are not `upādāna`.
-
-#### 1.2.11.2 Dyad of Subject to Fuel
-
-`Dhamma`s subject to `upādāna`.
-
-`Dhamma`s not subject to `upādāna`.
-
-#### 1.2.11.3 Dyad of Associated with Fuel
-
-`Dhamma`s associated with `upādāna`.
-
-`Dhamma`s dissociated from `upādāna`.
-
-#### 1.2.11.4 Dyad of Fuel and Subject to Fuel
-
-`Dhamma`s that are both `upādāna` and subject to `upādāna`.
-
-`Dhamma`s that are subject to `upādāna` but not `upādāna`.
-
-#### 1.2.11.5 Dyad of Fuel and Associated with Fuel
-
-`Dhamma`s that are both `upādāna` and associated with `upādāna`.
-
-`Dhamma`s that are associated with `upādāna` but not `upādāna`.
-
-#### 1.2.11.6 Dyad of Dissociated from Fuel yet Subject to Fuel
-
-`Dhamma`s that are dissociated from `upādāna` yet are subject to `upādāna`.
-
-And those not subject to `upādāna`.
-
-The Cluster of `upādāna`. ### 1.2.12.1 Dyad of `kilesa`s.
-
-#### 1.2.12.1 Kilesaduka
-
-`Dhamma`s that are `kilesa`s.
-
-`Dhamma`s that are not `kilesa`s.
-
-#### 1.2.12.2 Dyad of Subject to Pollution
-
-`Dhamma`s subject to `kilesa`.
-
-`Dhamma`s not subject to `kilesa`.
-
-#### 1.2.12.3 Dyad of the Polluted
-
-Polluted `dhamma`s.
-
-Unpolluted `dhamma`s. ### 1.2.12.4 Dyad of Associated with `kilesa`s.
-
-#### 1.2.12.4 Kilesasampayuttaduka
-
-`Dhamma`s associated with `kilesa`s.
-
-`Dhamma`s dissociated from `kilesa`s.
-
-#### 1.2.12.5 Dyad of Pollutions and Subject to Pollution
-
-`Dhamma`s that are both `kilesa`s and subject to `kilesa`.
-
-`Dhamma`s that are subject to `kilesa` but not `kilesa`s.
-
-#### 1.2.12.6 Dyad of Pollutions and Polluted
-
-`Dhamma`s that are both `kilesa`s and polluted.
-
-`Dhamma`s that are polluted but not `kilesa`s. ### 1.2.12.7 Dyad of `kilesa`s and Associated with `kilesa`s.
-
-#### 1.2.12.7 Kilesakilesasampayuttaduka
-
-`Dhamma`s that are both `kilesa`s and associated with `kilesa`s.
-
-`Dhamma`s that are associated with `kilesa`s but not `kilesa`s.
-
-#### 1.2.12.8 Dyad of Dissociated from Pollutions yet Subject to Pollution
-
-`Dhamma`s that are dissociated from `kilesa`s yet are subject to `kilesa`.
-
-And those not subject to `kilesa`.
-
-The Cluster of `kilesa`s.
-
-#### 1.2.13.1 Dyad of Abandonable by Seeing
-
-`Dhamma`s to be abandoned by seeing.
-
-`Dhamma`s not to be abandoned by seeing.
-
-#### 1.2.13.2 Dyad of Abandonable by Cultivation
-
-`Dhamma`s to be abandoned by cultivation.
-
-`Dhamma`s not to be abandoned by cultivation.
-
-#### 1.2.13.3 Dyad of Having Roots Abandonable by Seeing
-
-`Dhamma`s whose roots are to be abandoned by seeing.
-
-`Dhamma`s whose roots are not to be abandoned by seeing.
-
-#### 1.2.13.4 Dyad of Having Roots Abandonable by Cultivation
-
-`Dhamma`s whose roots are to be abandoned by cultivation.
-
-`Dhamma`s whose roots are not to be abandoned by cultivation. ### 1.2.13.5 Dyad of With Initial Application.
-
-#### 1.2.13.5 Savitakkaduka
-
-`Dhamma`s with initial application.
-
-`Dhamma`s without initial application.
-
-#### 1.2.13.6 Dyad of With Sustained Application
-
-`Dhamma`s with sustained application.
-
-`Dhamma`s without sustained application.
-
-#### 1.2.13.7 Dyad of With Joy
-
-`Dhamma`s with joy.
-
-`Dhamma`s without joy.
-
-#### 1.2.13.8 Dyad of Accompanied by Joy
-
-`Dhamma`s accompanied by joy.
-
-`Dhamma`s not accompanied by joy. ### 1.2.13.9 Dyad of Accompanied by Pleasure.
-
-#### 1.2.13.9 Sukhasahagataduka
-
-`Dhamma`s accompanied by pleasure.
-
-`Dhamma`s not accompanied by pleasure.
-
-#### 1.2.13.10 Dyad of Accompanied by Equanimity
-
-`Dhamma`s accompanied by `upekkhā`.
-
-`Dhamma`s not accompanied by `upekkhā`.
-
-#### 1.2.13.11 Dyad of the Sensory Sphere
-
-Sensory-sphere `dhamma`s.
-
-Non-sensory-sphere `dhamma`s.
-
-#### 1.2.13.12 Dyad of the Form Sphere
-
-Form-sphere `dhamma`s.
-
-Non-form-sphere `dhamma`s.
-
-#### 1.2.13.13 Dyad of the Formless Sphere
-
-Formless-sphere `dhamma`s.
-
-Non-formless-sphere `dhamma`s.
-
-#### 1.2.13.14 Dyad of the Included
-
-Included `dhamma`s.
-
-Unincluded `dhamma`s.
-
-#### 1.2.13.15 Dyad of Leading Out
-
-`Dhamma`s leading out.
-
-`Dhamma`s not leading out. ### 1.2.13.16 Dyad of the Fixed.
-
-#### 1.2.13.16 Niyataduka
-
-Fixed `dhamma`s.
-
-Unfixed `dhamma`s. ### 1.2.13.17 Dyad of the Surpassed.
-
-#### 1.2.13.17 Sauttaraduka
-
-Surpassed `dhamma`s.
-
-Unsurpassed `dhamma`s.
-
-#### 1.2.13.18 Dyad of With Conflict
-
-`Dhamma`s with conflict.
-
-`Dhamma`s without conflict.
-
-The Final Dyads. The Abhidhamma Matrix of Dyads.
+| # | Dyad (`Pāḷi`) | First Term | Second Term |
+| :--- | :--- | :--- | :--- |
+| `1.2.1.1` | `Hetuduka` | `Dhamma`s (phenomena / mental constructions) that are roots. | `Dhamma`s that are not roots. |
+| `1.2.1.2` | `Sahetukaduka` | `Dhamma`s with roots. | `Dhamma`s without roots. |
+| `1.2.1.3` | `Hetusampayuttaduka` | `Dhamma`s associated with roots. | `Dhamma`s dissociated from roots. |
+| `1.2.1.4` | `Hetusahetukaduka` | `Dhamma`s that are both roots and rooted. | `Dhamma`s that are rooted but not roots. |
+| `1.2.1.5` | `Hetuhetusampayuttaduka` | `Dhamma`s that are both roots and associated with roots. | `Dhamma`s that are associated with roots but not roots. |
+| `1.2.1.6` | `Nahetusahetukaduka` | `Dhamma`s that are not roots yet are with roots. | And those without roots. |
+| `1.2.2.1` | `Sappaccayaduka` | Caused `dhamma`s. | Uncaused `dhamma`s. |
+| `1.2.2.2` | `Saṅkhataduka` | `saṅkhata` (mental construction) `dhamma`s. | `asaṅkhata` (unconstructed) `dhamma`s. |
+| `1.2.2.3` | `Sanidassanaduka` | Visible `dhamma`s. | Invisible `dhamma`s. |
+| `1.2.2.4` | `Sappaṭighaduka` | Resistant `dhamma`s. | Non-resistant `dhamma`s. |
+| `1.2.2.5` | `Rūpīduka` | `Dhamma`s `rūpin` (form). | `Dhamma`s without `rūpa` (form). |
+| `1.2.2.6` | `Lokiyaduka` | `lokiya` `dhamma`s. | `lokuttara` (beyond the world) `dhamma`s. |
+| `1.2.2.7` | `Kenaciviññeyyaduka` | `Dhamma`s cognisable by some `viññāṇa` (consciousness). | `Dhamma`s not cognisable by some `viññāṇa`. |
+
+- **`1.2.1.6` note**: The Cluster of Roots.
+- **`1.2.2.7` note**: The Short Intermediate Dyads.
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 #### 1.2.1.1 Hetuduka
@@ -1763,7 +948,312 @@ The Final Dyads. The Abhidhamma Matrix of Dyads.
 95\. Kenaci na viññeyyā dhammā. (1101, 1464)
 
 96\. Cūḷantaradukaṁ.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 1.2.1.1 𑀳𑁂𑀢𑀼𑀤𑀼𑀓
 
+69\. 𑀳𑁂𑀢𑀽 𑀥𑀫𑁆𑀫𑀸. (1059, 1077, 1441)
+
+70\. 𑀦 𑀳𑁂𑀢𑀽 𑀥𑀫𑁆𑀫𑀸. (1078, 1442)
+
+#### 1.2.1.2 𑀲𑀳𑁂𑀢𑀼𑀓𑀤𑀼𑀓
+
+71\. 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1079, 1443)
+
+72\. 𑀅𑀳𑁂𑀢𑀼𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1080, 1444)
+
+#### 1.2.1.3 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀤𑀼𑀓
+
+73\. 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1081, 1445)
+
+74\. 𑀳𑁂𑀢𑀼𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1082, 1446)
+
+#### 1.2.1.4 𑀳𑁂𑀢𑀼𑀲𑀳𑁂𑀢𑀼𑀓𑀤𑀼𑀓
+
+75\. 𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘. (1083, 1447)
+
+76\. 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦 𑀘 𑀳𑁂𑀢𑀽. (1084, 1448)
+
+#### 1.2.1.5 𑀳𑁂𑀢𑀼𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀤𑀼𑀓
+
+77\. 𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘. (1085, 1449)
+
+78\. 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦 𑀘 𑀳𑁂𑀢𑀽. (1086, 1450)
+
+#### 1.2.1.6 𑀦𑀳𑁂𑀢𑀼𑀲𑀳𑁂𑀢𑀼𑀓𑀤𑀼𑀓
+
+79\. 𑀦 𑀳𑁂𑀢𑀽 𑀔𑁄 𑀧𑀦 𑀥𑀫𑁆𑀫𑀸 𑀲𑀳𑁂𑀢𑀼𑀓𑀸𑀧𑀺. (1087, 1451)
+
+80\. 𑀅𑀳𑁂𑀢𑀼𑀓𑀸𑀧𑀺. (1088, 1452)
+
+81\. 𑀳𑁂𑀢𑀼𑀕𑁄𑀘𑁆𑀙𑀓𑀁.
+
+#### 1.2.2.1 𑀲𑀧𑁆𑀧𑀘𑁆𑀘𑀬𑀤𑀼𑀓
+
+82\. 𑀲𑀧𑁆𑀧𑀘𑁆𑀘𑀬𑀸 𑀥𑀫𑁆𑀫𑀸. (1089, 1453)
+
+83\. 𑀅𑀧𑁆𑀧𑀘𑁆𑀘𑀬𑀸 𑀥𑀫𑁆𑀫𑀸. (1090, 1454)
+
+#### 1.2.2.2 𑀲𑀗𑁆𑀔𑀢𑀤𑀼𑀓
+
+84\. 𑀲𑀗𑁆𑀔𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1091, 1455)
+
+85\. 𑀅𑀲𑀗𑁆𑀔𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1092, 1456)
+
+#### 1.2.2.3 𑀲𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀤𑀼𑀓
+
+86\. 𑀲𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1093, 1457)
+
+87\. 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1094, 1458)
+
+#### 1.2.2.4 𑀲𑀧𑁆𑀧𑀝𑀺𑀖𑀤𑀼𑀓
+
+88\. 𑀲𑀧𑁆𑀧𑀝𑀺𑀖𑀸 𑀥𑀫𑁆𑀫𑀸. (1095, 1459)
+
+89\. 𑀅𑀧𑁆𑀧𑀝𑀺𑀖𑀸 𑀥𑀫𑁆𑀫𑀸. (1096, 1460)
+
+#### 1.2.2.5 𑀭𑀽𑀧𑀻𑀤𑀼𑀓
+
+90\. 𑀭𑀽𑀧𑀺𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1097, 1461)
+
+91\. 𑀅𑀭𑀽𑀧𑀺𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1098, 1462)
+
+#### 1.2.2.6 𑀮𑁄𑀓𑀺𑀬𑀤𑀼𑀓
+
+92\. 𑀮𑁄𑀓𑀺𑀬𑀸 𑀥𑀫𑁆𑀫𑀸. (1099, 1463)
+
+93\. 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1100, 1464)
+
+#### 1.2.2.7 𑀓𑁂𑀦𑀘𑀺𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀤𑀼𑀓
+
+94\. 𑀓𑁂𑀦𑀘𑀺 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸 𑀥𑀫𑁆𑀫𑀸. (1101, 1464)
+
+95\. 𑀓𑁂𑀦𑀘𑀺 𑀦 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸 𑀥𑀫𑁆𑀫𑀸. (1101, 1464)
+
+96\. 𑀘𑀽𑀴𑀦𑁆𑀢𑀭𑀤𑀼𑀓𑀁.
+</TabItem>
+<TabItem label="Interlinear">
+#### 1.2.1.1 Hetuduka
+
+1.1 Hetū dhammā.  
+🚹⨂①(hetu) 🚹⨂①(dhamma)  
+reason (for) | phenomena  
+#### 1.2.1.1 Dyad of Roots `Dhamma`s that are roots.
+
+2.1 Na hetū dhammā.  
+⏏️(na) 🚹⨂①(hetu) 🚹⨂①(dhamma)  
+not | reason (for) | phenomena  
+`Dhamma`s that are not roots. ### 1.2.1.2 Dyad of the Rooted.
+
+#### 1.2.1.2 Sahetukaduka
+
+3.1 Sahetukā dhammā.  
+🚹⨂①🔽(ka)(sahetuka) 🚹⨂①(dhamma)  
+having a cause | phenomena  
+`Dhamma`s with roots.
+
+4.1 Ahetukā dhammā.  
+🚹⨂①🔽(ka)🆎(ahetu+ka) 🚹⨂①(dhamma)  
+rootless | phenomena  
+`Dhamma`s without roots. ### 1.2.1.3 Dyad of Associated with Roots.
+
+#### 1.2.1.3 Hetusampayuttaduka
+
+5.1 Hetusampayuttā dhammā.  
+🚹⨀①(hetu) 🚹⨂①🔽(ta)(sampayutta) 🚹⨂①(dhamma)  
+reason (for) | associated | phenomena  
+`Dhamma`s associated with roots.
+
+6.1 Hetuvippayuttā dhammā.  
+🚹⨀①(hetu) 🚹⨂①🔽(ta)(vippayutta) 🚹⨂①(dhamma)  
+reason (for) | separated | phenomena  
+`Dhamma`s dissociated from roots. ### 1.2.1.4 Dyad of Roots and Rooted.
+
+#### 1.2.1.4 Hetusahetukaduka
+
+7.1 Hetū ceva dhammā sahetukā ca.  
+🚹⨂①(hetu) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) 🚹⨂①🔽(ka)(sahetuka) ⏏️(ca)  
+reason (for) | and | indeed | phenomena | having a cause | and  
+`Dhamma`s that are both roots and rooted.
+
+8.1 Sahetukā ceva dhammā na ca hetū.  
+🚹⨂①🔽(ka)(sahetuka) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) ⏏️(na) ⏏️(ca) 🚹⨂①(hetu)  
+having a cause | and | indeed | phenomena | not | and | reason (for)  
+`Dhamma`s that are rooted but not roots. ### 1.2.1.5 Dyad of Roots and Associated with Roots.
+
+#### 1.2.1.5 Hetuhetusampayuttaduka
+
+9.1 Hetū ceva dhammā hetusampayuttā ca.  
+🚹⨂①(hetu) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) 🚹⨀①(hetu) 🚹⨂①🔽(ta)(sampayutta) ⏏️(ca)  
+reason (for) | and | indeed | phenomena | reason (for) | associated | and  
+`Dhamma`s that are both roots and associated with roots.
+
+10.1 Hetusampayuttā ceva dhammā na ca hetū.  
+🚹⨀①(hetu) 🚹⨂①🔽(ta)(sampayutta) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) ⏏️(na) ⏏️(ca) 🚹⨂①(hetu)  
+reason (for) | associated | and | indeed | phenomena | not | and | reason (for)  
+`Dhamma`s that are associated with roots but not roots. ### 1.2.1.6 Dyad of Not Roots yet Rooted.
+
+#### 1.2.1.6 Nahetusahetukaduka
+
+11.1 Na hetū kho pana dhammā sahetukāpi.  
+⏏️(na) 🚹⨂①(hetu) ⏏️(kho) ⏏️(pana) 🚹⨂①(dhamma) 🚹⨀①(sahetu) 🚹⨀①(kāpi)  
+not | reason (for) | indeed | however | phenomena | rooted | Kāpi  
+`Dhamma`s that are not roots yet are with roots.
+
+12.1 Ahetukāpi.  
+🚹⨀①🆎(na+hetu) 🚹⨀①(kāpi)  
+causeless | Kāpi  
+And those without roots.
+
+13.1 Hetugocchakaṁ.  
+🚹⨀①(hetu) 🚹⨀②(gocchaka)  
+reason (for) | cluster or bunch  
+The Cluster of Roots. ### 1.2.2.1 Dyad of the Caused.
+
+#### 1.2.2.1 Sappaccayaduka
+
+14.1 Sappaccayā dhammā.  
+🚹⨂①(sappaccaya) 🚹⨂①(dhamma)  
+cause | phenomena  
+Caused `dhamma`s.
+
+15.1 Appaccayā dhammā.  
+⏏️(appaccayā) 🚹⨂①(dhamma)  
+not dependent on | phenomena  
+Uncaused `dhamma`s.
+
+#### 1.2.2.2 Dyad of Mental Construction
+
+16.1 Saṅkhatā dhammā.  
+🚹⨂①🔽(ta)(saṅkhata) 🚹⨂①(dhamma)  
+created | phenomena  
+`saṅkhata` (mental construction) `dhamma`s.
+
+17.1 Asaṅkhatā dhammā.  
+🚹⨂①🔽(ta)🆎(na+saṅkhata) 🚹⨂①(dhamma)  
+unconstructed | phenomena  
+`asaṅkhata` (unconstructed) `dhamma`s. ### 1.2.2.3 Dyad of the Visible.
+
+#### 1.2.2.3 Sanidassanaduka
+
+18.1 Sanidassanā dhammā.  
+🚹⨂①(sanidassana) 🚹⨂①(dhamma)  
+visible | phenomena  
+Visible `dhamma`s.
+
+19.1 Anidassanā dhammā.  
+🚹⨂①🆎(na+nidassana) 🚹⨂①(dhamma)  
+attribute-less | phenomena  
+Invisible `dhamma`s.
+
+#### 1.2.2.4 Dyad of the Resistant
+
+20.1 Sappaṭighā dhammā.  
+🚹⨂①(sappaṭigha) 🚹⨂①(dhamma)  
+resisting, reacting, producing reaction | phenomena  
+Resistant `dhamma`s.
+
+21.1 Appaṭighā dhammā.  
+🚹⨂①🆎(na+paṭigha) 🚹⨂①(dhamma)  
+unobstructed | phenomena  
+Non-resistant `dhamma`s.
+
+#### 1.2.2.5 Dyad of Having Form
+
+22.1 Rūpino dhammā.  
+🚹⨂①(rūpī) 🚹⨂①(dhamma)  
+form | phenomena  
+`Dhamma`s `rūpin` (form).
+
+23.1 Arūpino dhammā.  
+🚹⨂①🆎(na+rūpī) 🚹⨂①(dhamma)  
+formless | phenomena  
+`Dhamma`s without `rūpa` (form). ### 1.2.2.6 Dyad of the `lokiya` (of the world).
+
+#### 1.2.2.6 Lokiyaduka
+
+24.1 Lokiyā dhammā.  
+🚹⨂①(lokiya) 🚹⨂①(dhamma)  
+worldly | phenomena  
+`lokiya` (of the world) `dhamma`s.
+
+25.1 Lokuttarā dhammā.  
+🚹⨂①🆎(loka+uttara) 🚹⨂①(dhamma)  
+supra-mundane | phenomena  
+`lokuttara` (beyond the world) `dhamma`s.
+
+#### 1.2.2.7 Dyad of Cognisable by Some
+
+26.1 Kenaci viññeyyā dhammā.  
+*️⃣🤟🚹⨀③(kaci) 🚹⨂①🔽(tabba)(viññeyya) 🚹⨂①(dhamma)  
+by anyone | (of speech) understandable | phenomena  
+`Dhamma`s cognisable by some `viññāṇa` (consciousness).
+
+27.1 Kenaci na viññeyyā dhammā.  
+*️⃣🤟🚹⨀③(kaci) ⏏️(na) 🚹⨂①🔽(tabba)(viññeyya) 🚹⨂①(dhamma)  
+by anyone | not | (of speech) understandable | phenomena  
+`Dhamma`s not cognisable by some `viññāṇa`.
+
+28.1 Cūḷantaradukaṁ.  
+🚹⨀⓪(cūḷa) 🚻⨀⓪(antara) 🚻⨀①🔽(ka)(duka)  
+lesser | space between | pair  
+The Short Intermediate Dyads.
+</TabItem>
+</Tabs>
+
+### 1.2.2 Defilement, Bond, Knot, Flood & Yoke Clusters (`Āsava`–`Yoga`, 30 Dyads)
+
+Each of these five 6-dyad clusters tests every `dhamma` by identity (`X`), domain (`subject to X`), association (`associated with X`), and their three pairwise intersections.
+
+```mermaid
+flowchart LR
+    T1["1. Identity<br/>X vs Not-X"] --> T2["2. Domain<br/>Subject to X vs Not"]
+    T2 --> T3["3. Co-arising<br/>Associated vs Dissociated"]
+    T3 --> T4["4–6. Pairwise Crossings<br/>Identity × Domain × Co-arising"]
+```
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+| # | Dyad (`Pāḷi`) | First Term | Second Term |
+| :--- | :--- | :--- | :--- |
+| `1.2.3.1` | `Āsavaduka` | `Dhamma`s that are `āsava`s (defilements). | `Dhamma`s that are not defilements. |
+| `1.2.3.2` | `Sāsavaduka` | `Dhamma`s subject to defilements. | `Dhamma`s not subject to defilements. |
+| `1.2.3.3` | `Āsavasampayuttaduka` | `Dhamma`s associated with defilements. | `Dhamma`s dissociated from defilements. |
+| `1.2.3.4` | `Āsavasāsavaduka` | `Dhamma`s that are both defilements and subject to defilements. | `Dhamma`s that are subject to defilements but not defilements. |
+| `1.2.3.5` | `Āsavaāsavasampayuttaduka` | `Dhamma`s that are both defilements and associated with defilements. | `Dhamma`s that are associated with defilements but not defilements. |
+| `1.2.3.6` | `Āsavavippayuttasāsavaduka` | `Dhamma`s that are dissociated from defilements yet are subject to defilements. | And those not subject to defilements. |
+| `1.2.4.1` | `Saññojanaduka` | `Dhamma`s that are `saññojana`s (bonds). | `Dhamma`s that are not `saññojana`s. |
+| `1.2.4.2` | `Saññojaniyaduka` | `Dhamma`s subject to `saññojana`s. | `Dhamma`s not subject to `saññojana`s. |
+| `1.2.4.3` | `Saññojanasampayuttaduka` | `Dhamma`s associated with `saññojana`s. | `Dhamma`s dissociated from `saññojana`s. |
+| `1.2.4.4` | `Saññojanasaññojaniyaduka` | `Dhamma`s that are both `saññojana`s and subject to `saññojana`s. | `Dhamma`s that are subject to `saññojana`s but not `saññojana`s. |
+| `1.2.4.5` | `Saññojanasaññojanasampayuttaduka` | `Dhamma`s that are both `saññojana`s and associated with `saññojana`s. | `Dhamma`s that are associated with `saññojana`s but not `saññojana`s. |
+| `1.2.4.6` | `Saññojanavippayuttasaññojaniyaduka` | `Dhamma`s that are dissociated from `saññojana`s yet are subject to `saññojana`s. | And those not subject to `saññojana`s. |
+| `1.2.5.1` | `Ganthaduka` | `Dhamma`s that are knots. | `Dhamma`s that are not knots. |
+| `1.2.5.2` | `Ganthaniyaduka` | `Dhamma`s subject to knots. | `Dhamma`s not subject to knots. |
+| `1.2.5.3` | `Ganthasampayuttaduka` | `Dhamma`s associated with knots. | `Dhamma`s dissociated from knots. |
+| `1.2.5.4` | `Ganthaganthaniyaduka` | `Dhamma`s that are both knots and subject to knots. | `Dhamma`s that are subject to knots but not knots. |
+| `1.2.5.5` | `Ganthaganthasampayuttaduka` | `Dhamma`s that are both knots and associated with knots. | `Dhamma`s that are associated with knots but not knots. |
+| `1.2.5.6` | `Ganthavippayuttaganthaniyaduka` | `Dhamma`s that are dissociated from knots yet are subject to knots. | And those not subject to knots. |
+| `1.2.6.1` | `Oghaduka` | `Dhamma`s that are `ogha`s. | `Dhamma`s that are not `ogha`s. |
+| `1.2.6.2` | `Oghaniyaduka` | `Dhamma`s subject to `ogha`s. | `Dhamma`s not subject to `ogha`s. |
+| `1.2.6.3` | `Oghasampayuttaduka` | `Dhamma`s associated with `ogha`s. | `Dhamma`s dissociated from `ogha`s. |
+| `1.2.6.4` | `Oghaoghaniyaduka` | `Dhamma`s that are both `ogha`s and subject to `ogha`s. | `Dhamma`s that are subject to `ogha`s but not `ogha`s. |
+| `1.2.6.5` | `Oghaoghasampayuttaduka` | `Dhamma`s that are both `ogha`s and associated with `ogha`s. | `Dhamma`s that are associated with `ogha`s but not `ogha`s. |
+| `1.2.6.6` | `Oghavippayuttaoghaniyaduka` | `Dhamma`s that are dissociated from `ogha`s yet are subject to `ogha`s. | And those not subject to `ogha`s. |
+| `1.2.7.1` | `Yogaduka` | `Dhamma`s that are `yoga`s. | `Dhamma`s that are not `yoga`s. |
+| `1.2.7.2` | `Yoganiyaduka` | `Dhamma`s subject to `yoga`s. | `Dhamma`s not subject to `yoga`s. |
+| `1.2.7.3` | `Yogasampayuttaduka` | `Dhamma`s associated with `yoga`s. | `Dhamma`s dissociated from `yoga`s. |
+| `1.2.7.4` | `Yogayoganiyaduka` | `Dhamma`s that are both `yoga`s and subject to `yoga`s. | `Dhamma`s that are subject to `yoga`s but not `yoga`s. |
+| `1.2.7.5` | `Yogayogasampayuttaduka` | `Dhamma`s that are both `yoga`s and associated with `yoga`s. | `Dhamma`s that are associated with `yoga`s but not `yoga`s. |
+| `1.2.7.6` | `Yogavippayuttayoganiyaduka` | `Dhamma`s that are dissociated from `yoga`s yet are subject to `yoga`s. | And those not subject to `yoga`s. |
+
+- **`1.2.3.6` note**: The Cluster of Defilements.
+- **`1.2.4.6` note**: The Cluster of `saññojana`s.
+- **`1.2.5.6` note**: The Cluster of Knots.
+- **`1.2.6.6` note**: The Cluster of `ogha`s.
+- **`1.2.7.6` note**: The Cluster of `yoga`s.
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
 #### 1.2.3.1 Āsavaduka
 
 97\. Āsavā dhammā. (1102, 1465)
@@ -1953,444 +1443,8 @@ The Final Dyads. The Abhidhamma Matrix of Dyads.
 160\. Ayoganiyāpi.
 
 161\. Yogagocchakaṁ.
-
-#### 1.2.8.1 Nīvaraṇaduka
-
-162\. Nīvaraṇā dhammā. (1158, 1503)
-
-163\. No nīvaraṇā dhammā. (1169, 1504)
-
-#### 1.2.8.2 Nīvaraṇiyaduka
-
-164\. Nīvaraṇiyā dhammā. (1170, 1505)
-
-165\. Anīvaraṇiyā dhammā. (1171, 1506)
-
-#### 1.2.8.3 Nīvaraṇasampayuttaduka
-
-166\. Nīvaraṇasampayuttā dhammā. (1172, 1507)
-
-167\. Nīvaraṇavippayuttā dhammā. (1173, 1508)
-
-#### 1.2.8.4 Nīvaraṇanīvaraṇiyaduka
-
-168\. Nīvaraṇā ceva dhammā nīvaraṇiyā ca. (1174, 1509)
-
-169\. Nīvaraṇiyā ceva dhammā no ca nīvaraṇā. (1175, 1510)
-
-#### 1.2.8.5 Nīvaraṇanīvaraṇasampayuttaduka
-
-170\. Nīvaraṇā ceva dhammā nīvaraṇasampayuttā ca. (1176, 1511)
-
-171\. Nīvaraṇasampayuttā ceva dhammā no ca nīvaraṇā. (1177, 1512)
-
-#### 1.2.8.6 Nīvaraṇavippayuttanīvaraṇiyaduka
-
-172\. Nīvaraṇavippayuttā kho pana dhammā nīvaraṇiyāpi. (1178, 1513)
-
-173\. Anīvaraṇiyāpi. (1179, 1514)
-
-174\. Nīvaraṇagocchakaṁ.
-
-#### 1.2.9.1 Parāmāsaduka
-
-175\. Parāmāsā dhammā. (1180, 1515)
-
-176\. No parāmāsā dhammā. (1182, 1516)
-
-#### 1.2.9.2 Parāmaṭṭhaduka
-
-177\. Parāmaṭṭhā dhammā. (1183, 1517)
-
-178\. Aparāmaṭṭhā dhammā. (1184, 1518)
-
-#### 1.2.9.3 Parāmāsasampayuttaduka
-
-179\. Parāmāsasampayuttā dhammā. (1185, 1519)
-
-180\. Parāmāsavippayuttā dhammā. (1186, 1520)
-
-#### 1.2.9.4 Parāmāsaparāmaṭṭhaduka
-
-181\. Parāmāsā ceva dhammā parāmaṭṭhā ca. (1187, 1521)
-
-182\. Parāmaṭṭhā ceva dhammā no ca parāmāsā. (1188, 1522)
-
-#### 1.2.9.5 Parāmāsavippayuttaparāmaṭṭhaduka
-
-183\. Parāmāsavippayuttā kho pana dhammā parāmaṭṭhāpi. (1189, 1523)
-
-184\. Aparāmaṭṭhāpi. (1190, 1524)
-
-185\. Parāmāsagocchakaṁ.
-
-#### 1.2.10.1 Sārammaṇaduka
-
-186\. Sārammaṇā dhammā. (1191, 1525)
-
-187\. Anārammaṇā dhammā. (1192, 1526)
-
-#### 1.2.10.2 Cittaduka
-
-188\. Cittā dhammā. (1193, 1527)
-
-189\. No cittā dhammā. (1194, 1528)
-
-#### 1.2.10.3 Cetasikaduka
-
-190\. Cetasikā dhammā. (1195, 1529)
-
-191\. Acetasikā dhammā. (1196, 1530)
-
-#### 1.2.10.4 Cittasampayuttaduka
-
-192\. Cittasampayuttā dhammā. (1197, 1531)
-
-193\. Cittavippayuttā dhammā. (1198, 1532)
-
-#### 1.2.10.5 Cittasaṃsaṭṭhaduka
-
-194\. Cittasaṁsaṭṭhā dhammā. (1199, 1533)
-
-195\. Cittavisaṁsaṭṭhā dhammā. (1200, 1534)
-
-#### 1.2.10.6 Cittasamuṭṭhānaduka
-
-196\. Cittasamuṭṭhānā dhammā. (1201, 1535)
-
-197\. No cittasamuṭṭhānā dhammā. (1202, 1536)
-
-#### 1.2.10.7 Cittasahabhūduka
-
-198\. Cittasahabhuno dhammā. (1203, 1537)
-
-199\. No cittasahabhuno dhammā. (1204, 1538)
-
-#### 1.2.10.8 Cittānuparivattiduka
-
-200\. Cittānuparivattino dhammā. (1205, 1539)
-
-201\. No cittānuparivattino dhammā. (1206, 1540)
-
-#### 1.2.10.9 Cittasaṃsaṭṭhasamuṭṭhānaduka
-
-202\. Cittasaṁsaṭṭhasamuṭṭhānā dhammā. (1207, 1541)
-
-203\. No cittasaṁsaṭṭhasamuṭṭhānā dhammā. (1208, 1542)
-
-#### 1.2.10.10 Cittasaṃsaṭṭhasamuṭṭhānasahabhūduka
-
-204\. Cittasaṁsaṭṭhasamuṭṭhānasahabhuno dhammā. (1209, 1543)
-
-205\. No cittasaṁsaṭṭhasamuṭṭhānasahabhuno dhammā. (1210, 1544)
-
-#### 1.2.10.11 Cittasaṃsaṭṭhasamuṭṭhānānuparivattiduka
-
-206\. Cittasaṁsaṭṭhasamuṭṭhānānuparivattino dhammā. (1211, 1545)
-
-207\. No cittasaṁsaṭṭhasamuṭṭhānānuparivattino dhammā. (1212, 1546)
-
-#### 1.2.10.12 Ajjhattikaduka
-
-208\. Ajjhattikā dhammā. (1213, 1547)
-
-209\. Bāhirā dhammā. (1214, 1548)
-
-#### 1.2.10.13 Upādāduka
-
-210\. Upādā dhammā. (1215, 1549)
-
-211\. No upādā dhammā. (1216, 1550)
-
-#### 1.2.10.14 Upādinnaduka
-
-212\. Upādinnā dhammā. (1217, 1551)
-
-213\. Anupādinnā dhammā. (1218, 1552)
-
-214\. Mahantaradukaṁ.
-
-#### 1.2.11.1 Upādānaduka
-
-215\. Upādānā dhammā. (1219, 1553)
-
-216\. No upādānā dhammā. (1224, 1554)
-
-#### 1.2.11.2 Upādāniyaduka
-
-217\. Upādāniyā dhammā. (1225, 1555)
-
-218\. Anupādāniyā dhammā. (1226, 1556)
-
-#### 1.2.11.3 Upādānasampayuttaduka
-
-219\. Upādānasampayuttā dhammā. (1227, 1557)
-
-220\. Upādānavippayuttā dhammā. (1228, 1558)
-
-#### 1.2.11.4 Upādānaupādāniyaduka
-
-221\. Upādānā ceva dhammā upādāniyā ca. (1229, 1559)
-
-222\. Upādāniyā ceva dhammā no ca upādānā. (1230, 1560)
-
-#### 1.2.11.5 Upādānaupādānasampayuttaduka
-
-223\. Upādānā ceva dhammā upādānasampayuttā ca. (1231, 1561)
-
-224\. Upādānasampayuttā ceva dhammā no ca upādānā. (1232, 1562)
-
-#### 1.2.11.6 Upādānavippayuttaupādāniyaduka
-
-225\. Upādānavippayuttā kho pana dhammā upādāniyāpi. (1233, 1563)
-
-226\. Anupādāniyāpi. (1234, 1564)
-
-227\. Upādānagocchakaṁ.
-
-#### 1.2.12.1 Kilesaduka
-
-228\. Kilesā dhammā. (1235, 1565)
-
-229\. No kilesā dhammā. (1246, 1566)
-
-#### 1.2.12.2 Saṃkilesikaduka
-
-230\. Saṁkilesikā dhammā. (1247, 1567)
-
-231\. Asaṁkilesikā dhammā. (1248, 1568)
-
-#### 1.2.12.3 Saṃkiliṭṭhaduka
-
-232\. Saṁkiliṭṭhā dhammā. (1249, 1569)
-
-233\. Asaṁkiliṭṭhā dhammā. (1250, 1570)
-
-#### 1.2.12.4 Kilesasampayuttaduka
-
-234\. Kilesasampayuttā dhammā. (1251, 1571)
-
-235\. Kilesavippayuttā dhammā. (1252, 1572)
-
-#### 1.2.12.5 Kilesasaṃkilesikaduka
-
-236\. Kilesā ceva dhammā saṁkilesikā ca. (1253, 1573)
-
-237\. Saṁkilesikā ceva dhammā no ca kilesā. (1254, 1574)
-
-#### 1.2.12.6 Kilesasaṃkiliṭṭhaduka
-
-238\. Kilesā ceva dhammā saṁkiliṭṭhā ca. (1255, 1575)
-
-239\. Saṁkiliṭṭhā ceva dhammā no ca kilesā. (1256, 1576)
-
-#### 1.2.12.7 Kilesakilesasampayuttaduka
-
-240\. Kilesā ceva dhammā kilesasampayuttā ca. (1257, 1577)
-
-241\. Kilesasampayuttā ceva dhammā no ca kilesā. (1258, 1578)
-
-#### 1.2.12.8 Kilesavippayuttasaṃkilesikaduka
-
-242\. Kilesavippayuttā kho pana dhammā saṁkilesikāpi. (1259, 1579)
-
-243\. Asaṁkilesikāpi. (1260, 1580)
-
-244\. Kilesagocchakaṁ.
-
-#### 1.2.13.1 Dassanenapahātabbaduka
-
-245\. Dassanena pahātabbā dhammā. (1261, 1581)
-
-246\. Na dassanena pahātabbā dhammā. (1265, 1582)
-
-#### 1.2.13.2 Bhāvanāyapahātabbaduka
-
-247\. Bhāvanāya pahātabbā dhammā. (1266, 1583)
-
-248\. Na bhāvanāya pahātabbā dhammā. (1267, 1584)
-
-#### 1.2.13.3 Dassanenapahātabbahetukaduka
-
-249\. Dassanena pahātabbahetukā dhammā. (1268, 1585)
-
-250\. Na dassanena pahātabbahetukā dhammā. (1272, 1586)
-
-#### 1.2.13.4 Bhāvanāyapahātabbahetukaduka
-
-251\. Bhāvanāya pahātabbahetukā dhammā. (1273, 1587)
-
-252\. Na bhāvanāya pahātabbahetukā dhammā. (1274, 1588)
-
-#### 1.2.13.5 Savitakkaduka
-
-253\. Savitakkā dhammā. (1275, 1589)
-
-254\. Avitakkā dhammā. (1276, 1590)
-
-#### 1.2.13.6 Savicāraduka
-
-255\. Savicārā dhammā. (1277, 1591)
-
-256\. Avicārā dhammā. (1278, 1592)
-
-#### 1.2.13.7 Sappītikaduka
-
-257\. Sappītikā dhammā. (1279, 1593)
-
-258\. Appītikā dhammā. (1280, 1594)
-
-#### 1.2.13.8 Pītisahagataduka
-
-259\. Pītisahagatā dhammā. (1281, 1595)
-
-260\. Na pītisahagatā dhammā. (1282, 1596)
-
-#### 1.2.13.9 Sukhasahagataduka
-
-261\. Sukhasahagatā dhammā. (1283, 1597)
-
-262\. Na sukhasahagatā dhammā. (1284, 1598)
-
-#### 1.2.13.10 Upekkhāsahagataduka
-
-263\. Upekkhāsahagatā dhammā. (1285, 1599)
-
-264\. Na upekkhāsahagatā dhammā. (1286, 1600)
-
-#### 1.2.13.11 Kāmāvacaraduka
-
-265\. Kāmāvacarā dhammā. (1287, 1601)
-
-266\. Na kāmāvacarā dhammā. (1288, 1602)
-
-#### 1.2.13.12 Rūpāvacaraduka
-
-267\. Rūpāvacarā dhammā. (1289, 1603)
-
-268\. Na rūpāvacarā dhammā. (1290, 1604)
-
-#### 1.2.13.13 Arūpāvacaraduka
-
-269\. Arūpāvacarā dhammā. (1291, 1605)
-
-270\. Na arūpāvacarā dhammā. (1292, 1606)
-
-#### 1.2.13.14 Pariyāpannaduka
-
-271\. Pariyāpannā dhammā. (1293, 1607)
-
-272\. Apariyāpannā dhammā. (1294, 1608)
-
-#### 1.2.13.15 Niyyānikaduka
-
-273\. Niyyānikā dhammā. (1295, 1609)
-
-274\. Aniyyānikā dhammā. (1296, 1610)
-
-#### 1.2.13.16 Niyataduka
-
-275\. Niyatā dhammā. (1297, 1611)
-
-276\. Aniyatā dhammā. (1298, 1612)
-
-#### 1.2.13.17 Sauttaraduka
-
-277\. Sauttarā dhammā. (1299, 1613)
-
-278\. Anuttarā dhammā. (1300, 1614)
-
-#### 1.2.13.18 Saraṇaduka
-
-279\. Saraṇā dhammā. (1301, 1615)
-
-280\. Araṇā dhammā. (1302, 1616)
-
-281\. Piṭṭhidukaṁ. Abhidhammadukamātikā.
 </TabItem>
 <TabItem label="Pāḷi (Brahmi)">
-#### 1.2.1.1 𑀳𑁂𑀢𑀼𑀤𑀼𑀓
-
-69\. 𑀳𑁂𑀢𑀽 𑀥𑀫𑁆𑀫𑀸. (1059, 1077, 1441)
-
-70\. 𑀦 𑀳𑁂𑀢𑀽 𑀥𑀫𑁆𑀫𑀸. (1078, 1442)
-
-#### 1.2.1.2 𑀲𑀳𑁂𑀢𑀼𑀓𑀤𑀼𑀓
-
-71\. 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1079, 1443)
-
-72\. 𑀅𑀳𑁂𑀢𑀼𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1080, 1444)
-
-#### 1.2.1.3 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀤𑀼𑀓
-
-73\. 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1081, 1445)
-
-74\. 𑀳𑁂𑀢𑀼𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1082, 1446)
-
-#### 1.2.1.4 𑀳𑁂𑀢𑀼𑀲𑀳𑁂𑀢𑀼𑀓𑀤𑀼𑀓
-
-75\. 𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘. (1083, 1447)
-
-76\. 𑀲𑀳𑁂𑀢𑀼𑀓𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦 𑀘 𑀳𑁂𑀢𑀽. (1084, 1448)
-
-#### 1.2.1.5 𑀳𑁂𑀢𑀼𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀤𑀼𑀓
-
-77\. 𑀳𑁂𑀢𑀽 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘. (1085, 1449)
-
-78\. 𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦 𑀘 𑀳𑁂𑀢𑀽. (1086, 1450)
-
-#### 1.2.1.6 𑀦𑀳𑁂𑀢𑀼𑀲𑀳𑁂𑀢𑀼𑀓𑀤𑀼𑀓
-
-79\. 𑀦 𑀳𑁂𑀢𑀽 𑀔𑁄 𑀧𑀦 𑀥𑀫𑁆𑀫𑀸 𑀲𑀳𑁂𑀢𑀼𑀓𑀸𑀧𑀺. (1087, 1451)
-
-80\. 𑀅𑀳𑁂𑀢𑀼𑀓𑀸𑀧𑀺. (1088, 1452)
-
-81\. 𑀳𑁂𑀢𑀼𑀕𑁄𑀘𑁆𑀙𑀓𑀁.
-
-#### 1.2.2.1 𑀲𑀧𑁆𑀧𑀘𑁆𑀘𑀬𑀤𑀼𑀓
-
-82\. 𑀲𑀧𑁆𑀧𑀘𑁆𑀘𑀬𑀸 𑀥𑀫𑁆𑀫𑀸. (1089, 1453)
-
-83\. 𑀅𑀧𑁆𑀧𑀘𑁆𑀘𑀬𑀸 𑀥𑀫𑁆𑀫𑀸. (1090, 1454)
-
-#### 1.2.2.2 𑀲𑀗𑁆𑀔𑀢𑀤𑀼𑀓
-
-84\. 𑀲𑀗𑁆𑀔𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1091, 1455)
-
-85\. 𑀅𑀲𑀗𑁆𑀔𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1092, 1456)
-
-#### 1.2.2.3 𑀲𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀤𑀼𑀓
-
-86\. 𑀲𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1093, 1457)
-
-87\. 𑀅𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1094, 1458)
-
-#### 1.2.2.4 𑀲𑀧𑁆𑀧𑀝𑀺𑀖𑀤𑀼𑀓
-
-88\. 𑀲𑀧𑁆𑀧𑀝𑀺𑀖𑀸 𑀥𑀫𑁆𑀫𑀸. (1095, 1459)
-
-89\. 𑀅𑀧𑁆𑀧𑀝𑀺𑀖𑀸 𑀥𑀫𑁆𑀫𑀸. (1096, 1460)
-
-#### 1.2.2.5 𑀭𑀽𑀧𑀻𑀤𑀼𑀓
-
-90\. 𑀭𑀽𑀧𑀺𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1097, 1461)
-
-91\. 𑀅𑀭𑀽𑀧𑀺𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1098, 1462)
-
-#### 1.2.2.6 𑀮𑁄𑀓𑀺𑀬𑀤𑀼𑀓
-
-92\. 𑀮𑁄𑀓𑀺𑀬𑀸 𑀥𑀫𑁆𑀫𑀸. (1099, 1463)
-
-93\. 𑀮𑁄𑀓𑀼𑀢𑁆𑀢𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1100, 1464)
-
-#### 1.2.2.7 𑀓𑁂𑀦𑀘𑀺𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀤𑀼𑀓
-
-94\. 𑀓𑁂𑀦𑀘𑀺 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸 𑀥𑀫𑁆𑀫𑀸. (1101, 1464)
-
-95\. 𑀓𑁂𑀦𑀘𑀺 𑀦 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸 𑀥𑀫𑁆𑀫𑀸. (1101, 1464)
-
-96\. 𑀘𑀽𑀴𑀦𑁆𑀢𑀭𑀤𑀼𑀓𑀁.
-
 #### 1.2.3.1 𑀆𑀲𑀯𑀤𑀼𑀓
 
 97\. 𑀆𑀲𑀯𑀸 𑀥𑀫𑁆𑀫𑀸. (1102, 1465)
@@ -2580,528 +1634,8 @@ The Final Dyads. The Abhidhamma Matrix of Dyads.
 160\. 𑀅𑀬𑁄𑀕𑀦𑀺𑀬𑀸𑀧𑀺.
 
 161\. 𑀬𑁄𑀕𑀕𑁄𑀘𑁆𑀙𑀓𑀁.
-
-#### 1.2.8.1 𑀦𑀻𑀯𑀭𑀡𑀤𑀼𑀓
-
-162\. 𑀦𑀻𑀯𑀭𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1158, 1503)
-
-163\. 𑀦𑁄 𑀦𑀻𑀯𑀭𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1169, 1504)
-
-#### 1.2.8.2 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀤𑀼𑀓
-
-164\. 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀥𑀫𑁆𑀫𑀸. (1170, 1505)
-
-165\. 𑀅𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀥𑀫𑁆𑀫𑀸. (1171, 1506)
-
-#### 1.2.8.3 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀤𑀼𑀓
-
-166\. 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1172, 1507)
-
-167\. 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1173, 1508)
-
-#### 1.2.8.4 𑀦𑀻𑀯𑀭𑀡𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀤𑀼𑀓
-
-168\. 𑀦𑀻𑀯𑀭𑀡𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀘. (1174, 1509)
-
-169\. 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦𑁄 𑀘 𑀦𑀻𑀯𑀭𑀡𑀸. (1175, 1510)
-
-#### 1.2.8.5 𑀦𑀻𑀯𑀭𑀡𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀤𑀼𑀓
-
-170\. 𑀦𑀻𑀯𑀭𑀡𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘. (1176, 1511)
-
-171\. 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦𑁄 𑀘 𑀦𑀻𑀯𑀭𑀡𑀸. (1177, 1512)
-
-#### 1.2.8.6 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀤𑀼𑀓
-
-172\. 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀔𑁄 𑀧𑀦 𑀥𑀫𑁆𑀫𑀸 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸𑀧𑀺. (1178, 1513)
-
-173\. 𑀅𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸𑀧𑀺. (1179, 1514)
-
-174\. 𑀦𑀻𑀯𑀭𑀡𑀕𑁄𑀘𑁆𑀙𑀓𑀁.
-
-#### 1.2.9.1 𑀧𑀭𑀸𑀫𑀸𑀲𑀤𑀼𑀓
-
-175\. 𑀧𑀭𑀸𑀫𑀸𑀲𑀸 𑀥𑀫𑁆𑀫𑀸. (1180, 1515)
-
-176\. 𑀦𑁄 𑀧𑀭𑀸𑀫𑀸𑀲𑀸 𑀥𑀫𑁆𑀫𑀸. (1182, 1516)
-
-#### 1.2.9.2 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀤𑀼𑀓
-
-177\. 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀥𑀫𑁆𑀫𑀸. (1183, 1517)
-
-178\. 𑀅𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀥𑀫𑁆𑀫𑀸. (1184, 1518)
-
-#### 1.2.9.3 𑀧𑀭𑀸𑀫𑀸𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀤𑀼𑀓
-
-179\. 𑀧𑀭𑀸𑀫𑀸𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1185, 1519)
-
-180\. 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1186, 1520)
-
-#### 1.2.9.4 𑀧𑀭𑀸𑀫𑀸𑀲𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀤𑀼𑀓
-
-181\. 𑀧𑀭𑀸𑀫𑀸𑀲𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀘. (1187, 1521)
-
-182\. 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦𑁄 𑀘 𑀧𑀭𑀸𑀫𑀸𑀲𑀸. (1188, 1522)
-
-#### 1.2.9.5 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀤𑀼𑀓
-
-183\. 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀔𑁄 𑀧𑀦 𑀥𑀫𑁆𑀫𑀸 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸𑀧𑀺. (1189, 1523)
-
-184\. 𑀅𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸𑀧𑀺. (1190, 1524)
-
-185\. 𑀧𑀭𑀸𑀫𑀸𑀲𑀕𑁄𑀘𑁆𑀙𑀓𑀁.
-
-#### 1.2.10.1 𑀲𑀸𑀭𑀫𑁆𑀫𑀡𑀤𑀼𑀓
-
-186\. 𑀲𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1191, 1525)
-
-187\. 𑀅𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1192, 1526)
-
-#### 1.2.10.2 𑀘𑀺𑀢𑁆𑀢𑀤𑀼𑀓
-
-188\. 𑀘𑀺𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1193, 1527)
-
-189\. 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1194, 1528)
-
-#### 1.2.10.3 𑀘𑁂𑀢𑀲𑀺𑀓𑀤𑀼𑀓
-
-190\. 𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1195, 1529)
-
-191\. 𑀅𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1196, 1530)
-
-#### 1.2.10.4 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀤𑀼𑀓
-
-192\. 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1197, 1531)
-
-193\. 𑀘𑀺𑀢𑁆𑀢𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1198, 1532)
-
-#### 1.2.10.5 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀤𑀼𑀓
-
-194\. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀸 𑀥𑀫𑁆𑀫𑀸. (1199, 1533)
-
-195\. 𑀘𑀺𑀢𑁆𑀢𑀯𑀺𑀲𑀁𑀲𑀝𑁆𑀞𑀸 𑀥𑀫𑁆𑀫𑀸. (1200, 1534)
-
-#### 1.2.10.6 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀤𑀼𑀓
-
-196\. 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1201, 1535)
-
-197\. 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1202, 1536)
-
-#### 1.2.10.7 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀽𑀤𑀼𑀓
-
-198\. 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀼𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1203, 1537)
-
-199\. 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀼𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1204, 1538)
-
-#### 1.2.10.8 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀤𑀼𑀓
-
-200\. 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1205, 1539)
-
-201\. 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1206, 1540)
-
-#### 1.2.10.9 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀤𑀼𑀓
-
-202\. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1207, 1541)
-
-203\. 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1208, 1542)
-
-#### 1.2.10.10 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀽𑀤𑀼𑀓
-
-204\. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀼𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1209, 1543)
-
-205\. 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀼𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1210, 1544)
-
-#### 1.2.10.11 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀤𑀼𑀓
-
-206\. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1211, 1545)
-
-207\. 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1212, 1546)
-
-#### 1.2.10.12 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀺𑀓𑀤𑀼𑀓
-
-208\. 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1213, 1547)
-
-209\. 𑀩𑀸𑀳𑀺𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1214, 1548)
-
-#### 1.2.10.13 𑀉𑀧𑀸𑀤𑀸𑀤𑀼𑀓
-
-210\. 𑀉𑀧𑀸𑀤𑀸 𑀥𑀫𑁆𑀫𑀸. (1215, 1549)
-
-211\. 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸 𑀥𑀫𑁆𑀫𑀸. (1216, 1550)
-
-#### 1.2.10.14 𑀉𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀤𑀼𑀓
-
-212\. 𑀉𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1217, 1551)
-
-213\. 𑀅𑀦𑀼𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1218, 1552)
-
-214\. 𑀫𑀳𑀦𑁆𑀢𑀭𑀤𑀼𑀓𑀁.
-
-#### 1.2.11.1 𑀉𑀧𑀸𑀤𑀸𑀦𑀤𑀼𑀓
-
-215\. 𑀉𑀧𑀸𑀤𑀸𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1219, 1553)
-
-216\. 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1224, 1554)
-
-#### 1.2.11.2 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀤𑀼𑀓
-
-217\. 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀥𑀫𑁆𑀫𑀸. (1225, 1555)
-
-218\. 𑀅𑀦𑀼𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀥𑀫𑁆𑀫𑀸. (1226, 1556)
-
-#### 1.2.11.3 𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀤𑀼𑀓
-
-219\. 𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1227, 1557)
-
-220\. 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1228, 1558)
-
-#### 1.2.11.4 𑀉𑀧𑀸𑀤𑀸𑀦𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀤𑀼𑀓
-
-221\. 𑀉𑀧𑀸𑀤𑀸𑀦𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀘. (1229, 1559)
-
-222\. 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦𑁄 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀸. (1230, 1560)
-
-#### 1.2.11.5 𑀉𑀧𑀸𑀤𑀸𑀦𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀤𑀼𑀓
-
-223\. 𑀉𑀧𑀸𑀤𑀸𑀦𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘. (1231, 1561)
-
-224\. 𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦𑁄 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀸. (1232, 1562)
-
-#### 1.2.11.6 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀤𑀼𑀓
-
-225\. 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀔𑁄 𑀧𑀦 𑀥𑀫𑁆𑀫𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸𑀧𑀺. (1233, 1563)
-
-226\. 𑀅𑀦𑀼𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸𑀧𑀺. (1234, 1564)
-
-227\. 𑀉𑀧𑀸𑀤𑀸𑀦𑀕𑁄𑀘𑁆𑀙𑀓𑀁.
-
-#### 1.2.12.1 𑀓𑀺𑀮𑁂𑀲𑀤𑀼𑀓
-
-228\. 𑀓𑀺𑀮𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸. (1235, 1565)
-
-229\. 𑀦𑁄 𑀓𑀺𑀮𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸. (1246, 1566)
-
-#### 1.2.12.2 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀤𑀼𑀓
-
-230\. 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1247, 1567)
-
-231\. 𑀅𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1248, 1568)
-
-#### 1.2.12.3 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀤𑀼𑀓
-
-232\. 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸 𑀥𑀫𑁆𑀫𑀸. (1249, 1569)
-
-233\. 𑀅𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸 𑀥𑀫𑁆𑀫𑀸. (1250, 1570)
-
-#### 1.2.12.4 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀤𑀼𑀓
-
-234\. 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1251, 1571)
-
-235\. 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1252, 1572)
-
-#### 1.2.12.5 𑀓𑀺𑀮𑁂𑀲𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀤𑀼𑀓
-
-236\. 𑀓𑀺𑀮𑁂𑀲𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀘. (1253, 1573)
-
-237\. 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸. (1254, 1574)
-
-#### 1.2.12.6 𑀓𑀺𑀮𑁂𑀲𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀤𑀼𑀓
-
-238\. 𑀓𑀺𑀮𑁂𑀲𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸 𑀘. (1255, 1575)
-
-239\. 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸. (1256, 1576)
-
-#### 1.2.12.7 𑀓𑀺𑀮𑁂𑀲𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀤𑀼𑀓
-
-240\. 𑀓𑀺𑀮𑁂𑀲𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘. (1257, 1577)
-
-241\. 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸. (1258, 1578)
-
-#### 1.2.12.8 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀤𑀼𑀓
-
-242\. 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀔𑁄 𑀧𑀦 𑀥𑀫𑁆𑀫𑀸 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸𑀧𑀺. (1259, 1579)
-
-243\. 𑀅𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸𑀧𑀺. (1260, 1580)
-
-244\. 𑀓𑀺𑀮𑁂𑀲𑀕𑁄𑀘𑁆𑀙𑀓𑀁.
-
-#### 1.2.13.1 𑀤𑀲𑁆𑀲𑀦𑁂𑀦𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀤𑀼𑀓
-
-245\. 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸 𑀥𑀫𑁆𑀫𑀸. (1261, 1581)
-
-246\. 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸 𑀥𑀫𑁆𑀫𑀸. (1265, 1582)
-
-#### 1.2.13.2 𑀪𑀸𑀯𑀦𑀸𑀬𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀤𑀼𑀓
-
-247\. 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸 𑀥𑀫𑁆𑀫𑀸. (1266, 1583)
-
-248\. 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸 𑀥𑀫𑁆𑀫𑀸. (1267, 1584)
-
-#### 1.2.13.3 𑀤𑀲𑁆𑀲𑀦𑁂𑀦𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀤𑀼𑀓
-
-249\. 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1268, 1585)
-
-250\. 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1272, 1586)
-
-#### 1.2.13.4 𑀪𑀸𑀯𑀦𑀸𑀬𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀤𑀼𑀓
-
-251\. 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1273, 1587)
-
-252\. 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1274, 1588)
-
-#### 1.2.13.5 𑀲𑀯𑀺𑀢𑀓𑁆𑀓𑀤𑀼𑀓
-
-253\. 𑀲𑀯𑀺𑀢𑀓𑁆𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1275, 1589)
-
-254\. 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1276, 1590)
-
-#### 1.2.13.6 𑀲𑀯𑀺𑀘𑀸𑀭𑀤𑀼𑀓
-
-255\. 𑀲𑀯𑀺𑀘𑀸𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1277, 1591)
-
-256\. 𑀅𑀯𑀺𑀘𑀸𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1278, 1592)
-
-#### 1.2.13.7 𑀲𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀤𑀼𑀓
-
-257\. 𑀲𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1279, 1593)
-
-258\. 𑀅𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1280, 1594)
-
-#### 1.2.13.8 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀤𑀼𑀓
-
-259\. 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1281, 1595)
-
-260\. 𑀦 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1282, 1596)
-
-#### 1.2.13.9 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀤𑀼𑀓
-
-261\. 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1283, 1597)
-
-262\. 𑀦 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1284, 1598)
-
-#### 1.2.13.10 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀤𑀼𑀓
-
-263\. 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1285, 1599)
-
-264\. 𑀦 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1286, 1600)
-
-#### 1.2.13.11 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀤𑀼𑀓
-
-265\. 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1287, 1601)
-
-266\. 𑀦 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1288, 1602)
-
-#### 1.2.13.12 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀤𑀼𑀓
-
-267\. 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1289, 1603)
-
-268\. 𑀦 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1290, 1604)
-
-#### 1.2.13.13 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀤𑀼𑀓
-
-269\. 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1291, 1605)
-
-270\. 𑀦 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1292, 1606)
-
-#### 1.2.13.14 𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀤𑀼𑀓
-
-271\. 𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1293, 1607)
-
-272\. 𑀅𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1294, 1608)
-
-#### 1.2.13.15 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀤𑀼𑀓
-
-273\. 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1295, 1609)
-
-274\. 𑀅𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1296, 1610)
-
-#### 1.2.13.16 𑀦𑀺𑀬𑀢𑀤𑀼𑀓
-
-275\. 𑀦𑀺𑀬𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1297, 1611)
-
-276\. 𑀅𑀦𑀺𑀬𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1298, 1612)
-
-#### 1.2.13.17 𑀲𑀉𑀢𑁆𑀢𑀭𑀤𑀼𑀓
-
-277\. 𑀲𑀉𑀢𑁆𑀢𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1299, 1613)
-
-278\. 𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1300, 1614)
-
-#### 1.2.13.18 𑀲𑀭𑀡𑀤𑀼𑀓
-
-279\. 𑀲𑀭𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1301, 1615)
-
-280\. 𑀅𑀭𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1302, 1616)
-
-281\. 𑀧𑀺𑀝𑁆𑀞𑀺𑀤𑀼𑀓𑀁. 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀤𑀼𑀓𑀫𑀸𑀢𑀺𑀓𑀸.
 </TabItem>
 <TabItem label="Interlinear">
-#### 1.2.1.1 Hetuduka
-
-1.1 Hetū dhammā.  
-🚹⨂①(hetu) 🚹⨂①(dhamma)  
-reason (for) | phenomena  
-#### 1.2.1.1 Dyad of Roots `Dhamma`s that are roots.
-
-2.1 Na hetū dhammā.  
-⏏️(na) 🚹⨂①(hetu) 🚹⨂①(dhamma)  
-not | reason (for) | phenomena  
-`Dhamma`s that are not roots. ### 1.2.1.2 Dyad of the Rooted.
-
-#### 1.2.1.2 Sahetukaduka
-
-3.1 Sahetukā dhammā.  
-🚹⨂①🔽(ka)(sahetuka) 🚹⨂①(dhamma)  
-having a cause | phenomena  
-`Dhamma`s with roots.
-
-4.1 Ahetukā dhammā.  
-🚹⨂①🔽(ka)🆎(ahetu+ka) 🚹⨂①(dhamma)  
-rootless | phenomena  
-`Dhamma`s without roots. ### 1.2.1.3 Dyad of Associated with Roots.
-
-#### 1.2.1.3 Hetusampayuttaduka
-
-5.1 Hetusampayuttā dhammā.  
-🚹⨀①(hetu) 🚹⨂①🔽(ta)(sampayutta) 🚹⨂①(dhamma)  
-reason (for) | associated | phenomena  
-`Dhamma`s associated with roots.
-
-6.1 Hetuvippayuttā dhammā.  
-🚹⨀①(hetu) 🚹⨂①🔽(ta)(vippayutta) 🚹⨂①(dhamma)  
-reason (for) | separated | phenomena  
-`Dhamma`s dissociated from roots. ### 1.2.1.4 Dyad of Roots and Rooted.
-
-#### 1.2.1.4 Hetusahetukaduka
-
-7.1 Hetū ceva dhammā sahetukā ca.  
-🚹⨂①(hetu) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) 🚹⨂①🔽(ka)(sahetuka) ⏏️(ca)  
-reason (for) | and | indeed | phenomena | having a cause | and  
-`Dhamma`s that are both roots and rooted.
-
-8.1 Sahetukā ceva dhammā na ca hetū.  
-🚹⨂①🔽(ka)(sahetuka) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) ⏏️(na) ⏏️(ca) 🚹⨂①(hetu)  
-having a cause | and | indeed | phenomena | not | and | reason (for)  
-`Dhamma`s that are rooted but not roots. ### 1.2.1.5 Dyad of Roots and Associated with Roots.
-
-#### 1.2.1.5 Hetuhetusampayuttaduka
-
-9.1 Hetū ceva dhammā hetusampayuttā ca.  
-🚹⨂①(hetu) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) 🚹⨀①(hetu) 🚹⨂①🔽(ta)(sampayutta) ⏏️(ca)  
-reason (for) | and | indeed | phenomena | reason (for) | associated | and  
-`Dhamma`s that are both roots and associated with roots.
-
-10.1 Hetusampayuttā ceva dhammā na ca hetū.  
-🚹⨀①(hetu) 🚹⨂①🔽(ta)(sampayutta) ⏏️(ca) ⏏️(eva) 🚹⨂①(dhamma) ⏏️(na) ⏏️(ca) 🚹⨂①(hetu)  
-reason (for) | associated | and | indeed | phenomena | not | and | reason (for)  
-`Dhamma`s that are associated with roots but not roots. ### 1.2.1.6 Dyad of Not Roots yet Rooted.
-
-#### 1.2.1.6 Nahetusahetukaduka
-
-11.1 Na hetū kho pana dhammā sahetukāpi.  
-⏏️(na) 🚹⨂①(hetu) ⏏️(kho) ⏏️(pana) 🚹⨂①(dhamma) 🚹⨀①(sahetu) 🚹⨀①(kāpi)  
-not | reason (for) | indeed | however | phenomena | rooted | Kāpi  
-`Dhamma`s that are not roots yet are with roots.
-
-12.1 Ahetukāpi.  
-🚹⨀①🆎(na+hetu) 🚹⨀①(kāpi)  
-causeless | Kāpi  
-And those without roots.
-
-13.1 Hetugocchakaṁ.  
-🚹⨀①(hetu) 🚹⨀②(gocchaka)  
-reason (for) | cluster or bunch  
-The Cluster of Roots. ### 1.2.2.1 Dyad of the Caused.
-
-#### 1.2.2.1 Sappaccayaduka
-
-14.1 Sappaccayā dhammā.  
-🚹⨂①(sappaccaya) 🚹⨂①(dhamma)  
-cause | phenomena  
-Caused `dhamma`s.
-
-15.1 Appaccayā dhammā.  
-⏏️(appaccayā) 🚹⨂①(dhamma)  
-not dependent on | phenomena  
-Uncaused `dhamma`s.
-
-#### 1.2.2.2 Dyad of Mental Construction
-
-16.1 Saṅkhatā dhammā.  
-🚹⨂①🔽(ta)(saṅkhata) 🚹⨂①(dhamma)  
-created | phenomena  
-`saṅkhata` (mental construction) `dhamma`s.
-
-17.1 Asaṅkhatā dhammā.  
-🚹⨂①🔽(ta)🆎(na+saṅkhata) 🚹⨂①(dhamma)  
-unconstructed | phenomena  
-`asaṅkhata` (unconstructed) `dhamma`s. ### 1.2.2.3 Dyad of the Visible.
-
-#### 1.2.2.3 Sanidassanaduka
-
-18.1 Sanidassanā dhammā.  
-🚹⨂①(sanidassana) 🚹⨂①(dhamma)  
-visible | phenomena  
-Visible `dhamma`s.
-
-19.1 Anidassanā dhammā.  
-🚹⨂①🆎(na+nidassana) 🚹⨂①(dhamma)  
-attribute-less | phenomena  
-Invisible `dhamma`s.
-
-#### 1.2.2.4 Dyad of the Resistant
-
-20.1 Sappaṭighā dhammā.  
-🚹⨂①(sappaṭigha) 🚹⨂①(dhamma)  
-resisting, reacting, producing reaction | phenomena  
-Resistant `dhamma`s.
-
-21.1 Appaṭighā dhammā.  
-🚹⨂①🆎(na+paṭigha) 🚹⨂①(dhamma)  
-unobstructed | phenomena  
-Non-resistant `dhamma`s.
-
-#### 1.2.2.5 Dyad of Having Form
-
-22.1 Rūpino dhammā.  
-🚹⨂①(rūpī) 🚹⨂①(dhamma)  
-form | phenomena  
-`Dhamma`s `rūpin` (form).
-
-23.1 Arūpino dhammā.  
-🚹⨂①🆎(na+rūpī) 🚹⨂①(dhamma)  
-formless | phenomena  
-`Dhamma`s without `rūpa` (form). ### 1.2.2.6 Dyad of the `lokiya` (of the world).
-
-#### 1.2.2.6 Lokiyaduka
-
-24.1 Lokiyā dhammā.  
-🚹⨂①(lokiya) 🚹⨂①(dhamma)  
-worldly | phenomena  
-`lokiya` (of the world) `dhamma`s.
-
-25.1 Lokuttarā dhammā.  
-🚹⨂①🆎(loka+uttara) 🚹⨂①(dhamma)  
-supra-mundane | phenomena  
-`lokuttara` (beyond the world) `dhamma`s.
-
-#### 1.2.2.7 Dyad of Cognisable by Some
-
-26.1 Kenaci viññeyyā dhammā.  
-*️⃣🤟🚹⨀③(kaci) 🚹⨂①🔽(tabba)(viññeyya) 🚹⨂①(dhamma)  
-by anyone | (of speech) understandable | phenomena  
-`Dhamma`s cognisable by some `viññāṇa` (consciousness).
-
-27.1 Kenaci na viññeyyā dhammā.  
-*️⃣🤟🚹⨀③(kaci) ⏏️(na) 🚹⨂①🔽(tabba)(viññeyya) 🚹⨂①(dhamma)  
-by anyone | not | (of speech) understandable | phenomena  
-`Dhamma`s not cognisable by some `viññāṇa`.
-
-28.1 Cūḷantaradukaṁ.  
-🚹⨀⓪(cūḷa) 🚻⨀⓪(antara) 🚻⨀①🔽(ka)(duka)  
-lesser | space between | pair  
-The Short Intermediate Dyads.
-
 #### 1.2.3.1 Dyad of Defilements
 
 29.1 Āsavā dhammā.  
@@ -3486,7 +2020,173 @@ And those not subject to `yoga`s.
 🚹⨀⓪(yoga) 🚹⨀②(gocchaka)  
 association | cluster or bunch  
 The Cluster of `yoga`s.
+</TabItem>
+</Tabs>
 
+### 1.2.3 Hindrance & Misapprehension Clusters — `Nīvaraṇa` & `Parāmāsa` (11 Dyads)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+| # | Dyad (`Pāḷi`) | First Term | Second Term |
+| :--- | :--- | :--- | :--- |
+| `1.2.8.1` | `Nīvaraṇaduka` | `Dhamma`s that are `nīvaraṇa`s (hindrances). | `Dhamma`s that are not `nīvaraṇa`s. |
+| `1.2.8.2` | `Nīvaraṇiyaduka` | `Dhamma`s subject to `nīvaraṇa`s. | `Dhamma`s not subject to `nīvaraṇa`s. |
+| `1.2.8.3` | `Nīvaraṇasampayuttaduka` | `Dhamma`s associated with `nīvaraṇa`s. | `Dhamma`s dissociated from `nīvaraṇa`s. |
+| `1.2.8.4` | `Nīvaraṇanīvaraṇiyaduka` | `Dhamma`s that are both `nīvaraṇa`s and subject to `nīvaraṇa`s. | `Dhamma`s that are subject to `nīvaraṇa`s but not `nīvaraṇa`s. |
+| `1.2.8.5` | `Nīvaraṇanīvaraṇasampayuttaduka` | `Dhamma`s that are both `nīvaraṇa`s and associated with `nīvaraṇa`s. | `Dhamma`s that are associated with `nīvaraṇa`s but not `nīvaraṇa`s. |
+| `1.2.8.6` | `Nīvaraṇavippayuttanīvaraṇiyaduka` | `Dhamma`s that are dissociated from `nīvaraṇa`s yet are subject to `nīvaraṇa`s. | And those not subject to `nīvaraṇa`s. |
+| `1.2.9.1` | `Parāmāsaduka` | `Dhamma`s that are `parāmāsa` (misapprehension). | `Dhamma`s that are not `parāmāsa`. |
+| `1.2.9.2` | `Parāmaṭṭhaduka` | `Dhamma`s subject to `parāmāsa`. | `Dhamma`s not subject to `parāmāsa`. |
+| `1.2.9.3` | `Parāmāsasampayuttaduka` | `Dhamma`s associated with `parāmāsa`. | `Dhamma`s dissociated from `parāmāsa`. |
+| `1.2.9.4` | `Parāmāsaparāmaṭṭhaduka` | `Dhamma`s that are both `parāmāsa` and subject to `parāmāsa`. | `Dhamma`s that are subject to `parāmāsa` but not `parāmāsa`. |
+| `1.2.9.5` | `Parāmāsavippayuttaparāmaṭṭhaduka` | `Dhamma`s that are dissociated from `parāmāsa` yet are subject to `parāmāsa`. | And those not subject to `parāmāsa`. |
+
+- **`1.2.8.6` note**: The Cluster of `nīvaraṇa`s.
+- **`1.2.9.5` note**: The Cluster of `parāmāsa`.
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### 1.2.8.1 Nīvaraṇaduka
+
+162\. Nīvaraṇā dhammā. (1158, 1503)
+
+163\. No nīvaraṇā dhammā. (1169, 1504)
+
+#### 1.2.8.2 Nīvaraṇiyaduka
+
+164\. Nīvaraṇiyā dhammā. (1170, 1505)
+
+165\. Anīvaraṇiyā dhammā. (1171, 1506)
+
+#### 1.2.8.3 Nīvaraṇasampayuttaduka
+
+166\. Nīvaraṇasampayuttā dhammā. (1172, 1507)
+
+167\. Nīvaraṇavippayuttā dhammā. (1173, 1508)
+
+#### 1.2.8.4 Nīvaraṇanīvaraṇiyaduka
+
+168\. Nīvaraṇā ceva dhammā nīvaraṇiyā ca. (1174, 1509)
+
+169\. Nīvaraṇiyā ceva dhammā no ca nīvaraṇā. (1175, 1510)
+
+#### 1.2.8.5 Nīvaraṇanīvaraṇasampayuttaduka
+
+170\. Nīvaraṇā ceva dhammā nīvaraṇasampayuttā ca. (1176, 1511)
+
+171\. Nīvaraṇasampayuttā ceva dhammā no ca nīvaraṇā. (1177, 1512)
+
+#### 1.2.8.6 Nīvaraṇavippayuttanīvaraṇiyaduka
+
+172\. Nīvaraṇavippayuttā kho pana dhammā nīvaraṇiyāpi. (1178, 1513)
+
+173\. Anīvaraṇiyāpi. (1179, 1514)
+
+174\. Nīvaraṇagocchakaṁ.
+
+#### 1.2.9.1 Parāmāsaduka
+
+175\. Parāmāsā dhammā. (1180, 1515)
+
+176\. No parāmāsā dhammā. (1182, 1516)
+
+#### 1.2.9.2 Parāmaṭṭhaduka
+
+177\. Parāmaṭṭhā dhammā. (1183, 1517)
+
+178\. Aparāmaṭṭhā dhammā. (1184, 1518)
+
+#### 1.2.9.3 Parāmāsasampayuttaduka
+
+179\. Parāmāsasampayuttā dhammā. (1185, 1519)
+
+180\. Parāmāsavippayuttā dhammā. (1186, 1520)
+
+#### 1.2.9.4 Parāmāsaparāmaṭṭhaduka
+
+181\. Parāmāsā ceva dhammā parāmaṭṭhā ca. (1187, 1521)
+
+182\. Parāmaṭṭhā ceva dhammā no ca parāmāsā. (1188, 1522)
+
+#### 1.2.9.5 Parāmāsavippayuttaparāmaṭṭhaduka
+
+183\. Parāmāsavippayuttā kho pana dhammā parāmaṭṭhāpi. (1189, 1523)
+
+184\. Aparāmaṭṭhāpi. (1190, 1524)
+
+185\. Parāmāsagocchakaṁ.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 1.2.8.1 𑀦𑀻𑀯𑀭𑀡𑀤𑀼𑀓
+
+162\. 𑀦𑀻𑀯𑀭𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1158, 1503)
+
+163\. 𑀦𑁄 𑀦𑀻𑀯𑀭𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1169, 1504)
+
+#### 1.2.8.2 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀤𑀼𑀓
+
+164\. 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀥𑀫𑁆𑀫𑀸. (1170, 1505)
+
+165\. 𑀅𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀥𑀫𑁆𑀫𑀸. (1171, 1506)
+
+#### 1.2.8.3 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀤𑀼𑀓
+
+166\. 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1172, 1507)
+
+167\. 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1173, 1508)
+
+#### 1.2.8.4 𑀦𑀻𑀯𑀭𑀡𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀤𑀼𑀓
+
+168\. 𑀦𑀻𑀯𑀭𑀡𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀘. (1174, 1509)
+
+169\. 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦𑁄 𑀘 𑀦𑀻𑀯𑀭𑀡𑀸. (1175, 1510)
+
+#### 1.2.8.5 𑀦𑀻𑀯𑀭𑀡𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀤𑀼𑀓
+
+170\. 𑀦𑀻𑀯𑀭𑀡𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘. (1176, 1511)
+
+171\. 𑀦𑀻𑀯𑀭𑀡𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦𑁄 𑀘 𑀦𑀻𑀯𑀭𑀡𑀸. (1177, 1512)
+
+#### 1.2.8.6 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀤𑀼𑀓
+
+172\. 𑀦𑀻𑀯𑀭𑀡𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀔𑁄 𑀧𑀦 𑀥𑀫𑁆𑀫𑀸 𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸𑀧𑀺. (1178, 1513)
+
+173\. 𑀅𑀦𑀻𑀯𑀭𑀡𑀺𑀬𑀸𑀧𑀺. (1179, 1514)
+
+174\. 𑀦𑀻𑀯𑀭𑀡𑀕𑁄𑀘𑁆𑀙𑀓𑀁.
+
+#### 1.2.9.1 𑀧𑀭𑀸𑀫𑀸𑀲𑀤𑀼𑀓
+
+175\. 𑀧𑀭𑀸𑀫𑀸𑀲𑀸 𑀥𑀫𑁆𑀫𑀸. (1180, 1515)
+
+176\. 𑀦𑁄 𑀧𑀭𑀸𑀫𑀸𑀲𑀸 𑀥𑀫𑁆𑀫𑀸. (1182, 1516)
+
+#### 1.2.9.2 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀤𑀼𑀓
+
+177\. 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀥𑀫𑁆𑀫𑀸. (1183, 1517)
+
+178\. 𑀅𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀥𑀫𑁆𑀫𑀸. (1184, 1518)
+
+#### 1.2.9.3 𑀧𑀭𑀸𑀫𑀸𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀤𑀼𑀓
+
+179\. 𑀧𑀭𑀸𑀫𑀸𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1185, 1519)
+
+180\. 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1186, 1520)
+
+#### 1.2.9.4 𑀧𑀭𑀸𑀫𑀸𑀲𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀤𑀼𑀓
+
+181\. 𑀧𑀭𑀸𑀫𑀸𑀲𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀘. (1187, 1521)
+
+182\. 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦𑁄 𑀘 𑀧𑀭𑀸𑀫𑀸𑀲𑀸. (1188, 1522)
+
+#### 1.2.9.5 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀤𑀼𑀓
+
+183\. 𑀧𑀭𑀸𑀫𑀸𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀔𑁄 𑀧𑀦 𑀥𑀫𑁆𑀫𑀸 𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸𑀧𑀺. (1189, 1523)
+
+184\. 𑀅𑀧𑀭𑀸𑀫𑀝𑁆𑀞𑀸𑀧𑀺. (1190, 1524)
+
+185\. 𑀧𑀭𑀸𑀫𑀸𑀲𑀕𑁄𑀘𑁆𑀙𑀓𑀁.
+</TabItem>
+<TabItem label="Interlinear">
 #### 1.2.8.1 Dyad of Hindrances
 
 94.1 Nīvaraṇā dhammā.  
@@ -3628,7 +2328,406 @@ And those not subject to `parāmāsa`.
 🚹⨀⓪(parāmāsa) 🚹⨀②(gocchaka)  
 seizing | cluster or bunch  
 The Cluster of `parāmāsa`.
+</TabItem>
+</Tabs>
 
+### 1.2.4 Great Intermediate, Fuel & Pollution Clusters (`Mahantaraduka`, `Upādāna`, `Kilesa`, 28 Dyads)
+
+```mermaid
+flowchart LR
+    G4["Clusters 10–12 (28 Dyads)"] --> M["1.2.10 Mahantaraduka (14)<br/>Object, Mind, Cetasika, Derived & Fuel-Taken"]
+    G4 --> U["1.2.11 Upādānagocchaka (6)<br/>Fuel Template"]
+    G4 --> K["1.2.12 Kilesagocchaka (8)<br/>Pollutions & Polluted Template"]
+```
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+| # | Dyad (`Pāḷi`) | First Term | Second Term |
+| :--- | :--- | :--- | :--- |
+| `1.2.10.1` | `Sārammaṇaduka` | `Dhamma`s with an object. | `Dhamma`s without an object. |
+| `1.2.10.2` | `Cittaduka` | `Dhamma`s that are `citta` (mind). | `Dhamma`s that are not mind. |
+| `1.2.10.3` | `Cetasikaduka` | `Dhamma`s that are `cetasika`s. | `Dhamma`s that are not `cetasika`s. |
+| `1.2.10.4` | `Cittasampayuttaduka` | `Dhamma`s associated with mind. | `Dhamma`s dissociated from mind. |
+| `1.2.10.5` | `Cittasaṃsaṭṭhaduka` | `Dhamma`s conjoined with mind. | `Dhamma`s disjoined from mind. |
+| `1.2.10.6` | `Cittasamuṭṭhānaduka` | `Dhamma`s originated by mind. | `Dhamma`s not originated by mind. |
+| `1.2.10.7` | `Cittasahabhūduka` | `Dhamma`s co-occurring with mind. | `Dhamma`s not co-occurring with mind. |
+| `1.2.10.8` | `Cittānuparivattiduka` | `Dhamma`s following mind. | `Dhamma`s not following mind. |
+| `1.2.10.9` | `Cittasaṃsaṭṭhasamuṭṭhānaduka` | `Dhamma`s conjoined with and originated by mind. | `Dhamma`s not conjoined with and originated by mind. |
+| `1.2.10.10` | `Cittasaṃsaṭṭhasamuṭṭhānasahabhūduka` | `Dhamma`s conjoined with, originated by, and co-occurring with mind. | `Dhamma`s not conjoined with, originated by, and co-occurring with mind. |
+| `1.2.10.11` | `Cittasaṃsaṭṭhasamuṭṭhānānuparivattiduka` | `Dhamma`s conjoined with, originated by, and following mind. | `Dhamma`s not conjoined with, originated by, and following mind. |
+| `1.2.10.12` | `Ajjhattikaduka` | Internal `dhamma`s. | External `dhamma`s. |
+| `1.2.10.13` | `Upādāduka` | Derived `dhamma`s. | Non-derived `dhamma`s. |
+| `1.2.10.14` | `Upādinnaduka` | Fuel-taken `dhamma`s. | Not fuel-taken `dhamma`s. |
+| `1.2.11.1` | `Upādānaduka` | `Dhamma`s that are `upādāna`. | `Dhamma`s that are not `upādāna`. |
+| `1.2.11.2` | `Upādāniyaduka` | `Dhamma`s subject to `upādāna`. | `Dhamma`s not subject to `upādāna`. |
+| `1.2.11.3` | `Upādānasampayuttaduka` | `Dhamma`s associated with `upādāna`. | `Dhamma`s dissociated from `upādāna`. |
+| `1.2.11.4` | `Upādānaupādāniyaduka` | `Dhamma`s that are both `upādāna` and subject to `upādāna`. | `Dhamma`s that are subject to `upādāna` but not `upādāna`. |
+| `1.2.11.5` | `Upādānaupādānasampayuttaduka` | `Dhamma`s that are both `upādāna` and associated with `upādāna`. | `Dhamma`s that are associated with `upādāna` but not `upādāna`. |
+| `1.2.11.6` | `Upādānavippayuttaupādāniyaduka` | `Dhamma`s that are dissociated from `upādāna` yet are subject to `upādāna`. | And those not subject to `upādāna`. |
+| `1.2.12.1` | `Kilesaduka` | `Dhamma`s that are `kilesa`s. | `Dhamma`s that are not `kilesa`s. |
+| `1.2.12.2` | `Saṃkilesikaduka` | `Dhamma`s subject to `kilesa`. | `Dhamma`s not subject to `kilesa`. |
+| `1.2.12.3` | `Saṃkiliṭṭhaduka` | Polluted `dhamma`s. | Unpolluted `dhamma`s. |
+| `1.2.12.4` | `Kilesasampayuttaduka` | `Dhamma`s associated with `kilesa`s. | `Dhamma`s dissociated from `kilesa`s. |
+| `1.2.12.5` | `Kilesasaṃkilesikaduka` | `Dhamma`s that are both `kilesa`s and subject to `kilesa`. | `Dhamma`s that are subject to `kilesa` but not `kilesa`s. |
+| `1.2.12.6` | `Kilesasaṃkiliṭṭhaduka` | `Dhamma`s that are both `kilesa`s and polluted. | `Dhamma`s that are polluted but not `kilesa`s. |
+| `1.2.12.7` | `Kilesakilesasampayuttaduka` | `Dhamma`s that are both `kilesa`s and associated with `kilesa`s. | `Dhamma`s that are associated with `kilesa`s but not `kilesa`s. |
+| `1.2.12.8` | `Kilesavippayuttasaṃkilesikaduka` | `Dhamma`s that are dissociated from `kilesa`s yet are subject to `kilesa`. | And those not subject to `kilesa`. |
+
+- **`1.2.10.14` note**: The Great Intermediate Dyads.
+- **`1.2.11.6` note**: The Cluster of `upādāna`.
+- **`1.2.12.8` note**: The Cluster of `kilesa`s.
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### 1.2.10.1 Sārammaṇaduka
+
+186\. Sārammaṇā dhammā. (1191, 1525)
+
+187\. Anārammaṇā dhammā. (1192, 1526)
+
+#### 1.2.10.2 Cittaduka
+
+188\. Cittā dhammā. (1193, 1527)
+
+189\. No cittā dhammā. (1194, 1528)
+
+#### 1.2.10.3 Cetasikaduka
+
+190\. Cetasikā dhammā. (1195, 1529)
+
+191\. Acetasikā dhammā. (1196, 1530)
+
+#### 1.2.10.4 Cittasampayuttaduka
+
+192\. Cittasampayuttā dhammā. (1197, 1531)
+
+193\. Cittavippayuttā dhammā. (1198, 1532)
+
+#### 1.2.10.5 Cittasaṃsaṭṭhaduka
+
+194\. Cittasaṁsaṭṭhā dhammā. (1199, 1533)
+
+195\. Cittavisaṁsaṭṭhā dhammā. (1200, 1534)
+
+#### 1.2.10.6 Cittasamuṭṭhānaduka
+
+196\. Cittasamuṭṭhānā dhammā. (1201, 1535)
+
+197\. No cittasamuṭṭhānā dhammā. (1202, 1536)
+
+#### 1.2.10.7 Cittasahabhūduka
+
+198\. Cittasahabhuno dhammā. (1203, 1537)
+
+199\. No cittasahabhuno dhammā. (1204, 1538)
+
+#### 1.2.10.8 Cittānuparivattiduka
+
+200\. Cittānuparivattino dhammā. (1205, 1539)
+
+201\. No cittānuparivattino dhammā. (1206, 1540)
+
+#### 1.2.10.9 Cittasaṃsaṭṭhasamuṭṭhānaduka
+
+202\. Cittasaṁsaṭṭhasamuṭṭhānā dhammā. (1207, 1541)
+
+203\. No cittasaṁsaṭṭhasamuṭṭhānā dhammā. (1208, 1542)
+
+#### 1.2.10.10 Cittasaṃsaṭṭhasamuṭṭhānasahabhūduka
+
+204\. Cittasaṁsaṭṭhasamuṭṭhānasahabhuno dhammā. (1209, 1543)
+
+205\. No cittasaṁsaṭṭhasamuṭṭhānasahabhuno dhammā. (1210, 1544)
+
+#### 1.2.10.11 Cittasaṃsaṭṭhasamuṭṭhānānuparivattiduka
+
+206\. Cittasaṁsaṭṭhasamuṭṭhānānuparivattino dhammā. (1211, 1545)
+
+207\. No cittasaṁsaṭṭhasamuṭṭhānānuparivattino dhammā. (1212, 1546)
+
+#### 1.2.10.12 Ajjhattikaduka
+
+208\. Ajjhattikā dhammā. (1213, 1547)
+
+209\. Bāhirā dhammā. (1214, 1548)
+
+#### 1.2.10.13 Upādāduka
+
+210\. Upādā dhammā. (1215, 1549)
+
+211\. No upādā dhammā. (1216, 1550)
+
+#### 1.2.10.14 Upādinnaduka
+
+212\. Upādinnā dhammā. (1217, 1551)
+
+213\. Anupādinnā dhammā. (1218, 1552)
+
+214\. Mahantaradukaṁ.
+
+#### 1.2.11.1 Upādānaduka
+
+215\. Upādānā dhammā. (1219, 1553)
+
+216\. No upādānā dhammā. (1224, 1554)
+
+#### 1.2.11.2 Upādāniyaduka
+
+217\. Upādāniyā dhammā. (1225, 1555)
+
+218\. Anupādāniyā dhammā. (1226, 1556)
+
+#### 1.2.11.3 Upādānasampayuttaduka
+
+219\. Upādānasampayuttā dhammā. (1227, 1557)
+
+220\. Upādānavippayuttā dhammā. (1228, 1558)
+
+#### 1.2.11.4 Upādānaupādāniyaduka
+
+221\. Upādānā ceva dhammā upādāniyā ca. (1229, 1559)
+
+222\. Upādāniyā ceva dhammā no ca upādānā. (1230, 1560)
+
+#### 1.2.11.5 Upādānaupādānasampayuttaduka
+
+223\. Upādānā ceva dhammā upādānasampayuttā ca. (1231, 1561)
+
+224\. Upādānasampayuttā ceva dhammā no ca upādānā. (1232, 1562)
+
+#### 1.2.11.6 Upādānavippayuttaupādāniyaduka
+
+225\. Upādānavippayuttā kho pana dhammā upādāniyāpi. (1233, 1563)
+
+226\. Anupādāniyāpi. (1234, 1564)
+
+227\. Upādānagocchakaṁ.
+
+#### 1.2.12.1 Kilesaduka
+
+228\. Kilesā dhammā. (1235, 1565)
+
+229\. No kilesā dhammā. (1246, 1566)
+
+#### 1.2.12.2 Saṃkilesikaduka
+
+230\. Saṁkilesikā dhammā. (1247, 1567)
+
+231\. Asaṁkilesikā dhammā. (1248, 1568)
+
+#### 1.2.12.3 Saṃkiliṭṭhaduka
+
+232\. Saṁkiliṭṭhā dhammā. (1249, 1569)
+
+233\. Asaṁkiliṭṭhā dhammā. (1250, 1570)
+
+#### 1.2.12.4 Kilesasampayuttaduka
+
+234\. Kilesasampayuttā dhammā. (1251, 1571)
+
+235\. Kilesavippayuttā dhammā. (1252, 1572)
+
+#### 1.2.12.5 Kilesasaṃkilesikaduka
+
+236\. Kilesā ceva dhammā saṁkilesikā ca. (1253, 1573)
+
+237\. Saṁkilesikā ceva dhammā no ca kilesā. (1254, 1574)
+
+#### 1.2.12.6 Kilesasaṃkiliṭṭhaduka
+
+238\. Kilesā ceva dhammā saṁkiliṭṭhā ca. (1255, 1575)
+
+239\. Saṁkiliṭṭhā ceva dhammā no ca kilesā. (1256, 1576)
+
+#### 1.2.12.7 Kilesakilesasampayuttaduka
+
+240\. Kilesā ceva dhammā kilesasampayuttā ca. (1257, 1577)
+
+241\. Kilesasampayuttā ceva dhammā no ca kilesā. (1258, 1578)
+
+#### 1.2.12.8 Kilesavippayuttasaṃkilesikaduka
+
+242\. Kilesavippayuttā kho pana dhammā saṁkilesikāpi. (1259, 1579)
+
+243\. Asaṁkilesikāpi. (1260, 1580)
+
+244\. Kilesagocchakaṁ.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 1.2.10.1 𑀲𑀸𑀭𑀫𑁆𑀫𑀡𑀤𑀼𑀓
+
+186\. 𑀲𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1191, 1525)
+
+187\. 𑀅𑀦𑀸𑀭𑀫𑁆𑀫𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1192, 1526)
+
+#### 1.2.10.2 𑀘𑀺𑀢𑁆𑀢𑀤𑀼𑀓
+
+188\. 𑀘𑀺𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1193, 1527)
+
+189\. 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1194, 1528)
+
+#### 1.2.10.3 𑀘𑁂𑀢𑀲𑀺𑀓𑀤𑀼𑀓
+
+190\. 𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1195, 1529)
+
+191\. 𑀅𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1196, 1530)
+
+#### 1.2.10.4 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀤𑀼𑀓
+
+192\. 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1197, 1531)
+
+193\. 𑀘𑀺𑀢𑁆𑀢𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1198, 1532)
+
+#### 1.2.10.5 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀤𑀼𑀓
+
+194\. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀸 𑀥𑀫𑁆𑀫𑀸. (1199, 1533)
+
+195\. 𑀘𑀺𑀢𑁆𑀢𑀯𑀺𑀲𑀁𑀲𑀝𑁆𑀞𑀸 𑀥𑀫𑁆𑀫𑀸. (1200, 1534)
+
+#### 1.2.10.6 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀤𑀼𑀓
+
+196\. 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1201, 1535)
+
+197\. 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1202, 1536)
+
+#### 1.2.10.7 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀽𑀤𑀼𑀓
+
+198\. 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀼𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1203, 1537)
+
+199\. 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀳𑀪𑀼𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1204, 1538)
+
+#### 1.2.10.8 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀤𑀼𑀓
+
+200\. 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1205, 1539)
+
+201\. 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1206, 1540)
+
+#### 1.2.10.9 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀤𑀼𑀓
+
+202\. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1207, 1541)
+
+203\. 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1208, 1542)
+
+#### 1.2.10.10 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀽𑀤𑀼𑀓
+
+204\. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀼𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1209, 1543)
+
+205\. 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀲𑀳𑀪𑀼𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1210, 1544)
+
+#### 1.2.10.11 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀤𑀼𑀓
+
+206\. 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1211, 1545)
+
+207\. 𑀦𑁄 𑀘𑀺𑀢𑁆𑀢𑀲𑀁𑀲𑀝𑁆𑀞𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀼𑀧𑀭𑀺𑀯𑀢𑁆𑀢𑀺𑀦𑁄 𑀥𑀫𑁆𑀫𑀸. (1212, 1546)
+
+#### 1.2.10.12 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀺𑀓𑀤𑀼𑀓
+
+208\. 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1213, 1547)
+
+209\. 𑀩𑀸𑀳𑀺𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1214, 1548)
+
+#### 1.2.10.13 𑀉𑀧𑀸𑀤𑀸𑀤𑀼𑀓
+
+210\. 𑀉𑀧𑀸𑀤𑀸 𑀥𑀫𑁆𑀫𑀸. (1215, 1549)
+
+211\. 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸 𑀥𑀫𑁆𑀫𑀸. (1216, 1550)
+
+#### 1.2.10.14 𑀉𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀤𑀼𑀓
+
+212\. 𑀉𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1217, 1551)
+
+213\. 𑀅𑀦𑀼𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1218, 1552)
+
+214\. 𑀫𑀳𑀦𑁆𑀢𑀭𑀤𑀼𑀓𑀁.
+
+#### 1.2.11.1 𑀉𑀧𑀸𑀤𑀸𑀦𑀤𑀼𑀓
+
+215\. 𑀉𑀧𑀸𑀤𑀸𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1219, 1553)
+
+216\. 𑀦𑁄 𑀉𑀧𑀸𑀤𑀸𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1224, 1554)
+
+#### 1.2.11.2 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀤𑀼𑀓
+
+217\. 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀥𑀫𑁆𑀫𑀸. (1225, 1555)
+
+218\. 𑀅𑀦𑀼𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀥𑀫𑁆𑀫𑀸. (1226, 1556)
+
+#### 1.2.11.3 𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀤𑀼𑀓
+
+219\. 𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1227, 1557)
+
+220\. 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1228, 1558)
+
+#### 1.2.11.4 𑀉𑀧𑀸𑀤𑀸𑀦𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀤𑀼𑀓
+
+221\. 𑀉𑀧𑀸𑀤𑀸𑀦𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀘. (1229, 1559)
+
+222\. 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦𑁄 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀸. (1230, 1560)
+
+#### 1.2.11.5 𑀉𑀧𑀸𑀤𑀸𑀦𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀤𑀼𑀓
+
+223\. 𑀉𑀧𑀸𑀤𑀸𑀦𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘. (1231, 1561)
+
+224\. 𑀉𑀧𑀸𑀤𑀸𑀦𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦𑁄 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀸. (1232, 1562)
+
+#### 1.2.11.6 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀤𑀼𑀓
+
+225\. 𑀉𑀧𑀸𑀤𑀸𑀦𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀔𑁄 𑀧𑀦 𑀥𑀫𑁆𑀫𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸𑀧𑀺. (1233, 1563)
+
+226\. 𑀅𑀦𑀼𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑀸𑀧𑀺. (1234, 1564)
+
+227\. 𑀉𑀧𑀸𑀤𑀸𑀦𑀕𑁄𑀘𑁆𑀙𑀓𑀁.
+
+#### 1.2.12.1 𑀓𑀺𑀮𑁂𑀲𑀤𑀼𑀓
+
+228\. 𑀓𑀺𑀮𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸. (1235, 1565)
+
+229\. 𑀦𑁄 𑀓𑀺𑀮𑁂𑀲𑀸 𑀥𑀫𑁆𑀫𑀸. (1246, 1566)
+
+#### 1.2.12.2 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀤𑀼𑀓
+
+230\. 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1247, 1567)
+
+231\. 𑀅𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1248, 1568)
+
+#### 1.2.12.3 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀤𑀼𑀓
+
+232\. 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸 𑀥𑀫𑁆𑀫𑀸. (1249, 1569)
+
+233\. 𑀅𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸 𑀥𑀫𑁆𑀫𑀸. (1250, 1570)
+
+#### 1.2.12.4 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀤𑀼𑀓
+
+234\. 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1251, 1571)
+
+235\. 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1252, 1572)
+
+#### 1.2.12.5 𑀓𑀺𑀮𑁂𑀲𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀤𑀼𑀓
+
+236\. 𑀓𑀺𑀮𑁂𑀲𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀘. (1253, 1573)
+
+237\. 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸. (1254, 1574)
+
+#### 1.2.12.6 𑀓𑀺𑀮𑁂𑀲𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀤𑀼𑀓
+
+238\. 𑀓𑀺𑀮𑁂𑀲𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸 𑀘. (1255, 1575)
+
+239\. 𑀲𑀁𑀓𑀺𑀮𑀺𑀝𑁆𑀞𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸. (1256, 1576)
+
+#### 1.2.12.7 𑀓𑀺𑀮𑁂𑀲𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀤𑀼𑀓
+
+240\. 𑀓𑀺𑀮𑁂𑀲𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘. (1257, 1577)
+
+241\. 𑀓𑀺𑀮𑁂𑀲𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀘𑁂𑀯 𑀥𑀫𑁆𑀫𑀸 𑀦𑁄 𑀘 𑀓𑀺𑀮𑁂𑀲𑀸. (1258, 1578)
+
+#### 1.2.12.8 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀤𑀼𑀓
+
+242\. 𑀓𑀺𑀮𑁂𑀲𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸 𑀔𑁄 𑀧𑀦 𑀥𑀫𑁆𑀫𑀸 𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸𑀧𑀺. (1259, 1579)
+
+243\. 𑀅𑀲𑀁𑀓𑀺𑀮𑁂𑀲𑀺𑀓𑀸𑀧𑀺. (1260, 1580)
+
+244\. 𑀓𑀺𑀮𑁂𑀲𑀕𑁄𑀘𑁆𑀙𑀓𑀁.
+</TabItem>
+<TabItem label="Interlinear">
 #### 1.2.10.1 Dyad of Having an Object
 
 118.1 Sārammaṇā dhammā.  
@@ -3979,7 +3078,259 @@ And those not subject to `kilesa`.
 🚹⨀⓪(kilesa) 🚹⨀②(gocchaka)  
 defilement | cluster or bunch  
 The Cluster of `kilesa`s.
+</TabItem>
+</Tabs>
 
+### 1.2.5 Final Dyads — `Piṭṭhiduka` (18 Dyads)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+| # | Dyad (`Pāḷi`) | First Term | Second Term |
+| :--- | :--- | :--- | :--- |
+| `1.2.13.1` | `Dassanenapahātabbaduka` | `Dhamma`s to be abandoned by seeing. | `Dhamma`s not to be abandoned by seeing. |
+| `1.2.13.2` | `Bhāvanāyapahātabbaduka` | `Dhamma`s to be abandoned by cultivation. | `Dhamma`s not to be abandoned by cultivation. |
+| `1.2.13.3` | `Dassanenapahātabbahetukaduka` | `Dhamma`s whose roots are to be abandoned by seeing. | `Dhamma`s whose roots are not to be abandoned by seeing. |
+| `1.2.13.4` | `Bhāvanāyapahātabbahetukaduka` | `Dhamma`s whose roots are to be abandoned by cultivation. | `Dhamma`s whose roots are not to be abandoned by cultivation. |
+| `1.2.13.5` | `Savitakkaduka` | `Dhamma`s with initial application. | `Dhamma`s without initial application. |
+| `1.2.13.6` | `Savicāraduka` | `Dhamma`s with sustained application. | `Dhamma`s without sustained application. |
+| `1.2.13.7` | `Sappītikaduka` | `Dhamma`s with joy. | `Dhamma`s without joy. |
+| `1.2.13.8` | `Pītisahagataduka` | `Dhamma`s accompanied by joy. | `Dhamma`s not accompanied by joy. |
+| `1.2.13.9` | `Sukhasahagataduka` | `Dhamma`s accompanied by pleasure. | `Dhamma`s not accompanied by pleasure. |
+| `1.2.13.10` | `Upekkhāsahagataduka` | `Dhamma`s accompanied by `upekkhā`. | `Dhamma`s not accompanied by `upekkhā`. |
+| `1.2.13.11` | `Kāmāvacaraduka` | Sensory-sphere `dhamma`s. | Non-sensory-sphere `dhamma`s. |
+| `1.2.13.12` | `Rūpāvacaraduka` | Form-sphere `dhamma`s. | Non-form-sphere `dhamma`s. |
+| `1.2.13.13` | `Arūpāvacaraduka` | Formless-sphere `dhamma`s. | Non-formless-sphere `dhamma`s. |
+| `1.2.13.14` | `Pariyāpannaduka` | Included `dhamma`s. | Unincluded `dhamma`s. |
+| `1.2.13.15` | `Niyyānikaduka` | `Dhamma`s leading out. | `Dhamma`s not leading out. |
+| `1.2.13.16` | `Niyataduka` | Fixed `dhamma`s. | Unfixed `dhamma`s. |
+| `1.2.13.17` | `Sauttaraduka` | Surpassed `dhamma`s. | Unsurpassed `dhamma`s. |
+| `1.2.13.18` | `Saraṇaduka` | `Dhamma`s with conflict. | `Dhamma`s without conflict. |
+
+- **`1.2.13.18` note**: The Final Dyads. The Abhidhamma Matrix of Dyads.
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### 1.2.13.1 Dassanenapahātabbaduka
+
+245\. Dassanena pahātabbā dhammā. (1261, 1581)
+
+246\. Na dassanena pahātabbā dhammā. (1265, 1582)
+
+#### 1.2.13.2 Bhāvanāyapahātabbaduka
+
+247\. Bhāvanāya pahātabbā dhammā. (1266, 1583)
+
+248\. Na bhāvanāya pahātabbā dhammā. (1267, 1584)
+
+#### 1.2.13.3 Dassanenapahātabbahetukaduka
+
+249\. Dassanena pahātabbahetukā dhammā. (1268, 1585)
+
+250\. Na dassanena pahātabbahetukā dhammā. (1272, 1586)
+
+#### 1.2.13.4 Bhāvanāyapahātabbahetukaduka
+
+251\. Bhāvanāya pahātabbahetukā dhammā. (1273, 1587)
+
+252\. Na bhāvanāya pahātabbahetukā dhammā. (1274, 1588)
+
+#### 1.2.13.5 Savitakkaduka
+
+253\. Savitakkā dhammā. (1275, 1589)
+
+254\. Avitakkā dhammā. (1276, 1590)
+
+#### 1.2.13.6 Savicāraduka
+
+255\. Savicārā dhammā. (1277, 1591)
+
+256\. Avicārā dhammā. (1278, 1592)
+
+#### 1.2.13.7 Sappītikaduka
+
+257\. Sappītikā dhammā. (1279, 1593)
+
+258\. Appītikā dhammā. (1280, 1594)
+
+#### 1.2.13.8 Pītisahagataduka
+
+259\. Pītisahagatā dhammā. (1281, 1595)
+
+260\. Na pītisahagatā dhammā. (1282, 1596)
+
+#### 1.2.13.9 Sukhasahagataduka
+
+261\. Sukhasahagatā dhammā. (1283, 1597)
+
+262\. Na sukhasahagatā dhammā. (1284, 1598)
+
+#### 1.2.13.10 Upekkhāsahagataduka
+
+263\. Upekkhāsahagatā dhammā. (1285, 1599)
+
+264\. Na upekkhāsahagatā dhammā. (1286, 1600)
+
+#### 1.2.13.11 Kāmāvacaraduka
+
+265\. Kāmāvacarā dhammā. (1287, 1601)
+
+266\. Na kāmāvacarā dhammā. (1288, 1602)
+
+#### 1.2.13.12 Rūpāvacaraduka
+
+267\. Rūpāvacarā dhammā. (1289, 1603)
+
+268\. Na rūpāvacarā dhammā. (1290, 1604)
+
+#### 1.2.13.13 Arūpāvacaraduka
+
+269\. Arūpāvacarā dhammā. (1291, 1605)
+
+270\. Na arūpāvacarā dhammā. (1292, 1606)
+
+#### 1.2.13.14 Pariyāpannaduka
+
+271\. Pariyāpannā dhammā. (1293, 1607)
+
+272\. Apariyāpannā dhammā. (1294, 1608)
+
+#### 1.2.13.15 Niyyānikaduka
+
+273\. Niyyānikā dhammā. (1295, 1609)
+
+274\. Aniyyānikā dhammā. (1296, 1610)
+
+#### 1.2.13.16 Niyataduka
+
+275\. Niyatā dhammā. (1297, 1611)
+
+276\. Aniyatā dhammā. (1298, 1612)
+
+#### 1.2.13.17 Sauttaraduka
+
+277\. Sauttarā dhammā. (1299, 1613)
+
+278\. Anuttarā dhammā. (1300, 1614)
+
+#### 1.2.13.18 Saraṇaduka
+
+279\. Saraṇā dhammā. (1301, 1615)
+
+280\. Araṇā dhammā. (1302, 1616)
+
+281\. Piṭṭhidukaṁ. Abhidhammadukamātikā.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 1.2.13.1 𑀤𑀲𑁆𑀲𑀦𑁂𑀦𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀤𑀼𑀓
+
+245\. 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸 𑀥𑀫𑁆𑀫𑀸. (1261, 1581)
+
+246\. 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸 𑀥𑀫𑁆𑀫𑀸. (1265, 1582)
+
+#### 1.2.13.2 𑀪𑀸𑀯𑀦𑀸𑀬𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀤𑀼𑀓
+
+247\. 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸 𑀥𑀫𑁆𑀫𑀸. (1266, 1583)
+
+248\. 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀸 𑀥𑀫𑁆𑀫𑀸. (1267, 1584)
+
+#### 1.2.13.3 𑀤𑀲𑁆𑀲𑀦𑁂𑀦𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀤𑀼𑀓
+
+249\. 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1268, 1585)
+
+250\. 𑀦 𑀤𑀲𑁆𑀲𑀦𑁂𑀦 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1272, 1586)
+
+#### 1.2.13.4 𑀪𑀸𑀯𑀦𑀸𑀬𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀤𑀼𑀓
+
+251\. 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1273, 1587)
+
+252\. 𑀦 𑀪𑀸𑀯𑀦𑀸𑀬 𑀧𑀳𑀸𑀢𑀩𑁆𑀩𑀳𑁂𑀢𑀼𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1274, 1588)
+
+#### 1.2.13.5 𑀲𑀯𑀺𑀢𑀓𑁆𑀓𑀤𑀼𑀓
+
+253\. 𑀲𑀯𑀺𑀢𑀓𑁆𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1275, 1589)
+
+254\. 𑀅𑀯𑀺𑀢𑀓𑁆𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1276, 1590)
+
+#### 1.2.13.6 𑀲𑀯𑀺𑀘𑀸𑀭𑀤𑀼𑀓
+
+255\. 𑀲𑀯𑀺𑀘𑀸𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1277, 1591)
+
+256\. 𑀅𑀯𑀺𑀘𑀸𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1278, 1592)
+
+#### 1.2.13.7 𑀲𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀤𑀼𑀓
+
+257\. 𑀲𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1279, 1593)
+
+258\. 𑀅𑀧𑁆𑀧𑀻𑀢𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1280, 1594)
+
+#### 1.2.13.8 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀤𑀼𑀓
+
+259\. 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1281, 1595)
+
+260\. 𑀦 𑀧𑀻𑀢𑀺𑀲𑀳𑀕𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1282, 1596)
+
+#### 1.2.13.9 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀤𑀼𑀓
+
+261\. 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1283, 1597)
+
+262\. 𑀦 𑀲𑀼𑀔𑀲𑀳𑀕𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1284, 1598)
+
+#### 1.2.13.10 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀤𑀼𑀓
+
+263\. 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1285, 1599)
+
+264\. 𑀦 𑀉𑀧𑁂𑀓𑁆𑀔𑀸𑀲𑀳𑀕𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1286, 1600)
+
+#### 1.2.13.11 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀤𑀼𑀓
+
+265\. 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1287, 1601)
+
+266\. 𑀦 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1288, 1602)
+
+#### 1.2.13.12 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀤𑀼𑀓
+
+267\. 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1289, 1603)
+
+268\. 𑀦 𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1290, 1604)
+
+#### 1.2.13.13 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀤𑀼𑀓
+
+269\. 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1291, 1605)
+
+270\. 𑀦 𑀅𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1292, 1606)
+
+#### 1.2.13.14 𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀤𑀼𑀓
+
+271\. 𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1293, 1607)
+
+272\. 𑀅𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸 𑀥𑀫𑁆𑀫𑀸. (1294, 1608)
+
+#### 1.2.13.15 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀤𑀼𑀓
+
+273\. 𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1295, 1609)
+
+274\. 𑀅𑀦𑀺𑀬𑁆𑀬𑀸𑀦𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸. (1296, 1610)
+
+#### 1.2.13.16 𑀦𑀺𑀬𑀢𑀤𑀼𑀓
+
+275\. 𑀦𑀺𑀬𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1297, 1611)
+
+276\. 𑀅𑀦𑀺𑀬𑀢𑀸 𑀥𑀫𑁆𑀫𑀸. (1298, 1612)
+
+#### 1.2.13.17 𑀲𑀉𑀢𑁆𑀢𑀭𑀤𑀼𑀓
+
+277\. 𑀲𑀉𑀢𑁆𑀢𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1299, 1613)
+
+278\. 𑀅𑀦𑀼𑀢𑁆𑀢𑀭𑀸 𑀥𑀫𑁆𑀫𑀸. (1300, 1614)
+
+#### 1.2.13.18 𑀲𑀭𑀡𑀤𑀼𑀓
+
+279\. 𑀲𑀭𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1301, 1615)
+
+280\. 𑀅𑀭𑀡𑀸 𑀥𑀫𑁆𑀫𑀸. (1302, 1616)
+
+281\. 𑀧𑀺𑀝𑁆𑀞𑀺𑀤𑀼𑀓𑀁. 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀤𑀼𑀓𑀫𑀸𑀢𑀺𑀓𑀸.
+</TabItem>
+<TabItem label="Interlinear">
 #### 1.2.13.1 Dyad of Abandonable by Seeing
 
 177.1 Dassanena pahātabbā dhammā.  
@@ -4208,264 +3559,45 @@ The Abhidhamma Matrix of Dyads.
 </TabItem>
 </Tabs>
 
-## 1.3 Suttantikadukamātikā (Suttanta Matrix of Dyads)
+---
+
+## 1.3 Suttantikadukamātikā — Matrix of 42 Suttanta Dyads
+
+The 42 Suttanta dyads collect classic paired categories drawn from the discourses — spanning epistemic contrasts, language and speculative views, moral discipline, analytical skills, and liberating knowledges.
+
+```mermaid
+flowchart LR
+    SD["42 Suttanta Dyads"] --> H1["1.3.1–1.3.21 (21 Dyads)<br/>Epistemic, Language, Views<br/>& Moral Discipline"]
+    SD --> H2["1.3.22–1.3.42 (21 Dyads)<br/>Analytical Skills, Faculties,<br/>Virtues & Knowledges"]
+```
+
+### 1.3.1 Epistemic, Language, Views & Discipline Dyads (1.3.1–1.3.21)
+
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-#### 1.3.1 Dyad of Partaking of Knowledge
-
-`Dhamma`s (phenomena / mental constructions) partaking of knowledge.
-
-`Dhamma`s partaking of `avijjā` (ignorance).
-
-#### 1.3.2 Dyad of Like Lightning
-
-`Dhamma`s like lightning.
-
-`Dhamma`s like a diamond.
-
-#### 1.3.3 Dyad of the Foolish
-
-Foolish `dhamma`s.
-
-Wise `dhamma`s.
-
-#### 1.3.4 Dyad of the Dark
-
-Dark `dhamma`s.
-
-Bright `dhamma`s.
-
-#### 1.3.5 Dyad of Causing Remorse
-
-`Dhamma`s causing remorse.
-
-`Dhamma`s not causing remorse. ### 1.3.6 Dyad of Designations.
-
-#### 1.3.6 Adhivacanaduka
-
-`Dhamma`s that are designations.
-
-`Dhamma`s that are pathways of designation. ### 1.3.7 Dyad of Expressions.
-
-#### 1.3.7 Niruttiduka
-
-`Dhamma`s that are expressions.
-
-`Dhamma`s that are pathways of expression.
-
-#### 1.3.8 Dyad of Informational Concepts
-
-`Dhamma`s that are `paññatti`s (informational concepts).
-
-`Dhamma`s that are pathways of `paññatti`s.
-
-#### 1.3.9 Dyad of Name
-
-Name.
-
-And `rūpa`.
-
-#### 1.3.10 Dyad of Ignorance
-
-`avijjā`.
-
-And `bhavataṇhā` (craving for existence).
-
-#### 1.3.11 Dyad of View of Existence
-
-`diṭṭhi` (view) of `bhava` (Existence). `diṭṭhi` of existence.
-
-And `diṭṭhi` of non-existence.
-
-#### 1.3.12 Dyad of Eternalist View
-
-Eternalist `diṭṭhi`.
-
-And annihilationist `diṭṭhi`.
-
-#### 1.3.13 Dyad of View of Finitude
-
-`diṭṭhi` that the world is finite.
-
-And `diṭṭhi` that the world is infinite.
-
-#### 1.3.14 Dyad of Views About the Past
-
-`diṭṭhi`s About the Past. `diṭṭhi`s about the past.
-
-And `diṭṭhi`s about the future. ### 1.3.15 Dyad of Shamelessness.
-
-#### 1.3.15 Ahirikaduka
-
-Shamelessness.
-
-And recklessness. ### 1.3.16 Dyad of Shame.
-
-#### 1.3.16 Hiriduka
-
-Shame.
-
-And fear of wrongdoing.
-
-#### 1.3.17 Dyad of Being Difficult to Admonish
-
-Being Difficult to Admonish. Being difficult to admonish.
-
-And bad friendship.
-
-#### 1.3.18 Dyad of Being Easy to Admonish
-
-Being Easy to Admonish. Being easy to admonish.
-
-And good friendship.
-
-#### 1.3.19 Dyad of Skill in Offences
-
-Skill in Offences. Skill in offences.
-
-And skill in rehabilitation from offences.
-
-#### 1.3.20 Dyad of Skill in Attainments
-
-Skill in Attainments. Skill in attainments.
-
-And skill in emerging from attainments.
-
-#### 1.3.21 Dyad of Skill in Components
-
-Skill in `dhātu`s (components). Skill in `dhātu`s.
-
-And skill in attention.
-
-#### 1.3.22 Dyad of Skill in Sense Bases
-
-Skill in `āyatana`s (sense bases). Skill in `āyatana`s.
-
-And skill in `paṭiccasamuppāda` (contingent coarising).
-
-#### 1.3.23 Dyad of Skill in the Possible
-
-Skill in the Possible. Skill in the possible.
-
-And skill in the impossible. ### 1.3.24 Dyad of Uprightness.
-
-#### 1.3.24 Ajjavaduka
-
-Uprightness.
-
-And gentleness. ### 1.3.25 Dyad of Patience.
-
-#### 1.3.25 Khantiduka
-
-Patience.
-
-And mildness.
-
-#### 1.3.26 Dyad of Cordiality
-
-Cordiality.
-
-And hospitality.
-
-#### 1.3.27 Dyad of Not Guarding the Sense Doors
-
-Not guarding the doors of the `indriya`s (faculties).
-
-And lack of moderation in eating.
-
-#### 1.3.28 Dyad of Guarding the Sense Doors
-
-Guarding the doors of the `indriya`s.
-
-And moderation in eating.
-
-#### 1.3.29 Dyad of Lapsed Awareness
-
-Lapsed `sati` (awareness).
-
-And lack of clear comprehension.
-
-#### 1.3.30 Dyad of Awareness and Clear Comprehension
-
-`Sati` (Awareness).
-
-And clear comprehension.
-
-#### 1.3.31 Dyad of Power of Reflection
-
-Power of Reflection. Power of reflection.
-
-And power of cultivation.
-
-#### 1.3.32 Dyad of Tranquillity and Insight
-
-Tranquillity.
-
-And insight. ### 1.3.33 Dyad of.
-
-#### 1.3.33 Samathanimittaduka
-
-Sign of Tranquillity. Sign of tranquillity.
-
-And sign of exertion.
-
-#### 1.3.34 Dyad of Exertion
-
-Exertion.
-
-And non-distraction.
-
-#### 1.3.35 Dyad of Failure in Ethical Conduct
-
-Failure in Ethical Conduct. Failure in ethical conduct.
-
-And failure in `diṭṭhi`.
-
-#### 1.3.36 Dyad of Accomplishment in Ethical Conduct
-
-Accomplishment in Ethical Conduct. Accomplishment in ethical conduct.
-
-And accomplishment in `diṭṭhi`.
-
-#### 1.3.37 Dyad of Purification of Ethical Conduct
-
-Purification of Ethical Conduct. Purification of ethical conduct.
-
-And purification of `diṭṭhi`.
-
-#### 1.3.38 Dyad of Purification of View and Exertion
-
-Purification of `diṭṭhi`
-
-And exertion in accordance with `diṭṭhi`.
-
-#### 1.3.39 Dyad of Urgency in Stirring Situations
-
-Urgency in Stirring Situations. Urgency in stirring situations.
-
-And methodical exertion by one stirred with urgency.
-
-#### 1.3.40 Dyad of Discontent with Wholesome `Dhamma`s
-
-Discontent with Wholesome `Dhamma`s. Discontent with wholesome `dhamma`s.
-
-And unremitting perseverance in exertion.
-
-#### 1.3.41 Dyad of Knowledge
-
-Knowledge.
-
-And liberation.
-
-#### 1.3.42 Dyad of Knowledge of Destruction
-
-Knowledge of Destruction. Knowledge of destruction.
-
-And knowledge of non-arising.
-
-The Suttanta Matrix of Dyads.
-
-The Matrix is concluded.
+| # | Dyad (`Pāḷi`) | First Term | Second Term |
+| :--- | :--- | :--- | :--- |
+| `1.3.1` | `Vijjābhāgīduka` | `Dhamma`s (phenomena / mental constructions) partaking of knowledge. | `Dhamma`s partaking of `avijjā` (ignorance). |
+| `1.3.2` | `Vijjūpamaduka` | `Dhamma`s like lightning. | `Dhamma`s like a diamond. |
+| `1.3.3` | `Bāladuka` | Foolish `dhamma`s. | Wise `dhamma`s. |
+| `1.3.4` | `Kaṇhaduka` | Dark `dhamma`s. | Bright `dhamma`s. |
+| `1.3.5` | `Tapanīyaduka` | `Dhamma`s causing remorse. | `Dhamma`s not causing remorse. |
+| `1.3.6` | `Adhivacanaduka` | `Dhamma`s that are designations. | `Dhamma`s that are pathways of designation. |
+| `1.3.7` | `Niruttiduka` | `Dhamma`s that are expressions. | `Dhamma`s that are pathways of expression. |
+| `1.3.8` | `Paññattiduka` | `Dhamma`s that are `paññatti`s (informational concepts). | `Dhamma`s that are pathways of `paññatti`s. |
+| `1.3.9` | `Nāmaduka` | Name. | And `rūpa`. |
+| `1.3.10` | `Avijjāduka` | `avijjā`. | And `bhavataṇhā` (craving for existence). |
+| `1.3.11` | `Bhavadiṭṭhiduka` | `diṭṭhi` (view) of `bhava` (Existence). `diṭṭhi` of existence. | And `diṭṭhi` of non-existence. |
+| `1.3.12` | `Sassatadiṭṭhiduka` | Eternalist `diṭṭhi`. | And annihilationist `diṭṭhi`. |
+| `1.3.13` | `Antavādiṭṭhiduka` | `diṭṭhi` that the world is finite. | And `diṭṭhi` that the world is infinite. |
+| `1.3.14` | `Pubbantānudiṭṭhiduka` | `diṭṭhi`s About the Past. `diṭṭhi`s about the past. | And `diṭṭhi`s about the future. |
+| `1.3.15` | `Ahirikaduka` | Shamelessness. | And recklessness. |
+| `1.3.16` | `Hiriduka` | Shame. | And fear of wrongdoing. |
+| `1.3.17` | `Dovacassatāduka` | Being Difficult to Admonish. Being difficult to admonish. | And bad friendship. |
+| `1.3.18` | `Sovacassatāduka` | Being Easy to Admonish. Being easy to admonish. | And good friendship. |
+| `1.3.19` | `Āpattikusalatāduka` | Skill in Offences. Skill in offences. | And skill in rehabilitation from offences. |
+| `1.3.20` | `Samāpattikusalatāduka` | Skill in Attainments. Skill in attainments. | And skill in emerging from attainments. |
+| `1.3.21` | `Dhātukusalatāduka` | Skill in `dhātu`s (components). Skill in `dhātu`s. | And skill in attention. |
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 #### 1.3.1 Vijjābhāgīduka
@@ -4593,136 +3725,6 @@ The Matrix is concluded.
 322\. Dhātukusalatā ca. (1340)
 
 323\. Manasikārakusalatā ca. (1341)
-
-#### 1.3.22 Āyatanakusalatāduka
-
-324\. Āyatanakusalatā ca. (1342)
-
-325\. Paṭiccasamuppādakusalatā ca. (1343)
-
-#### 1.3.23 Ṭhānakusalatāduka
-
-326\. Ṭhānakusalatā ca. (1344)
-
-327\. Aṭṭhānakusalatā ca. (1345)
-
-#### 1.3.24 Ajjavaduka
-
-328\. Ajjavo ca. (1346)
-
-329\. Maddavo ca. (1347)
-
-#### 1.3.25 Khantiduka
-
-330\. Khanti ca. (1348)
-
-331\. Soraccañca. (1349)
-
-#### 1.3.26 Sākhalyaduka
-
-332\. Sākhalyañca. (1350)
-
-333\. Paṭisanthāro ca. (1351)
-
-#### 1.3.27 Indriyesuaguttadvāratāduka
-
-334\. Indriyesuaguttadvāratā ca. (1352)
-
-335\. Bhojane amattaññutā ca. (1353)
-
-#### 1.3.28 Indriyesuguttadvāratāduka
-
-336\. Indriyesu guttadvāratā ca. (1354)
-
-337\. Bhojane mattaññutā ca. (1355)
-
-#### 1.3.29 Muṭṭhasaccaduka
-
-338\. Muṭṭhasaccañca. (1356)
-
-339\. Asampajaññañca. (1357)
-
-#### 1.3.30 Satisampajaññaduka
-
-340\. Sati ca. (1358)
-
-341\. Sampajaññañca. (1359)
-
-#### 1.3.31 Paṭisaṅkhānabaladuka
-
-342\. Paṭisaṅkhānabalañca. (1360)
-
-343\. Bhāvanābalañca. (1361)
-
-#### 1.3.32 Samathavipassanāduka
-
-344\. Samatho ca. (1362)
-
-345\. Vipassanā ca. (1363)
-
-#### 1.3.33 Samathanimittaduka
-
-346\. Samathanimittañca. (1364)
-
-347\. Paggāhanimittañca. (1365)
-
-#### 1.3.34 Paggāhaduka
-
-348\. Paggāho ca. (1366)
-
-349\. Avikkhepo ca. (1367)
-
-#### 1.3.35 Sīlavipattiduka
-
-350\. Sīlavipatti ca. (1368)
-
-351\. Diṭṭhivipatti ca. (1369)
-
-#### 1.3.36 Sīlasampadāduka
-
-352\. Sīlasampadā ca. (1370)
-
-353\. Diṭṭhisampadā ca. (1371)
-
-#### 1.3.37 Sīlavisuddhiduka
-
-354\. Sīlavisuddhi ca. (1372)
-
-355\. Diṭṭhivisuddhi ca. (1373)
-
-#### 1.3.38 Diṭṭhivisuddhikhopanaduka
-
-356\. Diṭṭhivisuddhikhopana. (1374)
-
-357\. Yathādiṭṭhissa ca padhānaṁ. (1375)
-
-#### 1.3.39 Saṃvegasaṃvejananiyaṭṭhānaduka
-
-358\. Saṁvego ca saṁvejaniyesu ṭhānesu. (1376)
-
-359\. Saṁviggassa ca yoniso padhānaṁ. (1377)
-
-#### 1.3.40 Asantuṭṭhitākusaladhammaduka
-
-360\. Asantuṭṭhitā ca kusalesu dhammesu. (1378)
-
-361\. Appaṭivānitā ca padhānasmiṁ. (1379)
-
-#### 1.3.41 Vijjāduka
-
-362\. Vijjā ca. (1380)
-
-363\. Vimutti ca. (1381)
-
-#### 1.3.42 Khayeñāṇaduka
-
-364\. Khayeñāṇaṁ. (1382)
-
-365\. Anuppāde ñāṇanti. (1383)
-
-366\. Suttantikadukamātikā.
-
-367\. Mātikā niṭṭhitā.
 </TabItem>
 <TabItem label="Pāḷi (Brahmi)">
 #### 1.3.1 𑀯𑀺𑀚𑁆𑀚𑀸𑀪𑀸𑀕𑀻𑀤𑀼𑀓
@@ -4850,136 +3852,6 @@ The Matrix is concluded.
 322\. 𑀥𑀸𑀢𑀼𑀓𑀼𑀲𑀮𑀢𑀸 𑀘. (1340)
 
 323\. 𑀫𑀦𑀲𑀺𑀓𑀸𑀭𑀓𑀼𑀲𑀮𑀢𑀸 𑀘. (1341)
-
-#### 1.3.22 𑀆𑀬𑀢𑀦𑀓𑀼𑀲𑀮𑀢𑀸𑀤𑀼𑀓
-
-324\. 𑀆𑀬𑀢𑀦𑀓𑀼𑀲𑀮𑀢𑀸 𑀘. (1342)
-
-325\. 𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑀓𑀼𑀲𑀮𑀢𑀸 𑀘. (1343)
-
-#### 1.3.23 𑀞𑀸𑀦𑀓𑀼𑀲𑀮𑀢𑀸𑀤𑀼𑀓
-
-326\. 𑀞𑀸𑀦𑀓𑀼𑀲𑀮𑀢𑀸 𑀘. (1344)
-
-327\. 𑀅𑀝𑁆𑀞𑀸𑀦𑀓𑀼𑀲𑀮𑀢𑀸 𑀘. (1345)
-
-#### 1.3.24 𑀅𑀚𑁆𑀚𑀯𑀤𑀼𑀓
-
-328\. 𑀅𑀚𑁆𑀚𑀯𑁄 𑀘. (1346)
-
-329\. 𑀫𑀤𑁆𑀤𑀯𑁄 𑀘. (1347)
-
-#### 1.3.25 𑀔𑀦𑁆𑀢𑀺𑀤𑀼𑀓
-
-330\. 𑀔𑀦𑁆𑀢𑀺 𑀘. (1348)
-
-331\. 𑀲𑁄𑀭𑀘𑁆𑀘𑀜𑁆𑀘. (1349)
-
-#### 1.3.26 𑀲𑀸𑀔𑀮𑁆𑀬𑀤𑀼𑀓
-
-332\. 𑀲𑀸𑀔𑀮𑁆𑀬𑀜𑁆𑀘. (1350)
-
-333\. 𑀧𑀝𑀺𑀲𑀦𑁆𑀣𑀸𑀭𑁄 𑀘. (1351)
-
-#### 1.3.27 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂𑀲𑀼𑀅𑀕𑀼𑀢𑁆𑀢𑀤𑁆𑀯𑀸𑀭𑀢𑀸𑀤𑀼𑀓
-
-334\. 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂𑀲𑀼𑀅𑀕𑀼𑀢𑁆𑀢𑀤𑁆𑀯𑀸𑀭𑀢𑀸 𑀘. (1352)
-
-335\. 𑀪𑁄𑀚𑀦𑁂 𑀅𑀫𑀢𑁆𑀢𑀜𑁆𑀜𑀼𑀢𑀸 𑀘. (1353)
-
-#### 1.3.28 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂𑀲𑀼𑀕𑀼𑀢𑁆𑀢𑀤𑁆𑀯𑀸𑀭𑀢𑀸𑀤𑀼𑀓
-
-336\. 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂𑀲𑀼 𑀕𑀼𑀢𑁆𑀢𑀤𑁆𑀯𑀸𑀭𑀢𑀸 𑀘. (1354)
-
-337\. 𑀪𑁄𑀚𑀦𑁂 𑀫𑀢𑁆𑀢𑀜𑁆𑀜𑀼𑀢𑀸 𑀘. (1355)
-
-#### 1.3.29 𑀫𑀼𑀝𑁆𑀞𑀲𑀘𑁆𑀘𑀤𑀼𑀓
-
-338\. 𑀫𑀼𑀝𑁆𑀞𑀲𑀘𑁆𑀘𑀜𑁆𑀘. (1356)
-
-339\. 𑀅𑀲𑀫𑁆𑀧𑀚𑀜𑁆𑀜𑀜𑁆𑀘. (1357)
-
-#### 1.3.30 𑀲𑀢𑀺𑀲𑀫𑁆𑀧𑀚𑀜𑁆𑀜𑀤𑀼𑀓
-
-340\. 𑀲𑀢𑀺 𑀘. (1358)
-
-341\. 𑀲𑀫𑁆𑀧𑀚𑀜𑁆𑀜𑀜𑁆𑀘. (1359)
-
-#### 1.3.31 𑀧𑀝𑀺𑀲𑀗𑁆𑀔𑀸𑀦𑀩𑀮𑀤𑀼𑀓
-
-342\. 𑀧𑀝𑀺𑀲𑀗𑁆𑀔𑀸𑀦𑀩𑀮𑀜𑁆𑀘. (1360)
-
-343\. 𑀪𑀸𑀯𑀦𑀸𑀩𑀮𑀜𑁆𑀘. (1361)
-
-#### 1.3.32 𑀲𑀫𑀣𑀯𑀺𑀧𑀲𑁆𑀲𑀦𑀸𑀤𑀼𑀓
-
-344\. 𑀲𑀫𑀣𑁄 𑀘. (1362)
-
-345\. 𑀯𑀺𑀧𑀲𑁆𑀲𑀦𑀸 𑀘. (1363)
-
-#### 1.3.33 𑀲𑀫𑀣𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀤𑀼𑀓
-
-346\. 𑀲𑀫𑀣𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀜𑁆𑀘. (1364)
-
-347\. 𑀧𑀕𑁆𑀕𑀸𑀳𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀜𑁆𑀘. (1365)
-
-#### 1.3.34 𑀧𑀕𑁆𑀕𑀸𑀳𑀤𑀼𑀓
-
-348\. 𑀧𑀕𑁆𑀕𑀸𑀳𑁄 𑀘. (1366)
-
-349\. 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀘. (1367)
-
-#### 1.3.35 𑀲𑀻𑀮𑀯𑀺𑀧𑀢𑁆𑀢𑀺𑀤𑀼𑀓
-
-350\. 𑀲𑀻𑀮𑀯𑀺𑀧𑀢𑁆𑀢𑀺 𑀘. (1368)
-
-351\. 𑀤𑀺𑀝𑁆𑀞𑀺𑀯𑀺𑀧𑀢𑁆𑀢𑀺 𑀘. (1369)
-
-#### 1.3.36 𑀲𑀻𑀮𑀲𑀫𑁆𑀧𑀤𑀸𑀤𑀼𑀓
-
-352\. 𑀲𑀻𑀮𑀲𑀫𑁆𑀧𑀤𑀸 𑀘. (1370)
-
-353\. 𑀤𑀺𑀝𑁆𑀞𑀺𑀲𑀫𑁆𑀧𑀤𑀸 𑀘. (1371)
-
-#### 1.3.37 𑀲𑀻𑀮𑀯𑀺𑀲𑀼𑀤𑁆𑀥𑀺𑀤𑀼𑀓
-
-354\. 𑀲𑀻𑀮𑀯𑀺𑀲𑀼𑀤𑁆𑀥𑀺 𑀘. (1372)
-
-355\. 𑀤𑀺𑀝𑁆𑀞𑀺𑀯𑀺𑀲𑀼𑀤𑁆𑀥𑀺 𑀘. (1373)
-
-#### 1.3.38 𑀤𑀺𑀝𑁆𑀞𑀺𑀯𑀺𑀲𑀼𑀤𑁆𑀥𑀺𑀔𑁄𑀧𑀦𑀤𑀼𑀓
-
-356\. 𑀤𑀺𑀝𑁆𑀞𑀺𑀯𑀺𑀲𑀼𑀤𑁆𑀥𑀺𑀔𑁄𑀧𑀦. (1374)
-
-357\. 𑀬𑀣𑀸𑀤𑀺𑀝𑁆𑀞𑀺𑀲𑁆𑀲 𑀘 𑀧𑀥𑀸𑀦𑀁. (1375)
-
-#### 1.3.39 𑀲𑀁𑀯𑁂𑀕𑀲𑀁𑀯𑁂𑀚𑀦𑀦𑀺𑀬𑀝𑁆𑀞𑀸𑀦𑀤𑀼𑀓
-
-358\. 𑀲𑀁𑀯𑁂𑀕𑁄 𑀘 𑀲𑀁𑀯𑁂𑀚𑀦𑀺𑀬𑁂𑀲𑀼 𑀞𑀸𑀦𑁂𑀲𑀼. (1376)
-
-359\. 𑀲𑀁𑀯𑀺𑀕𑁆𑀕𑀲𑁆𑀲 𑀘 𑀬𑁄𑀦𑀺𑀲𑁄 𑀧𑀥𑀸𑀦𑀁. (1377)
-
-#### 1.3.40 𑀅𑀲𑀦𑁆𑀢𑀼𑀝𑁆𑀞𑀺𑀢𑀸𑀓𑀼𑀲𑀮𑀥𑀫𑁆𑀫𑀤𑀼𑀓
-
-360\. 𑀅𑀲𑀦𑁆𑀢𑀼𑀝𑁆𑀞𑀺𑀢𑀸 𑀘 𑀓𑀼𑀲𑀮𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑁂𑀲𑀼. (1378)
-
-361\. 𑀅𑀧𑁆𑀧𑀝𑀺𑀯𑀸𑀦𑀺𑀢𑀸 𑀘 𑀧𑀥𑀸𑀦𑀲𑁆𑀫𑀺𑀁. (1379)
-
-#### 1.3.41 𑀯𑀺𑀚𑁆𑀚𑀸𑀤𑀼𑀓
-
-362\. 𑀯𑀺𑀚𑁆𑀚𑀸 𑀘. (1380)
-
-363\. 𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺 𑀘. (1381)
-
-#### 1.3.42 𑀔𑀬𑁂𑀜𑀸𑀡𑀤𑀼𑀓
-
-364\. 𑀔𑀬𑁂𑀜𑀸𑀡𑀁. (1382)
-
-365\. 𑀅𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑁂 𑀜𑀸𑀡𑀦𑁆𑀢𑀺. (1383)
-
-366\. 𑀲𑀼𑀢𑁆𑀢𑀦𑁆𑀢𑀺𑀓𑀤𑀼𑀓𑀫𑀸𑀢𑀺𑀓𑀸.
-
-367\. 𑀫𑀸𑀢𑀺𑀓𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.
 </TabItem>
 <TabItem label="Interlinear">
 #### 1.3.1 Dyad of Partaking of Knowledge
@@ -5233,7 +4105,303 @@ Skill in `dhātu`s (components). Skill in `dhātu`s.
 🚺⨀①🆎(manasikāra+kusalatā) ⏏️(ca)  
 skill in paying attention | and  
 And skill in attention.
+</TabItem>
+</Tabs>
 
+### 1.3.2 Analytical Skills, Faculties & Knowledges Dyads (1.3.22–1.3.42)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+| # | Dyad (`Pāḷi`) | First Term | Second Term |
+| :--- | :--- | :--- | :--- |
+| `1.3.22` | `Āyatanakusalatāduka` | Skill in `āyatana`s (sense bases). Skill in `āyatana`s. | And skill in `paṭiccasamuppāda` (contingent coarising). |
+| `1.3.23` | `Ṭhānakusalatāduka` | Skill in the Possible. Skill in the possible. | And skill in the impossible. |
+| `1.3.24` | `Ajjavaduka` | Uprightness. | And gentleness. |
+| `1.3.25` | `Khantiduka` | Patience. | And mildness. |
+| `1.3.26` | `Sākhalyaduka` | Cordiality. | And hospitality. |
+| `1.3.27` | `Indriyesuaguttadvāratāduka` | Not guarding the doors of the `indriya`s (faculties). | And lack of moderation in eating. |
+| `1.3.28` | `Indriyesuguttadvāratāduka` | Guarding the doors of the `indriya`s. | And moderation in eating. |
+| `1.3.29` | `Muṭṭhasaccaduka` | Lapsed `sati` (awareness). | And lack of clear comprehension. |
+| `1.3.30` | `Satisampajaññaduka` | `Sati` (Awareness). | And clear comprehension. |
+| `1.3.31` | `Paṭisaṅkhānabaladuka` | Power of Reflection. Power of reflection. | And power of cultivation. |
+| `1.3.32` | `Samathavipassanāduka` | Tranquillity. | And insight. |
+| `1.3.33` | `Samathanimittaduka` | Sign of Tranquillity. Sign of tranquillity. | And sign of exertion. |
+| `1.3.34` | `Paggāhaduka` | Exertion. | And non-distraction. |
+| `1.3.35` | `Sīlavipattiduka` | Failure in Ethical Conduct. Failure in ethical conduct. | And failure in `diṭṭhi`. |
+| `1.3.36` | `Sīlasampadāduka` | Accomplishment in Ethical Conduct. Accomplishment in ethical conduct. | And accomplishment in `diṭṭhi`. |
+| `1.3.37` | `Sīlavisuddhiduka` | Purification of Ethical Conduct. Purification of ethical conduct. | And purification of `diṭṭhi`. |
+| `1.3.38` | `Diṭṭhivisuddhikhopanaduka` | Purification of `diṭṭhi` | And exertion in accordance with `diṭṭhi`. |
+| `1.3.39` | `Saṃvegasaṃvejananiyaṭṭhānaduka` | Urgency in Stirring Situations. Urgency in stirring situations. | And methodical exertion by one stirred with urgency. |
+| `1.3.40` | `Asantuṭṭhitākusaladhammaduka` | Discontent with Wholesome `Dhamma`s. Discontent with wholesome `dhamma`s. | And unremitting perseverance in exertion. |
+| `1.3.41` | `Vijjāduka` | Knowledge. | And liberation. |
+| `1.3.42` | `Khayeñāṇaduka` | Knowledge of Destruction. Knowledge of destruction. | And knowledge of non-arising. |
+
+- **`1.3.42` note**: The Suttanta Matrix of Dyads.
+- **`1.3.42` note**: The Matrix is concluded.
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### 1.3.22 Āyatanakusalatāduka
+
+324\. Āyatanakusalatā ca. (1342)
+
+325\. Paṭiccasamuppādakusalatā ca. (1343)
+
+#### 1.3.23 Ṭhānakusalatāduka
+
+326\. Ṭhānakusalatā ca. (1344)
+
+327\. Aṭṭhānakusalatā ca. (1345)
+
+#### 1.3.24 Ajjavaduka
+
+328\. Ajjavo ca. (1346)
+
+329\. Maddavo ca. (1347)
+
+#### 1.3.25 Khantiduka
+
+330\. Khanti ca. (1348)
+
+331\. Soraccañca. (1349)
+
+#### 1.3.26 Sākhalyaduka
+
+332\. Sākhalyañca. (1350)
+
+333\. Paṭisanthāro ca. (1351)
+
+#### 1.3.27 Indriyesuaguttadvāratāduka
+
+334\. Indriyesuaguttadvāratā ca. (1352)
+
+335\. Bhojane amattaññutā ca. (1353)
+
+#### 1.3.28 Indriyesuguttadvāratāduka
+
+336\. Indriyesu guttadvāratā ca. (1354)
+
+337\. Bhojane mattaññutā ca. (1355)
+
+#### 1.3.29 Muṭṭhasaccaduka
+
+338\. Muṭṭhasaccañca. (1356)
+
+339\. Asampajaññañca. (1357)
+
+#### 1.3.30 Satisampajaññaduka
+
+340\. Sati ca. (1358)
+
+341\. Sampajaññañca. (1359)
+
+#### 1.3.31 Paṭisaṅkhānabaladuka
+
+342\. Paṭisaṅkhānabalañca. (1360)
+
+343\. Bhāvanābalañca. (1361)
+
+#### 1.3.32 Samathavipassanāduka
+
+344\. Samatho ca. (1362)
+
+345\. Vipassanā ca. (1363)
+
+#### 1.3.33 Samathanimittaduka
+
+346\. Samathanimittañca. (1364)
+
+347\. Paggāhanimittañca. (1365)
+
+#### 1.3.34 Paggāhaduka
+
+348\. Paggāho ca. (1366)
+
+349\. Avikkhepo ca. (1367)
+
+#### 1.3.35 Sīlavipattiduka
+
+350\. Sīlavipatti ca. (1368)
+
+351\. Diṭṭhivipatti ca. (1369)
+
+#### 1.3.36 Sīlasampadāduka
+
+352\. Sīlasampadā ca. (1370)
+
+353\. Diṭṭhisampadā ca. (1371)
+
+#### 1.3.37 Sīlavisuddhiduka
+
+354\. Sīlavisuddhi ca. (1372)
+
+355\. Diṭṭhivisuddhi ca. (1373)
+
+#### 1.3.38 Diṭṭhivisuddhikhopanaduka
+
+356\. Diṭṭhivisuddhikhopana. (1374)
+
+357\. Yathādiṭṭhissa ca padhānaṁ. (1375)
+
+#### 1.3.39 Saṃvegasaṃvejananiyaṭṭhānaduka
+
+358\. Saṁvego ca saṁvejaniyesu ṭhānesu. (1376)
+
+359\. Saṁviggassa ca yoniso padhānaṁ. (1377)
+
+#### 1.3.40 Asantuṭṭhitākusaladhammaduka
+
+360\. Asantuṭṭhitā ca kusalesu dhammesu. (1378)
+
+361\. Appaṭivānitā ca padhānasmiṁ. (1379)
+
+#### 1.3.41 Vijjāduka
+
+362\. Vijjā ca. (1380)
+
+363\. Vimutti ca. (1381)
+
+#### 1.3.42 Khayeñāṇaduka
+
+364\. Khayeñāṇaṁ. (1382)
+
+365\. Anuppāde ñāṇanti. (1383)
+
+366\. Suttantikadukamātikā.
+
+367\. Mātikā niṭṭhitā.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 1.3.22 𑀆𑀬𑀢𑀦𑀓𑀼𑀲𑀮𑀢𑀸𑀤𑀼𑀓
+
+324\. 𑀆𑀬𑀢𑀦𑀓𑀼𑀲𑀮𑀢𑀸 𑀘. (1342)
+
+325\. 𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑀓𑀼𑀲𑀮𑀢𑀸 𑀘. (1343)
+
+#### 1.3.23 𑀞𑀸𑀦𑀓𑀼𑀲𑀮𑀢𑀸𑀤𑀼𑀓
+
+326\. 𑀞𑀸𑀦𑀓𑀼𑀲𑀮𑀢𑀸 𑀘. (1344)
+
+327\. 𑀅𑀝𑁆𑀞𑀸𑀦𑀓𑀼𑀲𑀮𑀢𑀸 𑀘. (1345)
+
+#### 1.3.24 𑀅𑀚𑁆𑀚𑀯𑀤𑀼𑀓
+
+328\. 𑀅𑀚𑁆𑀚𑀯𑁄 𑀘. (1346)
+
+329\. 𑀫𑀤𑁆𑀤𑀯𑁄 𑀘. (1347)
+
+#### 1.3.25 𑀔𑀦𑁆𑀢𑀺𑀤𑀼𑀓
+
+330\. 𑀔𑀦𑁆𑀢𑀺 𑀘. (1348)
+
+331\. 𑀲𑁄𑀭𑀘𑁆𑀘𑀜𑁆𑀘. (1349)
+
+#### 1.3.26 𑀲𑀸𑀔𑀮𑁆𑀬𑀤𑀼𑀓
+
+332\. 𑀲𑀸𑀔𑀮𑁆𑀬𑀜𑁆𑀘. (1350)
+
+333\. 𑀧𑀝𑀺𑀲𑀦𑁆𑀣𑀸𑀭𑁄 𑀘. (1351)
+
+#### 1.3.27 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂𑀲𑀼𑀅𑀕𑀼𑀢𑁆𑀢𑀤𑁆𑀯𑀸𑀭𑀢𑀸𑀤𑀼𑀓
+
+334\. 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂𑀲𑀼𑀅𑀕𑀼𑀢𑁆𑀢𑀤𑁆𑀯𑀸𑀭𑀢𑀸 𑀘. (1352)
+
+335\. 𑀪𑁄𑀚𑀦𑁂 𑀅𑀫𑀢𑁆𑀢𑀜𑁆𑀜𑀼𑀢𑀸 𑀘. (1353)
+
+#### 1.3.28 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂𑀲𑀼𑀕𑀼𑀢𑁆𑀢𑀤𑁆𑀯𑀸𑀭𑀢𑀸𑀤𑀼𑀓
+
+336\. 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑁂𑀲𑀼 𑀕𑀼𑀢𑁆𑀢𑀤𑁆𑀯𑀸𑀭𑀢𑀸 𑀘. (1354)
+
+337\. 𑀪𑁄𑀚𑀦𑁂 𑀫𑀢𑁆𑀢𑀜𑁆𑀜𑀼𑀢𑀸 𑀘. (1355)
+
+#### 1.3.29 𑀫𑀼𑀝𑁆𑀞𑀲𑀘𑁆𑀘𑀤𑀼𑀓
+
+338\. 𑀫𑀼𑀝𑁆𑀞𑀲𑀘𑁆𑀘𑀜𑁆𑀘. (1356)
+
+339\. 𑀅𑀲𑀫𑁆𑀧𑀚𑀜𑁆𑀜𑀜𑁆𑀘. (1357)
+
+#### 1.3.30 𑀲𑀢𑀺𑀲𑀫𑁆𑀧𑀚𑀜𑁆𑀜𑀤𑀼𑀓
+
+340\. 𑀲𑀢𑀺 𑀘. (1358)
+
+341\. 𑀲𑀫𑁆𑀧𑀚𑀜𑁆𑀜𑀜𑁆𑀘. (1359)
+
+#### 1.3.31 𑀧𑀝𑀺𑀲𑀗𑁆𑀔𑀸𑀦𑀩𑀮𑀤𑀼𑀓
+
+342\. 𑀧𑀝𑀺𑀲𑀗𑁆𑀔𑀸𑀦𑀩𑀮𑀜𑁆𑀘. (1360)
+
+343\. 𑀪𑀸𑀯𑀦𑀸𑀩𑀮𑀜𑁆𑀘. (1361)
+
+#### 1.3.32 𑀲𑀫𑀣𑀯𑀺𑀧𑀲𑁆𑀲𑀦𑀸𑀤𑀼𑀓
+
+344\. 𑀲𑀫𑀣𑁄 𑀘. (1362)
+
+345\. 𑀯𑀺𑀧𑀲𑁆𑀲𑀦𑀸 𑀘. (1363)
+
+#### 1.3.33 𑀲𑀫𑀣𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀤𑀼𑀓
+
+346\. 𑀲𑀫𑀣𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀜𑁆𑀘. (1364)
+
+347\. 𑀧𑀕𑁆𑀕𑀸𑀳𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀜𑁆𑀘. (1365)
+
+#### 1.3.34 𑀧𑀕𑁆𑀕𑀸𑀳𑀤𑀼𑀓
+
+348\. 𑀧𑀕𑁆𑀕𑀸𑀳𑁄 𑀘. (1366)
+
+349\. 𑀅𑀯𑀺𑀓𑁆𑀔𑁂𑀧𑁄 𑀘. (1367)
+
+#### 1.3.35 𑀲𑀻𑀮𑀯𑀺𑀧𑀢𑁆𑀢𑀺𑀤𑀼𑀓
+
+350\. 𑀲𑀻𑀮𑀯𑀺𑀧𑀢𑁆𑀢𑀺 𑀘. (1368)
+
+351\. 𑀤𑀺𑀝𑁆𑀞𑀺𑀯𑀺𑀧𑀢𑁆𑀢𑀺 𑀘. (1369)
+
+#### 1.3.36 𑀲𑀻𑀮𑀲𑀫𑁆𑀧𑀤𑀸𑀤𑀼𑀓
+
+352\. 𑀲𑀻𑀮𑀲𑀫𑁆𑀧𑀤𑀸 𑀘. (1370)
+
+353\. 𑀤𑀺𑀝𑁆𑀞𑀺𑀲𑀫𑁆𑀧𑀤𑀸 𑀘. (1371)
+
+#### 1.3.37 𑀲𑀻𑀮𑀯𑀺𑀲𑀼𑀤𑁆𑀥𑀺𑀤𑀼𑀓
+
+354\. 𑀲𑀻𑀮𑀯𑀺𑀲𑀼𑀤𑁆𑀥𑀺 𑀘. (1372)
+
+355\. 𑀤𑀺𑀝𑁆𑀞𑀺𑀯𑀺𑀲𑀼𑀤𑁆𑀥𑀺 𑀘. (1373)
+
+#### 1.3.38 𑀤𑀺𑀝𑁆𑀞𑀺𑀯𑀺𑀲𑀼𑀤𑁆𑀥𑀺𑀔𑁄𑀧𑀦𑀤𑀼𑀓
+
+356\. 𑀤𑀺𑀝𑁆𑀞𑀺𑀯𑀺𑀲𑀼𑀤𑁆𑀥𑀺𑀔𑁄𑀧𑀦. (1374)
+
+357\. 𑀬𑀣𑀸𑀤𑀺𑀝𑁆𑀞𑀺𑀲𑁆𑀲 𑀘 𑀧𑀥𑀸𑀦𑀁. (1375)
+
+#### 1.3.39 𑀲𑀁𑀯𑁂𑀕𑀲𑀁𑀯𑁂𑀚𑀦𑀦𑀺𑀬𑀝𑁆𑀞𑀸𑀦𑀤𑀼𑀓
+
+358\. 𑀲𑀁𑀯𑁂𑀕𑁄 𑀘 𑀲𑀁𑀯𑁂𑀚𑀦𑀺𑀬𑁂𑀲𑀼 𑀞𑀸𑀦𑁂𑀲𑀼. (1376)
+
+359\. 𑀲𑀁𑀯𑀺𑀕𑁆𑀕𑀲𑁆𑀲 𑀘 𑀬𑁄𑀦𑀺𑀲𑁄 𑀧𑀥𑀸𑀦𑀁. (1377)
+
+#### 1.3.40 𑀅𑀲𑀦𑁆𑀢𑀼𑀝𑁆𑀞𑀺𑀢𑀸𑀓𑀼𑀲𑀮𑀥𑀫𑁆𑀫𑀤𑀼𑀓
+
+360\. 𑀅𑀲𑀦𑁆𑀢𑀼𑀝𑁆𑀞𑀺𑀢𑀸 𑀘 𑀓𑀼𑀲𑀮𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑁂𑀲𑀼. (1378)
+
+361\. 𑀅𑀧𑁆𑀧𑀝𑀺𑀯𑀸𑀦𑀺𑀢𑀸 𑀘 𑀧𑀥𑀸𑀦𑀲𑁆𑀫𑀺𑀁. (1379)
+
+#### 1.3.41 𑀯𑀺𑀚𑁆𑀚𑀸𑀤𑀼𑀓
+
+362\. 𑀯𑀺𑀚𑁆𑀚𑀸 𑀘. (1380)
+
+363\. 𑀯𑀺𑀫𑀼𑀢𑁆𑀢𑀺 𑀘. (1381)
+
+#### 1.3.42 𑀔𑀬𑁂𑀜𑀸𑀡𑀤𑀼𑀓
+
+364\. 𑀔𑀬𑁂𑀜𑀸𑀡𑀁. (1382)
+
+365\. 𑀅𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑁂 𑀜𑀸𑀡𑀦𑁆𑀢𑀺. (1383)
+
+366\. 𑀲𑀼𑀢𑁆𑀢𑀦𑁆𑀢𑀺𑀓𑀤𑀼𑀓𑀫𑀸𑀢𑀺𑀓𑀸.
+
+367\. 𑀫𑀸𑀢𑀺𑀓𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.
+</TabItem>
+<TabItem label="Interlinear">
 #### 1.3.22 Dyad of Skill in Sense Bases
 
 43.1 Āyatanakusalatā ca.  

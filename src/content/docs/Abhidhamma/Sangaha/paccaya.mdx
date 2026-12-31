@@ -30,6 +30,20 @@ flowchart TB
     PN --> PN1["Atthapaññatti (Concept-as-Meaning) · Nāmapaññatti (Concept-as-Name)"]
 ```
 
+### Summary of the Three Sections of Chapter 8
+
+| Section | Core Structure | Analytical Focus |
+| :--- | :--- | :--- |
+| 8.1 `Paṭiccasamuppādanaya` | 12 links · 3 periods · 20 modes · 3 links · 4 groups · 3 rounds · 2 roots | How `kilesa`, `kamma`, and `vipāka` sustain cyclic existence |
+| 8.2 `Paṭṭhānanaya` | 24 `paccaya`s across 6 directional modes → 4 overarching causes | `Hetu`, `ārammaṇa`, `adhipati`, `anantara`, `sahajāta`, `kamma`, `atthi`, etc. |
+| 8.3 `Paññattibheda` | `Atthapaññatti` (meaning) & `nāmapaññatti` (name; 6fold) | Distinguishes conventional concepts from the 4 irreducible `dhamma`s |
+
+---
+
+## Root Text (*Abhidhammatthasaṅgaha*)
+
+### 8.1 `Paṭiccasamuppādanayo` — Method of Contingent Coarising (`12` Links)
+
 ```mermaid
 sankey
 Paccaya Chapter (36 Factors),12 Paticcasamuppada Links,12
@@ -48,17 +62,7 @@ Paccaya Chapter (36 Factors),24 Patthana Causes,24
 24 Patthana Causes,Mind-and-Form to Mind-and-Form (9 Causes),9
 ```
 
-### Summary of the Three Sections of Chapter 8
-
-| Section | Core Structure | Analytical Focus |
-| :--- | :--- | :--- |
-| `Paṭiccasamuppādanaya` (Method of Contingent Coarising) | 12 links · 3 periods · 20 modes · 3 connections · 4 groups · 3 rounds (`vaṭṭa`) · 2 roots (`avijjā`, `taṇhā`) | Explains how `kilesa` (pollution), `kamma` (action), and `vipāka` (result) sustain cyclic existence |
-| `Paṭṭhānanaya` (Method of Causal Relations) | 24 `paccaya`s (causes) mapped across 6 contingent pairs | Covers `hetu` (root), `ārammaṇa` (object), `adhipati` (predominance), `anantara` (proximity), `sahajāta` (conascence), `kamma`, `vipāka`, `āhāra`, `indriya`, `jhāna`, `magga`, `atthi` (presence), etc. |
-| `Paññattibheda` (Division of Informational Concepts) | `atthapaññatti` (concept-as-meaning) & `nāmapaññatti` (concept-as-name; 6fold) | Distinguishes conventional concepts from the four irreducible `dhamma`s (`paramattha`) |
-
-### Three-Life Structure of `Paṭiccasamuppāda` (Contingent Coarising)
-
-The twelve links span **3 time periods**, **3 rounds (`vaṭṭa`)** — defilement (`kilesa`), action (`kamma`), and result (`vipāka`) — **4 groups**, and **20 modes** (5 past causes, 5 present results, 5 present causes, 5 future results):
+#### Three-Life Structure of `Paṭiccasamuppāda`
 
 ```mermaid
 timeline
@@ -85,261 +89,39 @@ timeline
 
 ```mermaid
 flowchart LR
-    KV["Kilesavaṭṭa (Defilement Round)
-Avijjā · Taṇhā · Upādāna"] --> KMV["Kammavaṭṭa (Action Round)
-Saṅkhāra · Kammabhava"]
-    KMV --> VV["Vipākavaṭṭa (Resultant Round)
-Viññāṇa · Nāmarūpa · Saḷāyatana
-Phassa · Vedanā · Jāti · Jarāmaraṇa"]
+    KV["Kilesavaṭṭa (Defilement Round)<br/>Avijjā · Taṇhā · Upādāna"] --> KMV["Kammavaṭṭa (Action Round)<br/>Saṅkhāra · Kammabhava"]
+    KMV --> VV["Vipākavaṭṭa (Resultant Round)<br/>Viññāṇa · Nāmarūpa · Saḷāyatana<br/>Phassa · Vedanā · Jāti · Jarāmaraṇa"]
     VV --> KV
 ```
 
-| Time Period | Group (4) | Explicit Links (12) | Implicit Links | Total Modes (`Ākāra` = 20) | Round (`Vaṭṭa`) |
-| :--- | :--- | :--- | :--- | :---: | :--- |
-| **Past** | 1. Past Causes | `Avijjā`, `Saṅkhāra` (2) | `Taṇhā`, `Upādāna`, `Bhava` (3) | **5** | `Kilesa` + `Kamma` |
-| **Present** | 2. Present Results | `Viññāṇa`, `Nāmarūpa`, `Saḷāyatana`, `Phassa`, `Vedanā` (5) | *(none)* | **5** | `Vipāka` |
-| **Present** | 3. Present Causes | `Taṇhā`, `Upādāna`, `Bhava` (3) | `Avijjā`, `Saṅkhāra` (2) | **5** | `Kilesa` + `Kamma` |
-| **Future** | 4. Future Results | `Jāti`, `Jarāmaraṇa` (2) | `Viññāṇa`–`Vedanā` (5 manifested as birth/decay) | **5** | `Vipāka` |
+| Period & Group (`4`) | Explicit Links (`12`) | Implicit Links | Modes (`20`) & Round |
+| :--- | :--- | :--- | :--- |
+| **Past — 1. Past Causes** | `Avijjā`, `Saṅkhāra` (2) | `Taṇhā`, `Upādāna`, `Bhava` (3) | **5** · `Kilesa` + `Kamma` |
+| **Present — 2. Present Results** | `Viññāṇa`, `Nāmarūpa`, `Saḷāyatana`, `Phassa`, `Vedanā` (5) | *(none)* | **5** · `Vipāka` |
+| **Present — 3. Present Causes** | `Taṇhā`, `Upādāna`, `Bhava` (3) | `Avijjā`, `Saṅkhāra` (2) | **5** · `Kilesa` + `Kamma` |
+| **Future — 4. Future Results** | `Jāti`, `Jarāmaraṇa` (2) | `Viññāṇa`–`Vedanā` (5) | **5** · `Vipāka` |
 
-*(Three connections [`sandhi`]: `Saṅkhāra → Viññāṇa` [past cause → present result], `Vedanā → Taṇhā` [present result → present cause], and `Bhava → Jāti` [present cause → future result].)*
-
-### Six Directional Modes of the 24 Contingent Relations (`Paṭṭhānanaya`)
-
-```mermaid
-classDiagram
-namespace directional["Six Modes Relating Cause (Paccaya) to Causally Arisen (Paccayuppanna)"] {
-  class n2n["Nāma → Nāma (6 Relations)"] {
-    Anantara (Proximity)
-    Samanantara (Contiguity)
-    Natthi (Absence)
-    Vigata (Disappearance)
-    Āsevana (Repetition)
-    Sampayutta (Association)
-  }
-  class n2nr["Nāma → Nāmarūpa (5 Relations)"] {
-    Hetu (Root)
-    Jhāna (Mental Disposition)
-    Magga (Path)
-    Kamma (Action)
-    Vipāka (Result)
-  }
-  class n2r["Nāma → Rūpa (1 Relation)"] {
-    Pacchājāta (Post-nascence)
-  }
-  class r2n["Rūpa → Nāma (1 Relation)"] {
-    Purejāta (Pre-nascence)
-  }
-  class p2n["Paññatti / Nāmarūpa → Nāma (2 Relations)"] {
-    Ārammaṇa (Object)
-    Upanissaya (Decisive Support)
-  }
-  class nr2nr["Nāmarūpa → Nāmarūpa (9 Relations)"] {
-    Adhipati (Predominance)
-    Sahajāta (Conascence)
-    Aññamañña (Mutuality)
-    Nissaya (Support)
-    Āhāra (Nutriment)
-    Indriya (Faculty)
-    Vippayutta (Dissociation)
-    Atthi (Presence)
-    Avigata (Non-disappearance)
-  }
-}
-
-n2n ..> n2nr : mental sequence feeds kamma
-r2n ..> n2r : physical base & mental sustenance
-p2n ..> nr2nr : object & decisive support
-```
-
-#### Master Table of the 24 `Paṭṭhāna` Causes & Four-Cause Synthesis
-
-As Chapter 8 concludes, all 24 causes ultimately converge into **four overarching causes**: `ārammaṇa` (object), `upanissaya` (decisive support), `kamma` (action), and `atthi` (presence):
-
-| # | `Paccaya` (Cause) | Directional Mode (6) | Synthesis Group (4) | Core Causal Mechanism |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | `Hetu` (Root) | `Nāma → Nāmarūpa` | `Atthi` (Conascence) | 6 roots establish firmness in associated minds & mind-born form |
-| 2 | `Ārammaṇa` (Object) | `Paññatti / Nāmarūpa → Nāma` | **`Ārammaṇa`** | Any `dhamma`/concept serves as object for mind & mental factors |
-| 3 | `Adhipati` (Predominance) | `Nāmarūpa → Nāmarūpa` | `Ārammaṇa` / `Atthi` | Dominant object or dominant conascent factor (`chanda`, `viriya`, `citta`, `vīmaṁsā`) |
-| 4 | `Anantara` (Proximity) | `Nāma → Nāma` | `Upanissaya` | Immediately ceased mind conditions the next arising mind |
-| 5 | `Samanantara` (Contiguity) | `Nāma → Nāma` | `Upanissaya` | Same sequence as `anantara` viewed as uninterrupted succession |
-| 6 | `Sahajāta` (Conascence) | `Nāmarūpa → Nāmarūpa` | `Atthi` | Arising simultaneously and supporting co-arisen `dhamma`s |
-| 7 | `Aññamañña` (Mutuality) | `Nāmarūpa → Nāmarūpa` | `Atthi` | Reciprocal simultaneous support (like a tripod's three legs) |
-| 8 | `Nissaya` (Support) | `Nāmarūpa → Nāmarūpa` | `Atthi` | Serving as foundation (conascent or prenascent physical base) |
-| 9 | `Upanissaya` (Decisive Support) | `Paññatti / Nāmarūpa → Nāma` | **`Upanissaya`** | Strong cause: object, proximity, or natural decisive support (`pakatūpanissaya`) |
-| 10 | `Purejāta` (Pre-nascence) | `Rūpa → Nāma` | `Atthi` | Physical sense bases & sense objects already present before mind arises |
-| 11 | `Pacchājāta` (Post-nascence) | `Nāma → Rūpa` | `Atthi` | Later mental states sustain earlier-arisen physical body |
-| 12 | `Āsevana` (Repetition) | `Nāma → Nāma` | `Upanissaya` | Preceding `javana` reinforces the next `javana` of the same ethical class |
-| 13 | `Kamma` (Action) | `Nāma → Nāmarūpa` | **`Kamma`** / `Atthi` | Conascent intention (`cetanā`) or asynchronous past `kamma` producing `vipāka` |
-| 14 | `Vipāka` (Result) | `Nāma → Nāmarūpa` | `Atthi` | Passive resultant `dhamma`s supporting each other & conascent form |
-| 15 | `Āhāra` (Nutriment) | `Nāmarūpa → Nāmarūpa` | `Atthi` | Edible food (`rūpa`) + 3 mental nutriments (`phassa`, `cetanā`, `viññāṇa`) |
-| 16 | `Indriya` (Faculty) | `Nāmarūpa → Nāmarūpa` | `Atthi` | 20 governing faculties exercising control in their domains |
-| 17 | `Jhāna` (Mental Disposition) | `Nāma → Nāmarūpa` | `Atthi` | 7 `jhāna` factors closely examining the object |
-| 18 | `Magga` (Path) | `Nāma → Nāmarūpa` | `Atthi` | 12 path factors directing mind toward happy/woeful destinies or `nibbāna` |
-| 19 | `Sampayutta` (Association) | `Nāma → Nāma` | `Atthi` | Mind & `cetasika`s sharing single arising, ceasing, base, and object |
-| 20 | `Vippayutta` (Dissociation) | `Nāmarūpa → Nāmarūpa` | `Atthi` | Mind and form conditioning each other without blending natures |
-| 21 | `Atthi` (Presence) | `Nāmarūpa → Nāmarūpa` | **`Atthi`** | Fivefold presence (conascent, prenascent, postnascent, edible food, material life) |
-| 22 | `Natthi` (Absence) | `Nāma → Nāma` | `Upanissaya` | Passing of previous mind-moment grants room for the next |
-| 23 | `Vigata` (Disappearance) | `Nāma → Nāma` | `Upanissaya` | Same as `natthi`, viewed as disappearance enabling succession |
-| 24 | `Avigata` (Non-disappearance) | `Nāmarūpa → Nāmarūpa` | `Atthi` | Same fivefold scope as `atthi`, viewed as remaining present |
-
-#### Sixfold Classification of Concept-as-Name (`Nāmapaññatti`)
-
-| # | `Pāḷi` Term | Meaning | Canonical Example (`Abhidhammatthasaṅgaha`) |
-| :---: | :--- | :--- | :--- |
-| 1 | `Vijjamānapaññatti` | Concept of the existent (irreducible `dhamma`) | `rūpa` (form), `vedanā` (feeling) |
-| 2 | `Avijjamānapaññatti` | Concept of the non-existent (conventional entity) | Land, mountain, house, chariot |
-| 3 | `Vijjamānena avijjamānapaññatti` | Non-existent qualified by existent | *"Possessor of six `abhiññā`s"* (`abhiññā` = real; person = concept) |
-| 4 | `Avijjamānena vijjamānapaññatti` | Existent qualified by non-existent | *"Woman's voice"* (woman = concept; sound = real) |
-| 5 | `Vijjamānena vijjamānapaññatti` | Existent qualified by existent | *"Eye-consciousness"* (`cakkhu` = real; `viññāṇa` = real) |
-| 6 | `Avijjamānena avijjamānapaññatti` | Non-existent qualified by non-existent | *"King's son"* (both king and son = concepts) |
-
-### Complete Taxonomy of the 24 `Paccaya`s & `Paññatti` (Informational Concepts)
-
-```mermaid
-treeView
-"Paccayapariccheda — 24 Contingent Relations & Informational Concepts"
-  "24 Contingent Relations (Paṭṭhānanaya)"
-    "1. Hetu (Root) · 2. Ārammaṇa (Object) · 3. Adhipati (Predominance)"
-    "4. Anantara (Proximity) · 5. Samanantara (Contiguity) · 6. Sahajāta (Conascence)"
-    "7. Aññamañña (Mutuality) · 8. Nissaya (Support) · 9. Upanissaya (Decisive Support)"
-    "10. Purejāta (Pre-nascence) · 11. Pacchājāta (Post-nascence) · 12. Āsevana (Repetition)"
-    "13. Kamma (Action) · 14. Vipāka (Result) · 15. Āhāra (Nutriment)"
-    "16. Indriya (Faculty) · 17. Jhāna (Mental Disposition) · 18. Magga (Path)"
-    "19. Sampayutta (Association) · 20. Vippayutta (Dissociation) · 21. Atthi (Presence)"
-    "22. Natthi (Absence) · 23. Vigata (Disappearance) · 24. Avigata (Non-disappearance)"
-  "Paññattibheda (Informational Concepts)"
-    "Atthapaññatti (Concept-as-meaning): land, mountain, house, chariot, person, direction, time, space, sign"
-    "Nāmapaññatti (Concept-as-name — 6 types): vijjamāna, avijjamāna, vijjamānena avijjamāna, avijjamānena vijjamāna, vijjamānena vijjamāna, avijjamānena avijjamāna"
-```
-
-## Root Text (*Abhidhammatthasaṅgaha*)
+*(Three connections [`sandhi`]: `Saṅkhāra → Viññāṇa`, `Vedanā → Taṇhā`, and `Bhava → Jāti`.)*
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
-8\. Chapter on `paccaya` (Causes) Which `dhamma`s (phenomena / mental constructions) are causes for which `saṅkhata` (mental construction) `dhamma`s, and in what way—.
-
-That analysis I will now declare here as appropriate.
-
-The compendium of causes is to be understood as twofold: the method of `paṭiccasamuppāda` (contingent coarising) and the method of causal relations.
-
-Here, the method of `paṭiccasamuppāda` is characterised merely by the mode of occurring upon the existence of another; the method of causal relations, however, is spoken of with reference to the specific causal status. Ācariyā, however, elaborate by combining both. Method of `paṭiccasamuppāda`.
+Which `dhamma`s (phenomena / mental constructions) are causes for which `saṅkhata` (mental construction) `dhamma`s, and in what way—that analysis I will now declare as twofold: the method of `paṭiccasamuppāda` (contingent coarising, characterised merely by occurring upon the existence of another) and the method of causal relations (`paṭṭhāna`, spoken of with reference to specific causal status). Ācariyā elaborate by combining both.
 
 #### `Paṭiccasamuppādanayo` (Method of Contingent Coarising)
 
-Here: with `avijjā` (ignorance) as cause, `saṅkhāra`s (mental constructions); with `saṅkhāra`s as cause, `viññāṇa` (consciousness); with `viññāṇa` as cause, consciousness-and-form; with consciousness-and-form as cause, the `saḷāyatana` (six sense bases); with the six `āyatana`s (sense bases) as cause, `phassa` (contact); with `phassa` as cause, `vedanā` (feeling); with `vedanā` as cause, `taṇhā` (craving); with `taṇhā` as cause, `upādāna` (fuel); with `upādāna` as cause, `bhava` (existence); with existence as cause, `jāti` (birth); with birth as cause, `jarāmaraṇa` (ageing and death), sorrow, lamentation, pain, `domanassa` (displeasure), and `upāyāsa` (despair) arise. Thus is the `samudaya` (origin) of this entire `khandha` (collection) of `dukkha` (suffering)—this is the method of `paṭiccasamuppāda` here.
+With `avijjā` (ignorance) as cause, `saṅkhāra`s (mental constructions); with `saṅkhāra`s, `viññāṇa` (consciousness); with `viññāṇa`, consciousness-and-form; with consciousness-and-form, the `saḷāyatana` (six sense bases); with the six sense bases, `phassa` (contact); with `phassa`, `vedanā` (feeling); with `vedanā`, `taṇhā` (craving); with `taṇhā`, `upādāna` (fuel); with `upādāna`, `bhava` (existence); with existence, `jāti` (birth); with birth, `jarāmaraṇa` (ageing and death), sorrow, lamentation, pain, `domanassa`, and `upāyāsa` arise *(sorrow etc. illustrating the `vipāka` overflow)*.
 
-Here three periods, twelve factors, twenty modes, three links, four groups, three rounds, and two roots are to be understood.
+| Analytical Lens | Division | Members |
+| :--- | :---: | :--- |
+| **Three periods** | 3 | Past (`avijjā`, `saṅkhāra`); Present (8 middle factors); Future (`jāti`, `jarāmaraṇa`) |
+| **Twelve factors** | 12 | `Avijjā` through `jarāmaraṇa` |
+| **Twenty modes, 3 links, 4 groups** | 20 | 5 past causes · 5 present fruits · 5 present causes · 5 future fruits |
+| **Three rounds (`vaṭṭa`)** | 3 | Defilements (`avijjā`, `taṇhā`, `upādāna`) · Action (`saṅkhāra`, `kammabhava`) · Results (`upapattibhava` & rest) |
+| **Two roots** | 2 | `Avijjā` (past root) & `taṇhā` (present root) — by their cessation, the round ceases |
 
-How? `avijjā` and `saṅkhāra`s are the past period; birth and ageing-and-death are the future period; the eight in the middle are the present period—these are the three periods.
-
-`avijjā`, `saṅkhāra`s, `viññāṇa`, consciousness-and-form, the `saḷāyatana`, `phassa`, `vedanā`, `taṇhā`, `upādāna`, existence, birth, and ageing-and-death—these are the twelve factors.
-
-The mention of sorrow and so forth here is an illustration of the `vipāka` (resultant) overflow.
-
-Here, by taking `avijjā` and `saṅkhāra`s, `taṇhā`, `upādāna`, and existence are also taken; likewise by taking `taṇhā`, `upādāna`, and existence, `avijjā` and `saṅkhāra`s are taken; and by taking birth and ageing-and-death, the very pentad of `phala` (fruits) beginning with `viññāṇa` is taken—thus.
-
-Five causes in the past, a pentad of fruits now.
-
-Five causes now, a pentad of fruits in the future—.  
-Thus there are twenty modes, three links, and four groups.
-
-`avijjā`, `taṇhā`, and `upādāna` are the round of defilements; the part of existence called action-existence together with `saṅkhāra`s is the round of action; the part of existence called rebirth-existence together with the rest is the round of results—these are the three rounds.
-
-And two roots are to be understood by way of `avijjā` and `taṇhā`.
-
-And by the `nirodha` (cessation) of those very roots, it ceases.
-
-For those repeatedly oppressed by the stupor of `jarāmaraṇa`,  
-from the arising of the `āsava`s (defilements), `avijjā` continues.
-
-Thus the great sage established this continuous, beginningless round of the three planes  
-as `paṭiccasamuppāda`.
-
-#### `Paṭṭhānanayo` (Method of Causal Relations)
-
-Root cause, object cause, predominance cause, proximity cause, contiguity cause, conascence cause, mutuality cause, cause, decisive-support cause, prenascence cause, postnascence cause, repetition cause, `kamma` (action) cause, result cause, `āhāra` (nutriment) cause, `indriya` (faculty) cause, mental-disposition cause, `magga` (path) cause, association cause, dissociation cause, presence cause, absence cause, disappearance cause, and non-disappearance cause—this is the method of causal relations here.
-
-Mind-`dhamma` is a cause to mind-`dhamma` in six ways, to mind-and-form in five ways.
-
-And to `rūpa` (form) in one way; `rūpa` is a cause to mind-`dhamma` in one way.
-
-`paññatti`s (informational concepts) and mind-and-form are causes to mind-`dhamma` in two ways; and the pair.  
-To the pair in nine ways—how are these sixfold causes?
-
-`citta` (Mind) and mental-factor `dhamma`s that have just ceased are causes to presently arisen mind and mental-factor `dhamma`s by way of proximity, contiguity, absence, and disappearance; preceding `javana`s (pulses of perception) are causes to subsequent `javana`s by way of repetition; conascent mind and mental-factor `dhamma`s are causes to one another by way of association—thus in six ways mind-`dhamma` is a cause to mind-`dhamma`.
-
-Roots, mental-disposition factors, and `maggaṅga`s (path factors) are causes to conascent mind-and-form by way of root and so forth; conascent `cetanā` (intention) is a cause to conascent mind-and-form, and asynchronous `cetanā` to action-produced mind-and-form, by way of action; `vipāka` `khandha`s are causes to one another and to conascent `rūpa`s by way of result—thus in five ways mind-`dhamma` is a cause to mind-and-form.
-
-Postnascent mind and mental-factor `dhamma`s are causes to this prenascent body by way of postnascence—thus in one way alone mind-`dhamma` is a cause to `rūpa`.
-
-The six bases are causes to the seven `viññāṇa` `dhātu`s (components) during ongoing occurrence, and the five objects to the five-sense-consciousness processes, by way of prenascence—thus in one way alone `rūpa` is a cause to mind-`dhamma`.
-
-`paññatti`s and mind-and-form are causes solely to mind-`dhamma` in two ways: by way of object and by way of decisive cause.
-
-Here, object is sixfold by way of visible `rūpa` and so forth.
-
-Decisive support, however, is threefold: object decisive support, proximity decisive support, and natural decisive support.
-
-Here, an object made weighty is object decisive support.
-
-Mind and mental-factor `dhamma`s that have just ceased are proximity decisive support.
-
-`Dhamma`s such as passion and `saddhā` (confidence), pleasure, pain, a person, food, climate, and lodgings—internally and externally as appropriate—are causes to `kusala` (wholesome) and other `dhamma`s, and action is a cause to results; thus natural decisive support is manifold.
-
-Mind-and-form are causes to mind-and-form in nine ways as appropriate: by way of predominance, conascence, mutuality, cause, `āhāra`, `indriya`, dissociation, presence, and non-disappearance.
-
-Here, predominance cause is twofold: a weighty object to mind-`dhamma`s by way of object predominance, and the fourfold conascent predominance to conascent mind-and-form by way of conascence.
-
-Conascence cause is threefold: mind and mental-factor `dhamma`s to one another and to conascent `rūpa`s; the `mahābhūta`s (great components) to one another and to derived `rūpa`s; and at the moment of reconnection, the `hadayavatthu` (heart-base) and resultant minds to one another.
-
-Mutuality cause is threefold: mind and mental-factor `dhamma`s to one another; the `mahābhūta`s to one another; and at the moment of reconnection, the heart-base and resultant minds to one another.
-
-Support cause is threefold: mind and mental-factor `dhamma`s to one another and to conascent `rūpa`s; the `mahābhūta`s to one another and to derived `rūpa`s; and the six bases to the seven `viññāṇa` `dhātu`s.
-
-`āhāra` cause is twofold: edible `āhāra` to this body, and non-form `āhāra`s to conascent mind-and-form.
-
-`indriya` cause is threefold: the five sensitivities to the five `indriya` consciousnesses; the `rūpa` life `indriya` to action-grasped `rūpa`s; and non-form `indriya`s to conascent consciousness-and-form.
-
-Dissociation cause is threefold: at the moment of descent the heart-base to resultant minds, and mind and mental-factor `dhamma`s to conascent `rūpa`s, by way of conascence; postnascent mind and mental-factor `dhamma`s to this prenascent body by way of postnascence; and the six bases to the seven `viññāṇa` `dhātu`s during ongoing occurrence by way of prenascence.
-
-Conascence, prenascence, postnascence in every way.
-
-Edible `āhāra`, and `rūpa` life—.
-
-Presence cause and non-disappearance cause are fivefold.
-
-And all causes converge in the causes of object, decisive cause, action, and presence.
-
-Here, "conascent `rūpa`s" everywhere is to be understood as twofold: by way of mind-originated `rūpa`s during ongoing occurrence and action-born `rūpa`s at reconnection.
-
-Thus `dhamma`s belonging to the three times and those free from time.
-
-`Ajjhattaṁ` (self) and external, `saṅkhata` and `asaṅkhata` (unconstructed),  
-Stand in three ways by way of `paññatti`s, mind-`dhamma`s, and `rūpa`.  
-In the Paṭṭhāna there are twenty-four Paṭṭhāna in all.
-
-Here, `rūpa` `dhamma`s are simply the `rūpa` `khandha`; the four non-form `khandha`s consisting of mind and `cetasika`s (mental factors), together with `nibbāna` (extinguishment)—these five kinds are called non-form and mind-`dhamma`.
-
-#### `Paññattibhedo` (Division of Informational Concepts)
-
-The remaining `paññatti`, however, is twofold: `paññatti` as that which is made known, and `paññatti` as that which makes known.
-
-How? Land, mountain, and the like, made known in various ways depending on the mode of alteration of the respective `mahābhūta`s; house, chariot, cart, and the like, depending on the mode of arrangement of materials; man, person, and the like, depending on the pentad of `khandha`s; direction, time, and the like, depending on the revolution of the moon and so forth; well, cave, and the like, depending on the mode of non-contact; and `kasiṇa` (whole) sign and the like, depending on the respective `dhātu` sign and specific `bhāvanā` (mental cultivation)—these and other such divisions, although non-existent in irreducible `dhamma`, become objects of mind-arisings in the manner of shadows of real things; being conceived in various ways by taking this or that as a reason and standard of reference, they are reckoned, designated, expressed, and made known, and hence are called `paññatti`s. This `paññatti` is called `paññatti` as that which is made known.
-
-`paññatti` as that which makes known, however, is explained under names such as name and name-making; it is sixfold: `paññatti` of the existent, `paññatti` of the non-existent, `paññatti` of the non-existent by the existent, `paññatti` of the existent by the non-existent, `paññatti` of the existent by the existent, and `paññatti` of the non-existent by the non-existent.
-
-Here, when by it they make known `rūpa`, `vedanā`, and so forth which exist in irreducible `dhamma`, that is an `paññatti` of the existent. When by it they make known land, mountain, and so forth which do not exist in irreducible `dhamma`, that is called an `paññatti` of the non-existent. By combining both, the remaining four are to be understood respectively as "possessor of six `abhiññā` (experiential understandings)", "woman's voice", "eye-consciousness", and "king's son".
-
-Following verbal sound, the meanings that are subsequently known as the domain of the mind-door.
-
-Arising immediately after the occurrence of an ear-consciousness process—.
-
-Following verbal sound, the meanings that are subsequently known as the domain of the mind-door arising immediately after the occurrence of an ear-consciousness process—.  
-That is to be known as `paññatti`, fashioned by worldly convention.
-
-Thus ends the eighth chapter in the Abhidhammatthasaṅgaha, entitled the Analysis of the Compendium of Causes.
-
-Thus ends the eighth chapter in the Abhidhammatthasaṅgaha, entitled the Analysis of the Compendium of Causes.
+> Five causes in the past, a pentad of fruits now; five causes now, a pentad of fruits in the future—thus there are twenty modes, three links, and four groups.  
+> For those repeatedly oppressed by the stupor of `jarāmaraṇa`, from the arising of the `āsava`s, `avijjā` continues.  
+> Thus the great sage established this continuous, beginningless round of the three planes as `paṭiccasamuppāda`.
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
 1\. Yesaṃ saṅkhatadhammānaṃ, ye dhammā paccayā yathā.
@@ -380,92 +162,6 @@ Jarāmaraṇamucchāya, pīḷitānamabhiṇhaso;
 
 Vaṭṭamābandhamiccevaṃ, tebhūmakamanādikaṃ; 
 Paṭiccasamuppādoti, paṭṭhapesi mahāmuni.
-
-#### Paṭṭhānanayo
-
-14\. Hetupaccayo ārammaṇapaccayo adhipatipaccayo anantarapaccayo samanantarapaccayo sahajātapaccayo aññamaññapaccayo nissayapaccayo upanissayapaccayo purejātapaccayo pacchājātapaccayo āsevanapaccayo kammapaccayo vipākapaccayo āhārapaccayo indriyapaccayo jhānapaccayo maggapaccayo sampayuttapaccayo vippayuttapaccayo atthipaccayo natthipaccayo vigatapaccayo avigatapaccayoti ayamettha **paṭṭhānanayo**.
-
-15\. Chadhā nāmaṃ tu nāmassa, pañcadhā nāmarūpinaṃ.
-
-Ekadhā puna rūpassa, rūpaṃ nāmassa cekadhā.
-
-Paññattināmarūpāni, nāmassa duvidhā dvayaṃ; 
-Dvayassa navadhā ceti, chabbidhā paccayā kathaṃ.
-
-16\. Anantaraniruddhā cittacetasikā dhammā paṭuppannānaṃ cittacetasikānaṃ dhammānaṃ anantarasamanantaranatthivigatavasena, purimāni javanāni pacchimānaṃ javanānaṃ āsevanavasena, sahajātā cittacetasikā dhammā aññamaññaṃ sampayuttavaseneti ca **chadhā nāmaṃ nāmassa** paccayo hoti.
-
-17\. Hetujhānaṅgamaggaṅgāni sahajātānaṃ nāmarūpānaṃ hetādivasena, sahajātā cetanā sahajātānaṃ nāmarūpānaṃ, nānākkhaṇikā cetanā kammābhinibbattānaṃ nāmarūpānaṃ kammavasena, vipākakkhandhā aññamaññaṃ sahajātānaṃ rūpānaṃ vipākavaseneti ca **pañcadhā nāmaṃ nāmarūpānaṃ** paccayo hoti.
-
-18\. Pacchājātā cittacetasikā dhammā purejātassa imassa kāyassa pacchājātavaseneti **ekadhāva nāmaṃ rūpassa** paccayo hoti.
-
-19\. Cha vatthūni pavattiyaṃ sattannaṃ viññāṇadhātūnaṃ pañcārammaṇāni ca pañcaviññāṇavīthiyā purejātavaseneti **ekadhāva rūpaṃ nāmassa** paccayo hoti.
-
-20\. Ārammaṇavasena upanissayavaseneti ca **duvidhā paññattināmarūpāni nāmasseva** paccayā honti.
-
-21\. Tattha rūpādivasena chabbidhaṃ hoti ārammaṇaṃ.
-
-22\. Upanissayo pana tividho hoti – ārammaṇūpanissayo anantarūpanissayo pakatūpanissayo ceti.
-
-23\. Tattha ārammaṇameva garukataṃ ārammaṇūpanissayo.
-
-24\. Anantaraniruddhā cittacetasikā dhammā anantarūpanissayo.
-
-25\. Rāgādayo pana dhammā saddhādayo ca sukhaṃ dukkhaṃ puggalo bhojanaṃ utusenāsanañca yathārahaṃ ajjhattañca bahiddhā ca kusalādidhammānaṃ, kammaṃ vipākānanti ca bahudhā hoti pakatūpanissayo.
-
-26\. Adhipatisahajātaaññamaññanissayaāhāraindriyavippayuttaatthiavigatavaseneti yathārahaṃ **navadhā nāmarūpāni nāmarūpānaṃ** paccayā bhavanti.
-
-27\. Tattha garukatamārammaṇaṃ ārammaṇādhipativasena nāmānaṃ, sahajātādhipati catubbidhopi sahajātavasena sahajātānaṃ nāmarūpānanti ca duvidho hoti adhipatipaccayo.
-
-28\. Cittacetasikā dhammā aññamaññaṃ sahajātarūpānañca, mahābhūtā aññamaññaṃ upādārūpānañca, paṭisandhikkhaṇe vatthuvipākā aññamaññanti ca tividho hoti sahajātapaccayo.
-
-29\. Cittacetasikā dhammā aññamaññaṃ, mahābhūtā aññamaññaṃ, paṭisandhikkhaṇe vatthuvipākā aññamaññanti ca tividho hoti aññamaññapaccayo.
-
-30\. Cittacetasikā dhammā aññamaññaṃ sahajātarūpānañca, mahābhūtā aññamaññaṃ upādārūpānañca, cha vatthūni sattannaṃ viññāṇadhātūnanti ca tividho hoti nissayapaccayo.
-
-31\. Kabaḷīkāro āhāro imassa kāyassa, arūpino āhārā sahajātānaṃ nāmarūpānanti ca duvidho hoti āhārapaccayo.
-
-32\. Pañca pasādā pañcannaṃ viññāṇānaṃ, rūpajīvitindriyaṃ upādinnarūpānaṃ, arūpino indriyā sahajātānaṃ nāmarūpānanti ca tividho hoti indriyapaccayo.
-
-33\. Okkantikkhaṇe vatthu vipākānaṃ, cittacetasikā dhammā sahajātarūpānaṃ sahajātavasena, pacchājātā cittacetasikā dhammā purejātassa imassa kāyassa pacchājātavasena cha vatthūni pavattiyaṃ sattannaṃ viññāṇadhātūnaṃ purejātavaseneti ca tividho hoti vippayuttapaccayo.
-
-34\. Sahajātaṃ purejātaṃ, pacchājātañca sabbathā.
-
-Kabaḷīkāro āhāro, rūpajīvitamiccayanti. –
-
-Pañcavidho hoti atthipaccayo avigatapaccayo ca.
-
-35\. Ārammaṇūpanissayakammatthipaccayesu ca sabbepi paccayā samodhānaṃ gacchanti.
-
-36\. Sahajātarūpanti panettha sabbatthāpi pavatte cittasamuṭṭhānānaṃ, paṭisandhiyaṃ kaṭattārūpānañca vasena duvidhaṃ hotīti veditabbaṃ.
-
-37\. Iti tekālikā dhammā, kālamuttā ca sambhavā.
-
-Ajjhattañca bahiddhā ca, saṅkhatāsaṅkhatā tathā; 
-Paññattināmarūpānaṃ, vasena tividhā ṭhitā; 
-Paccayā nāma paṭṭhāne, catuvīsati sabbathā.
-
-38\. Tattha rūpadhammā rūpakkhandhova, cittacetasikasaṅkhātā cattāro arūpino khandhā, nibbānañceti pañcavidhampi arūpanti ca nāmanti ca pavuccati.
-
-#### Paññattibhedo
-
-39\. Tato avasesā paññatti pana paññāpiyattā paññatti, paññāpanato paññattīti ca duvidhā hoti.
-
-40\. Kathaṃ? Taṃtaṃbhūtavipariṇāmākāramupādāya tathā tathā paññattā bhūmipabbatādikā, sambhārasannivesākāramupādāya geharathasakaṭādikā, khandhapañcakamupādāya purisapuggalādikā, candāvaṭṭanādikamupādāya disākālādikā, asamphuṭṭhākāramupādāya kūpaguhādikā, taṃtaṃbhūtanimittaṃ bhāvanāvisesañca upādāya kasiṇanimittādikā ceti evamādippabhedā pana paramatthato avijjamānāpi atthacchāyākārena cittuppādānamārammaṇabhūtā taṃ taṃ upādāya upanidhāya kāraṇaṃ katvā tathā tathā parikappiyamānā saṅkhāyati samaññāyati voharīyati paññāpīyatīti paññattīti pavuccati. Ayaṃ paññatti paññāpiyattā paññatti nāma.
-
-41\. Paññāpanato paññatti pana nāmanāmakammādināmena paridīpitā, sā vijjamānapaññatti avijjamānapaññatti, vijjamānena avijjamānapaññatti, avijjamānena vijjamānapaññatti, vijjamānena vijjamānapaññatti, avijjamānena avijjamānapaññatti ceti chabbidhā hoti.
-
-42\. Tattha yadā pana paramatthato vijjamānaṃ rūpavedanādiṃ etāya paññāpenti, tadāyaṃ vijjamānapaññatti. Yadā pana paramatthato avijjamānaṃ bhūmipabbatādiṃ etāya paññāpenti, tadāyaṃ avijjamānapaññattīti pavuccati. Ubhinnaṃ pana vomissakavasena sesā yathākkamaṃ chaḷabhiñño, itthisaddo, cakkhuviññāṇaṃ, rājaputtoti ca veditabbā.
-
-43\. Vacīghosānusārena, sotaviññāṇavīthiyā.
-
-Pavatthānantaruppanna-manodvārassa gocarā.
-
-Atthā yassānusārena, viññāyanti tato paraṃ; 
-Sāyaṃ paññatti viññeyyā, lokasaṅketanimmitā.
-
-*Iti abhidhammatthasaṅgahe paccayasaṅgahavibhāgo nāma*
-
-*Aṭṭhamo paricchedo.*
 </TabItem>
 <TabItem label="Pāḷi (Brahmi)">
 1\. 𑀬𑁂𑀲𑀁 𑀲𑀗𑁆𑀔𑀢𑀥𑀫𑁆𑀫𑀸𑀦𑀁, 𑀬𑁂 𑀥𑀫𑁆𑀫𑀸 𑀧𑀘𑁆𑀘𑀬𑀸 𑀬𑀣𑀸.
@@ -506,92 +202,6 @@ Sāyaṃ paññatti viññeyyā, lokasaṅketanimmitā.
 
 𑀯𑀝𑁆𑀝𑀫𑀸𑀩𑀦𑁆𑀥𑀫𑀺𑀘𑁆𑀘𑁂𑀯𑀁, 𑀢𑁂𑀪𑀽𑀫𑀓𑀫𑀦𑀸𑀤𑀺𑀓𑀁; 
 𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑁄𑀢𑀺, 𑀧𑀝𑁆𑀞𑀧𑁂𑀲𑀺 𑀫𑀳𑀸𑀫𑀼𑀦𑀺.
-
-#### 𑀧𑀝𑁆𑀞𑀸𑀦𑀦𑀬𑁄
-
-14\. 𑀳𑁂𑀢𑀼𑀧𑀘𑁆𑀘𑀬𑁄 𑀆𑀭𑀫𑁆𑀫𑀡𑀧𑀘𑁆𑀘𑀬𑁄 𑀅𑀥𑀺𑀧𑀢𑀺𑀧𑀘𑁆𑀘𑀬𑁄 𑀅𑀦𑀦𑁆𑀢𑀭𑀧𑀘𑁆𑀘𑀬𑁄 𑀲𑀫𑀦𑀦𑁆𑀢𑀭𑀧𑀘𑁆𑀘𑀬𑁄 𑀲𑀳𑀚𑀸𑀢𑀧𑀘𑁆𑀘𑀬𑁄 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀧𑀘𑁆𑀘𑀬𑁄 𑀦𑀺𑀲𑁆𑀲𑀬𑀧𑀘𑁆𑀘𑀬𑁄 𑀉𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑀧𑀘𑁆𑀘𑀬𑁄 𑀧𑀼𑀭𑁂𑀚𑀸𑀢𑀧𑀘𑁆𑀘𑀬𑁄 𑀧𑀘𑁆𑀙𑀸𑀚𑀸𑀢𑀧𑀘𑁆𑀘𑀬𑁄 𑀆𑀲𑁂𑀯𑀦𑀧𑀘𑁆𑀘𑀬𑁄 𑀓𑀫𑁆𑀫𑀧𑀘𑁆𑀘𑀬𑁄 𑀯𑀺𑀧𑀸𑀓𑀧𑀘𑁆𑀘𑀬𑁄 𑀆𑀳𑀸𑀭𑀧𑀘𑁆𑀘𑀬𑁄 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀧𑀘𑁆𑀘𑀬𑁄 𑀛𑀸𑀦𑀧𑀘𑁆𑀘𑀬𑁄 𑀫𑀕𑁆𑀕𑀧𑀘𑁆𑀘𑀬𑁄 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀧𑀘𑁆𑀘𑀬𑁄 𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀧𑀘𑁆𑀘𑀬𑁄 𑀅𑀢𑁆𑀣𑀺𑀧𑀘𑁆𑀘𑀬𑁄 𑀦𑀢𑁆𑀣𑀺𑀧𑀘𑁆𑀘𑀬𑁄 𑀯𑀺𑀕𑀢𑀧𑀘𑁆𑀘𑀬𑁄 𑀅𑀯𑀺𑀕𑀢𑀧𑀘𑁆𑀘𑀬𑁄𑀢𑀺 𑀅𑀬𑀫𑁂𑀢𑁆𑀣 **𑀧𑀝𑁆𑀞𑀸𑀦𑀦𑀬𑁄**.
-
-15\. 𑀙𑀥𑀸 𑀦𑀸𑀫𑀁 𑀢𑀼 𑀦𑀸𑀫𑀲𑁆𑀲, 𑀧𑀜𑁆𑀘𑀥𑀸 𑀦𑀸𑀫𑀭𑀽𑀧𑀺𑀦𑀁.
-
-𑀏𑀓𑀥𑀸 𑀧𑀼𑀦 𑀭𑀽𑀧𑀲𑁆𑀲, 𑀭𑀽𑀧𑀁 𑀦𑀸𑀫𑀲𑁆𑀲 𑀘𑁂𑀓𑀥𑀸.
-
-𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀺, 𑀦𑀸𑀫𑀲𑁆𑀲 𑀤𑀼𑀯𑀺𑀥𑀸 𑀤𑁆𑀯𑀬𑀁; 
-𑀤𑁆𑀯𑀬𑀲𑁆𑀲 𑀦𑀯𑀥𑀸 𑀘𑁂𑀢𑀺, 𑀙𑀩𑁆𑀩𑀺𑀥𑀸 𑀧𑀘𑁆𑀘𑀬𑀸 𑀓𑀣𑀁.
-
-16\. 𑀅𑀦𑀦𑁆𑀢𑀭𑀦𑀺𑀭𑀼𑀤𑁆𑀥𑀸 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸 𑀧𑀝𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀦𑀁 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸𑀦𑀁 𑀥𑀫𑁆𑀫𑀸𑀦𑀁 𑀅𑀦𑀦𑁆𑀢𑀭𑀲𑀫𑀦𑀦𑁆𑀢𑀭𑀦𑀢𑁆𑀣𑀺𑀯𑀺𑀕𑀢𑀯𑀲𑁂𑀦, 𑀧𑀼𑀭𑀺𑀫𑀸𑀦𑀺 𑀚𑀯𑀦𑀸𑀦𑀺 𑀧𑀘𑁆𑀙𑀺𑀫𑀸𑀦𑀁 𑀚𑀯𑀦𑀸𑀦𑀁 𑀆𑀲𑁂𑀯𑀦𑀯𑀲𑁂𑀦, 𑀲𑀳𑀚𑀸𑀢𑀸 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀯𑀲𑁂𑀦𑁂𑀢𑀺 𑀘 **𑀙𑀥𑀸 𑀦𑀸𑀫𑀁 𑀦𑀸𑀫𑀲𑁆𑀲** 𑀧𑀘𑁆𑀘𑀬𑁄 𑀳𑁄𑀢𑀺.
-
-17\. 𑀳𑁂𑀢𑀼𑀛𑀸𑀦𑀗𑁆𑀕𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸𑀦𑀺 𑀲𑀳𑀚𑀸𑀢𑀸𑀦𑀁 𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀁 𑀳𑁂𑀢𑀸𑀤𑀺𑀯𑀲𑁂𑀦, 𑀲𑀳𑀚𑀸𑀢𑀸 𑀘𑁂𑀢𑀦𑀸 𑀲𑀳𑀚𑀸𑀢𑀸𑀦𑀁 𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀁, 𑀦𑀸𑀦𑀸𑀓𑁆𑀔𑀡𑀺𑀓𑀸 𑀘𑁂𑀢𑀦𑀸 𑀓𑀫𑁆𑀫𑀸𑀪𑀺𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀸𑀦𑀁 𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀁 𑀓𑀫𑁆𑀫𑀯𑀲𑁂𑀦, 𑀯𑀺𑀧𑀸𑀓𑀓𑁆𑀔𑀦𑁆𑀥𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁 𑀲𑀳𑀚𑀸𑀢𑀸𑀦𑀁 𑀭𑀽𑀧𑀸𑀦𑀁 𑀯𑀺𑀧𑀸𑀓𑀯𑀲𑁂𑀦𑁂𑀢𑀺 𑀘 **𑀧𑀜𑁆𑀘𑀥𑀸 𑀦𑀸𑀫𑀁 𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀁** 𑀧𑀘𑁆𑀘𑀬𑁄 𑀳𑁄𑀢𑀺.
-
-18\. 𑀧𑀘𑁆𑀙𑀸𑀚𑀸𑀢𑀸 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸 𑀧𑀼𑀭𑁂𑀚𑀸𑀢𑀲𑁆𑀲 𑀇𑀫𑀲𑁆𑀲 𑀓𑀸𑀬𑀲𑁆𑀲 𑀧𑀘𑁆𑀙𑀸𑀚𑀸𑀢𑀯𑀲𑁂𑀦𑁂𑀢𑀺 **𑀏𑀓𑀥𑀸𑀯 𑀦𑀸𑀫𑀁 𑀭𑀽𑀧𑀲𑁆𑀲** 𑀧𑀘𑁆𑀘𑀬𑁄 𑀳𑁄𑀢𑀺.
-
-19\. 𑀙 𑀯𑀢𑁆𑀣𑀽𑀦𑀺 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁 𑀲𑀢𑁆𑀢𑀦𑁆𑀦𑀁 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀽𑀦𑀁 𑀧𑀜𑁆𑀘𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀺 𑀘 𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀯𑀻𑀣𑀺𑀬𑀸 𑀧𑀼𑀭𑁂𑀚𑀸𑀢𑀯𑀲𑁂𑀦𑁂𑀢𑀺 **𑀏𑀓𑀥𑀸𑀯 𑀭𑀽𑀧𑀁 𑀦𑀸𑀫𑀲𑁆𑀲** 𑀧𑀘𑁆𑀘𑀬𑁄 𑀳𑁄𑀢𑀺.
-
-20\. 𑀆𑀭𑀫𑁆𑀫𑀡𑀯𑀲𑁂𑀦 𑀉𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑀯𑀲𑁂𑀦𑁂𑀢𑀺 𑀘 **𑀤𑀼𑀯𑀺𑀥𑀸 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀺 𑀦𑀸𑀫𑀲𑁆𑀲𑁂𑀯** 𑀧𑀘𑁆𑀘𑀬𑀸 𑀳𑁄𑀦𑁆𑀢𑀺.
-
-21\. 𑀢𑀢𑁆𑀣 𑀭𑀽𑀧𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀙𑀩𑁆𑀩𑀺𑀥𑀁 𑀳𑁄𑀢𑀺 𑀆𑀭𑀫𑁆𑀫𑀡𑀁.
-
-22\. 𑀉𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑁄 𑀧𑀦 𑀢𑀺𑀯𑀺𑀥𑁄 𑀳𑁄𑀢𑀺 – 𑀆𑀭𑀫𑁆𑀫𑀡𑀽𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑁄 𑀅𑀦𑀦𑁆𑀢𑀭𑀽𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑁄 𑀧𑀓𑀢𑀽𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑁄 𑀘𑁂𑀢𑀺.
-
-23\. 𑀢𑀢𑁆𑀣 𑀆𑀭𑀫𑁆𑀫𑀡𑀫𑁂𑀯 𑀕𑀭𑀼𑀓𑀢𑀁 𑀆𑀭𑀫𑁆𑀫𑀡𑀽𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑁄.
-
-24\. 𑀅𑀦𑀦𑁆𑀢𑀭𑀦𑀺𑀭𑀼𑀤𑁆𑀥𑀸 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸 𑀅𑀦𑀦𑁆𑀢𑀭𑀽𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑁄.
-
-25\. 𑀭𑀸𑀕𑀸𑀤𑀬𑁄 𑀧𑀦 𑀥𑀫𑁆𑀫𑀸 𑀲𑀤𑁆𑀥𑀸𑀤𑀬𑁄 𑀘 𑀲𑀼𑀔𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀪𑁄𑀚𑀦𑀁 𑀉𑀢𑀼𑀲𑁂𑀦𑀸𑀲𑀦𑀜𑁆𑀘 𑀬𑀣𑀸𑀭𑀳𑀁 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀜𑁆𑀘 𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀘 𑀓𑀼𑀲𑀮𑀸𑀤𑀺𑀥𑀫𑁆𑀫𑀸𑀦𑀁, 𑀓𑀫𑁆𑀫𑀁 𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀦𑁆𑀢𑀺 𑀘 𑀩𑀳𑀼𑀥𑀸 𑀳𑁄𑀢𑀺 𑀧𑀓𑀢𑀽𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑁄.
-
-26\. 𑀅𑀥𑀺𑀧𑀢𑀺𑀲𑀳𑀚𑀸𑀢𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀦𑀺𑀲𑁆𑀲𑀬𑀆𑀳𑀸𑀭𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀢𑁆𑀣𑀺𑀅𑀯𑀺𑀕𑀢𑀯𑀲𑁂𑀦𑁂𑀢𑀺 𑀬𑀣𑀸𑀭𑀳𑀁 **𑀦𑀯𑀥𑀸 𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀺 𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀁** 𑀧𑀘𑁆𑀘𑀬𑀸 𑀪𑀯𑀦𑁆𑀢𑀺.
-
-27\. 𑀢𑀢𑁆𑀣 𑀕𑀭𑀼𑀓𑀢𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀆𑀭𑀫𑁆𑀫𑀡𑀸𑀥𑀺𑀧𑀢𑀺𑀯𑀲𑁂𑀦 𑀦𑀸𑀫𑀸𑀦𑀁, 𑀲𑀳𑀚𑀸𑀢𑀸𑀥𑀺𑀧𑀢𑀺 𑀘𑀢𑀼𑀩𑁆𑀩𑀺𑀥𑁄𑀧𑀺 𑀲𑀳𑀚𑀸𑀢𑀯𑀲𑁂𑀦 𑀲𑀳𑀚𑀸𑀢𑀸𑀦𑀁 𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀦𑁆𑀢𑀺 𑀘 𑀤𑀼𑀯𑀺𑀥𑁄 𑀳𑁄𑀢𑀺 𑀅𑀥𑀺𑀧𑀢𑀺𑀧𑀘𑁆𑀘𑀬𑁄.
-
-28\. 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁 𑀲𑀳𑀚𑀸𑀢𑀭𑀽𑀧𑀸𑀦𑀜𑁆𑀘, 𑀫𑀳𑀸𑀪𑀽𑀢𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁 𑀉𑀧𑀸𑀤𑀸𑀭𑀽𑀧𑀸𑀦𑀜𑁆𑀘, 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑁆𑀔𑀡𑁂 𑀯𑀢𑁆𑀣𑀼𑀯𑀺𑀧𑀸𑀓𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀦𑁆𑀢𑀺 𑀘 𑀢𑀺𑀯𑀺𑀥𑁄 𑀳𑁄𑀢𑀺 𑀲𑀳𑀚𑀸𑀢𑀧𑀘𑁆𑀘𑀬𑁄.
-
-29\. 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁, 𑀫𑀳𑀸𑀪𑀽𑀢𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁, 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑁆𑀔𑀡𑁂 𑀯𑀢𑁆𑀣𑀼𑀯𑀺𑀧𑀸𑀓𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀦𑁆𑀢𑀺 𑀘 𑀢𑀺𑀯𑀺𑀥𑁄 𑀳𑁄𑀢𑀺 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀧𑀘𑁆𑀘𑀬𑁄.
-
-30\. 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁 𑀲𑀳𑀚𑀸𑀢𑀭𑀽𑀧𑀸𑀦𑀜𑁆𑀘, 𑀫𑀳𑀸𑀪𑀽𑀢𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁 𑀉𑀧𑀸𑀤𑀸𑀭𑀽𑀧𑀸𑀦𑀜𑁆𑀘, 𑀙 𑀯𑀢𑁆𑀣𑀽𑀦𑀺 𑀲𑀢𑁆𑀢𑀦𑁆𑀦𑀁 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀽𑀦𑀦𑁆𑀢𑀺 𑀘 𑀢𑀺𑀯𑀺𑀥𑁄 𑀳𑁄𑀢𑀺 𑀦𑀺𑀲𑁆𑀲𑀬𑀧𑀘𑁆𑀘𑀬𑁄.
-
-31\. 𑀓𑀩𑀴𑀻𑀓𑀸𑀭𑁄 𑀆𑀳𑀸𑀭𑁄 𑀇𑀫𑀲𑁆𑀲 𑀓𑀸𑀬𑀲𑁆𑀲, 𑀅𑀭𑀽𑀧𑀺𑀦𑁄 𑀆𑀳𑀸𑀭𑀸 𑀲𑀳𑀚𑀸𑀢𑀸𑀦𑀁 𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀦𑁆𑀢𑀺 𑀘 𑀤𑀼𑀯𑀺𑀥𑁄 𑀳𑁄𑀢𑀺 𑀆𑀳𑀸𑀭𑀧𑀘𑁆𑀘𑀬𑁄.
-
-32\. 𑀧𑀜𑁆𑀘 𑀧𑀲𑀸𑀤𑀸 𑀧𑀜𑁆𑀘𑀦𑁆𑀦𑀁 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀦𑀁, 𑀭𑀽𑀧𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀉𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀭𑀽𑀧𑀸𑀦𑀁, 𑀅𑀭𑀽𑀧𑀺𑀦𑁄 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀳𑀚𑀸𑀢𑀸𑀦𑀁 𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀦𑁆𑀢𑀺 𑀘 𑀢𑀺𑀯𑀺𑀥𑁄 𑀳𑁄𑀢𑀺 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀧𑀘𑁆𑀘𑀬𑁄.
-
-33\. 𑀑𑀓𑁆𑀓𑀦𑁆𑀢𑀺𑀓𑁆𑀔𑀡𑁂 𑀯𑀢𑁆𑀣𑀼 𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀁, 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀳𑀚𑀸𑀢𑀭𑀽𑀧𑀸𑀦𑀁 𑀲𑀳𑀚𑀸𑀢𑀯𑀲𑁂𑀦, 𑀧𑀘𑁆𑀙𑀸𑀚𑀸𑀢𑀸 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸 𑀧𑀼𑀭𑁂𑀚𑀸𑀢𑀲𑁆𑀲 𑀇𑀫𑀲𑁆𑀲 𑀓𑀸𑀬𑀲𑁆𑀲 𑀧𑀘𑁆𑀙𑀸𑀚𑀸𑀢𑀯𑀲𑁂𑀦 𑀙 𑀯𑀢𑁆𑀣𑀽𑀦𑀺 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁 𑀲𑀢𑁆𑀢𑀦𑁆𑀦𑀁 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀽𑀦𑀁 𑀧𑀼𑀭𑁂𑀚𑀸𑀢𑀯𑀲𑁂𑀦𑁂𑀢𑀺 𑀘 𑀢𑀺𑀯𑀺𑀥𑁄 𑀳𑁄𑀢𑀺 𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀧𑀘𑁆𑀘𑀬𑁄.
-
-34\. 𑀲𑀳𑀚𑀸𑀢𑀁 𑀧𑀼𑀭𑁂𑀚𑀸𑀢𑀁, 𑀧𑀘𑁆𑀙𑀸𑀚𑀸𑀢𑀜𑁆𑀘 𑀲𑀩𑁆𑀩𑀣𑀸.
-
-𑀓𑀩𑀴𑀻𑀓𑀸𑀭𑁄 𑀆𑀳𑀸𑀭𑁄, 𑀭𑀽𑀧𑀚𑀻𑀯𑀺𑀢𑀫𑀺𑀘𑁆𑀘𑀬𑀦𑁆𑀢𑀺. –
-
-𑀧𑀜𑁆𑀘𑀯𑀺𑀥𑁄 𑀳𑁄𑀢𑀺 𑀅𑀢𑁆𑀣𑀺𑀧𑀘𑁆𑀘𑀬𑁄 𑀅𑀯𑀺𑀕𑀢𑀧𑀘𑁆𑀘𑀬𑁄 𑀘.
-
-35\. 𑀆𑀭𑀫𑁆𑀫𑀡𑀽𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑀓𑀫𑁆𑀫𑀢𑁆𑀣𑀺𑀧𑀘𑁆𑀘𑀬𑁂𑀲𑀼 𑀘 𑀲𑀩𑁆𑀩𑁂𑀧𑀺 𑀧𑀘𑁆𑀘𑀬𑀸 𑀲𑀫𑁄𑀥𑀸𑀦𑀁 𑀕𑀘𑁆𑀙𑀦𑁆𑀢𑀺.
-
-36\. 𑀲𑀳𑀚𑀸𑀢𑀭𑀽𑀧𑀦𑁆𑀢𑀺 𑀧𑀦𑁂𑀢𑁆𑀣 𑀲𑀩𑁆𑀩𑀢𑁆𑀣𑀸𑀧𑀺 𑀧𑀯𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀁, 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀁 𑀓𑀝𑀢𑁆𑀢𑀸𑀭𑀽𑀧𑀸𑀦𑀜𑁆𑀘 𑀯𑀲𑁂𑀦 𑀤𑀼𑀯𑀺𑀥𑀁 𑀳𑁄𑀢𑀻𑀢𑀺 𑀯𑁂𑀤𑀺𑀢𑀩𑁆𑀩𑀁.
-
-37\. 𑀇𑀢𑀺 𑀢𑁂𑀓𑀸𑀮𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸, 𑀓𑀸𑀮𑀫𑀼𑀢𑁆𑀢𑀸 𑀘 𑀲𑀫𑁆𑀪𑀯𑀸.
-
-𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀜𑁆𑀘 𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀘, 𑀲𑀗𑁆𑀔𑀢𑀸𑀲𑀗𑁆𑀔𑀢𑀸 𑀢𑀣𑀸; 
-𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀁, 𑀯𑀲𑁂𑀦 𑀢𑀺𑀯𑀺𑀥𑀸 𑀞𑀺𑀢𑀸; 
-𑀧𑀘𑁆𑀘𑀬𑀸 𑀦𑀸𑀫 𑀧𑀝𑁆𑀞𑀸𑀦𑁂, 𑀘𑀢𑀼𑀯𑀻𑀲𑀢𑀺 𑀲𑀩𑁆𑀩𑀣𑀸.
-
-38\. 𑀢𑀢𑁆𑀣 𑀭𑀽𑀧𑀥𑀫𑁆𑀫𑀸 𑀭𑀽𑀧𑀓𑁆𑀔𑀦𑁆𑀥𑁄𑀯, 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀲𑀗𑁆𑀔𑀸𑀢𑀸 𑀘𑀢𑁆𑀢𑀸𑀭𑁄 𑀅𑀭𑀽𑀧𑀺𑀦𑁄 𑀔𑀦𑁆𑀥𑀸, 𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀜𑁆𑀘𑁂𑀢𑀺 𑀧𑀜𑁆𑀘𑀯𑀺𑀥𑀫𑁆𑀧𑀺 𑀅𑀭𑀽𑀧𑀦𑁆𑀢𑀺 𑀘 𑀦𑀸𑀫𑀦𑁆𑀢𑀺 𑀘 𑀧𑀯𑀼𑀘𑁆𑀘𑀢𑀺.
-
-#### 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀪𑁂𑀤𑁄
-
-39\. 𑀢𑀢𑁄 𑀅𑀯𑀲𑁂𑀲𑀸 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺 𑀧𑀦 𑀧𑀜𑁆𑀜𑀸𑀧𑀺𑀬𑀢𑁆𑀢𑀸 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺, 𑀧𑀜𑁆𑀜𑀸𑀧𑀦𑀢𑁄 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀻𑀢𑀺 𑀘 𑀤𑀼𑀯𑀺𑀥𑀸 𑀳𑁄𑀢𑀺.
-
-40\. 𑀓𑀣𑀁? 𑀢𑀁𑀢𑀁𑀪𑀽𑀢𑀯𑀺𑀧𑀭𑀺𑀡𑀸𑀫𑀸𑀓𑀸𑀭𑀫𑀼𑀧𑀸𑀤𑀸𑀬 𑀢𑀣𑀸 𑀢𑀣𑀸 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀸 𑀪𑀽𑀫𑀺𑀧𑀩𑁆𑀩𑀢𑀸𑀤𑀺𑀓𑀸, 𑀲𑀫𑁆𑀪𑀸𑀭𑀲𑀦𑁆𑀦𑀺𑀯𑁂𑀲𑀸𑀓𑀸𑀭𑀫𑀼𑀧𑀸𑀤𑀸𑀬 𑀕𑁂𑀳𑀭𑀣𑀲𑀓𑀝𑀸𑀤𑀺𑀓𑀸, 𑀔𑀦𑁆𑀥𑀧𑀜𑁆𑀘𑀓𑀫𑀼𑀧𑀸𑀤𑀸𑀬 𑀧𑀼𑀭𑀺𑀲𑀧𑀼𑀕𑁆𑀕𑀮𑀸𑀤𑀺𑀓𑀸, 𑀘𑀦𑁆𑀤𑀸𑀯𑀝𑁆𑀝𑀦𑀸𑀤𑀺𑀓𑀫𑀼𑀧𑀸𑀤𑀸𑀬 𑀤𑀺𑀲𑀸𑀓𑀸𑀮𑀸𑀤𑀺𑀓𑀸, 𑀅𑀲𑀫𑁆𑀨𑀼𑀝𑁆𑀞𑀸𑀓𑀸𑀭𑀫𑀼𑀧𑀸𑀤𑀸𑀬 𑀓𑀽𑀧𑀕𑀼𑀳𑀸𑀤𑀺𑀓𑀸, 𑀢𑀁𑀢𑀁𑀪𑀽𑀢𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀪𑀸𑀯𑀦𑀸𑀯𑀺𑀲𑁂𑀲𑀜𑁆𑀘 𑀉𑀧𑀸𑀤𑀸𑀬 𑀓𑀲𑀺𑀡𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀸𑀤𑀺𑀓𑀸 𑀘𑁂𑀢𑀺 𑀏𑀯𑀫𑀸𑀤𑀺𑀧𑁆𑀧𑀪𑁂𑀤𑀸 𑀧𑀦 𑀧𑀭𑀫𑀢𑁆𑀣𑀢𑁄 𑀅𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀸𑀧𑀺 𑀅𑀢𑁆𑀣𑀘𑁆𑀙𑀸𑀬𑀸𑀓𑀸𑀭𑁂𑀦 𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀸𑀦𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀪𑀽𑀢𑀸 𑀢𑀁 𑀢𑀁 𑀉𑀧𑀸𑀤𑀸𑀬 𑀉𑀧𑀦𑀺𑀥𑀸𑀬 𑀓𑀸𑀭𑀡𑀁 𑀓𑀢𑁆𑀯𑀸 𑀢𑀣𑀸 𑀢𑀣𑀸 𑀧𑀭𑀺𑀓𑀧𑁆𑀧𑀺𑀬𑀫𑀸𑀦𑀸 𑀲𑀗𑁆𑀔𑀸𑀬𑀢𑀺 𑀲𑀫𑀜𑁆𑀜𑀸𑀬𑀢𑀺 𑀯𑁄𑀳𑀭𑀻𑀬𑀢𑀺 𑀧𑀜𑁆𑀜𑀸𑀧𑀻𑀬𑀢𑀻𑀢𑀺 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀻𑀢𑀺 𑀧𑀯𑀼𑀘𑁆𑀘𑀢𑀺. 𑀅𑀬𑀁 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺 𑀧𑀜𑁆𑀜𑀸𑀧𑀺𑀬𑀢𑁆𑀢𑀸 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺 𑀦𑀸𑀫.
-
-41\. 𑀧𑀜𑁆𑀜𑀸𑀧𑀦𑀢𑁄 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺 𑀧𑀦 𑀦𑀸𑀫𑀦𑀸𑀫𑀓𑀫𑁆𑀫𑀸𑀤𑀺𑀦𑀸𑀫𑁂𑀦 𑀧𑀭𑀺𑀤𑀻𑀧𑀺𑀢𑀸, 𑀲𑀸 𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺 𑀅𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺, 𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑁂𑀦 𑀅𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺, 𑀅𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑁂𑀦 𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺, 𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑁂𑀦 𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺, 𑀅𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑁂𑀦 𑀅𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺 𑀘𑁂𑀢𑀺 𑀙𑀩𑁆𑀩𑀺𑀥𑀸 𑀳𑁄𑀢𑀺.
-
-42\. 𑀢𑀢𑁆𑀣 𑀬𑀤𑀸 𑀧𑀦 𑀧𑀭𑀫𑀢𑁆𑀣𑀢𑁄 𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀁 𑀭𑀽𑀧𑀯𑁂𑀤𑀦𑀸𑀤𑀺𑀁 𑀏𑀢𑀸𑀬 𑀧𑀜𑁆𑀜𑀸𑀧𑁂𑀦𑁆𑀢𑀺, 𑀢𑀤𑀸𑀬𑀁 𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺. 𑀬𑀤𑀸 𑀧𑀦 𑀧𑀭𑀫𑀢𑁆𑀣𑀢𑁄 𑀅𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀁 𑀪𑀽𑀫𑀺𑀧𑀩𑁆𑀩𑀢𑀸𑀤𑀺𑀁 𑀏𑀢𑀸𑀬 𑀧𑀜𑁆𑀜𑀸𑀧𑁂𑀦𑁆𑀢𑀺, 𑀢𑀤𑀸𑀬𑀁 𑀅𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀻𑀢𑀺 𑀧𑀯𑀼𑀘𑁆𑀘𑀢𑀺. 𑀉𑀪𑀺𑀦𑁆𑀦𑀁 𑀧𑀦 𑀯𑁄𑀫𑀺𑀲𑁆𑀲𑀓𑀯𑀲𑁂𑀦 𑀲𑁂𑀲𑀸 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁 𑀙𑀴𑀪𑀺𑀜𑁆𑀜𑁄, 𑀇𑀢𑁆𑀣𑀺𑀲𑀤𑁆𑀤𑁄, 𑀘𑀓𑁆𑀔𑀼𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀁, 𑀭𑀸𑀚𑀧𑀼𑀢𑁆𑀢𑁄𑀢𑀺 𑀘 𑀯𑁂𑀤𑀺𑀢𑀩𑁆𑀩𑀸.
-
-43\. 𑀯𑀘𑀻𑀖𑁄𑀲𑀸𑀦𑀼𑀲𑀸𑀭𑁂𑀦, 𑀲𑁄𑀢𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀯𑀻𑀣𑀺𑀬𑀸.
-
-𑀧𑀯𑀢𑁆𑀣𑀸𑀦𑀦𑁆𑀢𑀭𑀼𑀧𑁆𑀧𑀦𑁆𑀦-𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀲𑁆𑀲 𑀕𑁄𑀘𑀭𑀸.
-
-𑀅𑀢𑁆𑀣𑀸 𑀬𑀲𑁆𑀲𑀸𑀦𑀼𑀲𑀸𑀭𑁂𑀦, 𑀯𑀺𑀜𑁆𑀜𑀸𑀬𑀦𑁆𑀢𑀺 𑀢𑀢𑁄 𑀧𑀭𑀁; 
-𑀲𑀸𑀬𑀁 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸, 𑀮𑁄𑀓𑀲𑀗𑁆𑀓𑁂𑀢𑀦𑀺𑀫𑁆𑀫𑀺𑀢𑀸.
-
-*𑀇𑀢𑀺 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀢𑁆𑀣𑀲𑀗𑁆𑀕𑀳𑁂 𑀧𑀘𑁆𑀘𑀬𑀲𑀗𑁆𑀕𑀳𑀯𑀺𑀪𑀸𑀕𑁄 𑀦𑀸𑀫*
-
-*𑀅𑀝𑁆𑀞𑀫𑁄 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁄.*
 </TabItem>
 <TabItem label="Interlinear">
 1.1 Yesaṁ saṅkhatadhammānaṁ, ye dhammā paccayā yathā.  
@@ -708,7 +318,241 @@ contingent coarising | thus | posits | great sage
 
 Thus the great sage established this continuous, beginningless round of the three planes  
 as contingent coarising.
+</TabItem>
+</Tabs>
 
+### 8.2 `Paṭṭhānanayo` — Method of Causal Relations (`24` `Paccaya`s)
+
+#### Six Directional Modes of the 24 Contingent Relations (`Paṭṭhānanaya`)
+
+```mermaid
+classDiagram
+namespace directional["Six Modes Relating Cause (Paccaya) to Causally Arisen (Paccayuppanna)"] {
+  class n2n["Nāma → Nāma (6 Relations)"] {
+    Anantara (Proximity)
+    Samanantara (Contiguity)
+    Natthi (Absence)
+    Vigata (Disappearance)
+    Āsevana (Repetition)
+    Sampayutta (Association)
+  }
+  class n2nr["Nāma → Nāmarūpa (5 Relations)"] {
+    Hetu (Root)
+    Jhāna (Mental Disposition)
+    Magga (Path)
+    Kamma (Action)
+    Vipāka (Result)
+  }
+  class n2r["Nāma → Rūpa (1 Relation)"] {
+    Pacchājāta (Post-nascence)
+  }
+  class r2n["Rūpa → Nāma (1 Relation)"] {
+    Purejāta (Pre-nascence)
+  }
+  class p2n["Paññatti / Nāmarūpa → Nāma (2 Relations)"] {
+    Ārammaṇa (Object)
+    Upanissaya (Decisive Support)
+  }
+  class nr2nr["Nāmarūpa → Nāmarūpa (9 Relations)"] {
+    Adhipati (Predominance)
+    Sahajāta (Conascence)
+    Aññamañña (Mutuality)
+    Nissaya (Support)
+    Āhāra (Nutriment)
+    Indriya (Faculty)
+    Vippayutta (Dissociation)
+    Atthi (Presence)
+    Avigata (Non-disappearance)
+  }
+}
+
+n2n ..> n2nr : mental sequence feeds kamma
+r2n ..> n2r : physical base & mental sustenance
+p2n ..> nr2nr : object & decisive support
+```
+
+#### Master Table of the 24 `Paṭṭhāna` Causes & Four-Cause Synthesis
+
+All 24 causes ultimately converge into **four overarching causes**: `ārammaṇa` (object), `upanissaya` (decisive support), `kamma` (action), and `atthi` (presence):
+
+| # & `Paccaya` (Cause) | Directional Mode (`6`) | Synthesis (`4`) | Core Causal Mechanism |
+| :--- | :--- | :--- | :--- |
+| 1. `Hetu` (Root) | `Nāma → Nāmarūpa` | `Atthi` | 6 roots establish firmness in associated minds & mind-born form |
+| 2. `Ārammaṇa` (Object) | `Paññatti/Nāmarūpa → Nāma` | **`Ārammaṇa`** | Any `dhamma` or concept serves as object for mind & mental factors |
+| 3. `Adhipati` (Predominance) | `Nāmarūpa → Nāmarūpa` | `Ārammaṇa` / `Atthi` | Weighty object or 4fold conascent predominance (`chanda`, `viriya`, `citta`, `vīmaṃsā`) |
+| 4–5. `Anantara` & `Samanantara` | `Nāma → Nāma` | `Upanissaya` | Immediately ceased mind brings forth the next arising mind without gap |
+| 6. `Sahajāta` (Conascence) | `Nāmarūpa → Nāmarūpa` | `Atthi` | Simultaneous arising & support (mind-factors, `mahābhūta`s, relinking heart-base) |
+| 7. `Aññamañña` (Mutuality) | `Nāmarūpa → Nāmarūpa` | `Atthi` | Reciprocal simultaneous support (like a tripod's three legs) |
+| 8. `Nissaya` (Support) | `Nāmarūpa → Nāmarūpa` | `Atthi` | Foundation via conascence or 6 prenascent physical bases |
+| 9. `Upanissaya` (Decisive Support) | `Paññatti/Nāmarūpa → Nāma` | **`Upanissaya`** | Object, proximity, or manifold natural decisive support (`pakatūpanissaya`) |
+| 10. `Purejāta` (Pre-nascence) | `Rūpa → Nāma` | `Atthi` | 6 physical bases & 5 present sense objects preceding mind |
+| 11. `Pacchājāta` (Post-nascence) | `Nāma → Rūpa` | `Atthi` | Later mental states sustain earlier-arisen physical body |
+| 12. `Āsevana` (Repetition) | `Nāma → Nāma` | `Upanissaya` | Preceding `javana` reinforces subsequent `javana` of same class |
+| 13. `Kamma` (Action) | `Nāma → Nāmarūpa` | **`Kamma`** / `Atthi` | Conascent `cetanā` or asynchronous past `cetanā` producing `vipāka` |
+| 14. `Vipāka` (Result) | `Nāma → Nāmarūpa` | `Atthi` | Passive resultant `khandha`s supporting one another & conascent `rūpa` |
+| 15. `Āhāra` (Nutriment) | `Nāmarūpa → Nāmarūpa` | `Atthi` | Edible `āhāra` to body + 3 non-form `āhāra`s to conascent mind-and-form |
+| 16. `Indriya` (Faculty) | `Nāmarūpa → Nāmarūpa` | `Atthi` | 5 sensitivities, `rūpa` life faculty, and non-form `indriya`s |
+| 17. `Jhāna` (Mental Disposition) | `Nāma → Nāmarūpa` | `Atthi` | 7 `jhāna` factors closely examining the object |
+| 18. `Magga` (Path) | `Nāma → Nāmarūpa` | `Atthi` | 12 path factors directing mind to destinies or `nibbāna` |
+| 19. `Sampayutta` (Association) | `Nāma → Nāma` | `Atthi` | Mind & `cetasika`s sharing single arising, ceasing, base, and object |
+| 20. `Vippayutta` (Dissociation) | `Nāmarūpa → Nāmarūpa` | `Atthi` | Mind & form relating without blending (conascent, postnascent, prenascent) |
+| 21 & 24. `Atthi` & `Avigata` | `Nāmarūpa → Nāmarūpa` | **`Atthi`** | Fivefold: conascence, prenascence, postnascence, edible `āhāra`, `rūpa` life |
+| 22–23. `Natthi` & `Vigata` | `Nāma → Nāma` | `Upanissaya` | Absence/disappearance of prior mind grants room for the next |
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+#### `Paṭṭhānanayo` (Method of Causal Relations)
+
+The twenty-four `paccaya`s—root, object, predominance, proximity, contiguity, conascence, mutuality, support, decisive-support, prenascence, postnascence, repetition, `kamma`, result, `āhāra`, `indriya`, mental-disposition, `magga`, association, dissociation, presence, absence, disappearance, and non-disappearance—relate mind, form, and `paññatti`s across **six directional modes**:
+
+| Directional Mode (`6`) | Count | Specific `Paccaya`s & Mechanisms |
+| :--- | :---: | :--- |
+| 1. `Nāma → Nāma` (Mind to mind) | **6** | Proximity, contiguity, absence, disappearance (just-ceased mind); repetition (preceding `javana`); association (conascent mind & factors) |
+| 2. `Nāma → Nāmarūpa` (Mind to mind-and-form) | **5** | Root, mental-disposition, `magga` (to conascent mind-and-form); `kamma` (conascent & asynchronous `cetanā`); result (`vipāka` `khandha`s) |
+| 3. `Nāma → Rūpa` (Mind to form) | **1** | Postnascence (postnascent mind & factors to prenascent body) |
+| 4. `Rūpa → Nāma` (Form to mind) | **1** | Prenascence (6 bases to 7 `viññāṇa` `dhātu`s; 5 objects to 5-sense processes) |
+| 5. `Paññatti / Nāmarūpa → Nāma` | **2** | Object (6fold) & decisive support (object, proximity, natural decisive support — passion, `saddhā`, pleasure, pain, person, food, climate, lodging, `kamma`) |
+| 6. `Nāmarūpa → Nāmarūpa` | **9** | Predominance (2fold), conascence (3fold), mutuality (3fold), support (3fold), `āhāra` (2fold), `indriya` (3fold), dissociation (3fold), presence (5fold), non-disappearance (5fold) |
+
+Here, "conascent `rūpa`s" is twofold: mind-originated `rūpa`s during ongoing occurrence and action-born `rūpa`s at reconnection. `Rūpa` `dhamma`s are the `rūpa` `khandha`; the four non-form `khandha`s together with `nibbāna` are called non-form and mind-`dhamma`.
+
+> Conascence, prenascence, postnascence in every way, edible `āhāra`, and `rūpa` life—presence cause and non-disappearance cause are fivefold.  
+> And all causes converge in the causes of object, decisive support, action, and presence.  
+> Thus `dhamma`s belonging to the three times and those free from time, internal and external, `saṅkhata` and `asaṅkhata`, stand in three ways by way of `paññatti`s, mind-`dhamma`s, and `rūpa`: in the Paṭṭhāna there are twenty-four in all.
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### Paṭṭhānanayo
+
+14\. Hetupaccayo ārammaṇapaccayo adhipatipaccayo anantarapaccayo samanantarapaccayo sahajātapaccayo aññamaññapaccayo nissayapaccayo upanissayapaccayo purejātapaccayo pacchājātapaccayo āsevanapaccayo kammapaccayo vipākapaccayo āhārapaccayo indriyapaccayo jhānapaccayo maggapaccayo sampayuttapaccayo vippayuttapaccayo atthipaccayo natthipaccayo vigatapaccayo avigatapaccayoti ayamettha **paṭṭhānanayo**.
+
+15\. Chadhā nāmaṃ tu nāmassa, pañcadhā nāmarūpinaṃ.
+
+Ekadhā puna rūpassa, rūpaṃ nāmassa cekadhā.
+
+Paññattināmarūpāni, nāmassa duvidhā dvayaṃ; 
+Dvayassa navadhā ceti, chabbidhā paccayā kathaṃ.
+
+16\. Anantaraniruddhā cittacetasikā dhammā paṭuppannānaṃ cittacetasikānaṃ dhammānaṃ anantarasamanantaranatthivigatavasena, purimāni javanāni pacchimānaṃ javanānaṃ āsevanavasena, sahajātā cittacetasikā dhammā aññamaññaṃ sampayuttavaseneti ca **chadhā nāmaṃ nāmassa** paccayo hoti.
+
+17\. Hetujhānaṅgamaggaṅgāni sahajātānaṃ nāmarūpānaṃ hetādivasena, sahajātā cetanā sahajātānaṃ nāmarūpānaṃ, nānākkhaṇikā cetanā kammābhinibbattānaṃ nāmarūpānaṃ kammavasena, vipākakkhandhā aññamaññaṃ sahajātānaṃ rūpānaṃ vipākavaseneti ca **pañcadhā nāmaṃ nāmarūpānaṃ** paccayo hoti.
+
+18\. Pacchājātā cittacetasikā dhammā purejātassa imassa kāyassa pacchājātavaseneti **ekadhāva nāmaṃ rūpassa** paccayo hoti.
+
+19\. Cha vatthūni pavattiyaṃ sattannaṃ viññāṇadhātūnaṃ pañcārammaṇāni ca pañcaviññāṇavīthiyā purejātavaseneti **ekadhāva rūpaṃ nāmassa** paccayo hoti.
+
+20\. Ārammaṇavasena upanissayavaseneti ca **duvidhā paññattināmarūpāni nāmasseva** paccayā honti.
+
+21\. Tattha rūpādivasena chabbidhaṃ hoti ārammaṇaṃ.
+
+22\. Upanissayo pana tividho hoti – ārammaṇūpanissayo anantarūpanissayo pakatūpanissayo ceti.
+
+23\. Tattha ārammaṇameva garukataṃ ārammaṇūpanissayo.
+
+24\. Anantaraniruddhā cittacetasikā dhammā anantarūpanissayo.
+
+25\. Rāgādayo pana dhammā saddhādayo ca sukhaṃ dukkhaṃ puggalo bhojanaṃ utusenāsanañca yathārahaṃ ajjhattañca bahiddhā ca kusalādidhammānaṃ, kammaṃ vipākānanti ca bahudhā hoti pakatūpanissayo.
+
+26\. Adhipatisahajātaaññamaññanissayaāhāraindriyavippayuttaatthiavigatavaseneti yathārahaṃ **navadhā nāmarūpāni nāmarūpānaṃ** paccayā bhavanti.
+
+27\. Tattha garukatamārammaṇaṃ ārammaṇādhipativasena nāmānaṃ, sahajātādhipati catubbidhopi sahajātavasena sahajātānaṃ nāmarūpānanti ca duvidho hoti adhipatipaccayo.
+
+28\. Cittacetasikā dhammā aññamaññaṃ sahajātarūpānañca, mahābhūtā aññamaññaṃ upādārūpānañca, paṭisandhikkhaṇe vatthuvipākā aññamaññanti ca tividho hoti sahajātapaccayo.
+
+29\. Cittacetasikā dhammā aññamaññaṃ, mahābhūtā aññamaññaṃ, paṭisandhikkhaṇe vatthuvipākā aññamaññanti ca tividho hoti aññamaññapaccayo.
+
+30\. Cittacetasikā dhammā aññamaññaṃ sahajātarūpānañca, mahābhūtā aññamaññaṃ upādārūpānañca, cha vatthūni sattannaṃ viññāṇadhātūnanti ca tividho hoti nissayapaccayo.
+
+31\. Kabaḷīkāro āhāro imassa kāyassa, arūpino āhārā sahajātānaṃ nāmarūpānanti ca duvidho hoti āhārapaccayo.
+
+32\. Pañca pasādā pañcannaṃ viññāṇānaṃ, rūpajīvitindriyaṃ upādinnarūpānaṃ, arūpino indriyā sahajātānaṃ nāmarūpānanti ca tividho hoti indriyapaccayo.
+
+33\. Okkantikkhaṇe vatthu vipākānaṃ, cittacetasikā dhammā sahajātarūpānaṃ sahajātavasena, pacchājātā cittacetasikā dhammā purejātassa imassa kāyassa pacchājātavasena cha vatthūni pavattiyaṃ sattannaṃ viññāṇadhātūnaṃ purejātavaseneti ca tividho hoti vippayuttapaccayo.
+
+34\. Sahajātaṃ purejātaṃ, pacchājātañca sabbathā.
+
+Kabaḷīkāro āhāro, rūpajīvitamiccayanti. –
+
+Pañcavidho hoti atthipaccayo avigatapaccayo ca.
+
+35\. Ārammaṇūpanissayakammatthipaccayesu ca sabbepi paccayā samodhānaṃ gacchanti.
+
+36\. Sahajātarūpanti panettha sabbatthāpi pavatte cittasamuṭṭhānānaṃ, paṭisandhiyaṃ kaṭattārūpānañca vasena duvidhaṃ hotīti veditabbaṃ.
+
+37\. Iti tekālikā dhammā, kālamuttā ca sambhavā.
+
+Ajjhattañca bahiddhā ca, saṅkhatāsaṅkhatā tathā; 
+Paññattināmarūpānaṃ, vasena tividhā ṭhitā; 
+Paccayā nāma paṭṭhāne, catuvīsati sabbathā.
+
+38\. Tattha rūpadhammā rūpakkhandhova, cittacetasikasaṅkhātā cattāro arūpino khandhā, nibbānañceti pañcavidhampi arūpanti ca nāmanti ca pavuccati.
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 𑀧𑀝𑁆𑀞𑀸𑀦𑀦𑀬𑁄
+
+14\. 𑀳𑁂𑀢𑀼𑀧𑀘𑁆𑀘𑀬𑁄 𑀆𑀭𑀫𑁆𑀫𑀡𑀧𑀘𑁆𑀘𑀬𑁄 𑀅𑀥𑀺𑀧𑀢𑀺𑀧𑀘𑁆𑀘𑀬𑁄 𑀅𑀦𑀦𑁆𑀢𑀭𑀧𑀘𑁆𑀘𑀬𑁄 𑀲𑀫𑀦𑀦𑁆𑀢𑀭𑀧𑀘𑁆𑀘𑀬𑁄 𑀲𑀳𑀚𑀸𑀢𑀧𑀘𑁆𑀘𑀬𑁄 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀧𑀘𑁆𑀘𑀬𑁄 𑀦𑀺𑀲𑁆𑀲𑀬𑀧𑀘𑁆𑀘𑀬𑁄 𑀉𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑀧𑀘𑁆𑀘𑀬𑁄 𑀧𑀼𑀭𑁂𑀚𑀸𑀢𑀧𑀘𑁆𑀘𑀬𑁄 𑀧𑀘𑁆𑀙𑀸𑀚𑀸𑀢𑀧𑀘𑁆𑀘𑀬𑁄 𑀆𑀲𑁂𑀯𑀦𑀧𑀘𑁆𑀘𑀬𑁄 𑀓𑀫𑁆𑀫𑀧𑀘𑁆𑀘𑀬𑁄 𑀯𑀺𑀧𑀸𑀓𑀧𑀘𑁆𑀘𑀬𑁄 𑀆𑀳𑀸𑀭𑀧𑀘𑁆𑀘𑀬𑁄 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀧𑀘𑁆𑀘𑀬𑁄 𑀛𑀸𑀦𑀧𑀘𑁆𑀘𑀬𑁄 𑀫𑀕𑁆𑀕𑀧𑀘𑁆𑀘𑀬𑁄 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀧𑀘𑁆𑀘𑀬𑁄 𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀧𑀘𑁆𑀘𑀬𑁄 𑀅𑀢𑁆𑀣𑀺𑀧𑀘𑁆𑀘𑀬𑁄 𑀦𑀢𑁆𑀣𑀺𑀧𑀘𑁆𑀘𑀬𑁄 𑀯𑀺𑀕𑀢𑀧𑀘𑁆𑀘𑀬𑁄 𑀅𑀯𑀺𑀕𑀢𑀧𑀘𑁆𑀘𑀬𑁄𑀢𑀺 𑀅𑀬𑀫𑁂𑀢𑁆𑀣 **𑀧𑀝𑁆𑀞𑀸𑀦𑀦𑀬𑁄**.
+
+15\. 𑀙𑀥𑀸 𑀦𑀸𑀫𑀁 𑀢𑀼 𑀦𑀸𑀫𑀲𑁆𑀲, 𑀧𑀜𑁆𑀘𑀥𑀸 𑀦𑀸𑀫𑀭𑀽𑀧𑀺𑀦𑀁.
+
+𑀏𑀓𑀥𑀸 𑀧𑀼𑀦 𑀭𑀽𑀧𑀲𑁆𑀲, 𑀭𑀽𑀧𑀁 𑀦𑀸𑀫𑀲𑁆𑀲 𑀘𑁂𑀓𑀥𑀸.
+
+𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀺, 𑀦𑀸𑀫𑀲𑁆𑀲 𑀤𑀼𑀯𑀺𑀥𑀸 𑀤𑁆𑀯𑀬𑀁; 
+𑀤𑁆𑀯𑀬𑀲𑁆𑀲 𑀦𑀯𑀥𑀸 𑀘𑁂𑀢𑀺, 𑀙𑀩𑁆𑀩𑀺𑀥𑀸 𑀧𑀘𑁆𑀘𑀬𑀸 𑀓𑀣𑀁.
+
+16\. 𑀅𑀦𑀦𑁆𑀢𑀭𑀦𑀺𑀭𑀼𑀤𑁆𑀥𑀸 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸 𑀧𑀝𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀦𑀁 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸𑀦𑀁 𑀥𑀫𑁆𑀫𑀸𑀦𑀁 𑀅𑀦𑀦𑁆𑀢𑀭𑀲𑀫𑀦𑀦𑁆𑀢𑀭𑀦𑀢𑁆𑀣𑀺𑀯𑀺𑀕𑀢𑀯𑀲𑁂𑀦, 𑀧𑀼𑀭𑀺𑀫𑀸𑀦𑀺 𑀚𑀯𑀦𑀸𑀦𑀺 𑀧𑀘𑁆𑀙𑀺𑀫𑀸𑀦𑀁 𑀚𑀯𑀦𑀸𑀦𑀁 𑀆𑀲𑁂𑀯𑀦𑀯𑀲𑁂𑀦, 𑀲𑀳𑀚𑀸𑀢𑀸 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀯𑀲𑁂𑀦𑁂𑀢𑀺 𑀘 **𑀙𑀥𑀸 𑀦𑀸𑀫𑀁 𑀦𑀸𑀫𑀲𑁆𑀲** 𑀧𑀘𑁆𑀘𑀬𑁄 𑀳𑁄𑀢𑀺.
+
+17\. 𑀳𑁂𑀢𑀼𑀛𑀸𑀦𑀗𑁆𑀕𑀫𑀕𑁆𑀕𑀗𑁆𑀕𑀸𑀦𑀺 𑀲𑀳𑀚𑀸𑀢𑀸𑀦𑀁 𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀁 𑀳𑁂𑀢𑀸𑀤𑀺𑀯𑀲𑁂𑀦, 𑀲𑀳𑀚𑀸𑀢𑀸 𑀘𑁂𑀢𑀦𑀸 𑀲𑀳𑀚𑀸𑀢𑀸𑀦𑀁 𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀁, 𑀦𑀸𑀦𑀸𑀓𑁆𑀔𑀡𑀺𑀓𑀸 𑀘𑁂𑀢𑀦𑀸 𑀓𑀫𑁆𑀫𑀸𑀪𑀺𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀸𑀦𑀁 𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀁 𑀓𑀫𑁆𑀫𑀯𑀲𑁂𑀦, 𑀯𑀺𑀧𑀸𑀓𑀓𑁆𑀔𑀦𑁆𑀥𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁 𑀲𑀳𑀚𑀸𑀢𑀸𑀦𑀁 𑀭𑀽𑀧𑀸𑀦𑀁 𑀯𑀺𑀧𑀸𑀓𑀯𑀲𑁂𑀦𑁂𑀢𑀺 𑀘 **𑀧𑀜𑁆𑀘𑀥𑀸 𑀦𑀸𑀫𑀁 𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀁** 𑀧𑀘𑁆𑀘𑀬𑁄 𑀳𑁄𑀢𑀺.
+
+18\. 𑀧𑀘𑁆𑀙𑀸𑀚𑀸𑀢𑀸 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸 𑀧𑀼𑀭𑁂𑀚𑀸𑀢𑀲𑁆𑀲 𑀇𑀫𑀲𑁆𑀲 𑀓𑀸𑀬𑀲𑁆𑀲 𑀧𑀘𑁆𑀙𑀸𑀚𑀸𑀢𑀯𑀲𑁂𑀦𑁂𑀢𑀺 **𑀏𑀓𑀥𑀸𑀯 𑀦𑀸𑀫𑀁 𑀭𑀽𑀧𑀲𑁆𑀲** 𑀧𑀘𑁆𑀘𑀬𑁄 𑀳𑁄𑀢𑀺.
+
+19\. 𑀙 𑀯𑀢𑁆𑀣𑀽𑀦𑀺 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁 𑀲𑀢𑁆𑀢𑀦𑁆𑀦𑀁 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀽𑀦𑀁 𑀧𑀜𑁆𑀘𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀦𑀺 𑀘 𑀧𑀜𑁆𑀘𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀯𑀻𑀣𑀺𑀬𑀸 𑀧𑀼𑀭𑁂𑀚𑀸𑀢𑀯𑀲𑁂𑀦𑁂𑀢𑀺 **𑀏𑀓𑀥𑀸𑀯 𑀭𑀽𑀧𑀁 𑀦𑀸𑀫𑀲𑁆𑀲** 𑀧𑀘𑁆𑀘𑀬𑁄 𑀳𑁄𑀢𑀺.
+
+20\. 𑀆𑀭𑀫𑁆𑀫𑀡𑀯𑀲𑁂𑀦 𑀉𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑀯𑀲𑁂𑀦𑁂𑀢𑀺 𑀘 **𑀤𑀼𑀯𑀺𑀥𑀸 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀺 𑀦𑀸𑀫𑀲𑁆𑀲𑁂𑀯** 𑀧𑀘𑁆𑀘𑀬𑀸 𑀳𑁄𑀦𑁆𑀢𑀺.
+
+21\. 𑀢𑀢𑁆𑀣 𑀭𑀽𑀧𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀙𑀩𑁆𑀩𑀺𑀥𑀁 𑀳𑁄𑀢𑀺 𑀆𑀭𑀫𑁆𑀫𑀡𑀁.
+
+22\. 𑀉𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑁄 𑀧𑀦 𑀢𑀺𑀯𑀺𑀥𑁄 𑀳𑁄𑀢𑀺 – 𑀆𑀭𑀫𑁆𑀫𑀡𑀽𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑁄 𑀅𑀦𑀦𑁆𑀢𑀭𑀽𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑁄 𑀧𑀓𑀢𑀽𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑁄 𑀘𑁂𑀢𑀺.
+
+23\. 𑀢𑀢𑁆𑀣 𑀆𑀭𑀫𑁆𑀫𑀡𑀫𑁂𑀯 𑀕𑀭𑀼𑀓𑀢𑀁 𑀆𑀭𑀫𑁆𑀫𑀡𑀽𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑁄.
+
+24\. 𑀅𑀦𑀦𑁆𑀢𑀭𑀦𑀺𑀭𑀼𑀤𑁆𑀥𑀸 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸 𑀅𑀦𑀦𑁆𑀢𑀭𑀽𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑁄.
+
+25\. 𑀭𑀸𑀕𑀸𑀤𑀬𑁄 𑀧𑀦 𑀥𑀫𑁆𑀫𑀸 𑀲𑀤𑁆𑀥𑀸𑀤𑀬𑁄 𑀘 𑀲𑀼𑀔𑀁 𑀤𑀼𑀓𑁆𑀔𑀁 𑀧𑀼𑀕𑁆𑀕𑀮𑁄 𑀪𑁄𑀚𑀦𑀁 𑀉𑀢𑀼𑀲𑁂𑀦𑀸𑀲𑀦𑀜𑁆𑀘 𑀬𑀣𑀸𑀭𑀳𑀁 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀜𑁆𑀘 𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀘 𑀓𑀼𑀲𑀮𑀸𑀤𑀺𑀥𑀫𑁆𑀫𑀸𑀦𑀁, 𑀓𑀫𑁆𑀫𑀁 𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀦𑁆𑀢𑀺 𑀘 𑀩𑀳𑀼𑀥𑀸 𑀳𑁄𑀢𑀺 𑀧𑀓𑀢𑀽𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑁄.
+
+26\. 𑀅𑀥𑀺𑀧𑀢𑀺𑀲𑀳𑀚𑀸𑀢𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀦𑀺𑀲𑁆𑀲𑀬𑀆𑀳𑀸𑀭𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀅𑀢𑁆𑀣𑀺𑀅𑀯𑀺𑀕𑀢𑀯𑀲𑁂𑀦𑁂𑀢𑀺 𑀬𑀣𑀸𑀭𑀳𑀁 **𑀦𑀯𑀥𑀸 𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀺 𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀁** 𑀧𑀘𑁆𑀘𑀬𑀸 𑀪𑀯𑀦𑁆𑀢𑀺.
+
+27\. 𑀢𑀢𑁆𑀣 𑀕𑀭𑀼𑀓𑀢𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀁 𑀆𑀭𑀫𑁆𑀫𑀡𑀸𑀥𑀺𑀧𑀢𑀺𑀯𑀲𑁂𑀦 𑀦𑀸𑀫𑀸𑀦𑀁, 𑀲𑀳𑀚𑀸𑀢𑀸𑀥𑀺𑀧𑀢𑀺 𑀘𑀢𑀼𑀩𑁆𑀩𑀺𑀥𑁄𑀧𑀺 𑀲𑀳𑀚𑀸𑀢𑀯𑀲𑁂𑀦 𑀲𑀳𑀚𑀸𑀢𑀸𑀦𑀁 𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀦𑁆𑀢𑀺 𑀘 𑀤𑀼𑀯𑀺𑀥𑁄 𑀳𑁄𑀢𑀺 𑀅𑀥𑀺𑀧𑀢𑀺𑀧𑀘𑁆𑀘𑀬𑁄.
+
+28\. 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁 𑀲𑀳𑀚𑀸𑀢𑀭𑀽𑀧𑀸𑀦𑀜𑁆𑀘, 𑀫𑀳𑀸𑀪𑀽𑀢𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁 𑀉𑀧𑀸𑀤𑀸𑀭𑀽𑀧𑀸𑀦𑀜𑁆𑀘, 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑁆𑀔𑀡𑁂 𑀯𑀢𑁆𑀣𑀼𑀯𑀺𑀧𑀸𑀓𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀦𑁆𑀢𑀺 𑀘 𑀢𑀺𑀯𑀺𑀥𑁄 𑀳𑁄𑀢𑀺 𑀲𑀳𑀚𑀸𑀢𑀧𑀘𑁆𑀘𑀬𑁄.
+
+29\. 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁, 𑀫𑀳𑀸𑀪𑀽𑀢𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁, 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀓𑁆𑀔𑀡𑁂 𑀯𑀢𑁆𑀣𑀼𑀯𑀺𑀧𑀸𑀓𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀦𑁆𑀢𑀺 𑀘 𑀢𑀺𑀯𑀺𑀥𑁄 𑀳𑁄𑀢𑀺 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀧𑀘𑁆𑀘𑀬𑁄.
+
+30\. 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁 𑀲𑀳𑀚𑀸𑀢𑀭𑀽𑀧𑀸𑀦𑀜𑁆𑀘, 𑀫𑀳𑀸𑀪𑀽𑀢𑀸 𑀅𑀜𑁆𑀜𑀫𑀜𑁆𑀜𑀁 𑀉𑀧𑀸𑀤𑀸𑀭𑀽𑀧𑀸𑀦𑀜𑁆𑀘, 𑀙 𑀯𑀢𑁆𑀣𑀽𑀦𑀺 𑀲𑀢𑁆𑀢𑀦𑁆𑀦𑀁 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀽𑀦𑀦𑁆𑀢𑀺 𑀘 𑀢𑀺𑀯𑀺𑀥𑁄 𑀳𑁄𑀢𑀺 𑀦𑀺𑀲𑁆𑀲𑀬𑀧𑀘𑁆𑀘𑀬𑁄.
+
+31\. 𑀓𑀩𑀴𑀻𑀓𑀸𑀭𑁄 𑀆𑀳𑀸𑀭𑁄 𑀇𑀫𑀲𑁆𑀲 𑀓𑀸𑀬𑀲𑁆𑀲, 𑀅𑀭𑀽𑀧𑀺𑀦𑁄 𑀆𑀳𑀸𑀭𑀸 𑀲𑀳𑀚𑀸𑀢𑀸𑀦𑀁 𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀦𑁆𑀢𑀺 𑀘 𑀤𑀼𑀯𑀺𑀥𑁄 𑀳𑁄𑀢𑀺 𑀆𑀳𑀸𑀭𑀧𑀘𑁆𑀘𑀬𑁄.
+
+32\. 𑀧𑀜𑁆𑀘 𑀧𑀲𑀸𑀤𑀸 𑀧𑀜𑁆𑀘𑀦𑁆𑀦𑀁 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀦𑀁, 𑀭𑀽𑀧𑀚𑀻𑀯𑀺𑀢𑀺𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀁 𑀉𑀧𑀸𑀤𑀺𑀦𑁆𑀦𑀭𑀽𑀧𑀸𑀦𑀁, 𑀅𑀭𑀽𑀧𑀺𑀦𑁄 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀸 𑀲𑀳𑀚𑀸𑀢𑀸𑀦𑀁 𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀦𑁆𑀢𑀺 𑀘 𑀢𑀺𑀯𑀺𑀥𑁄 𑀳𑁄𑀢𑀺 𑀇𑀦𑁆𑀤𑁆𑀭𑀺𑀬𑀧𑀘𑁆𑀘𑀬𑁄.
+
+33\. 𑀑𑀓𑁆𑀓𑀦𑁆𑀢𑀺𑀓𑁆𑀔𑀡𑁂 𑀯𑀢𑁆𑀣𑀼 𑀯𑀺𑀧𑀸𑀓𑀸𑀦𑀁, 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸 𑀲𑀳𑀚𑀸𑀢𑀭𑀽𑀧𑀸𑀦𑀁 𑀲𑀳𑀚𑀸𑀢𑀯𑀲𑁂𑀦, 𑀧𑀘𑁆𑀙𑀸𑀚𑀸𑀢𑀸 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸 𑀧𑀼𑀭𑁂𑀚𑀸𑀢𑀲𑁆𑀲 𑀇𑀫𑀲𑁆𑀲 𑀓𑀸𑀬𑀲𑁆𑀲 𑀧𑀘𑁆𑀙𑀸𑀚𑀸𑀢𑀯𑀲𑁂𑀦 𑀙 𑀯𑀢𑁆𑀣𑀽𑀦𑀺 𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀁 𑀲𑀢𑁆𑀢𑀦𑁆𑀦𑀁 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀥𑀸𑀢𑀽𑀦𑀁 𑀧𑀼𑀭𑁂𑀚𑀸𑀢𑀯𑀲𑁂𑀦𑁂𑀢𑀺 𑀘 𑀢𑀺𑀯𑀺𑀥𑁄 𑀳𑁄𑀢𑀺 𑀯𑀺𑀧𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀧𑀘𑁆𑀘𑀬𑁄.
+
+34\. 𑀲𑀳𑀚𑀸𑀢𑀁 𑀧𑀼𑀭𑁂𑀚𑀸𑀢𑀁, 𑀧𑀘𑁆𑀙𑀸𑀚𑀸𑀢𑀜𑁆𑀘 𑀲𑀩𑁆𑀩𑀣𑀸.
+
+𑀓𑀩𑀴𑀻𑀓𑀸𑀭𑁄 𑀆𑀳𑀸𑀭𑁄, 𑀭𑀽𑀧𑀚𑀻𑀯𑀺𑀢𑀫𑀺𑀘𑁆𑀘𑀬𑀦𑁆𑀢𑀺. –
+
+𑀧𑀜𑁆𑀘𑀯𑀺𑀥𑁄 𑀳𑁄𑀢𑀺 𑀅𑀢𑁆𑀣𑀺𑀧𑀘𑁆𑀘𑀬𑁄 𑀅𑀯𑀺𑀕𑀢𑀧𑀘𑁆𑀘𑀬𑁄 𑀘.
+
+35\. 𑀆𑀭𑀫𑁆𑀫𑀡𑀽𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑀓𑀫𑁆𑀫𑀢𑁆𑀣𑀺𑀧𑀘𑁆𑀘𑀬𑁂𑀲𑀼 𑀘 𑀲𑀩𑁆𑀩𑁂𑀧𑀺 𑀧𑀘𑁆𑀘𑀬𑀸 𑀲𑀫𑁄𑀥𑀸𑀦𑀁 𑀕𑀘𑁆𑀙𑀦𑁆𑀢𑀺.
+
+36\. 𑀲𑀳𑀚𑀸𑀢𑀭𑀽𑀧𑀦𑁆𑀢𑀺 𑀧𑀦𑁂𑀢𑁆𑀣 𑀲𑀩𑁆𑀩𑀢𑁆𑀣𑀸𑀧𑀺 𑀧𑀯𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀁, 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀁 𑀓𑀝𑀢𑁆𑀢𑀸𑀭𑀽𑀧𑀸𑀦𑀜𑁆𑀘 𑀯𑀲𑁂𑀦 𑀤𑀼𑀯𑀺𑀥𑀁 𑀳𑁄𑀢𑀻𑀢𑀺 𑀯𑁂𑀤𑀺𑀢𑀩𑁆𑀩𑀁.
+
+37\. 𑀇𑀢𑀺 𑀢𑁂𑀓𑀸𑀮𑀺𑀓𑀸 𑀥𑀫𑁆𑀫𑀸, 𑀓𑀸𑀮𑀫𑀼𑀢𑁆𑀢𑀸 𑀘 𑀲𑀫𑁆𑀪𑀯𑀸.
+
+𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀜𑁆𑀘 𑀩𑀳𑀺𑀤𑁆𑀥𑀸 𑀘, 𑀲𑀗𑁆𑀔𑀢𑀸𑀲𑀗𑁆𑀔𑀢𑀸 𑀢𑀣𑀸; 
+𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀦𑀸𑀫𑀭𑀽𑀧𑀸𑀦𑀁, 𑀯𑀲𑁂𑀦 𑀢𑀺𑀯𑀺𑀥𑀸 𑀞𑀺𑀢𑀸; 
+𑀧𑀘𑁆𑀘𑀬𑀸 𑀦𑀸𑀫 𑀧𑀝𑁆𑀞𑀸𑀦𑁂, 𑀘𑀢𑀼𑀯𑀻𑀲𑀢𑀺 𑀲𑀩𑁆𑀩𑀣𑀸.
+
+38\. 𑀢𑀢𑁆𑀣 𑀭𑀽𑀧𑀥𑀫𑁆𑀫𑀸 𑀭𑀽𑀧𑀓𑁆𑀔𑀦𑁆𑀥𑁄𑀯, 𑀘𑀺𑀢𑁆𑀢𑀘𑁂𑀢𑀲𑀺𑀓𑀲𑀗𑁆𑀔𑀸𑀢𑀸 𑀘𑀢𑁆𑀢𑀸𑀭𑁄 𑀅𑀭𑀽𑀧𑀺𑀦𑁄 𑀔𑀦𑁆𑀥𑀸, 𑀦𑀺𑀩𑁆𑀩𑀸𑀦𑀜𑁆𑀘𑁂𑀢𑀺 𑀧𑀜𑁆𑀘𑀯𑀺𑀥𑀫𑁆𑀧𑀺 𑀅𑀭𑀽𑀧𑀦𑁆𑀢𑀺 𑀘 𑀦𑀸𑀫𑀦𑁆𑀢𑀺 𑀘 𑀧𑀯𑀼𑀘𑁆𑀘𑀢𑀺.
+</TabItem>
+<TabItem label="Interlinear">
 #### Method of Causal Relations
 
 18.1 Hetupaccayo ārammaṇapaccayo adhipatipaccayo anantarapaccayo samanantarapaccayo sahajātapaccayo aññamaññapaccayo nissayapaccayo upanissayapaccayo purejātapaccayo pacchājātapaccayo āsevanapaccayo kammapaccayo vipākapaccayo āhārapaccayo indriyapaccayo jhānapaccayo maggapaccayo sampayuttapaccayo vippayuttapaccayo atthipaccayo natthipaccayo vigatapaccayo avigatapaccayoti ayamettha paṭṭhānanayo.  
@@ -877,7 +721,82 @@ In the Paṭṭhāna there are twenty-four Paṭṭhāna in all.
 ⏏️(tattha) 🚹⨂①🆎(rūpa+dhamma) 🚹⨀①🆎(rūpa+khandha) ⏏️(eva) 🚻⨀⓪🆎(citta+cetasika) 🚹⨂①🔽(ta)(saṅkhāta) 🚹⨂①(catu) 🚹⨂①🆎(na+rūpī) 🚹⨂①(khandhā) 🚻⨀①(nibbāna) ⏏️(ca) ⏏️(iti) 🚻⨀①🆎(pañca+vidha) ⏏️(api) 🚻⨀①🆎(na+rūpa) ⏏️(iti) ⏏️(ca) ⏏️(na) 🚻⨀①🆎(na+mantī) ⏏️(ca) 🔴⨀🤟▶️(pavuccati)  
 therein | material phenomenon | material collection | indeed | mind and mind states | reckoned | four | formless | collection | extinguishment | and | thus | five-fold | even | formless | thus | and | not | without good counsel | and | is stated  
 Here, `rūpa` `dhamma`s are simply the `rūpa` `khandha`; the four non-form `khandha`s consisting of mind and `cetasika`s (mental factors), together with `nibbāna` (extinguishment)—these five kinds are called non-form and mind-`dhamma`.
+</TabItem>
+</Tabs>
 
+### 8.3 `Paññattibhedo` — Division of Informational Concepts (`Paññatti`)
+
+#### Sixfold Classification of Concept-as-Name (`Nāmapaññatti`)
+
+| # | `Pāḷi` Term | Meaning | Canonical Example |
+| :---: | :--- | :--- | :--- |
+| 1 | `Vijjamānapaññatti` | Concept of the existent (irreducible `dhamma`) | `rūpa` (form), `vedanā` (feeling) |
+| 2 | `Avijjamānapaññatti` | Concept of the non-existent (conventional) | Land, mountain, house, chariot |
+| 3 | `Vijjamānena avijjamānapaññatti` | Non-existent qualified by existent | *"Possessor of six `abhiññā`s"* |
+| 4 | `Avijjamānena vijjamānapaññatti` | Existent qualified by non-existent | *"Woman's voice"* |
+| 5 | `Vijjamānena vijjamānapaññatti` | Existent qualified by existent | *"Eye-consciousness"* |
+| 6 | `Avijjamānena avijjamānapaññatti` | Non-existent qualified by non-existent | *"King's son"* |
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+#### `Paññattibhedo` (Division of Informational Concepts)
+
+The remaining `paññatti` (informational concept) is twofold: `paññatti` as that which is made known (`atthapaññatti`) and `paññatti` as that which makes known (`nāmapaññatti`).
+
+| Kind of `Paññatti` | Sub-Divisions & Basis | Examples |
+| :--- | :--- | :--- |
+| **1. Made Known (`Atthapaññatti`)** | Mode of alteration of `mahābhūta`s; arrangement of materials; pentad of `khandha`s; revolution of moon/sun; mode of non-contact; `dhātu` sign & `bhāvanā` | Land & mountain; house, chariot & cart; man & person; direction & time; well & cave; `kasiṇa` sign *(shadows of real things conceived as objects of mind)* |
+| **2. Making Known (`Nāmapaññatti` — 6fold)** | Existent; non-existent; non-existent by existent; existent by non-existent; existent by existent; non-existent by non-existent | `Rūpa`/`vedanā`; land/mountain; "possessor of six `abhiññā`s"; "woman's voice"; "eye-consciousness"; "king's son" |
+
+> Following verbal sound, the meanings that are subsequently known as the domain of the mind-door arising immediately after the occurrence of an ear-consciousness process—that is to be known as `paññatti`, fashioned by worldly convention.
+
+*Thus ends the eighth chapter in the Abhidhammatthasaṅgaha, entitled the Analysis of the Compendium of Causes.*
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### Paññattibhedo
+
+39\. Tato avasesā paññatti pana paññāpiyattā paññatti, paññāpanato paññattīti ca duvidhā hoti.
+
+40\. Kathaṃ? Taṃtaṃbhūtavipariṇāmākāramupādāya tathā tathā paññattā bhūmipabbatādikā, sambhārasannivesākāramupādāya geharathasakaṭādikā, khandhapañcakamupādāya purisapuggalādikā, candāvaṭṭanādikamupādāya disākālādikā, asamphuṭṭhākāramupādāya kūpaguhādikā, taṃtaṃbhūtanimittaṃ bhāvanāvisesañca upādāya kasiṇanimittādikā ceti evamādippabhedā pana paramatthato avijjamānāpi atthacchāyākārena cittuppādānamārammaṇabhūtā taṃ taṃ upādāya upanidhāya kāraṇaṃ katvā tathā tathā parikappiyamānā saṅkhāyati samaññāyati voharīyati paññāpīyatīti paññattīti pavuccati. Ayaṃ paññatti paññāpiyattā paññatti nāma.
+
+41\. Paññāpanato paññatti pana nāmanāmakammādināmena paridīpitā, sā vijjamānapaññatti avijjamānapaññatti, vijjamānena avijjamānapaññatti, avijjamānena vijjamānapaññatti, vijjamānena vijjamānapaññatti, avijjamānena avijjamānapaññatti ceti chabbidhā hoti.
+
+42\. Tattha yadā pana paramatthato vijjamānaṃ rūpavedanādiṃ etāya paññāpenti, tadāyaṃ vijjamānapaññatti. Yadā pana paramatthato avijjamānaṃ bhūmipabbatādiṃ etāya paññāpenti, tadāyaṃ avijjamānapaññattīti pavuccati. Ubhinnaṃ pana vomissakavasena sesā yathākkamaṃ chaḷabhiñño, itthisaddo, cakkhuviññāṇaṃ, rājaputtoti ca veditabbā.
+
+43\. Vacīghosānusārena, sotaviññāṇavīthiyā.
+
+Pavatthānantaruppanna-manodvārassa gocarā.
+
+Atthā yassānusārena, viññāyanti tato paraṃ; 
+Sāyaṃ paññatti viññeyyā, lokasaṅketanimmitā.
+
+*Iti abhidhammatthasaṅgahe paccayasaṅgahavibhāgo nāma*
+
+*Aṭṭhamo paricchedo.*
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+#### 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀪𑁂𑀤𑁄
+
+39\. 𑀢𑀢𑁄 𑀅𑀯𑀲𑁂𑀲𑀸 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺 𑀧𑀦 𑀧𑀜𑁆𑀜𑀸𑀧𑀺𑀬𑀢𑁆𑀢𑀸 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺, 𑀧𑀜𑁆𑀜𑀸𑀧𑀦𑀢𑁄 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀻𑀢𑀺 𑀘 𑀤𑀼𑀯𑀺𑀥𑀸 𑀳𑁄𑀢𑀺.
+
+40\. 𑀓𑀣𑀁? 𑀢𑀁𑀢𑀁𑀪𑀽𑀢𑀯𑀺𑀧𑀭𑀺𑀡𑀸𑀫𑀸𑀓𑀸𑀭𑀫𑀼𑀧𑀸𑀤𑀸𑀬 𑀢𑀣𑀸 𑀢𑀣𑀸 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀸 𑀪𑀽𑀫𑀺𑀧𑀩𑁆𑀩𑀢𑀸𑀤𑀺𑀓𑀸, 𑀲𑀫𑁆𑀪𑀸𑀭𑀲𑀦𑁆𑀦𑀺𑀯𑁂𑀲𑀸𑀓𑀸𑀭𑀫𑀼𑀧𑀸𑀤𑀸𑀬 𑀕𑁂𑀳𑀭𑀣𑀲𑀓𑀝𑀸𑀤𑀺𑀓𑀸, 𑀔𑀦𑁆𑀥𑀧𑀜𑁆𑀘𑀓𑀫𑀼𑀧𑀸𑀤𑀸𑀬 𑀧𑀼𑀭𑀺𑀲𑀧𑀼𑀕𑁆𑀕𑀮𑀸𑀤𑀺𑀓𑀸, 𑀘𑀦𑁆𑀤𑀸𑀯𑀝𑁆𑀝𑀦𑀸𑀤𑀺𑀓𑀫𑀼𑀧𑀸𑀤𑀸𑀬 𑀤𑀺𑀲𑀸𑀓𑀸𑀮𑀸𑀤𑀺𑀓𑀸, 𑀅𑀲𑀫𑁆𑀨𑀼𑀝𑁆𑀞𑀸𑀓𑀸𑀭𑀫𑀼𑀧𑀸𑀤𑀸𑀬 𑀓𑀽𑀧𑀕𑀼𑀳𑀸𑀤𑀺𑀓𑀸, 𑀢𑀁𑀢𑀁𑀪𑀽𑀢𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀁 𑀪𑀸𑀯𑀦𑀸𑀯𑀺𑀲𑁂𑀲𑀜𑁆𑀘 𑀉𑀧𑀸𑀤𑀸𑀬 𑀓𑀲𑀺𑀡𑀦𑀺𑀫𑀺𑀢𑁆𑀢𑀸𑀤𑀺𑀓𑀸 𑀘𑁂𑀢𑀺 𑀏𑀯𑀫𑀸𑀤𑀺𑀧𑁆𑀧𑀪𑁂𑀤𑀸 𑀧𑀦 𑀧𑀭𑀫𑀢𑁆𑀣𑀢𑁄 𑀅𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀸𑀧𑀺 𑀅𑀢𑁆𑀣𑀘𑁆𑀙𑀸𑀬𑀸𑀓𑀸𑀭𑁂𑀦 𑀘𑀺𑀢𑁆𑀢𑀼𑀧𑁆𑀧𑀸𑀤𑀸𑀦𑀫𑀸𑀭𑀫𑁆𑀫𑀡𑀪𑀽𑀢𑀸 𑀢𑀁 𑀢𑀁 𑀉𑀧𑀸𑀤𑀸𑀬 𑀉𑀧𑀦𑀺𑀥𑀸𑀬 𑀓𑀸𑀭𑀡𑀁 𑀓𑀢𑁆𑀯𑀸 𑀢𑀣𑀸 𑀢𑀣𑀸 𑀧𑀭𑀺𑀓𑀧𑁆𑀧𑀺𑀬𑀫𑀸𑀦𑀸 𑀲𑀗𑁆𑀔𑀸𑀬𑀢𑀺 𑀲𑀫𑀜𑁆𑀜𑀸𑀬𑀢𑀺 𑀯𑁄𑀳𑀭𑀻𑀬𑀢𑀺 𑀧𑀜𑁆𑀜𑀸𑀧𑀻𑀬𑀢𑀻𑀢𑀺 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀻𑀢𑀺 𑀧𑀯𑀼𑀘𑁆𑀘𑀢𑀺. 𑀅𑀬𑀁 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺 𑀧𑀜𑁆𑀜𑀸𑀧𑀺𑀬𑀢𑁆𑀢𑀸 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺 𑀦𑀸𑀫.
+
+41\. 𑀧𑀜𑁆𑀜𑀸𑀧𑀦𑀢𑁄 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺 𑀧𑀦 𑀦𑀸𑀫𑀦𑀸𑀫𑀓𑀫𑁆𑀫𑀸𑀤𑀺𑀦𑀸𑀫𑁂𑀦 𑀧𑀭𑀺𑀤𑀻𑀧𑀺𑀢𑀸, 𑀲𑀸 𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺 𑀅𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺, 𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑁂𑀦 𑀅𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺, 𑀅𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑁂𑀦 𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺, 𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑁂𑀦 𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺, 𑀅𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑁂𑀦 𑀅𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺 𑀘𑁂𑀢𑀺 𑀙𑀩𑁆𑀩𑀺𑀥𑀸 𑀳𑁄𑀢𑀺.
+
+42\. 𑀢𑀢𑁆𑀣 𑀬𑀤𑀸 𑀧𑀦 𑀧𑀭𑀫𑀢𑁆𑀣𑀢𑁄 𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀁 𑀭𑀽𑀧𑀯𑁂𑀤𑀦𑀸𑀤𑀺𑀁 𑀏𑀢𑀸𑀬 𑀧𑀜𑁆𑀜𑀸𑀧𑁂𑀦𑁆𑀢𑀺, 𑀢𑀤𑀸𑀬𑀁 𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺. 𑀬𑀤𑀸 𑀧𑀦 𑀧𑀭𑀫𑀢𑁆𑀣𑀢𑁄 𑀅𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀁 𑀪𑀽𑀫𑀺𑀧𑀩𑁆𑀩𑀢𑀸𑀤𑀺𑀁 𑀏𑀢𑀸𑀬 𑀧𑀜𑁆𑀜𑀸𑀧𑁂𑀦𑁆𑀢𑀺, 𑀢𑀤𑀸𑀬𑀁 𑀅𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀻𑀢𑀺 𑀧𑀯𑀼𑀘𑁆𑀘𑀢𑀺. 𑀉𑀪𑀺𑀦𑁆𑀦𑀁 𑀧𑀦 𑀯𑁄𑀫𑀺𑀲𑁆𑀲𑀓𑀯𑀲𑁂𑀦 𑀲𑁂𑀲𑀸 𑀬𑀣𑀸𑀓𑁆𑀓𑀫𑀁 𑀙𑀴𑀪𑀺𑀜𑁆𑀜𑁄, 𑀇𑀢𑁆𑀣𑀺𑀲𑀤𑁆𑀤𑁄, 𑀘𑀓𑁆𑀔𑀼𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀁, 𑀭𑀸𑀚𑀧𑀼𑀢𑁆𑀢𑁄𑀢𑀺 𑀘 𑀯𑁂𑀤𑀺𑀢𑀩𑁆𑀩𑀸.
+
+43\. 𑀯𑀘𑀻𑀖𑁄𑀲𑀸𑀦𑀼𑀲𑀸𑀭𑁂𑀦, 𑀲𑁄𑀢𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀯𑀻𑀣𑀺𑀬𑀸.
+
+𑀧𑀯𑀢𑁆𑀣𑀸𑀦𑀦𑁆𑀢𑀭𑀼𑀧𑁆𑀧𑀦𑁆𑀦-𑀫𑀦𑁄𑀤𑁆𑀯𑀸𑀭𑀲𑁆𑀲 𑀕𑁄𑀘𑀭𑀸.
+
+𑀅𑀢𑁆𑀣𑀸 𑀬𑀲𑁆𑀲𑀸𑀦𑀼𑀲𑀸𑀭𑁂𑀦, 𑀯𑀺𑀜𑁆𑀜𑀸𑀬𑀦𑁆𑀢𑀺 𑀢𑀢𑁄 𑀧𑀭𑀁; 
+𑀲𑀸𑀬𑀁 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺 𑀯𑀺𑀜𑁆𑀜𑁂𑀬𑁆𑀬𑀸, 𑀮𑁄𑀓𑀲𑀗𑁆𑀓𑁂𑀢𑀦𑀺𑀫𑁆𑀫𑀺𑀢𑀸.
+
+*𑀇𑀢𑀺 𑀅𑀪𑀺𑀥𑀫𑁆𑀫𑀢𑁆𑀣𑀲𑀗𑁆𑀕𑀳𑁂 𑀧𑀘𑁆𑀘𑀬𑀲𑀗𑁆𑀕𑀳𑀯𑀺𑀪𑀸𑀕𑁄 𑀦𑀸𑀫*
+
+*𑀅𑀝𑁆𑀞𑀫𑁄 𑀧𑀭𑀺𑀘𑁆𑀙𑁂𑀤𑁄.*
+</TabItem>
+<TabItem label="Interlinear">
 #### Division of Informational Concepts
 
 48.1 Tato avasesā paññatti pana paññāpiyattā paññatti, paññāpanato paññattīti ca duvidhā hoti.  
@@ -953,10 +872,38 @@ Thus ends the eighth chapter in the Abhidhammatthasaṅgaha, entitled the Analys
 </TabItem>
 </Tabs>
 
+#### Complete Taxonomy of the 24 `Paccaya`s & `Paññatti`
+
+```mermaid
+treeView
+"Paccayapariccheda — 24 Contingent Relations & Informational Concepts"
+  "24 Contingent Relations (Paṭṭhānanaya)"
+    "1. Hetu (Root) · 2. Ārammaṇa (Object) · 3. Adhipati (Predominance)"
+    "4. Anantara (Proximity) · 5. Samanantara (Contiguity) · 6. Sahajāta (Conascence)"
+    "7. Aññamañña (Mutuality) · 8. Nissaya (Support) · 9. Upanissaya (Decisive Support)"
+    "10. Purejāta (Pre-nascence) · 11. Pacchājāta (Post-nascence) · 12. Āsevana (Repetition)"
+    "13. Kamma (Action) · 14. Vipāka (Result) · 15. Āhāra (Nutriment)"
+    "16. Indriya (Faculty) · 17. Jhāna (Mental Disposition) · 18. Magga (Path)"
+    "19. Sampayutta (Association) · 20. Vippayutta (Dissociation) · 21. Atthi (Presence)"
+    "22. Natthi (Absence) · 23. Vigata (Disappearance) · 24. Avigata (Non-disappearance)"
+  "Paññattibheda (Informational Concepts)"
+    "Atthapaññatti (Concept-as-meaning): land, mountain, house, chariot, person, direction, time, space, sign"
+    "Nāmapaññatti (Concept-as-name — 6 types): vijjamāna, avijjamāna, vijjamānena avijjamāna, avijjamānena vijjamāna, vijjamānena vijjamāna, avijjamānena avijjamāna"
+```
+
+---
+
 ## Sub-Commentary (*Abhidhammatthavibhāvinīṭīkā*)
+
+### Commentary 8.1: Introductory Verse & Method of Contingent Coarising (§§ 1–13)
 
 <Tabs syncKey="paliquote">
 <TabItem label="My Translation">
+| Section | Topic | Key Commentarial Points |
+| :--- | :--- | :--- |
+| § 1 | Two causal methods | Contrast between `paṭiccasamuppāda` (mere dependence) and `paṭṭhāna` (specific causal power) |
+| §§ 4–13 | 12 links, 20 modes & 3 rounds | Why `avijjā` & `taṇhā` are the two roots; how 5 past causes yield 5 present results and 5 present causes yield 5 future results |
+
 1\. Now, to show the causes of the mind-and-form `dhamma`s (phenomena / mental constructions) just stated by way of the method of `paṭiccasamuppāda` and the method of causal `paṭṭhāna` (relations), **"Which `dhamma`s..."** and so on is begun. The syntactic construction is: **which** causal `dhamma`s, **and in what way**—in what mode—are **causes** (assisting in persistence and arising) **for which `saṅkhata` (mental construction) `dhamma`s**—causally arisen `dhamma`s, being `saṅkhata` by causes—**that analysis** (the division of those causally arisen `dhamma`s, those causes, and that mode of causality) I will now declare **here** (in this place immediately following the compendium of categories) **as appropriate**, in accordance with the mode of causal status of the respective causes whenever the respective causally arisen `dhamma`s exist.
 
 2\. Here, from which there is the `uppāda` (arising) of fruits going together (*samaṃ gantvā*) depending `paṭicca` (on) an assembly of causes—that is `paṭiccasamuppāda`, the mode of causality. That in which there are `pa-` (various) bases/`ṭhāna` (causes) is *Paṭṭhāna*, the great treatise *Anantanayasamantapaṭṭhāna*; the method taught there is the `paṭṭhānanaya` (**method of causal relations**).
@@ -992,6 +939,91 @@ Between the past causes and the present pentad of fruits there is one link; betw
 13\. **By the `nirodha` of those very roots** of the round consisting of `avijjā` and `taṇhā`—by non-occurrence established through penetration of the truths by attaining the state of non-arising—the round ceases. For beings **repeatedly**—again and again—**oppressed by the stupor** consisting of **`jarāmaraṇa`**, beset with sorrow and so forth, from the arising of the **defilements** beginning with sensory-pleasure defilement, `avijjā` continues again; for it is said, "With the origin of defilements, the origin of `avijjā`" (MN 1.103). Thereby a cause for `avijjā` too is shown; otherwise the wheel of `paṭiccasamuppāda` would not be joined together. **Thus**—in the manner stated—the **great sage**, the Perfectly Awakened One, **established**—made known—this **continuous** (unbroken), **beginningless** (without a beginning), **three-plane** (belonging to the three planes) threefold round of defilements, action, and results as **`paṭiccasamuppāda`**.
 
 Here ends the commentary on the method of `paṭiccasamuppāda`.
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+1\. Idāni yathāvuttanāmarūpadhammānaṃ paṭiccasamuppādapaṭṭhānanayavasena paccaye dassetuṃ **‘‘yesa’’**ntyādi āraddhaṃ. **Yesaṃ** paccayehi saṅkhatattā **saṅkhatānaṃ** paccayuppannadhammānaṃ **ye** paccayadhammā **yathā** yenākārena **paccayā** ṭhitiyā, uppattiyā ca upakārakā, **taṃ vibhāgaṃ** tesaṃ paccayuppannānaṃ, tesaṃ paccayānaṃ, tassa ca paccayākārassa pabhedaṃ **iha** imasmiṃ samuccayasaṅgahānantare ṭhāne **yathārahaṃ** taṃtaṃpaccayuppannadhamme sati taṃtaṃpaccayānaṃ taṃtaṃpaccayabhāvākārānurūpaṃ idāni pavakkhāmīti yojanā.
+
+2\. Tattha paccayasāmaggiṃ paṭicca samaṃ gantvā phalānaṃ uppādo etasmāti **paṭiccasamuppādo,** paccayākāro. Nānappakārāni ṭhānāni paccayā etthātyādinā paṭṭhānaṃ, anantanayasamantapaṭṭhānamahāpakaraṇaṃ, tattha desitanayo **paṭṭhānanayo**.
+
+3\. **Tatthā**ti tesu dvīsu nayesu. Tassa paccayadhammassa bhāvena bhavanasīlassa bhāvo tabbhāvabhāvībhāvo, soyeva ākāramattaṃ, tena upalakkhito **tabbhāvabhāvībhāvākāramattopalakkhito**. Eteneva tadabhāvābhāvākāramattopalakkhitatāpi atthato dassitā hoti. Anvayabyatirekavasena hi paccayalakkhaṇaṃ dassetabbaṃ. Tenāha bhagavā – ‘‘imasmiṃ sati idaṃ hoti, imassuppādā idamuppajjati. Imasmiṃ asati idaṃ na hoti, imassa nirodhā idaṃ nirujjhatī’’ti (ma. ni. 1.404, 406; saṃ. ni. 2.21; udā. 1, 2). Paṭicca phalaṃ eti etasmāti paccayo. Tiṭṭhati phalaṃ ettha tadāyattavuttitāyāti ṭhiti, āhacca visesetvā pavattā paccayasaṅkhātā ṭhiti **āhaccapaccayaṭṭhiti**. Paṭiccasamuppādanayo hi tabbhāvabhāvībhāvākāramattaṃ upādāya pavattattā hetādipaccayaniyamavisesaṃ anapekkhitvā avisesatova pavattati, ayaṃ pana hetāditaṃtaṃpaccayānaṃ tassa tassa dhammantarassa taṃtaṃpaccayabhāvasāmatthiyākāravisesaṃ upādāya visesetvā pavattoti āhaccapaccayaṭṭhitimārabbha pavuccatīti. Keci pana ‘‘āhacca kaṇṭhatāluādīsu paharitvā vuttā ṭhiti **āhaccapaccayaṭṭhitī’’**ti vaṇṇenti. Taṃ pana savanamatteneva tesaṃ avahasitabbavacanataṃ pakāseti. Na hi paṭiccasamuppādanayo, añño vā koci nayo kaṇṭhatāluādīsu anāhacca desetuṃ sakkāti. **Vomissetvā**ti paṭṭhānanayampi paṭiccasamuppādeyeva pakkhipitvā tabbhāvabhāvībhāvena hetādipaccayavasena ca missetvā **ācariyā** saṅgahakārādayo **papañcenti** vitthārenti, mayaṃ pana visuṃ visuṃyeva dassayissāmātyadhippāyo.
+
+#### Paṭiccasamuppādanayavaṇṇanā
+
+4\. Na vijānātīti avijjā, avindiyaṃ vā kāyaduccaritādiṃ vindati paṭilabhati, vindiyaṃ vā kāyasucaritādiṃ na vindati, veditabbaṃ vā catusaccādikaṃ na viditaṃ karoti, avijjamāne vā javāpeti, vijjamāne vā na javāpetīti avijjā, catūsu ariyasaccesu pubbantādīsu catūsu aññāṇassetaṃ nāmaṃ. Avijjā eva paccayo **avijjāpaccayo**. Tato avijjāpaccayā saṅkhatamabhisaṅkharontīti **saṅkhārā,** kusalākusalakammāni. Te tividhā puññābhisaṅkhāro apuññābhisaṅkhāro āneñjābhisaṅkhāroti. Tatthakāmarūpāvacarā terasa kusalacetanā puññābhisaṅkhāro, dvādasa akusalacetanā apuññābhisaṅkhāro, catasso āruppacetanā āneñjābhisaṅkhāroti evametā ekūnatiṃsa cetanā saṅkhārā nāma. Paṭisandhivasena ekūnavīsatividhaṃ, pavattivasena dvattiṃsavidhaṃ vipākacittaṃ **viññāṇaṃ** nāma. Nāmañca rūpañca **nāmarūpaṃ**. Tattha nāmaṃ idha vedanādikkhandhattayaṃ, rūpaṃ pana bhūtupādāyabhedato duvidhaṃ kammasamuṭṭhānarūpaṃ, tadubhayampi idha paṭisandhiviññāṇasahagatanti daṭṭhabbaṃ. **Nāmarūpapaccayā**ti ettha nāmañca rūpañca nāmarūpañca nāmarūpanti sarūpekaseso veditabbo. Cakkhādīni cha ajjhattikāyatanāni, kesañci matena rūpādīni cha bāhirāyatanānipi vā āyatanaṃ nāma. Cha āyatanāni ca chaṭṭhāyatanañca **saḷāyatanaṃ**. Cakkhusamphassādivasena chadvāriko phasso **phasso** nāma. Sukhadukkhupekkhāvasena tividhā **vedanā**.
+
+Kāmataṇhā bhavataṇhā vibhavataṇhāti tividhā **taṇhā**. Chaḷārammaṇādivasena pana aṭṭhasatappabhedā honti kāmupādānādivasena cattāri upādānāni. Ettha ca dubbalā taṇhā taṇhā nāma, balavatī upādānaṃ. Asampattavisayapatthanā vā taṇhā tamasi corānaṃ hatthappasāraṇaṃ viya, sampattavisayaggahaṇaṃ upādānaṃ corānaṃ hatthappattassa gahaṇaṃ viya. Appicchatāpaṭipakkhā taṇhā, santosappaṭipakkhaṃ upādānaṃ. Pariyesanadukkhamūlaṃ taṇhā, ārakkhadukkhamūlaṃ upādānanti ayametesaṃ viseso. Kammabhavo upapattibhavoti duvidho **bhavo**. Tattha paṭhamo bhavati etasmā phalanti bhavo, so kāmāvacarakusalākusalādivasena ekūnatiṃsavidho. Dutiyo pana bhavatīti bhavo, so kāmabhavādivasena navavidho. **Upādānapaccayā bhavo**ti cettha upapattibhavopi adhippeto. **Bhavapaccayā jātī**ti kammabhavova. So hi jātiyā paccayo hoti, na itaro. So hi paṭhamābhinibbattakkhandhasabhāvo jātiyeva, na ca tadeva tassa kāraṇaṃ yuttaṃ. Tesaṃ tesaṃ sattānaṃ taṃtaṃgatiādīsu attabhāvapaṭilābho **jāti**. Tathānibbattassa ca attabhāvassa purāṇabhāvo **jarā**. Etasseva ekabhavaparicchinnassa pariyosānaṃ **maraṇaṃ**. Ñātibyasanādīhi phuṭṭhassa cittasantāpo **soko**. Tasseva vacīpalāpo **paridevo**. Kāyikadukkhavedanā **dukkhaṃ**. Mānasikadukkhavedanā **domanassaṃ**. Ñātibyasanādīhi phuṭṭhassa adhimattacetodukkhappabhāvito bhuso āyāso **upāyāso**.
+
+Ettha ca satipi vatthārammaṇādike paccayantare avijjādiekekapaccayaggahaṇaṃ padhānabhāvato, pākaṭabhāvato cāti daṭṭhabbaṃ. Ettha ca avijjānusayiteyeva santāne saṅkhārānaṃ vipākadhammabhāvena pavattanato avijjāpaccayāsaṅkhārāsambhavanti, viññāṇañca saṅkhārajanitaṃ hutvā bhavantare patiṭṭhāti. Na hi janakābhāve tassuppatti siyā, tasmā saṅkhārapaccayā viññāṇaṃ. Nāmarūpañca pubbaṅgamādhiṭṭhānabhūtaviññāṇupatthaddhaṃ paṭisandhipavattīsu patiṭṭhahatīti viññāṇapaccayānāmarūpaṃ, saḷāyatanañca nāmarūpanissayameva chabbidhaphassassa dvārabhāvena yathārahaṃ pavattati, no aññathāti nāmarūpapaccayā saḷāyatanaṃ. Phasso ca saḷāyatanasambhaveyeva ārammaṇaṃ phusati. Na hi dvārābhāve tassuppatti siyāti saḷāyatanapaccayā phasso. Iṭṭhāniṭṭhamajjhattañca ārammaṇaṃ phusantoyeva vedanaṃ vedayati, no aññathāti phassapaccayā vedanā. Vedanīyesu ca dhammesu assādānupassino vedanāhetukā taṇhā samuṭṭhātīti vedanāpaccayā taṇhā. Taṇhāsinehapipāsitāyeva ca upādāniyesu dhammesu upādāya daḷhabhāvāya saṃvattanti. Taṇhāya hi rūpādīni assādetvā assādetvā kāmesu pātabyataṃ āpajjantīti taṇhā kāmupādānassa paccayo. Tathā rūpādibhedegadhito ‘‘natthi dinna’’ntyādinā micchādassanaṃ saṃsārato muccitukāmo asuddhimagge suddhimaggaparāmāsaṃ khandhesu attattaniyagāhabhūtaṃ attavādadassanadvayañca gaṇhāti, tasmā diṭṭhupādādīnampi paccayoti taṇhāpaccayā upādānaṃ. Yathārahaṃ sampayogānusayavasena upādānapatiṭṭhitāyeva sattā kammāyūhanāya saṃvattantīti upādānaṃ bhavassa paccayo. Upapattibhavasaṅkhātā ca jāti kammabhavahetukāyeva. Bījato aṅkuro viya tattha tattha samupalabbhatīti bhavo jātiyā paccayo nāma. Sati ca jātiyā eva jarāmaraṇasambhavo. Na hi ajātānaṃ jarāmaraṇasambhavo hotīti jāti jarāmaraṇānaṃ paccayoti evametesaṃ tabbhāvabhāvībhāvo daṭṭhabbo.
+
+**Evametassa kevalassa dukkhakkhandhassa samudayo hotī**ti yathāvuttena paccayaparamparavidhinā, na pana issaranimmānādīhi **etassa** vaṭṭasaṅkhātassa **kevalassa** sukhādīhi asammissassa, sakalassa vā **dukkhakkhandhassa** dukkharāsissa na sukhasubhādīnaṃ **samudayo** nibbatti hoti. **Ettha** imasmiṃ paccayasaṅgahādhikāre.
+
+5\. Atati satataṃ gacchati pavattatīti **addhā,** kālo.
+
+6\. **Avijjāsaṅkhārā atīto addhā** atītabhavapariyāpannahetūnamevettha adhippetattā, addhāggahaṇena ca avijjādīnaṃ dhammānameva gahaṇaṃ tabbinimuttassa kassaci kālassa anupalabbhanato. Niruddhānuppādā eva hi dhammā atītānāgatakālavasena uppādādikkhaṇattayapariyāpannā ca paccuppannakālavasena voharīyanti. **Jātijarāmaraṇaṃ anāgato addhā** paccuppannahetuto anāgate nibbattanato. **Majjhe paccuppanno addhā** atītahetuto idha nibbattanakaphalasabhāvattā, anāgataphalassa idha hetusabhāvattā ca majjhe viññāṇādīni aṭṭhaṅgāni paccuppanno addhā.
+
+8\. Nanu sokaparidevādayopi aṅgabhāvena vattabbāti āha **‘‘sokādivacana’’**ntyādi. Sokādivacanaṃ jātiyā nissandassa amukhyaphalamattassa nidassanaṃ, na pana visuṃ aṅgadassanantyattho.
+
+9\. **Taṇhupādānabhavāpi** **gahitā hontī**ti kilesabhāvasāmaññato avijjāggahaṇena taṇhupādānāni, kammabhavasāmaññato saṅkhāraggahaṇena kammabhavo gahito. Tathā taṇhupādānabhavaggahaṇena ca avijjāsaṅkhārā gahitāti sambandho. Etthāpi vuttanayena tesaṃ gahaṇena tesaṃ saṅgaho daṭṭhabbo, viññāṇanāmarūpasaḷāyatanaphassavedanānaṃ jātijarābhaṅgāva jātijarāmaraṇanti ca vuttāti āha **‘‘jātijarāmaraṇaggahaṇenā’’**tyādi.
+
+10\. **Atīte hetavo pañcā**ti sarūpato vuttānaṃ dvinnaṃ avijjāsaṅkhārānaṃ, saṅgahavasena gahitānaṃ tiṇṇaṃ taṇhupādānabhavānañca vasena paccuppannaphalassa paccayā atītabhave nibbattā hetavo pañca, **idāni phalapañcaka**nti atītahetupaccayā idha paccuppanne nibbattaṃ viññāṇādiphalapañcakaṃ. **Idāni hetavo pañcā**ti sarūpato vuttānaṃ taṇhādīnaṃ tiṇṇaṃ, saṅgahato laddhānaṃ avijjāsaṅkhārānaṃ dvinnañca vasena āyatiṃ phalassa paccayā idāni hetavo pañca. **Āyatiṃ phalapañcaka**nti jātijarāmaraṇaggahaṇena vuttaṃ paccuppannahetupaccayā anāgate nibbattanakaviññāṇādiphalapañcakanti evaṃ vīsati atītādīsu tattha tattha ākiriyantīti **ākārā**.
+
+Atītahetūnaṃ, idāni phalapañcakassa ca antarā eko sandhi, idāni phalapañcakassa, idāni hetūnañca antarā eko, idāni hetūnaṃ, āyatiṃ phalassa ca antarā ekoti evaṃ tisandhi. Vuttañhetaṃ – ‘‘saṅkhāraviññāṇānamantarā eko, vedanātaṇhānamantarā eko, bhavajātīnamantarā eko sandhī’’ti. Ettha hi hetutophalassa avicchedappavattibhāvato hetuphalasambandhabhūto paṭhamo sandhi, tathā tatiyo, dutiyo pana phalato hetuno avicchedappavattibhāvato phalahetusambandhabhūto. Phalabhūtopi hi dhammo aññassa hetusabhāvassa dhammassa paccayoti. Saṅkhipīyanti ettha avijjādayo, viññāṇādayo cāti saṅkhepo, atītahetu, etarahi vipāko, etarahi hetu āyatiṃ vipākoti cattāro saṅkhepāti **catusaṅkhepā**.
+
+11\. **Kammabhavasaṅkhāto bhavekadeso**ti ettha āyatiṃ paṭisandhiyā paccayacetanā bhavo nāma, purimakammabhavasmiṃ idha paṭisandhiyā paccayacetanā saṅkhārāti veditabbā. **Avasesā cā**ti viññāṇādipañcakajātijarāmaraṇavasena sattavidhā paccuppannaphalavasena vuttadhammā. **Upapattibhavasaṅkhāto bhavekadeso**ti pana anāgatapariyāpannā veditabbā. Bhava-saddena kammabhavassapi vuccamānattā bhavekadesa-saddo vutto.
+
+12\. Pubbantassa avijjā mūlaṃ. Aparantassa taṇhā mūlanti āha **avijjātaṇhāvasena dve mūlānī’’**ti.
+
+13\. **Tesameva** avijjātaṇhāsaṅkhātānaṃ vaṭṭa**mūlānaṃ nirodhena** anuppādadhammatāpattiyā saccappaṭivedhato siddhāya appavattiyā vaṭṭaṃ nirujjhati. **Abhiṇhaso** abhikkhaṇaṃ **jarāmaraṇa**saṅkhātāya **mucchāya pīḷitānaṃ** sattānaṃ sokādisamappitānaṃ kāmāsavādi**āsavānaṃ** samuppādato puna avijjā ca pavattati. ‘‘Āsavasamudayā avijjāsamudayo’’ti (ma. ni. 1.103) hi vuttaṃ. Etena avijjāyapi paccayo dassito hoti, itarathā paṭiccasamuppādacakkaṃ abaddhaṃ siyāti. **Iccevaṃ** vuttanayena **ābaddhaṃ** avicchinnaṃ **anādikaṃ** ādirahitaṃ tibhūmakapariyāpannattā **tebhūmakaṃ** kilesakammavipākavasena tivaṭṭabhūtaṃ **paṭiccasamuppādoti paṭṭhapesi** paññapesi **mahāmuni** sammāsambuddho.
+
+*Paṭiccasamuppādanayavaṇṇanā niṭṭhitā.*
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
+1\. 𑀇𑀤𑀸𑀦𑀺 𑀬𑀣𑀸𑀯𑀼𑀢𑁆𑀢𑀦𑀸𑀫𑀭𑀽𑀧𑀥𑀫𑁆𑀫𑀸𑀦𑀁 𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑀧𑀝𑁆𑀞𑀸𑀦𑀦𑀬𑀯𑀲𑁂𑀦 𑀧𑀘𑁆𑀘𑀬𑁂 𑀤𑀲𑁆𑀲𑁂𑀢𑀼𑀁 **‘‘𑀬𑁂𑀲’’**𑀦𑁆𑀢𑁆𑀬𑀸𑀤𑀺 𑀆𑀭𑀤𑁆𑀥𑀁. **𑀬𑁂𑀲𑀁** 𑀧𑀘𑁆𑀘𑀬𑁂𑀳𑀺 𑀲𑀗𑁆𑀔𑀢𑀢𑁆𑀢𑀸 **𑀲𑀗𑁆𑀔𑀢𑀸𑀦𑀁** 𑀧𑀘𑁆𑀘𑀬𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀥𑀫𑁆𑀫𑀸𑀦𑀁 **𑀬𑁂** 𑀧𑀘𑁆𑀘𑀬𑀥𑀫𑁆𑀫𑀸 **𑀬𑀣𑀸** 𑀬𑁂𑀦𑀸𑀓𑀸𑀭𑁂𑀦 **𑀧𑀘𑁆𑀘𑀬𑀸** 𑀞𑀺𑀢𑀺𑀬𑀸, 𑀉𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀘 𑀉𑀧𑀓𑀸𑀭𑀓𑀸, **𑀢𑀁 𑀯𑀺𑀪𑀸𑀕𑀁** 𑀢𑁂𑀲𑀁 𑀧𑀘𑁆𑀘𑀬𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀦𑀁, 𑀢𑁂𑀲𑀁 𑀧𑀘𑁆𑀘𑀬𑀸𑀦𑀁, 𑀢𑀲𑁆𑀲 𑀘 𑀧𑀘𑁆𑀘𑀬𑀸𑀓𑀸𑀭𑀲𑁆𑀲 𑀧𑀪𑁂𑀤𑀁 **𑀇𑀳** 𑀇𑀫𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀼𑀘𑁆𑀘𑀬𑀲𑀗𑁆𑀕𑀳𑀸𑀦𑀦𑁆𑀢𑀭𑁂 𑀞𑀸𑀦𑁂 **𑀬𑀣𑀸𑀭𑀳𑀁** 𑀢𑀁𑀢𑀁𑀧𑀘𑁆𑀘𑀬𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀥𑀫𑁆𑀫𑁂 𑀲𑀢𑀺 𑀢𑀁𑀢𑀁𑀧𑀘𑁆𑀘𑀬𑀸𑀦𑀁 𑀢𑀁𑀢𑀁𑀧𑀘𑁆𑀘𑀬𑀪𑀸𑀯𑀸𑀓𑀸𑀭𑀸𑀦𑀼𑀭𑀽𑀧𑀁 𑀇𑀤𑀸𑀦𑀺 𑀧𑀯𑀓𑁆𑀔𑀸𑀫𑀻𑀢𑀺 𑀬𑁄𑀚𑀦𑀸.
+
+2\. 𑀢𑀢𑁆𑀣 𑀧𑀘𑁆𑀘𑀬𑀲𑀸𑀫𑀕𑁆𑀕𑀺𑀁 𑀧𑀝𑀺𑀘𑁆𑀘 𑀲𑀫𑀁 𑀕𑀦𑁆𑀢𑁆𑀯𑀸 𑀨𑀮𑀸𑀦𑀁 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀏𑀢𑀲𑁆𑀫𑀸𑀢𑀺 **𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑁄,** 𑀧𑀘𑁆𑀘𑀬𑀸𑀓𑀸𑀭𑁄. 𑀦𑀸𑀦𑀧𑁆𑀧𑀓𑀸𑀭𑀸𑀦𑀺 𑀞𑀸𑀦𑀸𑀦𑀺 𑀧𑀘𑁆𑀘𑀬𑀸 𑀏𑀢𑁆𑀣𑀸𑀢𑁆𑀬𑀸𑀤𑀺𑀦𑀸 𑀧𑀝𑁆𑀞𑀸𑀦𑀁, 𑀅𑀦𑀦𑁆𑀢𑀦𑀬𑀲𑀫𑀦𑁆𑀢𑀧𑀝𑁆𑀞𑀸𑀦𑀫𑀳𑀸𑀧𑀓𑀭𑀡𑀁, 𑀢𑀢𑁆𑀣 𑀤𑁂𑀲𑀺𑀢𑀦𑀬𑁄 **𑀧𑀝𑁆𑀞𑀸𑀦𑀦𑀬𑁄**.
+
+3\. **𑀢𑀢𑁆𑀣𑀸**𑀢𑀺 𑀢𑁂𑀲𑀼 𑀤𑁆𑀯𑀻𑀲𑀼 𑀦𑀬𑁂𑀲𑀼. 𑀢𑀲𑁆𑀲 𑀧𑀘𑁆𑀘𑀬𑀥𑀫𑁆𑀫𑀲𑁆𑀲 𑀪𑀸𑀯𑁂𑀦 𑀪𑀯𑀦𑀲𑀻𑀮𑀲𑁆𑀲 𑀪𑀸𑀯𑁄 𑀢𑀩𑁆𑀪𑀸𑀯𑀪𑀸𑀯𑀻𑀪𑀸𑀯𑁄, 𑀲𑁄𑀬𑁂𑀯 𑀆𑀓𑀸𑀭𑀫𑀢𑁆𑀢𑀁, 𑀢𑁂𑀦 𑀉𑀧𑀮𑀓𑁆𑀔𑀺𑀢𑁄 **𑀢𑀩𑁆𑀪𑀸𑀯𑀪𑀸𑀯𑀻𑀪𑀸𑀯𑀸𑀓𑀸𑀭𑀫𑀢𑁆𑀢𑁄𑀧𑀮𑀓𑁆𑀔𑀺𑀢𑁄**. 𑀏𑀢𑁂𑀦𑁂𑀯 𑀢𑀤𑀪𑀸𑀯𑀸𑀪𑀸𑀯𑀸𑀓𑀸𑀭𑀫𑀢𑁆𑀢𑁄𑀧𑀮𑀓𑁆𑀔𑀺𑀢𑀢𑀸𑀧𑀺 𑀅𑀢𑁆𑀣𑀢𑁄 𑀤𑀲𑁆𑀲𑀺𑀢𑀸 𑀳𑁄𑀢𑀺. 𑀅𑀦𑁆𑀯𑀬𑀩𑁆𑀬𑀢𑀺𑀭𑁂𑀓𑀯𑀲𑁂𑀦 𑀳𑀺 𑀧𑀘𑁆𑀘𑀬𑀮𑀓𑁆𑀔𑀡𑀁 𑀤𑀲𑁆𑀲𑁂𑀢𑀩𑁆𑀩𑀁. 𑀢𑁂𑀦𑀸𑀳 𑀪𑀕𑀯𑀸 – ‘‘𑀇𑀫𑀲𑁆𑀫𑀺𑀁 𑀲𑀢𑀺 𑀇𑀤𑀁 𑀳𑁄𑀢𑀺, 𑀇𑀫𑀲𑁆𑀲𑀼𑀧𑁆𑀧𑀸𑀤𑀸 𑀇𑀤𑀫𑀼𑀧𑁆𑀧𑀚𑁆𑀚𑀢𑀺. 𑀇𑀫𑀲𑁆𑀫𑀺𑀁 𑀅𑀲𑀢𑀺 𑀇𑀤𑀁 𑀦 𑀳𑁄𑀢𑀺, 𑀇𑀫𑀲𑁆𑀲 𑀦𑀺𑀭𑁄𑀥𑀸 𑀇𑀤𑀁 𑀦𑀺𑀭𑀼𑀚𑁆𑀛𑀢𑀻’’𑀢𑀺 (𑀫. 𑀦𑀺. 1.404, 406; 𑀲𑀁. 𑀦𑀺. 2.21; 𑀉𑀤𑀸. 1, 2). 𑀧𑀝𑀺𑀘𑁆𑀘 𑀨𑀮𑀁 𑀏𑀢𑀺 𑀏𑀢𑀲𑁆𑀫𑀸𑀢𑀺 𑀧𑀘𑁆𑀘𑀬𑁄. 𑀢𑀺𑀝𑁆𑀞𑀢𑀺 𑀨𑀮𑀁 𑀏𑀢𑁆𑀣 𑀢𑀤𑀸𑀬𑀢𑁆𑀢𑀯𑀼𑀢𑁆𑀢𑀺𑀢𑀸𑀬𑀸𑀢𑀺 𑀞𑀺𑀢𑀺, 𑀆𑀳𑀘𑁆𑀘 𑀯𑀺𑀲𑁂𑀲𑁂𑀢𑁆𑀯𑀸 𑀧𑀯𑀢𑁆𑀢𑀸 𑀧𑀘𑁆𑀘𑀬𑀲𑀗𑁆𑀔𑀸𑀢𑀸 𑀞𑀺𑀢𑀺 **𑀆𑀳𑀘𑁆𑀘𑀧𑀘𑁆𑀘𑀬𑀝𑁆𑀞𑀺𑀢𑀺**. 𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑀦𑀬𑁄 𑀳𑀺 𑀢𑀩𑁆𑀪𑀸𑀯𑀪𑀸𑀯𑀻𑀪𑀸𑀯𑀸𑀓𑀸𑀭𑀫𑀢𑁆𑀢𑀁 𑀉𑀧𑀸𑀤𑀸𑀬 𑀧𑀯𑀢𑁆𑀢𑀢𑁆𑀢𑀸 𑀳𑁂𑀢𑀸𑀤𑀺𑀧𑀘𑁆𑀘𑀬𑀦𑀺𑀬𑀫𑀯𑀺𑀲𑁂𑀲𑀁 𑀅𑀦𑀧𑁂𑀓𑁆𑀔𑀺𑀢𑁆𑀯𑀸 𑀅𑀯𑀺𑀲𑁂𑀲𑀢𑁄𑀯 𑀧𑀯𑀢𑁆𑀢𑀢𑀺, 𑀅𑀬𑀁 𑀧𑀦 𑀳𑁂𑀢𑀸𑀤𑀺𑀢𑀁𑀢𑀁𑀧𑀘𑁆𑀘𑀬𑀸𑀦𑀁 𑀢𑀲𑁆𑀲 𑀢𑀲𑁆𑀲 𑀥𑀫𑁆𑀫𑀦𑁆𑀢𑀭𑀲𑁆𑀲 𑀢𑀁𑀢𑀁𑀧𑀘𑁆𑀘𑀬𑀪𑀸𑀯𑀲𑀸𑀫𑀢𑁆𑀣𑀺𑀬𑀸𑀓𑀸𑀭𑀯𑀺𑀲𑁂𑀲𑀁 𑀉𑀧𑀸𑀤𑀸𑀬 𑀯𑀺𑀲𑁂𑀲𑁂𑀢𑁆𑀯𑀸 𑀧𑀯𑀢𑁆𑀢𑁄𑀢𑀺 𑀆𑀳𑀘𑁆𑀘𑀧𑀘𑁆𑀘𑀬𑀝𑁆𑀞𑀺𑀢𑀺𑀫𑀸𑀭𑀩𑁆𑀪 𑀧𑀯𑀼𑀘𑁆𑀘𑀢𑀻𑀢𑀺. 𑀓𑁂𑀘𑀺 𑀧𑀦 ‘‘𑀆𑀳𑀘𑁆𑀘 𑀓𑀡𑁆𑀞𑀢𑀸𑀮𑀼𑀆𑀤𑀻𑀲𑀼 𑀧𑀳𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀼𑀢𑁆𑀢𑀸 𑀞𑀺𑀢𑀺 **𑀆𑀳𑀘𑁆𑀘𑀧𑀘𑁆𑀘𑀬𑀝𑁆𑀞𑀺𑀢𑀻’’**𑀢𑀺 𑀯𑀡𑁆𑀡𑁂𑀦𑁆𑀢𑀺. 𑀢𑀁 𑀧𑀦 𑀲𑀯𑀦𑀫𑀢𑁆𑀢𑁂𑀦𑁂𑀯 𑀢𑁂𑀲𑀁 𑀅𑀯𑀳𑀲𑀺𑀢𑀩𑁆𑀩𑀯𑀘𑀦𑀢𑀁 𑀧𑀓𑀸𑀲𑁂𑀢𑀺. 𑀦 𑀳𑀺 𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑀦𑀬𑁄, 𑀅𑀜𑁆𑀜𑁄 𑀯𑀸 𑀓𑁄𑀘𑀺 𑀦𑀬𑁄 𑀓𑀡𑁆𑀞𑀢𑀸𑀮𑀼𑀆𑀤𑀻𑀲𑀼 𑀅𑀦𑀸𑀳𑀘𑁆𑀘 𑀤𑁂𑀲𑁂𑀢𑀼𑀁 𑀲𑀓𑁆𑀓𑀸𑀢𑀺. **𑀯𑁄𑀫𑀺𑀲𑁆𑀲𑁂𑀢𑁆𑀯𑀸**𑀢𑀺 𑀧𑀝𑁆𑀞𑀸𑀦𑀦𑀬𑀫𑁆𑀧𑀺 𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑁂𑀬𑁂𑀯 𑀧𑀓𑁆𑀔𑀺𑀧𑀺𑀢𑁆𑀯𑀸 𑀢𑀩𑁆𑀪𑀸𑀯𑀪𑀸𑀯𑀻𑀪𑀸𑀯𑁂𑀦 𑀳𑁂𑀢𑀸𑀤𑀺𑀧𑀘𑁆𑀘𑀬𑀯𑀲𑁂𑀦 𑀘 𑀫𑀺𑀲𑁆𑀲𑁂𑀢𑁆𑀯𑀸 **𑀆𑀘𑀭𑀺𑀬𑀸** 𑀲𑀗𑁆𑀕𑀳𑀓𑀸𑀭𑀸𑀤𑀬𑁄 **𑀧𑀧𑀜𑁆𑀘𑁂𑀦𑁆𑀢𑀺** 𑀯𑀺𑀢𑁆𑀣𑀸𑀭𑁂𑀦𑁆𑀢𑀺, 𑀫𑀬𑀁 𑀧𑀦 𑀯𑀺𑀲𑀼𑀁 𑀯𑀺𑀲𑀼𑀁𑀬𑁂𑀯 𑀤𑀲𑁆𑀲𑀬𑀺𑀲𑁆𑀲𑀸𑀫𑀸𑀢𑁆𑀬𑀥𑀺𑀧𑁆𑀧𑀸𑀬𑁄.
+
+#### 𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸
+
+4\. 𑀦 𑀯𑀺𑀚𑀸𑀦𑀸𑀢𑀻𑀢𑀺 𑀅𑀯𑀺𑀚𑁆𑀚𑀸, 𑀅𑀯𑀺𑀦𑁆𑀤𑀺𑀬𑀁 𑀯𑀸 𑀓𑀸𑀬𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀸𑀤𑀺𑀁 𑀯𑀺𑀦𑁆𑀤𑀢𑀺 𑀧𑀝𑀺𑀮𑀪𑀢𑀺, 𑀯𑀺𑀦𑁆𑀤𑀺𑀬𑀁 𑀯𑀸 𑀓𑀸𑀬𑀲𑀼𑀘𑀭𑀺𑀢𑀸𑀤𑀺𑀁 𑀦 𑀯𑀺𑀦𑁆𑀤𑀢𑀺, 𑀯𑁂𑀤𑀺𑀢𑀩𑁆𑀩𑀁 𑀯𑀸 𑀘𑀢𑀼𑀲𑀘𑁆𑀘𑀸𑀤𑀺𑀓𑀁 𑀦 𑀯𑀺𑀤𑀺𑀢𑀁 𑀓𑀭𑁄𑀢𑀺, 𑀅𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑁂 𑀯𑀸 𑀚𑀯𑀸𑀧𑁂𑀢𑀺, 𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑁂 𑀯𑀸 𑀦 𑀚𑀯𑀸𑀧𑁂𑀢𑀻𑀢𑀺 𑀅𑀯𑀺𑀚𑁆𑀚𑀸, 𑀘𑀢𑀽𑀲𑀼 𑀅𑀭𑀺𑀬𑀲𑀘𑁆𑀘𑁂𑀲𑀼 𑀧𑀼𑀩𑁆𑀩𑀦𑁆𑀢𑀸𑀤𑀻𑀲𑀼 𑀘𑀢𑀽𑀲𑀼 𑀅𑀜𑁆𑀜𑀸𑀡𑀲𑁆𑀲𑁂𑀢𑀁 𑀦𑀸𑀫𑀁. 𑀅𑀯𑀺𑀚𑁆𑀚𑀸 𑀏𑀯 𑀧𑀘𑁆𑀘𑀬𑁄 **𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀧𑀘𑁆𑀘𑀬𑁄**. 𑀢𑀢𑁄 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀧𑀘𑁆𑀘𑀬𑀸 𑀲𑀗𑁆𑀔𑀢𑀫𑀪𑀺𑀲𑀗𑁆𑀔𑀭𑁄𑀦𑁆𑀢𑀻𑀢𑀺 **𑀲𑀗𑁆𑀔𑀸𑀭𑀸,** 𑀓𑀼𑀲𑀮𑀸𑀓𑀼𑀲𑀮𑀓𑀫𑁆𑀫𑀸𑀦𑀺. 𑀢𑁂 𑀢𑀺𑀯𑀺𑀥𑀸 𑀧𑀼𑀜𑁆𑀜𑀸𑀪𑀺𑀲𑀗𑁆𑀔𑀸𑀭𑁄 𑀅𑀧𑀼𑀜𑁆𑀜𑀸𑀪𑀺𑀲𑀗𑁆𑀔𑀸𑀭𑁄 𑀆𑀦𑁂𑀜𑁆𑀚𑀸𑀪𑀺𑀲𑀗𑁆𑀔𑀸𑀭𑁄𑀢𑀺. 𑀢𑀢𑁆𑀣𑀓𑀸𑀫𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸 𑀢𑁂𑀭𑀲 𑀓𑀼𑀲𑀮𑀘𑁂𑀢𑀦𑀸 𑀧𑀼𑀜𑁆𑀜𑀸𑀪𑀺𑀲𑀗𑁆𑀔𑀸𑀭𑁄, 𑀤𑁆𑀯𑀸𑀤𑀲 𑀅𑀓𑀼𑀲𑀮𑀘𑁂𑀢𑀦𑀸 𑀅𑀧𑀼𑀜𑁆𑀜𑀸𑀪𑀺𑀲𑀗𑁆𑀔𑀸𑀭𑁄, 𑀘𑀢𑀲𑁆𑀲𑁄 𑀆𑀭𑀼𑀧𑁆𑀧𑀘𑁂𑀢𑀦𑀸 𑀆𑀦𑁂𑀜𑁆𑀚𑀸𑀪𑀺𑀲𑀗𑁆𑀔𑀸𑀭𑁄𑀢𑀺 𑀏𑀯𑀫𑁂𑀢𑀸 𑀏𑀓𑀽𑀦𑀢𑀺𑀁𑀲 𑀘𑁂𑀢𑀦𑀸 𑀲𑀗𑁆𑀔𑀸𑀭𑀸 𑀦𑀸𑀫. 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀯𑀲𑁂𑀦 𑀏𑀓𑀽𑀦𑀯𑀻𑀲𑀢𑀺𑀯𑀺𑀥𑀁, 𑀧𑀯𑀢𑁆𑀢𑀺𑀯𑀲𑁂𑀦 𑀤𑁆𑀯𑀢𑁆𑀢𑀺𑀁𑀲𑀯𑀺𑀥𑀁 𑀯𑀺𑀧𑀸𑀓𑀘𑀺𑀢𑁆𑀢𑀁 **𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀁** 𑀦𑀸𑀫. 𑀦𑀸𑀫𑀜𑁆𑀘 𑀭𑀽𑀧𑀜𑁆𑀘 **𑀦𑀸𑀫𑀭𑀽𑀧𑀁**. 𑀢𑀢𑁆𑀣 𑀦𑀸𑀫𑀁 𑀇𑀥 𑀯𑁂𑀤𑀦𑀸𑀤𑀺𑀓𑁆𑀔𑀦𑁆𑀥𑀢𑁆𑀢𑀬𑀁, 𑀭𑀽𑀧𑀁 𑀧𑀦 𑀪𑀽𑀢𑀼𑀧𑀸𑀤𑀸𑀬𑀪𑁂𑀤𑀢𑁄 𑀤𑀼𑀯𑀺𑀥𑀁 𑀓𑀫𑁆𑀫𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀭𑀽𑀧𑀁, 𑀢𑀤𑀼𑀪𑀬𑀫𑁆𑀧𑀺 𑀇𑀥 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀲𑀳𑀕𑀢𑀦𑁆𑀢𑀺 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀁. **𑀦𑀸𑀫𑀭𑀽𑀧𑀧𑀘𑁆𑀘𑀬𑀸**𑀢𑀺 𑀏𑀢𑁆𑀣 𑀦𑀸𑀫𑀜𑁆𑀘 𑀭𑀽𑀧𑀜𑁆𑀘 𑀦𑀸𑀫𑀭𑀽𑀧𑀜𑁆𑀘 𑀦𑀸𑀫𑀭𑀽𑀧𑀦𑁆𑀢𑀺 𑀲𑀭𑀽𑀧𑁂𑀓𑀲𑁂𑀲𑁄 𑀯𑁂𑀤𑀺𑀢𑀩𑁆𑀩𑁄. 𑀘𑀓𑁆𑀔𑀸𑀤𑀻𑀦𑀺 𑀙 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀺𑀓𑀸𑀬𑀢𑀦𑀸𑀦𑀺, 𑀓𑁂𑀲𑀜𑁆𑀘𑀺 𑀫𑀢𑁂𑀦 𑀭𑀽𑀧𑀸𑀤𑀻𑀦𑀺 𑀙 𑀩𑀸𑀳𑀺𑀭𑀸𑀬𑀢𑀦𑀸𑀦𑀺𑀧𑀺 𑀯𑀸 𑀆𑀬𑀢𑀦𑀁 𑀦𑀸𑀫. 𑀙 𑀆𑀬𑀢𑀦𑀸𑀦𑀺 𑀘 𑀙𑀝𑁆𑀞𑀸𑀬𑀢𑀦𑀜𑁆𑀘 **𑀲𑀴𑀸𑀬𑀢𑀦𑀁**. 𑀘𑀓𑁆𑀔𑀼𑀲𑀫𑁆𑀨𑀲𑁆𑀲𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀙𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑁄 𑀨𑀲𑁆𑀲𑁄 **𑀨𑀲𑁆𑀲𑁄** 𑀦𑀸𑀫. 𑀲𑀼𑀔𑀤𑀼𑀓𑁆𑀔𑀼𑀧𑁂𑀓𑁆𑀔𑀸𑀯𑀲𑁂𑀦 𑀢𑀺𑀯𑀺𑀥𑀸 **𑀯𑁂𑀤𑀦𑀸**.
+
+𑀓𑀸𑀫𑀢𑀡𑁆𑀳𑀸 𑀪𑀯𑀢𑀡𑁆𑀳𑀸 𑀯𑀺𑀪𑀯𑀢𑀡𑁆𑀳𑀸𑀢𑀺 𑀢𑀺𑀯𑀺𑀥𑀸 **𑀢𑀡𑁆𑀳𑀸**. 𑀙𑀴𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀧𑀦 𑀅𑀝𑁆𑀞𑀲𑀢𑀧𑁆𑀧𑀪𑁂𑀤𑀸 𑀳𑁄𑀦𑁆𑀢𑀺 𑀓𑀸𑀫𑀼𑀧𑀸𑀤𑀸𑀦𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀘𑀢𑁆𑀢𑀸𑀭𑀺 𑀉𑀧𑀸𑀤𑀸𑀦𑀸𑀦𑀺. 𑀏𑀢𑁆𑀣 𑀘 𑀤𑀼𑀩𑁆𑀩𑀮𑀸 𑀢𑀡𑁆𑀳𑀸 𑀢𑀡𑁆𑀳𑀸 𑀦𑀸𑀫, 𑀩𑀮𑀯𑀢𑀻 𑀉𑀧𑀸𑀤𑀸𑀦𑀁. 𑀅𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀯𑀺𑀲𑀬𑀧𑀢𑁆𑀣𑀦𑀸 𑀯𑀸 𑀢𑀡𑁆𑀳𑀸 𑀢𑀫𑀲𑀺 𑀘𑁄𑀭𑀸𑀦𑀁 𑀳𑀢𑁆𑀣𑀧𑁆𑀧𑀲𑀸𑀭𑀡𑀁 𑀯𑀺𑀬, 𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀯𑀺𑀲𑀬𑀕𑁆𑀕𑀳𑀡𑀁 𑀉𑀧𑀸𑀤𑀸𑀦𑀁 𑀘𑁄𑀭𑀸𑀦𑀁 𑀳𑀢𑁆𑀣𑀧𑁆𑀧𑀢𑁆𑀢𑀲𑁆𑀲 𑀕𑀳𑀡𑀁 𑀯𑀺𑀬. 𑀅𑀧𑁆𑀧𑀺𑀘𑁆𑀙𑀢𑀸𑀧𑀝𑀺𑀧𑀓𑁆𑀔𑀸 𑀢𑀡𑁆𑀳𑀸, 𑀲𑀦𑁆𑀢𑁄𑀲𑀧𑁆𑀧𑀝𑀺𑀧𑀓𑁆𑀔𑀁 𑀉𑀧𑀸𑀤𑀸𑀦𑀁. 𑀧𑀭𑀺𑀬𑁂𑀲𑀦𑀤𑀼𑀓𑁆𑀔𑀫𑀽𑀮𑀁 𑀢𑀡𑁆𑀳𑀸, 𑀆𑀭𑀓𑁆𑀔𑀤𑀼𑀓𑁆𑀔𑀫𑀽𑀮𑀁 𑀉𑀧𑀸𑀤𑀸𑀦𑀦𑁆𑀢𑀺 𑀅𑀬𑀫𑁂𑀢𑁂𑀲𑀁 𑀯𑀺𑀲𑁂𑀲𑁄. 𑀓𑀫𑁆𑀫𑀪𑀯𑁄 𑀉𑀧𑀧𑀢𑁆𑀢𑀺𑀪𑀯𑁄𑀢𑀺 𑀤𑀼𑀯𑀺𑀥𑁄 **𑀪𑀯𑁄**. 𑀢𑀢𑁆𑀣 𑀧𑀞𑀫𑁄 𑀪𑀯𑀢𑀺 𑀏𑀢𑀲𑁆𑀫𑀸 𑀨𑀮𑀦𑁆𑀢𑀺 𑀪𑀯𑁄, 𑀲𑁄 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀸𑀓𑀼𑀲𑀮𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀏𑀓𑀽𑀦𑀢𑀺𑀁𑀲𑀯𑀺𑀥𑁄. 𑀤𑀼𑀢𑀺𑀬𑁄 𑀧𑀦 𑀪𑀯𑀢𑀻𑀢𑀺 𑀪𑀯𑁄, 𑀲𑁄 𑀓𑀸𑀫𑀪𑀯𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀦𑀯𑀯𑀺𑀥𑁄. **𑀉𑀧𑀸𑀤𑀸𑀦𑀧𑀘𑁆𑀘𑀬𑀸 𑀪𑀯𑁄**𑀢𑀺 𑀘𑁂𑀢𑁆𑀣 𑀉𑀧𑀧𑀢𑁆𑀢𑀺𑀪𑀯𑁄𑀧𑀺 𑀅𑀥𑀺𑀧𑁆𑀧𑁂𑀢𑁄. **𑀪𑀯𑀧𑀘𑁆𑀘𑀬𑀸 𑀚𑀸𑀢𑀻**𑀢𑀺 𑀓𑀫𑁆𑀫𑀪𑀯𑁄𑀯. 𑀲𑁄 𑀳𑀺 𑀚𑀸𑀢𑀺𑀬𑀸 𑀧𑀘𑁆𑀘𑀬𑁄 𑀳𑁄𑀢𑀺, 𑀦 𑀇𑀢𑀭𑁄. 𑀲𑁄 𑀳𑀺 𑀧𑀞𑀫𑀸𑀪𑀺𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀓𑁆𑀔𑀦𑁆𑀥𑀲𑀪𑀸𑀯𑁄 𑀚𑀸𑀢𑀺𑀬𑁂𑀯, 𑀦 𑀘 𑀢𑀤𑁂𑀯 𑀢𑀲𑁆𑀲 𑀓𑀸𑀭𑀡𑀁 𑀬𑀼𑀢𑁆𑀢𑀁. 𑀢𑁂𑀲𑀁 𑀢𑁂𑀲𑀁 𑀲𑀢𑁆𑀢𑀸𑀦𑀁 𑀢𑀁𑀢𑀁𑀕𑀢𑀺𑀆𑀤𑀻𑀲𑀼 𑀅𑀢𑁆𑀢𑀪𑀸𑀯𑀧𑀝𑀺𑀮𑀸𑀪𑁄 **𑀚𑀸𑀢𑀺**. 𑀢𑀣𑀸𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀲𑁆𑀲 𑀘 𑀅𑀢𑁆𑀢𑀪𑀸𑀯𑀲𑁆𑀲 𑀧𑀼𑀭𑀸𑀡𑀪𑀸𑀯𑁄 **𑀚𑀭𑀸**. 𑀏𑀢𑀲𑁆𑀲𑁂𑀯 𑀏𑀓𑀪𑀯𑀧𑀭𑀺𑀘𑁆𑀙𑀺𑀦𑁆𑀦𑀲𑁆𑀲 𑀧𑀭𑀺𑀬𑁄𑀲𑀸𑀦𑀁 **𑀫𑀭𑀡𑀁**. 𑀜𑀸𑀢𑀺𑀩𑁆𑀬𑀲𑀦𑀸𑀤𑀻𑀳𑀺 𑀨𑀼𑀝𑁆𑀞𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀲𑀦𑁆𑀢𑀸𑀧𑁄 **𑀲𑁄𑀓𑁄**. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀯𑀘𑀻𑀧𑀮𑀸𑀧𑁄 **𑀧𑀭𑀺𑀤𑁂𑀯𑁄**. 𑀓𑀸𑀬𑀺𑀓𑀤𑀼𑀓𑁆𑀔𑀯𑁂𑀤𑀦𑀸 **𑀤𑀼𑀓𑁆𑀔𑀁**. 𑀫𑀸𑀦𑀲𑀺𑀓𑀤𑀼𑀓𑁆𑀔𑀯𑁂𑀤𑀦𑀸 **𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁**. 𑀜𑀸𑀢𑀺𑀩𑁆𑀬𑀲𑀦𑀸𑀤𑀻𑀳𑀺 𑀨𑀼𑀝𑁆𑀞𑀲𑁆𑀲 𑀅𑀥𑀺𑀫𑀢𑁆𑀢𑀘𑁂𑀢𑁄𑀤𑀼𑀓𑁆𑀔𑀧𑁆𑀧𑀪𑀸𑀯𑀺𑀢𑁄 𑀪𑀼𑀲𑁄 𑀆𑀬𑀸𑀲𑁄 **𑀉𑀧𑀸𑀬𑀸𑀲𑁄**.
+
+𑀏𑀢𑁆𑀣 𑀘 𑀲𑀢𑀺𑀧𑀺 𑀯𑀢𑁆𑀣𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀤𑀺𑀓𑁂 𑀧𑀘𑁆𑀘𑀬𑀦𑁆𑀢𑀭𑁂 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀤𑀺𑀏𑀓𑁂𑀓𑀧𑀘𑁆𑀘𑀬𑀕𑁆𑀕𑀳𑀡𑀁 𑀧𑀥𑀸𑀦𑀪𑀸𑀯𑀢𑁄, 𑀧𑀸𑀓𑀝𑀪𑀸𑀯𑀢𑁄 𑀘𑀸𑀢𑀺 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀁. 𑀏𑀢𑁆𑀣 𑀘 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀦𑀼𑀲𑀬𑀺𑀢𑁂𑀬𑁂𑀯 𑀲𑀦𑁆𑀢𑀸𑀦𑁂 𑀲𑀗𑁆𑀔𑀸𑀭𑀸𑀦𑀁 𑀯𑀺𑀧𑀸𑀓𑀥𑀫𑁆𑀫𑀪𑀸𑀯𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀦𑀢𑁄 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀧𑀘𑁆𑀘𑀬𑀸𑀲𑀗𑁆𑀔𑀸𑀭𑀸𑀲𑀫𑁆𑀪𑀯𑀦𑁆𑀢𑀺, 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀜𑁆𑀘 𑀲𑀗𑁆𑀔𑀸𑀭𑀚𑀦𑀺𑀢𑀁 𑀳𑀼𑀢𑁆𑀯𑀸 𑀪𑀯𑀦𑁆𑀢𑀭𑁂 𑀧𑀢𑀺𑀝𑁆𑀞𑀸𑀢𑀺. 𑀦 𑀳𑀺 𑀚𑀦𑀓𑀸𑀪𑀸𑀯𑁂 𑀢𑀲𑁆𑀲𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀺 𑀲𑀺𑀬𑀸, 𑀢𑀲𑁆𑀫𑀸 𑀲𑀗𑁆𑀔𑀸𑀭𑀧𑀘𑁆𑀘𑀬𑀸 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀁. 𑀦𑀸𑀫𑀭𑀽𑀧𑀜𑁆𑀘 𑀧𑀼𑀩𑁆𑀩𑀗𑁆𑀕𑀫𑀸𑀥𑀺𑀝𑁆𑀞𑀸𑀦𑀪𑀽𑀢𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀼𑀧𑀢𑁆𑀣𑀤𑁆𑀥𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀧𑀯𑀢𑁆𑀢𑀻𑀲𑀼 𑀧𑀢𑀺𑀝𑁆𑀞𑀳𑀢𑀻𑀢𑀺 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀧𑀘𑁆𑀘𑀬𑀸𑀦𑀸𑀫𑀭𑀽𑀧𑀁, 𑀲𑀴𑀸𑀬𑀢𑀦𑀜𑁆𑀘 𑀦𑀸𑀫𑀭𑀽𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑀫𑁂𑀯 𑀙𑀩𑁆𑀩𑀺𑀥𑀨𑀲𑁆𑀲𑀲𑁆𑀲 𑀤𑁆𑀯𑀸𑀭𑀪𑀸𑀯𑁂𑀦 𑀬𑀣𑀸𑀭𑀳𑀁 𑀧𑀯𑀢𑁆𑀢𑀢𑀺, 𑀦𑁄 𑀅𑀜𑁆𑀜𑀣𑀸𑀢𑀺 𑀦𑀸𑀫𑀭𑀽𑀧𑀧𑀘𑁆𑀘𑀬𑀸 𑀲𑀴𑀸𑀬𑀢𑀦𑀁. 𑀨𑀲𑁆𑀲𑁄 𑀘 𑀲𑀴𑀸𑀬𑀢𑀦𑀲𑀫𑁆𑀪𑀯𑁂𑀬𑁂𑀯 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 𑀨𑀼𑀲𑀢𑀺. 𑀦 𑀳𑀺 𑀤𑁆𑀯𑀸𑀭𑀸𑀪𑀸𑀯𑁂 𑀢𑀲𑁆𑀲𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀺 𑀲𑀺𑀬𑀸𑀢𑀺 𑀲𑀴𑀸𑀬𑀢𑀦𑀧𑀘𑁆𑀘𑀬𑀸 𑀨𑀲𑁆𑀲𑁄. 𑀇𑀝𑁆𑀞𑀸𑀦𑀺𑀝𑁆𑀞𑀫𑀚𑁆𑀛𑀢𑁆𑀢𑀜𑁆𑀘 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 𑀨𑀼𑀲𑀦𑁆𑀢𑁄𑀬𑁂𑀯 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀢𑀺, 𑀦𑁄 𑀅𑀜𑁆𑀜𑀣𑀸𑀢𑀺 𑀨𑀲𑁆𑀲𑀧𑀘𑁆𑀘𑀬𑀸 𑀯𑁂𑀤𑀦𑀸. 𑀯𑁂𑀤𑀦𑀻𑀬𑁂𑀲𑀼 𑀘 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀅𑀲𑁆𑀲𑀸𑀤𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀺𑀦𑁄 𑀯𑁂𑀤𑀦𑀸𑀳𑁂𑀢𑀼𑀓𑀸 𑀢𑀡𑁆𑀳𑀸 𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀢𑀻𑀢𑀺 𑀯𑁂𑀤𑀦𑀸𑀧𑀘𑁆𑀘𑀬𑀸 𑀢𑀡𑁆𑀳𑀸. 𑀢𑀡𑁆𑀳𑀸𑀲𑀺𑀦𑁂𑀳𑀧𑀺𑀧𑀸𑀲𑀺𑀢𑀸𑀬𑁂𑀯 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀉𑀧𑀸𑀤𑀸𑀬 𑀤𑀴𑁆𑀳𑀪𑀸𑀯𑀸𑀬 𑀲𑀁𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺. 𑀢𑀡𑁆𑀳𑀸𑀬 𑀳𑀺 𑀭𑀽𑀧𑀸𑀤𑀻𑀦𑀺 𑀅𑀲𑁆𑀲𑀸𑀤𑁂𑀢𑁆𑀯𑀸 𑀅𑀲𑁆𑀲𑀸𑀤𑁂𑀢𑁆𑀯𑀸 𑀓𑀸𑀫𑁂𑀲𑀼 𑀧𑀸𑀢𑀩𑁆𑀬𑀢𑀁 𑀆𑀧𑀚𑁆𑀚𑀦𑁆𑀢𑀻𑀢𑀺 𑀢𑀡𑁆𑀳𑀸 𑀓𑀸𑀫𑀼𑀧𑀸𑀤𑀸𑀦𑀲𑁆𑀲 𑀧𑀘𑁆𑀘𑀬𑁄. 𑀢𑀣𑀸 𑀭𑀽𑀧𑀸𑀤𑀺𑀪𑁂𑀤𑁂𑀕𑀥𑀺𑀢𑁄 ‘‘𑀦𑀢𑁆𑀣𑀺 𑀤𑀺𑀦𑁆𑀦’’𑀦𑁆𑀢𑁆𑀬𑀸𑀤𑀺𑀦𑀸 𑀫𑀺𑀘𑁆𑀙𑀸𑀤𑀲𑁆𑀲𑀦𑀁 𑀲𑀁𑀲𑀸𑀭𑀢𑁄 𑀫𑀼𑀘𑁆𑀘𑀺𑀢𑀼𑀓𑀸𑀫𑁄 𑀅𑀲𑀼𑀤𑁆𑀥𑀺𑀫𑀕𑁆𑀕𑁂 𑀲𑀼𑀤𑁆𑀥𑀺𑀫𑀕𑁆𑀕𑀧𑀭𑀸𑀫𑀸𑀲𑀁 𑀔𑀦𑁆𑀥𑁂𑀲𑀼 𑀅𑀢𑁆𑀢𑀢𑁆𑀢𑀦𑀺𑀬𑀕𑀸𑀳𑀪𑀽𑀢𑀁 𑀅𑀢𑁆𑀢𑀯𑀸𑀤𑀤𑀲𑁆𑀲𑀦𑀤𑁆𑀯𑀬𑀜𑁆𑀘 𑀕𑀡𑁆𑀳𑀸𑀢𑀺, 𑀢𑀲𑁆𑀫𑀸 𑀤𑀺𑀝𑁆𑀞𑀼𑀧𑀸𑀤𑀸𑀤𑀻𑀦𑀫𑁆𑀧𑀺 𑀧𑀘𑁆𑀘𑀬𑁄𑀢𑀺 𑀢𑀡𑁆𑀳𑀸𑀧𑀘𑁆𑀘𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀁. 𑀬𑀣𑀸𑀭𑀳𑀁 𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀸𑀦𑀼𑀲𑀬𑀯𑀲𑁂𑀦 𑀉𑀧𑀸𑀤𑀸𑀦𑀧𑀢𑀺𑀝𑁆𑀞𑀺𑀢𑀸𑀬𑁂𑀯 𑀲𑀢𑁆𑀢𑀸 𑀓𑀫𑁆𑀫𑀸𑀬𑀽𑀳𑀦𑀸𑀬 𑀲𑀁𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀻𑀢𑀺 𑀉𑀧𑀸𑀤𑀸𑀦𑀁 𑀪𑀯𑀲𑁆𑀲 𑀧𑀘𑁆𑀘𑀬𑁄. 𑀉𑀧𑀧𑀢𑁆𑀢𑀺𑀪𑀯𑀲𑀗𑁆𑀔𑀸𑀢𑀸 𑀘 𑀚𑀸𑀢𑀺 𑀓𑀫𑁆𑀫𑀪𑀯𑀳𑁂𑀢𑀼𑀓𑀸𑀬𑁂𑀯. 𑀩𑀻𑀚𑀢𑁄 𑀅𑀗𑁆𑀓𑀼𑀭𑁄 𑀯𑀺𑀬 𑀢𑀢𑁆𑀣 𑀢𑀢𑁆𑀣 𑀲𑀫𑀼𑀧𑀮𑀩𑁆𑀪𑀢𑀻𑀢𑀺 𑀪𑀯𑁄 𑀚𑀸𑀢𑀺𑀬𑀸 𑀧𑀘𑁆𑀘𑀬𑁄 𑀦𑀸𑀫. 𑀲𑀢𑀺 𑀘 𑀚𑀸𑀢𑀺𑀬𑀸 𑀏𑀯 𑀚𑀭𑀸𑀫𑀭𑀡𑀲𑀫𑁆𑀪𑀯𑁄. 𑀦 𑀳𑀺 𑀅𑀚𑀸𑀢𑀸𑀦𑀁 𑀚𑀭𑀸𑀫𑀭𑀡𑀲𑀫𑁆𑀪𑀯𑁄 𑀳𑁄𑀢𑀻𑀢𑀺 𑀚𑀸𑀢𑀺 𑀚𑀭𑀸𑀫𑀭𑀡𑀸𑀦𑀁 𑀧𑀘𑁆𑀘𑀬𑁄𑀢𑀺 𑀏𑀯𑀫𑁂𑀢𑁂𑀲𑀁 𑀢𑀩𑁆𑀪𑀸𑀯𑀪𑀸𑀯𑀻𑀪𑀸𑀯𑁄 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑁄.
+
+**𑀏𑀯𑀫𑁂𑀢𑀲𑁆𑀲 𑀓𑁂𑀯𑀮𑀲𑁆𑀲 𑀤𑀼𑀓𑁆𑀔𑀓𑁆𑀔𑀦𑁆𑀥𑀲𑁆𑀲 𑀲𑀫𑀼𑀤𑀬𑁄 𑀳𑁄𑀢𑀻**𑀢𑀺 𑀬𑀣𑀸𑀯𑀼𑀢𑁆𑀢𑁂𑀦 𑀧𑀘𑁆𑀘𑀬𑀧𑀭𑀫𑁆𑀧𑀭𑀯𑀺𑀥𑀺𑀦𑀸, 𑀦 𑀧𑀦 𑀇𑀲𑁆𑀲𑀭𑀦𑀺𑀫𑁆𑀫𑀸𑀦𑀸𑀤𑀻𑀳𑀺 **𑀏𑀢𑀲𑁆𑀲** 𑀯𑀝𑁆𑀝𑀲𑀗𑁆𑀔𑀸𑀢𑀲𑁆𑀲 **𑀓𑁂𑀯𑀮𑀲𑁆𑀲** 𑀲𑀼𑀔𑀸𑀤𑀻𑀳𑀺 𑀅𑀲𑀫𑁆𑀫𑀺𑀲𑁆𑀲𑀲𑁆𑀲, 𑀲𑀓𑀮𑀲𑁆𑀲 𑀯𑀸 **𑀤𑀼𑀓𑁆𑀔𑀓𑁆𑀔𑀦𑁆𑀥𑀲𑁆𑀲** 𑀤𑀼𑀓𑁆𑀔𑀭𑀸𑀲𑀺𑀲𑁆𑀲 𑀦 𑀲𑀼𑀔𑀲𑀼𑀪𑀸𑀤𑀻𑀦𑀁 **𑀲𑀫𑀼𑀤𑀬𑁄** 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀺 𑀳𑁄𑀢𑀺. **𑀏𑀢𑁆𑀣** 𑀇𑀫𑀲𑁆𑀫𑀺𑀁 𑀧𑀘𑁆𑀘𑀬𑀲𑀗𑁆𑀕𑀳𑀸𑀥𑀺𑀓𑀸𑀭𑁂.
+
+5\. 𑀅𑀢𑀢𑀺 𑀲𑀢𑀢𑀁 𑀕𑀘𑁆𑀙𑀢𑀺 𑀧𑀯𑀢𑁆𑀢𑀢𑀻𑀢𑀺 **𑀅𑀤𑁆𑀥𑀸,** 𑀓𑀸𑀮𑁄.
+
+6\. **𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀲𑀗𑁆𑀔𑀸𑀭𑀸 𑀅𑀢𑀻𑀢𑁄 𑀅𑀤𑁆𑀥𑀸** 𑀅𑀢𑀻𑀢𑀪𑀯𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀳𑁂𑀢𑀽𑀦𑀫𑁂𑀯𑁂𑀢𑁆𑀣 𑀅𑀥𑀺𑀧𑁆𑀧𑁂𑀢𑀢𑁆𑀢𑀸, 𑀅𑀤𑁆𑀥𑀸𑀕𑁆𑀕𑀳𑀡𑁂𑀦 𑀘 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀤𑀻𑀦𑀁 𑀥𑀫𑁆𑀫𑀸𑀦𑀫𑁂𑀯 𑀕𑀳𑀡𑀁 𑀢𑀩𑁆𑀩𑀺𑀦𑀺𑀫𑀼𑀢𑁆𑀢𑀲𑁆𑀲 𑀓𑀲𑁆𑀲𑀘𑀺 𑀓𑀸𑀮𑀲𑁆𑀲 𑀅𑀦𑀼𑀧𑀮𑀩𑁆𑀪𑀦𑀢𑁄. 𑀦𑀺𑀭𑀼𑀤𑁆𑀥𑀸𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑀸 𑀏𑀯 𑀳𑀺 𑀥𑀫𑁆𑀫𑀸 𑀅𑀢𑀻𑀢𑀸𑀦𑀸𑀕𑀢𑀓𑀸𑀮𑀯𑀲𑁂𑀦 𑀉𑀧𑁆𑀧𑀸𑀤𑀸𑀤𑀺𑀓𑁆𑀔𑀡𑀢𑁆𑀢𑀬𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸 𑀘 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀓𑀸𑀮𑀯𑀲𑁂𑀦 𑀯𑁄𑀳𑀭𑀻𑀬𑀦𑁆𑀢𑀺. **𑀚𑀸𑀢𑀺𑀚𑀭𑀸𑀫𑀭𑀡𑀁 𑀅𑀦𑀸𑀕𑀢𑁄 𑀅𑀤𑁆𑀥𑀸** 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀳𑁂𑀢𑀼𑀢𑁄 𑀅𑀦𑀸𑀕𑀢𑁂 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀦𑀢𑁄. **𑀫𑀚𑁆𑀛𑁂 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑁄 𑀅𑀤𑁆𑀥𑀸** 𑀅𑀢𑀻𑀢𑀳𑁂𑀢𑀼𑀢𑁄 𑀇𑀥 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀦𑀓𑀨𑀮𑀲𑀪𑀸𑀯𑀢𑁆𑀢𑀸, 𑀅𑀦𑀸𑀕𑀢𑀨𑀮𑀲𑁆𑀲 𑀇𑀥 𑀳𑁂𑀢𑀼𑀲𑀪𑀸𑀯𑀢𑁆𑀢𑀸 𑀘 𑀫𑀚𑁆𑀛𑁂 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀤𑀻𑀦𑀺 𑀅𑀝𑁆𑀞𑀗𑁆𑀕𑀸𑀦𑀺 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑁄 𑀅𑀤𑁆𑀥𑀸.
+
+8\. 𑀦𑀦𑀼 𑀲𑁄𑀓𑀧𑀭𑀺𑀤𑁂𑀯𑀸𑀤𑀬𑁄𑀧𑀺 𑀅𑀗𑁆𑀕𑀪𑀸𑀯𑁂𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸𑀢𑀺 𑀆𑀳 **‘‘𑀲𑁄𑀓𑀸𑀤𑀺𑀯𑀘𑀦’’**𑀦𑁆𑀢𑁆𑀬𑀸𑀤𑀺. 𑀲𑁄𑀓𑀸𑀤𑀺𑀯𑀘𑀦𑀁 𑀚𑀸𑀢𑀺𑀬𑀸 𑀦𑀺𑀲𑁆𑀲𑀦𑁆𑀤𑀲𑁆𑀲 𑀅𑀫𑀼𑀔𑁆𑀬𑀨𑀮𑀫𑀢𑁆𑀢𑀲𑁆𑀲 𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀁, 𑀦 𑀧𑀦 𑀯𑀺𑀲𑀼𑀁 𑀅𑀗𑁆𑀕𑀤𑀲𑁆𑀲𑀦𑀦𑁆𑀢𑁆𑀬𑀢𑁆𑀣𑁄.
+
+9\. **𑀢𑀡𑁆𑀳𑀼𑀧𑀸𑀤𑀸𑀦𑀪𑀯𑀸𑀧𑀺** **𑀕𑀳𑀺𑀢𑀸 𑀳𑁄𑀦𑁆𑀢𑀻**𑀢𑀺 𑀓𑀺𑀮𑁂𑀲𑀪𑀸𑀯𑀲𑀸𑀫𑀜𑁆𑀜𑀢𑁄 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀕𑁆𑀕𑀳𑀡𑁂𑀦 𑀢𑀡𑁆𑀳𑀼𑀧𑀸𑀤𑀸𑀦𑀸𑀦𑀺, 𑀓𑀫𑁆𑀫𑀪𑀯𑀲𑀸𑀫𑀜𑁆𑀜𑀢𑁄 𑀲𑀗𑁆𑀔𑀸𑀭𑀕𑁆𑀕𑀳𑀡𑁂𑀦 𑀓𑀫𑁆𑀫𑀪𑀯𑁄 𑀕𑀳𑀺𑀢𑁄. 𑀢𑀣𑀸 𑀢𑀡𑁆𑀳𑀼𑀧𑀸𑀤𑀸𑀦𑀪𑀯𑀕𑁆𑀕𑀳𑀡𑁂𑀦 𑀘 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀲𑀗𑁆𑀔𑀸𑀭𑀸 𑀕𑀳𑀺𑀢𑀸𑀢𑀺 𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑁄. 𑀏𑀢𑁆𑀣𑀸𑀧𑀺 𑀯𑀼𑀢𑁆𑀢𑀦𑀬𑁂𑀦 𑀢𑁂𑀲𑀁 𑀕𑀳𑀡𑁂𑀦 𑀢𑁂𑀲𑀁 𑀲𑀗𑁆𑀕𑀳𑁄 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑁄, 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀦𑀸𑀫𑀭𑀽𑀧𑀲𑀴𑀸𑀬𑀢𑀦𑀨𑀲𑁆𑀲𑀯𑁂𑀤𑀦𑀸𑀦𑀁 𑀚𑀸𑀢𑀺𑀚𑀭𑀸𑀪𑀗𑁆𑀕𑀸𑀯 𑀚𑀸𑀢𑀺𑀚𑀭𑀸𑀫𑀭𑀡𑀦𑁆𑀢𑀺 𑀘 𑀯𑀼𑀢𑁆𑀢𑀸𑀢𑀺 𑀆𑀳 **‘‘𑀚𑀸𑀢𑀺𑀚𑀭𑀸𑀫𑀭𑀡𑀕𑁆𑀕𑀳𑀡𑁂𑀦𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺.
+
+10\. **𑀅𑀢𑀻𑀢𑁂 𑀳𑁂𑀢𑀯𑁄 𑀧𑀜𑁆𑀘𑀸**𑀢𑀺 𑀲𑀭𑀽𑀧𑀢𑁄 𑀯𑀼𑀢𑁆𑀢𑀸𑀦𑀁 𑀤𑁆𑀯𑀺𑀦𑁆𑀦𑀁 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀲𑀗𑁆𑀔𑀸𑀭𑀸𑀦𑀁, 𑀲𑀗𑁆𑀕𑀳𑀯𑀲𑁂𑀦 𑀕𑀳𑀺𑀢𑀸𑀦𑀁 𑀢𑀺𑀡𑁆𑀡𑀁 𑀢𑀡𑁆𑀳𑀼𑀧𑀸𑀤𑀸𑀦𑀪𑀯𑀸𑀦𑀜𑁆𑀘 𑀯𑀲𑁂𑀦 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀨𑀮𑀲𑁆𑀲 𑀧𑀘𑁆𑀘𑀬𑀸 𑀅𑀢𑀻𑀢𑀪𑀯𑁂 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀸 𑀳𑁂𑀢𑀯𑁄 𑀧𑀜𑁆𑀘, **𑀇𑀤𑀸𑀦𑀺 𑀨𑀮𑀧𑀜𑁆𑀘𑀓**𑀦𑁆𑀢𑀺 𑀅𑀢𑀻𑀢𑀳𑁂𑀢𑀼𑀧𑀘𑁆𑀘𑀬𑀸 𑀇𑀥 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑁂 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀁 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀤𑀺𑀨𑀮𑀧𑀜𑁆𑀘𑀓𑀁. **𑀇𑀤𑀸𑀦𑀺 𑀳𑁂𑀢𑀯𑁄 𑀧𑀜𑁆𑀘𑀸**𑀢𑀺 𑀲𑀭𑀽𑀧𑀢𑁄 𑀯𑀼𑀢𑁆𑀢𑀸𑀦𑀁 𑀢𑀡𑁆𑀳𑀸𑀤𑀻𑀦𑀁 𑀢𑀺𑀡𑁆𑀡𑀁, 𑀲𑀗𑁆𑀕𑀳𑀢𑁄 𑀮𑀤𑁆𑀥𑀸𑀦𑀁 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀲𑀗𑁆𑀔𑀸𑀭𑀸𑀦𑀁 𑀤𑁆𑀯𑀺𑀦𑁆𑀦𑀜𑁆𑀘 𑀯𑀲𑁂𑀦 𑀆𑀬𑀢𑀺𑀁 𑀨𑀮𑀲𑁆𑀲 𑀧𑀘𑁆𑀘𑀬𑀸 𑀇𑀤𑀸𑀦𑀺 𑀳𑁂𑀢𑀯𑁄 𑀧𑀜𑁆𑀘. **𑀆𑀬𑀢𑀺𑀁 𑀨𑀮𑀧𑀜𑁆𑀘𑀓**𑀦𑁆𑀢𑀺 𑀚𑀸𑀢𑀺𑀚𑀭𑀸𑀫𑀭𑀡𑀕𑁆𑀕𑀳𑀡𑁂𑀦 𑀯𑀼𑀢𑁆𑀢𑀁 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀳𑁂𑀢𑀼𑀧𑀘𑁆𑀘𑀬𑀸 𑀅𑀦𑀸𑀕𑀢𑁂 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀦𑀓𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀤𑀺𑀨𑀮𑀧𑀜𑁆𑀘𑀓𑀦𑁆𑀢𑀺 𑀏𑀯𑀁 𑀯𑀻𑀲𑀢𑀺 𑀅𑀢𑀻𑀢𑀸𑀤𑀻𑀲𑀼 𑀢𑀢𑁆𑀣 𑀢𑀢𑁆𑀣 𑀆𑀓𑀺𑀭𑀺𑀬𑀦𑁆𑀢𑀻𑀢𑀺 **𑀆𑀓𑀸𑀭𑀸**.
+
+𑀅𑀢𑀻𑀢𑀳𑁂𑀢𑀽𑀦𑀁, 𑀇𑀤𑀸𑀦𑀺 𑀨𑀮𑀧𑀜𑁆𑀘𑀓𑀲𑁆𑀲 𑀘 𑀅𑀦𑁆𑀢𑀭𑀸 𑀏𑀓𑁄 𑀲𑀦𑁆𑀥𑀺, 𑀇𑀤𑀸𑀦𑀺 𑀨𑀮𑀧𑀜𑁆𑀘𑀓𑀲𑁆𑀲, 𑀇𑀤𑀸𑀦𑀺 𑀳𑁂𑀢𑀽𑀦𑀜𑁆𑀘 𑀅𑀦𑁆𑀢𑀭𑀸 𑀏𑀓𑁄, 𑀇𑀤𑀸𑀦𑀺 𑀳𑁂𑀢𑀽𑀦𑀁, 𑀆𑀬𑀢𑀺𑀁 𑀨𑀮𑀲𑁆𑀲 𑀘 𑀅𑀦𑁆𑀢𑀭𑀸 𑀏𑀓𑁄𑀢𑀺 𑀏𑀯𑀁 𑀢𑀺𑀲𑀦𑁆𑀥𑀺. 𑀯𑀼𑀢𑁆𑀢𑀜𑁆𑀳𑁂𑀢𑀁 – ‘‘𑀲𑀗𑁆𑀔𑀸𑀭𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀦𑀫𑀦𑁆𑀢𑀭𑀸 𑀏𑀓𑁄, 𑀯𑁂𑀤𑀦𑀸𑀢𑀡𑁆𑀳𑀸𑀦𑀫𑀦𑁆𑀢𑀭𑀸 𑀏𑀓𑁄, 𑀪𑀯𑀚𑀸𑀢𑀻𑀦𑀫𑀦𑁆𑀢𑀭𑀸 𑀏𑀓𑁄 𑀲𑀦𑁆𑀥𑀻’’𑀢𑀺. 𑀏𑀢𑁆𑀣 𑀳𑀺 𑀳𑁂𑀢𑀼𑀢𑁄𑀨𑀮𑀲𑁆𑀲 𑀅𑀯𑀺𑀘𑁆𑀙𑁂𑀤𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀪𑀸𑀯𑀢𑁄 𑀳𑁂𑀢𑀼𑀨𑀮𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑀪𑀽𑀢𑁄 𑀧𑀞𑀫𑁄 𑀲𑀦𑁆𑀥𑀺, 𑀢𑀣𑀸 𑀢𑀢𑀺𑀬𑁄, 𑀤𑀼𑀢𑀺𑀬𑁄 𑀧𑀦 𑀨𑀮𑀢𑁄 𑀳𑁂𑀢𑀼𑀦𑁄 𑀅𑀯𑀺𑀘𑁆𑀙𑁂𑀤𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀪𑀸𑀯𑀢𑁄 𑀨𑀮𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑀪𑀽𑀢𑁄. 𑀨𑀮𑀪𑀽𑀢𑁄𑀧𑀺 𑀳𑀺 𑀥𑀫𑁆𑀫𑁄 𑀅𑀜𑁆𑀜𑀲𑁆𑀲 𑀳𑁂𑀢𑀼𑀲𑀪𑀸𑀯𑀲𑁆𑀲 𑀥𑀫𑁆𑀫𑀲𑁆𑀲 𑀧𑀘𑁆𑀘𑀬𑁄𑀢𑀺. 𑀲𑀗𑁆𑀔𑀺𑀧𑀻𑀬𑀦𑁆𑀢𑀺 𑀏𑀢𑁆𑀣 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀤𑀬𑁄, 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀤𑀬𑁄 𑀘𑀸𑀢𑀺 𑀲𑀗𑁆𑀔𑁂𑀧𑁄, 𑀅𑀢𑀻𑀢𑀳𑁂𑀢𑀼, 𑀏𑀢𑀭𑀳𑀺 𑀯𑀺𑀧𑀸𑀓𑁄, 𑀏𑀢𑀭𑀳𑀺 𑀳𑁂𑀢𑀼 𑀆𑀬𑀢𑀺𑀁 𑀯𑀺𑀧𑀸𑀓𑁄𑀢𑀺 𑀘𑀢𑁆𑀢𑀸𑀭𑁄 𑀲𑀗𑁆𑀔𑁂𑀧𑀸𑀢𑀺 **𑀘𑀢𑀼𑀲𑀗𑁆𑀔𑁂𑀧𑀸**.
+
+11\. **𑀓𑀫𑁆𑀫𑀪𑀯𑀲𑀗𑁆𑀔𑀸𑀢𑁄 𑀪𑀯𑁂𑀓𑀤𑁂𑀲𑁄**𑀢𑀺 𑀏𑀢𑁆𑀣 𑀆𑀬𑀢𑀺𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀸 𑀧𑀘𑁆𑀘𑀬𑀘𑁂𑀢𑀦𑀸 𑀪𑀯𑁄 𑀦𑀸𑀫, 𑀧𑀼𑀭𑀺𑀫𑀓𑀫𑁆𑀫𑀪𑀯𑀲𑁆𑀫𑀺𑀁 𑀇𑀥 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀸 𑀧𑀘𑁆𑀘𑀬𑀘𑁂𑀢𑀦𑀸 𑀲𑀗𑁆𑀔𑀸𑀭𑀸𑀢𑀺 𑀯𑁂𑀤𑀺𑀢𑀩𑁆𑀩𑀸. **𑀅𑀯𑀲𑁂𑀲𑀸 𑀘𑀸**𑀢𑀺 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀤𑀺𑀧𑀜𑁆𑀘𑀓𑀚𑀸𑀢𑀺𑀚𑀭𑀸𑀫𑀭𑀡𑀯𑀲𑁂𑀦 𑀲𑀢𑁆𑀢𑀯𑀺𑀥𑀸 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀨𑀮𑀯𑀲𑁂𑀦 𑀯𑀼𑀢𑁆𑀢𑀥𑀫𑁆𑀫𑀸. **𑀉𑀧𑀧𑀢𑁆𑀢𑀺𑀪𑀯𑀲𑀗𑁆𑀔𑀸𑀢𑁄 𑀪𑀯𑁂𑀓𑀤𑁂𑀲𑁄**𑀢𑀺 𑀧𑀦 𑀅𑀦𑀸𑀕𑀢𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸 𑀯𑁂𑀤𑀺𑀢𑀩𑁆𑀩𑀸. 𑀪𑀯-𑀲𑀤𑁆𑀤𑁂𑀦 𑀓𑀫𑁆𑀫𑀪𑀯𑀲𑁆𑀲𑀧𑀺 𑀯𑀼𑀘𑁆𑀘𑀫𑀸𑀦𑀢𑁆𑀢𑀸 𑀪𑀯𑁂𑀓𑀤𑁂𑀲-𑀲𑀤𑁆𑀤𑁄 𑀯𑀼𑀢𑁆𑀢𑁄.
+
+12\. 𑀧𑀼𑀩𑁆𑀩𑀦𑁆𑀢𑀲𑁆𑀲 𑀅𑀯𑀺𑀚𑁆𑀚𑀸 𑀫𑀽𑀮𑀁. 𑀅𑀧𑀭𑀦𑁆𑀢𑀲𑁆𑀲 𑀢𑀡𑁆𑀳𑀸 𑀫𑀽𑀮𑀦𑁆𑀢𑀺 𑀆𑀳 **𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀢𑀡𑁆𑀳𑀸𑀯𑀲𑁂𑀦 𑀤𑁆𑀯𑁂 𑀫𑀽𑀮𑀸𑀦𑀻’’**𑀢𑀺.
+
+13\. **𑀢𑁂𑀲𑀫𑁂𑀯** 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀢𑀡𑁆𑀳𑀸𑀲𑀗𑁆𑀔𑀸𑀢𑀸𑀦𑀁 𑀯𑀝𑁆𑀝**𑀫𑀽𑀮𑀸𑀦𑀁 𑀦𑀺𑀭𑁄𑀥𑁂𑀦** 𑀅𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑀥𑀫𑁆𑀫𑀢𑀸𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀲𑀘𑁆𑀘𑀧𑁆𑀧𑀝𑀺𑀯𑁂𑀥𑀢𑁄 𑀲𑀺𑀤𑁆𑀥𑀸𑀬 𑀅𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀝𑁆𑀝𑀁 𑀦𑀺𑀭𑀼𑀚𑁆𑀛𑀢𑀺. **𑀅𑀪𑀺𑀡𑁆𑀳𑀲𑁄** 𑀅𑀪𑀺𑀓𑁆𑀔𑀡𑀁 **𑀚𑀭𑀸𑀫𑀭𑀡**𑀲𑀗𑁆𑀔𑀸𑀢𑀸𑀬 **𑀫𑀼𑀘𑁆𑀙𑀸𑀬 𑀧𑀻𑀴𑀺𑀢𑀸𑀦𑀁** 𑀲𑀢𑁆𑀢𑀸𑀦𑀁 𑀲𑁄𑀓𑀸𑀤𑀺𑀲𑀫𑀧𑁆𑀧𑀺𑀢𑀸𑀦𑀁 𑀓𑀸𑀫𑀸𑀲𑀯𑀸𑀤𑀺**𑀆𑀲𑀯𑀸𑀦𑀁** 𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑀢𑁄 𑀧𑀼𑀦 𑀅𑀯𑀺𑀚𑁆𑀚𑀸 𑀘 𑀧𑀯𑀢𑁆𑀢𑀢𑀺. ‘‘𑀆𑀲𑀯𑀲𑀫𑀼𑀤𑀬𑀸 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀲𑀫𑀼𑀤𑀬𑁄’’𑀢𑀺 (𑀫. 𑀦𑀺. 1.103) 𑀳𑀺 𑀯𑀼𑀢𑁆𑀢𑀁. 𑀏𑀢𑁂𑀦 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀬𑀧𑀺 𑀧𑀘𑁆𑀘𑀬𑁄 𑀤𑀲𑁆𑀲𑀺𑀢𑁄 𑀳𑁄𑀢𑀺, 𑀇𑀢𑀭𑀣𑀸 𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑀘𑀓𑁆𑀓𑀁 𑀅𑀩𑀤𑁆𑀥𑀁 𑀲𑀺𑀬𑀸𑀢𑀺. **𑀇𑀘𑁆𑀘𑁂𑀯𑀁** 𑀯𑀼𑀢𑁆𑀢𑀦𑀬𑁂𑀦 **𑀆𑀩𑀤𑁆𑀥𑀁** 𑀅𑀯𑀺𑀘𑁆𑀙𑀺𑀦𑁆𑀦𑀁 **𑀅𑀦𑀸𑀤𑀺𑀓𑀁** 𑀆𑀤𑀺𑀭𑀳𑀺𑀢𑀁 𑀢𑀺𑀪𑀽𑀫𑀓𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀢𑁆𑀢𑀸 **𑀢𑁂𑀪𑀽𑀫𑀓𑀁** 𑀓𑀺𑀮𑁂𑀲𑀓𑀫𑁆𑀫𑀯𑀺𑀧𑀸𑀓𑀯𑀲𑁂𑀦 𑀢𑀺𑀯𑀝𑁆𑀝𑀪𑀽𑀢𑀁 **𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑁄𑀢𑀺 𑀧𑀝𑁆𑀞𑀧𑁂𑀲𑀺** 𑀧𑀜𑁆𑀜𑀧𑁂𑀲𑀺 **𑀫𑀳𑀸𑀫𑀼𑀦𑀺** 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑁆𑀩𑀼𑀤𑁆𑀥𑁄.
+
+*𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+</TabItem>
+</Tabs>
+
+### Commentary 8.2: Method of Causal Relations — 24 `Paccaya`s (§§ 14–38)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+| Section | Topic | Key Commentarial Points |
+| :--- | :--- | :--- |
+| §§ 14–25 | Six directional modes | Detailed scope of `anantara`/`āsevana`/`sampayutta`, `hetu`/`jhāna`/`magga`/`kamma`/`vipāka`, `purejāta`, `pacchājāta`, `ārammaṇa`, `upanissaya` |
+| §§ 27–38 | Nine `nāmarūpa` causes & synthesis | Subdivisions of `adhipati`, `sahajāta`, `aññamañña`, `nissaya`, `āhāra`, `indriya`, `vippayutta`, `atthi`; convergence into 4 causes |
 
 #### Commentary on the Method of Causal Relations
 
@@ -1072,62 +1104,8 @@ Here, relying on sensory passion and so forth, one practises giving, ethical con
 38\. **Here**: among those `paññatti`s, mind-`dhamma`s, and `rūpa`.
 
 Here ends the commentary on the method of causal relations.
-
-#### Commentary on the Division of Informational Concepts
-
-39\. Because `paññatti` is twofold by the division of what is to be expressed and what expresses, **"as that which is made known..."** and so on is stated. **As that which is made known**: because it is to be made known in various ways; by this is stated `atthapaññatti` (meaning-concept), called derived `upādāpaññatti` (concept), which is conventional truth differentiated by groups, continuums, specific states, and so on of `rūpa` and other `dhamma`s—for it is made known by name-concept. **As that which makes known**: because it makes known meaning-concept in various ways; by this is stated `nāmapaññatti` (name-concept), consisting of the designations of meanings, which gets the name "`paññatti`" (*paññatti*) because it makes `paññāpeti` (known).
-
-40\. **Depending on the mode of alteration of the `mahābhūta`s**: taking as support the mode of transformation—the transformed state—in modes such as spreading and cohesion of the `mahābhūta`s beginning with earth occurring in continuity. **In various ways**: as land and so forth. **Land, mountain, and the like**: continuum concepts such as land, mountain, and tree. **Mode of arrangement of materials**: mode of specific shape and construction of materials and requisites such as wood, clay, and threads. **Chariot, cart, and the like**: collective concepts such as chariot, cart, village, pot, and cloth. **Revolution of the moon and so forth**: mode of revolution such as rising of the moon, sun, and constellations clockwise around Mount Sineru. **Direction, time, and the like**: direction concepts such as east, time concepts such as morning, and month concepts distinguished by specific names such as month, season, and Vesākha. **Mode of non-contact**: mode of cavity and so forth untouched by respective `rūpa` groups. **Well, cave, and the like**: space concepts such as well, cave, and aperture. **Respective `dhātu` sign**: respective `dhātu` sign such as earth kasiṇa. **Specific `bhāvanā`**: specific continuity of `bhāvanā` differentiated as preliminary work and so on. **Kasiṇa sign and the like**: sign concepts differentiated as learning and counterpart signs presented to practitioners, such as kasiṇa and `asubha` (unattractiveness) signs. **These and other such divisions**: also space removed from a kasiṇa, `nirodha`, and so forth. **In the manner of shadows of real things**: in the manner of a shadow or counterpart of an ultimate `dhamma`.
-
-41\. **Under names such as name and name-making**: under these six names—`nāma` (name), `nāmakamma` (name-making), `nāmadheyya` (designation), `nirutti` (etymology), `byañjana` (expression), and `abhilāpa` (utterance). Here, that which `namati` (bends) towards meanings is **name**; it is twofold as etymological and conventional, and fourfold as general, qualitative, functional, and arbitrary. Name itself is **name-making**; likewise **designation**. Bringing out a meaning through syllables and stating it is **etymology**. That which manifests a meaning is **expression**. That which utters is **utterance**, the sequence of arrangement of syllables in sound. To show that this name-concept is sixfold by combining existent, non-existent, and both, **"`paññatti` of the existent..."** and so on is stated. **By it they make known**: they declare by saying "`rūpa`, `vedanā`", and so on.
-
-42\. **Of both**: of the two—existent and non-existent. One who has six direct knowledges—the five direct knowledges plus knowledge of destruction of defilements—is a `chaḷabhiñño` (**possessor of six direct knowledges**); here because the direct knowledges exist and the person possessing them does not exist [in irreducible `dhamma`], this is an **`paññatti` of the non-existent by the existent**. Likewise, because a woman does not exist and sound exists, **woman's voice** is an **`paññatti` of the existent by the non-existent**. Because sensitivity-eye and `viññāṇa` depending on it both exist, **eye-consciousness** is an **`paññatti` of the existent by the existent**. Because both king and son are conventional truths, **king's son** is an **`paññatti` of the non-existent by the non-existent**.
-
-43\. **Following verbal sound**: following, recalling, and taking as object verbal sound such as "land", "mountain", "`rūpa`", "`vedanā`"—that which is the **domain** (object) of the **mind-door** (continuum of mind-door `viññāṇa` occurring in the mode of thinking the name, having as its decisive support the previously grasped convention "this is the name of such a meaning") arisen immediately after the occurrence of the **ear-consciousness process**, and **following which** name-concept (having conventional or irreducible `dhamma` as its domain), **subsequently** (after grasping the name) **meanings** (differentiated as conventional and ultimate) are known—**that `paññatti`**, consisting of a string of syllables grasped by the mind door, **fashioned by worldly convention** (established by worldly usage), making known meanings to be made known such as land, mountain, `rūpa`, and `vedanā`, **is to be known** as name-concept, namely `paññatti` as that which makes known.
-
-Here, by mentioning "ear-consciousness process", the mind-door process occurring immediately after the ear-consciousness process is also included. For according to teachers, for one hearing a sound such as "pot" (*ghaṭa*), there are two `javana` courses concerning each individual syllable as present and past object, and one concerning the string of syllables constituting the name-concept grasped by the intellect; thus immediately after the `javana` process having past sound as its object following the ear-consciousness process, there is grasping of the name-concept, and thereafter comprehension of the meaning.
-
-Here ends the commentary on the division of `paññatti`s.
-
-Thus ends the commentary on the Chapter on Causes in the *Abhidhammatthavibhāvinī*, the commentary on the *Abhidhammatthasaṅgaha*.
 </TabItem>
 <TabItem label="Pāḷi (Roman IAST)">
-1\. Idāni yathāvuttanāmarūpadhammānaṃ paṭiccasamuppādapaṭṭhānanayavasena paccaye dassetuṃ **‘‘yesa’’**ntyādi āraddhaṃ. **Yesaṃ** paccayehi saṅkhatattā **saṅkhatānaṃ** paccayuppannadhammānaṃ **ye** paccayadhammā **yathā** yenākārena **paccayā** ṭhitiyā, uppattiyā ca upakārakā, **taṃ vibhāgaṃ** tesaṃ paccayuppannānaṃ, tesaṃ paccayānaṃ, tassa ca paccayākārassa pabhedaṃ **iha** imasmiṃ samuccayasaṅgahānantare ṭhāne **yathārahaṃ** taṃtaṃpaccayuppannadhamme sati taṃtaṃpaccayānaṃ taṃtaṃpaccayabhāvākārānurūpaṃ idāni pavakkhāmīti yojanā.
-
-2\. Tattha paccayasāmaggiṃ paṭicca samaṃ gantvā phalānaṃ uppādo etasmāti **paṭiccasamuppādo,** paccayākāro. Nānappakārāni ṭhānāni paccayā etthātyādinā paṭṭhānaṃ, anantanayasamantapaṭṭhānamahāpakaraṇaṃ, tattha desitanayo **paṭṭhānanayo**.
-
-3\. **Tatthā**ti tesu dvīsu nayesu. Tassa paccayadhammassa bhāvena bhavanasīlassa bhāvo tabbhāvabhāvībhāvo, soyeva ākāramattaṃ, tena upalakkhito **tabbhāvabhāvībhāvākāramattopalakkhito**. Eteneva tadabhāvābhāvākāramattopalakkhitatāpi atthato dassitā hoti. Anvayabyatirekavasena hi paccayalakkhaṇaṃ dassetabbaṃ. Tenāha bhagavā – ‘‘imasmiṃ sati idaṃ hoti, imassuppādā idamuppajjati. Imasmiṃ asati idaṃ na hoti, imassa nirodhā idaṃ nirujjhatī’’ti (ma. ni. 1.404, 406; saṃ. ni. 2.21; udā. 1, 2). Paṭicca phalaṃ eti etasmāti paccayo. Tiṭṭhati phalaṃ ettha tadāyattavuttitāyāti ṭhiti, āhacca visesetvā pavattā paccayasaṅkhātā ṭhiti **āhaccapaccayaṭṭhiti**. Paṭiccasamuppādanayo hi tabbhāvabhāvībhāvākāramattaṃ upādāya pavattattā hetādipaccayaniyamavisesaṃ anapekkhitvā avisesatova pavattati, ayaṃ pana hetāditaṃtaṃpaccayānaṃ tassa tassa dhammantarassa taṃtaṃpaccayabhāvasāmatthiyākāravisesaṃ upādāya visesetvā pavattoti āhaccapaccayaṭṭhitimārabbha pavuccatīti. Keci pana ‘‘āhacca kaṇṭhatāluādīsu paharitvā vuttā ṭhiti **āhaccapaccayaṭṭhitī’’**ti vaṇṇenti. Taṃ pana savanamatteneva tesaṃ avahasitabbavacanataṃ pakāseti. Na hi paṭiccasamuppādanayo, añño vā koci nayo kaṇṭhatāluādīsu anāhacca desetuṃ sakkāti. **Vomissetvā**ti paṭṭhānanayampi paṭiccasamuppādeyeva pakkhipitvā tabbhāvabhāvībhāvena hetādipaccayavasena ca missetvā **ācariyā** saṅgahakārādayo **papañcenti** vitthārenti, mayaṃ pana visuṃ visuṃyeva dassayissāmātyadhippāyo.
-
-#### Paṭiccasamuppādanayavaṇṇanā
-
-4\. Na vijānātīti avijjā, avindiyaṃ vā kāyaduccaritādiṃ vindati paṭilabhati, vindiyaṃ vā kāyasucaritādiṃ na vindati, veditabbaṃ vā catusaccādikaṃ na viditaṃ karoti, avijjamāne vā javāpeti, vijjamāne vā na javāpetīti avijjā, catūsu ariyasaccesu pubbantādīsu catūsu aññāṇassetaṃ nāmaṃ. Avijjā eva paccayo **avijjāpaccayo**. Tato avijjāpaccayā saṅkhatamabhisaṅkharontīti **saṅkhārā,** kusalākusalakammāni. Te tividhā puññābhisaṅkhāro apuññābhisaṅkhāro āneñjābhisaṅkhāroti. Tatthakāmarūpāvacarā terasa kusalacetanā puññābhisaṅkhāro, dvādasa akusalacetanā apuññābhisaṅkhāro, catasso āruppacetanā āneñjābhisaṅkhāroti evametā ekūnatiṃsa cetanā saṅkhārā nāma. Paṭisandhivasena ekūnavīsatividhaṃ, pavattivasena dvattiṃsavidhaṃ vipākacittaṃ **viññāṇaṃ** nāma. Nāmañca rūpañca **nāmarūpaṃ**. Tattha nāmaṃ idha vedanādikkhandhattayaṃ, rūpaṃ pana bhūtupādāyabhedato duvidhaṃ kammasamuṭṭhānarūpaṃ, tadubhayampi idha paṭisandhiviññāṇasahagatanti daṭṭhabbaṃ. **Nāmarūpapaccayā**ti ettha nāmañca rūpañca nāmarūpañca nāmarūpanti sarūpekaseso veditabbo. Cakkhādīni cha ajjhattikāyatanāni, kesañci matena rūpādīni cha bāhirāyatanānipi vā āyatanaṃ nāma. Cha āyatanāni ca chaṭṭhāyatanañca **saḷāyatanaṃ**. Cakkhusamphassādivasena chadvāriko phasso **phasso** nāma. Sukhadukkhupekkhāvasena tividhā **vedanā**.
-
-Kāmataṇhā bhavataṇhā vibhavataṇhāti tividhā **taṇhā**. Chaḷārammaṇādivasena pana aṭṭhasatappabhedā honti kāmupādānādivasena cattāri upādānāni. Ettha ca dubbalā taṇhā taṇhā nāma, balavatī upādānaṃ. Asampattavisayapatthanā vā taṇhā tamasi corānaṃ hatthappasāraṇaṃ viya, sampattavisayaggahaṇaṃ upādānaṃ corānaṃ hatthappattassa gahaṇaṃ viya. Appicchatāpaṭipakkhā taṇhā, santosappaṭipakkhaṃ upādānaṃ. Pariyesanadukkhamūlaṃ taṇhā, ārakkhadukkhamūlaṃ upādānanti ayametesaṃ viseso. Kammabhavo upapattibhavoti duvidho **bhavo**. Tattha paṭhamo bhavati etasmā phalanti bhavo, so kāmāvacarakusalākusalādivasena ekūnatiṃsavidho. Dutiyo pana bhavatīti bhavo, so kāmabhavādivasena navavidho. **Upādānapaccayā bhavo**ti cettha upapattibhavopi adhippeto. **Bhavapaccayā jātī**ti kammabhavova. So hi jātiyā paccayo hoti, na itaro. So hi paṭhamābhinibbattakkhandhasabhāvo jātiyeva, na ca tadeva tassa kāraṇaṃ yuttaṃ. Tesaṃ tesaṃ sattānaṃ taṃtaṃgatiādīsu attabhāvapaṭilābho **jāti**. Tathānibbattassa ca attabhāvassa purāṇabhāvo **jarā**. Etasseva ekabhavaparicchinnassa pariyosānaṃ **maraṇaṃ**. Ñātibyasanādīhi phuṭṭhassa cittasantāpo **soko**. Tasseva vacīpalāpo **paridevo**. Kāyikadukkhavedanā **dukkhaṃ**. Mānasikadukkhavedanā **domanassaṃ**. Ñātibyasanādīhi phuṭṭhassa adhimattacetodukkhappabhāvito bhuso āyāso **upāyāso**.
-
-Ettha ca satipi vatthārammaṇādike paccayantare avijjādiekekapaccayaggahaṇaṃ padhānabhāvato, pākaṭabhāvato cāti daṭṭhabbaṃ. Ettha ca avijjānusayiteyeva santāne saṅkhārānaṃ vipākadhammabhāvena pavattanato avijjāpaccayāsaṅkhārāsambhavanti, viññāṇañca saṅkhārajanitaṃ hutvā bhavantare patiṭṭhāti. Na hi janakābhāve tassuppatti siyā, tasmā saṅkhārapaccayā viññāṇaṃ. Nāmarūpañca pubbaṅgamādhiṭṭhānabhūtaviññāṇupatthaddhaṃ paṭisandhipavattīsu patiṭṭhahatīti viññāṇapaccayānāmarūpaṃ, saḷāyatanañca nāmarūpanissayameva chabbidhaphassassa dvārabhāvena yathārahaṃ pavattati, no aññathāti nāmarūpapaccayā saḷāyatanaṃ. Phasso ca saḷāyatanasambhaveyeva ārammaṇaṃ phusati. Na hi dvārābhāve tassuppatti siyāti saḷāyatanapaccayā phasso. Iṭṭhāniṭṭhamajjhattañca ārammaṇaṃ phusantoyeva vedanaṃ vedayati, no aññathāti phassapaccayā vedanā. Vedanīyesu ca dhammesu assādānupassino vedanāhetukā taṇhā samuṭṭhātīti vedanāpaccayā taṇhā. Taṇhāsinehapipāsitāyeva ca upādāniyesu dhammesu upādāya daḷhabhāvāya saṃvattanti. Taṇhāya hi rūpādīni assādetvā assādetvā kāmesu pātabyataṃ āpajjantīti taṇhā kāmupādānassa paccayo. Tathā rūpādibhedegadhito ‘‘natthi dinna’’ntyādinā micchādassanaṃ saṃsārato muccitukāmo asuddhimagge suddhimaggaparāmāsaṃ khandhesu attattaniyagāhabhūtaṃ attavādadassanadvayañca gaṇhāti, tasmā diṭṭhupādādīnampi paccayoti taṇhāpaccayā upādānaṃ. Yathārahaṃ sampayogānusayavasena upādānapatiṭṭhitāyeva sattā kammāyūhanāya saṃvattantīti upādānaṃ bhavassa paccayo. Upapattibhavasaṅkhātā ca jāti kammabhavahetukāyeva. Bījato aṅkuro viya tattha tattha samupalabbhatīti bhavo jātiyā paccayo nāma. Sati ca jātiyā eva jarāmaraṇasambhavo. Na hi ajātānaṃ jarāmaraṇasambhavo hotīti jāti jarāmaraṇānaṃ paccayoti evametesaṃ tabbhāvabhāvībhāvo daṭṭhabbo.
-
-**Evametassa kevalassa dukkhakkhandhassa samudayo hotī**ti yathāvuttena paccayaparamparavidhinā, na pana issaranimmānādīhi **etassa** vaṭṭasaṅkhātassa **kevalassa** sukhādīhi asammissassa, sakalassa vā **dukkhakkhandhassa** dukkharāsissa na sukhasubhādīnaṃ **samudayo** nibbatti hoti. **Ettha** imasmiṃ paccayasaṅgahādhikāre.
-
-5\. Atati satataṃ gacchati pavattatīti **addhā,** kālo.
-
-6\. **Avijjāsaṅkhārā atīto addhā** atītabhavapariyāpannahetūnamevettha adhippetattā, addhāggahaṇena ca avijjādīnaṃ dhammānameva gahaṇaṃ tabbinimuttassa kassaci kālassa anupalabbhanato. Niruddhānuppādā eva hi dhammā atītānāgatakālavasena uppādādikkhaṇattayapariyāpannā ca paccuppannakālavasena voharīyanti. **Jātijarāmaraṇaṃ anāgato addhā** paccuppannahetuto anāgate nibbattanato. **Majjhe paccuppanno addhā** atītahetuto idha nibbattanakaphalasabhāvattā, anāgataphalassa idha hetusabhāvattā ca majjhe viññāṇādīni aṭṭhaṅgāni paccuppanno addhā.
-
-8\. Nanu sokaparidevādayopi aṅgabhāvena vattabbāti āha **‘‘sokādivacana’’**ntyādi. Sokādivacanaṃ jātiyā nissandassa amukhyaphalamattassa nidassanaṃ, na pana visuṃ aṅgadassanantyattho.
-
-9\. **Taṇhupādānabhavāpi** **gahitā hontī**ti kilesabhāvasāmaññato avijjāggahaṇena taṇhupādānāni, kammabhavasāmaññato saṅkhāraggahaṇena kammabhavo gahito. Tathā taṇhupādānabhavaggahaṇena ca avijjāsaṅkhārā gahitāti sambandho. Etthāpi vuttanayena tesaṃ gahaṇena tesaṃ saṅgaho daṭṭhabbo, viññāṇanāmarūpasaḷāyatanaphassavedanānaṃ jātijarābhaṅgāva jātijarāmaraṇanti ca vuttāti āha **‘‘jātijarāmaraṇaggahaṇenā’’**tyādi.
-
-10\. **Atīte hetavo pañcā**ti sarūpato vuttānaṃ dvinnaṃ avijjāsaṅkhārānaṃ, saṅgahavasena gahitānaṃ tiṇṇaṃ taṇhupādānabhavānañca vasena paccuppannaphalassa paccayā atītabhave nibbattā hetavo pañca, **idāni phalapañcaka**nti atītahetupaccayā idha paccuppanne nibbattaṃ viññāṇādiphalapañcakaṃ. **Idāni hetavo pañcā**ti sarūpato vuttānaṃ taṇhādīnaṃ tiṇṇaṃ, saṅgahato laddhānaṃ avijjāsaṅkhārānaṃ dvinnañca vasena āyatiṃ phalassa paccayā idāni hetavo pañca. **Āyatiṃ phalapañcaka**nti jātijarāmaraṇaggahaṇena vuttaṃ paccuppannahetupaccayā anāgate nibbattanakaviññāṇādiphalapañcakanti evaṃ vīsati atītādīsu tattha tattha ākiriyantīti **ākārā**.
-
-Atītahetūnaṃ, idāni phalapañcakassa ca antarā eko sandhi, idāni phalapañcakassa, idāni hetūnañca antarā eko, idāni hetūnaṃ, āyatiṃ phalassa ca antarā ekoti evaṃ tisandhi. Vuttañhetaṃ – ‘‘saṅkhāraviññāṇānamantarā eko, vedanātaṇhānamantarā eko, bhavajātīnamantarā eko sandhī’’ti. Ettha hi hetutophalassa avicchedappavattibhāvato hetuphalasambandhabhūto paṭhamo sandhi, tathā tatiyo, dutiyo pana phalato hetuno avicchedappavattibhāvato phalahetusambandhabhūto. Phalabhūtopi hi dhammo aññassa hetusabhāvassa dhammassa paccayoti. Saṅkhipīyanti ettha avijjādayo, viññāṇādayo cāti saṅkhepo, atītahetu, etarahi vipāko, etarahi hetu āyatiṃ vipākoti cattāro saṅkhepāti **catusaṅkhepā**.
-
-11\. **Kammabhavasaṅkhāto bhavekadeso**ti ettha āyatiṃ paṭisandhiyā paccayacetanā bhavo nāma, purimakammabhavasmiṃ idha paṭisandhiyā paccayacetanā saṅkhārāti veditabbā. **Avasesā cā**ti viññāṇādipañcakajātijarāmaraṇavasena sattavidhā paccuppannaphalavasena vuttadhammā. **Upapattibhavasaṅkhāto bhavekadeso**ti pana anāgatapariyāpannā veditabbā. Bhava-saddena kammabhavassapi vuccamānattā bhavekadesa-saddo vutto.
-
-12\. Pubbantassa avijjā mūlaṃ. Aparantassa taṇhā mūlanti āha **avijjātaṇhāvasena dve mūlānī’’**ti.
-
-13\. **Tesameva** avijjātaṇhāsaṅkhātānaṃ vaṭṭa**mūlānaṃ nirodhena** anuppādadhammatāpattiyā saccappaṭivedhato siddhāya appavattiyā vaṭṭaṃ nirujjhati. **Abhiṇhaso** abhikkhaṇaṃ **jarāmaraṇa**saṅkhātāya **mucchāya pīḷitānaṃ** sattānaṃ sokādisamappitānaṃ kāmāsavādi**āsavānaṃ** samuppādato puna avijjā ca pavattati. ‘‘Āsavasamudayā avijjāsamudayo’’ti (ma. ni. 1.103) hi vuttaṃ. Etena avijjāyapi paccayo dassito hoti, itarathā paṭiccasamuppādacakkaṃ abaddhaṃ siyāti. **Iccevaṃ** vuttanayena **ābaddhaṃ** avicchinnaṃ **anādikaṃ** ādirahitaṃ tibhūmakapariyāpannattā **tebhūmakaṃ** kilesakammavipākavasena tivaṭṭabhūtaṃ **paṭiccasamuppādoti paṭṭhapesi** paññapesi **mahāmuni** sammāsambuddho.
-
-*Paṭiccasamuppādanayavaṇṇanā niṭṭhitā.*
-
 #### Paṭṭhānanayavaṇṇanā
 
 14\. Evaṃ paṭiccasamuppādanayaṃ vibhāgato dassetvā idāni paṭṭhānanayaṃ dassetuṃ **‘‘hetupaccayo’’**tyādi vuttaṃ. Tattha hinoti patiṭṭhāti etenāti hetu. Anekatthattā dhātusaddānaṃ hi-saddo idha patiṭṭhatthoti daṭṭhabbo. Hinoti vā etena kammanidānabhūtena uddhaṃ ojaṃ abhiharantena mūlena viya pādapo tappaccayaṃ phalaṃ gacchati pavattati vuddhiṃ virūḷhiṃ āpajjatīti hetu. Hetu ca so paccayo cāti **hetupaccayo**. Hetu hutvā paccayo, hetubhāvena paccayoti vuttaṃ hoti. Mūlaṭṭhena hetu, upakāraṭṭhena paccayoti saṅkhepato mūlaṭṭhena upakārako dhammo hetupaccayo. So pana pavatte cittasamuṭṭhānānaṃ, paṭisandhiyaṃ kammasamuṭṭhānānañca rūpānaṃ ubhayattha sampayuttānaṃ nāmadhammānañca rukkhassa mūlāni viya suppatiṭṭhitabhāvasādhanasaṅkhātamūlaṭṭhena upakārakā cha dhammāti daṭṭhabbaṃ.
@@ -1208,64 +1186,8 @@ Tattha kāmarāgādayo nissāya kāmabhavādīsu nibbattanatthaṃ, rāgādivūp
 38\. **Tatthā**ti tesu paññattināmarūpesu.
 
 *Paṭṭhānanayavaṇṇanā niṭṭhitā.*
-
-#### Paññattibhedavaṇṇanā
-
-39\. Vacanīyavācakabhedā duvidhā paññattīti vuttaṃ **‘‘paññāpiyattā’’**tyādi. **Paññāpiyattā**ti tena tena pakārena ñāpetabbattā, iminā rūpādidhammānaṃ samūhasantānādiavatthāvisesādibhedā sammutisaccabhūtā upādāpaññattisaṅkhātā atthapaññatti vuttā. Sā hi nāmapaññattiyā paññāpīyati. **Paññāpanato**ti pakārehi atthapaññattiyā ñāpanato. Iminā hi paññāpetīti ‘‘paññattī’’ti laddhanāmānaṃ atthānaṃ abhidhānasaṅkhātā nāmapaññatti vuttā.
-
-40\. **Bhūtapariṇāmākāramupādāyā**ti pathavādikānaṃ mahābhūtānaṃ pabandhavasena pavattamānānaṃ patthaṭasaṅgahatādiākārena pariṇāmākāraṃ pariṇatabhāvasaṅkhātaṃ ākāraṃ upādāya nissayaṃ katvā. **Tathā tathā**ti bhūmādivasena. **Bhūmipabbatādikā**ti bhūmipabbatarukkhādikā santānapaññatti. **Sambhārasannivesākāra**nti dārumattikātantādīnaṃ sambhārānaṃ upakaraṇānaṃ sannivesākāraṃ racanādivisiṭṭhataṃtaṃsaṇṭhānādiākāraṃ. **Rathasakaṭādikā**ti rathasakaṭagāmaghaṭapaṭādikā samūhapaññatti. **Candāvaṭṭanādika**nti candimasūriyanakkhattānaṃ sineruṃ padakkhiṇavasena udayādiāvaṭṭanākāraṃ. **Disākālādikā**ti puratthimadisādikā disāpaññatti, pubbaṇhādikā kālapaññatti, māsotuvesākhamāsādikā taṃtaṃnāmavisiṭṭhā māsādipaññatti ca. **Asamphuṭṭhākāra**nti taṃtaṃrūpakalāpehi asamphuṭṭhaṃ susirādiākāraṃ. **Kūpaguhādikā** ti kūpaguhachiddādikā ākāsapaññatti. **Taṃtaṃbhūtanimitta**nti pathavīkasiṇāditaṃtaṃbhūtanimittaṃ. **Bhāvanāvisesa**nti parikammādibhedaṃ bhāvanāya pabandhavisesaṃ. **Kasiṇanimittādikā**ti kasiṇāsubhanimittādibhedā yogīnaṃ upaṭṭhitā uggahapaṭibhāgādibhedā nimittapaññatti. **Evamādippabhedā**ti kasiṇugghāṭimākāsanirodhakasiṇādibhedā ca. **Atthacchāyākārenā**ti paramatthadhammassa chāyākārena paṭibhāgākārena.
-
-41\. **Nāmanāmakammādināmenā**ti nāmaṃ nāmakammaṃ nāmadheyyaṃ nirutti byañjanaṃ abhilāpoti imehi chahi nāmehi. Tattha atthesu namatīti **nāmaṃ**. Taṃ anvattharuḷhīvasena duvidhaṃ, sāmaññaguṇakiriyāyadicchāvasena catubbidhaṃ. Nāmameva **nāmakammaṃ**. Tathā **nāmadheyyaṃ**. Akkharadvārena atthaṃ nīharitvā utti kathanaṃ **nirutti,** atthaṃ byañjayatīti **byañjanaṃ**. Abhilapatīti **abhilāpo,** saddagataakkharasannivesakkamo. Sā panāyaṃ nāmapaññatti vijjamānaavijjamānatadubhayasaṃyogavasena chabbidhā hotīti dassetuṃ **‘‘vijjamānapaññattī’’**tyādi vuttaṃ, **etāya paññāpentī**ti ‘‘rūpavedanā’’tyādinā pakāsenti.
-
-42\. **Ubhinna**nti vijjamānāvijjamānānaṃ dvinnaṃ. Pañcābhiññā, āsavakkhayañāṇanti cha abhiññā assāti **chaḷabhiñño**. Ettha ca abhiññānaṃ vijjamānattā, tappaṭilābhino puggalassa avijjamānattā ca ayaṃ **vijjamānena avijjamānapaññatti** nāma. Tathā itthiyā avijjamānattā, saddassa ca vijjamānattā itthisaddoti **avijjamānena vijjamānapaññatti**. Pasādacakkhuno, tannissitaviññāṇassa ca vijjamānattā cakkhuviññāṇanti **vijjamānena vijjamānapaññatti**. Rañño ca puttassa ca sammutisaccabhūtattā rājaputtoti **avijjamānena avijjamānapaññatti**.
-
-43\. **Vacīghosānusārenā**ti bhūmipabbatarūpavedanādivacīmayasaddassa anusārena anugamanena anussaraṇena ārammaṇakaraṇena pavattāya **sotaviññāṇavīthiyā** pavattito anantaraṃ uppannassa manodvārassa nāmacintanākārappavattassa manodvārikaviññāṇasantānassa ‘‘idamīdisassa atthassa nāma’’nti pubbeyeva gahitasaṅketopanissayassa **gocarā** ārammaṇabhūtā **tato** nāmaggahaṇato paraṃ **yassā** sammutiparamatthavisayāya nāmapaññattiyā **anusārena** anugamanena **atthā** sammutiparamatthabhedā viññāyanti, **sāyaṃ** bhūmipabbatarūpavedanādikā paññāpetabbatthapaññāpikā **lokasaṅketena nimmitā** lokavohārena siddhā, manodvāraggahitā akkharāvalibhūtā **paññatti viññeyyā** paññāpanato paññattisaṅkhātā nāmapaññattīti viññeyyā.
-
-Ettha ca sotaviññāṇavīthiyā anantarabhāviniṃ manodvārikavīthimpi sotaviññāṇavīthiggahaṇeneva saṅgahetvā ‘‘sotaviññāṇavīthiyā’’ti vuttaṃ. Ghaṭādisaddañhi suṇantassa ekamekaṃ saddaṃ ārabbha paccuppannātītārammaṇavasena dve dve javanavārā, buddhiyā gahitanāmapaṇṇattibhūtaṃ akkharāvalimārabbha ekoti evaṃ sotaviññāṇavīthiyā anantarāya atītasaddārammaṇāya javanavīthiyā anantaraṃ nāmapaññattiyā gahaṇaṃ, tato paraṃ atthāvabodhoti ācariyā.
-
-*Paññattibhedavaṇṇanā niṭṭhitā.*
-
-*Iti abhidhammatthavibhāviniyā nāma abhidhammatthasaṅgahavaṇṇanāya*
-
-*Paccayaparicchedavaṇṇanā niṭṭhitā.*
 </TabItem>
 <TabItem label="Pāḷi (Brahmi)">
-1\. 𑀇𑀤𑀸𑀦𑀺 𑀬𑀣𑀸𑀯𑀼𑀢𑁆𑀢𑀦𑀸𑀫𑀭𑀽𑀧𑀥𑀫𑁆𑀫𑀸𑀦𑀁 𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑀧𑀝𑁆𑀞𑀸𑀦𑀦𑀬𑀯𑀲𑁂𑀦 𑀧𑀘𑁆𑀘𑀬𑁂 𑀤𑀲𑁆𑀲𑁂𑀢𑀼𑀁 **‘‘𑀬𑁂𑀲’’**𑀦𑁆𑀢𑁆𑀬𑀸𑀤𑀺 𑀆𑀭𑀤𑁆𑀥𑀁. **𑀬𑁂𑀲𑀁** 𑀧𑀘𑁆𑀘𑀬𑁂𑀳𑀺 𑀲𑀗𑁆𑀔𑀢𑀢𑁆𑀢𑀸 **𑀲𑀗𑁆𑀔𑀢𑀸𑀦𑀁** 𑀧𑀘𑁆𑀘𑀬𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀥𑀫𑁆𑀫𑀸𑀦𑀁 **𑀬𑁂** 𑀧𑀘𑁆𑀘𑀬𑀥𑀫𑁆𑀫𑀸 **𑀬𑀣𑀸** 𑀬𑁂𑀦𑀸𑀓𑀸𑀭𑁂𑀦 **𑀧𑀘𑁆𑀘𑀬𑀸** 𑀞𑀺𑀢𑀺𑀬𑀸, 𑀉𑀧𑁆𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀘 𑀉𑀧𑀓𑀸𑀭𑀓𑀸, **𑀢𑀁 𑀯𑀺𑀪𑀸𑀕𑀁** 𑀢𑁂𑀲𑀁 𑀧𑀘𑁆𑀘𑀬𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀸𑀦𑀁, 𑀢𑁂𑀲𑀁 𑀧𑀘𑁆𑀘𑀬𑀸𑀦𑀁, 𑀢𑀲𑁆𑀲 𑀘 𑀧𑀘𑁆𑀘𑀬𑀸𑀓𑀸𑀭𑀲𑁆𑀲 𑀧𑀪𑁂𑀤𑀁 **𑀇𑀳** 𑀇𑀫𑀲𑁆𑀫𑀺𑀁 𑀲𑀫𑀼𑀘𑁆𑀘𑀬𑀲𑀗𑁆𑀕𑀳𑀸𑀦𑀦𑁆𑀢𑀭𑁂 𑀞𑀸𑀦𑁂 **𑀬𑀣𑀸𑀭𑀳𑀁** 𑀢𑀁𑀢𑀁𑀧𑀘𑁆𑀘𑀬𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀥𑀫𑁆𑀫𑁂 𑀲𑀢𑀺 𑀢𑀁𑀢𑀁𑀧𑀘𑁆𑀘𑀬𑀸𑀦𑀁 𑀢𑀁𑀢𑀁𑀧𑀘𑁆𑀘𑀬𑀪𑀸𑀯𑀸𑀓𑀸𑀭𑀸𑀦𑀼𑀭𑀽𑀧𑀁 𑀇𑀤𑀸𑀦𑀺 𑀧𑀯𑀓𑁆𑀔𑀸𑀫𑀻𑀢𑀺 𑀬𑁄𑀚𑀦𑀸.
-
-2\. 𑀢𑀢𑁆𑀣 𑀧𑀘𑁆𑀘𑀬𑀲𑀸𑀫𑀕𑁆𑀕𑀺𑀁 𑀧𑀝𑀺𑀘𑁆𑀘 𑀲𑀫𑀁 𑀕𑀦𑁆𑀢𑁆𑀯𑀸 𑀨𑀮𑀸𑀦𑀁 𑀉𑀧𑁆𑀧𑀸𑀤𑁄 𑀏𑀢𑀲𑁆𑀫𑀸𑀢𑀺 **𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑁄,** 𑀧𑀘𑁆𑀘𑀬𑀸𑀓𑀸𑀭𑁄. 𑀦𑀸𑀦𑀧𑁆𑀧𑀓𑀸𑀭𑀸𑀦𑀺 𑀞𑀸𑀦𑀸𑀦𑀺 𑀧𑀘𑁆𑀘𑀬𑀸 𑀏𑀢𑁆𑀣𑀸𑀢𑁆𑀬𑀸𑀤𑀺𑀦𑀸 𑀧𑀝𑁆𑀞𑀸𑀦𑀁, 𑀅𑀦𑀦𑁆𑀢𑀦𑀬𑀲𑀫𑀦𑁆𑀢𑀧𑀝𑁆𑀞𑀸𑀦𑀫𑀳𑀸𑀧𑀓𑀭𑀡𑀁, 𑀢𑀢𑁆𑀣 𑀤𑁂𑀲𑀺𑀢𑀦𑀬𑁄 **𑀧𑀝𑁆𑀞𑀸𑀦𑀦𑀬𑁄**.
-
-3\. **𑀢𑀢𑁆𑀣𑀸**𑀢𑀺 𑀢𑁂𑀲𑀼 𑀤𑁆𑀯𑀻𑀲𑀼 𑀦𑀬𑁂𑀲𑀼. 𑀢𑀲𑁆𑀲 𑀧𑀘𑁆𑀘𑀬𑀥𑀫𑁆𑀫𑀲𑁆𑀲 𑀪𑀸𑀯𑁂𑀦 𑀪𑀯𑀦𑀲𑀻𑀮𑀲𑁆𑀲 𑀪𑀸𑀯𑁄 𑀢𑀩𑁆𑀪𑀸𑀯𑀪𑀸𑀯𑀻𑀪𑀸𑀯𑁄, 𑀲𑁄𑀬𑁂𑀯 𑀆𑀓𑀸𑀭𑀫𑀢𑁆𑀢𑀁, 𑀢𑁂𑀦 𑀉𑀧𑀮𑀓𑁆𑀔𑀺𑀢𑁄 **𑀢𑀩𑁆𑀪𑀸𑀯𑀪𑀸𑀯𑀻𑀪𑀸𑀯𑀸𑀓𑀸𑀭𑀫𑀢𑁆𑀢𑁄𑀧𑀮𑀓𑁆𑀔𑀺𑀢𑁄**. 𑀏𑀢𑁂𑀦𑁂𑀯 𑀢𑀤𑀪𑀸𑀯𑀸𑀪𑀸𑀯𑀸𑀓𑀸𑀭𑀫𑀢𑁆𑀢𑁄𑀧𑀮𑀓𑁆𑀔𑀺𑀢𑀢𑀸𑀧𑀺 𑀅𑀢𑁆𑀣𑀢𑁄 𑀤𑀲𑁆𑀲𑀺𑀢𑀸 𑀳𑁄𑀢𑀺. 𑀅𑀦𑁆𑀯𑀬𑀩𑁆𑀬𑀢𑀺𑀭𑁂𑀓𑀯𑀲𑁂𑀦 𑀳𑀺 𑀧𑀘𑁆𑀘𑀬𑀮𑀓𑁆𑀔𑀡𑀁 𑀤𑀲𑁆𑀲𑁂𑀢𑀩𑁆𑀩𑀁. 𑀢𑁂𑀦𑀸𑀳 𑀪𑀕𑀯𑀸 – ‘‘𑀇𑀫𑀲𑁆𑀫𑀺𑀁 𑀲𑀢𑀺 𑀇𑀤𑀁 𑀳𑁄𑀢𑀺, 𑀇𑀫𑀲𑁆𑀲𑀼𑀧𑁆𑀧𑀸𑀤𑀸 𑀇𑀤𑀫𑀼𑀧𑁆𑀧𑀚𑁆𑀚𑀢𑀺. 𑀇𑀫𑀲𑁆𑀫𑀺𑀁 𑀅𑀲𑀢𑀺 𑀇𑀤𑀁 𑀦 𑀳𑁄𑀢𑀺, 𑀇𑀫𑀲𑁆𑀲 𑀦𑀺𑀭𑁄𑀥𑀸 𑀇𑀤𑀁 𑀦𑀺𑀭𑀼𑀚𑁆𑀛𑀢𑀻’’𑀢𑀺 (𑀫. 𑀦𑀺. 1.404, 406; 𑀲𑀁. 𑀦𑀺. 2.21; 𑀉𑀤𑀸. 1, 2). 𑀧𑀝𑀺𑀘𑁆𑀘 𑀨𑀮𑀁 𑀏𑀢𑀺 𑀏𑀢𑀲𑁆𑀫𑀸𑀢𑀺 𑀧𑀘𑁆𑀘𑀬𑁄. 𑀢𑀺𑀝𑁆𑀞𑀢𑀺 𑀨𑀮𑀁 𑀏𑀢𑁆𑀣 𑀢𑀤𑀸𑀬𑀢𑁆𑀢𑀯𑀼𑀢𑁆𑀢𑀺𑀢𑀸𑀬𑀸𑀢𑀺 𑀞𑀺𑀢𑀺, 𑀆𑀳𑀘𑁆𑀘 𑀯𑀺𑀲𑁂𑀲𑁂𑀢𑁆𑀯𑀸 𑀧𑀯𑀢𑁆𑀢𑀸 𑀧𑀘𑁆𑀘𑀬𑀲𑀗𑁆𑀔𑀸𑀢𑀸 𑀞𑀺𑀢𑀺 **𑀆𑀳𑀘𑁆𑀘𑀧𑀘𑁆𑀘𑀬𑀝𑁆𑀞𑀺𑀢𑀺**. 𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑀦𑀬𑁄 𑀳𑀺 𑀢𑀩𑁆𑀪𑀸𑀯𑀪𑀸𑀯𑀻𑀪𑀸𑀯𑀸𑀓𑀸𑀭𑀫𑀢𑁆𑀢𑀁 𑀉𑀧𑀸𑀤𑀸𑀬 𑀧𑀯𑀢𑁆𑀢𑀢𑁆𑀢𑀸 𑀳𑁂𑀢𑀸𑀤𑀺𑀧𑀘𑁆𑀘𑀬𑀦𑀺𑀬𑀫𑀯𑀺𑀲𑁂𑀲𑀁 𑀅𑀦𑀧𑁂𑀓𑁆𑀔𑀺𑀢𑁆𑀯𑀸 𑀅𑀯𑀺𑀲𑁂𑀲𑀢𑁄𑀯 𑀧𑀯𑀢𑁆𑀢𑀢𑀺, 𑀅𑀬𑀁 𑀧𑀦 𑀳𑁂𑀢𑀸𑀤𑀺𑀢𑀁𑀢𑀁𑀧𑀘𑁆𑀘𑀬𑀸𑀦𑀁 𑀢𑀲𑁆𑀲 𑀢𑀲𑁆𑀲 𑀥𑀫𑁆𑀫𑀦𑁆𑀢𑀭𑀲𑁆𑀲 𑀢𑀁𑀢𑀁𑀧𑀘𑁆𑀘𑀬𑀪𑀸𑀯𑀲𑀸𑀫𑀢𑁆𑀣𑀺𑀬𑀸𑀓𑀸𑀭𑀯𑀺𑀲𑁂𑀲𑀁 𑀉𑀧𑀸𑀤𑀸𑀬 𑀯𑀺𑀲𑁂𑀲𑁂𑀢𑁆𑀯𑀸 𑀧𑀯𑀢𑁆𑀢𑁄𑀢𑀺 𑀆𑀳𑀘𑁆𑀘𑀧𑀘𑁆𑀘𑀬𑀝𑁆𑀞𑀺𑀢𑀺𑀫𑀸𑀭𑀩𑁆𑀪 𑀧𑀯𑀼𑀘𑁆𑀘𑀢𑀻𑀢𑀺. 𑀓𑁂𑀘𑀺 𑀧𑀦 ‘‘𑀆𑀳𑀘𑁆𑀘 𑀓𑀡𑁆𑀞𑀢𑀸𑀮𑀼𑀆𑀤𑀻𑀲𑀼 𑀧𑀳𑀭𑀺𑀢𑁆𑀯𑀸 𑀯𑀼𑀢𑁆𑀢𑀸 𑀞𑀺𑀢𑀺 **𑀆𑀳𑀘𑁆𑀘𑀧𑀘𑁆𑀘𑀬𑀝𑁆𑀞𑀺𑀢𑀻’’**𑀢𑀺 𑀯𑀡𑁆𑀡𑁂𑀦𑁆𑀢𑀺. 𑀢𑀁 𑀧𑀦 𑀲𑀯𑀦𑀫𑀢𑁆𑀢𑁂𑀦𑁂𑀯 𑀢𑁂𑀲𑀁 𑀅𑀯𑀳𑀲𑀺𑀢𑀩𑁆𑀩𑀯𑀘𑀦𑀢𑀁 𑀧𑀓𑀸𑀲𑁂𑀢𑀺. 𑀦 𑀳𑀺 𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑀦𑀬𑁄, 𑀅𑀜𑁆𑀜𑁄 𑀯𑀸 𑀓𑁄𑀘𑀺 𑀦𑀬𑁄 𑀓𑀡𑁆𑀞𑀢𑀸𑀮𑀼𑀆𑀤𑀻𑀲𑀼 𑀅𑀦𑀸𑀳𑀘𑁆𑀘 𑀤𑁂𑀲𑁂𑀢𑀼𑀁 𑀲𑀓𑁆𑀓𑀸𑀢𑀺. **𑀯𑁄𑀫𑀺𑀲𑁆𑀲𑁂𑀢𑁆𑀯𑀸**𑀢𑀺 𑀧𑀝𑁆𑀞𑀸𑀦𑀦𑀬𑀫𑁆𑀧𑀺 𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑁂𑀬𑁂𑀯 𑀧𑀓𑁆𑀔𑀺𑀧𑀺𑀢𑁆𑀯𑀸 𑀢𑀩𑁆𑀪𑀸𑀯𑀪𑀸𑀯𑀻𑀪𑀸𑀯𑁂𑀦 𑀳𑁂𑀢𑀸𑀤𑀺𑀧𑀘𑁆𑀘𑀬𑀯𑀲𑁂𑀦 𑀘 𑀫𑀺𑀲𑁆𑀲𑁂𑀢𑁆𑀯𑀸 **𑀆𑀘𑀭𑀺𑀬𑀸** 𑀲𑀗𑁆𑀕𑀳𑀓𑀸𑀭𑀸𑀤𑀬𑁄 **𑀧𑀧𑀜𑁆𑀘𑁂𑀦𑁆𑀢𑀺** 𑀯𑀺𑀢𑁆𑀣𑀸𑀭𑁂𑀦𑁆𑀢𑀺, 𑀫𑀬𑀁 𑀧𑀦 𑀯𑀺𑀲𑀼𑀁 𑀯𑀺𑀲𑀼𑀁𑀬𑁂𑀯 𑀤𑀲𑁆𑀲𑀬𑀺𑀲𑁆𑀲𑀸𑀫𑀸𑀢𑁆𑀬𑀥𑀺𑀧𑁆𑀧𑀸𑀬𑁄.
-
-#### 𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸
-
-4\. 𑀦 𑀯𑀺𑀚𑀸𑀦𑀸𑀢𑀻𑀢𑀺 𑀅𑀯𑀺𑀚𑁆𑀚𑀸, 𑀅𑀯𑀺𑀦𑁆𑀤𑀺𑀬𑀁 𑀯𑀸 𑀓𑀸𑀬𑀤𑀼𑀘𑁆𑀘𑀭𑀺𑀢𑀸𑀤𑀺𑀁 𑀯𑀺𑀦𑁆𑀤𑀢𑀺 𑀧𑀝𑀺𑀮𑀪𑀢𑀺, 𑀯𑀺𑀦𑁆𑀤𑀺𑀬𑀁 𑀯𑀸 𑀓𑀸𑀬𑀲𑀼𑀘𑀭𑀺𑀢𑀸𑀤𑀺𑀁 𑀦 𑀯𑀺𑀦𑁆𑀤𑀢𑀺, 𑀯𑁂𑀤𑀺𑀢𑀩𑁆𑀩𑀁 𑀯𑀸 𑀘𑀢𑀼𑀲𑀘𑁆𑀘𑀸𑀤𑀺𑀓𑀁 𑀦 𑀯𑀺𑀤𑀺𑀢𑀁 𑀓𑀭𑁄𑀢𑀺, 𑀅𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑁂 𑀯𑀸 𑀚𑀯𑀸𑀧𑁂𑀢𑀺, 𑀯𑀺𑀚𑁆𑀚𑀫𑀸𑀦𑁂 𑀯𑀸 𑀦 𑀚𑀯𑀸𑀧𑁂𑀢𑀻𑀢𑀺 𑀅𑀯𑀺𑀚𑁆𑀚𑀸, 𑀘𑀢𑀽𑀲𑀼 𑀅𑀭𑀺𑀬𑀲𑀘𑁆𑀘𑁂𑀲𑀼 𑀧𑀼𑀩𑁆𑀩𑀦𑁆𑀢𑀸𑀤𑀻𑀲𑀼 𑀘𑀢𑀽𑀲𑀼 𑀅𑀜𑁆𑀜𑀸𑀡𑀲𑁆𑀲𑁂𑀢𑀁 𑀦𑀸𑀫𑀁. 𑀅𑀯𑀺𑀚𑁆𑀚𑀸 𑀏𑀯 𑀧𑀘𑁆𑀘𑀬𑁄 **𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀧𑀘𑁆𑀘𑀬𑁄**. 𑀢𑀢𑁄 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀧𑀘𑁆𑀘𑀬𑀸 𑀲𑀗𑁆𑀔𑀢𑀫𑀪𑀺𑀲𑀗𑁆𑀔𑀭𑁄𑀦𑁆𑀢𑀻𑀢𑀺 **𑀲𑀗𑁆𑀔𑀸𑀭𑀸,** 𑀓𑀼𑀲𑀮𑀸𑀓𑀼𑀲𑀮𑀓𑀫𑁆𑀫𑀸𑀦𑀺. 𑀢𑁂 𑀢𑀺𑀯𑀺𑀥𑀸 𑀧𑀼𑀜𑁆𑀜𑀸𑀪𑀺𑀲𑀗𑁆𑀔𑀸𑀭𑁄 𑀅𑀧𑀼𑀜𑁆𑀜𑀸𑀪𑀺𑀲𑀗𑁆𑀔𑀸𑀭𑁄 𑀆𑀦𑁂𑀜𑁆𑀚𑀸𑀪𑀺𑀲𑀗𑁆𑀔𑀸𑀭𑁄𑀢𑀺. 𑀢𑀢𑁆𑀣𑀓𑀸𑀫𑀭𑀽𑀧𑀸𑀯𑀘𑀭𑀸 𑀢𑁂𑀭𑀲 𑀓𑀼𑀲𑀮𑀘𑁂𑀢𑀦𑀸 𑀧𑀼𑀜𑁆𑀜𑀸𑀪𑀺𑀲𑀗𑁆𑀔𑀸𑀭𑁄, 𑀤𑁆𑀯𑀸𑀤𑀲 𑀅𑀓𑀼𑀲𑀮𑀘𑁂𑀢𑀦𑀸 𑀅𑀧𑀼𑀜𑁆𑀜𑀸𑀪𑀺𑀲𑀗𑁆𑀔𑀸𑀭𑁄, 𑀘𑀢𑀲𑁆𑀲𑁄 𑀆𑀭𑀼𑀧𑁆𑀧𑀘𑁂𑀢𑀦𑀸 𑀆𑀦𑁂𑀜𑁆𑀚𑀸𑀪𑀺𑀲𑀗𑁆𑀔𑀸𑀭𑁄𑀢𑀺 𑀏𑀯𑀫𑁂𑀢𑀸 𑀏𑀓𑀽𑀦𑀢𑀺𑀁𑀲 𑀘𑁂𑀢𑀦𑀸 𑀲𑀗𑁆𑀔𑀸𑀭𑀸 𑀦𑀸𑀫. 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀯𑀲𑁂𑀦 𑀏𑀓𑀽𑀦𑀯𑀻𑀲𑀢𑀺𑀯𑀺𑀥𑀁, 𑀧𑀯𑀢𑁆𑀢𑀺𑀯𑀲𑁂𑀦 𑀤𑁆𑀯𑀢𑁆𑀢𑀺𑀁𑀲𑀯𑀺𑀥𑀁 𑀯𑀺𑀧𑀸𑀓𑀘𑀺𑀢𑁆𑀢𑀁 **𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀁** 𑀦𑀸𑀫. 𑀦𑀸𑀫𑀜𑁆𑀘 𑀭𑀽𑀧𑀜𑁆𑀘 **𑀦𑀸𑀫𑀭𑀽𑀧𑀁**. 𑀢𑀢𑁆𑀣 𑀦𑀸𑀫𑀁 𑀇𑀥 𑀯𑁂𑀤𑀦𑀸𑀤𑀺𑀓𑁆𑀔𑀦𑁆𑀥𑀢𑁆𑀢𑀬𑀁, 𑀭𑀽𑀧𑀁 𑀧𑀦 𑀪𑀽𑀢𑀼𑀧𑀸𑀤𑀸𑀬𑀪𑁂𑀤𑀢𑁄 𑀤𑀼𑀯𑀺𑀥𑀁 𑀓𑀫𑁆𑀫𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀭𑀽𑀧𑀁, 𑀢𑀤𑀼𑀪𑀬𑀫𑁆𑀧𑀺 𑀇𑀥 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀲𑀳𑀕𑀢𑀦𑁆𑀢𑀺 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀁. **𑀦𑀸𑀫𑀭𑀽𑀧𑀧𑀘𑁆𑀘𑀬𑀸**𑀢𑀺 𑀏𑀢𑁆𑀣 𑀦𑀸𑀫𑀜𑁆𑀘 𑀭𑀽𑀧𑀜𑁆𑀘 𑀦𑀸𑀫𑀭𑀽𑀧𑀜𑁆𑀘 𑀦𑀸𑀫𑀭𑀽𑀧𑀦𑁆𑀢𑀺 𑀲𑀭𑀽𑀧𑁂𑀓𑀲𑁂𑀲𑁄 𑀯𑁂𑀤𑀺𑀢𑀩𑁆𑀩𑁄. 𑀘𑀓𑁆𑀔𑀸𑀤𑀻𑀦𑀺 𑀙 𑀅𑀚𑁆𑀛𑀢𑁆𑀢𑀺𑀓𑀸𑀬𑀢𑀦𑀸𑀦𑀺, 𑀓𑁂𑀲𑀜𑁆𑀘𑀺 𑀫𑀢𑁂𑀦 𑀭𑀽𑀧𑀸𑀤𑀻𑀦𑀺 𑀙 𑀩𑀸𑀳𑀺𑀭𑀸𑀬𑀢𑀦𑀸𑀦𑀺𑀧𑀺 𑀯𑀸 𑀆𑀬𑀢𑀦𑀁 𑀦𑀸𑀫. 𑀙 𑀆𑀬𑀢𑀦𑀸𑀦𑀺 𑀘 𑀙𑀝𑁆𑀞𑀸𑀬𑀢𑀦𑀜𑁆𑀘 **𑀲𑀴𑀸𑀬𑀢𑀦𑀁**. 𑀘𑀓𑁆𑀔𑀼𑀲𑀫𑁆𑀨𑀲𑁆𑀲𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀙𑀤𑁆𑀯𑀸𑀭𑀺𑀓𑁄 𑀨𑀲𑁆𑀲𑁄 **𑀨𑀲𑁆𑀲𑁄** 𑀦𑀸𑀫. 𑀲𑀼𑀔𑀤𑀼𑀓𑁆𑀔𑀼𑀧𑁂𑀓𑁆𑀔𑀸𑀯𑀲𑁂𑀦 𑀢𑀺𑀯𑀺𑀥𑀸 **𑀯𑁂𑀤𑀦𑀸**.
-
-𑀓𑀸𑀫𑀢𑀡𑁆𑀳𑀸 𑀪𑀯𑀢𑀡𑁆𑀳𑀸 𑀯𑀺𑀪𑀯𑀢𑀡𑁆𑀳𑀸𑀢𑀺 𑀢𑀺𑀯𑀺𑀥𑀸 **𑀢𑀡𑁆𑀳𑀸**. 𑀙𑀴𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀧𑀦 𑀅𑀝𑁆𑀞𑀲𑀢𑀧𑁆𑀧𑀪𑁂𑀤𑀸 𑀳𑁄𑀦𑁆𑀢𑀺 𑀓𑀸𑀫𑀼𑀧𑀸𑀤𑀸𑀦𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀘𑀢𑁆𑀢𑀸𑀭𑀺 𑀉𑀧𑀸𑀤𑀸𑀦𑀸𑀦𑀺. 𑀏𑀢𑁆𑀣 𑀘 𑀤𑀼𑀩𑁆𑀩𑀮𑀸 𑀢𑀡𑁆𑀳𑀸 𑀢𑀡𑁆𑀳𑀸 𑀦𑀸𑀫, 𑀩𑀮𑀯𑀢𑀻 𑀉𑀧𑀸𑀤𑀸𑀦𑀁. 𑀅𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀯𑀺𑀲𑀬𑀧𑀢𑁆𑀣𑀦𑀸 𑀯𑀸 𑀢𑀡𑁆𑀳𑀸 𑀢𑀫𑀲𑀺 𑀘𑁄𑀭𑀸𑀦𑀁 𑀳𑀢𑁆𑀣𑀧𑁆𑀧𑀲𑀸𑀭𑀡𑀁 𑀯𑀺𑀬, 𑀲𑀫𑁆𑀧𑀢𑁆𑀢𑀯𑀺𑀲𑀬𑀕𑁆𑀕𑀳𑀡𑀁 𑀉𑀧𑀸𑀤𑀸𑀦𑀁 𑀘𑁄𑀭𑀸𑀦𑀁 𑀳𑀢𑁆𑀣𑀧𑁆𑀧𑀢𑁆𑀢𑀲𑁆𑀲 𑀕𑀳𑀡𑀁 𑀯𑀺𑀬. 𑀅𑀧𑁆𑀧𑀺𑀘𑁆𑀙𑀢𑀸𑀧𑀝𑀺𑀧𑀓𑁆𑀔𑀸 𑀢𑀡𑁆𑀳𑀸, 𑀲𑀦𑁆𑀢𑁄𑀲𑀧𑁆𑀧𑀝𑀺𑀧𑀓𑁆𑀔𑀁 𑀉𑀧𑀸𑀤𑀸𑀦𑀁. 𑀧𑀭𑀺𑀬𑁂𑀲𑀦𑀤𑀼𑀓𑁆𑀔𑀫𑀽𑀮𑀁 𑀢𑀡𑁆𑀳𑀸, 𑀆𑀭𑀓𑁆𑀔𑀤𑀼𑀓𑁆𑀔𑀫𑀽𑀮𑀁 𑀉𑀧𑀸𑀤𑀸𑀦𑀦𑁆𑀢𑀺 𑀅𑀬𑀫𑁂𑀢𑁂𑀲𑀁 𑀯𑀺𑀲𑁂𑀲𑁄. 𑀓𑀫𑁆𑀫𑀪𑀯𑁄 𑀉𑀧𑀧𑀢𑁆𑀢𑀺𑀪𑀯𑁄𑀢𑀺 𑀤𑀼𑀯𑀺𑀥𑁄 **𑀪𑀯𑁄**. 𑀢𑀢𑁆𑀣 𑀧𑀞𑀫𑁄 𑀪𑀯𑀢𑀺 𑀏𑀢𑀲𑁆𑀫𑀸 𑀨𑀮𑀦𑁆𑀢𑀺 𑀪𑀯𑁄, 𑀲𑁄 𑀓𑀸𑀫𑀸𑀯𑀘𑀭𑀓𑀼𑀲𑀮𑀸𑀓𑀼𑀲𑀮𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀏𑀓𑀽𑀦𑀢𑀺𑀁𑀲𑀯𑀺𑀥𑁄. 𑀤𑀼𑀢𑀺𑀬𑁄 𑀧𑀦 𑀪𑀯𑀢𑀻𑀢𑀺 𑀪𑀯𑁄, 𑀲𑁄 𑀓𑀸𑀫𑀪𑀯𑀸𑀤𑀺𑀯𑀲𑁂𑀦 𑀦𑀯𑀯𑀺𑀥𑁄. **𑀉𑀧𑀸𑀤𑀸𑀦𑀧𑀘𑁆𑀘𑀬𑀸 𑀪𑀯𑁄**𑀢𑀺 𑀘𑁂𑀢𑁆𑀣 𑀉𑀧𑀧𑀢𑁆𑀢𑀺𑀪𑀯𑁄𑀧𑀺 𑀅𑀥𑀺𑀧𑁆𑀧𑁂𑀢𑁄. **𑀪𑀯𑀧𑀘𑁆𑀘𑀬𑀸 𑀚𑀸𑀢𑀻**𑀢𑀺 𑀓𑀫𑁆𑀫𑀪𑀯𑁄𑀯. 𑀲𑁄 𑀳𑀺 𑀚𑀸𑀢𑀺𑀬𑀸 𑀧𑀘𑁆𑀘𑀬𑁄 𑀳𑁄𑀢𑀺, 𑀦 𑀇𑀢𑀭𑁄. 𑀲𑁄 𑀳𑀺 𑀧𑀞𑀫𑀸𑀪𑀺𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀓𑁆𑀔𑀦𑁆𑀥𑀲𑀪𑀸𑀯𑁄 𑀚𑀸𑀢𑀺𑀬𑁂𑀯, 𑀦 𑀘 𑀢𑀤𑁂𑀯 𑀢𑀲𑁆𑀲 𑀓𑀸𑀭𑀡𑀁 𑀬𑀼𑀢𑁆𑀢𑀁. 𑀢𑁂𑀲𑀁 𑀢𑁂𑀲𑀁 𑀲𑀢𑁆𑀢𑀸𑀦𑀁 𑀢𑀁𑀢𑀁𑀕𑀢𑀺𑀆𑀤𑀻𑀲𑀼 𑀅𑀢𑁆𑀢𑀪𑀸𑀯𑀧𑀝𑀺𑀮𑀸𑀪𑁄 **𑀚𑀸𑀢𑀺**. 𑀢𑀣𑀸𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀲𑁆𑀲 𑀘 𑀅𑀢𑁆𑀢𑀪𑀸𑀯𑀲𑁆𑀲 𑀧𑀼𑀭𑀸𑀡𑀪𑀸𑀯𑁄 **𑀚𑀭𑀸**. 𑀏𑀢𑀲𑁆𑀲𑁂𑀯 𑀏𑀓𑀪𑀯𑀧𑀭𑀺𑀘𑁆𑀙𑀺𑀦𑁆𑀦𑀲𑁆𑀲 𑀧𑀭𑀺𑀬𑁄𑀲𑀸𑀦𑀁 **𑀫𑀭𑀡𑀁**. 𑀜𑀸𑀢𑀺𑀩𑁆𑀬𑀲𑀦𑀸𑀤𑀻𑀳𑀺 𑀨𑀼𑀝𑁆𑀞𑀲𑁆𑀲 𑀘𑀺𑀢𑁆𑀢𑀲𑀦𑁆𑀢𑀸𑀧𑁄 **𑀲𑁄𑀓𑁄**. 𑀢𑀲𑁆𑀲𑁂𑀯 𑀯𑀘𑀻𑀧𑀮𑀸𑀧𑁄 **𑀧𑀭𑀺𑀤𑁂𑀯𑁄**. 𑀓𑀸𑀬𑀺𑀓𑀤𑀼𑀓𑁆𑀔𑀯𑁂𑀤𑀦𑀸 **𑀤𑀼𑀓𑁆𑀔𑀁**. 𑀫𑀸𑀦𑀲𑀺𑀓𑀤𑀼𑀓𑁆𑀔𑀯𑁂𑀤𑀦𑀸 **𑀤𑁄𑀫𑀦𑀲𑁆𑀲𑀁**. 𑀜𑀸𑀢𑀺𑀩𑁆𑀬𑀲𑀦𑀸𑀤𑀻𑀳𑀺 𑀨𑀼𑀝𑁆𑀞𑀲𑁆𑀲 𑀅𑀥𑀺𑀫𑀢𑁆𑀢𑀘𑁂𑀢𑁄𑀤𑀼𑀓𑁆𑀔𑀧𑁆𑀧𑀪𑀸𑀯𑀺𑀢𑁄 𑀪𑀼𑀲𑁄 𑀆𑀬𑀸𑀲𑁄 **𑀉𑀧𑀸𑀬𑀸𑀲𑁄**.
-
-𑀏𑀢𑁆𑀣 𑀘 𑀲𑀢𑀺𑀧𑀺 𑀯𑀢𑁆𑀣𑀸𑀭𑀫𑁆𑀫𑀡𑀸𑀤𑀺𑀓𑁂 𑀧𑀘𑁆𑀘𑀬𑀦𑁆𑀢𑀭𑁂 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀤𑀺𑀏𑀓𑁂𑀓𑀧𑀘𑁆𑀘𑀬𑀕𑁆𑀕𑀳𑀡𑀁 𑀧𑀥𑀸𑀦𑀪𑀸𑀯𑀢𑁄, 𑀧𑀸𑀓𑀝𑀪𑀸𑀯𑀢𑁄 𑀘𑀸𑀢𑀺 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀁. 𑀏𑀢𑁆𑀣 𑀘 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀦𑀼𑀲𑀬𑀺𑀢𑁂𑀬𑁂𑀯 𑀲𑀦𑁆𑀢𑀸𑀦𑁂 𑀲𑀗𑁆𑀔𑀸𑀭𑀸𑀦𑀁 𑀯𑀺𑀧𑀸𑀓𑀥𑀫𑁆𑀫𑀪𑀸𑀯𑁂𑀦 𑀧𑀯𑀢𑁆𑀢𑀦𑀢𑁄 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀧𑀘𑁆𑀘𑀬𑀸𑀲𑀗𑁆𑀔𑀸𑀭𑀸𑀲𑀫𑁆𑀪𑀯𑀦𑁆𑀢𑀺, 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀜𑁆𑀘 𑀲𑀗𑁆𑀔𑀸𑀭𑀚𑀦𑀺𑀢𑀁 𑀳𑀼𑀢𑁆𑀯𑀸 𑀪𑀯𑀦𑁆𑀢𑀭𑁂 𑀧𑀢𑀺𑀝𑁆𑀞𑀸𑀢𑀺. 𑀦 𑀳𑀺 𑀚𑀦𑀓𑀸𑀪𑀸𑀯𑁂 𑀢𑀲𑁆𑀲𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀺 𑀲𑀺𑀬𑀸, 𑀢𑀲𑁆𑀫𑀸 𑀲𑀗𑁆𑀔𑀸𑀭𑀧𑀘𑁆𑀘𑀬𑀸 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀁. 𑀦𑀸𑀫𑀭𑀽𑀧𑀜𑁆𑀘 𑀧𑀼𑀩𑁆𑀩𑀗𑁆𑀕𑀫𑀸𑀥𑀺𑀝𑁆𑀞𑀸𑀦𑀪𑀽𑀢𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀼𑀧𑀢𑁆𑀣𑀤𑁆𑀥𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀧𑀯𑀢𑁆𑀢𑀻𑀲𑀼 𑀧𑀢𑀺𑀝𑁆𑀞𑀳𑀢𑀻𑀢𑀺 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀧𑀘𑁆𑀘𑀬𑀸𑀦𑀸𑀫𑀭𑀽𑀧𑀁, 𑀲𑀴𑀸𑀬𑀢𑀦𑀜𑁆𑀘 𑀦𑀸𑀫𑀭𑀽𑀧𑀦𑀺𑀲𑁆𑀲𑀬𑀫𑁂𑀯 𑀙𑀩𑁆𑀩𑀺𑀥𑀨𑀲𑁆𑀲𑀲𑁆𑀲 𑀤𑁆𑀯𑀸𑀭𑀪𑀸𑀯𑁂𑀦 𑀬𑀣𑀸𑀭𑀳𑀁 𑀧𑀯𑀢𑁆𑀢𑀢𑀺, 𑀦𑁄 𑀅𑀜𑁆𑀜𑀣𑀸𑀢𑀺 𑀦𑀸𑀫𑀭𑀽𑀧𑀧𑀘𑁆𑀘𑀬𑀸 𑀲𑀴𑀸𑀬𑀢𑀦𑀁. 𑀨𑀲𑁆𑀲𑁄 𑀘 𑀲𑀴𑀸𑀬𑀢𑀦𑀲𑀫𑁆𑀪𑀯𑁂𑀬𑁂𑀯 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 𑀨𑀼𑀲𑀢𑀺. 𑀦 𑀳𑀺 𑀤𑁆𑀯𑀸𑀭𑀸𑀪𑀸𑀯𑁂 𑀢𑀲𑁆𑀲𑀼𑀧𑁆𑀧𑀢𑁆𑀢𑀺 𑀲𑀺𑀬𑀸𑀢𑀺 𑀲𑀴𑀸𑀬𑀢𑀦𑀧𑀘𑁆𑀘𑀬𑀸 𑀨𑀲𑁆𑀲𑁄. 𑀇𑀝𑁆𑀞𑀸𑀦𑀺𑀝𑁆𑀞𑀫𑀚𑁆𑀛𑀢𑁆𑀢𑀜𑁆𑀘 𑀆𑀭𑀫𑁆𑀫𑀡𑀁 𑀨𑀼𑀲𑀦𑁆𑀢𑁄𑀬𑁂𑀯 𑀯𑁂𑀤𑀦𑀁 𑀯𑁂𑀤𑀬𑀢𑀺, 𑀦𑁄 𑀅𑀜𑁆𑀜𑀣𑀸𑀢𑀺 𑀨𑀲𑁆𑀲𑀧𑀘𑁆𑀘𑀬𑀸 𑀯𑁂𑀤𑀦𑀸. 𑀯𑁂𑀤𑀦𑀻𑀬𑁂𑀲𑀼 𑀘 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀅𑀲𑁆𑀲𑀸𑀤𑀸𑀦𑀼𑀧𑀲𑁆𑀲𑀺𑀦𑁄 𑀯𑁂𑀤𑀦𑀸𑀳𑁂𑀢𑀼𑀓𑀸 𑀢𑀡𑁆𑀳𑀸 𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀢𑀻𑀢𑀺 𑀯𑁂𑀤𑀦𑀸𑀧𑀘𑁆𑀘𑀬𑀸 𑀢𑀡𑁆𑀳𑀸. 𑀢𑀡𑁆𑀳𑀸𑀲𑀺𑀦𑁂𑀳𑀧𑀺𑀧𑀸𑀲𑀺𑀢𑀸𑀬𑁂𑀯 𑀘 𑀉𑀧𑀸𑀤𑀸𑀦𑀺𑀬𑁂𑀲𑀼 𑀥𑀫𑁆𑀫𑁂𑀲𑀼 𑀉𑀧𑀸𑀤𑀸𑀬 𑀤𑀴𑁆𑀳𑀪𑀸𑀯𑀸𑀬 𑀲𑀁𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀺. 𑀢𑀡𑁆𑀳𑀸𑀬 𑀳𑀺 𑀭𑀽𑀧𑀸𑀤𑀻𑀦𑀺 𑀅𑀲𑁆𑀲𑀸𑀤𑁂𑀢𑁆𑀯𑀸 𑀅𑀲𑁆𑀲𑀸𑀤𑁂𑀢𑁆𑀯𑀸 𑀓𑀸𑀫𑁂𑀲𑀼 𑀧𑀸𑀢𑀩𑁆𑀬𑀢𑀁 𑀆𑀧𑀚𑁆𑀚𑀦𑁆𑀢𑀻𑀢𑀺 𑀢𑀡𑁆𑀳𑀸 𑀓𑀸𑀫𑀼𑀧𑀸𑀤𑀸𑀦𑀲𑁆𑀲 𑀧𑀘𑁆𑀘𑀬𑁄. 𑀢𑀣𑀸 𑀭𑀽𑀧𑀸𑀤𑀺𑀪𑁂𑀤𑁂𑀕𑀥𑀺𑀢𑁄 ‘‘𑀦𑀢𑁆𑀣𑀺 𑀤𑀺𑀦𑁆𑀦’’𑀦𑁆𑀢𑁆𑀬𑀸𑀤𑀺𑀦𑀸 𑀫𑀺𑀘𑁆𑀙𑀸𑀤𑀲𑁆𑀲𑀦𑀁 𑀲𑀁𑀲𑀸𑀭𑀢𑁄 𑀫𑀼𑀘𑁆𑀘𑀺𑀢𑀼𑀓𑀸𑀫𑁄 𑀅𑀲𑀼𑀤𑁆𑀥𑀺𑀫𑀕𑁆𑀕𑁂 𑀲𑀼𑀤𑁆𑀥𑀺𑀫𑀕𑁆𑀕𑀧𑀭𑀸𑀫𑀸𑀲𑀁 𑀔𑀦𑁆𑀥𑁂𑀲𑀼 𑀅𑀢𑁆𑀢𑀢𑁆𑀢𑀦𑀺𑀬𑀕𑀸𑀳𑀪𑀽𑀢𑀁 𑀅𑀢𑁆𑀢𑀯𑀸𑀤𑀤𑀲𑁆𑀲𑀦𑀤𑁆𑀯𑀬𑀜𑁆𑀘 𑀕𑀡𑁆𑀳𑀸𑀢𑀺, 𑀢𑀲𑁆𑀫𑀸 𑀤𑀺𑀝𑁆𑀞𑀼𑀧𑀸𑀤𑀸𑀤𑀻𑀦𑀫𑁆𑀧𑀺 𑀧𑀘𑁆𑀘𑀬𑁄𑀢𑀺 𑀢𑀡𑁆𑀳𑀸𑀧𑀘𑁆𑀘𑀬𑀸 𑀉𑀧𑀸𑀤𑀸𑀦𑀁. 𑀬𑀣𑀸𑀭𑀳𑀁 𑀲𑀫𑁆𑀧𑀬𑁄𑀕𑀸𑀦𑀼𑀲𑀬𑀯𑀲𑁂𑀦 𑀉𑀧𑀸𑀤𑀸𑀦𑀧𑀢𑀺𑀝𑁆𑀞𑀺𑀢𑀸𑀬𑁂𑀯 𑀲𑀢𑁆𑀢𑀸 𑀓𑀫𑁆𑀫𑀸𑀬𑀽𑀳𑀦𑀸𑀬 𑀲𑀁𑀯𑀢𑁆𑀢𑀦𑁆𑀢𑀻𑀢𑀺 𑀉𑀧𑀸𑀤𑀸𑀦𑀁 𑀪𑀯𑀲𑁆𑀲 𑀧𑀘𑁆𑀘𑀬𑁄. 𑀉𑀧𑀧𑀢𑁆𑀢𑀺𑀪𑀯𑀲𑀗𑁆𑀔𑀸𑀢𑀸 𑀘 𑀚𑀸𑀢𑀺 𑀓𑀫𑁆𑀫𑀪𑀯𑀳𑁂𑀢𑀼𑀓𑀸𑀬𑁂𑀯. 𑀩𑀻𑀚𑀢𑁄 𑀅𑀗𑁆𑀓𑀼𑀭𑁄 𑀯𑀺𑀬 𑀢𑀢𑁆𑀣 𑀢𑀢𑁆𑀣 𑀲𑀫𑀼𑀧𑀮𑀩𑁆𑀪𑀢𑀻𑀢𑀺 𑀪𑀯𑁄 𑀚𑀸𑀢𑀺𑀬𑀸 𑀧𑀘𑁆𑀘𑀬𑁄 𑀦𑀸𑀫. 𑀲𑀢𑀺 𑀘 𑀚𑀸𑀢𑀺𑀬𑀸 𑀏𑀯 𑀚𑀭𑀸𑀫𑀭𑀡𑀲𑀫𑁆𑀪𑀯𑁄. 𑀦 𑀳𑀺 𑀅𑀚𑀸𑀢𑀸𑀦𑀁 𑀚𑀭𑀸𑀫𑀭𑀡𑀲𑀫𑁆𑀪𑀯𑁄 𑀳𑁄𑀢𑀻𑀢𑀺 𑀚𑀸𑀢𑀺 𑀚𑀭𑀸𑀫𑀭𑀡𑀸𑀦𑀁 𑀧𑀘𑁆𑀘𑀬𑁄𑀢𑀺 𑀏𑀯𑀫𑁂𑀢𑁂𑀲𑀁 𑀢𑀩𑁆𑀪𑀸𑀯𑀪𑀸𑀯𑀻𑀪𑀸𑀯𑁄 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑁄.
-
-**𑀏𑀯𑀫𑁂𑀢𑀲𑁆𑀲 𑀓𑁂𑀯𑀮𑀲𑁆𑀲 𑀤𑀼𑀓𑁆𑀔𑀓𑁆𑀔𑀦𑁆𑀥𑀲𑁆𑀲 𑀲𑀫𑀼𑀤𑀬𑁄 𑀳𑁄𑀢𑀻**𑀢𑀺 𑀬𑀣𑀸𑀯𑀼𑀢𑁆𑀢𑁂𑀦 𑀧𑀘𑁆𑀘𑀬𑀧𑀭𑀫𑁆𑀧𑀭𑀯𑀺𑀥𑀺𑀦𑀸, 𑀦 𑀧𑀦 𑀇𑀲𑁆𑀲𑀭𑀦𑀺𑀫𑁆𑀫𑀸𑀦𑀸𑀤𑀻𑀳𑀺 **𑀏𑀢𑀲𑁆𑀲** 𑀯𑀝𑁆𑀝𑀲𑀗𑁆𑀔𑀸𑀢𑀲𑁆𑀲 **𑀓𑁂𑀯𑀮𑀲𑁆𑀲** 𑀲𑀼𑀔𑀸𑀤𑀻𑀳𑀺 𑀅𑀲𑀫𑁆𑀫𑀺𑀲𑁆𑀲𑀲𑁆𑀲, 𑀲𑀓𑀮𑀲𑁆𑀲 𑀯𑀸 **𑀤𑀼𑀓𑁆𑀔𑀓𑁆𑀔𑀦𑁆𑀥𑀲𑁆𑀲** 𑀤𑀼𑀓𑁆𑀔𑀭𑀸𑀲𑀺𑀲𑁆𑀲 𑀦 𑀲𑀼𑀔𑀲𑀼𑀪𑀸𑀤𑀻𑀦𑀁 **𑀲𑀫𑀼𑀤𑀬𑁄** 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀺 𑀳𑁄𑀢𑀺. **𑀏𑀢𑁆𑀣** 𑀇𑀫𑀲𑁆𑀫𑀺𑀁 𑀧𑀘𑁆𑀘𑀬𑀲𑀗𑁆𑀕𑀳𑀸𑀥𑀺𑀓𑀸𑀭𑁂.
-
-5\. 𑀅𑀢𑀢𑀺 𑀲𑀢𑀢𑀁 𑀕𑀘𑁆𑀙𑀢𑀺 𑀧𑀯𑀢𑁆𑀢𑀢𑀻𑀢𑀺 **𑀅𑀤𑁆𑀥𑀸,** 𑀓𑀸𑀮𑁄.
-
-6\. **𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀲𑀗𑁆𑀔𑀸𑀭𑀸 𑀅𑀢𑀻𑀢𑁄 𑀅𑀤𑁆𑀥𑀸** 𑀅𑀢𑀻𑀢𑀪𑀯𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀳𑁂𑀢𑀽𑀦𑀫𑁂𑀯𑁂𑀢𑁆𑀣 𑀅𑀥𑀺𑀧𑁆𑀧𑁂𑀢𑀢𑁆𑀢𑀸, 𑀅𑀤𑁆𑀥𑀸𑀕𑁆𑀕𑀳𑀡𑁂𑀦 𑀘 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀤𑀻𑀦𑀁 𑀥𑀫𑁆𑀫𑀸𑀦𑀫𑁂𑀯 𑀕𑀳𑀡𑀁 𑀢𑀩𑁆𑀩𑀺𑀦𑀺𑀫𑀼𑀢𑁆𑀢𑀲𑁆𑀲 𑀓𑀲𑁆𑀲𑀘𑀺 𑀓𑀸𑀮𑀲𑁆𑀲 𑀅𑀦𑀼𑀧𑀮𑀩𑁆𑀪𑀦𑀢𑁄. 𑀦𑀺𑀭𑀼𑀤𑁆𑀥𑀸𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑀸 𑀏𑀯 𑀳𑀺 𑀥𑀫𑁆𑀫𑀸 𑀅𑀢𑀻𑀢𑀸𑀦𑀸𑀕𑀢𑀓𑀸𑀮𑀯𑀲𑁂𑀦 𑀉𑀧𑁆𑀧𑀸𑀤𑀸𑀤𑀺𑀓𑁆𑀔𑀡𑀢𑁆𑀢𑀬𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸 𑀘 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀓𑀸𑀮𑀯𑀲𑁂𑀦 𑀯𑁄𑀳𑀭𑀻𑀬𑀦𑁆𑀢𑀺. **𑀚𑀸𑀢𑀺𑀚𑀭𑀸𑀫𑀭𑀡𑀁 𑀅𑀦𑀸𑀕𑀢𑁄 𑀅𑀤𑁆𑀥𑀸** 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀳𑁂𑀢𑀼𑀢𑁄 𑀅𑀦𑀸𑀕𑀢𑁂 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀦𑀢𑁄. **𑀫𑀚𑁆𑀛𑁂 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑁄 𑀅𑀤𑁆𑀥𑀸** 𑀅𑀢𑀻𑀢𑀳𑁂𑀢𑀼𑀢𑁄 𑀇𑀥 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀦𑀓𑀨𑀮𑀲𑀪𑀸𑀯𑀢𑁆𑀢𑀸, 𑀅𑀦𑀸𑀕𑀢𑀨𑀮𑀲𑁆𑀲 𑀇𑀥 𑀳𑁂𑀢𑀼𑀲𑀪𑀸𑀯𑀢𑁆𑀢𑀸 𑀘 𑀫𑀚𑁆𑀛𑁂 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀤𑀻𑀦𑀺 𑀅𑀝𑁆𑀞𑀗𑁆𑀕𑀸𑀦𑀺 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑁄 𑀅𑀤𑁆𑀥𑀸.
-
-8\. 𑀦𑀦𑀼 𑀲𑁄𑀓𑀧𑀭𑀺𑀤𑁂𑀯𑀸𑀤𑀬𑁄𑀧𑀺 𑀅𑀗𑁆𑀕𑀪𑀸𑀯𑁂𑀦 𑀯𑀢𑁆𑀢𑀩𑁆𑀩𑀸𑀢𑀺 𑀆𑀳 **‘‘𑀲𑁄𑀓𑀸𑀤𑀺𑀯𑀘𑀦’’**𑀦𑁆𑀢𑁆𑀬𑀸𑀤𑀺. 𑀲𑁄𑀓𑀸𑀤𑀺𑀯𑀘𑀦𑀁 𑀚𑀸𑀢𑀺𑀬𑀸 𑀦𑀺𑀲𑁆𑀲𑀦𑁆𑀤𑀲𑁆𑀲 𑀅𑀫𑀼𑀔𑁆𑀬𑀨𑀮𑀫𑀢𑁆𑀢𑀲𑁆𑀲 𑀦𑀺𑀤𑀲𑁆𑀲𑀦𑀁, 𑀦 𑀧𑀦 𑀯𑀺𑀲𑀼𑀁 𑀅𑀗𑁆𑀕𑀤𑀲𑁆𑀲𑀦𑀦𑁆𑀢𑁆𑀬𑀢𑁆𑀣𑁄.
-
-9\. **𑀢𑀡𑁆𑀳𑀼𑀧𑀸𑀤𑀸𑀦𑀪𑀯𑀸𑀧𑀺** **𑀕𑀳𑀺𑀢𑀸 𑀳𑁄𑀦𑁆𑀢𑀻**𑀢𑀺 𑀓𑀺𑀮𑁂𑀲𑀪𑀸𑀯𑀲𑀸𑀫𑀜𑁆𑀜𑀢𑁄 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀕𑁆𑀕𑀳𑀡𑁂𑀦 𑀢𑀡𑁆𑀳𑀼𑀧𑀸𑀤𑀸𑀦𑀸𑀦𑀺, 𑀓𑀫𑁆𑀫𑀪𑀯𑀲𑀸𑀫𑀜𑁆𑀜𑀢𑁄 𑀲𑀗𑁆𑀔𑀸𑀭𑀕𑁆𑀕𑀳𑀡𑁂𑀦 𑀓𑀫𑁆𑀫𑀪𑀯𑁄 𑀕𑀳𑀺𑀢𑁄. 𑀢𑀣𑀸 𑀢𑀡𑁆𑀳𑀼𑀧𑀸𑀤𑀸𑀦𑀪𑀯𑀕𑁆𑀕𑀳𑀡𑁂𑀦 𑀘 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀲𑀗𑁆𑀔𑀸𑀭𑀸 𑀕𑀳𑀺𑀢𑀸𑀢𑀺 𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑁄. 𑀏𑀢𑁆𑀣𑀸𑀧𑀺 𑀯𑀼𑀢𑁆𑀢𑀦𑀬𑁂𑀦 𑀢𑁂𑀲𑀁 𑀕𑀳𑀡𑁂𑀦 𑀢𑁂𑀲𑀁 𑀲𑀗𑁆𑀕𑀳𑁄 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑁄, 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀦𑀸𑀫𑀭𑀽𑀧𑀲𑀴𑀸𑀬𑀢𑀦𑀨𑀲𑁆𑀲𑀯𑁂𑀤𑀦𑀸𑀦𑀁 𑀚𑀸𑀢𑀺𑀚𑀭𑀸𑀪𑀗𑁆𑀕𑀸𑀯 𑀚𑀸𑀢𑀺𑀚𑀭𑀸𑀫𑀭𑀡𑀦𑁆𑀢𑀺 𑀘 𑀯𑀼𑀢𑁆𑀢𑀸𑀢𑀺 𑀆𑀳 **‘‘𑀚𑀸𑀢𑀺𑀚𑀭𑀸𑀫𑀭𑀡𑀕𑁆𑀕𑀳𑀡𑁂𑀦𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺.
-
-10\. **𑀅𑀢𑀻𑀢𑁂 𑀳𑁂𑀢𑀯𑁄 𑀧𑀜𑁆𑀘𑀸**𑀢𑀺 𑀲𑀭𑀽𑀧𑀢𑁄 𑀯𑀼𑀢𑁆𑀢𑀸𑀦𑀁 𑀤𑁆𑀯𑀺𑀦𑁆𑀦𑀁 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀲𑀗𑁆𑀔𑀸𑀭𑀸𑀦𑀁, 𑀲𑀗𑁆𑀕𑀳𑀯𑀲𑁂𑀦 𑀕𑀳𑀺𑀢𑀸𑀦𑀁 𑀢𑀺𑀡𑁆𑀡𑀁 𑀢𑀡𑁆𑀳𑀼𑀧𑀸𑀤𑀸𑀦𑀪𑀯𑀸𑀦𑀜𑁆𑀘 𑀯𑀲𑁂𑀦 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀨𑀮𑀲𑁆𑀲 𑀧𑀘𑁆𑀘𑀬𑀸 𑀅𑀢𑀻𑀢𑀪𑀯𑁂 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀸 𑀳𑁂𑀢𑀯𑁄 𑀧𑀜𑁆𑀘, **𑀇𑀤𑀸𑀦𑀺 𑀨𑀮𑀧𑀜𑁆𑀘𑀓**𑀦𑁆𑀢𑀺 𑀅𑀢𑀻𑀢𑀳𑁂𑀢𑀼𑀧𑀘𑁆𑀘𑀬𑀸 𑀇𑀥 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑁂 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀁 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀤𑀺𑀨𑀮𑀧𑀜𑁆𑀘𑀓𑀁. **𑀇𑀤𑀸𑀦𑀺 𑀳𑁂𑀢𑀯𑁄 𑀧𑀜𑁆𑀘𑀸**𑀢𑀺 𑀲𑀭𑀽𑀧𑀢𑁄 𑀯𑀼𑀢𑁆𑀢𑀸𑀦𑀁 𑀢𑀡𑁆𑀳𑀸𑀤𑀻𑀦𑀁 𑀢𑀺𑀡𑁆𑀡𑀁, 𑀲𑀗𑁆𑀕𑀳𑀢𑁄 𑀮𑀤𑁆𑀥𑀸𑀦𑀁 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀲𑀗𑁆𑀔𑀸𑀭𑀸𑀦𑀁 𑀤𑁆𑀯𑀺𑀦𑁆𑀦𑀜𑁆𑀘 𑀯𑀲𑁂𑀦 𑀆𑀬𑀢𑀺𑀁 𑀨𑀮𑀲𑁆𑀲 𑀧𑀘𑁆𑀘𑀬𑀸 𑀇𑀤𑀸𑀦𑀺 𑀳𑁂𑀢𑀯𑁄 𑀧𑀜𑁆𑀘. **𑀆𑀬𑀢𑀺𑀁 𑀨𑀮𑀧𑀜𑁆𑀘𑀓**𑀦𑁆𑀢𑀺 𑀚𑀸𑀢𑀺𑀚𑀭𑀸𑀫𑀭𑀡𑀕𑁆𑀕𑀳𑀡𑁂𑀦 𑀯𑀼𑀢𑁆𑀢𑀁 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀳𑁂𑀢𑀼𑀧𑀘𑁆𑀘𑀬𑀸 𑀅𑀦𑀸𑀕𑀢𑁂 𑀦𑀺𑀩𑁆𑀩𑀢𑁆𑀢𑀦𑀓𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀤𑀺𑀨𑀮𑀧𑀜𑁆𑀘𑀓𑀦𑁆𑀢𑀺 𑀏𑀯𑀁 𑀯𑀻𑀲𑀢𑀺 𑀅𑀢𑀻𑀢𑀸𑀤𑀻𑀲𑀼 𑀢𑀢𑁆𑀣 𑀢𑀢𑁆𑀣 𑀆𑀓𑀺𑀭𑀺𑀬𑀦𑁆𑀢𑀻𑀢𑀺 **𑀆𑀓𑀸𑀭𑀸**.
-
-𑀅𑀢𑀻𑀢𑀳𑁂𑀢𑀽𑀦𑀁, 𑀇𑀤𑀸𑀦𑀺 𑀨𑀮𑀧𑀜𑁆𑀘𑀓𑀲𑁆𑀲 𑀘 𑀅𑀦𑁆𑀢𑀭𑀸 𑀏𑀓𑁄 𑀲𑀦𑁆𑀥𑀺, 𑀇𑀤𑀸𑀦𑀺 𑀨𑀮𑀧𑀜𑁆𑀘𑀓𑀲𑁆𑀲, 𑀇𑀤𑀸𑀦𑀺 𑀳𑁂𑀢𑀽𑀦𑀜𑁆𑀘 𑀅𑀦𑁆𑀢𑀭𑀸 𑀏𑀓𑁄, 𑀇𑀤𑀸𑀦𑀺 𑀳𑁂𑀢𑀽𑀦𑀁, 𑀆𑀬𑀢𑀺𑀁 𑀨𑀮𑀲𑁆𑀲 𑀘 𑀅𑀦𑁆𑀢𑀭𑀸 𑀏𑀓𑁄𑀢𑀺 𑀏𑀯𑀁 𑀢𑀺𑀲𑀦𑁆𑀥𑀺. 𑀯𑀼𑀢𑁆𑀢𑀜𑁆𑀳𑁂𑀢𑀁 – ‘‘𑀲𑀗𑁆𑀔𑀸𑀭𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀦𑀫𑀦𑁆𑀢𑀭𑀸 𑀏𑀓𑁄, 𑀯𑁂𑀤𑀦𑀸𑀢𑀡𑁆𑀳𑀸𑀦𑀫𑀦𑁆𑀢𑀭𑀸 𑀏𑀓𑁄, 𑀪𑀯𑀚𑀸𑀢𑀻𑀦𑀫𑀦𑁆𑀢𑀭𑀸 𑀏𑀓𑁄 𑀲𑀦𑁆𑀥𑀻’’𑀢𑀺. 𑀏𑀢𑁆𑀣 𑀳𑀺 𑀳𑁂𑀢𑀼𑀢𑁄𑀨𑀮𑀲𑁆𑀲 𑀅𑀯𑀺𑀘𑁆𑀙𑁂𑀤𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀪𑀸𑀯𑀢𑁄 𑀳𑁂𑀢𑀼𑀨𑀮𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑀪𑀽𑀢𑁄 𑀧𑀞𑀫𑁄 𑀲𑀦𑁆𑀥𑀺, 𑀢𑀣𑀸 𑀢𑀢𑀺𑀬𑁄, 𑀤𑀼𑀢𑀺𑀬𑁄 𑀧𑀦 𑀨𑀮𑀢𑁄 𑀳𑁂𑀢𑀼𑀦𑁄 𑀅𑀯𑀺𑀘𑁆𑀙𑁂𑀤𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀪𑀸𑀯𑀢𑁄 𑀨𑀮𑀳𑁂𑀢𑀼𑀲𑀫𑁆𑀩𑀦𑁆𑀥𑀪𑀽𑀢𑁄. 𑀨𑀮𑀪𑀽𑀢𑁄𑀧𑀺 𑀳𑀺 𑀥𑀫𑁆𑀫𑁄 𑀅𑀜𑁆𑀜𑀲𑁆𑀲 𑀳𑁂𑀢𑀼𑀲𑀪𑀸𑀯𑀲𑁆𑀲 𑀥𑀫𑁆𑀫𑀲𑁆𑀲 𑀧𑀘𑁆𑀘𑀬𑁄𑀢𑀺. 𑀲𑀗𑁆𑀔𑀺𑀧𑀻𑀬𑀦𑁆𑀢𑀺 𑀏𑀢𑁆𑀣 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀤𑀬𑁄, 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀤𑀬𑁄 𑀘𑀸𑀢𑀺 𑀲𑀗𑁆𑀔𑁂𑀧𑁄, 𑀅𑀢𑀻𑀢𑀳𑁂𑀢𑀼, 𑀏𑀢𑀭𑀳𑀺 𑀯𑀺𑀧𑀸𑀓𑁄, 𑀏𑀢𑀭𑀳𑀺 𑀳𑁂𑀢𑀼 𑀆𑀬𑀢𑀺𑀁 𑀯𑀺𑀧𑀸𑀓𑁄𑀢𑀺 𑀘𑀢𑁆𑀢𑀸𑀭𑁄 𑀲𑀗𑁆𑀔𑁂𑀧𑀸𑀢𑀺 **𑀘𑀢𑀼𑀲𑀗𑁆𑀔𑁂𑀧𑀸**.
-
-11\. **𑀓𑀫𑁆𑀫𑀪𑀯𑀲𑀗𑁆𑀔𑀸𑀢𑁄 𑀪𑀯𑁂𑀓𑀤𑁂𑀲𑁄**𑀢𑀺 𑀏𑀢𑁆𑀣 𑀆𑀬𑀢𑀺𑀁 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀸 𑀧𑀘𑁆𑀘𑀬𑀘𑁂𑀢𑀦𑀸 𑀪𑀯𑁄 𑀦𑀸𑀫, 𑀧𑀼𑀭𑀺𑀫𑀓𑀫𑁆𑀫𑀪𑀯𑀲𑁆𑀫𑀺𑀁 𑀇𑀥 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀸 𑀧𑀘𑁆𑀘𑀬𑀘𑁂𑀢𑀦𑀸 𑀲𑀗𑁆𑀔𑀸𑀭𑀸𑀢𑀺 𑀯𑁂𑀤𑀺𑀢𑀩𑁆𑀩𑀸. **𑀅𑀯𑀲𑁂𑀲𑀸 𑀘𑀸**𑀢𑀺 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀸𑀤𑀺𑀧𑀜𑁆𑀘𑀓𑀚𑀸𑀢𑀺𑀚𑀭𑀸𑀫𑀭𑀡𑀯𑀲𑁂𑀦 𑀲𑀢𑁆𑀢𑀯𑀺𑀥𑀸 𑀧𑀘𑁆𑀘𑀼𑀧𑁆𑀧𑀦𑁆𑀦𑀨𑀮𑀯𑀲𑁂𑀦 𑀯𑀼𑀢𑁆𑀢𑀥𑀫𑁆𑀫𑀸. **𑀉𑀧𑀧𑀢𑁆𑀢𑀺𑀪𑀯𑀲𑀗𑁆𑀔𑀸𑀢𑁄 𑀪𑀯𑁂𑀓𑀤𑁂𑀲𑁄**𑀢𑀺 𑀧𑀦 𑀅𑀦𑀸𑀕𑀢𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀸 𑀯𑁂𑀤𑀺𑀢𑀩𑁆𑀩𑀸. 𑀪𑀯-𑀲𑀤𑁆𑀤𑁂𑀦 𑀓𑀫𑁆𑀫𑀪𑀯𑀲𑁆𑀲𑀧𑀺 𑀯𑀼𑀘𑁆𑀘𑀫𑀸𑀦𑀢𑁆𑀢𑀸 𑀪𑀯𑁂𑀓𑀤𑁂𑀲-𑀲𑀤𑁆𑀤𑁄 𑀯𑀼𑀢𑁆𑀢𑁄.
-
-12\. 𑀧𑀼𑀩𑁆𑀩𑀦𑁆𑀢𑀲𑁆𑀲 𑀅𑀯𑀺𑀚𑁆𑀚𑀸 𑀫𑀽𑀮𑀁. 𑀅𑀧𑀭𑀦𑁆𑀢𑀲𑁆𑀲 𑀢𑀡𑁆𑀳𑀸 𑀫𑀽𑀮𑀦𑁆𑀢𑀺 𑀆𑀳 **𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀢𑀡𑁆𑀳𑀸𑀯𑀲𑁂𑀦 𑀤𑁆𑀯𑁂 𑀫𑀽𑀮𑀸𑀦𑀻’’**𑀢𑀺.
-
-13\. **𑀢𑁂𑀲𑀫𑁂𑀯** 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀢𑀡𑁆𑀳𑀸𑀲𑀗𑁆𑀔𑀸𑀢𑀸𑀦𑀁 𑀯𑀝𑁆𑀝**𑀫𑀽𑀮𑀸𑀦𑀁 𑀦𑀺𑀭𑁄𑀥𑁂𑀦** 𑀅𑀦𑀼𑀧𑁆𑀧𑀸𑀤𑀥𑀫𑁆𑀫𑀢𑀸𑀧𑀢𑁆𑀢𑀺𑀬𑀸 𑀲𑀘𑁆𑀘𑀧𑁆𑀧𑀝𑀺𑀯𑁂𑀥𑀢𑁄 𑀲𑀺𑀤𑁆𑀥𑀸𑀬 𑀅𑀧𑁆𑀧𑀯𑀢𑁆𑀢𑀺𑀬𑀸 𑀯𑀝𑁆𑀝𑀁 𑀦𑀺𑀭𑀼𑀚𑁆𑀛𑀢𑀺. **𑀅𑀪𑀺𑀡𑁆𑀳𑀲𑁄** 𑀅𑀪𑀺𑀓𑁆𑀔𑀡𑀁 **𑀚𑀭𑀸𑀫𑀭𑀡**𑀲𑀗𑁆𑀔𑀸𑀢𑀸𑀬 **𑀫𑀼𑀘𑁆𑀙𑀸𑀬 𑀧𑀻𑀴𑀺𑀢𑀸𑀦𑀁** 𑀲𑀢𑁆𑀢𑀸𑀦𑀁 𑀲𑁄𑀓𑀸𑀤𑀺𑀲𑀫𑀧𑁆𑀧𑀺𑀢𑀸𑀦𑀁 𑀓𑀸𑀫𑀸𑀲𑀯𑀸𑀤𑀺**𑀆𑀲𑀯𑀸𑀦𑀁** 𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑀢𑁄 𑀧𑀼𑀦 𑀅𑀯𑀺𑀚𑁆𑀚𑀸 𑀘 𑀧𑀯𑀢𑁆𑀢𑀢𑀺. ‘‘𑀆𑀲𑀯𑀲𑀫𑀼𑀤𑀬𑀸 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀲𑀫𑀼𑀤𑀬𑁄’’𑀢𑀺 (𑀫. 𑀦𑀺. 1.103) 𑀳𑀺 𑀯𑀼𑀢𑁆𑀢𑀁. 𑀏𑀢𑁂𑀦 𑀅𑀯𑀺𑀚𑁆𑀚𑀸𑀬𑀧𑀺 𑀧𑀘𑁆𑀘𑀬𑁄 𑀤𑀲𑁆𑀲𑀺𑀢𑁄 𑀳𑁄𑀢𑀺, 𑀇𑀢𑀭𑀣𑀸 𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑀘𑀓𑁆𑀓𑀁 𑀅𑀩𑀤𑁆𑀥𑀁 𑀲𑀺𑀬𑀸𑀢𑀺. **𑀇𑀘𑁆𑀘𑁂𑀯𑀁** 𑀯𑀼𑀢𑁆𑀢𑀦𑀬𑁂𑀦 **𑀆𑀩𑀤𑁆𑀥𑀁** 𑀅𑀯𑀺𑀘𑁆𑀙𑀺𑀦𑁆𑀦𑀁 **𑀅𑀦𑀸𑀤𑀺𑀓𑀁** 𑀆𑀤𑀺𑀭𑀳𑀺𑀢𑀁 𑀢𑀺𑀪𑀽𑀫𑀓𑀧𑀭𑀺𑀬𑀸𑀧𑀦𑁆𑀦𑀢𑁆𑀢𑀸 **𑀢𑁂𑀪𑀽𑀫𑀓𑀁** 𑀓𑀺𑀮𑁂𑀲𑀓𑀫𑁆𑀫𑀯𑀺𑀧𑀸𑀓𑀯𑀲𑁂𑀦 𑀢𑀺𑀯𑀝𑁆𑀝𑀪𑀽𑀢𑀁 **𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑁄𑀢𑀺 𑀧𑀝𑁆𑀞𑀧𑁂𑀲𑀺** 𑀧𑀜𑁆𑀜𑀧𑁂𑀲𑀺 **𑀫𑀳𑀸𑀫𑀼𑀦𑀺** 𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑁆𑀩𑀼𑀤𑁆𑀥𑁄.
-
-*𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
-
 #### 𑀧𑀝𑁆𑀞𑀸𑀦𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸
 
 14\. 𑀏𑀯𑀁 𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤𑀦𑀬𑀁 𑀯𑀺𑀪𑀸𑀕𑀢𑁄 𑀤𑀲𑁆𑀲𑁂𑀢𑁆𑀯𑀸 𑀇𑀤𑀸𑀦𑀺 𑀧𑀝𑁆𑀞𑀸𑀦𑀦𑀬𑀁 𑀤𑀲𑁆𑀲𑁂𑀢𑀼𑀁 **‘‘𑀳𑁂𑀢𑀼𑀧𑀘𑁆𑀘𑀬𑁄’’**𑀢𑁆𑀬𑀸𑀤𑀺 𑀯𑀼𑀢𑁆𑀢𑀁. 𑀢𑀢𑁆𑀣 𑀳𑀺𑀦𑁄𑀢𑀺 𑀧𑀢𑀺𑀝𑁆𑀞𑀸𑀢𑀺 𑀏𑀢𑁂𑀦𑀸𑀢𑀺 𑀳𑁂𑀢𑀼. 𑀅𑀦𑁂𑀓𑀢𑁆𑀣𑀢𑁆𑀢𑀸 𑀥𑀸𑀢𑀼𑀲𑀤𑁆𑀤𑀸𑀦𑀁 𑀳𑀺-𑀲𑀤𑁆𑀤𑁄 𑀇𑀥 𑀧𑀢𑀺𑀝𑁆𑀞𑀢𑁆𑀣𑁄𑀢𑀺 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑁄. 𑀳𑀺𑀦𑁄𑀢𑀺 𑀯𑀸 𑀏𑀢𑁂𑀦 𑀓𑀫𑁆𑀫𑀦𑀺𑀤𑀸𑀦𑀪𑀽𑀢𑁂𑀦 𑀉𑀤𑁆𑀥𑀁 𑀑𑀚𑀁 𑀅𑀪𑀺𑀳𑀭𑀦𑁆𑀢𑁂𑀦 𑀫𑀽𑀮𑁂𑀦 𑀯𑀺𑀬 𑀧𑀸𑀤𑀧𑁄 𑀢𑀧𑁆𑀧𑀘𑁆𑀘𑀬𑀁 𑀨𑀮𑀁 𑀕𑀘𑁆𑀙𑀢𑀺 𑀧𑀯𑀢𑁆𑀢𑀢𑀺 𑀯𑀼𑀤𑁆𑀥𑀺𑀁 𑀯𑀺𑀭𑀽𑀴𑁆𑀳𑀺𑀁 𑀆𑀧𑀚𑁆𑀚𑀢𑀻𑀢𑀺 𑀳𑁂𑀢𑀼. 𑀳𑁂𑀢𑀼 𑀘 𑀲𑁄 𑀧𑀘𑁆𑀘𑀬𑁄 𑀘𑀸𑀢𑀺 **𑀳𑁂𑀢𑀼𑀧𑀘𑁆𑀘𑀬𑁄**. 𑀳𑁂𑀢𑀼 𑀳𑀼𑀢𑁆𑀯𑀸 𑀧𑀘𑁆𑀘𑀬𑁄, 𑀳𑁂𑀢𑀼𑀪𑀸𑀯𑁂𑀦 𑀧𑀘𑁆𑀘𑀬𑁄𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁 𑀳𑁄𑀢𑀺. 𑀫𑀽𑀮𑀝𑁆𑀞𑁂𑀦 𑀳𑁂𑀢𑀼, 𑀉𑀧𑀓𑀸𑀭𑀝𑁆𑀞𑁂𑀦 𑀧𑀘𑁆𑀘𑀬𑁄𑀢𑀺 𑀲𑀗𑁆𑀔𑁂𑀧𑀢𑁄 𑀫𑀽𑀮𑀝𑁆𑀞𑁂𑀦 𑀉𑀧𑀓𑀸𑀭𑀓𑁄 𑀥𑀫𑁆𑀫𑁄 𑀳𑁂𑀢𑀼𑀧𑀘𑁆𑀘𑀬𑁄. 𑀲𑁄 𑀧𑀦 𑀧𑀯𑀢𑁆𑀢𑁂 𑀘𑀺𑀢𑁆𑀢𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀁, 𑀧𑀝𑀺𑀲𑀦𑁆𑀥𑀺𑀬𑀁 𑀓𑀫𑁆𑀫𑀲𑀫𑀼𑀝𑁆𑀞𑀸𑀦𑀸𑀦𑀜𑁆𑀘 𑀭𑀽𑀧𑀸𑀦𑀁 𑀉𑀪𑀬𑀢𑁆𑀣 𑀲𑀫𑁆𑀧𑀬𑀼𑀢𑁆𑀢𑀸𑀦𑀁 𑀦𑀸𑀫𑀥𑀫𑁆𑀫𑀸𑀦𑀜𑁆𑀘 𑀭𑀼𑀓𑁆𑀔𑀲𑁆𑀲 𑀫𑀽𑀮𑀸𑀦𑀺 𑀯𑀺𑀬 𑀲𑀼𑀧𑁆𑀧𑀢𑀺𑀝𑁆𑀞𑀺𑀢𑀪𑀸𑀯𑀲𑀸𑀥𑀦𑀲𑀗𑁆𑀔𑀸𑀢𑀫𑀽𑀮𑀝𑁆𑀞𑁂𑀦 𑀉𑀧𑀓𑀸𑀭𑀓𑀸 𑀙 𑀥𑀫𑁆𑀫𑀸𑀢𑀺 𑀤𑀝𑁆𑀞𑀩𑁆𑀩𑀁.
@@ -1346,7 +1268,57 @@ Ettha ca sotaviññāṇavīthiyā anantarabhāviniṃ manodvārikavīthimpi sot
 38\. **𑀢𑀢𑁆𑀣𑀸**𑀢𑀺 𑀢𑁂𑀲𑀼 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀦𑀸𑀫𑀭𑀽𑀧𑁂𑀲𑀼.
 
 *𑀧𑀝𑁆𑀞𑀸𑀦𑀦𑀬𑀯𑀡𑁆𑀡𑀦𑀸 𑀦𑀺𑀝𑁆𑀞𑀺𑀢𑀸.*
+</TabItem>
+</Tabs>
 
+### Commentary 8.3: Division of Informational Concepts (§§ 39–43)
+
+<Tabs syncKey="paliquote">
+<TabItem label="My Translation">
+| Section | Topic | Key Commentarial Points |
+| :--- | :--- | :--- |
+| §§ 39–43 | `Atthapaññatti` & `Nāmapaññatti` | How conventional meanings arise in the mind-door immediately following ear-door verbal sound processes |
+
+#### Commentary on the Division of Informational Concepts
+
+39\. Because `paññatti` is twofold by the division of what is to be expressed and what expresses, **"as that which is made known..."** and so on is stated. **As that which is made known**: because it is to be made known in various ways; by this is stated `atthapaññatti` (meaning-concept), called derived `upādāpaññatti` (concept), which is conventional truth differentiated by groups, continuums, specific states, and so on of `rūpa` and other `dhamma`s—for it is made known by name-concept. **As that which makes known**: because it makes known meaning-concept in various ways; by this is stated `nāmapaññatti` (name-concept), consisting of the designations of meanings, which gets the name "`paññatti`" (*paññatti*) because it makes `paññāpeti` (known).
+
+40\. **Depending on the mode of alteration of the `mahābhūta`s**: taking as support the mode of transformation—the transformed state—in modes such as spreading and cohesion of the `mahābhūta`s beginning with earth occurring in continuity. **In various ways**: as land and so forth. **Land, mountain, and the like**: continuum concepts such as land, mountain, and tree. **Mode of arrangement of materials**: mode of specific shape and construction of materials and requisites such as wood, clay, and threads. **Chariot, cart, and the like**: collective concepts such as chariot, cart, village, pot, and cloth. **Revolution of the moon and so forth**: mode of revolution such as rising of the moon, sun, and constellations clockwise around Mount Sineru. **Direction, time, and the like**: direction concepts such as east, time concepts such as morning, and month concepts distinguished by specific names such as month, season, and Vesākha. **Mode of non-contact**: mode of cavity and so forth untouched by respective `rūpa` groups. **Well, cave, and the like**: space concepts such as well, cave, and aperture. **Respective `dhātu` sign**: respective `dhātu` sign such as earth kasiṇa. **Specific `bhāvanā`**: specific continuity of `bhāvanā` differentiated as preliminary work and so on. **Kasiṇa sign and the like**: sign concepts differentiated as learning and counterpart signs presented to practitioners, such as kasiṇa and `asubha` (unattractiveness) signs. **These and other such divisions**: also space removed from a kasiṇa, `nirodha`, and so forth. **In the manner of shadows of real things**: in the manner of a shadow or counterpart of an ultimate `dhamma`.
+
+41\. **Under names such as name and name-making**: under these six names—`nāma` (name), `nāmakamma` (name-making), `nāmadheyya` (designation), `nirutti` (etymology), `byañjana` (expression), and `abhilāpa` (utterance). Here, that which `namati` (bends) towards meanings is **name**; it is twofold as etymological and conventional, and fourfold as general, qualitative, functional, and arbitrary. Name itself is **name-making**; likewise **designation**. Bringing out a meaning through syllables and stating it is **etymology**. That which manifests a meaning is **expression**. That which utters is **utterance**, the sequence of arrangement of syllables in sound. To show that this name-concept is sixfold by combining existent, non-existent, and both, **"`paññatti` of the existent..."** and so on is stated. **By it they make known**: they declare by saying "`rūpa`, `vedanā`", and so on.
+
+42\. **Of both**: of the two—existent and non-existent. One who has six direct knowledges—the five direct knowledges plus knowledge of destruction of defilements—is a `chaḷabhiñño` (**possessor of six direct knowledges**); here because the direct knowledges exist and the person possessing them does not exist [in irreducible `dhamma`], this is an **`paññatti` of the non-existent by the existent**. Likewise, because a woman does not exist and sound exists, **woman's voice** is an **`paññatti` of the existent by the non-existent**. Because sensitivity-eye and `viññāṇa` depending on it both exist, **eye-consciousness** is an **`paññatti` of the existent by the existent**. Because both king and son are conventional truths, **king's son** is an **`paññatti` of the non-existent by the non-existent**.
+
+43\. **Following verbal sound**: following, recalling, and taking as object verbal sound such as "land", "mountain", "`rūpa`", "`vedanā`"—that which is the **domain** (object) of the **mind-door** (continuum of mind-door `viññāṇa` occurring in the mode of thinking the name, having as its decisive support the previously grasped convention "this is the name of such a meaning") arisen immediately after the occurrence of the **ear-consciousness process**, and **following which** name-concept (having conventional or irreducible `dhamma` as its domain), **subsequently** (after grasping the name) **meanings** (differentiated as conventional and ultimate) are known—**that `paññatti`**, consisting of a string of syllables grasped by the mind door, **fashioned by worldly convention** (established by worldly usage), making known meanings to be made known such as land, mountain, `rūpa`, and `vedanā`, **is to be known** as name-concept, namely `paññatti` as that which makes known.
+
+Here, by mentioning "ear-consciousness process", the mind-door process occurring immediately after the ear-consciousness process is also included. For according to teachers, for one hearing a sound such as "pot" (*ghaṭa*), there are two `javana` courses concerning each individual syllable as present and past object, and one concerning the string of syllables constituting the name-concept grasped by the intellect; thus immediately after the `javana` process having past sound as its object following the ear-consciousness process, there is grasping of the name-concept, and thereafter comprehension of the meaning.
+
+Here ends the commentary on the division of `paññatti`s.
+
+Thus ends the commentary on the Chapter on Causes in the *Abhidhammatthavibhāvinī*, the commentary on the *Abhidhammatthasaṅgaha*.
+</TabItem>
+<TabItem label="Pāḷi (Roman IAST)">
+#### Paññattibhedavaṇṇanā
+
+39\. Vacanīyavācakabhedā duvidhā paññattīti vuttaṃ **‘‘paññāpiyattā’’**tyādi. **Paññāpiyattā**ti tena tena pakārena ñāpetabbattā, iminā rūpādidhammānaṃ samūhasantānādiavatthāvisesādibhedā sammutisaccabhūtā upādāpaññattisaṅkhātā atthapaññatti vuttā. Sā hi nāmapaññattiyā paññāpīyati. **Paññāpanato**ti pakārehi atthapaññattiyā ñāpanato. Iminā hi paññāpetīti ‘‘paññattī’’ti laddhanāmānaṃ atthānaṃ abhidhānasaṅkhātā nāmapaññatti vuttā.
+
+40\. **Bhūtapariṇāmākāramupādāyā**ti pathavādikānaṃ mahābhūtānaṃ pabandhavasena pavattamānānaṃ patthaṭasaṅgahatādiākārena pariṇāmākāraṃ pariṇatabhāvasaṅkhātaṃ ākāraṃ upādāya nissayaṃ katvā. **Tathā tathā**ti bhūmādivasena. **Bhūmipabbatādikā**ti bhūmipabbatarukkhādikā santānapaññatti. **Sambhārasannivesākāra**nti dārumattikātantādīnaṃ sambhārānaṃ upakaraṇānaṃ sannivesākāraṃ racanādivisiṭṭhataṃtaṃsaṇṭhānādiākāraṃ. **Rathasakaṭādikā**ti rathasakaṭagāmaghaṭapaṭādikā samūhapaññatti. **Candāvaṭṭanādika**nti candimasūriyanakkhattānaṃ sineruṃ padakkhiṇavasena udayādiāvaṭṭanākāraṃ. **Disākālādikā**ti puratthimadisādikā disāpaññatti, pubbaṇhādikā kālapaññatti, māsotuvesākhamāsādikā taṃtaṃnāmavisiṭṭhā māsādipaññatti ca. **Asamphuṭṭhākāra**nti taṃtaṃrūpakalāpehi asamphuṭṭhaṃ susirādiākāraṃ. **Kūpaguhādikā** ti kūpaguhachiddādikā ākāsapaññatti. **Taṃtaṃbhūtanimitta**nti pathavīkasiṇāditaṃtaṃbhūtanimittaṃ. **Bhāvanāvisesa**nti parikammādibhedaṃ bhāvanāya pabandhavisesaṃ. **Kasiṇanimittādikā**ti kasiṇāsubhanimittādibhedā yogīnaṃ upaṭṭhitā uggahapaṭibhāgādibhedā nimittapaññatti. **Evamādippabhedā**ti kasiṇugghāṭimākāsanirodhakasiṇādibhedā ca. **Atthacchāyākārenā**ti paramatthadhammassa chāyākārena paṭibhāgākārena.
+
+41\. **Nāmanāmakammādināmenā**ti nāmaṃ nāmakammaṃ nāmadheyyaṃ nirutti byañjanaṃ abhilāpoti imehi chahi nāmehi. Tattha atthesu namatīti **nāmaṃ**. Taṃ anvattharuḷhīvasena duvidhaṃ, sāmaññaguṇakiriyāyadicchāvasena catubbidhaṃ. Nāmameva **nāmakammaṃ**. Tathā **nāmadheyyaṃ**. Akkharadvārena atthaṃ nīharitvā utti kathanaṃ **nirutti,** atthaṃ byañjayatīti **byañjanaṃ**. Abhilapatīti **abhilāpo,** saddagataakkharasannivesakkamo. Sā panāyaṃ nāmapaññatti vijjamānaavijjamānatadubhayasaṃyogavasena chabbidhā hotīti dassetuṃ **‘‘vijjamānapaññattī’’**tyādi vuttaṃ, **etāya paññāpentī**ti ‘‘rūpavedanā’’tyādinā pakāsenti.
+
+42\. **Ubhinna**nti vijjamānāvijjamānānaṃ dvinnaṃ. Pañcābhiññā, āsavakkhayañāṇanti cha abhiññā assāti **chaḷabhiñño**. Ettha ca abhiññānaṃ vijjamānattā, tappaṭilābhino puggalassa avijjamānattā ca ayaṃ **vijjamānena avijjamānapaññatti** nāma. Tathā itthiyā avijjamānattā, saddassa ca vijjamānattā itthisaddoti **avijjamānena vijjamānapaññatti**. Pasādacakkhuno, tannissitaviññāṇassa ca vijjamānattā cakkhuviññāṇanti **vijjamānena vijjamānapaññatti**. Rañño ca puttassa ca sammutisaccabhūtattā rājaputtoti **avijjamānena avijjamānapaññatti**.
+
+43\. **Vacīghosānusārenā**ti bhūmipabbatarūpavedanādivacīmayasaddassa anusārena anugamanena anussaraṇena ārammaṇakaraṇena pavattāya **sotaviññāṇavīthiyā** pavattito anantaraṃ uppannassa manodvārassa nāmacintanākārappavattassa manodvārikaviññāṇasantānassa ‘‘idamīdisassa atthassa nāma’’nti pubbeyeva gahitasaṅketopanissayassa **gocarā** ārammaṇabhūtā **tato** nāmaggahaṇato paraṃ **yassā** sammutiparamatthavisayāya nāmapaññattiyā **anusārena** anugamanena **atthā** sammutiparamatthabhedā viññāyanti, **sāyaṃ** bhūmipabbatarūpavedanādikā paññāpetabbatthapaññāpikā **lokasaṅketena nimmitā** lokavohārena siddhā, manodvāraggahitā akkharāvalibhūtā **paññatti viññeyyā** paññāpanato paññattisaṅkhātā nāmapaññattīti viññeyyā.
+
+Ettha ca sotaviññāṇavīthiyā anantarabhāviniṃ manodvārikavīthimpi sotaviññāṇavīthiggahaṇeneva saṅgahetvā ‘‘sotaviññāṇavīthiyā’’ti vuttaṃ. Ghaṭādisaddañhi suṇantassa ekamekaṃ saddaṃ ārabbha paccuppannātītārammaṇavasena dve dve javanavārā, buddhiyā gahitanāmapaṇṇattibhūtaṃ akkharāvalimārabbha ekoti evaṃ sotaviññāṇavīthiyā anantarāya atītasaddārammaṇāya javanavīthiyā anantaraṃ nāmapaññattiyā gahaṇaṃ, tato paraṃ atthāvabodhoti ācariyā.
+
+*Paññattibhedavaṇṇanā niṭṭhitā.*
+
+*Iti abhidhammatthavibhāviniyā nāma abhidhammatthasaṅgahavaṇṇanāya*
+
+*Paccayaparicchedavaṇṇanā niṭṭhitā.*
+</TabItem>
+<TabItem label="Pāḷi (Brahmi)">
 #### 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀪𑁂𑀤𑀯𑀡𑁆𑀡𑀦𑀸
 
 39\. 𑀯𑀘𑀦𑀻𑀬𑀯𑀸𑀘𑀓𑀪𑁂𑀤𑀸 𑀤𑀼𑀯𑀺𑀥𑀸 𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀻𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀁 **‘‘𑀧𑀜𑁆𑀜𑀸𑀧𑀺𑀬𑀢𑁆𑀢𑀸’’**𑀢𑁆𑀬𑀸𑀤𑀺. **𑀧𑀜𑁆𑀜𑀸𑀧𑀺𑀬𑀢𑁆𑀢𑀸**𑀢𑀺 𑀢𑁂𑀦 𑀢𑁂𑀦 𑀧𑀓𑀸𑀭𑁂𑀦 𑀜𑀸𑀧𑁂𑀢𑀩𑁆𑀩𑀢𑁆𑀢𑀸, 𑀇𑀫𑀺𑀦𑀸 𑀭𑀽𑀧𑀸𑀤𑀺𑀥𑀫𑁆𑀫𑀸𑀦𑀁 𑀲𑀫𑀽𑀳𑀲𑀦𑁆𑀢𑀸𑀦𑀸𑀤𑀺𑀅𑀯𑀢𑁆𑀣𑀸𑀯𑀺𑀲𑁂𑀲𑀸𑀤𑀺𑀪𑁂𑀤𑀸 𑀲𑀫𑁆𑀫𑀼𑀢𑀺𑀲𑀘𑁆𑀘𑀪𑀽𑀢𑀸 𑀉𑀧𑀸𑀤𑀸𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀲𑀗𑁆𑀔𑀸𑀢𑀸 𑀅𑀢𑁆𑀣𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀸. 𑀲𑀸 𑀳𑀺 𑀦𑀸𑀫𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀬𑀸 𑀧𑀜𑁆𑀜𑀸𑀧𑀻𑀬𑀢𑀺. **𑀧𑀜𑁆𑀜𑀸𑀧𑀦𑀢𑁄**𑀢𑀺 𑀧𑀓𑀸𑀭𑁂𑀳𑀺 𑀅𑀢𑁆𑀣𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺𑀬𑀸 𑀜𑀸𑀧𑀦𑀢𑁄. 𑀇𑀫𑀺𑀦𑀸 𑀳𑀺 𑀧𑀜𑁆𑀜𑀸𑀧𑁂𑀢𑀻𑀢𑀺 ‘‘𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀻’’𑀢𑀺 𑀮𑀤𑁆𑀥𑀦𑀸𑀫𑀸𑀦𑀁 𑀅𑀢𑁆𑀣𑀸𑀦𑀁 𑀅𑀪𑀺𑀥𑀸𑀦𑀲𑀗𑁆𑀔𑀸𑀢𑀸 𑀦𑀸𑀫𑀧𑀜𑁆𑀜𑀢𑁆𑀢𑀺 𑀯𑀼𑀢𑁆𑀢𑀸.
