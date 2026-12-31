@@ -30,10 +30,12 @@
     "d3-force": "^3.0.1",
     "d3-selection": "^3.0.1",
     "d3-zoom": "^3.0.1",
+    "katex": "^0.19.6",
     "mermaid": "^13.0.0",
     "pixi.js": "^8.24.0",
     "reading-time": "^1.5.0",
     "rehype-citation": "^2.3.2",
+    "satteri-katex": "^0.3.1",
     "sharp": "^0.35.6",
     "starlight-tags": "^2.0.1",
     "yaml": "^2.9.1"

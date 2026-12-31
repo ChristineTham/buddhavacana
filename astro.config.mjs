@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 import { defineConfig, fontProviders } from "astro/config";
 import { satteri } from "@astrojs/markdown-satteri";
 import starlight from "@astrojs/starlight";
+import { satteriKatex } from "satteri-katex";
 import starlightTags from "starlight-tags";
 import { plantumlFences } from "./src/plugins/plantuml.mjs";
 import { plantumlWatch } from "./src/plugins/plantuml-watch.mjs";
@@ -18,13 +19,15 @@ const SITE_BASE = "/buddhavacana/";
 // starlight-tags reads its tag definitions (labels for the folded tag IDs) from this file.
 writeTagsConfig("./src/content/docs", "./.astro/tags.yml");
 
-// Sätteri, Astro 7's Markdown processor, with the Pāḷi Textbook's plugins (`{344}` links to Kaccāyana
-// §344 on kaccayana.github.io, an ```endings fence renders as a bar chart), Mermaid fences turned into
-// <pre class="mermaid"> for src/components/Mermaid.astro to render (src/plugins/mermaid.mjs) and
-// pandoc-style citations ([@Norman1997] or @Norman1997, resolved against bibliography.bib and rendered
-// in APA style under the page's `## References` heading; src/plugins/citations.mjs).
+// Sätteri, Astro 7's Markdown processor, with maths ($…$ and $$…$$, parsed by Sätteri and rendered by
+// satteri-katex), the Pāḷi Textbook's plugins (`{344}` links to Kaccāyana §344 on kaccayana.github.io,
+// an ```endings fence renders as a bar chart), Mermaid fences turned into <pre class="mermaid"> for
+// src/components/Mermaid.astro to render (src/plugins/mermaid.mjs) and pandoc-style citations
+// ([@Norman1997] or @Norman1997, resolved against bibliography.bib and rendered in APA style under the
+// page's `## References` heading; src/plugins/citations.mjs).
 const processor = satteri({
-  mdastPlugins: [kaccayanaLinks(), endingsChart(), mermaidFences(), plantumlFences({ base: SITE_BASE })],
+  features: { math: true },
+  mdastPlugins: [satteriKatex(), kaccayanaLinks(), endingsChart(), mermaidFences(), plantumlFences({ base: SITE_BASE })],
   hastPlugins: [citations()],
 });
 // Astro caches each page's rendered Markdown until the page or the config digest changes, and the
@@ -121,7 +124,7 @@ export default defineConfig({
         // Reader mode (Quartz v5) and a toggle for each sidebar, beside the theme picker.
         ThemeSelect: "./src/components/ThemeSelect.astro",
       },
-      customCss: ["./src/styles/custom.css"],
+      customCss: ["katex/dist/katex.min.css", "./src/styles/custom.css"],
       logo: {
         src: "./public/favicon.svg",
       },
