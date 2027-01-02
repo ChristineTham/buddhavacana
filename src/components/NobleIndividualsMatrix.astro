@@ -121,23 +121,28 @@ const NOBLES: NobleRow[] = [
       <tr>
         <th class="ni-rank">#</th>
         <th class="ni-left">Liberated Individual</th>
-        <th class="ni-left">Awakening Source</th>
         <th class="ni-left">Eight Vimokkhas</th>
-        <th class="ni-left">Exhaustion of Āsavas</th>
-        <th class="ni-left">Dominant Faculty</th>
-        <th class="ni-left">Canonical Stage</th>
+        <th class="ni-left">Āsavas &amp; Dominant Faculty</th>
+        <th class="ni-left">Canonical Stage &amp; Source</th>
       </tr>
     </thead>
     <tbody>
       {NOBLES.map((r) => (
         <tr class={`ni-g-${r.group}`}>
           <td class="ni-rank">{r.rank}</td>
-          <td class="ni-left"><strong>{r.pali}</strong><br /><span class="ni-gloss">{r.gloss}</span></td>
-          <td class="ni-left">{r.awakening}</td>
+          <th class="ni-left ni-name">
+            <strong>{r.pali}</strong>
+            <div class="ni-gloss">{r.gloss}</div>
+          </th>
           <td class="ni-left">{r.vimokkha}</td>
-          <td class="ni-left">{r.asavas}</td>
-          <td class="ni-left">{r.faculty}</td>
-          <td class="ni-left">{r.stage}</td>
+          <td class="ni-left">
+            <div>{r.asavas}</div>
+            <div class="ni-sub">{r.faculty}</div>
+          </td>
+          <td class="ni-left">
+            <div>{r.stage}</div>
+            <div class="ni-sub">{r.awakening}</div>
+          </td>
         </tr>
       ))}
     </tbody>
@@ -159,7 +164,7 @@ const NOBLES: NobleRow[] = [
   width: 100%;
   border-collapse: separate;
   border-spacing: 0;
-  font-size: 0.75rem;
+  font-size: 0.74rem;
   line-height: 1.32;
   margin: 0;
 }
@@ -167,19 +172,20 @@ const NOBLES: NobleRow[] = [
 .ni-matrix td {
   border-right: 1px solid var(--sl-color-hairline);
   border-bottom: 1px solid var(--sl-color-hairline);
-  padding: 0.34rem 0.5rem;
-  vertical-align: middle;
+  padding: 0.34rem 0.44rem;
+  vertical-align: top;
 }
 .ni-matrix thead th {
   background: var(--sl-color-bg-nav);
   color: var(--sl-color-white);
   font-weight: 600;
-  white-space: nowrap;
   text-align: left;
 }
-.ni-matrix .ni-rank { text-align: center; font-weight: 700; white-space: nowrap; width: 2.2rem; }
-.ni-matrix .ni-left { text-align: left; white-space: nowrap; }
-.ni-matrix .ni-gloss { font-size: 0.68rem; color: var(--sl-color-gray-2); font-weight: 400; }
+.ni-matrix .ni-rank { text-align: center; font-weight: 700; white-space: nowrap; width: 2rem; vertical-align: middle; }
+.ni-matrix .ni-left { text-align: left; font-weight: 400; overflow-wrap: break-word; }
+.ni-matrix .ni-name { min-width: 8.5rem; }
+.ni-matrix .ni-gloss,
+.ni-matrix .ni-sub { font-size: 0.68rem; color: var(--sl-color-gray-2); margin-top: 0.1rem; }
 .ni-matrix tr.ni-g-self td:first-child { background: color-mix(in srgb, #9333ea 18%, transparent); }
 .ni-matrix tr.ni-g-arahant td:first-child { background: color-mix(in srgb, #16a34a 18%, transparent); }
 .ni-matrix tr.ni-g-learner td:first-child { background: color-mix(in srgb, #2563eb 16%, transparent); }

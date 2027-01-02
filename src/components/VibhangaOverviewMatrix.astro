@@ -18,7 +18,7 @@ const CHAPTERS: VbhRow[] = [
   { ch: 4, pali: 'Saccavibhaṅga', gloss: '4 Liberated Realisations', sutta: true, abhi: true, panha: true, other: '', units: 534 },
   { ch: 5, pali: 'Indriyavibhaṅga', gloss: '22 Faculties', sutta: false, abhi: true, panha: true, other: '', units: 390 },
   { ch: 6, pali: 'Paṭiccasamuppādavibhaṅga', gloss: '12 Contingent Links', sutta: true, abhi: true, panha: false, other: '', units: 970 },
-  { ch: 7, pali: 'Satipaṭṭhānavibhaṅga', gloss: '4 Foundations of Awareness', sutta: true, abhi: true, panha: true, other: '', units: 267 },
+  { ch: 7, pali: 'Satipaṭṭhānavibhaṅga', gloss: '4 Establishments of Awareness', sutta: true, abhi: true, panha: true, other: '', units: 267 },
   { ch: 8, pali: 'Sammappadhānavibhaṅga', gloss: '4 Right Exertions', sutta: true, abhi: true, panha: true, other: '', units: 235 },
   { ch: 9, pali: 'Iddhipādavibhaṅga', gloss: '4 Bases of Accomplishment', sutta: true, abhi: true, panha: true, other: '', units: 243 },
   { ch: 10, pali: 'Bojjhaṅgavibhaṅga', gloss: '7 Awakening Factors', sutta: true, abhi: true, panha: true, other: '', units: 168 },
@@ -40,27 +40,27 @@ const maxUnits = Math.max(...CHAPTERS.map((r) => r.units));
   <table class="vbh-matrix">
     <thead>
       <tr>
-        <th class="vm-left">Chapter</th>
-        <th class="vm-left">Subject</th>
-        <th>Suttanta</th>
-        <th>Abhidhamma</th>
-        <th>Pañhāpucchaka</th>
-        <th class="vm-left">Special Structure</th>
-        <th class="vm-num">Units</th>
-        <th class="vm-bar-col">Relative Volume</th>
+        <th class="vm-left">Chapter &amp; Subject</th>
+        <th title="Suttantabhājanīya (Discourse Analysis)">Sutt.</th>
+        <th title="Abhidhammabhājanīya (Abhidhamma Analysis)">Abhi.</th>
+        <th title="Pañhāpucchaka (Questioning)">Pañhā</th>
+        <th class="vm-left">Special</th>
+        <th class="vm-num vm-vol-col">Units &amp; Volume</th>
       </tr>
     </thead>
     <tbody>
       {CHAPTERS.map((r) => (
         <tr>
-          <td class="vm-left"><strong>{r.ch}.</strong> {r.pali}</td>
-          <td class="vm-left">{r.gloss}</td>
-          <td class={r.sutta ? 'vm-hit vm-s' : ''}>{r.sutta ? '■' : '—'}</td>
-          <td class={r.abhi ? 'vm-hit vm-a' : ''}>{r.abhi ? '■' : '—'}</td>
-          <td class={r.panha ? 'vm-hit vm-p' : ''}>{r.panha ? '■' : '—'}</td>
+          <td class="vm-left vm-ch">
+            <strong>{r.ch}.</strong> {r.pali}
+            <div class="vm-gloss">{r.gloss}</div>
+          </td>
+          <td class={r.sutta ? 'vm-hit vm-s' : ''} title={r.sutta ? 'Suttantabhājanīya included' : 'Not present'}>{r.sutta ? '■' : '—'}</td>
+          <td class={r.abhi ? 'vm-hit vm-a' : ''} title={r.abhi ? 'Abhidhammabhājanīya included' : 'Not present'}>{r.abhi ? '■' : '—'}</td>
+          <td class={r.panha ? 'vm-hit vm-p' : ''} title={r.panha ? 'Pañhāpucchaka included' : 'Not present'}>{r.panha ? '■' : '—'}</td>
           <td class="vm-left vm-other">{r.other || '—'}</td>
-          <td class="vm-num">{r.units.toLocaleString()}</td>
-          <td class="vm-bar-col">
+          <td class="vm-num vm-vol-col">
+            <span class="vm-units">{r.units.toLocaleString()}</span>
             <div class="vm-bar-bg"><div class="vm-bar-fill" style={`width:${Math.round((r.units / maxUnits) * 100)}%`}></div></div>
           </td>
         </tr>
@@ -68,13 +68,12 @@ const maxUnits = Math.max(...CHAPTERS.map((r) => r.units));
     </tbody>
     <tfoot>
       <tr>
-        <th colspan="2" class="vm-left">Total (18 Chapters)</th>
+        <th class="vm-left">Total (18 Chapters)</th>
         <td>{CHAPTERS.filter((r) => r.sutta).length}</td>
         <td>{CHAPTERS.filter((r) => r.abhi).length}</td>
         <td>{CHAPTERS.filter((r) => r.panha).length}</td>
-        <td class="vm-left">3 special chapters</td>
+        <td class="vm-left">3 special</td>
         <td class="vm-num">{totalUnits.toLocaleString()}</td>
-        <td></td>
       </tr>
     </tfoot>
   </table>
@@ -103,9 +102,8 @@ const maxUnits = Math.max(...CHAPTERS.map((r) => r.units));
 .vbh-matrix td {
   border-right: 1px solid var(--sl-color-hairline);
   border-bottom: 1px solid var(--sl-color-hairline);
-  padding: 0.32rem 0.5rem;
+  padding: 0.34rem 0.45rem;
   text-align: center;
-  white-space: nowrap;
   vertical-align: middle;
 }
 .vbh-matrix thead th,
@@ -114,15 +112,19 @@ const maxUnits = Math.max(...CHAPTERS.map((r) => r.units));
   background: var(--sl-color-bg-nav);
   color: var(--sl-color-white);
   font-weight: 600;
+  white-space: nowrap;
 }
 .vbh-matrix .vm-left { text-align: left; }
-.vbh-matrix .vm-num { text-align: right; font-variant-numeric: tabular-nums; }
+.vbh-matrix .vm-ch { overflow-wrap: break-word; }
+.vbh-matrix .vm-gloss { font-size: 0.7rem; color: var(--sl-color-gray-2); margin-top: 0.1rem; }
+.vbh-matrix .vm-num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .vbh-matrix .vm-other { font-size: 0.72rem; color: var(--sl-color-gray-2); }
-.vbh-matrix td.vm-hit { font-weight: 700; }
+.vbh-matrix td.vm-hit { font-weight: 700; width: 2.8rem; }
 .vbh-matrix td.vm-s { color: #2563eb; background: color-mix(in srgb, #2563eb 14%, transparent); }
 .vbh-matrix td.vm-a { color: #9333ea; background: color-mix(in srgb, #9333ea 14%, transparent); }
 .vbh-matrix td.vm-p { color: #16a34a; background: color-mix(in srgb, #16a34a 14%, transparent); }
-.vbh-matrix .vm-bar-col { min-width: 7rem; }
-.vm-bar-bg { height: 0.6rem; background: color-mix(in srgb, var(--sl-color-gray-5) 35%, transparent); border-radius: 999px; overflow: hidden; }
+.vbh-matrix .vm-vol-col { width: 6.2rem; }
+.vbh-matrix .vm-units { display: block; font-size: 0.74rem; margin-bottom: 0.18rem; }
+.vm-bar-bg { height: 0.42rem; background: color-mix(in srgb, var(--sl-color-gray-5) 35%, transparent); border-radius: 999px; overflow: hidden; }
 .vm-bar-fill { height: 100%; background: var(--sl-color-accent); border-radius: 999px; }
 </style>

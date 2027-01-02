@@ -129,7 +129,53 @@
     text-indent: -2em;
 }
 
-/* Allow long Pāḷi compound terms inside standard Markdown tables to wrap cleanly within the content column. */
-.sl-markdown-content table:not([class]) code {
-    overflow-wrap: anywhere;
+/* Responsive, full-width Markdown tables wrapped by src/plugins/table-wrapper.mjs. */
+.sl-markdown-content .table-wrapper {
+    overflow-x: auto;
+    max-inline-size: 100%;
+    container-type: inline-size;
+    margin-block: 1rem 1.25rem;
+    -webkit-overflow-scrolling: touch;
+}
+.sl-markdown-content .table-wrapper:focus-visible {
+    outline: 2px solid var(--sl-color-accent);
+    outline-offset: 2px;
+    border-radius: 0.25rem;
+}
+.sl-markdown-content .table-wrapper > table:not([class]) {
+    display: table;
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+    margin: 0;
+    font-size: var(--sl-text-sm);
+    line-height: 1.45;
+}
+.sl-markdown-content .table-wrapper > table:not([class]) :is(th, td) {
+    padding: 0.45rem 0.65rem;
+    vertical-align: top;
+    overflow-wrap: break-word;
+}
+.sl-markdown-content .table-wrapper > table:not([class]) :is(th, td):first-child {
+    padding-inline-start: 0;
+}
+.sl-markdown-content .table-wrapper > table:not([class]) :is(th, td):last-child {
+    padding-inline-end: 0;
+}
+.sl-markdown-content .table-wrapper > table:not([class]) thead th {
+    border-bottom: 2px solid var(--sl-color-gray-4);
+}
+.sl-markdown-content .table-wrapper > table:not([class]) code {
+    font-size: 0.85em;
+    overflow-wrap: break-word;
+    word-break: normal;
+}
+@container (width < 560px) {
+    .sl-markdown-content .table-wrapper > table:not([class]) {
+        font-size: 0.8125rem;
+        line-height: 1.4;
+    }
+    .sl-markdown-content .table-wrapper > table:not([class]) :is(th, td) {
+        padding: 0.35rem 0.45rem;
+    }
 }

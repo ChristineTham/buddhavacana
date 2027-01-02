@@ -17,7 +17,7 @@ const ROWS: DhRow[] = [
   { cat: 'Sense Bases', pali: 'Āyatana', total: 12, kama: 12, rupa: 6, arupa: 2, unincl: 2, notes: 'Rūpa: eye, ear, form, sound, mind, dhamma (6); Arūpa/Unincl: mind & dhamma (2)' },
   { cat: 'Components', pali: 'Dhātu', total: 18, kama: 18, rupa: 9, arupa: 2, unincl: 2, notes: 'Rūpa drops nose, tongue, body triads (18 − 9 = 9); Arūpa/Unincl: manoviññāṇa & dhamma (2)' },
   { cat: 'Liberated Realisations', pali: 'Ariyasacca', total: 4, kama: 3, rupa: 3, arupa: 3, unincl: 2, notes: 'Lokiya (of-the-world) planes exclude Nirodha (3); Unincluded = Nirodha & Magga (2)' },
-  { cat: 'Faculties', pali: 'Indriya', total: 22, kama: 22, rupa: 14, arupa: 11, unincl: 12, notes: 'Rūpa drops nose/tongue/body, sex (2), pain, pleasure, displeasure (8); Unincl = mind, life, joy, equanimity, 5 cultivation, 3 lokuttara (12)' },
+  { cat: 'Faculties', pali: 'Indriya', total: 22, kama: 22, rupa: 14, arupa: 11, unincl: 12, notes: 'Rūpa drops nose/tongue/body, sex (2), pain, pleasure, displeasure (8); Unincl = mind, life, joy, equanimity, 5 controlling, 3 lokuttara (12)' },
   { cat: 'Roots', pali: 'Hetu', total: 9, kama: 9, rupa: 8, arupa: 8, unincl: 6, notes: 'Rūpa & Arūpa drop hatred (dosa) (9 − 1 = 8); Unincluded drops all 3 unwholesome roots (6)' },
   { cat: 'Nutriments', pali: 'Āhāra', total: 4, kama: 4, rupa: 3, arupa: 3, unincl: 3, notes: 'Edible food (kabaḷīkārāhāra) is present only in Kāmadhātu' },
   { cat: 'Contacts', pali: 'Phassa', total: 7, kama: 7, rupa: 4, arupa: 1, unincl: 1, notes: 'Rūpa: eye, ear, mind-component, mind-consciousness (4); Arūpa/Unincl: mind-consciousness only (1)' },
@@ -33,18 +33,21 @@ const ROWS: DhRow[] = [
     <thead>
       <tr>
         <th class="dh-left">Category (12)</th>
-        <th class="dh-num">Total<br /><span class="dh-sub">18.1</span></th>
-        <th class="dh-num">Kāmadhātu<br /><span class="dh-sub">Sense</span></th>
-        <th class="dh-num">Rūpadhātu<br /><span class="dh-sub">Form</span></th>
-        <th class="dh-num">Arūpadhātu<br /><span class="dh-sub">Formless</span></th>
-        <th class="dh-num">Apariyāpanna<br /><span class="dh-sub">Unincluded</span></th>
+        <th class="dh-num" title="Total across all realms (18.1)">Tot.<br /><span class="dh-sub">18.1</span></th>
+        <th class="dh-num" title="Kāmadhātu (Sense-Sphere)">Kāma<br /><span class="dh-sub">Sense</span></th>
+        <th class="dh-num" title="Rūpadhātu (Form-Sphere)">Rūpa<br /><span class="dh-sub">Form</span></th>
+        <th class="dh-num" title="Arūpadhātu (Formless-Sphere)">Arūpa<br /><span class="dh-sub">Formless</span></th>
+        <th class="dh-num" title="Apariyāpanna (Unincluded / Beyond the World)">Unincl.<br /><span class="dh-sub">Lokutt.</span></th>
         <th class="dh-left">Canonical Distinctions</th>
       </tr>
     </thead>
     <tbody>
       {ROWS.map((r) => (
         <tr>
-          <th class="dh-left">{r.cat} (<code>{r.pali}</code>)</th>
+          <th class="dh-left">
+            {r.cat}
+            <div class="dh-pali"><code>{r.pali}</code></div>
+          </th>
           <td class="dh-num dh-tot">{r.total}</td>
           <td class="dh-num dh-k">{r.kama}</td>
           <td class="dh-num dh-r">{r.rupa}</td>
@@ -72,7 +75,7 @@ const ROWS: DhRow[] = [
   width: 100%;
   border-collapse: separate;
   border-spacing: 0;
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   line-height: 1.3;
   margin: 0;
 }
@@ -80,7 +83,7 @@ const ROWS: DhRow[] = [
 .dh-matrix td {
   border-right: 1px solid var(--sl-color-hairline);
   border-bottom: 1px solid var(--sl-color-hairline);
-  padding: 0.34rem 0.5rem;
+  padding: 0.32rem 0.38rem;
   vertical-align: middle;
 }
 .dh-matrix thead th {
@@ -89,14 +92,15 @@ const ROWS: DhRow[] = [
   font-weight: 600;
   white-space: nowrap;
 }
-.dh-matrix .dh-left { text-align: left; white-space: nowrap; font-weight: 600; }
-.dh-matrix .dh-num { text-align: center; font-variant-numeric: tabular-nums; font-weight: 600; min-width: 4.2rem; }
-.dh-matrix .dh-sub { font-size: 0.66rem; font-weight: 400; color: var(--sl-color-gray-2); }
+.dh-matrix .dh-left { text-align: left; font-weight: 600; }
+.dh-matrix .dh-pali { font-weight: 400; color: var(--sl-color-gray-2); }
+.dh-matrix .dh-num { text-align: center; font-variant-numeric: tabular-nums; font-weight: 600; width: 2.8rem; }
+.dh-matrix .dh-sub { font-size: 0.62rem; font-weight: 400; color: var(--sl-color-gray-2); }
 .dh-matrix td.dh-tot { background: var(--sl-color-bg-nav); color: var(--sl-color-white); }
 .dh-matrix td.dh-k { background: color-mix(in srgb, #2563eb 12%, transparent); }
 .dh-matrix td.dh-r { background: color-mix(in srgb, #16a34a 12%, transparent); }
 .dh-matrix td.dh-a { background: color-mix(in srgb, #d97706 12%, transparent); }
 .dh-matrix td.dh-u { background: color-mix(in srgb, #9333ea 14%, transparent); }
-.dh-matrix td.dh-note { font-size: 0.72rem; color: var(--sl-color-gray-2); min-width: 18rem; }
-.dh-matrix code { font-size: 0.72rem; background: transparent; padding: 0; }
+.dh-matrix td.dh-note { font-size: 0.71rem; color: var(--sl-color-gray-2); overflow-wrap: break-word; }
+.dh-matrix code { font-size: 0.7rem; background: transparent; padding: 0; }
 </style>

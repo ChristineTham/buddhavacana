@@ -99,9 +99,7 @@ const SIMILES: SimileRow[] = [
   <table class="cs-matrix">
     <thead>
       <tr>
-        <th class="cs-left">Tetrad</th>
-        <th class="cs-left">Simile &amp; Units</th>
-        <th class="cs-left">Doctrinal Axes (A × B)</th>
+        <th class="cs-left">Simile &amp; Axes (A × B)</th>
         <th class="cs-col-a">A Only (+, −)</th>
         <th class="cs-col-b">B Only (−, +)</th>
         <th class="cs-col-ab">Both (+, +)</th>
@@ -111,9 +109,11 @@ const SIMILES: SimileRow[] = [
     <tbody>
       {SIMILES.map((r) => (
         <tr>
-          <td class="cs-num">#{r.num}</td>
-          <td class="cs-left"><strong>{r.simile}</strong><br /><span class="cs-units">Units {r.units}</span></td>
-          <td class="cs-left cs-axis">{r.axis}</td>
+          <th class="cs-left cs-meta">
+            <strong>#{r.num} {r.simile}</strong>
+            <div class="cs-axis">{r.axis}</div>
+            <div class="cs-units">Units {r.units}</div>
+          </th>
           <td class="cs-cell cs-a">{r.aOnly}</td>
           <td class="cs-cell cs-b">{r.bOnly}</td>
           <td class="cs-cell cs-ab">{r.both}</td>
@@ -139,7 +139,7 @@ const SIMILES: SimileRow[] = [
   width: 100%;
   border-collapse: separate;
   border-spacing: 0;
-  font-size: 0.74rem;
+  font-size: 0.73rem;
   line-height: 1.32;
   margin: 0;
 }
@@ -147,21 +147,21 @@ const SIMILES: SimileRow[] = [
 .cs-matrix td {
   border-right: 1px solid var(--sl-color-hairline);
   border-bottom: 1px solid var(--sl-color-hairline);
-  padding: 0.36rem 0.48rem;
+  padding: 0.34rem 0.42rem;
   vertical-align: top;
 }
 .cs-matrix thead th {
   background: var(--sl-color-bg-nav);
   color: var(--sl-color-white);
   font-weight: 600;
-  white-space: nowrap;
   text-align: left;
+  white-space: nowrap;
 }
-.cs-matrix .cs-num { text-align: center; font-weight: 700; white-space: nowrap; }
-.cs-matrix .cs-left { text-align: left; white-space: nowrap; }
-.cs-matrix .cs-units { font-size: 0.67rem; color: var(--sl-color-gray-2); font-weight: 400; }
-.cs-matrix .cs-axis { white-space: normal; min-width: 9.5rem; font-weight: 500; }
-.cs-matrix .cs-cell { min-width: 9.5rem; white-space: normal; }
+.cs-matrix .cs-left { text-align: left; font-weight: 400; }
+.cs-matrix .cs-meta { width: 28%; }
+.cs-matrix .cs-axis { font-size: 0.69rem; font-weight: 500; margin-top: 0.14rem; color: var(--sl-color-text); }
+.cs-matrix .cs-units { font-size: 0.65rem; color: var(--sl-color-gray-2); margin-top: 0.1rem; }
+.cs-matrix .cs-cell { width: 18%; white-space: normal; overflow-wrap: break-word; }
 .cs-matrix td.cs-a { background: color-mix(in srgb, #d97706 10%, transparent); }
 .cs-matrix td.cs-b { background: color-mix(in srgb, #2563eb 10%, transparent); }
 .cs-matrix td.cs-ab { background: color-mix(in srgb, #16a34a 11%, transparent); }

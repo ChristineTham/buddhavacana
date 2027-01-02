@@ -12,6 +12,7 @@ import kaccayanaLinks from "./src/plugins/remark-kaccayana-links.mjs";
 import endingsChart from "./src/plugins/remark-endings-chart.mjs";
 import { citations } from "./src/plugins/citations.mjs";
 import { mermaidFences } from "./src/plugins/mermaid.mjs";
+import { tableWrapper } from "./src/plugins/table-wrapper.mjs";
 import { writeTagsConfig } from "./src/lib/tags.mjs";
 
 const SITE_BASE = "/buddhavacana/";
@@ -28,7 +29,7 @@ writeTagsConfig("./src/content/docs", "./.astro/tags.yml");
 const processor = satteri({
   features: { math: true },
   mdastPlugins: [satteriKatex(), kaccayanaLinks(), endingsChart(), mermaidFences(), plantumlFences({ base: SITE_BASE })],
-  hastPlugins: [citations()],
+  hastPlugins: [citations(), tableWrapper()],
 });
 // Astro caches each page's rendered Markdown until the page or the config digest changes, and the
 // digest skips functions, so the plugin alone would not notice an edit to bibliography.bib. The

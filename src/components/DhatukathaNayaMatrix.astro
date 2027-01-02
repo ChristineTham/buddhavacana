@@ -35,10 +35,9 @@ const totalUnits = NAYAS.reduce((s, r) => s + r.units, 0);
   <table class="dk-matrix">
     <thead>
       <tr>
-        <th>Naya</th>
-        <th>Domain</th>
+        <th>Naya &amp; Domain</th>
         <th>English Gloss</th>
-        <th>Relational Operation</th>
+        <th>Operation</th>
         <th>Qualifying Scope</th>
         <th class="dk-num">Units</th>
       </tr>
@@ -46,18 +45,20 @@ const totalUnits = NAYAS.reduce((s, r) => s + r.units, 0);
     <tbody>
       {NAYAS.map((r) => (
         <tr>
-          <td><strong>{r.num}</strong> {r.pali}</td>
-          <td><span class={`dk-pill ${r.domainCls}`}>{r.domain}</span></td>
+          <td class="dk-naya">
+            <a href={`/buddhavacana/abhidhamma/dhatukatha/${r.slug}/`}><strong>{r.num}</strong> {r.pali}</a>
+            <div><span class={`dk-pill ${r.domainCls}`}>{r.domain}</span></div>
+          </td>
           <td>{r.gloss}</td>
           <td><code>{r.formula}</code></td>
-          <td>{r.scope}</td>
+          <td class="dk-scope">{r.scope}</td>
           <td class="dk-num">{r.units}</td>
         </tr>
       ))}
     </tbody>
     <tfoot>
       <tr>
-        <th colspan="5" class="dk-left">Total across all 14 Nayas (+ 33 Uddesa + 1 Opening Homage = 643 units)</th>
+        <th colspan="4" class="dk-left">Total across all 14 Nayas (+ 33 Uddesa + 1 Opening Homage = 643 units)</th>
         <td class="dk-num">{totalUnits}</td>
       </tr>
     </tfoot>
@@ -79,7 +80,7 @@ const totalUnits = NAYAS.reduce((s, r) => s + r.units, 0);
   width: 100%;
   border-collapse: separate;
   border-spacing: 0;
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   line-height: 1.32;
   margin: 0;
 }
@@ -87,7 +88,7 @@ const totalUnits = NAYAS.reduce((s, r) => s + r.units, 0);
 .dk-matrix td {
   border-right: 1px solid var(--sl-color-hairline);
   border-bottom: 1px solid var(--sl-color-hairline);
-  padding: 0.36rem 0.55rem;
+  padding: 0.34rem 0.45rem;
   text-align: left;
   vertical-align: middle;
 }
@@ -98,10 +99,14 @@ const totalUnits = NAYAS.reduce((s, r) => s + r.units, 0);
   color: var(--sl-color-white);
   font-weight: 600;
 }
+.dk-matrix .dk-naya { white-space: nowrap; }
+.dk-matrix .dk-naya a { color: var(--sl-color-text-accent); text-decoration: none; }
+.dk-matrix .dk-naya a:hover { text-decoration: underline; }
 .dk-matrix .dk-num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .dk-matrix .dk-left { text-align: left; }
-.dk-matrix code { font-size: 0.73rem; background: color-mix(in srgb, var(--sl-color-bg-nav) 70%, transparent); padding: 0.1rem 0.3rem; border-radius: 0.25rem; white-space: nowrap; }
-.dk-pill { display: inline-block; padding: 0.1rem 0.45rem; border-radius: 999px; font-size: 0.7rem; font-weight: 600; white-space: nowrap; }
+.dk-matrix .dk-scope { font-size: 0.72rem; color: var(--sl-color-gray-2); }
+.dk-matrix code { font-size: 0.7rem; background: color-mix(in srgb, var(--sl-color-bg-nav) 70%, transparent); padding: 0.08rem 0.25rem; border-radius: 0.25rem; overflow-wrap: break-word; }
+.dk-pill { display: inline-block; margin-top: 0.16rem; padding: 0.06rem 0.38rem; border-radius: 999px; font-size: 0.65rem; font-weight: 600; white-space: nowrap; }
 .dk-pill.dk-inc { color: #2563eb; background: color-mix(in srgb, #2563eb 15%, transparent); }
 .dk-pill.dk-ass { color: #16a34a; background: color-mix(in srgb, #16a34a 15%, transparent); }
 .dk-pill.dk-mix { color: #9333ea; background: color-mix(in srgb, #9333ea 15%, transparent); }

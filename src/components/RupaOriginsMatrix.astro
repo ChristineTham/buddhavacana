@@ -56,87 +56,93 @@ const RUPAS: RupaRow[] = [
 const count = (fn: (r: RupaRow) => boolean) => RUPAS.filter(fn).length;
 ---
 
-<div class="rupa-matrix-wrap not-content" tabindex="0" role="region" aria-label="28 Material Forms by Four Origins and Classifications">
-  <table class="rupa-matrix">
-    <thead>
-      <tr>
-        <th rowspan="2" class="rm-left"># &amp; Rūpa (Form)</th>
-        <th rowspan="2" class="rm-left">Group</th>
-        <th colspan="4">Four Origins (Samuṭṭhāna)</th>
-        <th colspan="5">Abhidhamma Classifications (Rūpavibhāga)</th>
-      </tr>
-      <tr>
-        <th title="Kamma-born (18)">Kamma</th>
-        <th title="Citta-born (15)">Citta</th>
-        <th title="Utu / Temperature-born (13)">Utu</th>
-        <th title="Āhāra / Nutriment-born (12)">Āhāra</th>
-        <th title="Nipphanna (18 concrete)">Concrete</th>
-        <th title="Oḷārika / Sappaṭigha (12 gross)">Gross</th>
-        <th title="Ajjhattika (5 internal)">Internal</th>
-        <th title="Indriya (8 faculties)">Faculty</th>
-        <th title="Avinibbhoga (8 inseparables)">Insep.</th>
-      </tr>
-    </thead>
-    <tbody>
-      {RUPAS.map((r) => (
-        <tr class={r.concrete ? '' : 'rm-nonconcrete'}>
-          <th class="rm-left">{r.n}. <code>{r.pali}</code> ({r.gloss})</th>
-          <td class="rm-group">{r.group}</td>
-          <td class={r.k ? 'rm-hit rm-k' : ''}>{r.k ? '■' : ''}</td>
-          <td class={r.c ? 'rm-hit rm-c' : ''}>{r.c ? '■' : ''}</td>
-          <td class={r.u ? 'rm-hit rm-u' : ''}>{r.u ? '■' : ''}</td>
-          <td class={r.a ? 'rm-hit rm-a' : ''}>{r.a ? '■' : ''}</td>
-          <td class={r.concrete ? 'rm-yes' : ''}>{r.concrete ? '✓' : ''}</td>
-          <td class={r.gross ? 'rm-yes' : ''}>{r.gross ? '✓' : ''}</td>
-          <td class={r.internal ? 'rm-yes' : ''}>{r.internal ? '✓' : ''}</td>
-          <td class={r.faculty ? 'rm-yes' : ''}>{r.faculty ? '✓' : ''}</td>
-          <td class={r.insep ? 'rm-yes' : ''}>{r.insep ? '✓' : ''}</td>
+<div class="rupa-matrix-card not-content">
+  <div class="rupa-matrix-wrap" tabindex="0" role="region" aria-label="28 Material Forms by Four Origins and Classifications">
+    <table class="rupa-matrix">
+      <thead>
+        <tr>
+          <th rowspan="2" class="rm-left rm-sticky"># &amp; Rūpa (Form)</th>
+          <th colspan="4">Origins</th>
+          <th colspan="5">Classifications</th>
         </tr>
-      ))}
-    </tbody>
-    <tfoot>
-      <tr>
-        <th colspan="2" class="rm-left">Total (out of 28 Rūpas)</th>
-        <td>{count((r) => r.k)}</td>
-        <td>{count((r) => r.c)}</td>
-        <td>{count((r) => r.u)}</td>
-        <td>{count((r) => r.a)}</td>
-        <td>{count((r) => r.concrete)}</td>
-        <td>{count((r) => r.gross)}</td>
-        <td>{count((r) => r.internal)}</td>
-        <td>{count((r) => r.faculty)}</td>
-        <td>{count((r) => r.insep)}</td>
-      </tr>
-    </tfoot>
-  </table>
-  <p class="rm-note">*<strong>Space (<code>ākāsadhātu</code>)</strong> is counted among the 4 origin totals (18 / 15 / 13 / 12) as the delimitation between groups, but neither space nor the 4 characteristics (<code>lakkhaṇarūpa</code>, which have 0 origins) enter as constituents of the 21 <code>kalāpa</code>s. Tangible object (<code>phoṭṭhabba</code>) consists of the 3 gross components (<code>pathavī</code>, <code>tejo</code>, <code>vāyo</code>).</p>
+        <tr>
+          <th title="Kamma-born (18)">Kam.</th>
+          <th title="Citta-born (15)">Cit.</th>
+          <th title="Utu / Temperature-born (13)">Utu</th>
+          <th title="Āhāra / Nutriment-born (12)">Āhā.</th>
+          <th title="Nipphanna (18 concrete)">Con.</th>
+          <th title="Oḷārika / Sappaṭigha (12 gross)">Grs.</th>
+          <th title="Ajjhattika (5 internal)">Int.</th>
+          <th title="Indriya (8 faculties)">Fac.</th>
+          <th title="Avinibbhoga (8 inseparables)">Ins.</th>
+        </tr>
+      </thead>
+      <tbody>
+        {RUPAS.map((r) => (
+          <tr class={r.concrete ? '' : 'rm-nonconcrete'}>
+            <th class="rm-left rm-sticky">
+              <div>{r.n}. <code>{r.pali}</code> ({r.gloss})</div>
+              <div class="rm-group">{r.group}</div>
+            </th>
+            <td class={r.k ? 'rm-hit rm-k' : ''}>{r.k ? '■' : ''}</td>
+            <td class={r.c ? 'rm-hit rm-c' : ''}>{r.c ? '■' : ''}</td>
+            <td class={r.u ? 'rm-hit rm-u' : ''}>{r.u ? '■' : ''}</td>
+            <td class={r.a ? 'rm-hit rm-a' : ''}>{r.a ? '■' : ''}</td>
+            <td class={r.concrete ? 'rm-yes' : ''}>{r.concrete ? '✓' : ''}</td>
+            <td class={r.gross ? 'rm-yes' : ''}>{r.gross ? '✓' : ''}</td>
+            <td class={r.internal ? 'rm-yes' : ''}>{r.internal ? '✓' : ''}</td>
+            <td class={r.faculty ? 'rm-yes' : ''}>{r.faculty ? '✓' : ''}</td>
+            <td class={r.insep ? 'rm-yes' : ''}>{r.insep ? '✓' : ''}</td>
+          </tr>
+        ))}
+      </tbody>
+      <tfoot>
+        <tr>
+          <th class="rm-left rm-sticky">Total (of 28)</th>
+          <td>{count((r) => r.k)}</td>
+          <td>{count((r) => r.c)}</td>
+          <td>{count((r) => r.u)}</td>
+          <td>{count((r) => r.a)}</td>
+          <td>{count((r) => r.concrete)}</td>
+          <td>{count((r) => r.gross)}</td>
+          <td>{count((r) => r.internal)}</td>
+          <td>{count((r) => r.faculty)}</td>
+          <td>{count((r) => r.insep)}</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+  <p class="rm-note"><strong>Headers:</strong> Kam. = <code>kamma</code> · Cit. = <code>citta</code> · Utu = temperature · Āhā. = <code>āhāra</code> · Con. = concrete · Grs. = gross · Int. = internal · Fac. = faculty · Ins. = inseparable. *<strong>Space (<code>ākāsadhātu</code>)</strong> is counted among the 4 origin totals (18 / 15 / 13 / 12) as delimitation between groups, while neither space nor the 4 characteristics enter the 21 <code>kalāpa</code>s.</p>
 </div>
 
 <style is:global>
-.rupa-matrix-wrap {
-  overflow: auto;
-  max-block-size: 72vh;
+.rupa-matrix-card {
   margin: 1.25rem 0 1.5rem;
   border: 1px solid var(--sl-color-hairline);
   border-radius: 0.5rem;
+  overflow: hidden;
   background: var(--sl-color-bg);
   font-family: var(--sl-font);
   color: var(--sl-color-text);
+}
+.rupa-matrix-wrap {
+  overflow: auto;
+  max-block-size: 72vh;
 }
 .rupa-matrix {
   display: table;
   width: 100%;
   border-collapse: separate;
   border-spacing: 0;
-  font-size: 0.76rem;
-  line-height: 1.28;
+  font-size: 0.74rem;
+  line-height: 1.26;
   margin: 0;
 }
 .rupa-matrix th,
 .rupa-matrix td {
   border-right: 1px solid var(--sl-color-hairline);
   border-bottom: 1px solid var(--sl-color-hairline);
-  padding: 0.28rem 0.45rem;
+  padding: 0.28rem 0.34rem;
   text-align: center;
   white-space: nowrap;
   vertical-align: middle;
@@ -161,15 +167,24 @@ const count = (fn: (r: RupaRow) => boolean) => RUPAS.filter(fn).length;
 .rupa-matrix .rm-left {
   text-align: left;
   font-weight: 500;
+  white-space: normal;
 }
-.rupa-matrix thead .rm-left,
-.rupa-matrix tfoot .rm-left {
+.rupa-matrix .rm-sticky {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 2;
+  background: var(--sl-color-bg);
+}
+.rupa-matrix thead .rm-sticky,
+.rupa-matrix tfoot .rm-sticky {
+  z-index: 4;
+  background: var(--sl-color-bg-nav);
   font-weight: 700;
 }
 .rupa-matrix .rm-group {
-  text-align: left;
   color: var(--sl-color-gray-2);
-  font-size: 0.72rem;
+  font-size: 0.66rem;
+  margin-top: 0.08rem;
 }
 .rupa-matrix tr.rm-nonconcrete th,
 .rupa-matrix tr.rm-nonconcrete td {
@@ -182,7 +197,7 @@ const count = (fn: (r: RupaRow) => boolean) => RUPAS.filter(fn).length;
 .rupa-matrix td.rm-hit.rm-a { color: #16a34a; background: color-mix(in srgb, #16a34a 14%, transparent); }
 .rupa-matrix td.rm-yes { font-weight: 700; color: var(--sl-color-accent-high); }
 .rupa-matrix code {
-  font-size: 0.74rem;
+  font-size: 0.72rem;
   background: transparent;
   padding: 0;
 }

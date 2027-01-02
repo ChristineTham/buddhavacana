@@ -35,12 +35,10 @@ const maxTotal = Math.max(...CHAPTERS.map((r) => r.matika + r.niddesa));
     <thead>
       <tr>
         <th class="pp-left">Chapter</th>
-        <th>Group</th>
         <th class="pp-num">Sets</th>
         <th class="pp-num">Mātikā</th>
         <th class="pp-num">Niddesa</th>
-        <th class="pp-num">Combined</th>
-        <th class="pp-bar-col">Relative Volume</th>
+        <th class="pp-num pp-bar-col">Total</th>
         <th class="pp-left">Thematic Scope</th>
       </tr>
     </thead>
@@ -51,13 +49,15 @@ const maxTotal = Math.max(...CHAPTERS.map((r) => r.matika + r.niddesa));
         const nPct = Math.round((r.niddesa / maxTotal) * 100);
         return (
           <tr>
-            <td class="pp-left"><a href={r.href}><strong>{r.num}</strong> {r.pali}</a></td>
-            <td><span class="pp-pill">{r.card}</span></td>
+            <td class="pp-left pp-ch">
+              <a href={r.href}><strong>{r.num}</strong> {r.pali}</a>
+              <span class="pp-pill">{r.card}</span>
+            </td>
             <td class="pp-num">{r.groups}</td>
             <td class="pp-num pp-m">{r.matika}</td>
             <td class="pp-num pp-n">{r.niddesa}</td>
-            <td class="pp-num pp-tot">{combined}</td>
-            <td class="pp-bar-col">
+            <td class="pp-num pp-tot pp-bar-col">
+              <span class="pp-tot-num">{combined}</span>
               <div class="pp-bar-bg" title={`Mātikā: ${r.matika}, Niddesa: ${r.niddesa}`}>
                 <div class="pp-bar-m" style={`width:${mPct}%`}></div>
                 <div class="pp-bar-n" style={`width:${nPct}%`}></div>
@@ -70,16 +70,15 @@ const maxTotal = Math.max(...CHAPTERS.map((r) => r.matika + r.niddesa));
     </tbody>
     <tfoot>
       <tr>
-        <th colspan="2" class="pp-left">Total (+ 1 Homage = 550 units)</th>
+        <th class="pp-left">Total (+ 1 Homage = 550)</th>
         <td class="pp-num">{totalGroups}</td>
         <td class="pp-num">{totalMatika}</td>
         <td class="pp-num">{totalNiddesa}</td>
-        <td class="pp-num">{totalMatika + totalNiddesa}</td>
-        <td class="pp-legend">
+        <td class="pp-num pp-tot">{totalMatika + totalNiddesa}</td>
+        <td class="pp-left pp-legend">
           <span class="pp-dot pp-dot-m"></span>Mātikā
-          <span class="pp-dot pp-dot-n"></span>Niddesa
+          <span class="pp-dot pp-dot-n"></span>Niddesa · 147 person groups
         </td>
-        <td class="pp-left pp-scope">6 foundational designations + 147 person groups</td>
       </tr>
     </tfoot>
   </table>
@@ -100,7 +99,7 @@ const maxTotal = Math.max(...CHAPTERS.map((r) => r.matika + r.niddesa));
   width: 100%;
   border-collapse: separate;
   border-spacing: 0;
-  font-size: 0.76rem;
+  font-size: 0.75rem;
   line-height: 1.32;
   margin: 0;
 }
@@ -108,7 +107,7 @@ const maxTotal = Math.max(...CHAPTERS.map((r) => r.matika + r.niddesa));
 .pp-matrix td {
   border-right: 1px solid var(--sl-color-hairline);
   border-bottom: 1px solid var(--sl-color-hairline);
-  padding: 0.34rem 0.5rem;
+  padding: 0.34rem 0.42rem;
   text-align: center;
   vertical-align: middle;
 }
@@ -118,33 +117,37 @@ const maxTotal = Math.max(...CHAPTERS.map((r) => r.matika + r.niddesa));
   background: var(--sl-color-bg-nav);
   color: var(--sl-color-white);
   font-weight: 600;
-  white-space: nowrap;
 }
-.pp-matrix .pp-left { text-align: left; white-space: nowrap; }
+.pp-matrix thead th { white-space: nowrap; }
+.pp-matrix .pp-left { text-align: left; }
+.pp-matrix .pp-ch { white-space: nowrap; }
 .pp-matrix .pp-num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .pp-matrix .pp-tot { font-weight: 700; }
+.pp-matrix .pp-tot-num { display: block; margin-bottom: 0.16rem; }
 .pp-matrix td.pp-m { background: color-mix(in srgb, #2563eb 10%, transparent); }
 .pp-matrix td.pp-n { background: color-mix(in srgb, #0d9488 11%, transparent); }
 .pp-matrix .pp-pill {
   display: inline-block;
-  padding: 0.08rem 0.38rem;
+  margin-left: 0.3rem;
+  padding: 0.04rem 0.32rem;
   border-radius: 999px;
-  font-size: 0.7rem;
+  font-size: 0.66rem;
   font-weight: 600;
   background: var(--sl-color-bg-nav);
   border: 1px solid var(--sl-color-hairline);
+  color: var(--sl-color-gray-2);
 }
-.pp-matrix .pp-bar-col { min-width: 7.5rem; }
+.pp-matrix .pp-bar-col { width: 4.8rem; }
 .pp-matrix .pp-bar-bg {
   display: flex;
-  height: 0.58rem;
+  height: 0.42rem;
   background: var(--sl-color-hairline-light);
   border-radius: 3px;
   overflow: hidden;
 }
 .pp-matrix .pp-bar-m { background: #3b82f6; height: 100%; }
 .pp-matrix .pp-bar-n { background: #14b8a6; height: 100%; }
-.pp-matrix .pp-scope { white-space: normal; min-width: 16rem; font-size: 0.72rem; color: var(--sl-color-gray-2); }
+.pp-matrix .pp-scope { white-space: normal; font-size: 0.72rem; color: var(--sl-color-gray-2); }
 .pp-matrix a { color: var(--sl-color-text-accent); text-decoration: none; }
 .pp-matrix a:hover { text-decoration: underline; }
 .pp-matrix .pp-legend { font-size: 0.68rem; font-weight: 500; text-align: left; }

@@ -3,7 +3,7 @@
 const moments = Array.from({ length: 17 }, (_, i) => i + 1);
 ---
 
-<div class="vithi-timeline-wrap not-content" tabindex="0" role="region" aria-label="17 Mind-Moment Five-Door Cognitive Process Timeline">
+<div class="vithi-timeline-wrap not-content">
   <div class="vithi-legend">
     <span class="vl-item"><span class="vl-swatch vl-bh"></span>Bhavaṅga (Life-Continuum)</span>
     <span class="vl-item"><span class="vl-swatch vl-rc"></span>Five-Door Reception</span>
@@ -11,66 +11,67 @@ const moments = Array.from({ length: 17 }, (_, i) => i + 1);
     <span class="vl-item"><span class="vl-swatch vl-jv"></span>Javana (Pulse of Perception)</span>
     <span class="vl-item"><span class="vl-swatch vl-td"></span>Tadārammaṇa (Registration)</span>
   </div>
-  <table class="vithi-table">
-    <thead>
-      <tr>
-        <th class="vt-grade">Process Grade<br /><span class="vt-sub">(Past Bhavaṅgas)</span></th>
-        {moments.map((m) => <th class="vt-num">{m}</th>)}
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <th class="vt-grade"><strong>Atimahanta</strong><br /><span class="vt-sub">Very Great (1 past)</span></th>
-        <td class="vc-bh" title="Moment 1: Atītabhavaṅga (Past Life-Continuum)">Atīta</td>
-        <td class="vc-bh" title="Moment 2: Bhavaṅgacalana (Vibrating)">Cal.</td>
-        <td class="vc-bh" title="Moment 3: Bhavaṅgupaccheda (Arrest)">Upa.</td>
-        <td class="vc-rc" title="Moment 4: Pañcadvārāvajjana (5-Door Turning Towards)">Āvaj.</td>
-        <td class="vc-rc" title="Moment 5: Pañcaviññāṇa (Sense Consciousness)">Viññ.</td>
-        <td class="vc-rc" title="Moment 6: Sampaṭicchana (Receiving)">Samp.</td>
-        <td class="vc-rc" title="Moment 7: Santīraṇa (Investigating)">Sant.</td>
-        <td class="vc-dt" title="Moment 8: Voṭṭhapana (Determining)">Voṭṭ.</td>
-        <td class="vc-jv" colspan="7" title="Moments 9–15: 7 Javana moments (kamma-active)">Javana ×7 (Moments 9–15)</td>
-        <td class="vc-td" colspan="2" title="Moments 16–17: 2 Tadārammaṇa moments">Tadār. ×2</td>
-      </tr>
-      <tr>
-        <th class="vt-grade"><strong>Mahanta</strong><br /><span class="vt-sub">Great (2–3 past; shown: 2)</span></th>
-        <td class="vc-bh" colspan="2" title="Moments 1–2: Atītabhavaṅga (2 or 3 past moments)">Atīta ×2</td>
-        <td class="vc-bh" title="Moment 3: Bhavaṅgacalana">Cal.</td>
-        <td class="vc-bh" title="Moment 4: Bhavaṅgupaccheda">Upa.</td>
-        <td class="vc-rc" title="Moment 5: Pañcadvārāvajjana">Āvaj.</td>
-        <td class="vc-rc" title="Moment 6: Pañcaviññāṇa">Viññ.</td>
-        <td class="vc-rc" title="Moment 7: Sampaṭicchana">Samp.</td>
-        <td class="vc-rc" title="Moment 8: Santīraṇa">Sant.</td>
-        <td class="vc-dt" title="Moment 9: Voṭṭhapana">Voṭṭ.</td>
-        <td class="vc-jv" colspan="7" title="Moments 10–16: 7 Javana moments (no Tadārammaṇa)">Javana ×7 (Moments 10–16)</td>
-        <td class="vc-bh" title="Moment 17: Subsides into Bhavaṅga">Bh.</td>
-      </tr>
-      <tr>
-        <th class="vt-grade"><strong>Paritta</strong><br /><span class="vt-sub">Slight (4–9 past; shown: 6)</span></th>
-        <td class="vc-bh" colspan="6" title="Moments 1–6: Atītabhavaṅga (4–9 past moments)">Atīta ×6 (4–9)</td>
-        <td class="vc-bh" title="Moment 7: Bhavaṅgacalana">Cal.</td>
-        <td class="vc-bh" title="Moment 8: Bhavaṅgupaccheda">Upa.</td>
-        <td class="vc-rc" title="Moment 9: Pañcadvārāvajjana">Āvaj.</td>
-        <td class="vc-rc" title="Moment 10: Pañcaviññāṇa">Viññ.</td>
-        <td class="vc-rc" title="Moment 11: Sampaṭicchana">Samp.</td>
-        <td class="vc-rc" title="Moment 12: Santīraṇa">Sant.</td>
-        <td class="vc-dt" colspan="3" title="Moments 13–15: Voṭṭhapana repeats 2–3× (no Javana)">Voṭṭhapana ×2–3</td>
-        <td class="vc-bh" colspan="2" title="Moments 16–17: Subsides into Bhavaṅga">Bhavaṅga</td>
-      </tr>
-      <tr>
-        <th class="vt-grade"><strong>Atiparitta</strong><br /><span class="vt-sub">Very Slight (10–15 past)</span></th>
-        <td class="vc-bh" colspan="10" title="Moments 1–10: Atītabhavaṅga (10–15 past moments)">Atīta ×10 (10–15)</td>
-        <td class="vc-bh" colspan="2" title="Moments 11–12: Bhavaṅgacalana vibrates twice only (moghavāra — futile course)">Calana ×2</td>
-        <td class="vc-bh" colspan="5" title="Moments 13–17: Continues as Bhavaṅga (no process mind arises)">Bhavaṅga (no process mind)</td>
-      </tr>
-    </tbody>
-  </table>
-  <p class="vithi-footnote">Abbreviations: <strong>Atīta</strong> = <em>atītabhavaṅga</em> · <strong>Cal.</strong> = <em>bhavaṅgacalana</em> · <strong>Upa.</strong> = <em>bhavaṅgupaccheda</em> · <strong>Āvaj.</strong> = <em>pañcadvārāvajjana</em> · <strong>Viññ.</strong> = <em>pañcaviññāṇa</em> · <strong>Samp.</strong> = <em>sampaṭicchana</em> · <strong>Sant.</strong> = <em>santīraṇa</em> · <strong>Voṭṭ.</strong> = <em>voṭṭhapana</em> · <strong>Tadār.</strong> = <em>tadārammaṇa</em>. Each mind-moment comprises 3 sub-moments (<em>uppāda</em> arising · <em>ṭhiti</em> presence · <em>bhaṅga</em> dissolution); 17 mind-moments = lifespan of 1 unit of physical <em>rūpa</em>.</p>
+  <div class="vithi-scroll" tabindex="0" role="region" aria-label="17 Mind-Moment Five-Door Cognitive Process Timeline">
+    <table class="vithi-table">
+      <thead>
+        <tr>
+          <th class="vt-grade">Process Grade<br /><span class="vt-sub">(Past Bhavaṅgas)</span></th>
+          {moments.map((m) => <th class="vt-num">{m}</th>)}
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th class="vt-grade"><strong>Atimahanta</strong><br /><span class="vt-sub">Very Great (1 past)</span></th>
+          <td class="vc-bh" title="Moment 1: Atītabhavaṅga (Past Life-Continuum)">Atīta</td>
+          <td class="vc-bh" title="Moment 2: Bhavaṅgacalana (Vibrating)">Cal.</td>
+          <td class="vc-bh" title="Moment 3: Bhavaṅgupaccheda (Arrest)">Upa.</td>
+          <td class="vc-rc" title="Moment 4: Pañcadvārāvajjana (5-Door Turning Towards)">Āvaj.</td>
+          <td class="vc-rc" title="Moment 5: Pañcaviññāṇa (Sense Consciousness)">Viññ.</td>
+          <td class="vc-rc" title="Moment 6: Sampaṭicchana (Receiving)">Samp.</td>
+          <td class="vc-rc" title="Moment 7: Santīraṇa (Investigating)">Sant.</td>
+          <td class="vc-dt" title="Moment 8: Voṭṭhapana (Determining)">Voṭṭ.</td>
+          <td class="vc-jv" colspan="7" title="Moments 9–15: 7 Javana moments (kamma-active)">Javana ×7 (Moments 9–15)</td>
+          <td class="vc-td" colspan="2" title="Moments 16–17: 2 Tadārammaṇa moments">Tadār. ×2</td>
+        </tr>
+        <tr>
+          <th class="vt-grade"><strong>Mahanta</strong><br /><span class="vt-sub">Great (2–3 past; shown: 2)</span></th>
+          <td class="vc-bh" colspan="2" title="Moments 1–2: Atītabhavaṅga (2 or 3 past moments)">Atīta ×2</td>
+          <td class="vc-bh" title="Moment 3: Bhavaṅgacalana">Cal.</td>
+          <td class="vc-bh" title="Moment 4: Bhavaṅgupaccheda">Upa.</td>
+          <td class="vc-rc" title="Moment 5: Pañcadvārāvajjana">Āvaj.</td>
+          <td class="vc-rc" title="Moment 6: Pañcaviññāṇa">Viññ.</td>
+          <td class="vc-rc" title="Moment 7: Sampaṭicchana">Samp.</td>
+          <td class="vc-rc" title="Moment 8: Santīraṇa">Sant.</td>
+          <td class="vc-dt" title="Moment 9: Voṭṭhapana">Voṭṭ.</td>
+          <td class="vc-jv" colspan="7" title="Moments 10–16: 7 Javana moments (no Tadārammaṇa)">Javana ×7 (Moments 10–16)</td>
+          <td class="vc-bh" title="Moment 17: Subsides into Bhavaṅga">Bh.</td>
+        </tr>
+        <tr>
+          <th class="vt-grade"><strong>Paritta</strong><br /><span class="vt-sub">Slight (4–9 past; shown: 6)</span></th>
+          <td class="vc-bh" colspan="6" title="Moments 1–6: Atītabhavaṅga (4–9 past moments)">Atīta ×6 (4–9)</td>
+          <td class="vc-bh" title="Moment 7: Bhavaṅgacalana">Cal.</td>
+          <td class="vc-bh" title="Moment 8: Bhavaṅgupaccheda">Upa.</td>
+          <td class="vc-rc" title="Moment 9: Pañcadvārāvajjana">Āvaj.</td>
+          <td class="vc-rc" title="Moment 10: Pañcaviññāṇa">Viññ.</td>
+          <td class="vc-rc" title="Moment 11: Sampaṭicchana">Samp.</td>
+          <td class="vc-rc" title="Moment 12: Santīraṇa">Sant.</td>
+          <td class="vc-dt" colspan="3" title="Moments 13–15: Voṭṭhapana repeats 2–3× (no Javana)">Voṭṭhapana ×2–3</td>
+          <td class="vc-bh" colspan="2" title="Moments 16–17: Subsides into Bhavaṅga">Bhavaṅga</td>
+        </tr>
+        <tr>
+          <th class="vt-grade"><strong>Atiparitta</strong><br /><span class="vt-sub">Very Slight (10–15 past)</span></th>
+          <td class="vc-bh" colspan="10" title="Moments 1–10: Atītabhavaṅga (10–15 past moments)">Atīta ×10 (10–15)</td>
+          <td class="vc-bh" colspan="2" title="Moments 11–12: Bhavaṅgacalana vibrates twice only (moghavāra — futile course)">Calana ×2</td>
+          <td class="vc-bh" colspan="5" title="Moments 13–17: Continues as Bhavaṅga (no process mind arises)">Bhavaṅga (no process mind)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="vithi-footnote">Abbreviations: <strong>Atīta</strong> = <em>atītabhavaṅga</em> · <strong>Cal.</strong> = <em>bhavaṅgacalana</em> · <strong>Upa.</strong> = <em>bhavaṅgupaccheda</em> · <strong>Āvaj.</strong> = <em>pañcadvārāvajjana</em> · <strong>Viññ.</strong> = <em>pañcaviññāṇa</em> · <strong>Samp.</strong> = <em>sampaṭicchana</em> · <strong>Sant.</strong> = <em>santīraṇa</em> · <strong>Voṭṭ.</strong> = <em>voṭṭhapana</em> · <strong>Tadār.</strong> = <em>tadārammaṇa</em>. Each mind-moment comprises 3 sub-moments (<em>uppāda</em> arising · <em>ṭhiti</em> presence · <em>bhaṅga</em> dissolution); 17 mind-moments = lifespan of 1 unit of physical <em>rūpa</em>. Scroll horizontally to inspect all 17 moments.</p>
 </div>
 
 <style is:global>
 .vithi-timeline-wrap {
-  overflow-x: auto;
   margin: 1.25rem 0 1.5rem;
   padding: 0.75rem;
   border: 1px solid var(--sl-color-hairline);
@@ -79,10 +80,15 @@ const moments = Array.from({ length: 17 }, (_, i) => i + 1);
   font-family: var(--sl-font);
   color: var(--sl-color-text);
 }
+.vithi-scroll {
+  overflow-x: auto;
+  max-inline-size: 100%;
+  -webkit-overflow-scrolling: touch;
+}
 .vithi-legend {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem 1rem;
+  gap: 0.4rem 0.9rem;
   margin-bottom: 0.65rem;
   font-size: 0.74rem;
 }
@@ -109,7 +115,7 @@ const moments = Array.from({ length: 17 }, (_, i) => i + 1);
   min-width: 100%;
   border-collapse: separate;
   border-spacing: 0;
-  font-size: 0.74rem;
+  font-size: 0.73rem;
   line-height: 1.25;
   margin: 0;
 }
@@ -117,7 +123,7 @@ const moments = Array.from({ length: 17 }, (_, i) => i + 1);
 .vithi-table td {
   border-right: 1px solid var(--sl-color-hairline);
   border-bottom: 1px solid var(--sl-color-hairline);
-  padding: 0.38rem 0.32rem;
+  padding: 0.36rem 0.3rem;
   text-align: center;
   white-space: nowrap;
   vertical-align: middle;
@@ -131,7 +137,7 @@ const moments = Array.from({ length: 17 }, (_, i) => i + 1);
 .vithi-table th.vt-grade {
   border-left: 1px solid var(--sl-color-hairline);
   text-align: left;
-  padding: 0.38rem 0.6rem;
+  padding: 0.36rem 0.55rem;
   background: var(--sl-color-bg-nav);
   color: var(--sl-color-white);
   position: sticky;
@@ -139,10 +145,10 @@ const moments = Array.from({ length: 17 }, (_, i) => i + 1);
   z-index: 2;
 }
 .vithi-table th.vt-num {
-  min-width: 2.35rem;
+  min-width: 2.2rem;
 }
 .vt-sub {
-  font-size: 0.66rem;
+  font-size: 0.65rem;
   font-weight: 400;
   color: var(--sl-color-gray-2);
 }
